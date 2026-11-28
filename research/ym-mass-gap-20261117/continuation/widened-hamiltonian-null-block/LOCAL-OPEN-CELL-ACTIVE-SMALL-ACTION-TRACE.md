@@ -1,6 +1,6 @@
 # Nonlinear active-boundary trace control at its linear scale, for small action
 
-Use the included Wilson action S of the side-b open 4D cell (b≥2); pure-boundary plaquettes are omitted. Write D_A,2(h) for the infimum of the chordal counting L² norm of the prescribed active links under a common gauge on the active vertices. There is a universal finite C, independent of b and of all boundary data, such that for every completion U with S(U)≤b^(-4),
+Use the included Wilson action S of the side-b open 4D cell (b≥2); pure-boundary plaquettes are omitted. Write D_A,2(h) for the infimum of the chordal counting L² norm of the prescribed active links under a common gauge on the active vertices. There is a universal finite C, independent of b and of all boundary data, such that for every completion U with S(U)≤b^(-3),
 ```text
 D_A,2(h)² ≤ C b S(U).
 ```
@@ -8,7 +8,7 @@ The order b, in this small-action regime, cannot be lowered for this norm. The t
 
 ## Logarithms and comparison with the linear trace norm
 
-Choose the averaged rooted gauge of the [nonlinear L² note](LOCAL-OPEN-CELL-AVERAGED-L2-GAUGE.md). The same gauge has the prior root-uniform maximum bound, so the visible distances obey `max_e d(U_e,I)≤C_0 sqrt(b S)` and `||d(U,I)||_2≤C_0 b sqrt(S)`. All logarithms A_e are therefore defined in the principal geodesic chart under our action hypothesis: more explicitly the pointwise chordal estimate is at most sqrt(6bS)≤sqrt(6)/b^(3/2)<2. In the unit-quaternion norm `|A_e|≤(π/2)d(U_e,I)`, preserving these two types of bounds. Use signed A_e on a reverse edge.
+Choose the averaged rooted gauge of the [nonlinear L² note](LOCAL-OPEN-CELL-AVERAGED-L2-GAUGE.md). The same gauge has the prior root-uniform maximum bound, so the visible distances obey `max_e d(U_e,I)≤C_0 sqrt(b S)` and `||d(U,I)||_2≤C_0 b sqrt(S)`. All logarithms A_e are therefore defined in the principal geodesic chart under our action hypothesis: more explicitly the pointwise chordal estimate is at most sqrt(6bS)≤sqrt(6)/b<2. In the unit-quaternion norm `|A_e|≤(π/2)d(U_e,I)`, preserving these two types of bounds. Use signed A_e on a reverse edge.
 
 The additive curl of A is controlled by the true noncommutative Wilson action. Indeed, for one plaquette let its ordered signed logarithms be A_j, j=1,…,4. Taylor expansion at s=0 of the product exp(s A_1)…exp(s A_4) and its uniform second derivative bound yield
 ```text
@@ -25,7 +25,11 @@ Now use the [identity linear active trace inequality](LOCAL-OPEN-CELL-STIFFNESS-
 ||A_active−dφ||_2 ≤ 4 sqrt(b) ||dA||_2,
 ||dφ||_2 ≤ ||A_active||_2 ≤ C_3 b sqrt(S).
 ```
-Fix φ=0 at one active vertex. The active graph has diameter at most 12b: within a facet move monotonically through its relative interior coordinates, and cross between facets of distinct axes via their two-boundary-coordinate intersections in at most two crossings (opposite facets use an intermediate axis). A vertex at such an intersection is one edge from the relative interior; each monotone traverse uses at most 3(b−2) edges. Summing gradients along a shortest path and applying Cauchy–Schwarz gives `||φ||_∞≤sqrt(12b)||dφ||_2`.
+Fix φ=0 at one active vertex. We use a bound independent of the size of the active graph, rather than the bound from one shortest path. Inside the relative interior of a facet the active edges contain the Cartesian path grid on m^3 vertices, m=b−1. Its normalized product cosine eigenvectors have sup norm at most (2/m)^(3/2), and the nonzero Neumann eigenvalues indexed by k in {0,…,m−1}³ obey λ_k≥4|k|²/m² (use sin x≥2x/π for 0≤x≤π/2). Apply Cauchy–Schwarz to the eigenvector expansion of a potential difference. Its squared bound relative to the facet energy is at most
+```text
+Σ_(k≠0) |ψ_k(v)−ψ_k(w)|²/λ_k ≤ (8/m) Σ_(k≠0) 1/|k|² ≤ 56.
+```
+The last sum is bounded by 7(m−1) by grouping into max-coordinate shells, each with at most 7r² indices at radius r, and |k|²≥r². The same inequality holds for real Lie-algebra vector potentials componentwise. For m=1 the facet interior is a single vertex and no difference is needed. To compare arbitrary active vertices, take at most three facet interior traversals and at most six connecting edges: a junction is one step from each incident facet interior, and opposite facets can use a third normal axis. The triangle inequality gives ||φ||_∞≤C_7 ||dφ||_2 with a universal constant. Consequently ||φ||_∞≤C_8 b sqrt(S).
 
 ## Applying the gauge, not just subtracting a gradient
 
@@ -36,9 +40,9 @@ d(exp(φ_v) exp(A_e) exp(−φ_w), I)
 ```
 Taking the active L² norm and using the two previous estimates bounds it by
 ```text
-C_4 sqrt(bS) + C_5 b² S + C_6 b^(5/2) S.
+C_4 sqrt(bS) + C_5 b² S.
 ```
-For S≤b^(-4), both extra terms are bounded by universal multiples of sqrt(bS). This yields the claimed fully group-valued trace bound.
+For S≤b^(-3), the extra term is bounded by a universal multiple of sqrt(bS). This yields the claimed fully group-valued trace bound.
 
 ## Sharp scale in the admitted action regime
 
