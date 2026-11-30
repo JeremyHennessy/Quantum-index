@@ -1,0 +1,3 @@
+# Scope clarification for the mixed return-loop orbit
+
+In [the corner-orbit argument](2026-11-30-mixed-return-loop-orbit-minorization.md), the loop-trace invariance under the patch-only gauge rotation is for words **wholly internal to the patch**. A mixed loop is not invariant under that rotation, regardless of which vertex is used as its basepoint. The basepoint only conjugates its holonomy. The next sentence of that proof, giving the mixed trace as a nonconstant function of the Haar corner variable, uses the correct transformation. The one- and multi-loop bounds and all qualification limits are unchanged.
