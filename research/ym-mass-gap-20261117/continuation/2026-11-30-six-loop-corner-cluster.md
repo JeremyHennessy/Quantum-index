@@ -1,0 +1,29 @@
+# Exact open-boundary potential and an eight-state corner cluster in the extremal six-loop groups
+
+Research only, fixed spatial spacing. This resolves the boundary-outlier question left by the [bulk dispersion](2026-11-30-six-loop-bulk-second-order-dispersion.md) for the two extremal first-order slopes (s_*=±√3/2). We use the same controlled temporal refinement (t≥ C(P+1)^2) for claims about the true finite-(g) spectrum. No conclusion about the isotropic continuum limit follows.
+
+## Boundary defect
+
+Write (r=I_2(t)/I_1(t)), (u=I_3(t)/I_1(t)), (F(x)=(r^6+x)/(r^6-x)), and (C_0=(1+r^4)/(1-r^4)). The bulk coefficient on each cube is (d_{s_*,t}). At an outer side of the box the only second-order changes to the local diagonal are the missing plaquette contributions after vacuum subtraction: same-cube off-diagonal witnesses lie inside the cube, and first-order contributions stay within the cube. Each missing elementary face that shares an edge with the loop shares exactly one edge, because the face is perpendicular to, and extends outside, the side plane. A corner or edge can lose faces normal to multiple planes, but each lost face of this kind extends beyond only one side, so the effects add. Faces with no shared edge have exact vacuum cancellation.
+
+For one such face, the two free representations reached by (W_p f_L) are eight fundamental nonshared links with either trivial or adjoint spin on the shared link. Its squared norm is (1/4) by conditioning on the shared link and integrating the two independent return paths. The singlet projection is (1/4) times the merged eight-link trace, so the squared norms in the two channels are (1/16,3/16). Neither channel is in the six-loop cluster. The second derivative of the ground-relative log from this face is therefore ([F(r^8)+3F(r^8u)-4C_0]/16). Removing the face adds that quantity divided by (2t) to the quadratic energy coefficient.
+
+Each extremal normalized cube vector is invariant in squared weights under the full cube symmetry (constant weights on the four three-axis hexagons and on the twelve chairs, separately). Hence its mean number of edges in any one cube side is exactly two: each loop has six edges and each edge is counted in two of six sides. The boundary energy increase per incident outer side is consequently
+```
+b_t = [F(r^8) + 3 F(r^8 u) - 4 C_0] / (16 t)  →  1/84.
+```
+Indeed (F(r^8)/t→ 2/3), (F(r^8u)/t→ 2/7) and (C_0/t→ 1/3). With the known neighbor term (a_t=r^2/[96t(1-r^4)]→1/576), the ratio (b_t/a_t→48/7>1). The same (d_{s_*,t}) applies to both slopes: multiply links in direction (i) based at (x) by the center sign ((-1)^{Σ_{j<i}x_j}) on the open graph. This changes every face sign, maps (g) to (-g), commutes with the free spectral projectors and, by covariance of direct rotation, flips the first-order cluster matrix and preserves its second-order matrix. It exchanges the two slope subspaces.
+
+## Finite-box eigenvalues and half-line profiles
+
+In a rectangular box of cube-center lengths (m_1,m_2,m_3≥2), the exact compressed quadratic matrix is the bulk scalar plus three commuting tensor terms (J_{m_i}). Each (J_m) has open nearest-neighbor hopping (a_t), endpoint potentials (b_t), and zero interior diagonal. On the half-line the vector (z^j) for (j≥0), (z=a_t/b_t<1), satisfies the interior and endpoint equations at
+```
+lambda_t = b_t + a_t^2/b_t > 2 a_t.
+```
+Restrict this vector to a finite chain from either end. Both residual norms are (O(b_t z^{m-1})); the two restricted vectors have overlap (m z^{m-1}) before normalization. Their span is two-dimensional with uniformly controlled Gram matrix for large (m), so the variational principle applied to ((J_m-λ_t)^2) gives two eigenvalues within (O(b_t z^{m-1})). There are at most two eigenvalues above (2a_t), by rank-two positive perturbation of the open hopping matrix. Consequently these are precisely the two top eigenvalues on a sufficiently long chain; no additional top eigenvalues can approach them from the bulk.
+
+The tensor sum puts exactly eight top eigenvalues per extremal slope near (d_{s_*,t}+3λ_t), with error (O(b_t z^{m_{min}-1})); the remaining ones are at most (d_{s_*,t}+2λ_t+2a_t+O(b_t z^{m_{min}-1})). The separation tends to the strictly positive coefficient ((b-a)^2/b) with (a=1/576, b=1/84), with a corresponding energy separation of order (g^2) in the true band. The effective corner span approaches the tensor span of the exponentially localized endpoint profiles by the residual and separation estimates. In a geometry with one boundary axis and two infinite tangent axes it is the transverse bound mode with dispersion (d_{s_*,t}+λ_t+2a_t(cos k_1+cos k_2)); projected bulk at the same tangent momentum lies below it. This is not a statement that the entire surface band is above the entire projected bulk range without fixing the tangent momentum.
+
+On controlled open cubes the [actual full-band comparison](2026-11-30-six-loop-second-order-operator.md) applies. In the coordinates of that comparison the rescaled operator differs by (O(|g|log^K(1/|g|))); min–max yields the eight-state isolated top cluster in each extremal slope group along the prescribed route as (g→0) and (m_{min}→\infty). The statement is about the top of each slope group, not the lowest physical mass or arbitrary-volume fixed-(t) isolation.
+
+Checks: independent enumeration of 16 cube six-cycles and all six outer sides gave mean incidence 2 in each symmetry orbit. A 24-center tridiagonal numerical check at (t=10,100,1000,10000) found two top eigenvalues agreeing with (b_t+a_t^2/b_t) to (10^{-10}) and the third below (2a_t); the ratios (b_t/a_t) were approximately 7.06019, 6.85893, 6.85716, 6.85714. These checks supplement rather than replace the proof. Strong-electric Hamiltonian [strong-coupling results](https://www-library.desy.de/preparch/desy/postpr/1984/desy84-010.pdf) are relevant context; no priority or novelty claim is made.
