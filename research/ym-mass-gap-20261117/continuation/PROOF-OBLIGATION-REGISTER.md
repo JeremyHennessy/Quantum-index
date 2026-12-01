@@ -80,3 +80,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Exact double-cut thermal cost screen
 
 [Two-half conditional estimator](2026-12-01-wilson-double-cut-cost-test.md) factors the actual Gibbs law with both temporal cuts fixed. The first paired test at fixed regulator reduced lag-two chain SE by only about 7% while adding 87.5% subupdates per outer sample, before measurement overhead. No usable later-lag signal; do not increase inner sweeps on this design. Pivot to genuinely source-specific vacuum evidence or another measurement geometry, not more variations on the same mask.
+
+## What exact finite-period curves still cannot identify
+
+[Complete-delay thermal ambiguity](2026-12-01-complete-thermal-curves-vacuum-ambiguity.md) strengthens the fixed-lag positivity counterfixture: for any finite list of periods, the same positive transfer and partition functions can yield identical connected covariance at every delay while one bounded source is invisible to the vacuum. Not a Wilson-source fixture. Use separate source-specific excited-row bounds or a controlled direct vacuum projection for the actual experiment.
