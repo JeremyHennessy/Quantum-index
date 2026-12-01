@@ -104,3 +104,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual seam-step precision screen
 
 [Single-factor gauge-preserving bridge](2026-12-01-wilson-seam-bridge-precision-pilot.md) uses exact conditional SU(2) integration, checked and executed. First deletion log-ratio chain SE remains about .02. Its naive 768-stage independent extension has no practical/certified ppm budget. Do not launch full overlap measurement at that precision without a radically better estimator or analytic cancellation; no purity measured.
+
+## Positive character path comparison: error small, retained rank large
+
+[Relative partition-ratio truncation](2026-12-01-wilson-character-partition-ratio-certificate.md) bypasses trace dimension loss in the error estimate by applying the pointwise positive kernel to the whole path. D=16 meets a nominal ppm benchmark at the pilot parameters, but even the gauge-invariant retained rank is at least 17⁴⁸. No truncated partitions, purity or boundary weight computed. Dense evaluation is not an actionable plan; a genuinely compressed source or transfer method is needed.
