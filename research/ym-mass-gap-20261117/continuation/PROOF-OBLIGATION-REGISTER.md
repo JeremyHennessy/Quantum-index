@@ -96,3 +96,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Partition overlap alternative and its precision failure screen
 
 [Sharper purity/open overlap bound](2026-12-01-purity-open-overlap-precision-screen.md) avoids knowing the top eigenvalue, but the uniform source error conversion demands sub-part-per-trillion overlap accuracy at the current signal scale even with exact handling of the projected state. Direct seam overlap failed in the finite pilot, and a full staged bridge has no error budget at this target. This is a method-screen result; prioritize source-specific boundary leakage rather than whole-state ratios alone.
+
+## Open boundary coefficient calibrated to the observable
+
+[Source-weighted error bound](2026-12-01-source-weighted-open-wilson-correction.md) converts the linear boundary error to two-/four-point positive trace proxies, with no assumed ground transfer normalization and with explicit centering allowances. An actual compact Wilson pilot measured these proxies and reduced four-point noise under the common mask. Purity and boundary contamination inputs are still uncertified, but the needed overlap precision can in principle improve by several orders. No continuum anchor or gap.
