@@ -40,3 +40,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual Wilson dynamics pivot: local loop-equation replacement
 
 [Invertible loop-equation stencil](2026-12-01-inverted-local-plaquette-loop-equation.md) gives a true Wilson source replacement by small relative-staple loops and local quadratic defects, with exact link-contact cancellation and a summable truncation error on a physically shrinking support enlargement. This is stronger than choosing another temporal filter, but the retained observable still needs a separated physical anchor and a Wilson-specific correlation estimate. The Neumann inverse is not the physical transfer. Internally reviewed and geometrically checked; B/C/D remain open.
+
+## Orientation side test calibration
+
+[The exact three-color Wick determinant comparator](2026-12-01-commutator-wick-determinant-control.md) shows that the local Wilson commutator proposal has an even stronger free falsifier: after removing **all** Gaussian quadratic mixing, the analogous Maxwell quartic still has positive separated norm and algebraic retention. Do not treat a positive two-source Gram residual as evidence of interacting decay. No verified interacting anchor; keep the main local Wilson source on its separated-response task, and do not extend the commutator branch on coincident calibration alone.
