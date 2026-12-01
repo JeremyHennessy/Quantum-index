@@ -52,3 +52,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Connected mixed source response
 
 [Radial star compensation](2026-12-01-wilson-star-mixed-cumulant-compensation.md) gives an actual unperturbed Wilson mixed-cumulant relation. For two balanced star insertions and an exterior partner, the leading nonconstant correction after projecting them is −1/(48β²) times a separated covariance of the same projected staple-magnitude source with squared weights. The error is O(β⁻³ Σw² ||Y−EY||₂). This avoids a whole-law tilt comparison but still leaves the exterior covariance and physical norm open; logarithmic scaling and packet weights cannot be ignored.
+
+## Boundary-only reflected response
+
+[Boundary likelihood and projected Fisher identities](2026-12-01-reflected-wilson-boundary-likelihood.md) identify the Wilson positive-time anchor exactly as a reflected normalized pressure derivative, with a finite-tilt error depending on **boundary** moments. This avoids assuming overlap of entire tilted histories and cancels the constant radial conditional variance from the second derivative. It is a measurement criterion only: the interacting anchor and cutoff-stable boundary error have not been established. Maxwell also gives a nonzero anchor and remains gapless.
