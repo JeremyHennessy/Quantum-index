@@ -1,0 +1,24 @@
+# A Wilson test of local path averaging before multiplication
+
+The [private-path test](2026-12-01-averaged-long-path-private-link-obstruction.md) does not apply when raw long paths share every segment with other routes. This note tests a different construction: take normalized local path averages **before** multiplying across a long edge. In the conflict-free local-layer geometry below it still loses signal. No conclusion is drawn for the genuinely overlapping pinned nonlinear blocking map.
+
+Consider an open transport along b unit steps in one direction on the actual four-dimensional isotropic SU(2) Wilson lattice. At each step j, make m short detours with the same ordered endpoints, using one longitudinal link from a set of m parallel translates and frozen transverse return links. Require that all of the distinct selected longitudinal links, across every layer, form a conflict-free set (no Wilson plaquette uses two). For example m=3 can use offsets \(-2,0,2\) in a transverse direction: parallel potential conflicts only occur at the same longitudinal coordinate and transverse distance one; distinct layers have distinct longitudinal start coordinates. Take the open paths to fit without meeting their periodic copies. Each route at one layer has transported quaternion \(Q_{j,i}=A_{j,i}U_{j,i}B_{j,i}\), using exterior-fixed unit quaternions \(A,B\). Given the common exterior, these Q variables are independent SU(2) tilts of strengths at most \(6\beta\): left/right multiplication merely rotates their external fields.
+
+At each layer take \(L_j=(\sum_i w_{j,i}Q_{j,i})/|\sum_i w_{j,i}Q_{j,i}|\) with fixed or exterior-measurable weights not all zero. The zero event has conditional probability zero by fixing all but one independent non-atomic tilted factor. The long output is \(L_1 L_2\cdots L_b\). It can also be written as the normalized sum of all \(m^b\) full route products with product weights: ordered quaternion multiplication distributes and its norm is multiplicative, so normalization of the product is the product of the normalized layer factors. Each selected link occurs in \(m^{b-1}\) full routes if all weights are nonzero, so the previous private-long-path hypothesis fails entirely. The noncommuting expansion was checked using 7,776 exact integer-quaternion products across 32 fixtures.
+
+## A conditional common rotation remains after averaging
+
+At one fixed layer write \(Q_i=V w_i'\), with \(V=Q_1\), \(w_1'=1\), and \(w_i'=Q_1^{-1}Q_i\). Product Haar disintegrates in these coordinates as independent Haar for V and the shape variables \(w_i'\), by left invariance. Upon conditioning on the shape and the exterior, the actual Wilson tilt is proportional as a function of V to
+\[
+\exp\{\sum_i \lambda_i n_i\cdot(Vw_i')\}=\exp\{H\cdot V\},
+\qquad |H|\le6m\beta.
+\]
+Meanwhile \(L_j=V\widehat L_j\), where \(\widehat L_j\) is the normalized weighted sum of the shape variables. Thus it has a one-link conditional Fourier norm at most \(r_k(6m\beta)\) in spin k/2, even if shape and exterior are themselves retained. The estimate uses gauge-covariant local path endpoints and does not assume that the \(Q_i\)'s point near a common direction. Distinct layers still have independent common rotations conditional on all their shapes and exterior, because the underlying selected variables were independent. If some layers fail the construction but are frozen, only the successfully reserved layers enter the following product count.
+
+For b such layers (or b active layers interleaved with fixed factors), the Fourier norm of the long output is bounded by \(q^k\),
+\[
+q=\exp[-b/(1+6m\beta)].
+\]
+The [Peter–Weyl TV estimate](2026-12-01-straight-blocking-joint-haar-obstruction.md) then gives conditional distance to Haar at most \(\min(1,M(q)/2)\), \(M(q)=(1+q)/(1-q)^3-1\). This is also a comparison to Haar **independent of the shapes** and exterior. Multiple output paths with globally disjoint selected layer sets add their TV errors. For fixed m and logarithmic \(\beta(a)\), taking \(b/[\beta(a)\log(1/a)]\to\infty\) pays any fixed polynomial observation normalization in a finite physical window. Even an exponential number of combined paths does not help in this factorized local geometry.
+
+**Boundary and next test.** The proof depends on the conflict-free layer condition. If a Wilson face uses two selected links within the same layer, its weight can depend nonlinearly on the common rotation after the outside frame transport, and the exact tilt formula need not hold. Iterated overlapping blocking can also fail to admit independent layers. The concrete next test is the smallest adjacent parallel-link layer with a true shared Wilson face: quantify the rotational part of that interaction under the actual weak-field law rather than dropping it. This is a negative test for one explicit local averaging architecture, not an impossibility of renormalized holonomy observables or a physical mass-gap result.
