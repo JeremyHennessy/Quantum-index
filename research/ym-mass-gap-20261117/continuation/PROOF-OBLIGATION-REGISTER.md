@@ -68,3 +68,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Exact local variance reduction test
 
 [Joint two-slice heat-bath estimator](2026-12-01-wilson-paired-local-heatbath-estimator.md) eliminates private single-link noise in an actual fixed pair at cyclic lag at least two, without changing its expected covariance. First paired finite-temperature run improved chain errors at lags two and three but not four and did not establish a consistent later-lag curve. Independent review passed and evidence saved. Next test should control thermal projection or use deeper genuine slab conditioning; the physical anchor is still open.
+
+## Global conditional covariance and measured variance audit
+
+[Global alternating Wilson mask](2026-12-01-wilson-global-heatbath-variance-audit.md) handles the whole translational average at every nonzero cyclic lag using one actual exterior. Derived exact conditional variance removed, independently checked including the half-period factor. Held-out run's empirical loss agrees with the predicted loss to roughly 6%; thermal lag two is still unresolved across seeds. [Completed L=6 thermal pilot](2026-12-01-wilson-first-pilot-complete-chain-data.json) is unscaled and changes β too; it cannot give a cross-regulator anchor. Do not infer a vacuum gap from these data.
