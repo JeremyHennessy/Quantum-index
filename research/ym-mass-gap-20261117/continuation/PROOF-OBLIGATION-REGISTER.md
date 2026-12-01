@@ -152,3 +152,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Conditional mixed-to-selected phase consequence
 
 [Point-source phase transfer](2026-12-01-mixed-upper-point-phase-transfer.md) uses fixed-point continuity and compact full support to upgrade a genuine sparse-time mixed exponential upper to the selected phase for the **same** packet. Finite-time comparison needs phase-ball masses and moduli, absent here. No such actual upper or dense coverage has been proved.
+
+## Actual pinned mixed upper: critical weighted tail integrable
+
+[Stress-trace critical integral](2026-12-01-pinned-trace-critical-time-integral.md) upgrades the earlier pointwise o(t⁻⁸) Ward result to finite ∫t⁷M(t)dt for the same pinned physical packet, with two-sided time-tail comparison to the low invariant-mass inverse measure. Real upper information in model scope, independently checked. A gapless log-weighted spectrum still satisfies it without any strictly better algebraic power. No finite-period or exponential upper.
