@@ -164,3 +164,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## First missing derivative expressed as a true boosted stress target
 
 [Scalar annular null-evolution test](2026-12-01-first-missing-trace-moment-boosted-test.md) shows that the first missing inverse half-power is equivalent to weighted integrability of a positive null-evolution average, also comparable to fixed Euclidean time on increasingly boosted cut states. Ward supplies only o(t⁻¹) there. Existing Wilson fixed-test convergence does not bound the growing boost family, so no third derivative or gap has been established.
+
+## The fixed-word light estimate cannot supply the first missing trace moment
+
+[Pinned proof and optimized all-boost envelope](2026-12-01-pinned-light-proof-boost-envelope.md) checks the actual Lean locality cost, bounded by O(t³) along boosts of a fixed compact word. Even a boost-uniform o(u²) is already implied for the projected annulus by Ward and does not suffice. The exact missing requirement is weighted integrability of the boost-optimized low-energy mass B(u) against u⁻⁴ du; even an exact cubic bound can fail logarithmically. The checked local conserved comparator does not satisfy the normalized stress charge requirement. Pivot to genuine stress-flux identities beyond two-point conservation or Wilson-specific dynamics, not optimizing the old radius bound. No third moment, exponential decay, or gap proved.
