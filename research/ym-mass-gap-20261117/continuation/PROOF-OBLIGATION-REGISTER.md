@@ -76,3 +76,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Longer same-cutoff period repeat
 
 [Two longer global-mask runs](2026-12-01-wilson-global-mask-time-period-repeat.md) agree at lag one. Lag two is visible within the T=12 run but near one displayed error at T=24; no robust cross-period signal. Pivot to explicit double-cut or source-specific vacuum control instead of repeating the local masking rig. Evidence and predeclared configs are archived.
+
+## Exact double-cut thermal cost screen
+
+[Two-half conditional estimator](2026-12-01-wilson-double-cut-cost-test.md) factors the actual Gibbs law with both temporal cuts fixed. The first paired test at fixed regulator reduced lag-two chain SE by only about 7% while adding 87.5% subupdates per outer sample, before measurement overhead. No usable later-lag signal; do not increase inner sweeps on this design. Pivot to genuinely source-specific vacuum evidence or another measurement geometry, not more variations on the same mask.
