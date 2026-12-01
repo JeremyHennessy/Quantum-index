@@ -128,3 +128,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual fixed-lattice vacuum anchor uniform in volume
 
 [Local positive-Gram anchor](2026-12-01-volume-uniform-local-vacuum-plaquette-anchor.md) removes the global magnetic factor for a true compact plaquette one-step covariance at every fixed β>0, with quantitative volume-uniform lower bound r₁⁴/(5B_p²) and Jensen at fixed n. Independent review and fixtures passed. This is a meaningful fixed-spacing advance beyond the small strong-coupling cube, but worst-case local β cost and physical delay growth still prevent a cutoff-stable physical anchor. No continuum or common spectral bound.
+
+## Polynomial local Wilson vacuum lower bound
+
+[Geodesic log-curvature and hemisphere witness](2026-12-01-polynomial-weak-coupling-local-plaquette-anchor.md) replace the earlier worst-case exp(−68β) cost by an all-β volume-uniform (1+β)⁻¹⁰ factor, without assuming a smooth chart on the whole field. It covers slowly growing microscopic lags under logarithmic tuning, not fixed positive physical time. Separate internal check and exact Gram fixture passed. Need a different propagation estimate for a physical anchor.
