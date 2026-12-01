@@ -36,3 +36,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Uniform filter-budget falsifier
 
 [Cutoff-dependent time filtering](2026-12-01-uniform-time-filter-gap-falsifier.md) cannot remove arbitrarily light positive-energy support in a limiting normalized channel when physical time support and total variation are bounded and the retained anchor norm fraction does not vanish. An explicit growing finite-difference family can fake such removal if those stability requirements are dropped. This test protects B–D; it does not establish any specific low-energy support or a nonzero absolute Wilson anchor. Next work must establish an actual Wilson source-specific separated response, not stronger filters.
+
+## Actual Wilson dynamics pivot: local loop-equation replacement
+
+[Invertible loop-equation stencil](2026-12-01-inverted-local-plaquette-loop-equation.md) gives a true Wilson source replacement by small relative-staple loops and local quadratic defects, with exact link-contact cancellation and a summable truncation error on a physically shrinking support enlargement. This is stronger than choosing another temporal filter, but the retained observable still needs a separated physical anchor and a Wilson-specific correlation estimate. The Neumann inverse is not the physical transfer. Internally reviewed and geometrically checked; B/C/D remain open.
