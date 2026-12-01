@@ -64,3 +64,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Same-cutoff time-period comparison
 
 [Executed T=12 versus T=24 Wilson pilot](2026-12-01-wilson-thermal-period-paired-pilot.md) reproduces a finite-volume one-step signal at fixed L and β, but estimates at two steps and beyond do not provide a usable covariance curve or a vacuum error bound. Preserve the measured means, source definition and thermal labels. The next experimental improvement is a boundary-conditioned variance reduction or independently controlled vacuum extraction, not an interpretation of these noisy ratios as physical rates.
+
+## Exact local variance reduction test
+
+[Joint two-slice heat-bath estimator](2026-12-01-wilson-paired-local-heatbath-estimator.md) eliminates private single-link noise in an actual fixed pair at cyclic lag at least two, without changing its expected covariance. First paired finite-temperature run improved chain errors at lags two and three but not four and did not establish a consistent later-lag curve. Independent review passed and evidence saved. Next test should control thermal projection or use deeper genuine slab conditioning; the physical anchor is still open.
