@@ -56,3 +56,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Boundary-only reflected response
 
 [Boundary likelihood and projected Fisher identities](2026-12-01-reflected-wilson-boundary-likelihood.md) identify the Wilson positive-time anchor exactly as a reflected normalized pressure derivative, with a finite-tilt error depending on **boundary** moments. This avoids assuming overlap of entire tilted histories and cancels the constant radial conditional variance from the second derivative. It is a measurement criterion only: the interacting anchor and cutoff-stable boundary error have not been established. Maxwell also gives a nonzero anchor and remains gapless.
+
+## Actual finite-regulator measurement pilot
+
+[Periodic isotropic heat-bath pilot](2026-12-01-actual-wilson-reflected-anchor-pilot.md) observed a resolved one-lattice-step spatial plaquette covariance on one true 4³×12 Wilson lattice, with β=0 analytic controls and exact staple formula review. Longer-delay noise and thermal contributions are not separated, no rate is fit, and the spatial packet/times are not matched across cutoffs. This is numerical implementation evidence only. First next discriminator is independently longer T at fixed spatial cutoff plus a confinement-of-error check before advancing B–D.
