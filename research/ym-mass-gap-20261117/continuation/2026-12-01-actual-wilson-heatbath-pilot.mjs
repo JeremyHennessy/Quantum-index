@@ -40,10 +40,10 @@ function pilot({L,T,beta,nChains=8,burn=220,samples=240,stride=2,maxLag=4,seed=2
  function gauss(){if(spare!==null){const z=spare;spare=null;return z;}
   const r=Math.sqrt(-2*Math.log(rand())),p=2*Math.PI*rand();spare=r*Math.sin(p);return r*Math.cos(p);}
  function haar(A){for(let i=0;i<4;i++)A[i]=gauss();
-  const n=Math.hypot(...A);for(let i=0;i<4;i++)A[i]/=n;}
+  const n=Math.hypot(A[0],A[1],A[2],A[3]);for(let i=0;i<4;i++)A[i]/=n;}
  function heat(x,mu){
   staple(x,mu);
-  const r=Math.hypot(...S),k=beta*r;
+  const r=Math.hypot(S[0],S[1],S[2],S[3]),k=beta*r;
   if(k===0)haar(rotor);
   else if(k<=1){do{haar(rotor);}while(rand()>Math.exp(k*(rotor[0]-1)));}
   else {
@@ -96,7 +96,7 @@ function pilot({L,T,beta,nChains=8,burn=220,samples=240,stride=2,maxLag=4,seed=2
 function summarize(p){
  const X=p.chains;
  function stats(data,d){
-  const mean=data.reduce((s,x)=>x+x.row[0],0)/data.length;
+  const mean=data.reduce((s,x)=>s+x.row[0],0)/data.length;
   if(d<0)return mean;
   const a=data.reduce((s,x)=>s+x.row[d+1],0)/data.length;
   let cross=0;for(let i=0;i<data.length;i++)for(let j=i+1;j<data.length;j++)cross+=data[i].row[0]*data[j].row[0];
@@ -116,7 +116,9 @@ function summarize(p){
   firstMean:first/X.length,secondMean:second/X.length,covariance:p.C.map((_,d)=>jack(d))};
 }
 
-const config = process.argv.includes('--large') ? {L:6,T:16,beta:3.0,nChains:8,burn:250,samples:320,stride:2} : process.argv.includes('--haar') ? {L:4,T:8,beta:0,nChains:16,burn:0,samples:200,stride:1,seed:20261221} : {L:4,T:12,beta:2.5,nChains:8,burn:200,samples:320,stride:2};
+const config = process.argv.includes('--long-time') ? {L:4,T:24,beta:2.5,nChains:8,burn:120,samples:240,stride:1,seed:20261202} : process.argv.includes('--large') ? {L:6,T:16,beta:3.0,nChains:8,burn:250,samples:320,stride:2} : process.argv.includes('--haar') ? {L:4,T:8,beta:0,nChains:16,burn:0,samples:200,stride:1,seed:20261221} : {L:4,T:12,beta:2.5,nChains:8,burn:200,samples:320,stride:2};
 const result=pilot(config);
 if (result.actionError>1e-9) throw new Error('Wilson staple differs from full-action change');
-console.log(JSON.stringify({raw:result,crossChain:summarize(result)},null,2));
+const crossChain=summarize(result);
+if (!Number.isFinite(crossChain.mean.value) || !Number.isFinite(crossChain.mean.chainJackknifeSE)) throw new Error('Nonfinite chain summary');
+console.log(JSON.stringify({raw:result,crossChain},null,2));

@@ -60,3 +60,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual finite-regulator measurement pilot
 
 [Periodic isotropic heat-bath pilot](2026-12-01-actual-wilson-reflected-anchor-pilot.md) observed a resolved one-lattice-step spatial plaquette covariance on one true 4³×12 Wilson lattice, with β=0 analytic controls and exact staple formula review. Longer-delay noise and thermal contributions are not separated, no rate is fit, and the spatial packet/times are not matched across cutoffs. This is numerical implementation evidence only. First next discriminator is independently longer T at fixed spatial cutoff plus a confinement-of-error check before advancing B–D.
+
+## Same-cutoff time-period comparison
+
+[Executed T=12 versus T=24 Wilson pilot](2026-12-01-wilson-thermal-period-paired-pilot.md) reproduces a finite-volume one-step signal at fixed L and β, but estimates at two steps and beyond do not provide a usable covariance curve or a vacuum error bound. Preserve the measured means, source definition and thermal labels. The next experimental improvement is a boundary-conditioned variance reduction or independently controlled vacuum extraction, not an interpretation of these noisy ratios as physical rates.
