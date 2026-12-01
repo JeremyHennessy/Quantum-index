@@ -156,3 +156,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual pinned mixed upper: critical weighted tail integrable
 
 [Stress-trace critical integral](2026-12-01-pinned-trace-critical-time-integral.md) upgrades the earlier pointwise o(t⁻⁸) Ward result to finite ∫t⁷M(t)dt for the same pinned physical packet, with two-sided time-tail comparison to the low invariant-mass inverse measure. Real upper information in model scope, independently checked. A gapless log-weighted spectrum still satisfies it without any strictly better algebraic power. No finite-period or exponential upper.
+
+## An equivalent trace-channel upper target at small spatial momentum
+
+[Subtracted spatial transform criterion](2026-12-01-pinned-trace-spatial-analyticity-threshold.md) has a fixed-sign branch cut near zero, so a holomorphic disc would be equivalent to a positive trace threshold. Positive subordination makes the third right derivative the first unverified inverse moment beyond Ward, while factorial bounds at all orders would suffice. No actual analyticity or derivative estimate beyond Ward has been proved; this is not common-sector coverage.
