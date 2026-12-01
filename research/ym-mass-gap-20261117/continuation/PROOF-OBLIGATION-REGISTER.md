@@ -84,3 +84,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## What exact finite-period curves still cannot identify
 
 [Complete-delay thermal ambiguity](2026-12-01-complete-thermal-curves-vacuum-ambiguity.md) strengthens the fixed-lag positivity counterfixture: for any finite list of periods, the same positive transfer and partition functions can yield identical connected covariance at every delay while one bounded source is invisible to the vacuum. Not a Wilson-source fixture. Use separate source-specific excited-row bounds or a controlled direct vacuum projection for the actual experiment.
+
+## Actual open-time test and its boundary qualification
+
+[Open Wilson cylinder](2026-12-01-wilson-open-time-pilot.md) removes the temporal seam and detects a real one-point boundary layer; bulk lag two remains unresolved. Actual pair-specific centering and unequal-buffer error are checked. Flat means and even flat fixed-lag position profiles can coexist with nonzero boundary contamination in an exact fixture. Need certified nonvacuum boundary weight or source-specific projection, rather than an unqualified open-time extrapolation.
