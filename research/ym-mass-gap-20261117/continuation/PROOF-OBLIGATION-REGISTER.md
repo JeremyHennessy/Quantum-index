@@ -140,3 +140,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual candidate rejected by the Dirichlet gate
 
 [Raw spatial plaquette trial](2026-12-01-raw-plaque-spatial-trial-dirichlet-obstruction.md) at bare dimension-four normalization with only logarithmic factors cannot have O(a) physical one-step Dirichlet cost: true Wilson bridge yields ≥c Z² a⁻⁵ β⁻². Nonnegative microscopic-support unit-variance sums face a separate c/N cost. Transverse Maxwell exhibits the same UV obstruction. This rejects one concrete trial, not a time-dressed or collective alternative; actual physical normalized anchor remains open.
+
+## Positive-time dressed trial replaces the rejected raw packet
+
+[Separated Gram comparison](2026-12-01-positive-time-dressed-source-dirichlet-screen.md) turns a prior upper norm plus a later positive lower anchor into O(a) true physical Dirichlet and fixed-delay normalized retention, with a directional matrix log bound. Transverse Maxwell also passes and remains gapless. Actual Wilson uniform (M_{t-δ},M_t) at positive physical times are still missing, so this is an exact target not its qualification.
