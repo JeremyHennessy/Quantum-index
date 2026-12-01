@@ -48,3 +48,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual Wilson bare source-tilt stress test
 
 [Full-law overlap bound](2026-12-01-wilson-source-tilt-overlap-obstruction.md) rules out importing a tilted calculation back to the original law by a blanket bounded-density comparison for dense unrenormalized curvature tilts. A private-link heat-bath affinity controls the whole actual Wilson law uniformly in exterior; h/β≫a² suffices for asymptotic distinction in a fixed four-dimensional physical volume. This exposes the contact/information budget, not an interacting correlation. Next test must work on separated and properly normalized responses without this blanket change of measure; B/C remain open.
+
+## Connected mixed source response
+
+[Radial star compensation](2026-12-01-wilson-star-mixed-cumulant-compensation.md) gives an actual unperturbed Wilson mixed-cumulant relation. For two balanced star insertions and an exterior partner, the leading nonconstant correction after projecting them is −1/(48β²) times a separated covariance of the same projected staple-magnitude source with squared weights. The error is O(β⁻³ Σw² ||Y−EY||₂). This avoids a whole-law tilt comparison but still leaves the exterior covariance and physical norm open; logarithmic scaling and packet weights cannot be ignored.
