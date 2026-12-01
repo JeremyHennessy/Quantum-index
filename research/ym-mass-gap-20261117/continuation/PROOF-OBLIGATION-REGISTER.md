@@ -92,3 +92,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Certified global boundary route is quantitatively unusable
 
 [Gauge-tree projective bound](2026-12-01-actual-wilson-gauge-tree-boundary-certificate.md) is rigorous for the actual open transfer and exact full endpoint weights, but its worst-case contraction cannot certify even a weak boundary-overlap target on the test geometry. This is a bound failure, not evidence of slow actual relaxation. The next genuine route must replace global worst-case density ratios with source-weighted boundary or vacuum data.
+
+## Partition overlap alternative and its precision failure screen
+
+[Sharper purity/open overlap bound](2026-12-01-purity-open-overlap-precision-screen.md) avoids knowing the top eigenvalue, but the uniform source error conversion demands sub-part-per-trillion overlap accuracy at the current signal scale even with exact handling of the projected state. Direct seam overlap failed in the finite pilot, and a full staged bridge has no error budget at this target. This is a method-screen result; prioritize source-specific boundary leakage rather than whole-state ratios alone.
