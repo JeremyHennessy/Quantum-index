@@ -88,3 +88,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual open-time test and its boundary qualification
 
 [Open Wilson cylinder](2026-12-01-wilson-open-time-pilot.md) removes the temporal seam and detects a real one-point boundary layer; bulk lag two remains unresolved. Actual pair-specific centering and unequal-buffer error are checked. Flat means and even flat fixed-lag position profiles can coexist with nonzero boundary contamination in an exact fixture. Need certified nonvacuum boundary weight or source-specific projection, rather than an unqualified open-time extrapolation.
+
+## Certified global boundary route is quantitatively unusable
+
+[Gauge-tree projective bound](2026-12-01-actual-wilson-gauge-tree-boundary-certificate.md) is rigorous for the actual open transfer and exact full endpoint weights, but its worst-case contraction cannot certify even a weak boundary-overlap target on the test geometry. This is a bound failure, not evidence of slow actual relaxation. The next genuine route must replace global worst-case density ratios with source-weighted boundary or vacuum data.
