@@ -116,3 +116,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Two-lag interval route without ill-conditioned moment inversion
 
 [Sharp two-lag box bounds](2026-12-01-two-lag-interval-source-certificate.md) propagate simultaneously verified normalized vacuum moment intervals through exact extremizers, including coarser physical spacing and noninteger powers. This avoids high-order monomial noise amplification; limits remain broad and removing the exact vacuum atom does not narrow the general upper supremum. Actual separated vacuum input is still missing, and no pilot values have been promoted.
+
+## Positive fixed spatial cube vacuum anchor
+
+[Actual compact 3D open cube at β=1/5](2026-12-01-strong-coupling-open-cube-vacuum-anchor.md) gives an analytic nonzero vacuum covariance C(2)>2.4×10⁻¹⁷ for an elementary face character, and certified b=3 open-boundary bias <8.7×10⁻¹⁸. Independent referee and exact rational enclosures passed. This is a genuine interacting positive control, not a result at β=2.5, growing width, or fixed physical separation. The global magnetic factor is the exact limitation of this route.
