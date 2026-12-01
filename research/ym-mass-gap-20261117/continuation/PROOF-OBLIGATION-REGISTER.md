@@ -32,3 +32,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Local plaquette packet calibration
 
 [The local Wick-square comparator and Wilson source-norm criterion](2026-12-01-local-plaquette-time-smear-calibration.md) distinguish the spatially smeared local square from the earlier square of a smeared field. In Maxwell the local square has UV C(t)∼t⁻⁵, IR C(t)∼t⁻⁸, and requires a time profile vanishing faster than the endpoint power 3/2 for finite reflected norm at the plane in the stated power class. Moment filters improve powers but not the fixed-delay contraction. For a concrete actual plaquette packet, a uniform separated UV bound in matched units plus one positive separated anchor are sufficient for nondegenerate norms without measuring coincident duplicates. Those Wilson inputs remain unproved; B/C/D stay open.
+
+## Uniform filter-budget falsifier
+
+[Cutoff-dependent time filtering](2026-12-01-uniform-time-filter-gap-falsifier.md) cannot remove arbitrarily light positive-energy support in a limiting normalized channel when physical time support and total variation are bounded and the retained anchor norm fraction does not vanish. An explicit growing finite-difference family can fake such removal if those stability requirements are dropped. This test protects B–D; it does not establish any specific low-energy support or a nonzero absolute Wilson anchor. Next work must establish an actual Wilson source-specific separated response, not stronger filters.
