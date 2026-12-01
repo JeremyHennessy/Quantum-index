@@ -100,3 +100,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Open boundary coefficient calibrated to the observable
 
 [Source-weighted error bound](2026-12-01-source-weighted-open-wilson-correction.md) converts the linear boundary error to two-/four-point positive trace proxies, with no assumed ground transfer normalization and with explicit centering allowances. An actual compact Wilson pilot measured these proxies and reduced four-point noise under the common mask. Purity and boundary contamination inputs are still uncertified, but the needed overlap precision can in principle improve by several orders. No continuum anchor or gap.
+
+## Actual seam-step precision screen
+
+[Single-factor gauge-preserving bridge](2026-12-01-wilson-seam-bridge-precision-pilot.md) uses exact conditional SU(2) integration, checked and executed. First deletion log-ratio chain SE remains about .02. Its naive 768-stage independent extension has no practical/certified ppm budget. Do not launch full overlap measurement at that precision without a radically better estimator or analytic cancellation; no purity measured.
