@@ -144,3 +144,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Positive-time dressed trial replaces the rejected raw packet
 
 [Separated Gram comparison](2026-12-01-positive-time-dressed-source-dirichlet-screen.md) turns a prior upper norm plus a later positive lower anchor into O(a) true physical Dirichlet and fixed-delay normalized retention, with a directional matrix log bound. Transverse Maxwell also passes and remains gapless. Actual Wilson uniform (M_{t-δ},M_t) at positive physical times are still missing, so this is an exact target not its qualification.
+
+## Pinned mixed trace already has a distinct physical lower anchor
+
+[Pinned ordered retention proof](2026-12-01-pinned-mixed-trace-fixed-delay-retention.md) reuses November's exact finite separated normalization to get finite earlier physical norm and a strictly positive fixed-delay ratio in the assessed mixed trace hierarchy. The ratio transfers to actual paired fixed-test samples in the prescribed mesh-then-volume order. This qualifies lower retention for one pinned source only; it is not the ordinary stationary ground, identified selected source limit, upper decay, or a gap.
