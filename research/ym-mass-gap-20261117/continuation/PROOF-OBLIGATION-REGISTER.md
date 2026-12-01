@@ -160,3 +160,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## An equivalent trace-channel upper target at small spatial momentum
 
 [Subtracted spatial transform criterion](2026-12-01-pinned-trace-spatial-analyticity-threshold.md) has a fixed-sign branch cut near zero, so a holomorphic disc would be equivalent to a positive trace threshold. Positive subordination makes the third right derivative the first unverified inverse moment beyond Ward, while factorial bounds at all orders would suffice. No actual analyticity or derivative estimate beyond Ward has been proved; this is not common-sector coverage.
+
+## First missing derivative expressed as a true boosted stress target
+
+[Scalar annular null-evolution test](2026-12-01-first-missing-trace-moment-boosted-test.md) shows that the first missing inverse half-power is equivalent to weighted integrability of a positive null-evolution average, also comparable to fixed Euclidean time on increasingly boosted cut states. Ward supplies only o(t⁻¹) there. Existing Wilson fixed-test convergence does not bound the growing boost family, so no third derivative or gap has been established.
