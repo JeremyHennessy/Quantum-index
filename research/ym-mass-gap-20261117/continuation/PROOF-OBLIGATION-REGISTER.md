@@ -120,3 +120,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Positive fixed spatial cube vacuum anchor
 
 [Actual compact 3D open cube at β=1/5](2026-12-01-strong-coupling-open-cube-vacuum-anchor.md) gives an analytic nonzero vacuum covariance C(2)>2.4×10⁻¹⁷ for an elementary face character, and certified b=3 open-boundary bias <8.7×10⁻¹⁸. Independent referee and exact rational enclosures passed. This is a genuine interacting positive control, not a result at β=2.5, growing width, or fixed physical separation. The global magnetic factor is the exact limitation of this route.
+
+## Symmetric endpoint path screen
+
+[Endpoint speed identity](2026-12-01-symmetric-endpoint-path-boundary-screen.md) reduces an upper bound on successive-buffer change to one symmetric coupling direction. The internal direct-deletion pilot had no useful overlap. A single small step or finitely many flat changes gives no useful leakage upper without a separate excited cap/tail. No β=2.5 calibration commissioned or claimed.
