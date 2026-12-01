@@ -108,3 +108,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Positive character path comparison: error small, retained rank large
 
 [Relative partition-ratio truncation](2026-12-01-wilson-character-partition-ratio-certificate.md) bypasses trace dimension loss in the error estimate by applying the pointwise positive kernel to the whole path. D=16 meets a nominal ppm benchmark at the pilot parameters, but even the gauge-invariant retained rank is at least 17⁴⁸. No truncated partitions, purity or boundary weight computed. Dense evaluation is not an actionable plan; a genuinely compressed source or transfer method is needed.
+
+## Matrix-free source moment route
+
+[Source-only positive Krylov compression](2026-12-01-wilson-source-krylov-physical-delay.md) needs roughly √n exact source dimension for n-step normalized delayed ratios and offers signed quadrature brackets with exact moments. It removes the dense transfer size as a representation requirement for one source, but demands a genuine separated vacuum anchor and qualified input; noisy thermal monomials cannot simply be inserted. No fixed physical-distance rate yet.
