@@ -132,3 +132,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Polynomial local Wilson vacuum lower bound
 
 [Geodesic log-curvature and hemisphere witness](2026-12-01-polynomial-weak-coupling-local-plaquette-anchor.md) replace the earlier worst-case exp(−68β) cost by an all-β volume-uniform (1+β)⁻¹⁰ factor, without assuming a smooth chart on the whole field. It covers slowly growing microscopic lags under logarithmic tuning, not fixed positive physical time. Separate internal check and exact Gram fixture passed. Need a different propagation estimate for a physical anchor.
+
+## Physical retention via positive resolvent, not microscopic extrapolation
+
+[Physical-time source-resolvent test](2026-12-01-positive-resolvent-physical-source-test.md) gives stable nonnegative moment averaging with controlled finite tails, and a true stationary variational trial gate (nonzero normalized overlap and O(a) one-step Dirichlet form). This proves an equivalence for retaining a normalized source at fixed physical time, not its satisfaction for actual Wilson. No qualified normalized anchor or trial family currently supplies the required data.
