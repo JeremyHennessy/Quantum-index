@@ -124,3 +124,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Symmetric endpoint path screen
 
 [Endpoint speed identity](2026-12-01-symmetric-endpoint-path-boundary-screen.md) reduces an upper bound on successive-buffer change to one symmetric coupling direction. The internal direct-deletion pilot had no useful overlap. A single small step or finitely many flat changes gives no useful leakage upper without a separate excited cap/tail. No β=2.5 calibration commissioned or claimed.
+
+## Actual fixed-lattice vacuum anchor uniform in volume
+
+[Local positive-Gram anchor](2026-12-01-volume-uniform-local-vacuum-plaquette-anchor.md) removes the global magnetic factor for a true compact plaquette one-step covariance at every fixed β>0, with quantitative volume-uniform lower bound r₁⁴/(5B_p²) and Jensen at fixed n. Independent review and fixtures passed. This is a meaningful fixed-spacing advance beyond the small strong-coupling cube, but worst-case local β cost and physical delay growth still prevent a cutoff-stable physical anchor. No continuum or common spectral bound.
