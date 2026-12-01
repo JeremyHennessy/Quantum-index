@@ -136,3 +136,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Physical retention via positive resolvent, not microscopic extrapolation
 
 [Physical-time source-resolvent test](2026-12-01-positive-resolvent-physical-source-test.md) gives stable nonnegative moment averaging with controlled finite tails, and a true stationary variational trial gate (nonzero normalized overlap and O(a) one-step Dirichlet form). This proves an equivalence for retaining a normalized source at fixed physical time, not its satisfaction for actual Wilson. No qualified normalized anchor or trial family currently supplies the required data.
+
+## Actual candidate rejected by the Dirichlet gate
+
+[Raw spatial plaquette trial](2026-12-01-raw-plaque-spatial-trial-dirichlet-obstruction.md) at bare dimension-four normalization with only logarithmic factors cannot have O(a) physical one-step Dirichlet cost: true Wilson bridge yields ≥c Z² a⁻⁵ β⁻². Nonnegative microscopic-support unit-variance sums face a separate c/N cost. Transverse Maxwell exhibits the same UV obstruction. This rejects one concrete trial, not a time-dressed or collective alternative; actual physical normalized anchor remains open.
