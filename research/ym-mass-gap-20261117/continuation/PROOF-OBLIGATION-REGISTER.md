@@ -148,3 +148,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Pinned mixed trace already has a distinct physical lower anchor
 
 [Pinned ordered retention proof](2026-12-01-pinned-mixed-trace-fixed-delay-retention.md) reuses November's exact finite separated normalization to get finite earlier physical norm and a strictly positive fixed-delay ratio in the assessed mixed trace hierarchy. The ratio transfers to actual paired fixed-test samples in the prescribed mesh-then-volume order. This qualifies lower retention for one pinned source only; it is not the ordinary stationary ground, identified selected source limit, upper decay, or a gap.
+
+## Conditional mixed-to-selected phase consequence
+
+[Point-source phase transfer](2026-12-01-mixed-upper-point-phase-transfer.md) uses fixed-point continuity and compact full support to upgrade a genuine sparse-time mixed exponential upper to the selected phase for the **same** packet. Finite-time comparison needs phase-ball masses and moduli, absent here. No such actual upper or dense coverage has been proved.
