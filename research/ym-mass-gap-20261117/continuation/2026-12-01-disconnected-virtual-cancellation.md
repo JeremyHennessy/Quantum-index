@@ -1,0 +1,28 @@
+# Vacuum normalization exactly cancels disconnected odd spectators in the planar spectral shift
+
+**Scope:** second-order coefficient of the actual compact Wilson transfer about its fixed-b Gaussian limit; an exact cancellation before trying to estimate it uniformly. It follows the [positive-time-smoothed odd estimate](./2026-12-01-weighted-odd-window-sum.md) and addresses part of its missing undamped sector. No claim about the size of all remaining coefficients or a physical mass gap.
+
+## Set up the two isolated Gaussian levels
+
+In Gaussian ground-state coordinates write the compact transfer divided by Λ_G as P+qB+q²D+o(q²), signed q=β^(-1/2). At fixed planar b this expansion holds in operator norm, by the Taylor expansion of the compact kinetic products, heat normalization and spatial weights one order beyond the first variation, with cutoff tails o(q²) and Gaussian-integrable polynomial coefficient kernels. The parity comparison gives no linear diagonal shifts. P=P_1⊗P_rest where mode 1 is the unique lowest Dirichlet spatial mode (with its three colors), and other modes are independent. Let v=|0_1,0_rest> be the vacuum, and e=|e_1,0_rest> the normalized centered radial quadratic in mode 1. In the invariant sector these simple levels have ratios 1 and r=ρ_1². The latter is the unique lowest nonvacuum scalar: a one-color vector is not invariant and any other two-mode combination costs strictly more energy.
+
+The normalized ratio of the perturbed eigenvalue issuing from e to the top eigenvalue has second-order logarithmic coefficient
+
+    [ <e,D e> + <B e,(r−P)^(-1) B e> ]/r
+      − [ <v,D v> + <B v,(1−P)^(-1) B v> ].
+
+The inverses in these pairings are on the odd invariant subspace; B e and B v are odd. The [odd-mode threshold](./2026-12-01-odd-invariant-patch-window.md) keeps that spectrum below r at each fixed b. This is an eigenvalue coefficient formula, distinct from normalized weights of all eigenstates in the full correlation.
+
+## Separate spectators before summation
+
+The relative kernel of B is a homogeneous cubic in the joint modal configurations (X,Y), invariant under simultaneous proper color rotation. An invariant trilinear color tensor is proportional to the alternating determinant: rotations by π about the coordinate axes rule out all components except triples of distinct color axes, and proper signed permutations fix the alternating signs. Therefore every monomial tensor in this cubic is a sum of determinants of three modal vector types (a type is one spatial mode and an input/output time). Split L₃ into the determinants with no mode-1 type, and those with at least one. Accordingly B=B_rest+B_hit with B_rest=P_1⊗B_*, where B_* acts only on spectator modes.
+
+The hit operator has **zero partial pairing between any two radial functions of mode 1**, leaving the other mode variables unintegrated. Indeed the two-time Gaussian mode-1 joint kernel multiplied by radial input and output factors is invariant under an independent common proper rotation of the mode-1 vectors. If a determinant has one such factor, its average is zero. If it has two, their averaged color tensor is proportional to the identity and contracts to zero with the alternating tensor. Three would also vanish here (only X_1 and Y_1 are available to a determinant); equivalently the odd three-factor average for the centered jointly Gaussian rotation-invariant radial test is zero under simultaneous negation. The latter argument uses radial functions, not a claim of independent parity of the actual compact kernel. The analytic cancellation applies even if coefficients grow with b. Checked 14,400 common-rotation determinant cancellations over the proper signed-permutation subgroup, largest numerical residual 7.64×10⁻¹⁷.
+
+Thus B_hit v and B_hit e are orthogonal to the entire sector where mode 1 is radial, while B_rest v and B_rest e lie in that sector. P and its resolvents preserve it, so mixed cross terms vanish exactly. If B_*|0_rest> has a component a_j at spectator ratio r_j, its virtual contribution to the vacuum is |a_j|²/(1−r_j). Its contribution to the unnormalized e level is r²|a_j|²/[r(1−r_j)] because P_1 acts at ratio r on e_1. Dividing by r makes the two contributions identical. They cancel mode by mode in the normalized log coefficient, including arbitrarily high spectator energies, without time smoothing. An independent 300-fixture check of this identity gave errors consistent with floating-point subtraction near r_j=1.
+
+The same cancellation holds for the part of the relative D kernel which is independent of X_1,Y_1: its operator has the form P_1⊗D_*. Thus that part's direct normalized diagonal difference is zero. One may define the independent component by Gaussian conditional averaging over mode 1, absorbing any purely disconnected contractions into it; claiming more cancellation for the explicitly mode-1-dependent second derivative would require calculating it.
+
+## What remains after this exact reduction
+
+The undamped second-order shift only needs the **mode-1-attached** direct term and odd loops, not a norm of the whole cubic operator or the extensive spectator vacuum contribution. This is stronger than counting low odd modes, but it does not bound the attached terms: there may still be two high-momentum spectator factors in a determinant that includes mode 1. The next explicit test is to sum that attached high-mode response with its denominators and compare to the attached even second derivative (look for a cancellation or a genuine scale-dependent bound). No fixed physical width, joint control on the compact remainder, three-dimensional spatial transfer, or continuum limit is supplied.
