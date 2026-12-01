@@ -1,0 +1,25 @@
+# One-sided quotient bands give a controlled chronological chain in the Wilson vacuum
+
+**Order and scope:** true stationary law obtained at each fixed spatial dyadic torus and β first. This removes the need for two enclosing temporal bands in the [earlier stationary separator](./2026-12-01-stationary-temporal-quotient-separator.md) when the two observed blocks are simply earlier and later in time. It supplies controlled approximation by consecutive time kernels, not the missing physical contraction of those kernels.
+
+## One separator and explicit exactness
+
+Use a finite free-open-time cylinder, partitioned chronologically into inner/past links I, one shared quotient band S, and future links O. Here I reaches the left endpoint. As before the incident faces of I and O must have shared-cube separation greater than w, and the time cylinder must continue sufficiently far to the right of the band. In two true replicas sharing only Q_S select each reference-sign disagreement component meeting I-incident faces. If it does not reach face distance w from those faces, it has no support on a complete spatial slice to its right. The component is closed. Even if it reaches the left endpoint, it is exact: the finite open cylinder retracts onto the clean right slice.
+
+An explicit mod-two primitive avoids appealing to a choice of filling across the periodic spatial coordinates. Starting with all spatial values of α at zero on the right end slice and setting α_0=0, define α_i(t,x)=α_i(t+1,x)+C_(0i)(t,x) backward in time. Then (dα)_(0i)=C_(0i). On the right boundary both spatial two-cochains vanish; closure of C on each 0ij cube propagates (dα)_ij=C_ij backward. This primitive need not vanish at the left endpoint or preserve exterior signed links, which are not part of the compared quotient. Verified 52,800 spatial and temporal face equalities on 25 mod-two 4³×[0,5] lattice fixtures, with periodic spatial coordinates and arbitrary interior link-sign data.
+
+Swap all the past quotients and the selected exact components on good pairs. The same summed action invariance, rooted connected set count and two-marginal negative-witness estimate apply. For any finite selections of earlier and later observations, pass through the finite-window TV argument in the preceding stationary note. With H the adjacent face roots outside the past incident set and the stationary τ from that note, the averaged conditional joint-product TV is at most ε=min(1, |H|τ^w/400); in regular chronology |H|=O(L³).
+
+## Entropy and L² consequences that survive the limit
+
+On the finite open cylinder condition also on individual shell link signs to restore exact independence of the sides. As in the [conditional information comparison](./2026-12-01-quotient-shell-conditional-information.md), a ratio of joint to conditional product is capped by exp(4β min(N_I,N_O)), where N counts the mixed Wilson faces at each band interface. It remains so after taking functions of either side. Both correlated and product joint measures converge in finite-window TV, so their measure inequality with this uniform cap passes to the stationary law. Consequently the stationary conditional information is at most [1+4β min(N_I,N_O)] ε. The prefactor is a spatial area, independent of the duration of the whole open regulator. No inference from weak convergence of regular conditional laws is used.
+
+For a bounded earlier-side observable F of the quotient links, and any later fixed observation, the result also implies
+
+    ||E[F | Q_S,Q_later]−E[F | Q_S]||₂² ≤ 4||F||∞² ε.
+
+Indeed the absolute difference for each conditional pair is bounded by 2||F||∞ times the corresponding conditional TV; square using TV≤1 and integrate. This is a statement about bounded sources, not an operator norm on arbitrary L² data.
+
+For a finite ordered sequence of disjoint quotient time bands use the exact adjacent stationary kernels to form a chronological Markov approximation, as in the [nested-shell KL argument](./2026-12-01-nested-quotient-shell-markovization.md). The joint entropy cost is bounded by the sum of these one-band interface costs. Gauge-invariant quotient orbit measurements likewise follow by equivariant disintegration; thinner or coarser summaries do not follow automatically. A collar width w fixed but large enough for each polynomial cutoff factor, or slowly growing, is physically shrinking at logarithmic tuning. Still, propagating a physically normalized packet in time requires nontrivial contraction of the adjacent continuous quotient channel at positive physical delay; the estimate only removes memory from discarding the past given a full band. It is not a control of physical-time correlations themselves.
+
+**Next:** use one-sided positive-time projection for a contact-free signed curvature packet and identify the surviving continuous state on the transfer boundary. Test a centered positive-time norm ratio rather than the raw coincident variance or full worst-case channel.
