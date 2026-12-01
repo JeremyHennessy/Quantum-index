@@ -20,3 +20,7 @@ The early charter and [claim registry](../claim-registry.json) separate exact fi
 ## Independent verification checkpoint
 
 At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee found no falsifier in the targeted proofs: it checked oscillator isolation, normalized source smoothing, the triangular 3D Haar chart and use of all unselected faces, smallest selected covariance via the tree-zero right inverse, conditional saddle bounds, and the 3D soft curvature source. This is internal evidence only. The actual physical fixed-width obstruction is still open and neither geometry nor this internal audit establishes a mass gap.
+
+## Fixed additive physical delay checkpoint
+
+[Localized Maxwell and separated-path Wilson tests](2026-12-01-fixed-delay-packet-negative-controls.md) sharpen the falsifiers for B/C. A gauge-invariant packet of fixed compact spatial support in free Maxwell has covariance proportional to t⁻⁸ and late positive-time normalized retention tending to one at any fixed added delay. In the actual Wilson model, even nonlinear averaging of polynomially many separated, common-endpoint long routes loses every normalized correlation to exterior partners at fixed physical width. This excludes a broad averaging architecture, not full continuous collars or locally coupled paths. Both arguments were checked separately internally. Next discriminating calculation: actively coupled adjacent routes or local curvature with source normalization; no actual positive interacting physical rate yet.
