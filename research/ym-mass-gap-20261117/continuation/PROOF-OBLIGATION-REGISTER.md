@@ -112,3 +112,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Matrix-free source moment route
 
 [Source-only positive Krylov compression](2026-12-01-wilson-source-krylov-physical-delay.md) needs roughly √n exact source dimension for n-step normalized delayed ratios and offers signed quadrature brackets with exact moments. It removes the dense transfer size as a representation requirement for one source, but demands a genuine separated vacuum anchor and qualified input; noisy thermal monomials cannot simply be inserted. No fixed physical-distance rate yet.
+
+## Two-lag interval route without ill-conditioned moment inversion
+
+[Sharp two-lag box bounds](2026-12-01-two-lag-interval-source-certificate.md) propagate simultaneously verified normalized vacuum moment intervals through exact extremizers, including coarser physical spacing and noninteger powers. This avoids high-order monomial noise amplification; limits remain broad and removing the exact vacuum atom does not narrow the general upper supremum. Actual separated vacuum input is still missing, and no pilot values have been promoted.
