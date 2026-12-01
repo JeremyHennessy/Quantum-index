@@ -44,3 +44,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Orientation side test calibration
 
 [The exact three-color Wick determinant comparator](2026-12-01-commutator-wick-determinant-control.md) shows that the local Wilson commutator proposal has an even stronger free falsifier: after removing **all** Gaussian quadratic mixing, the analogous Maxwell quartic still has positive separated norm and algebraic retention. Do not treat a positive two-source Gram residual as evidence of interacting decay. No verified interacting anchor; keep the main local Wilson source on its separated-response task, and do not extend the commutator branch on coincident calibration alone.
+
+## Actual Wilson bare source-tilt stress test
+
+[Full-law overlap bound](2026-12-01-wilson-source-tilt-overlap-obstruction.md) rules out importing a tilted calculation back to the original law by a blanket bounded-density comparison for dense unrenormalized curvature tilts. A private-link heat-bath affinity controls the whole actual Wilson law uniformly in exterior; h/β≫a² suffices for asymptotic distinction in a fixed four-dimensional physical volume. This exposes the contact/information budget, not an interacting correlation. Next test must work on separated and properly normalized responses without this blanket change of measure; B/C remain open.
