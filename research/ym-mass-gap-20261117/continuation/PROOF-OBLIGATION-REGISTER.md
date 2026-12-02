@@ -264,3 +264,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Composed flat curvature has no multiplication penalty in its area norm
 
 [Mixed-radix depth-uniform tangent calculation](2026-12-02-flat-composed-curvature-mixed-radix.md) composes the derivatives of the actual compact predictors at the flat input, with added noises held at identity. Fine rectangles combine to one total-scale area; extracted uniform digits keep the squared area norm comparable to J_last^(-2) uniformly in depth. This yields additive curvature energy price and joint bare Maxwell Gaussian control without the previous accumulating loss. The tangent calculation does not control compact nonlinear remainders, inherited noise, calibrated shell signal, or finite physical decay. Independently checked; 320 exact fixture assertions passed.
+
+## Inherited noise tail controlled for the composed flat derivative
+
+[Summable inherited tangent noise](2026-12-02-flat-inherited-noise-uniform-tail.md) transports the independent actual central-noise logs through the composed derivative's current, whose squared norm is at most C/(D_i² J(i)³) at stage i>m. This proves a uniform L² truncation bound in terminal depth and distinguishes the unaveraged immediate output noise. Independent check and 384 exact assertions passed. No claim of nonlinear control, coupling-parameter stabilization, correlation of the actual trace, or gap. The next direct test is the genuinely multilevel quadratic term.
