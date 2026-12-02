@@ -244,3 +244,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## A shared massless Gaussian comparison passes the joint circulation screen
 
 [Quotient Maxwell joint estimate](2026-12-02-gaussian-shared-flux-and-chart-tail.md) uses covariance of exact curvature β⁻¹P_im d. Disjoint padded area supports give complete joint op bound C/(βJ²) for the weighted square circulation, not independent boxes; mixed one-face chart violations and circulation violations yield a product bound whose base tends to zero at the selected clock scales in this comparator. Sharp single variance and periodic off-diagonal checks included. This is noncompact massless Maxwell, not a Wilson comparison; a true normalized tilted curvature/circulation bound or local relative law is still required, and no gap follows from such local concentration.
+
+## An actual growing isolated compact 4D bare Wilson box passes the local comparison
+
+[Open-box axial chart proof](2026-12-02-growing-open4d-wilson-gaussian-chart.md) retains every plaquette and proves two-sided normalized Gaussian density comparison inside a β^-2/5 link-log chart on H≤polylog β, with exponentially small compact and Gaussian exceptions. Curvature projection transfers the mixed circulation and chart screen to this actual compact model, with an enclosing-box additive rare remainder. Four cube/axial fixtures and independent analysis passed. Isolated open box only; no periodic marginal, arbitrary exterior-conditioned, or blocked effective law comparison. No forced tail, trace decay, or mass gap.
