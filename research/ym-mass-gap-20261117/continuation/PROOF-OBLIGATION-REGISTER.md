@@ -204,3 +204,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual stopped block noise bounds density ratios and rules out global all-good pruning
 
 [Finite energy and flag minorization](2026-12-02-stopped-wilson-noise-and-flag-density.md) uses the pinned independent product noise conditional on fine field and tag. The stopped density has cutoff/period-uniform local change ratio at fixed reference scale; disjoint SU(2) plaquettes have a uniform positive conditional chance of a flag, so no-flags throughout a large region is volume-exponentially rare. An upper on chains from noise alone leaves a term for many rough predictor plaquettes. Disjoint raw output plaquette covariance is exactly r₁⁸ times the predictor covariance; it is not eliminated. No actual root-connected flag upper, signed residual ratio, trace rate or gap.
+
+## A rough pinned predictor needs a fine plaquette witness
+
+[Deterministic frame and connector test](2026-12-02-actual-block-predictor-fine-witness.md) bounds the actual center-pinned SU(2) minimizing frame independently of patch cardinality on uniformly small route transports, and covers the axial and bond fallback branches. In an embedded footprint of side H, output predictor chord is at most 864 H² times the maximum fine plaquette chord, for every allowed tag. Disjoint padded coarse footprints hence require distinct fine witnesses; their useful joint upper at the already blocked fine level and deteriorated threshold is unproved. No signed deletion-ratio estimate or physical decay follows.
