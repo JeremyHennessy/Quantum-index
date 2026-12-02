@@ -1,0 +1,16 @@
+# A finite actual source-weighted last-layer product bound
+
+2026-12-02 UTC. This prices the last-layer activation event with the **actual two-replica signed source difference**, still on the deterministic good event of the previous [common-output bound](2026-12-02-common-output-native-bond-activation-weight.md). Ordinary fine-source norms may not survive removing the cutoff; do not substitute separated reflected norms.
+
+Let B be a finite set of final-layer factors into a shared actual stopped output V. Let Good impose native hybrid predictor movement ≤d_b on all their offsets and orientations, with deterministic d_b. Reconstruct original offsets in each arm exactly as before. Conditional on actual histories and shared V, activation indicators have product mass. On Good bound their conditional product by the expectation of a product of positive factors lambda d_b²+C lambda d_b(r_1b+r_2b), where r_ib is the arm's raw output noise magnitude. Multiplying by |Delta F Delta G| causes no change to this conditional comparison: F_i,G_i are actual finite finer-level measurable readings in arm i. Drop Good only after the movements have been replaced by deterministic d_b.
+
+Expand the product as in the unweighted result. Each monomial takes at most one residual per bond. Also |Delta F Delta G|≤sum over i,j of |F_iG_j|. For each monomial group all its random factors by the two arms and apply Cauchy–Schwarz. The marginals under the true shared output are the actual separate forward experiments. In each forward arm, the entire final penalty noise array is independent of the earlier histories and of both finer measurements in that same arm; its law is the fixed product of central noise laws, even after restoring the dummy offsets. Thus the one-arm mixed norms separate from the one-arm residual product norm. If i=j the source prefactor is ||FG||₂, and if i differs from j it is ||F||₂||G||₂, with norms on one genuine forward arm.
+
+Consequently the marked expectation of |Delta F Delta G| on Good and all the required activations is at most
+$$
+ (2||FG||_2+2||F||_2||G||_2)
+ \prod_{b\in B}\min(1,C[\lambda d_b^2+\lambda(1+\lambda)^{-1/2}d_b]).
+$$
+As before omit bonds whose bound exceeds one if inserting individual minima. This uses no product independence between the posterior arms, no assumed separation of the endpoint histories and no raw source supremum. It applies to actual finer signed cylinder measurements, not to readings already conditioned on the final output (which would change their forward-noise independence). The noise step itself remains controlled in the marked product.
+
+A spatial gap between supports is **not** a proof of cutoff-uniformity of the norms here: ||FG||₂ squares each field at its own location, and each single-field ||F||₂ is an ordinary coincident-moment norm. The separated physical/reflected norm already established for the actual trace is a different quantity. Inserting it here would require a valid temporal projection that retains both the activation locality and the independence just used. No such compatibility is supplied; no bound on the bad event, full connected probability, inverse trace moment or mass gap. Independent internal audit and 64 correlated finite common-output weight fixtures passed.
