@@ -248,3 +248,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## An actual growing isolated compact 4D bare Wilson box passes the local comparison
 
 [Open-box axial chart proof](2026-12-02-growing-open4d-wilson-gaussian-chart.md) retains every plaquette and proves two-sided normalized Gaussian density comparison inside a β^-2/5 link-log chart on H≤polylog β, with exponentially small compact and Gaussian exceptions. Curvature projection transfers the mixed circulation and chart screen to this actual compact model, with an enclosing-box additive rare remainder. Four cube/axial fixtures and independent analysis passed. Isolated open box only; no periodic marginal, arbitrary exterior-conditioned, or blocked effective law comparison. No forced tail, trace decay, or mass gap.
+
+## Actual bare conditional box: calm exterior gives an affine, not centered, Gaussian
+
+[Calm-boundary DLR comparison](2026-12-02-bare-wilson-calm-boundary-affine-control.md) preserves fixed tangential boundary and keeps all free-edge plaquettes of bare periodic Wilson. For polylog box and boundary-tree logs≤cβ^-2/5/H⁴, the normalized chart compares to an affine Gaussian curvature with mean (I−P_D)dγ and covariance β⁻¹P_D; outside tails exp(−cβ^1/5/H⁴). A coherent specified calm boundary forces mean 2θ on the weighted area, so the actual compact conditional has no fine flags yet a coarse predictor flag with probability→1. Four exact incidence checks and independent conditional audit passed. No true exterior probability, stopped-law comparison, trace rate or gap.
