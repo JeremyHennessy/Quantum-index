@@ -276,3 +276,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Immediate/inherited mixed term bounded in a rooted conditional coupling
 
 [Rooted plaquette reduction](2026-12-02-rooted-plaquette-direct-inherited-mixed-bound.md) makes the exact conditional one-face law W₁W₂W₃⁻¹Q_pW₄⁻¹ by a base-fixed tree gauge, using fresh signs of independent central noises. The mixed second-order term with the immediate layer has squared norm at most C/(hatβ_m² L_m² J(m+1)³) at flat bare input, uniformly in ancestry depth. It does not control the intrinsic earlier predictor quadratic or serve as a shared gauge on overlapping faces. Independently checked, with 256 quaternion group-law checks. No compact remainder, physical trace or gap result.
+
+## Stage-centered compact germ reduces multilevel second order to explicit insertions
+
+[Stage-centered recursion](2026-12-02-stage-centered-quadratic-noise-recursion.md) uses an exact output gauge from the weighted quaternion frame means. Fresh central noises keep their law and the observable's trace/norm is preserved. The averaged second frame derivative drops out; explicit row means supply first frame derivatives and X'=AX+Z, Y'=AY+B(X)+½[Z,AX]. Composed tangent straight-link norm squared≤C/(D²J_last²). Independent review and 192 quaternion germ checks passed. The propagated B pair kernel, uniform nonlinear compact remainder, nonflat prior, physical trace and gap remain open.
