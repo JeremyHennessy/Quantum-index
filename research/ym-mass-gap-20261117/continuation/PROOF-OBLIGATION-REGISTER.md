@@ -280,3 +280,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Stage-centered compact germ reduces multilevel second order to explicit insertions
 
 [Stage-centered recursion](2026-12-02-stage-centered-quadratic-noise-recursion.md) uses an exact output gauge from the weighted quaternion frame means. Fresh central noises keep their law and the observable's trace/norm is preserved. The averaged second frame derivative drops out; explicit row means supply first frame derivatives and X'=AX+Z, Y'=AY+B(X)+½[Z,AX]. Composed tangent straight-link norm squared≤C/(D²J_last²). Independent review and 192 quaternion germ checks passed. The propagated B pair kernel, uniform nonlinear compact remainder, nonflat prior, physical trace and gap remain open.
+
+## Full quadratic injected-noise coefficient bounded uniformly in terminal depth
+
+[Finite-ancestry coefficient summation](2026-12-02-noise-only-quadratic-uniform-depth-bound.md) applies to flat bare input in the stage-centered law coupling. All quadratic source coefficients have a centered finite-range law at their own insertion stage; mixed-radix currents and geometric length growth sum their propagated L² norms without cross-stage independence. At output m the bound is O((1+log hatβ_m)²(J(m+1)+5)⁴/hatβ_m), smaller than linear output noise as m grows. Requires unwrapped embedded cones; no compact remainder, nonflat prior, rate stabilization, physical trace or gap. Independent check and 192 exact overlap fixtures passed.
