@@ -288,3 +288,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Global ancestral noise cap fails; weighted germ clipping remains small
 
 [Ancestral cap and weighted clipping](2026-12-02-global-noise-cap-fails-weighted-germ-clipping.md) identifies an actual D_i⁴ support of independent earlier noises and bounds the chance they all satisfy a small fixed cap by exp(−c D_i³) as UV depth grows at fixed m. On flat-bare linear and quadratic coefficients, unconditioned independent clipping nevertheless incurs only an exp(−c hatβ_m u²) weighted-moment loss. Independently checked. This rules out a proof assuming all ancestral noises are small, not small coarse curvature; no nonlinear replacement, nonflat prior, physical correlation or gap follows.
+
+## Nonlinear last-noise clipping fails relatively for raw physical-perimeter loops
+
+[Conditional Wilson-loop comparison](2026-12-02-physical-perimeter-clipping-relative-obstruction.md) gives exact fundamental attenuation r^n and adjoint second-moment calibration for any predicted field and a simple n-link loop. At fixed physical perimeter, r_u^n and r^n both vanish but their ratio diverges after clipping a sufficiently small fixed annulus; recovering the conditional mean by r^(-n) instead causes diverging single-loop conditional variance. Independent review and 72 numerical moment checks passed. It is a final-layer raw-loop obstruction, not a verdict on coarsened stress packets, actual mixing, or the mass gap.
