@@ -272,3 +272,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Actual quadratic noise germ reduces to a weighted pair kernel
 
 [Orthogonal link-pair form and coherent mixed-layer witness](2026-12-02-multilevel-quadratic-noise-chaos.md) uses analytic best branches at any fixed flat finite depth. Global SU(2) covariance forces only distinct-link cross products. For independent actual central log laws the exact squared norm is 6Σ c_ab² v_a v_b, no Gaussian approximation or same-link fourth moments. Two individually flat homogeneous directional layers can instead produce the mixed commutator D_i D_l[A,B]; therefore per-layer curl-only bounds do not control the quadratic term. Independent review and 37 exact assertions across 1,296 fixtures passed. Pair-kernel upper, uniform remainder, nonflat prior, physical trace and gap remain open.
+
+## Immediate/inherited mixed term bounded in a rooted conditional coupling
+
+[Rooted plaquette reduction](2026-12-02-rooted-plaquette-direct-inherited-mixed-bound.md) makes the exact conditional one-face law W₁W₂W₃⁻¹Q_pW₄⁻¹ by a base-fixed tree gauge, using fresh signs of independent central noises. The mixed second-order term with the immediate layer has squared norm at most C/(hatβ_m² L_m² J(m+1)³) at flat bare input, uniformly in ancestry depth. It does not control the intrinsic earlier predictor quadratic or serve as a shared gauge on overlapping faces. Independently checked, with 256 quaternion group-law checks. No compact remainder, physical trace or gap result.
