@@ -1,0 +1,11 @@
+# COI-8 — Rubin prompt access and scheduled delivery checkpoints
+
+Reviewed 2026-11-28 against main 5d87b385c22bca82bcf13077c35bbc8598a6ea9f. Research only; no registry, UI, source IDs or historical snapshot changed.
+
+The [November 19 Early Science programme](https://rubinobservatory.org/for-scientists/resources/early-science) refines COI-3's month-level Full DP2 forecast to December 15, 2026, and identifies the November 30, 2026 PPDB target, January–March 2027 prompt images/direct catalogs and July–November 2028 first annual LSST release window. The [Prompt Products overview](https://prompt-products.lsst.io/index.html) corroborates the PPDB date. All remain prospective on the review date; do not set actual delivery fields from the calendar.
+
+The [November 16 data policy](https://rubinobservatory.org/for-scientists/data-policy) (DPOL-301/302) and [Prompt Products access documentation](https://prompt-products.lsst.io/access/index.html) distinguish public PPDB contents from the rights-restricted RSP query service. Public alert packets and MPC submissions have separate access routes. Prompt images and visit source catalogs have an 80-hour embargo and a two-year proprietary period; the embargo ending does not make the data public. [DP2 access](https://dp2.lsst.io/access/index.html) remains restricted; catalog measurements do not grant underlying visit/difference pixel access. The [recent-release page](https://rubinobservatory.org/for-scientists/data-products/recent-data-releases) and Prompt overview differ by one day on first alerts; no exact alert-start date is newly admitted.
+
+RTN-011 v10.0 landing/extracted text reported November 19, but page screenshots returned older February and April revisions. Treat this as a retrieval inconsistency, not verified visual evidence for v10.0. Use the corroborating official HTML pages above for this slice; no PDF content or images copied.
+
+Before promoting a milestone, obtain a dated official delivery notice and confirm the named product/service, version and access entitlement. No actual RSP query, file download, new cosmological measurement or Evidence promotion is claimed. COI-0 and COI-3 remain immutable. Next check November 30 PPDB delivery; separately check December 15 DP2. Rollback: discard this independent branch.

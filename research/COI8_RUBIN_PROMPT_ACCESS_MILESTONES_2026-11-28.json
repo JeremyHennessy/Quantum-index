@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "coi8-rubin-prompt-access-v1",
+  "reviewedAt": "2026-11-28",
+  "baselineMainSha": "5d87b385c22bca82bcf13077c35bbc8598a6ea9f",
+  "publicationStatus": "RESEARCH_ONLY_NOT_RUNTIME",
+  "existingIds": {
+    "programmeId": "rubin",
+    "earlyReleaseId": "rubin-edp2",
+    "fullReleaseId": "rubin-full-dp2",
+    "fullMilestoneId": "rubin-dp2-full-2026"
+  },
+  "sources": [
+    {
+      "id": "early-science",
+      "url": "https://rubinobservatory.org/for-scientists/resources/early-science",
+      "publishedOrUpdated": "2026-11-19",
+      "role": "official schedule, not delivery evidence",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    },
+    {
+      "id": "prompt-overview",
+      "url": "https://prompt-products.lsst.io/index.html",
+      "publishedOrUpdated": null,
+      "role": "official PPDB scheduled date and product scope",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    },
+    {
+      "id": "prompt-access",
+      "url": "https://prompt-products.lsst.io/access/index.html",
+      "publishedOrUpdated": null,
+      "role": "public product versus restricted service",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    },
+    {
+      "id": "data-policy",
+      "url": "https://rubinobservatory.org/for-scientists/data-policy",
+      "publishedOrUpdated": "2026-11-16",
+      "role": "DPOL-301 and DPOL-302 sharing and access rules",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    },
+    {
+      "id": "recent-releases",
+      "url": "https://rubinobservatory.org/for-scientists/data-products/recent-data-releases",
+      "publishedOrUpdated": "2026-11-02",
+      "role": "achieved alert release and current DP2 access",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    },
+    {
+      "id": "dp2-access",
+      "url": "https://dp2.lsst.io/access/index.html",
+      "publishedOrUpdated": "2026-11-04",
+      "role": "DP2 entitlement",
+      "checkedAt": "2026-11-28",
+      "publisher": "NSF-DOE Vera C. Rubin Observatory"
+    }
+  ],
+  "records": [
+    {
+      "key": "ppdb",
+      "label": "Prompt Products Database",
+      "status": "planned",
+      "target": "2026-11-30",
+      "precision": "day",
+      "actualReleaseDate": null,
+      "confirmedActual": false,
+      "dataSharing": "public-by-policy",
+      "directService": "rights-restricted-RSP",
+      "serviceQueryVerified": false,
+      "evidencePromoted": false,
+      "sourceIds": [
+        "early-science",
+        "prompt-overview",
+        "prompt-access",
+        "data-policy"
+      ]
+    },
+    {
+      "key": "full-dp2",
+      "label": "Complete Data Preview 2",
+      "status": "planned",
+      "target": "2026-12-15",
+      "precision": "day",
+      "actualReleaseDate": null,
+      "confirmedActual": false,
+      "dataSharing": "rights-restricted",
+      "directService": "rights-restricted-RSP",
+      "serviceQueryVerified": false,
+      "evidencePromoted": false,
+      "sourceIds": [
+        "early-science",
+        "dp2-access",
+        "recent-releases"
+      ]
+    },
+    {
+      "key": "prompt-images",
+      "label": "Prompt images and direct-source catalogs",
+      "status": "forecast",
+      "target": "2027-Q1",
+      "precision": "quarter",
+      "actualReleaseDate": null,
+      "confirmedActual": false,
+      "dataSharing": "proprietary-two-years",
+      "directService": "rights-restricted-RSP",
+      "embargoHours": 80,
+      "serviceQueryVerified": false,
+      "evidencePromoted": false,
+      "sourceIds": [
+        "early-science",
+        "prompt-access",
+        "data-policy"
+      ]
+    },
+    {
+      "key": "lsst-dr1",
+      "label": "LSST Data Release 1",
+      "status": "forecast",
+      "target": "2028-07/2028-11",
+      "precision": "month-range",
+      "actualReleaseDate": null,
+      "confirmedActual": false,
+      "dataSharing": "proprietary-two-years",
+      "directService": "rights-restricted-RSP",
+      "serviceQueryVerified": false,
+      "evidencePromoted": false,
+      "sourceIds": [
+        "early-science",
+        "data-policy"
+      ]
+    }
+  ],
+  "context": {
+    "earlyDp2Released": "2026-07-27",
+    "earlyDp2PublicToAll": false,
+    "alertsPublic": true,
+    "mpcSubmissionsPublic": true,
+    "publicAlertRoute": "community brokers",
+    "alertStartDayNotAdjudicated": true,
+    "ppdbPublicContentsDoNotImplyPublicService": true,
+    "calendarPassageIsNotDelivery": true
+  },
+  "sourceCaveat": "RTN-011 landing page and extracted text identify revision 2026-11-19 v10.0; rendered PDF page images returned earlier inconsistent revisions (2026-02-02 and 2026-04-15). No PDF-page-level verification claimed; admission here relies on separately opened official HTML programme, prompt and policy pages. Recent-releases alert start is Feb 24 while prompt overview says Feb 25; day deliberately not adjudicated.",
+  "admissionRule": "Require a new dated actual-delivery receipt and product/version/access check after each target; do not infer that public sharing grants RSP access or that a release is scientific Evidence. No archive queries, downloads or claims of individual service availability."
+}
