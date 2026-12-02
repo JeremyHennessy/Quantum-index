@@ -268,3 +268,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Inherited noise tail controlled for the composed flat derivative
 
 [Summable inherited tangent noise](2026-12-02-flat-inherited-noise-uniform-tail.md) transports the independent actual central-noise logs through the composed derivative's current, whose squared norm is at most C/(D_i² J(i)³) at stage i>m. This proves a uniform L² truncation bound in terminal depth and distinguishes the unaveraged immediate output noise. Independent check and 384 exact assertions passed. No claim of nonlinear control, coupling-parameter stabilization, correlation of the actual trace, or gap. The next direct test is the genuinely multilevel quadratic term.
+
+## Actual quadratic noise germ reduces to a weighted pair kernel
+
+[Orthogonal link-pair form and coherent mixed-layer witness](2026-12-02-multilevel-quadratic-noise-chaos.md) uses analytic best branches at any fixed flat finite depth. Global SU(2) covariance forces only distinct-link cross products. For independent actual central log laws the exact squared norm is 6Σ c_ab² v_a v_b, no Gaussian approximation or same-link fourth moments. Two individually flat homogeneous directional layers can instead produce the mixed commutator D_i D_l[A,B]; therefore per-layer curl-only bounds do not control the quadratic term. Independent review and 37 exact assertions across 1,296 fixtures passed. Pair-kernel upper, uniform remainder, nonflat prior, physical trace and gap remain open.
