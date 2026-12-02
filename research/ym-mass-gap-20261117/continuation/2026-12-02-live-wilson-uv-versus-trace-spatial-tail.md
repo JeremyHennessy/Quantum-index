@@ -1,0 +1,34 @@
+# Actual full-volume UV bounds do not control the trace spatial tail
+
+2026-12-02 UTC. This checks the declarations on the actual selected construction chain, not alternative conditional first-system modules. It also gives a spectral countercheck to using the UV law plus smoothness/known Ward control as a long-distance estimate. No change to the Yang–Mills hierarchy is made.
+
+## The live interface and the first mismatch
+
+At upstream commit [3456e5e7](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464), the actual public Wilson convergence goes through [Construction](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Construction.lean#L15-L42) and [HierarchyBridge.wilsonLimit](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/HierarchyBridge.lean#L44-L55). [The native continuum endpoint](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L28-L49) chooses the funded run first and invokes [Broad.fromFunded/refine](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/R2I/Campaign/Accepted.lean#L130-L167). That route passes \(h_J.\mathrm{fullMesh}\) through [from_spec](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Finale/Program.lean#L115-L149): uniqueness identifies the full-mesh fixed-period test limit with the one already in the ordered extraction; the volume-limit step is retained, not estimated there.
+
+There is a stronger actual prelimit input than pointwise fixed tests: [FixedBounds.bounds](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Discrete.lean#L48-L54) bounds arbitrary prescribed finite differences of the actual correlation at positive physical clearance, uniformly across period p and sufficiently fine N. It gives an existential constant at each clearance, with no large-clearance decay or control of a connected subtraction. The term [Cluster in Panes/Smears](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Smears.lean#L38-L51) is used to bound values on a fixed compact and pass position readings to a fixed-width smear, not cluster decomposition across physical distance. [Jewel.activity_cauchy](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Finale/Program.lean#L281-L314) compares two UV cutoffs at fixed period and fixed intermediate level. Its proof even budgets \(\epsilon\) by the number of sites at that period. It does not include the scalar part and is not a connected two-source estimate at physical offset r. None of these three specific interfaces provides the weighted trace tail.
+
+In particular, for the [fixed-time shifted trace packets](2026-12-02-fixed-time-spatial-trace-response.md), using only uniform boundedness of two point readings would bound the j-th spatial r⁶ window by \(O(2^{7j})\) rather than by a summable sequence. This is what that direct application gives, not an assertion that the true two-source dynamics is that large.
+
+## Exact UV agreement does not close the inference
+
+Take the positive timelike scalar trace measure σ in the constructed **selected** phase (omit its vacuum atom; there is no nonzero null trace orbit by the earlier Ward calculation). It has a finite inverse \(s^{-2}\) moment on \((0,1]\) and the [actual leading UV normalization](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/ChallengeSpec.lean#L168-L175): \(d^8\log^2(1/d)\) times the scalar radial two-point trend tends to the positive stated constant near zero. Work with two **modified scalar spectral laws**, not new Wilson states:
+\[
+ \sigma_H=\mathbf1_{[1,\infty)}\sigma,\qquad
+ \sigma_\epsilon=\sigma_H+
+     \mathbf1_{(0,\epsilon]}(s)\frac{s\,ds}{(1+\log(1/s))^2},
+       \quad 0<\epsilon<1 .
+\]
+Removing a finite soft measure modifies the radial function by \(O(d^{-2})\), using the massless upper \(K_s(d)\le K_0(d)\). The same for the added part. Hence *both* comparisons retain the exact published leading coefficient, with no low-amplitude change there. The common hard part is nonzero because the leading law is \(d^{-8}/\log^2(1/d)\), not \(O(d^{-2})\). Neither model has a nonzero null trace atom. The first law has an invariant-mass threshold at least 1; the second has positive weight arbitrarily near zero. Both satisfy the finite Ward integral; for their difference that integral is exactly \(1/(1+\log(1/\epsilon))\).
+
+Additionally, for radial order m and d>0, the positive energy Laplace representation gives
+\[
+ |\partial_d^m K_s(d)|\le
+  \left(\sup_{E\ge0}E^m e^{-dE/2}\right)K_s(d/2)
+  \le C_m d^{-m-2}.
+\]
+The final constant is uniform in s. Cartesian derivatives admit the same powers by the radial chain rule. The added mass is at most \(\epsilon^2/[2(1+\log(1/\epsilon))^2]\), so differences in values and in every fixed derivative order shrink uniformly on **all** d≥d₀. Even the r⁵ weighted lifetime difference of the packet responses tends to zero, by the exact radial kernel comparison. Nevertheless their r⁶ integrals have opposite finiteness for every ε: the added \(s^{-5/2}\) integral contains \(s^{-3/2}/(1+\log(1/s))^2\) and diverges. This proves failure of the proposed shortcut using the exact leading UV law, uniform fixed-order smoothness and critical Ward control. An internal independent check confirmed these comparisons and the necessity of a positive lower clearance for the full weighted radial integral. These spectral comparison laws are not asserted to share the constructed Wilson measure, higher correlations, operator products or normalized local translation charge.
+
+## Specific input still needed
+
+Use a fixed compact dyadic trace test \(t_j\), smearing the signed r-to-2r difference with r⁶ on a dyadic shell. The existing Wilson bridge identifies its mixed limit for each j. A sufficient Wilson input is a summable sequence \(b_j\) bounding \(\limsup_p\limsup_N|\mathrm{smear}(N,p;\Theta,\Theta,t_j)|\) along the same order (or its exact finite physical continuum counterpart). No finite-regulator sign assumption is needed for that implication. A merely uniform regularity bound, no matter how many fixed derivative orders, cannot be inserted in place of \(b_j\). Search next for a connected two-marker estimate on the *full normalized* Wilson measure with the calibrated subtraction and correct physical scaling, rather than carrying UV-difference constants through growing shells. No third derivative, positive threshold or full mass gap is established.
