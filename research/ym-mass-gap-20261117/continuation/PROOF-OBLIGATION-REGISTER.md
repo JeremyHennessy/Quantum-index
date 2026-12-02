@@ -284,3 +284,7 @@ At branch checkpoint 1a1d25f9, the separate planar/three-dimensional referee fou
 ## Full quadratic injected-noise coefficient bounded uniformly in terminal depth
 
 [Finite-ancestry coefficient summation](2026-12-02-noise-only-quadratic-uniform-depth-bound.md) applies to flat bare input in the stage-centered law coupling. All quadratic source coefficients have a centered finite-range law at their own insertion stage; mixed-radix currents and geometric length growth sum their propagated L² norms without cross-stage independence. At output m the bound is O((1+log hatβ_m)²(J(m+1)+5)⁴/hatβ_m), smaller than linear output noise as m grows. Requires unwrapped embedded cones; no compact remainder, nonflat prior, rate stabilization, physical trace or gap. Independent check and 192 exact overlap fixtures passed.
+
+## Global ancestral noise cap fails; weighted germ clipping remains small
+
+[Ancestral cap and weighted clipping](2026-12-02-global-noise-cap-fails-weighted-germ-clipping.md) identifies an actual D_i⁴ support of independent earlier noises and bounds the chance they all satisfy a small fixed cap by exp(−c D_i³) as UV depth grows at fixed m. On flat-bare linear and quadratic coefficients, unconditioned independent clipping nevertheless incurs only an exp(−c hatβ_m u²) weighted-moment loss. Independently checked. This rules out a proof assuming all ancestral noises are small, not small coarse curvature; no nonlinear replacement, nonflat prior, physical correlation or gap follows.
