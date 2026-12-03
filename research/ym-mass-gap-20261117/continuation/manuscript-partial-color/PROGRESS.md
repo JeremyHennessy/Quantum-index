@@ -79,3 +79,5 @@ Loop feature comparison: deletion/insertion of isolated short wires gives an exa
 Relative-kernel limitation: the actual microscopic comparison gives an extensive trace-to-top ratio and an exact blocked bridge affinity, not physical-gap or temperature shortening control. This is a scope clarification, with an explicit positive-transfer countermodel; manuscript novelty remains unresolved.
 
 Full physical-slab discrete comparison: the genuine restored seam sign mask now has an operator-norm and same-period signed comparison through O(1/a) blank steps. Its kernel need not be PSD, so ordered positive-band and smooth-filter comparisons are explicitly distinguished. This does not scope in an angular or mass-gap theorem and does not change originality readiness.
+
+Continuous site-probe diagnostic: true vMF projection regularity and conflict-free pivots control an oscillatory two-step Wilson insertion on the neutral low band and in original signed traces. The native low-frequency trace and manuscript priority are unresolved.
