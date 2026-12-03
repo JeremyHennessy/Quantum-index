@@ -20,6 +20,7 @@
 - **Mixed geometric six-family:** [four star lines plus any two coordinate lines](FOUR-STAR-PLUS-TWO-LINE-RANK-2026-12-03.md) is direct at quarter cutoff. This does not change the numerical bound for the entire cut system.
 - **Any six at quarter scale:** [complete incidence classification](ANY-SIX-TRIPLE-CUTS-AT-QUARTER-2026-12-03.md) shows that every six-cut selection is independent, not just the two named subfamilies. A dependence among all ten must involve at least seven.
 - **Unequal labels:** [shared bracket multiplier](UNEQUAL-LABEL-ANY-SIX-AT-QUARTER-2026-12-03.md) proves any-six quarter directness for asymptotically equal unequal labels, with exact finite cut-crossing criterion.
+- **Mixed exact ranks:** [a pair and six specified triple cuts](MIXED-PAIR-AND-TRIPLE-QUARTER-RANKS-2026-12-03.md) form rank R₂+6R₃ at quarter cutoff. Another family with one pair and three crossing triples has rank R₂+3R₃. Full mixed rank is open.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
