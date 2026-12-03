@@ -59,3 +59,5 @@ Continuous-seam comparator: graph connection-Laplacian synchronization is prior 
 Conditional comparator: classical O(4) infrared order ([Fröhlich–Simon–Spencer, Theorem 2.3](https://math.caltech.edu/SimonPapers/65.pdf#page=3)) is an exact aligned Wilson normal-step rotor law. The branch comparison distinguishes special independent residual gauge stabilizers and nearby generic data. No originality claim for the infrared theorem or core manuscript change.
 
 Source rarity diagnostic: repeated native site masks plus conflict-free heat-bath pivots give a strong small-ball bound for the specific total-chord near-flat neighbourhood. This does not relax the unresolved full magnetic neutral-sector or priority requirements.
+
+Typical-seam curvature benchmark: native signed mask bounds plus good-anchor Poincaré give a static adjoint covariant graph floor of order 1/beta at full action. Neither this geometric spectrum nor the residual-angle size identifies physical transfer energies, and it does not change the core manuscript originality classification.
