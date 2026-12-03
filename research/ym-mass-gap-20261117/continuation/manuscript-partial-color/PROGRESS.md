@@ -12,6 +12,7 @@
 - **Explicit growing regime:** [rational dominance centers and patch constants](EXPLICIT-GROWING-TRIPLE-CUTOFF-2026-12-03.md) show all ten triple ranges independent for n≥25k+8. This is a statement in label size, not physical volume, and does not reach quarter cutoff.
 - **Priority cross-check:** [Ciavarella–Burbano–Bauer comparison](KRYLOV-TRUNCATION-PRIORITY-COMPARISON-2026-12-03.md) distinguishes local plaquette Krylov and large-Nc truncation from qualified low proper-subset color deletion in the isotropic transfer. Readiness B.
 - **Exact quarter-scale fixtures:** [full quotient ranks](EXACT-TRIPLE-QUARTER-CUTOFF-FIXTURES-2026-12-03.md) give directness at n=32,k=8 and n=27,k=7 for triple cuts only. This does not prove the quarter limit.
+- **Plane-jet obstruction:** [common polar divisor calculation](PLANE-JET-COMMON-POLAR-DIVISOR-2026-12-03.md) rules out additional divisibility from a single-plane pole. Move to cross-plane compatibility or a distinct method.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
