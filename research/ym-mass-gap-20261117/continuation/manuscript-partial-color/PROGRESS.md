@@ -9,3 +9,5 @@ Unequal-label robustness: both strengthened limiting bounds survive n_i=n+o(n) w
 Priority audit: the single-cut ideal characterization is a direct classical determinantal result. Overlapping powered proper-column ideals need a distinct simultaneous calculation; novelty remains unresolved.
 
 Zero-cutoff benchmark: pair rank 15(n+1)−30 at n≥8 agrees with the classical orthogonal/symplectic harmonic tensor theorem. For even n≥18 the separate triple-projection argument adds exactly ten. This is not a solution of the quarter-cutoff asymptotic rank; originality of the even extension is not established.
+
+Theorem 2 upgraded: [same-period rare Schatten norm and one half-step allocation](LOGARITHMIC-MARK-SIGNED-DELETION-2026-12-03.md) eliminate the ℓ/N loss. Eligible one-step deletions require only logarithmically many separated marks for the stated mesh error, with the original signed trace and partition intact. The retained-sector dynamics and originality of the combination remain open.
