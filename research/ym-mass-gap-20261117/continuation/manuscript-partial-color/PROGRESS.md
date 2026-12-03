@@ -8,6 +8,7 @@
 - **Mixed-rank subfamily:** [a full four-triple fan](FOUR-TRIPLE-FAN-DIRECTNESS-2026-12-03.md) has rank exactly 4R₃ at quarter cutoff (plus R₂ for the shared pair). This does not settle the all-cut total.
 - **Global triple presentation:** [explicit polar quadratic powers](COMMON-QUADRATIC-NODE-PRESENTATION-2026-12-03.md) put all ten cuts in one cubic quotient and give exact rank 10 at zero cutoff for even n≥4. Plane constraints alone are insufficient at quarter cutoff.
 - **Additional exact ranks:** [small parity-adjusted cutoffs](EXACT-TRIPLE-RANK-SMALL-CUTOFFS-2026-12-03.md) give directness across all ten triple cuts at k=1,2,4 for sufficiently large corresponding n; the growing cutoff is still open.
+- **Beyond the plane test:** [direct cubic evaluations and patch dominance](QUOTIENT-TRIPLE-RANK-AND-DOMINANCE-2026-12-03.md) certify k=3,5,6 at specified b and prove directness of all ten triple ranges for b larger than a fixed linear function of k. Quarter-scale and mixed pair/triple rank remain open.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
