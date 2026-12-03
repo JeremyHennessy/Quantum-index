@@ -11,6 +11,7 @@
 - **Beyond the plane test:** [direct cubic evaluations and patch dominance](QUOTIENT-TRIPLE-RANK-AND-DOMINANCE-2026-12-03.md) certify k=3,5,6 at specified b and prove directness of all ten triple ranges for b larger than a fixed linear function of k. Quarter-scale and mixed pair/triple rank remain open.
 - **Explicit growing regime:** [rational dominance centers and patch constants](EXPLICIT-GROWING-TRIPLE-CUTOFF-2026-12-03.md) show all ten triple ranges independent for n≥25k+8. This is a statement in label size, not physical volume, and does not reach quarter cutoff.
 - **Priority cross-check:** [Ciavarella–Burbano–Bauer comparison](KRYLOV-TRUNCATION-PRIORITY-COMPARISON-2026-12-03.md) distinguishes local plaquette Krylov and large-Nc truncation from qualified low proper-subset color deletion in the isotropic transfer. Readiness B.
+- **Exact quarter-scale fixtures:** [full quotient ranks](EXACT-TRIPLE-QUARTER-CUTOFF-FIXTURES-2026-12-03.md) give directness at n=32,k=8 and n=27,k=7 for triple cuts only. This does not prove the quarter limit.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
