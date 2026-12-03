@@ -7,3 +7,5 @@ Readiness B. Next decisive work: compare the complete Theorem 2 statement agains
 Unequal-label robustness: both strengthened limiting bounds survive n_i=n+o(n) with mixed parity and even total. Exact finite-label certificates reproduced by distinct calculations; the physical band still has no demonstrated concentration in these carrier regimes.
 
 Priority audit: the single-cut ideal characterization is a direct classical determinantal result. Overlapping powered proper-column ideals need a distinct simultaneous calculation; novelty remains unresolved.
+
+Zero-cutoff benchmark: pair rank 15(n+1)−30 at n≥8 agrees with the classical orthogonal/symplectic harmonic tensor theorem. For even n≥18 the separate triple-projection argument adds exactly ten. This is not a solution of the quarter-cutoff asymptotic rank; originality of the even extension is not established.
