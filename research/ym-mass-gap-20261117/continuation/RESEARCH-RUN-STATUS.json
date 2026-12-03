@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T19:59:40.035Z",
-  "finished_utc": "2026-12-03T20:01:59.308Z",
-  "base_commit": "fc581128bfa1adbbc01474b8538a03cb32bf4c40",
-  "disposition": "advance",
-  "priority": "C/D1 and Track B",
-  "summary": "Verified operator-norm control of actual ordinary-cut Wilson transfer after a logarithmic electric cutoff, preserving bounded physical energies and complete signed-source weights tested in resolved energy windows at the original period. Documented exact distinction from prior Hamiltonian and transfer truncation work.",
-  "verification": "Independent internal referee passed operator domain, Schur tail, physical energy, and signed-window comparison. 5,390 exact polynomial matrix tests. Primary comparison papers inspected.",
+  "started_utc": "2026-12-03T20:14:35.990Z",
+  "finished_utc": "2026-12-03T20:17:03.929Z",
+  "base_commit": "1cfc4706920cab64905a0a56b843d863f2c6a650",
+  "disposition": "falsified",
+  "priority": "D1 and Track B",
+  "summary": "A fixed-period local gapped comparator with a real triple-derivation source and nonzero vacuum anchor has a positive thermal Bohr density proportional to omega^6 near zero, so the critical inverse-seven moment diverges logarithmically. Separately extended the 229/384 local survivor lower bound to near-equal label stabilizer and cubic-orbit isotypes.",
+  "verification": "Independent internal referee passed and enumerated 90 exact spectator factorizations. Root checked 270 physical-chain mode/period calculations, 49,979 exact SU(2) adjacent differences and 51,579 alternating-prefix inequalities.",
   "blockers": [
-    "No dynamical upper bound on the retained low-frequency weight, no control of both-high common energies from this comparison, and no missing stress inverse moment.",
-    "Priority of the interacting signed-band result and the separate low proper-subset deletion remains unresolved."
+    "The comparator is not Wilson. Need a genuinely interacting source-specific near-diagonal density suppression or a justified source-local vacuum-first estimate in the required limits.",
+    "Local unequal-label counting does not show physical energies, lattice embedding, or scientific priority."
   ],
-  "next_step": "Test genuine magnetic dynamics of the retained neutral block for an original-period source-weighted small-positive-frequency upper bound; stop refining cutoff error alone.",
+  "next_step": "Pivot from bare derivative count to a source-local thermal-to-vacuum estimate at matched absolute energies in the genuine Wilson transfer.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-log-electric-cutoff-low-band-signed-windows.md",
-    "continuation/manuscript-partial-color/ACTUAL-TRANSFER-VS-HAMILTONIAN-CUTOFF-PRIORITY-2026-12-03.md",
-    "continuation/verify-log-electric-cutoff-signed-windows.mjs"
+    "continuation/2026-12-03-local-triple-derivation-finite-period-critical-bohr-obstruction.md",
+    "continuation/manuscript-partial-color/NEAR-EQUAL-ISOTYPE-STABILIZER-2026-12-03.md",
+    "continuation/verify-critical-bohr-and-near-equal-isotypes.mjs"
   ]
 }
