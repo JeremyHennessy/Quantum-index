@@ -1,0 +1,20 @@
+# A local replica corridor has conditional seam contraction and an exact exterior bias
+
+2026-12-02 UTC. This replaces the full transverse cross-section in the [actual signed slab ring](2026-12-02-actual-replica-slab-seam-ring.md) by a bounded-width corridor. It gives a conditional covariance contraction uniformly over arbitrary exterior fields, not a bound on the full physical covariance.
+
+Use the actual positive native two-replica history. Fix a nonwrapping corridor along the spatial separation direction, wide enough to contain the complete local measurement supports in the case tested. Group its variables into ordered longitudinal slabs. Use padded widths so each local physical factor enters at most two adjacent **inside** slabs and no factor wraps from the last to the first. The outside may interact with any adjacent cells through the true native factors. This is valid for finite compact local stencil sources on a sufficiently large page; a projected source using an entire complete cut cannot be treated as local in this corridor.
+
+Fix the underlying reference pairs, every exterior orientation, and the interior relative signs within each slab. Leave just the representative sign eta_j in each slab free. Although a factor can now lose full-flip symmetry as a function of the remaining signs, its logarithm with zero, one, or two such inputs is exactly a constant, a linear field, or constant plus two fields and a pair coupling. The resulting conditional probability is therefore a signed inhomogeneous open Ising chain with arbitrary real site fields. Factors entirely outside do not appear in its conditional couplings. This removes the automatic extensive cross-section sum of completely outside spectator factors, not their possible influence on the exterior distribution.
+
+Integrate all future sites to the right of k+1 into a positive right message. Conditional on eta_k=x, the expectation of eta_(k+1) is tanh(H_eff+K_k x), with the same effective site field for the two values of x. Its difference slope in the binary x variable has absolute value at most |tanh K_k|: the maximal difference occurs at H_eff=0 by the elementary hyperbolic formula. Compose these affine binary transitions to obtain
+$$
+ |\operatorname{Cov}(\eta_i,\eta_j\mid\mathrm{outside,shapes})|
+ \le \operatorname{Var}(\eta_i\mid\mathrm{outside,shapes})
+      \prod_{i\le k<j}|\tanh K_k|
+ \le \prod_{i\le k<j}|\tanh K_k|.
+$$
+No ferromagnetic sign assumption or uniform bound on induced fields is needed. Individual conditional couplings still contain the actual mixed log differences; [the stable native chart estimate](2026-12-02-native-mixed-seam-contrast-in-stable-charts.md) applies only where its hypotheses hold.
+
+The signed replica source difference in a slab equals its fixed baseline contrast times eta_i. Thus the real two-copy expectation in this corridor is the shape- and source-weighted expectation of the displayed covariance **plus** that of the product of the two conditional means of eta_i and eta_j. With exterior signs fixed there is no global zero-mean guarantee. Averaging a simultaneous flip of exterior and interior reverses both means (with fixed relative shapes), not their product. It is incorrect to drop this term or claim that the physical two-copy correlation is bounded by the conditional chain contraction. The same applies if the source is a signed sum across different slabs: keep each signed part and its true conditional means.
+
+The corridor construction removes the unrelated spectator obstruction only from the direct conditional contraction. Actual source-weighted exterior bias, genuine seam-size probabilities, scale accumulation and the stopped covariance if conditioning on fixed V remain separate. No new large-distance trace moment, physical rate, neutral/Maxwell exclusion or mass gap. Independent internal check and 288 signed-chain enumerations with arbitrary large local fields verified the covariance bound; no statistics of the true Wilson field. No priority claim.

@@ -1,0 +1,33 @@
+# Gauge-local quadratic control of a projected Wilson action observable
+
+30 November 2026. Builds on [exact exterior elimination](EXACT-EXTERIOR-ELIMINATION-20261130.md) and the [flat Schur term](SPARSE-WILSON-QUADRATIC-SCHUR-20261130.md). Unlike a Hessian evaluated only at identity, the conclusion here is an averaged estimate for a specified observable under the actual isotropic finite-volume Wilson law. It does not reach continuum source normalization.
+
+## Setup and bounds from the actual law
+Use the reflected side-four stencils on L=2^m≥8. In one closed tile choose a fixed vertex spanning tree of the full tile graph *avoiding* both editable edges. Such a tree exists: removing those two parallel edges leaves the graph connected, since each removed step can be bypassed in direction 2 on a transverse square not using the other removed edge. Fix rooted tree gauge, using only the exterior links H. For every retained edge, its gauge-transformed element is the holonomy on the fixed path from the root to its tail, through the edge, and back to the root. The loop has a finite word filling by conjugates of elementary faces of the tile: its cubical 2-skeleton is simply connected, and only finitely many tree paths are used. Consequently if ρ is the maximum plaquette angle in the tile, every such exterior link has angular distance ≤Cρ from identity, using the bi-invariant triangle inequality. Filling words may use the two editable edges; this is only a bound evaluated on a sampled full configuration, not a claim that the gauge choice uses them. Set e to the collection of resulting retained logarithm coordinates, including zero tree coordinates. When a log is undefined at −I one can set the quadratic benchmark to zero; that convention is gauge invariant. The gauge-fixed benchmark is otherwise invariant up to adjoint rotation at the root, under which it is quadratic color-invariant.
+
+A single closed elementary cube whose specified face angle exceeds s can be disseminated by site reflections, with any energy term charged at most four times. This is the geometric reflection argument of [Theorem 140, v6](https://hexagonmath.org/pdf/2610.00341v6). Keep half the energy in the integral and use [the established partition ratio](https://github.com/JeremyHennessy/Quantum-index/commit/9446dc5d86bfaf9128e2a0485d5687618333101b); for 0≤s≤π, f(s)≥2s²/π². The union over finitely many faces of one side-four tile gives P_β(ρ>s)≤min(1,C exp(−cβs²)), with C allowed to depend on a fixed upper bound on logβ/L. Thus ||ρ||_q=O_q(β^−1/2) for all fixed finite q, uniformly in the eligible volume. A typical small-field claim here is for each **fixed tile**, not for all tiles simultaneously.
+
+## Conditional action at weak coupling
+Let S_i(e,x) be the eleven-face action of one pair, P_i its exact conditional Wilson expectation, and m_i(e)=min_x S_i(e,x). In a fixed small neighborhood of e=0, the unique conditional minimizer x_*(e) is smooth. The Hessian in the six editable coordinates at e=x=0 has fixed positive eigenvalues 5 and 7, each three times. The implicit function theorem gives a local stationary branch; a smaller fixed convex chart with positive Hessian gives uniqueness in that chart, and compactness with the strict gap outside the chart at e=0 excludes all other global minima uniformly for sufficiently small e. This also gives uniform local quadratic lower bounds and uniform compact tails relative to the moving minimizer. Minimizing the Taylor quadratic, or differentiating the stationary equation, gives
+```
+m_i(e) = Q_i(e) + O(||e||³),   Q_i(e) = (1/2)e^T H_i,eff e.
+```
+This is the *local* eleven-face Schur quadratic, with no contributions from untouched action terms. At e=0 both the minimum and its first derivative are zero.
+
+A uniform Laplace estimate in the moving six-dimensional chart gives
+```
+P_i S_i = m_i(e) + 3/β + O(β^−3/2).
+```
+Indeed near x_*(e), with u=x−x_*(e), write energy above minimum as (1/2)u^T A(e)u + O(|u|³), where A(e) is uniformly positive, smooth and bounded. Substituting v=sqrt(β)u, the density and all fixed polynomial moments converge with O(β^−1/2) error relative to the Gaussian with precision A(e): bound the exponential difference by C β^−1/2 |v|³ exp(−c|v|²), use smooth Haar density bounded above and below at the moving stationary point, and bound the compact exterior exponentially. The expectation of (1/2)v^T A(e)v under that Gaussian is exactly 6/2=3; the scaled cubic remainder contributes O(β^−1/2). No differentiation of an asymptotic log expansion is being assumed.
+
+It follows that for each fixed p≥1,
+```
+|| P_i S_i − 3/β − Q_i(e) ||_p ≤ C_p β^−3/2 .
+```
+On the event Cρ is within the fixed chart, the pointwise error is bounded by C(ρ³+β^−3/2). Outside that event S_i is between 0 and 22, Q_i is bounded since the finite set of principal logs is bounded, and the Wilson tail is exponentially small. Also ||Q_i||_p=O_p(β^−1). These are bounds under the full law, valid even though the projected observable itself only sees H.
+
+For a deterministic marked sum A=Σ_i w_i P_i S_i with Σ|w_i|≤M, the same Lp error relative to Σ_i w_i(Q_i+3/β) is ≤C_p M β^−3/2 by Minkowski; no spatial independence is used. If two such sums use disjoint pair index sets, exact conditional integration preserves the covariance of their unprojected stencil-action sums. For marks with total absolute weight ≤M on each side, replacing both projections by their Schur quadratics changes that covariance by at most C M² β^−5/2, by the L² bounds and Cauchy–Schwarz. Constants drop out when centering. This estimate neither proves that covariance divided by β^−2 is nonzero nor controls it on a relative scale where the true covariance is much smaller.
+
+Direct non-certified product quadrature at the flat exterior gives β P_i S_i≈2.99180435, 2.99839893, 2.99960147, 2.99992039 for β=10,50,200,1000, respectively. It uses the exact radial reduction described in the preceding flat check, with the eleven-trace deficit as multiplier; doubling the grid from 512 to 1024 points in each coordinate changes the outputs by <3×10^−13. This checks the thermal constant, not uniformity over the exterior, which comes from the analytic stationary argument.
+
+**Pass:** a full-law, gauge-local nonlinear remainder for a bare one-step stencil observable, including its separated connected moment. **Not passed:** inverse-power physical normalization or an interacting multi-step effective action. Along β∼k log(1/a_lattice), logarithmic smallness cannot pay for such powers. The next bounded test should seek a cancellation or physical-source identity beyond absolute Lp control, not just compute another coefficient of the local Laplace expansion.

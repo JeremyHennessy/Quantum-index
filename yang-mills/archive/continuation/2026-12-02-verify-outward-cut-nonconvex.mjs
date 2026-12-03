@@ -1,0 +1,21 @@
+import assert from "node:assert/strict";
+const A=[[1,3,5,1,10],[100,20,1,1,1],[100,50,10,1,1],[50,1,10,3,2],[1,2,1,100,100]].map(r=>r.map(BigInt));
+const N=[[2,-3,-3,-3,-1],[-3,-1,0,0,-3],[-3,0,-2,-3,3],[-3,0,-3,2,-1],[-1,-3,3,-1,3]].map(r=>r.map(BigInt));
+const mul=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>s+v*B[k][j],0n)));
+const K=mul(A,A[0].map((_,i)=>A.map(r=>r[i])));
+const p=[A.map((r,i)=>r.map((_,j)=>i===j?1n:0n))];
+for(let i=1;i<=16;i++)p.push(mul(p[i-1],K));
+const gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b);
+const f=(n,d)=>{const g=gcd(n,d);return [n/g,d/g];};
+const add=(a,b)=>f(a[0]*b[1]+b[0]*a[1],a[1]*b[1]);
+const sc=(a,k)=>[a[0]*k,a[1]];
+const calc=k=>{
+ const j=4+2*k,E=mul(mul(p[k],N),p[k]);let out=[0n,1n];
+ for(let x=0;x<K.length;x++)for(let y=0;y<K.length;y++)out=add(out,f(E[x][y]**2n*p[16-j][x][y],p[j][x][y]));
+ return out;
+};
+const x0=calc(2),x1=calc(3),x2=calc(4);
+assert.ok(add(x0,sc(x1,-1n))[0]>0n);
+assert.ok(add(x1,sc(x2,-1n))[0]>0n);
+assert.ok(add(add(x0,sc(x1,-2n)),x2)[0]<0n);
+console.log("Exact integer arithmetic: two positive losses; outward loss increases after the balanced cut");

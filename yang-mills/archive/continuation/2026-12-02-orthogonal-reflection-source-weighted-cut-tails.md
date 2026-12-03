@@ -1,0 +1,37 @@
+# A separated four-point norm controls actual source-weighted cut energy
+
+2026-12-02 UTC. This controls gauge-invariant bare cut curvature under the physical source weight in a qualifying window, not merely ordinary bare curvature. It uses fixed separated four-source evidence instead of a coincident source moment or an arbitrary-exterior estimate. It does not give off-cut coherent flux control or stress-trace decay.
+
+## Two different exact Wilson cuts
+
+Take two orthogonal coordinate **site reflections** θ and π, each at a grid-exact physical plane on the native even periods with its antipodal companion. For concreteness take x₁=0 and x₂=0. Let C contain the complete transverse-link data on both θ cuts. Choose a real, signed, physically normalized native trace packet F strictly in one θ half and in the π-negative half, with fixed positive physical clearance. A fixed signed linear combination of translates in these same half spaces also works. The actual finite representative uses the matched native normalization and a bounded bare stencil. Choose the period sufficiently large for all the reflected packets to have positive clearance from the antipodal seams, and the mesh sufficiently fine for the stencils. The four groups F, θF, πF, πθF have pairwise separated compact supports. Reflections commute and θ does not change which π half contains F.
+
+Write (f(C)=E[Fmid C]), (M_2=E[f(C)^2]=E[F\,\theta F]). Select a fixed source with positive (M_2) in the actual ordered limit, for example a qualifying fixed plateau-subtracted trace packet from the [positive bare spatial test](2026-12-02-positive-spatial-bare-cut-trace-moment.md). Define the true positive cut tilt `ν_F(dU)=f(C)^2 μ(dU)/M_2` when positive. Here μ is the actual bare Wilson law, and this gives the same tilted cut marginal as before.
+
+Let W≥0 be any cut-measurable function whose link support is contained in the **π-positive closed half**, with fixed clearance when using geometric windows below. In particular W can change with cutoff, be an unbounded-in-the-limit exponential of many positive energies (bounded at each finite regulator), or be an indicator of a whole microscopic path event. The source likelihood and the orthogonal norm obey the exact identities and inequality
+
+    E_νF W = E[W F θF]/M₂
+           ≤ (√M₄/M₂) √E[W πW],
+    M₄ = E[(F θF) π(F θF)] ≥ 0.                                      (1)
+
+First use conditional independence at the primary site cut for W measurable in C. To prove the inequality, use positivity at the **different** π site cut: both W and π(F θF) belong to its positive half. Condition on its two complete planes, which split the bare Wilson factors into independent reflected halves with fixed tangential link data, and use ordinary Cauchy–Schwarz on the two conditional means. This proves (1) directly for these site-supported functions; no assertion of reflection positivity is made for a source-tilted or blocked law. Neither the pointwise sign of F θF nor positivity of intermediate weighted action insertions is used.
+
+The norm (M_4) is a fixed source test at four **distinct** separated supports, not (E[F^2(\theta F)^2]) at coincident supports. Expand any fixed signed smears into finitely fixed compact separated tests; each is covered by the [assessed native n-point interface](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=6), in the prescribed mesh limit first and selected period limit second. Thus the prefactor (K_F=\sqrt{M_4}/M_2) is bounded in the corresponding ordered regulator tails. It may depend on the fixed source shape and gaps. The argument only takes limits of these source norms; it does not require W to converge. It provides no uniform K_F for a source separation growing with the regulators.
+
+## Actual cut energy and marked paths
+
+For any 0≤W≤1, (1) immediately gives (E_{ν_F}W≤K_F\sqrt{E_μ W}). For gauge-invariant plaquette energy in the half window one can retain the full ordinary exponent. Indeed, take W=exp(β∑_p w_p h_p) on marked transverse faces fully in the θ cuts and the π-positive **open** half, with (0≤w_p≤u<1/8). WπW charges the reflected set of faces as well. Unreflected and reflected marked sets are disjoint by clearance. The actual [bare fractional joint energy moment](2026-12-02-native-bare-joint-scaled-energy-exponential-moment.md) gives
+
+    E_νF exp(β ∑_p w_p h_p) ≤ K_F exp(C_u ∑_p w_p).                    (2)
+
+There is no additional cutoff-dependent β loss and no assumption of independence between the two mirrored event sets. The half-power from (1) is paid by the bare **joint** moment of both sets, rather than throwing away one copy. The same conclusion can be combined over any fixed finite list of such windows with Hölder (reduce the permitted w by the number of windows and use the geometric mean of their K_F); each must admit its own separating π geometry for the same primary F and C. This does not cover the source-shadow region whose projection cannot be separated.
+
+For an anchored adjacency path in a single qualifying window, use (2) and mark the subset of its faces with (βh_p≥A). With at least fraction ρ of marked faces and fixed large (A=A(ρ)), the union over deterministic choices of marks and paths gives (K_F e^{-c\ell}), since the face adjacency graph at fixed dimension has bounded degree. This applies to arbitrary marked configurations within the stated cut window, including ones with only a few thin support directions. It is not a dense-box argument.
+
+There is also a mixed cut/radial statement. Mark a set of transverse cut faces in such a window and any set of off-cut bare links with pairwise disjoint Wilson stars in the sense that no plaquette contains two active links. The radial alarms of the off-cut links have the exact conditional product bound of the [source-tilted Wilson star](2026-12-02-actual-source-tilted-radial-and-dense-box-energy.md). The whole cut exponential is measurable in their inactive exterior, so that conditional bound multiplies (2) by exp(C∑ radial weights). Equivalently both the cut and off-cut radial parts of deterministic marked paths can be charged in the same genuine physical tilt. The uncharged part is off-cut exterior staple disorder (and placements overlapping the source shadow), not radial or cut energy in this geometry.
+
+## What this does not infer
+
+For an actual off-cut event E, (E_{ν_F}1_E=E[f(C)^2 E[1_E\mid C]]/M_2) is exact, but the latter conditional event function need not be supported in the positive orthogonal half, even when E itself is there. Applying (1) to it by treating it as localized would be circular. Likewise `E[F θF 1_E]` is generally not the tilted probability when E reads interiors. The needed positive conditional expectation and the use of **two orthogonal** reflections are distinct. Sources on the other replica, the full two-marker and stopped terms, and the physical continuum decay still need their own control. The result admits the usual commuting and massless comparators and is not evidence against hidden or neutral states, perimeter washout, or arbitrary rare relative amplification.
+
+Internal independent review checked both geometric norms, the prescribed order of limits and the missing off-cut implication. The [finite two-cut arithmetic](2026-12-02-weighted-orthogonal-cut-fixture.mjs) checks 60 source-tilt and four-point reflection identities on a positive Ising fixture; it is not a Wilson simulation. No novelty or mass-gap claim.

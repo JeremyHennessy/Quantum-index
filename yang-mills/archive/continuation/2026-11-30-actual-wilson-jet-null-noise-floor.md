@@ -1,0 +1,27 @@
+# A classically jet-null clover correction has a quantitative Wilson variance floor
+
+**2026-11-30. Actual finite-period isotropic SU(2) Wilson measure, at weak bare coupling. A same-side variance obstruction, not a separated continuum counterexample.**
+
+The [equal-jet clover test](2026-11-30-pinned-trace-nonnull-and-clover-mismatch.md) leaves open whether the classical order-eight correction might be negligible simply because the microscopic law is close to flat. This note gives a cutoff-dependent lower bound on its same-side fluctuations under the actual Wilson law. As a consequence, plain square-norm control after multiplying by \(a^{-4}\) is not a way to justify substituting equal classical jets.
+
+## Typical exterior controls the six staples on the fluctuation scale
+
+Use Wilson law proportional to \(\exp[-\beta\sum_f(1-\tfrac12\operatorname{Tr}U_f)]\) on the periodic four-dimensional torus (side at least 4). In the regime \(\log\beta/L\) bounded, the [actual partition-ratio estimate](2026-11-30-partition-ratio-and-mask-saturation.md) gives \(E\,\mathrm{price}(U_f)\le C/\beta\), uniformly over faces; assume \(\beta\) large and the bound on \(\log\beta/L\) fixed. Fix a link e belonging to the clover at o and condition on all other links \(\mathcal F_e\), including an arbitrary second disjoint translated clover. By writing each incident face trace cyclically and, if needed, inverting its word, label the six exterior staple quaternions \(H_1,\ldots,H_6\) so the prices are \(1-\cos\theta(U_e,H_j)\), with \(\theta\) the bi-invariant angular distance. This exact conditional law follows directly from the [Wilson action](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Wilson/Law.lean) and unit-quaternion form; no assumption that staples are independent.
+
+Use \(1-\cos x\ge x^2/5\) and choose a fixed \(K\ge1\) so that the probability all six distances are at most \(K/\sqrt\beta\) is at least one half (union bound at most \(30C/K^2\) for failure). Consequently the **exterior-measurable** event \(G\) on which all \(\theta(H_1,H_j)\le2K/\sqrt\beta\) also has probability at least one half. Do not condition on the original event involving \(U_e\); condition only on \(\mathcal F_e\) and use exterior G to choose the following shells.
+
+## Two genuine conditional shells and a conditional variance bound
+
+Given an exterior in G, the conditional density of \(U_e\) is proportional to \(e^{-\beta\sum_{j=1}^6(1-\cos\theta(U_e,H_j))}\) against Haar. Its normalizer is at most \(C_1\beta^{-3/2}\): keep just the \(j=1\) term and integrate the angular Haar density proportional to \(\sin^2\theta\), using the quadratic lower bound for the exponent. Take a small ball of radius \(1/\sqrt\beta\) around \(H_1\) and a shell with radii \(R/\sqrt\beta,(R+1)/\sqrt\beta\), where \(R=2K+4(2K+1)\). Both have Haar mass at least a constant times \(\beta^{-3/2}\) for large enough \(\beta\) at fixed K. Throughout both, every staple angle is at most \((R+1+2K)/\sqrt\beta\), hence the Boltzmann integrand is at least \(\exp[-3(R+1+2K)^2]\). The two conditional probabilities are therefore bounded below by positive numbers depending on K but not on \(\beta,L\), or the exterior in G.
+
+Write \(Q_o=\sum_{f\in\mathcal P_o}\mathrm{price}(U_f)^2\) for the classical order-eight correction. Exactly \(k\ge1\) of its faces touch e, the remaining terms being fixed. On the ball each affected term is at most \((2K+1)^4/(4\beta^2)\), and on the shell each is at least \((R-2K)^4/(25\beta^2)\) by the reverse triangle inequality. The choice of R makes the latter constant \(1024/25\) times the former. Monotonicity of price in distance prevents cancellation among affected terms. For any disjoint second clover at x, the two conditional ranges of \(Q_o-Q_x\) have a gap at least \(c_K/\beta^2\). Using half the expected squared difference of two conditional independent copies, restricted to one copy in each region, gives
+\[
+ \operatorname{Var}(Q_o-Q_x\mid\mathcal F_e)\ \ge\ c'_K\beta^{-4}\,1_G.
+\]
+Total variance and \(P(G)\ge1/2\) establish \(\operatorname{Var}(Q_o-Q_x)\ge c\beta^{-4}\) uniformly in this regime. The constants are only positive and may be small. The algebraic shell ratio was checked exactly for several K and all \(1\le k\le6\); probability control is from the analytic conditional argument, not the arithmetic fixture.
+
+## Consequence and scope
+
+The clover difference arises between two candidates agreeing through order four on every smooth radial jet. On any sequence with \(\beta=O(\log(1/a))\to\infty\) and the stated partition-ratio regime, the variance of \(a^{-4}(Q_o-Q_x)\) is at least \(c a^{-8}\beta^{-4}\), which diverges. Thus classical higher-order matching does not imply a small coincident \(L^2\) replacement error at the canonical inverse-mesh power. This does not say the actual terminal scalar factor is \(a^{-4}\), or that a compactly smeared, properly matched block insertion has this variance floor. In particular a separated mixed covariance could still be small even when the local \(L^2\) cost diverges. It does not disprove a renormalized clover substitution theorem using genuine signed mixing and counterterms.
+
+The next useful step should retain the actual signed separated pairing or controlled physical-scale projections, not rely on higher-order jet matching to pay the coincident norm. Neither the mass gap nor a physical-distance mixing rate is established.
