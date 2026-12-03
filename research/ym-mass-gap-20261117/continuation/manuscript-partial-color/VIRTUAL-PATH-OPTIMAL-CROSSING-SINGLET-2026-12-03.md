@@ -1,0 +1,9 @@
+# Exact path-tree crossing singlet maximum
+
+December 3, 2026 UTC. Additive Track B note. Refines one half of [the fixed virtual tree nonimplication and prior-art audit](VIRTUAL-TREE-CROSSING-SINGLET-PRIORITY-2026-12-03.md); frozen manuscript and readiness B unchanged.
+
+Use six equal SU(2) carriers V_n and the path tree testing cuts 12, 123, 56. For integer 0≤K<n let P be the commuting joint hard projection above K and Q the untested exact 14-singlet projector. Set alpha=(floor(K/2)+1)^2/(n+1)^2. On Q every state is Omega_14 tensor an invariant on the remaining legs, and tracing leg 1 of the fixed singlet gives a maximally mixed leg. The partial trace of the invariant pair-12 soft projector onto leg 2 is alpha times the identity (with probability normalization on leg 1). Hence Q P_(12,soft) Q=alpha Q. As P≤I−P_(12,soft), Q P Q≤(1−alpha)Q. The maximum of ||Q psi||² over unit psi in the range of P is ||QP||²=||QPQ||, and is at most 1−alpha.
+
+Take a unit Omega in the range of Q with pairs 23 and 56 both of highest weight 2n and coupled to their joint singlet. The 56 test is hard, and the 123 total has least possible highest weight n by coupling the maximal 23 pair with leg 1. Therefore 123 is also hard at K<n. The tests commute, so ||P Omega||²=1−alpha. The normalized vector P Omega/sqrt(1−alpha) has overlap squared at least 1−alpha with the Q range by its overlap with Omega. This attains the upper bound. At K/n→1/4 the exact maximum tends to 63/64=98.4375%. The earlier 96.64% lower witness remains valid; this is a different witness with a matching upper bound.
+
+Independent internal referee checked both compression and attainment. This does not improve the claw result, quantify populations of eligible states, or identify a physical excitation energy. The algebra is recoupling, and originality remains unconfirmed.

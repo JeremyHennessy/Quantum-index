@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T22:00:50.397Z",
-  "finished_utc": "2026-12-03T22:02:36.855Z",
-  "base_commit": "112903eb1a662afcf2b1cc874bc4d5e527e1283a",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "The actual mean local SU(2) Wilson detour multiplier is 1+1/(4 beta)+o(1/beta) on qualified equal-sided periodic pages, so even its unweighted average fails to damp. An ambient gain–roughness covariance survives at order 1/beta; the sign-sensitive remote pairing is explicitly retained.",
-  "verification": "Independent internal referee checked the radial rate, actual-law Lp expansion, mean constant, angular cap and ambient covariance; 379 small numerical checks of the axial single-link formulas. No full-lattice simulation or external review.",
+  "started_utc": "2026-12-03T22:15:30.025Z",
+  "finished_utc": "2026-12-03T22:17:11.321Z",
+  "base_commit": "3d1fa5da52588977e4920e6fe2907bccbcf1dc25",
+  "disposition": "advance",
+  "priority": "C and Track B",
+  "summary": "Established a uniformly accurate polynomial representation for simultaneous elimination of a plaquette-independent block in the genuine Wilson law, for once-hit words and own reflected budget. This pays prescribed mesh accuracy for polynomially many hits but not the retained signed-response magnitude. Proved exact path-tree crossing-singlet maximum 1-alpha, tending to 63/64 at quarter cutoff.",
+  "verification": "Independent internal referee confirmed polynomial tail, bounded substitution, block geometry, repeated-hit/shared-plaquette counterexamples and both sides of the path optimum. Fixtures check 840 scalar poles, 64 exact words, and a repeated-hit control.",
   "blockers": [
-    "No fixed-physical-distance bound on the centered roughness/detour correlation with the original normalized source.",
-    "Local gain statistics do not determine the physical spectra or the missing inverse moment."
+    "No repeated elimination across interacting effective layers or repeated hits justified.",
+    "No bound on original retained exterior-mean covariance or missing inverse moment.",
+    "Kinematic path optimum is not priority or a physical bound."
   ],
-  "next_step": "Pivot from scalar detour gains to a signed block estimate that retains the correlated exterior mean; require a net source-weight upper at physical separation.",
+  "next_step": "Find a source-weighted estimate for an interacting blocked observable that controls the remaining loop correlation itself, rather than tightening the approximation.",
   "evidence_paths": [
-    "continuation/2026-12-03-actual-wilson-mean-detour-gain.md",
-    "continuation/verify-wilson-mean-detour-gain.mjs",
-    "continuation/2026-12-03-wilson-interior-detour-attenuation-obstruction.md"
+    "continuation/2026-12-03-uniform-wilson-polynomial-multihit-block.md",
+    "continuation/verify-wilson-block-multihit.mjs",
+    "continuation/manuscript-partial-color/VIRTUAL-PATH-OPTIMAL-CROSSING-SINGLET-2026-12-03.md"
   ]
 }
