@@ -1,21 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T22:15:30.025Z",
-  "finished_utc": "2026-12-03T22:17:11.321Z",
-  "base_commit": "3d1fa5da52588977e4920e6fe2907bccbcf1dc25",
+  "started_utc": "2026-12-03T22:30:21.551Z",
+  "finished_utc": "2026-12-03T22:32:32.198Z",
+  "base_commit": "0ce27e6672557a88e8f7a7110dc25767a9630c5b",
   "disposition": "advance",
-  "priority": "C and Track B",
-  "summary": "Established a uniformly accurate polynomial representation for simultaneous elimination of a plaquette-independent block in the genuine Wilson law, for once-hit words and own reflected budget. This pays prescribed mesh accuracy for polynomially many hits but not the retained signed-response magnitude. Proved exact path-tree crossing-singlet maximum 1-alpha, tending to 63/64 at quarter cutoff.",
-  "verification": "Independent internal referee confirmed polynomial tail, bounded substitution, block geometry, repeated-hit/shared-plaquette counterexamples and both sides of the path optimum. Fixtures check 840 scalar poles, 64 exact words, and a repeated-hit control.",
+  "priority": "C",
+  "summary": "For two partly overlapping bare Wilson loops with private retained detour hinges, the original compact law pays a reflected-source bound proportional to exp(-c M/beta^2). Matched identical gaps preserve a 1/4 singlet term, so counting length alone cannot suppress a neutral pair.",
+  "verification": "Internal referee checked spectral decomposition, two-factor norm loss, private-hinge geometry and original-law averaging. 29,376 numerical norm fixtures and 72 exact geometry checks. No continuum simulation.",
   "blockers": [
-    "No repeated elimination across interacting effective layers or repeated hits justified.",
-    "No bound on original retained exterior-mean covariance or missing inverse moment.",
-    "Kinematic path optimum is not priority or a physical bound."
+    "The complete normalized stress source is not identified with these unequal bare loop pairs.",
+    "Identical paths and other coherent invariant pieces remain, and division by perimeter factors is not justified."
   ],
-  "next_step": "Find a source-weighted estimate for an interacting blocked observable that controls the remaining loop correlation itself, rather than tightening the approximation.",
+  "next_step": "Identify which same-path singlet contributions cancel, if any, under an actual normalized signed connected response, before attempting a physical-scale upper bound.",
   "evidence_paths": [
-    "continuation/2026-12-03-uniform-wilson-polynomial-multihit-block.md",
-    "continuation/verify-wilson-block-multihit.mjs",
-    "continuation/manuscript-partial-color/VIRTUAL-PATH-OPTIMAL-CROSSING-SINGLET-2026-12-03.md"
+    "continuation/2026-12-03-wilson-singlet-triplet-detour-damping.md",
+    "continuation/verify-wilson-singlet-triplet-detour.mjs",
+    "continuation/2026-12-03-uniform-wilson-polynomial-multihit-block.md"
   ]
 }
