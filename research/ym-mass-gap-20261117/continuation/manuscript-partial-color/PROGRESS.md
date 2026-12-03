@@ -37,3 +37,5 @@ Related operator precedent: Baez §2 Lemma 4 gives exact bivalent subdivision, D
 Interaction benchmark boundary: even incidence and charged crossing-transfer suppression are verified at zero interface magnetic activation, not at full Wilson activation. This is a separate dynamical diagnostic and not a replacement for the manuscript's already scoped actual proper-subset deletion theorem.
 
 Separate interface diagnostic: the first closed return factors into actual open-link boundary operators and has a uniform physical-duration suppression only for the second-order charged propagation. This uses standard Haar tensor recoupling and the classical reduced resolvent; it is not counted as a manuscript novelty result or a t=1 comparison.
+
+Boundary return diagnostic: the low-band absolute open-link response has a checked O(k/beta+k a E) upper loss and an order-one lower loss at k proportional to beta. This uses classical Bessel-ratio/representation estimates adapted to the interacting partially projected block, not a novelty claim for those tools or a centered source bound.
