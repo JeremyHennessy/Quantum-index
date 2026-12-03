@@ -57,3 +57,5 @@ Full seam diagnostic: paired actual centre lifts give a same-period signed inser
 Continuous-seam comparator: graph connection-Laplacian synchronization is prior mathematical structure ([Bandeira–Singer–Spielman, arXiv:1204.3873](https://arxiv.org/abs/1204.3873)). The branch's specific result is the actual conditional Wilson replica gradient and native signed step budget; no physical-size curvature lower bound or core manuscript originality is established.
 
 Conditional comparator: classical O(4) infrared order ([Fröhlich–Simon–Spencer, Theorem 2.3](https://math.caltech.edu/SimonPapers/65.pdf#page=3)) is an exact aligned Wilson normal-step rotor law. The branch comparison distinguishes special independent residual gauge stabilizers and nearby generic data. No originality claim for the infrared theorem or core manuscript change.
+
+Source rarity diagnostic: repeated native site masks plus conflict-free heat-bath pivots give a strong small-ball bound for the specific total-chord near-flat neighbourhood. This does not relax the unresolved full magnetic neutral-sector or priority requirements.
