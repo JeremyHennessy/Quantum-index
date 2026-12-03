@@ -43,3 +43,5 @@ Boundary return diagnostic: the low-band absolute open-link response has a check
 Boundary return diagnostic: by a standard reversible jump-form identity the exact first return reduces to a vacuum-centered conditional multiplication plus explicit low-band derivative and scalar-weight errors. Neither their dense physically normalized sum nor the centered response is paid. This is not a proof of a new manuscript theorem or of ambient decay.
 
 Separate centered-response diagnostic: the first actual weak plaquette activation produces a positive signed covariance on the beta-scale return. The input uses classical character products and analytic Riesz control; the limited weak-side result neither widens Theorem 2 nor changes manuscript readiness.
+
+Full-bulk response scope: finite-state precedent [Nagaoka, arXiv:1701.06119, §4 Theorem 3 Eq. (11)](https://arxiv.org/pdf/1701.06119#page=3) identifies the Markov score variance with the log-Perron Hessian. The Wilson-side use pays the conditioned open-link derivative and separates an endpoint term, but gives neither an independent originality claim nor a uniform susceptibility/physical decay estimate.
