@@ -1,0 +1,46 @@
+# Partial-Color Spectral Exclusion and Surviving Neutral Sectors in SU(2) Lattice Gauge Theory
+
+Internal working manuscript, December 3, 2026. Frozen reference `080c4fb5837b92d7e6e387a591c4e051943ede23`; reconstruction baseline `d583f03d748b044b3cc660aa92ff398470cf3b15`. No publication or claim of priority. The counting section is self-contained. The operator section is a proof reduction with its compact Wilson estimates explicitly named; it is not yet a self-contained submission.
+
+## 1. Exact surviving intertwiner dimension bound
+
+Write V_n for the SU(2) highest-weight n representation, dimension n+1; n is a nonnegative integer and is twice spin. Let H_n=Inv(V_n^⊗6). For nonempty proper subset S let P_S(K) project to total diagonal SU(2) highest weight j≤K in those factors, restricted to H_n. Use inclusive integer K; for a strict real cutoff j<T set K=ceil(T)−1. Negative K gives zero. We state the estimates for 0≤K<n (for n=0 the only invariant is the trivial carrier).
+
+**Theorem 1.** Put q=floor(K/2), p=n mod 2, and s=floor((K−p)/2). Empty sums are zero. Then
+```
+D_n = [(n+1)^3+(n+1)]/2,
+R_1 = R_5 = 0,
+R_2 = R_4 = (q+1)^2(n+1) − q(q+1)(q+2)/2,
+R_3 = Σ_{j=0}^s (2j+p+1)^2 .
+```
+Here R_k is rank of any k-leg projector on H_n. Define J_2=(q+1)^2+q(q+1)(2q+1)/3 and J_3=(q+1)^3−q(q+1)(q+2)/2. The dimension of the common kernel of **all** proper-subset projectors is at least
+```
+max(0, D_n − 5(3R_2−3J_2+J_3) − 10 R_3).
+```
+In particular if K/n→1/4 its liminf fractional dimension is at least 413/768≈53.776%, strengthening the simple rank sum's 781/1536≈50.846% by 15/512. No commutativity across the five matchings or ten triple cuts is assumed.
+
+**Proof.** Clebsch–Gordan gives V_r⊗V_s=⊕_{j=|r−s|, step 2}^{r+s} V_j. In three equal factors couple the first pair to 2i with 0≤i≤n. The triangle inequalities give multiplicity m_3(j)=0 outside 0≤j≤3n and j≡n mod2. For those parities it is j+1 at j≤n, and (3n−j)/2+1 at j≥n. Couple two triples to a total singlet; Schur orthogonality gives D_n=Σ m_3(j)^2. Split at j=n: the upper list is 1,…,n and the lower list is p+1,p+3,…,n+1. The two sums of squares yield the displayed D_n. This formula is classical (see the literature matrix), not an originality claim.
+
+For any cut, decompose each side by its irrep. The singlet pairs two equal dual irreps in exactly one way and leaves their two multiplicity spaces. Hence P_S(K)=P_(Sᶜ)(K) on H_n, and rank is Σ_{j≤K}m_|S|(j)m_(6−|S|)(j). Singletons vanish for K<n; triples give the stated parity sum. For a pair use m_2(2i)=1, and m_4(2i) counts 0≤u,v≤n with |u−v|≤i≤u+v. The band |u−v|≤i has (n+1)(2i+1)−i(i+1) entries for i≤n; the discarded triangle u+v<i has i(i+1)/2. Summing in i=0,…,q gives R_2.
+
+Partition the fifteen pairs into five matchings using endpoint labels ∞,0,…,4: matching r is (∞,r),(r+1,r−1),(r+2,r−2), arithmetic modulo five. Every finite edge has exactly one midpoint; all ∞ edges also appear once. Within a matching the three projectors commute on the full product and preserve H_n. In the matching-coupled basis labels (2i,2j,2k), the residual three factors have singlet multiplicity one iff |i−j|≤k≤i+j. Any two soft pair conditions give J_2=Σ_{i,j=0}^q(2 min(i,j)+1) as i+j≤2q≤n, which equals (q+1)^2+2Σ_{d=1}^q d². Three soft pairs give J_3 by excluding the three disjoint strict triangle failures from [0,q]^3; each failure count is binom(q+2,3). Inclusion–exclusion in this commuting group gives the exact rank 3R_2−3J_2+J_3. Across matchings and the ten distinct complementary triple splits sum only the ranks of ranges; the common kernel is perpendicular to their span, even if different projectors do not commute. At quarter cutoff q/n→1/8, the leading coefficients in units n³ are D_n: 1/2, R_2: 15/1024, R_3: 1/384, J_2: (2/3)/512, J_3: (1/2)/512. This yields the stated constants and proves the bound.
+
+**Lattice embedding.** On a nonwrapping cubic star choose the three four-edge loops through the origin pairing (+x,+y), (−x,+z), (−y,−z), with other corner respectively e_x+e_y, −e_x+e_z, −e_y−e_z. They are edge-disjoint and intersect only at the origin. Label all their edges n and other edges 0; use fixed unit bivalent intertwiners at the other vertices. Normalized Peter–Weyl gives an isometric embedding of H_n, with the central projectors acting exactly as above. Incoming dual representations are canonically equivalent for this dimension calculation. Alternatively label all edges n in a nondegenerate periodic cubic slice; the fixed-label invariant Hilbert sector is the tensor product of the local H_n factors over vertices with unitary endpoint identifications, so choices in the local kernel yield a nonzero genuine simultaneous survivor. These are no physical energy estimates. Magnetic multiplication need not preserve the sector.
+
+## 2. Intended operator module and proved reduction
+
+Use actual isotropic compact Wilson T=R*R, R=C^(1/2)ΠM with M the true spatial half-action, C the central kinetic convolution, Π the physical gauge projection. Normalize the actual midpoint A=RR*/Λ, Λ=||T||, on its invariant space. Use the same qualified finite periodic pages and strictly interior signed-source supports as the checked source results. There is no time-continuous Hamiltonian approximation in these statements.
+
+At each of M well-separated marked vertices choose one nonempty proper subset of its six outgoing oriented carriers. In the geometric graph of nonparallel signed directions K_{2,2,2}, a nontrivial subset has a crossing pair. Its plaquette contains exactly one selected star link. Pivot that link by V, writing the others as V times their relative coordinates. This is a Haar change of variables and the subset rotation acts only on V. The selected charge≤J projection is its Peter–Weyl projection with diagonal Σ_{j≤J}(j+1)^2; every active exposed plaquette is a translated/inverted one-link price, and the chosen face sites do not interfere.
+
+**Input M1, actual compact action tail:** for E={β sum of exposed prices≤KM}, the original midpoint bad event costs exp[−(tK−C)M] both in its genuine normalized periodic marginal and in the marked operator inequality ||R*1_(Eᶜ)R||≤Λ exp[−(tK−C)M]. See the [raw midpoint action input](../2026-12-02-actual-midpoint-subthermal-electric-occupation.md) and [proper-subset application](../2026-12-02-actual-proper-subset-color-constrained-transfer.md). The positive kinetic square root, bridge estimates and normalization require a complete extraction here before final manuscript review.
+
+Given M1, the true Haar fiber cap volume is ≤[C(K/β)^(3/2)]^M by the exponential cap bound, and reproducing gives ||P1_E||≤[C (J+1)^(3/2)(K/β)^(3/4)]^M. For any chosen A₀ first take K large and then J+1≤γ√β sufficiently small. The actual previously established true-band form yields ||P Π_u||≤e^(−A₀ M)(1+e^(u/2)) for Π_u=1_[e^(-u),1](A). This follows by applying the M1 operator bound after the midpoint polar map on the band; it is not a unitary language on a gauge-null complement. The same cap and actual reflected trace estimates give ||P N||_HS/√Z≤e^(−A₀M)(||N||_HS/√Z+||F||∞) for the qualified complete signed window at its midpoint; no common thermal energy cutoff is imposed.
+
+**Band preservation.** If ε=||PΠ_u||, on the span of the first i ordered eigenvectors (above e^−u) the complementary image Q=1−P is injective and ⟨Qv,AQv⟩≥(λ_i−2ε²)||v||² by positivity and spectral invariance of that span. Interlacing gives λ_i−2ε²≤λ_i(QAQ)≤λ_i while positive; constants are normalized by the actual top and this also controls the change of the top. Taking −log/a costs O(e^u ε²/a) provided ε²≪e^−u. Thus genuinely low physical energies are preserved with no hypothesis of an internal gap in the band. Multiple varying insertions telescope on the original low band with error Σ ε_j; the fixed-projection eigenvalue statement does not apply to a varying product.
+
+**Same-period trace deletion.** To pass the projection through all thermal energies use qualified lengths ℓ with Schatten p=N/ℓ≥2 at the original N-step period. The bad midpoint multiplication mask D satisfies ||D A^ℓ||_p^p≤Tr D A^N by convex Jensen on the compression; the good part uses the reproducing ||P1_E|| cost. Actual signed source windows need even exponents for the absolute cyclic kernel domination. Schatten Hölder and telescoping keep the same trace denominator and cost the actual signed source envelopes, with exp(−cMℓ/N) from the bad term. This statement, unlike the low-band bound, does not justify a sparse set of marks at every single step; compatible pages, mark counts and exponents must be checked. Full verified precursor: [same-period deletion](../2026-12-02-actual-all-energy-soft-color-deletion-through-slab.md).
+
+## 3. Scientific boundary
+
+The result removes specified soft proper-partial-color sectors, not high individual spins, and preserves actual light modes if present. The representation theorem shows Gauss neutrality alone does not force such a sector on any cut. No claim is made that the survivor subspace consists of low physical energies, that magnetic dynamics preserves it, or that the normalized trace overlaps it. No continuum construction, stronger inverse moment, or mass gap follows. A true gapless neutral comparator is compatible with these statements. See the separate literature, referee and readiness records.
