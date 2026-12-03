@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T20:44:33.778Z",
-  "finished_utc": "2026-12-03T20:47:09.289Z",
-  "base_commit": "6832f795f30d24c41c58d0dc2a051b8a8f55ff1a",
-  "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Independently verified the concurrent Wilson conditional rectangle Hessian. Strengthened its pointwise nonseparability with a quantitatively nonzero averaged covariance Hessian for a microscopic mirror witness in actual fully interacting Wilson side blocks.",
-  "verification": "Independent internal referee passed conditional normalization, quaternion factor, signed covariance and shorter-arc errors. 120 exact quaternion cases; averaged lower bound proved from conditional single-link variance.",
+  "started_utc": "2026-12-03T21:00:42.890Z",
+  "finished_utc": "2026-12-03T21:03:28.457Z",
+  "base_commit": "7a6e147090fce79a9c3eb8371a5c32466039d8d6",
+  "disposition": "falsified",
+  "priority": "C/D1 and manuscript priority",
+  "summary": "On one actual full-strength pulsed Wilson seam face, conditional integration has relative log pinning error O(m/beta + wrap) for widely separated times, uniformly in side histories. Three-pulse dependence is not an independent all-pairs product even after scalar normalization. Concurrent filled seam gives exact boundary convolution and a separate high-label tail conditional on the source budget. Classical positive transfer and heat-character priority audited without changing manuscript readiness.",
+  "verification": "Independent internal referee on pinning and flat control; central convolution proves nonconstant one-flat-side defect; 1,024 exact Q8 identity tests and a center contrast; three primary prior-art comparisons. No external peer review.",
   "blockers": [
-    "The microscopic rectangle witness is not the physically normalized signed stress source.",
-    "Need centered short-rectangle bounds for the physical source and nonperturbative or summable control when restoring the full magnetic seam."
+    "Actual low-label boundary overlap of physically normalized stress source is not bounded at fixed physical separation.",
+    "Both retained means and critical inverse spectral moment remain open. Scientific priority not certified."
   ],
-  "next_step": "Test whether actual source-weighted centered short rectangles carry an extra scaling power beyond the nonzero microscopic lower bound.",
+  "next_step": "Test low-label loop and intertwiner overlaps of the full centered source on the actual filled spatial seam, keeping the true boundary marginal and normalization.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-thermal-neutral-interface-covariance-hessian.md",
-    "continuation/verify-wilson-thermal-neutral-interface-hessian.mjs",
-    "continuation/2026-12-03-wilson-neutral-seam-rectangle-hessian.md"
+    "continuation/2026-12-03-wilson-multi-pulse-pinning-and-connected-defect.md",
+    "continuation/verify-wilson-multi-pulse-pinning.mjs",
+    "continuation/manuscript-partial-color/TRANSFER-POSITIVITY-AND-HEAT-PRIORITY-2026-12-03.md",
+    "continuation/2026-12-03-full-planar-seam-gauge-convolution-tail.md"
   ]
 }
