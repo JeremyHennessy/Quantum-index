@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T20:14:35.990Z",
-  "finished_utc": "2026-12-03T20:17:03.929Z",
-  "base_commit": "1cfc4706920cab64905a0a56b843d863f2c6a650",
-  "disposition": "falsified",
-  "priority": "D1 and Track B",
-  "summary": "A fixed-period local gapped comparator with a real triple-derivation source and nonzero vacuum anchor has a positive thermal Bohr density proportional to omega^6 near zero, so the critical inverse-seven moment diverges logarithmically. Separately extended the 229/384 local survivor lower bound to near-equal label stabilizer and cubic-orbit isotypes.",
-  "verification": "Independent internal referee passed and enumerated 90 exact spectator factorizations. Root checked 270 physical-chain mode/period calculations, 49,979 exact SU(2) adjacent differences and 51,579 alternating-prefix inequalities.",
+  "started_utc": "2026-12-03T20:30:44.116Z",
+  "finished_utc": "2026-12-03T20:34:14.694Z",
+  "base_commit": "8221e007ffb356db10866171b6081eb97dbcbf37",
+  "disposition": "advance",
+  "priority": "C/D1",
+  "summary": "Bounded the aggregate charged thermal weight on an actual zero-magnetic Wilson interface. For a wholly internal signed source, the spectator block cancels exactly in neutral energy-difference tests, with a superpolynomial charged correction at fixed physical period. Also established restricted quadratic weak-activation path comparisons.",
+  "verification": "Independent internal referee passed the conditional twist, center averaging, signed spectator cancellation and weak-activation operator estimates. 361 exact spectral checks and 200 explicit sign averages passed. Concurrent three-time certificate preserved.",
   "blockers": [
-    "The comparator is not Wilson. Need a genuinely interacting source-specific near-diagonal density suppression or a justified source-local vacuum-first estimate in the required limits.",
-    "Local unequal-label counting does not show physical energies, lattice embedding, or scientific priority."
+    "Full magnetic activation regenerates crossing charges and can transmit surviving neutral source information.",
+    "The remaining left-block source-local thermal-to-vacuum error and infrared stress inverse moment are unproved."
   ],
-  "next_step": "Pivot from bare derivative count to a source-local thermal-to-vacuum estimate at matched absolute energies in the genuine Wilson transfer.",
+  "next_step": "Analyze the term from genuinely neutral centered returns at a nonzero seam using the paid charged thermal estimate; do not treat weak-activation comparison as full coupling.",
   "evidence_paths": [
-    "continuation/2026-12-03-local-triple-derivation-finite-period-critical-bohr-obstruction.md",
-    "continuation/manuscript-partial-color/NEAR-EQUAL-ISOTYPE-STABILIZER-2026-12-03.md",
-    "continuation/verify-critical-bohr-and-near-equal-isotypes.mjs"
+    "continuation/2026-12-03-wilson-interface-charged-period-tail-and-spectator-cancellation.md",
+    "continuation/verify-wilson-interface-charged-period-tail.mjs"
   ]
 }
