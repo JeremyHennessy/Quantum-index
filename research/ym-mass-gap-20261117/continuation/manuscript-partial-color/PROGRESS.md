@@ -21,3 +21,5 @@ Auxiliary cut: Gaussian temporal factorization (known) plus the gauge-equivarian
 Pair rank: the fixed-cutoff exact formula 15R₂−45J₂+15J₃ holds for n+1>80(q+1)² by low-pair overlap and a direct matching decomposition. Larger exact all-cut samples n=8,10,12,14 independently reproduced; quarter-cutoff asymptotics and priority remain open.
 
 Dense auxiliary module: the matched radial polynomial projection extends to every eligible Wilson link and step with arbitrarily small mesh-power cost, without discarding angular data. Kernel Taylor and positive quadrature precedents specifically narrow any priority question to the exact projection plus actual signed-transfer application. Not a core novelty claim; readiness stays B.
+
+Core priority audit: added exact discarded-block and whole-band precedents. Hard low-link deletion cannot imply low proper-subset deletion (verified cubic paired-cup counterexample); vacuum/thermal probabilities alone do not give the uniform whole-band estimate. Min–max and the overlap strategy are established; whether the exact isotropic marked relative bound is original remains unresolved.
