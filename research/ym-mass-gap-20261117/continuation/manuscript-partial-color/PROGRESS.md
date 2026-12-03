@@ -83,3 +83,5 @@ Full physical-slab discrete comparison: the genuine restored seam sign mask now 
 Continuous site-probe diagnostic: true vMF projection regularity and conflict-free pivots control an oscillatory two-step Wilson insertion on the neutral low band and in original signed traces. The native low-frequency trace and manuscript priority are unresolved.
 
 The three pair ranges within one fixed triple now have exact intersections and joint span, for unequal degrees and parity. Binary brackets plus classical strong Lefschetz supply the formula; exact modular finite checks reproduce it. The global quarter-cutoff rank and independent originality remain open.
+
+Mixed-cut arithmetic: [exact pair/triple intersections](MIXED-SOFT-INTERSECTION-2026-12-03.md) reduce to a Clebsch–Gordan count with diminished labels and a crossing-dependent cutoff. At quarter cutoff crossing pair/triple ranges intersect trivially, not necessarily orthogonally. 288 characteristic-zero fixtures pass; no aggregate rank or originality upgrade.
