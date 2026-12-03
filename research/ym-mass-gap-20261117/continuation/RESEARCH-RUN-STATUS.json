@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T19:45:53.704Z",
-  "finished_utc": "2026-12-03T19:48:13.205Z",
-  "base_commit": "ef60ce88c668f3acaf84f3317625b695f1c86254",
+  "started_utc": "2026-12-03T19:59:40.035Z",
+  "finished_utc": "2026-12-03T20:01:59.308Z",
+  "base_commit": "fc581128bfa1adbbc01474b8538a03cb32bf4c40",
   "disposition": "advance",
   "priority": "C/D1 and Track B",
-  "summary": "Verified original-period Gibbs normalization and one-slice state bounds after compressing all spatial Wilson links at logarithmic electric labels on fixed physical tori. Explicit countermodel rules out inferring preservation of the physical low band from these bounds. Attributed exact ambient Segre isotype counts as a direct prior-art consequence.",
-  "verification": "Independent compact-operator referee passed. 1,600 exact matrix compression fixtures and 770 exact character comparisons passed; primary invariant-ring presentation checked.",
+  "summary": "Verified operator-norm control of actual ordinary-cut Wilson transfer after a logarithmic electric cutoff, preserving bounded physical energies and complete signed-source weights tested in resolved energy windows at the original period. Documented exact distinction from prior Hamiltonian and transfer truncation work.",
+  "verification": "Independent internal referee passed operator domain, Schur tail, physical energy, and signed-window comparison. 5,390 exact polynomial matrix tests. Primary comparison papers inspected.",
   "blockers": [
-    "Gibbs closeness does not pay the physically normalized signed stress-trace small positive frequency windows or the missing inverse moment.",
-    "Mixed moving-degree survivor ranks and interacting-deletion priority remain unresolved."
+    "No dynamical upper bound on the retained low-frequency weight, no control of both-high common energies from this comparison, and no missing stress inverse moment.",
+    "Priority of the interacting signed-band result and the separate low proper-subset deletion remains unresolved."
   ],
-  "next_step": "Test source-resolved loss across neighboring physical energy windows under compression using the complete signed normalized Wilson packet.",
+  "next_step": "Test genuine magnetic dynamics of the retained neutral block for an original-period source-weighted small-positive-frequency upper bound; stop refining cutoff error alone.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-ordinary-cut-all-slice-gibbs-compression.md",
-    "continuation/manuscript-partial-color/SEGRE-EQUIVARIANT-PRIORITY-2026-12-03.md",
-    "continuation/verify-ordinary-cut-gibbs-and-segre-character.mjs"
+    "continuation/2026-12-03-wilson-log-electric-cutoff-low-band-signed-windows.md",
+    "continuation/manuscript-partial-color/ACTUAL-TRANSFER-VS-HAMILTONIAN-CUTOFF-PRIORITY-2026-12-03.md",
+    "continuation/verify-log-electric-cutoff-signed-windows.mjs"
   ]
 }
