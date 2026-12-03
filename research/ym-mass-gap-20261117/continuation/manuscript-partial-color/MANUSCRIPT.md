@@ -69,7 +69,7 @@ For two antipodal split cuts with balanced signed half-kernel N_mid divided by Î
 
 An [averaged proper-color extension](AVERAGED-NONCOMMUTING-SOFT-COLOR-2026-12-03.md) allows a deterministic probability mixture of all the noncommuting proper-subset tests at each marked star. The high spectral average of those positive operators has a same-period Chernoff bound with no subset-count factor. This does not estimate the join of local ranges or assign simultaneous probabilities to incompatible outcomes.
 
-A separate [fixed SU(r) site-cut companion](SU-R-SITE-SOFT-COLOR-DELETION-2026-12-03.md) derives the original-period low-band and logarithmic-mark conclusions without a kinetic convolution square root. It does not extend the SU(2) midpoint kernel or the pinned continuum source to those groups.
+A separate [fixed SU(r) site-cut companion](SU-R-SITE-SOFT-COLOR-DELETION-2026-12-03.md) derives the original-period low-band and logarithmic-mark conclusions without a kinetic convolution square root. It does not extend the SU(2) compact midpoint kernel or the pinned continuum source to those groups. The [separate positive Gaussian midpoint](GAUSSIAN-AUXILIARY-MIDPOINT-SUR-2026-12-03.md) proves a quantitative auxiliary-cut deletion using a polar Haar readout for each fixed SU(r), while retaining the original Wilson marginal. This is an enlarged-space factorization, not a compact-group convolution square root.
 
 ## 3. Scientific boundary
 

@@ -15,3 +15,5 @@ Theorem 2 upgraded: [same-period rare Schatten norm and one half-step allocation
 Theorem 2 extension: deterministic probability mixtures of proper subsets within each star are allowed; the high spectral average can be deleted at the original period with exponential mark cost and no assignment-count penalty. This is not a join of the noncommuting local ranges. Priority unresolved.
 
 Group scope: site-cut proper-color deletion and same-period signed bounds now verified for each fixed SU(r), by the positive ordinary site-mask power and Weyl counting. No SU(r) kinetic-midpoint, continuum-source, or common physical threshold claim.
+
+Auxiliary cut: Gaussian temporal factorization (known) plus the gauge-equivariant polar Haar readout gives an internally checked SU(r) proper-color deletion and original-period Schatten estimate. This is not an identification with the compact midpoint or a pinned continuum result. Combined priority unresolved.
