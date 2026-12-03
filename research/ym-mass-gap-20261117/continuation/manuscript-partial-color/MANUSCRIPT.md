@@ -69,6 +69,8 @@ For two antipodal split cuts with balanced signed half-kernel N_mid divided by Î
 
 An [averaged proper-color extension](AVERAGED-NONCOMMUTING-SOFT-COLOR-2026-12-03.md) allows a deterministic probability mixture of all the noncommuting proper-subset tests at each marked star. The high spectral average of those positive operators has a same-period Chernoff bound with no subset-count factor. This does not estimate the join of local ranges or assign simultaneous probabilities to incompatible outcomes.
 
+A separate [fixed SU(r) site-cut companion](SU-R-SITE-SOFT-COLOR-DELETION-2026-12-03.md) derives the original-period low-band and logarithmic-mark conclusions without a kinetic convolution square root. It does not extend the SU(2) midpoint kernel or the pinned continuum source to those groups.
+
 ## 3. Scientific boundary
 
 The result removes specified soft proper-partial-color sectors, not high individual spins, and preserves actual light modes if present. The representation theorem shows Gauss neutrality alone does not force such a sector on any cut. No claim is made that the survivor subspace consists of low physical energies, that magnetic dynamics preserves it, or that the normalized trace overlaps it. No continuum construction, stronger inverse moment, or mass gap follows. A true gapless neutral comparator is compatible with these statements. See the separate literature, referee and readiness records.
