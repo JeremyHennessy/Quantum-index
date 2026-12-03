@@ -17,6 +17,7 @@
 - **Priority check:** [dual-loop variational formulation](DUAL-LOOP-VARIATIONAL-TRUNCATION-COMPARISON-2026-12-03.md) is genuine earlier gauge-invariant basis design, but does not imply the actual low partial-charge transfer deletion or signed source stability. Readiness B.
 - **Six-cut subfamily:** [five-point pullback](FIVE-POINT-TRIPLE-PULLBACK-AND-SIX-CUT-RANK-2026-12-03.md) identifies the original cut powers in P³ and proves rank 6R₃ for six cuts at n≥5k+4. Full ten-cut quarter rank and mixed pair/triple rank remain open.
 - **Six cuts at quarter scale:** [exact exponent-simplex interpolation](SIX-TRIPLE-CUTS-AT-GROWING-QUARTER-2026-12-03.md) strengthens directness to n>3k+2. The growing quarter regime is established for this subfamily, not all ten.
+- **Mixed geometric six-family:** [four star lines plus any two coordinate lines](FOUR-STAR-PLUS-TWO-LINE-RANK-2026-12-03.md) is direct at quarter cutoff. This does not change the numerical bound for the entire cut system.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
