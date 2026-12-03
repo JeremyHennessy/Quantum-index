@@ -1,0 +1,25 @@
+name: Read-only Yang-Mills hosted diagnostic
+on:
+  push:
+    branches:
+      - diagnostic/ym-live-companion-20261203
+permissions:
+  contents: read
+jobs:
+  hosted:
+    runs-on: ubuntu-latest
+    container: mcr.microsoft.com/playwright/python:v1.63.0-noble@sha256:72bd171a9ffc2b4b59532aaa6210e21014d07093120dc25528870c0b840da1f0
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --ignore-scripts
+      - run: node diagnostics/ym-live-20261203.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ym-live-hosted-diagnostic
+          path: diagnostics/receipts/
+          retention-days: 7
