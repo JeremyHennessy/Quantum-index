@@ -55,3 +55,5 @@ Full seam diagnostic: exact centre/sign separation is established prior art ([Al
 Full seam diagnostic: paired actual centre lifts give a same-period signed insertion bound on their dynamic disagreement walls. Local dual fillings and the centre orbit construction are established mathematical tools; no core novelty or physical neutral decay follows. The continuous orbit remains the target.
 
 Continuous-seam comparator: graph connection-Laplacian synchronization is prior mathematical structure ([Bandeira–Singer–Spielman, arXiv:1204.3873](https://arxiv.org/abs/1204.3873)). The branch's specific result is the actual conditional Wilson replica gradient and native signed step budget; no physical-size curvature lower bound or core manuscript originality is established.
+
+Conditional comparator: classical O(4) infrared order ([Fröhlich–Simon–Spencer, Theorem 2.3](https://math.caltech.edu/SimonPapers/65.pdf#page=3)) is an exact aligned Wilson normal-step rotor law. The branch comparison distinguishes special independent residual gauge stabilizers and nearby generic data. No originality claim for the infrared theorem or core manuscript change.
