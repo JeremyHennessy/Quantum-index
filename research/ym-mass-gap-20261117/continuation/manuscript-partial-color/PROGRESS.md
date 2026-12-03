@@ -29,3 +29,5 @@ Theorem 2 paired allocation: a single actual midpoint step can be replaced by R*
 Open-cube scope comparison: the actual weak-coupling singlet spectrum and source benchmark is separate from Theorem 2. Primary citations distinguish U(1) finite-clock Mehler, U(N) axial-gauge free energy, and periodic finite-coupling SU(2) spectrum. Not added as a novelty claim.
 
 Targeted adversarial Theorem 2 audit passed for gauge covariance and separated star cap geometry. The proof now states exact pivot and relative-coordinate gauge transformations, making fibre independence explicit. Whole-manuscript novelty and final independent verification remain open.
+
+Source application boundary: the same-period four-source budget can price both-high absolute-energy pairs by the square root of the source-free Gibbs tail. This is a classical Schatten allocation applied to full preserved windows; a disconnected genuine Wilson spectator test shows the tail cannot be deduced from normalized source data. It is not a new manuscript originality claim or a consequence of soft colour deletion alone.
