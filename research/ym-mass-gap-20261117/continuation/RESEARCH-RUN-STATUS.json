@@ -1,21 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T21:15:05.904Z",
-  "finished_utc": "2026-12-03T21:17:02.734Z",
-  "base_commit": "957445dccbad76b98c80fbb18fa4b92f78228a41",
+  "started_utc": "2026-12-03T21:29:29.038Z",
+  "finished_utc": "2026-12-03T21:31:28.663Z",
+  "base_commit": "bb6b596ab456ff5f10e4958211638d310faf0d94",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "In the actual filled periodic mirror seam only matching center charges appear on opposite seams. Independent copy twists separate winding in the original centered Gram expansion, and a thin spatial-slice bound prices it by the flux probability. Reconciled concurrent source-local score and spectator results. Contractible neutral propagation and physical smallness remain open.",
-  "verification": "Internal referee PASS for topology, Walsh inversion, Gram remainder and thin-slice bound; 2,340 exact identities, 83 XOR alias examples and three small-flux controls. Ordinary partition Fourier transformation attributed to primary literature.",
+  "summary": "The actual filled mirror Wilson seam has a reflected-source weighted local plaquette alignment bound. On a patch of j edges it implies conditional radial midpoint information O(j/beta) beyond retained exterior data, even under the qualified reflected weight. A coherent contractible-loop comparator has zero radial information but asymptotically recoverable directional sign. This is not a physical-scale trace bound.",
+  "verification": "Internal referee PASS on marked normalized likelihood/operator order and radial KL. 1,620 exact finite-group comparisons and 180 numerical finite-channel checks; neither is a continuum simulation.",
   "blockers": [
-    "No uniform physical bound on nontrivial flux probability or signed source norm.",
-    "Trivial center weight and physical stress-trace inverse moment remain unbounded."
+    "Angular collective covariances survive radial screening.",
+    "j/beta and normalized source amplitude do not control fixed physical patches, and no inverse moment is established."
   ],
-  "next_step": "Choose a source-local contractible loop test in the filled Wilson slab and control its true connected response beyond positive spectator background; keep any winding diagnostics separate.",
+  "next_step": "Test a genuine Wilson estimate on a specified contractible directional midpoint loop with the unchanged reflected source and retained exterior, without relying on radial alignment.",
   "evidence_paths": [
-    "continuation/2026-12-03-full-seam-matched-center-and-winding-gram.md",
-    "continuation/verify-full-seam-winding-gram.mjs",
-    "continuation/2026-12-03-full-seam-two-copy-connected-loop-certificate.md",
-    "continuation/2026-12-03-full-seam-local-scores-and-spectator-obstruction.md"
+    "continuation/2026-12-03-full-wilson-seam-radial-midpoint-screening.md",
+    "continuation/verify-wilson-seam-radial-channel.mjs",
+    "continuation/2026-12-03-full-seam-source-local-gaussian-regression.md"
   ]
 }
