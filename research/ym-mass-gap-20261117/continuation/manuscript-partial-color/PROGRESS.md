@@ -87,3 +87,5 @@ The three pair ranges within one fixed triple now have exact intersections and j
 Mixed-cut arithmetic: [exact pair/triple intersections](MIXED-SOFT-INTERSECTION-2026-12-03.md) reduce to a Clebsch–Gordan count with diminished labels and a crossing-dependent cutoff. At quarter cutoff crossing pair/triple ranges intersect trivially, not necessarily orthogonally. 288 characteristic-zero fixtures pass; no aggregate rank or originality upgrade.
 
 Geometric countercontrol: [crossing soft ranges with zero exact overlap nevertheless have cosine approaching one exponentially](MIXED-SOFT-PRINCIPAL-ANGLE-2026-12-03.md) at quarter cutoff. Group-averaged coherent intertwiners are established prior art. This excludes a dimension-only uniform contraction, not an interacting Wilson estimate.
+
+Primary comparison: [mixed-loop truncation and three-dimensional constructive scope](LITERATURE-MIXED-BASIS-AND-CONSTRUCTIVE-SCOPE-2026-12-03.md) checked. Exact character states separate loop angular labels from our local proper-subset projectors; the closest reviewed result in this basis is not an equivalent theorem. Readiness stays B.

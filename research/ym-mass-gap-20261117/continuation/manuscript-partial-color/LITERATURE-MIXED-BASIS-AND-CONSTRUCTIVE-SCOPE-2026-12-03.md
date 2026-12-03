@@ -1,0 +1,28 @@
+# Primary-source comparison: mixed loop truncation and constructive short-distance controls
+
+December 3, 2026. Internal manuscript audit. We inspected full accessible author papers at the locators below; this is a comparison of precise stated results, not an external peer review or a complete priority certificate.
+
+## Gauge-compatible mixed basis versus low proper-subset deletion
+
+[Bauer, D’Andrea, Freytsis, and Grabowska, *A new basis for Hamiltonian SU(2) simulations*, arXiv:2307.11829](https://arxiv.org/pdf/2307.11829) use the continuous-time lattice Hamiltonian in maximal-tree gauge. Relevant comparisons:
+
+- [§III.A, Eq. (57)](https://arxiv.org/pdf/2307.11829#page=8): link matrix elements use ordinary Clebsch–Gordan factors, and the conventional electric truncation keeps low individual link irreps. Both are established inputs; neither is a low diagonal subset cutoff.
+- [§IV, Eqs. (76)–(89), (93), (99)–(100) and Fig. 7](https://arxiv.org/pdf/2307.11829#page=13): the mixed loop basis separates the conjugation axis harmonics from a radial angle discretization with coupling-dependent range. The single-plaquette physical residual constraint is ℓ=0 in Eq. (93); it is not a rule suppressing low proper charges. The one-plaquette check compares finite truncations to an analytic benchmark; this is not a uniform spectral-projection estimate over volume, coupling and an entire low band.
+- [§V and §VI](https://arxiv.org/pdf/2307.11829#page=22): the authors give a multiple-plaquette open-boundary formulation and address residual global gauge geometry; the detailed numerical check is single-plaquette. Eqs. (145)–(164) split shape and orientation in selected coordinates; the closing discussion identifies two-plaquette algebra explicitly evaluated. Their resulting loop angular labels, and radial resolution, are not the local recoupled highest weight of selected incident Wilson links.
+- [Manuscript Theorem 2](MANUSCRIPT.md#2-compact-wilson-soft-proper-subset-deletion) instead controls the effect of low proper-diagonal color projections in the original periodic isotropic transfer. It preserves an actual finite low band and regulates signed insertions at the same original period. The operator, truncation direction, geometry, and stated error are substantively different, not just notation or gauge choice. Gauge-compatible spectral/basis truncation in general must be credited as known. Finding no matching theorem in the reviewed paper does not establish originality.
+
+### Exact witness that the angular labels are different
+
+Use the [three square loops meeting only at the root](MANUSCRIPT.md#1-exact-surviving-intertwiner-dimension-bound). Removing one edge from each leaves a rooted tree, which can be extended to a spanning tree. The three loop coordinates are the fundamental holonomies H_i (up to orientation and common conjugation). With equal label n on the loops and other labels trivial, use the normalized state ∏_i χ_n(H_i). Each character is individually conjugation invariant, so all three loop angular labels are exactly ℓ_i=0 **before radial digitization**, for every n. At the root the state is the product of three unit singlet cups: traversing each loop contracts exactly the two corresponding endpoints into a normalized invariant.
+
+An intraloop pair has highest weight zero identically. For a fixed interloop pair the reduced state is I/(n+1)²: each leg of an independent unit singlet cup is maximally mixed. With inclusive highest-weight cutoff J∈[0,2n], the squared mass of that projection is therefore exactly
+```
+Σ_(i=0)^floor(J/2) (2i+1)/(n+1)² = (floor(J/2)+1)²/(n+1)².
+```
+In particular for J/n→1/4 the mass tends to 1/64 despite all three loop angular labels being zero. Holding the same interloop pair and tree fixed, compare with a lower radial label n' with 2n'≤J, when the mass is 1 and the angular profile is again all zero. This distinguishes the projector observables, not the radial digitization error or the energy of either state. Independently checked against the endpoint contraction and exact highest-weight parity.
+
+## Short-distance constructive comparison
+
+[Aronow and Lopatto, Part V, manuscript v1](https://hexagonmath.org/pdf/2610.00512v1#page=1) report an internally LLM-audited, not human-expert-verified, three-dimensional fixed-torus analysis. [Theorems 32.8 and 32.13 and Lemma 32.10](https://hexagonmath.org/pdf/2610.00512v1#page=58) concern Gaussian short-distance circulations on the conditioned construction, their continuum Wilson loop deficit law, and asymptotic independence of test functions from a declared fixed number q of coarse steps. Constants need not be uniform in q. [Theorem 35.4 and Remark 35.5](https://hexagonmath.org/pdf/2610.00512v1#page=184) address normalized normal fluctuations on regular commuting-holonomy patches with continuum before weak-coupling limits; the remark leaves the tangential marginal unidentified. These are closely related constructive tools, but neither result is a cutoff of the four-dimensional physical Wilson transfer, a uniform all-retained-exterior estimate, or an inequality for the signed normalized complete trace at long distance. In particular fixed-q conditioning is a useful model for comparison, not a license to take q along refinement without constants. The audit checks these scopes, not the full manuscript proof.
+
+**Assessment:** core operator theorem remains potentially original but unconfirmed. The angular witness is a direct application of established character/spin-network facts, not proposed as a standalone originality result. Readiness remains B. No claims of external validation or long-distance decay.
