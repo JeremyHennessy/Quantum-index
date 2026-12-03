@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T20:30:44.116Z",
-  "finished_utc": "2026-12-03T20:34:14.694Z",
-  "base_commit": "8221e007ffb356db10866171b6081eb97dbcbf37",
+  "started_utc": "2026-12-03T20:44:33.778Z",
+  "finished_utc": "2026-12-03T20:47:09.289Z",
+  "base_commit": "6832f795f30d24c41c58d0dc2a051b8a8f55ff1a",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Bounded the aggregate charged thermal weight on an actual zero-magnetic Wilson interface. For a wholly internal signed source, the spectator block cancels exactly in neutral energy-difference tests, with a superpolynomial charged correction at fixed physical period. Also established restricted quadratic weak-activation path comparisons.",
-  "verification": "Independent internal referee passed the conditional twist, center averaging, signed spectator cancellation and weak-activation operator estimates. 361 exact spectral checks and 200 explicit sign averages passed. Concurrent three-time certificate preserved.",
+  "summary": "Independently verified the concurrent Wilson conditional rectangle Hessian. Strengthened its pointwise nonseparability with a quantitatively nonzero averaged covariance Hessian for a microscopic mirror witness in actual fully interacting Wilson side blocks.",
+  "verification": "Independent internal referee passed conditional normalization, quaternion factor, signed covariance and shorter-arc errors. 120 exact quaternion cases; averaged lower bound proved from conditional single-link variance.",
   "blockers": [
-    "Full magnetic activation regenerates crossing charges and can transmit surviving neutral source information.",
-    "The remaining left-block source-local thermal-to-vacuum error and infrared stress inverse moment are unproved."
+    "The microscopic rectangle witness is not the physically normalized signed stress source.",
+    "Need centered short-rectangle bounds for the physical source and nonperturbative or summable control when restoring the full magnetic seam."
   ],
-  "next_step": "Analyze the term from genuinely neutral centered returns at a nonzero seam using the paid charged thermal estimate; do not treat weak-activation comparison as full coupling.",
+  "next_step": "Test whether actual source-weighted centered short rectangles carry an extra scaling power beyond the nonzero microscopic lower bound.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-interface-charged-period-tail-and-spectator-cancellation.md",
-    "continuation/verify-wilson-interface-charged-period-tail.mjs"
+    "continuation/2026-12-03-wilson-thermal-neutral-interface-covariance-hessian.md",
+    "continuation/verify-wilson-thermal-neutral-interface-hessian.mjs",
+    "continuation/2026-12-03-wilson-neutral-seam-rectangle-hessian.md"
   ]
 }

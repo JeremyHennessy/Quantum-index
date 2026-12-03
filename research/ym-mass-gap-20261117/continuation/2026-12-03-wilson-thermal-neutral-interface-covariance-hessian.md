@@ -1,0 +1,26 @@
+# An averaged Wilson witness for the neutral seam covariance Hessian
+
+December 3, 2026 • Track A / C,D1. The concurrent [neutral seam rectangle Hessian](2026-12-03-wilson-neutral-seam-rectangle-hessian.md) has the same underlying conditional identity, independently recovered and checked here. Its four-history construction establishes pointwise nonseparability but does not weight the histories by the actual Wilson law. This note adds an averaged, quantitatively nonzero covariance witness with fully interacting internal blocks; it does not claim priority or duplicate the conditional derivation.
+
+## Review of the conditional input and error used here
+
+At the [zero magnetic seam](2026-12-03-wilson-interface-charged-period-tail-and-spectator-cancellation.md), keep every kinetic link and the full internal spatial actions. Let the seam path tilt be exp(tX), X=β Σ_p w_p Σ_i W_(p,i), with distinct unordered crossing masks. Whole-trajectory center flips make E[X|Y]=0 given internal histories Y, and distinct-mask terms vanish from U=E[X²|Y]. For the shorter cyclic arc k between i,j, the underlying conditional return for one face is κ_1^(2k) R_L R_R/4 with uniform additive error O(r^(N−k)). Here R_L,R_R are the actual normalized real traces of the two side rectangles; the discarded long arc is estimated by its twisted Peter–Weyl tail, not set to zero without error. Independent internal review verified the quaternion Haar factor 1/4, conditional denominator, both possible orientations and exact cardinality scopes.
+
+For separately integrable internal F_L,F_R, the true covariance C(t) has zero first derivative and C''(0)=Cov_0((F_L−E_0F_L)(F_R−E_0F_R),U). With true independent block expectations on the right, the comparison gives
+```
+C''(0) = (β²/4) Σ_p w_p² Σ_(i,j) κ_1^(2k)
+       Cov_L(F_L,R_(L,p;i,j)) Cov_R(F_R,R_(R,p;i,j))
+       + Error,
+|Error| ≤ C β² (Σ_p w_p²)
+  [N² r^(N/2) + N(1+β) M r^N] E_L|F_L| E_R|F_R|.
+```
+For the refinement in the second error term, replace U first (error by its uniform wrapped-kernel bound), then compare the actual marginal to the product law in the leading term using its relative density bound O(Mr^N). The leading sup norm costs N(1+β), not N², since Σ_(i,j) κ_1^(2k) ≤ N(1+2κ_1²/(1−κ_1²)). Centered raw moments are expanded before the law change, costing only the product absolute L¹ norms. This is under small r^(N/2) and M r^N, with M the number of crossing edges. Equal-time terms vanish only in the leading covariance. Contributions from k≥ceil(δ/a), δ>0 fixed, have the corresponding geometric suppression exp(−cδ/(aβ)). Neither law comparison nor this tail implies suppression of short rectangles for the physically normalized source.
+
+## Actual averaged nonzero witness
+
+For mirrored identical interacting blocks, restore one face direction w_p=1 and choose F_L,F_R to be the corresponding bare k=1 temporal rectangle at time 0. Under the true separate side path laws every leading product is a square. The (0,1) term is the square of a variance, each variance at least c/(1+β)² uniformly in the side volume. Indeed condition on all but one of the four distinct links of that temporal plaquette. Its exact conditional Wilson law has Haar density proportional to exp(b x), with x the component along a unit quaternion and 0≤b≤6β (the sum of at most six unit staples). The plaquette observable is a unit linear component. For b≥2 the radial coordinate y=1−x has density proportional to exp(−by)sqrt(y(2−y)) on [0,2], with normalizer at most C b^(-3/2). The disjoint intervals [1/(4b),1/(2b)] and [1/b,5/(4b)] each have probability bounded below by a fixed constant. Two independent draws give Var(x)≥c/b²; the first interval gives perpendicular eigenvalues E(1−x²)/3≥c/b. For b≤2 the Haar likelihood is bounded above and below. Radial and transverse cross terms vanish by symmetry, proving the uniform bound in every unit direction. Conditional variance then lower-bounds full variance. This proof uses the usual [compact Bessel/Haar convention](https://dlmf.nist.gov/10.32.E2), not an independence approximation to the Wilson fields.
+
+On fixed physical period pages at logarithmic running β≥1, κ_1≥κ_1(1)>0 and the wrapped error is smaller than the displayed one-term bound, so C''(0)≥c/(1+β)² for small mesh. At each such regulator the actual covariance increases over its zero-activation value for sufficiently small nonzero t by analyticity and C'(0)=0. No uniform nonzero activation interval, continuum physical covariance lower bound, or scalar stress amplification conclusion follows.
+
+
+The result rules out a uniform inference from a small charged winding trace to negligible **averaged** neutral covariance, even with the original full actions within the two blocks. It does not estimate the complete signed stress source, quantify a uniform finite activation range, or imply a physical gap. To progress at full activation one must price the covariance products for the actual normalized source and control higher orders or use a nonperturbative mechanism. [Fixture](verify-wilson-thermal-neutral-interface-hessian.mjs) verifies 120 exact quaternion moment identities supporting the previously independently reviewed conditional algebra. No numerical Wilson claim or external peer review is made.
