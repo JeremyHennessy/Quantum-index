@@ -4,6 +4,7 @@
 - **Operator:** fresh end-to-end referee pass on the claimed compatible isotropic SU(2) pages. Retain exact source and projector/geometry restrictions. Midpoint appendix included.
 - **Additive symmetry companion:** [all-isotype lower bound and periodic scalar embedding](SYMMETRY-ISOTYPE-SURVIVORS-2026-12-03.md), independently checked. The frozen theorem text and readiness category are unchanged.
 - **Priority:** the [concentrated theorem-by-theorem audit](PRIORITY-DECISION-2026-12-03-1540UTC.md) identifies nontrivial candidate extensions, not certified priority. Readiness B remains.
-- **Next:** test a precise equivalence with growing powers of Segre collision ideals and seek closer quantitative proper-subset transfer precedents, without modifying the frozen text. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
+- **Collision ideal audit:** [exact equivalence](SEGRE-COLLISION-IDEAL-IDENTIFICATION-2026-12-03.md) to single-plane divisorial and single-node ideal-sheaf sections follows from classical geometry and representation theory. Ordinary homogeneous powers and sheaf sums are not interchangeable with the finite-degree range sum.
+- **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
