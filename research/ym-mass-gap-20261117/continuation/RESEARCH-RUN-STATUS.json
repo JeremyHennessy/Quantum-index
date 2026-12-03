@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T21:29:29.038Z",
-  "finished_utc": "2026-12-03T21:31:28.663Z",
-  "base_commit": "bb6b596ab456ff5f10e4958211638d310faf0d94",
+  "started_utc": "2026-12-03T21:45:26.553Z",
+  "finished_utc": "2026-12-03T21:48:06.016Z",
+  "base_commit": "01406a73f798d5e0f3b08b94347a13411a97c8c9",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The actual filled mirror Wilson seam has a reflected-source weighted local plaquette alignment bound. On a patch of j edges it implies conditional radial midpoint information O(j/beta) beyond retained exterior data, even under the qualified reflected weight. A coherent contractible-loop comparator has zero radial information but asymptotically recoverable directional sign. This is not a physical-scale trace bound.",
-  "verification": "Internal referee PASS on marked normalized likelihood/operator order and radial KL. 1,620 exact finite-group comparisons and 180 numerical finite-channel checks; neither is a continuum simulation.",
+  "priority": "Track B priority and C/D1 reconciliation",
+  "summary": "Constructed a six-leg Gauss singlet for either fixed recoupling-tree topology that passes every fixed tree high-cut test but has at least 95.36% or 96.64% liminf overlap with an omitted exact singlet at quarter cutoff. Distinguished classical virtual point splitting. Reconciled additive Track A angular comparison and genuine interior Wilson Schwinger–Dyson replacement without treating either as decay.",
+  "verification": "Separate internal reviewer checked both trees and refinements. Exact Casimir fixtures: 24 hard/crossing tests, 72 soft marginals, 48 intersections and 9 exact path probabilities. Primary prior work §V.A and §VI verified. Checked sign and scope of interior generator identities; not external review.",
   "blockers": [
-    "Angular collective covariances survive radial screening.",
-    "j/beta and normalized source amplitude do not control fixed physical patches, and no inverse moment is established."
+    "Kinematic crossing overlap says nothing about the actual low physical transfer weight or priority.",
+    "No upper bound on retained relative-staple response or the inverse moment."
   ],
-  "next_step": "Test a genuine Wilson estimate on a specified contractible directional midpoint loop with the unchanged reflected source and retained exterior, without relying on radial alignment.",
+  "next_step": "Test whether repeated interior-link Schwinger–Dyson replacement yields genuine attenuation of a separated signed relative-staple loop response, rather than only moving it.",
   "evidence_paths": [
-    "continuation/2026-12-03-full-wilson-seam-radial-midpoint-screening.md",
-    "continuation/verify-wilson-seam-radial-channel.mjs",
-    "continuation/2026-12-03-full-seam-source-local-gaussian-regression.md"
+    "continuation/manuscript-partial-color/VIRTUAL-TREE-CROSSING-SINGLET-PRIORITY-2026-12-03.md",
+    "continuation/verify-virtual-tree-crossing-singlet.mjs",
+    "continuation/2026-12-03-full-seam-quadratic-angular-loop-comparison.md",
+    "continuation/2026-12-03-wilson-interior-staple-moment-elimination.md"
   ]
 }
