@@ -1,7 +1,9 @@
 # Track B progress
-Counting: exact parity ranks checked, 50.846% baseline reproduced, 53.776% first matching floor verified independently. The [two-sided bracket result](NONCROSSING-UPPER-2026-12-03.md) improves the floor to 56.706% and gives an 82.813% ceiling at quarter cutoff. The exact full range rank is unknown. Cubic embedding qualified.
+Counting: exact parity ranks checked, 50.846% baseline reproduced, 53.776% first matching floor verified independently. The [two-sided bracket result](NONCROSSING-UPPER-2026-12-03.md) improves the floor to 56.706% and gives an 82.813% ceiling at quarter cutoff. The exact full rank has no uniform formula; the [all-cut fixture](EXACT-ALL-CUT-RANK-2026-12-03.md) now computes selected finite cases by characteristic-zero bracket elimination. Cubic embedding qualified.
 Operator: scope frozen around soft proper-subset deletion, true-band preservation and properly allocated periodic signed traces. The [marked midpoint action-tail module](MIDPOINT-ACTION-PROOF-2026-12-03.md) is extracted and independently checked. Classical inputs explicitly retained. [Theorem 2](MANUSCRIPT.md#2-compact-wilson-soft-proper-subset-deletion) now states and proves the finite-regulator low-band and same-period deletion inequalities in one place; the independent audit specified the exact geometry, real blank versus even signed Schatten exponents, and normalization.
 Originality: first primary reference matrix complete, broader audit unresolved.
 Readiness B. Next decisive work: compare the complete Theorem 2 statement against the strongest prior compact-transfer results and verify its final text with a separate adversarial pass. No novelty claim.
 
 Unequal-label robustness: both strengthened limiting bounds survive n_i=n+o(n) with mixed parity and even total. Exact finite-label certificates reproduced by distinct calculations; the physical band still has no demonstrated concentration in these carrier regimes.
+
+Priority audit: the single-cut ideal characterization is a direct classical determinantal result. Overlapping powered proper-column ideals need a distinct simultaneous calculation; novelty remains unresolved.
