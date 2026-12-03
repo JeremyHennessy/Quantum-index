@@ -11,3 +11,12 @@
 | Non-Abelian dual signs | [Cherrington–Christensen–Khavkine](https://arxiv.org/abs/0705.2629), dual amplitudes and simulation sign treatment | Generic signed spin-foam weights are established. The separate exact cube cycle does not belong in this manuscript unless it proves a needed stronger statement. |
 
 Open: more complete prior-art search for joint recoupled soft channels and simultaneous rank bounds, lecture/primary provenance for isotropic positivity and midpoint roots, and comprehensive comparison with constructive renormalization. Do not claim novelty based on absence of an exact phrase. Date-stamped internal audit only.
+
+## Follow-up comparisons, December 3
+
+| Classical ingredient | Exact locator | Finding |
+|---|---|---|
+| Nonnegative Wilson kinetic half-root | [Kent, PLMS 35 (1977), 359–384](https://doi.org/10.1112/plms/s3-35.2.359); [Baringhaus–Grübel, §3.3, Remark 17, (44)–(45)](https://link.springer.com/article/10.1007/s00362-023-01393-5) | The full follow-up reconstructs spherical convolution and Kent’s Brownian mixture at positive random times. At S³ the radial law equals SU(2) central convolution, giving the exact positive root. Previously established/direct consequence; Kent’s full primary text was not available in this pass. Theorem 16 concerns a process whose marginals remain inside the variable-parameter vMF family; that no-go does not contradict convolution divisibility at fixed β. |
+| Proper diagonal charge as an internal recoupling variable | [Zache, González-Cuadra and Zoller, arXiv:2304.02527v2](https://arxiv.org/html/2304.02527), Model and truncation, Fig. 1(b,d), Eqs. (1), (6) and Appendix A | Point splitting an ordinary SU(2) KS four-valent singlet produces the partial-spin internal edge; F-moves relate recouplings. Their upper q-deformed truncation changes fusion data and is not deletion of low proper-subset color in actual isotropic Wilson transfer. The recoupling geometry is classical and not the candidate. |
+
+The potentially original statement is therefore the quantitative actual midpoint suppression with proper-subset geometry, and its whole-band and signed-window consequences. No confirmed priority result.
