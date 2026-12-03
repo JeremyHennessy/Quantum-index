@@ -77,3 +77,5 @@ Full-coupling conditional loop comparator: [Benassi–Ueltschi, Proposition 6.1]
 Loop feature comparison: deletion/insertion of isolated short wires gives an exact conditional birth law under diagonal wire tilts and hence a Hellinger loss after cancelling both endpoint self-kernels. The source-weighted adjacent mismatch exception is separately paid at the original period. No claim of physical contraction or new core manuscript theorem follows.
 
 Relative-kernel limitation: the actual microscopic comparison gives an extensive trace-to-top ratio and an exact blocked bridge affinity, not physical-gap or temperature shortening control. This is a scope clarification, with an explicit positive-transfer countermodel; manuscript novelty remains unresolved.
+
+Full physical-slab discrete comparison: the genuine restored seam sign mask now has an operator-norm and same-period signed comparison through O(1/a) blank steps. Its kernel need not be PSD, so ordered positive-band and smooth-filter comparisons are explicitly distinguished. This does not scope in an angular or mass-gap theorem and does not change originality readiness.
