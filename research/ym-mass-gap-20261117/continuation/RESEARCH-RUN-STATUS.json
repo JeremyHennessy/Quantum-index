@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T22:30:21.551Z",
-  "finished_utc": "2026-12-03T22:32:32.198Z",
-  "base_commit": "0ce27e6672557a88e8f7a7110dc25767a9630c5b",
+  "started_utc": "2026-12-03T22:44:36.206Z",
+  "finished_utc": "2026-12-03T22:46:24.147Z",
+  "base_commit": "299c5d05ec387bdf6463ef41e95b1d1d6fb7900e",
   "disposition": "advance",
-  "priority": "C",
-  "summary": "For two partly overlapping bare Wilson loops with private retained detour hinges, the original compact law pays a reflected-source bound proportional to exp(-c M/beta^2). Matched identical gaps preserve a 1/4 singlet term, so counting length alone cannot suppress a neutral pair.",
-  "verification": "Internal referee checked spectral decomposition, two-factor norm loss, private-hinge geometry and original-law averaging. 29,376 numerical norm fixtures and 72 exact geometry checks. No continuum simulation.",
+  "priority": "C/D1",
+  "summary": "Exact Wilson one-layer conditional Haar approximation shows that all integrable same-word local benchmarks cancel against a centered separated source, including the surviving 1/4 singlet of the square. A common segment shared by mismatched loops instead leaves a nonconstant retained relative Gram. Reconciled concurrent conditional strip result as a side-exterior reduction, not ambient decay.",
+  "verification": "Independent internal referee PASS on conditional convolution, density tail, signed connected subtraction and common-transport Gram. 64 exact finite-group Haar averages and 84 exact convolution identities. No continuum or external verification.",
   "blockers": [
-    "The complete normalized stress source is not identified with these unequal bare loop pairs.",
-    "Identical paths and other coherent invariant pieces remain, and division by perimeter factors is not justified."
+    "No general control of the retained relative Gram or side-field means of original Wilson sources.",
+    "No established native stress expansion and size budget or critical inverse moment."
   ],
-  "next_step": "Identify which same-path singlet contributions cancel, if any, under an actual normalized signed connected response, before attempting a physical-scale upper bound.",
+  "next_step": "Choose an actual normalized trace stencil and determine which relative-loop or side-field terms survive rather than estimating constants that already cancel.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-singlet-triplet-detour-damping.md",
-    "continuation/verify-wilson-singlet-triplet-detour.mjs",
-    "continuation/2026-12-03-uniform-wilson-polynomial-multihit-block.md"
+    "continuation/2026-12-03-wilson-matched-word-haar-and-retained-gram.md",
+    "continuation/verify-wilson-matched-word-haar.mjs",
+    "continuation/2026-12-03-wilson-connected-strip-physical-endpoint-screening.md"
   ]
 }
