@@ -26,3 +26,5 @@ The [fixture](verify-exact-all-cut-rank.mjs) enumerates all loopless six-vertex 
 | (2,3,3,4,4,4) | 1 | 36 | 36 | 0 |
 
 For n=4 the strengthened matching-relation lower of ten is attained. The n=5 to n=6 jump is not an asymptotic trend: inclusive K=1 admits weight 1 for odd triple sums and only weight 0 for even ones. Finite projected ranks neither identify actual physical states nor give large-label sharpness. The naive enumeration deliberately stays small. The quotient identity may support a future multigraded algorithm for overlapping powered ideals; no such asymptotic result or external review is claimed.
+
+A separate [compact-chart calculation](FIXED-CUTOFF-PAIR-RANK-2026-12-03.md#larger-exact-finite-checks-with-a-different-route) now gives independently reproduced all-cut rows at n=8,10,12,14 and also their pair-only ranks. It gives no exact all-cut asymptotic statement.

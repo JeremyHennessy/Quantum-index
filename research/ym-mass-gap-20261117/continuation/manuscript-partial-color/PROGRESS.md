@@ -17,3 +17,5 @@ Theorem 2 extension: deterministic probability mixtures of proper subsets within
 Group scope: site-cut proper-color deletion and same-period signed bounds now verified for each fixed SU(r), by the positive ordinary site-mask power and Weyl counting. No SU(r) kinetic-midpoint, continuum-source, or common physical threshold claim.
 
 Auxiliary cut: Gaussian temporal factorization (known) plus the gauge-equivariant polar Haar readout gives an internally checked SU(r) proper-color deletion and original-period Schatten estimate. This is not an identification with the compact midpoint or a pinned continuum result. Combined priority unresolved.
+
+Pair rank: the fixed-cutoff exact formula 15R₂−45J₂+15J₃ holds for n+1>80(q+1)² by low-pair overlap and a direct matching decomposition. Larger exact all-cut samples n=8,10,12,14 independently reproduced; quarter-cutoff asymptotics and priority remain open.
