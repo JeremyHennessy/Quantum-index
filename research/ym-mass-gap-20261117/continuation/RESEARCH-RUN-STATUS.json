@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-03T18:20:06.893Z",
+  "finished_utc": "2026-12-03T18:29:58.385Z",
+  "base_commit": "80b583b7466e11ee9b6e9e0d48f0baf4a50ab01f",
+  "disposition": "advance",
+  "priority": "Track B: SU(2) simultaneous soft-cut survivors",
+  "summary": "An internal referee verified the full perfect-matching relation bound. The asymptotic overall survivor lower bound at quarter cutoff rises to 229/384; the frozen manuscript and upper bound are unchanged. No physical mass-gap advance is claimed.",
+  "verification": "Independent proof review and exact-arithmetic check at n=2048; near-equal labels checked via shifted lattice counts. External priority remains unresolved.",
+  "blockers": [
+    "The overall all-cut rank remains unresolved.",
+    "The surviving neutral sector is not controlled by this dimension bound; the physical stress-trace inverse moment remains open."
+  ],
+  "next_step": "Return to the interacting low-frequency signed stress source: test whether its original-period local spectral weight can be bounded without discarding retained exterior means.",
+  "evidence_paths": [
+    "continuation/manuscript-partial-color/FULL-MATCHING-RELATION-REFEREE-2026-12-03.md",
+    "continuation/PROOF-OBLIGATION-REGISTER.md"
+  ]
+}
