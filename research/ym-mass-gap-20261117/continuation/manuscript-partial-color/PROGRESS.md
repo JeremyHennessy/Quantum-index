@@ -65,3 +65,5 @@ Typical-seam curvature benchmark: native signed mask bounds plus good-anchor Poi
 Deterministic limitation: two noncommuting boundary fields, each with a c/beta covariant floor and thermal plaquette costs, can give exact global rotor minimizers with continuous inequivalent orientations. Do not interpret geometric spectral control as a full conditional operator convexity result or as evidence about manuscript originality.
 
 Continuous-seam benchmark: the actual fixed-graph anchored rotor law exhibits fluctuation-induced orientation selection via an explicit cross Green determinant coefficient. General order-by-disorder determinant selection is established ([Villain et al., J. Physique 41 (1980)](https://web.physics.ucsb.edu/~phys220/spring2012/villain1980.pdf)); the Wilson-specific conditional calculation does not change the central manuscript assessment.
+
+Repeated circulation diagnostic: a true Wilson Hessian determinant has a volume-uniform extensive orientation term by its bounded-gradient form and cross-plane Green comparison. The missing compact anharmonic control is explicit; this is not a continuum application or a core manuscript originality finding.
