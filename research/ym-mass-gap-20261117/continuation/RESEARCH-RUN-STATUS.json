@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T18:30:07.216Z",
-  "finished_utc": "2026-12-03T18:32:53.947Z",
-  "base_commit": "c8a741d09b4ad4d80aae345db9dd04906e9cc420",
-  "disposition": "falsified",
-  "priority": "D1: source-specific low-energy spectral weight",
-  "summary": "A fixed-source, uniformly positive gapped Markov transfer refutes upgrading the lower inverse moment by generic positivity or mixing at fixed original thermal period. No claim is made about divergence in Wilson theory.",
-  "verification": "Exact four-state diagonalization and semigroup minorization; 16 executable matrix fixtures. Orthogonal plateau subtraction and spectator cancellation checked.",
+  "started_utc": "2026-12-03T18:45:01.340Z",
+  "finished_utc": "2026-12-03T18:47:51.941Z",
+  "base_commit": "e37f512689dd54ae0254fdb1adf129684a8c4d09",
+  "disposition": "advance",
+  "priority": "Track A: D1 source symmetry control, fixed Wilson regulator",
+  "summary": "A local cubic-scalar Wilson plaquette marker has a genuine positive excited-to-excited Bohr contribution on fixed large even tori at strong lattice coupling. Spatial averaging would remove this transition. The full stress trace remains unbounded.",
+  "verification": "Independent internal referee checked the finite-volume no-wrap coefficient transfer from Münster, true spectral ratio, and local 12-plaquette Fourier factor; 36 algebra fixtures.",
   "blockers": [
-    "Need a Wilson-specific bound on near-degenerate excited-state source weight at physical scale, or a compatible vacuum-first argument."
+    "No control of the normalized signed stress trace or uniform remainder through fixed physical scale.",
+    "No source-weighted bound for the surviving neutral sector."
   ],
-  "next_step": "Check which already verified native stress-source identities constrain near-degenerate excited-state matrix elements beyond positivity and the lower moment.",
+  "next_step": "Leave fixed-order benchmarks; investigate original-period high common-energy suppression for a physically normalized trace through a genuinely source-local mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-03-flat-rate-markov-ward-order-bohr-control.md",
-    "continuation/verify-flat-rate-markov-ward-order-bohr.mjs"
+    "continuation/2026-12-03-no-wrap-cubic-scalar-positive-bohr.md",
+    "continuation/verify-no-wrap-cubic-scalar-positive-bohr.mjs"
   ]
 }
