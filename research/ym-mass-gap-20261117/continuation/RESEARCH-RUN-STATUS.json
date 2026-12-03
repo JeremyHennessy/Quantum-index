@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T19:29:55.591Z",
-  "finished_utc": "2026-12-03T19:32:03.019Z",
-  "base_commit": "5562e1686e7ace3fee95d7f0bb3e3093b0f84e45",
+  "started_utc": "2026-12-03T19:45:53.704Z",
+  "finished_utc": "2026-12-03T19:48:13.205Z",
+  "base_commit": "ef60ce88c668f3acaf84f3317625b695f1c86254",
   "disposition": "advance",
-  "priority": "Track A C/D1: collective local electric tails without global Gibbs tightness",
-  "summary": "A new independently checked collective moment bound controls rare high electric labels at ordinary cuts of the complete signed Wilson measurement, including both ends when two blank steps fit. The labels are not physical energies.",
-  "verification": "Independent technical referee passed; ordinary-cut exact fixture rerun, plus 257 exact second moments, 2056 character checks and 238256 exact two-cut allocations.",
+  "priority": "C/D1 and Track B",
+  "summary": "Verified original-period Gibbs normalization and one-slice state bounds after compressing all spatial Wilson links at logarithmic electric labels on fixed physical tori. Explicit countermodel rules out inferring preservation of the physical low band from these bounds. Attributed exact ambient Segre isotype counts as a direct prior-art consequence.",
+  "verification": "Independent compact-operator referee passed. 1,600 exact matrix compression fixtures and 770 exact character comparisons passed; primary invariant-ring presentation checked.",
   "blockers": [
-    "Physical propagation of the retained neutral sector remains unpaid.",
-    "No link from the joint electric tail to the missing normalized stress-trace inverse moment has been proved."
+    "Gibbs closeness does not pay the physically normalized signed stress-trace small positive frequency windows or the missing inverse moment.",
+    "Mixed moving-degree survivor ranks and interacting-deletion priority remain unresolved."
   ],
-  "next_step": "Use the verified cut tail to isolate the retained neutral source; seek an actual transfer-dynamical estimate rather than tightening the electric tail.",
+  "next_step": "Test source-resolved loss across neighboring physical energy windows under compression using the complete signed normalized Wilson packet.",
   "evidence_paths": [
-    "continuation/2026-12-03-native-collective-electric-moment-ordinary-cuts.md",
-    "continuation/verify-native-collective-electric-moment.mjs"
+    "continuation/2026-12-03-wilson-ordinary-cut-all-slice-gibbs-compression.md",
+    "continuation/manuscript-partial-color/SEGRE-EQUIVARIANT-PRIORITY-2026-12-03.md",
+    "continuation/verify-ordinary-cut-gibbs-and-segre-character.mjs"
   ]
 }
