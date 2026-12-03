@@ -1,0 +1,50 @@
+# Actual Wilson neutral covariance contracts across a chain of single-plaquette bottlenecks
+
+December 2, 2026 UTC. This bounds an **off-diagonal connected part** under the true interacting Wilson law, rather than an additional observation of a long trunk after revealing short-cycle labels. It applies at fixed physical separation in the native SU(2) cutoff regime. It leaves the covariance of the exterior-conditioned means unpaid, and does not bound the full stress trace.
+
+## An actual chain with all interior Wilson terms retained
+
+In a finite native periodic four-dimensional page, leave a specified active set of raw links and condition every other link to its actual exterior value. Consider an embedded **open** order of disjoint blocks of active links. Require that each ordinary Wilson plaquette use active coordinates in at most one block or two adjacent blocks; there is no unconditioned alternate periodic route around the chain. Each block and the exterior can be arbitrary. Write b_i for the number of actual plaquettes meeting both block i and block i+1. Within each block all compact loops and interactions are retained, with no approximation or Gaussian choice of links.
+
+A concrete example is a line of positive direction-d links V_i at consecutive propagation coordinates n_i along n≠d, otherwise fixed transverse coordinates. Adjacent active links are opposite edges of one Wilson (n,d) plaquette and no other ordinary face uses both. Break the line into an open interval; keep the normal connectors and all other links exterior. Every interface then has b_i=1. The conditional probes can include several overlapping **closed neutral plaquette/staple cycles** touching a few consecutive active links, such as the exact [normalized star energies and their local neutral means](2026-12-02-actual-neutral-star-collective-variance-lower.md) wherever their active dependencies lie. These are not colored open line probes. General blocks can include fully active compact cycle cells as long as the same stated interface geometry holds; the result pays single-plaquette bottlenecks, not dense bridges across cuts.
+
+For fixed exterior, the result is the true conditional Gibbs density with one-block weights and factors between adjacent blocks, relative to their Haar products. Every cross-plaquette's nonconstant factor is exp(beta w_p), w_p the normalized real trace in [−1,1]. Patterns of external links and unary effective fields are left arbitrary; none are assumed small. The same conditional law holds under any positive exterior-measurable tilt, such as the actual physical weight h(C)^2 when the complete cut C ignores the chosen active links.
+
+## Conditional contraction of complete block probes
+
+Integrate future blocks to write the directed conditional transition from block i as
+
+    P_i(x,dy) = K_i(x,y) m_i(dy) / int K_i(x,y) m_i(dy),
+
+where K_i is the product of the b_i true crossing factors and m_i includes the actual backward messages and all next-block unary factors. It is essential that these messages **do not depend on x** after factoring the nearest-neighbor Gibbs chain. For two current states x,x', the oscillation over y of log(P_i(x,dy)/P_i(x',dy)) is at most 4 beta b_i. This follows term by term from w_p∈[−1,1]; the row normalization drops out of the oscillation. The total-variation coefficient obeys
+
+    sup_(x,x') TV(P_i(x,·),P_i(x',·)) <= tanh(beta b_i).
+
+For clarity, if a positive likelihood ratio on one row is in [ell,u] with mean one, convexity bounds its TV by (u−1)(1−ell)/(u−ell), by replacing it by that endpoint Bernoulli mixture. Subject to u/ell<=exp(D), optimizing the endpoints gives (exp(D/2)−1)/(exp(D/2)+1)=tanh(D/4). This derivation needs no uniform bounds on the sizes, cardinalities or outside fields of the blocks. The b_i=0 case gives exact conditional independence past that interface.
+
+Let bounded F and G depend, in active coordinates, on blocks up to i_0 and from i_1 onward, respectively (they may otherwise depend on the fixed exterior). Their conditional connected covariance is bounded by a constant times ||F||∞||G||∞ times the product of the above coefficients from i_0 to i_1. Indeed the conditional expectation of G as a function of the earlier prefix drops all interior coordinates except its last active block, with its oscillation bounded by composing the true transitions. Pairing its centered version with F proves the claim. In particular if at least M of the intervening interfaces have b_i=1, all other crossed factors may be discarded for an upper, yielding the actual **interacting**, arbitrary-exterior bound
+
+    |Cov(F,G | exterior)| <= C ||F||∞ ||G||∞ exp(−c M exp(−2 beta)).
+
+This pays the whole conditional covariance of those neutral probes, including small disagreement in their active sector; not just a high-disagreement event or an added longitudinal observable. It uses neither color screening nor a surrogate prior. No unconditional density comparison is invoked.
+
+There is also conditional self-averaging on a single-plaquette line. For an empirical average of bounded neutral probes with uniformly finite block support diameter and bound B_0, summing the above geometric covariance bound gives conditional variance at most C B_0² exp(2 beta)/N for N observations in order (the bounded-range near pairs cost a constant). For beta-normalized star energies one can take B_0=12 beta. Arbitrary latent correlations between their exterior means are not included in this variance.
+
+## Actual SU(2) clock and the estimate's precise boundary
+
+In the pinned fundamental SU(2) convention the Wilson price is 1−Re Tr(U)/2 as in [MatrixGroup.lean](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean#L112). The [normalized color metric and slope formula](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Colors.lean#L180-L184) give Casimir 8: the three unit imaginary quaternions are orthonormal in the real Frobenius metric divided by dimension two and bracket [i,j]=2k, so −tr(ad_i²)=8. The [actual running slope](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=6) for that gauge is beta/log(1/a)→s=11/(3 pi²), so 2s<1.
+
+Thus when a fixed physical separation r crosses a number M at least c_r/a of these **single-face** bottlenecks in the cutoff pages, M exp(−2 beta) grows at least as c_r a^(-(1−2s)+o(1)). The conditional covariance upper goes to zero faster than any cutoff power. It therefore pays polynomial envelopes for the chosen probes under the true physical cut tilt if the geometry holds. No period growth is used before the fixed-separation mesh limit. A width-two upper based just on this same argument has exp(−4 beta) instead; 4s>1, so that upper alone would not pay physical conditional covariance. This is a limitation of the bound, not a no-go for a more faithful treatment of two or many simultaneous plaquettes.
+
+## The latent means can be localized, but not discarded
+
+The same estimate controls how much each exterior-conditioned mean depends on *distant closure* of the active chain. Around the active support of F retain an interval with at least M single-face interfaces on **each** side before its two boundary blocks. Given both boundary-block values, the inside law uses only the factors meeting this interval and the relevant local exterior stencil. Hold the right boundary fixed while varying the left; the true transition bound contracts this influence by the left product. Hold the left fixed and reverse the argument for the right. Thus the oscillation of the conditional expected F over all hard boundary values is at most C||F||∞ exp(−c M exp(−2 beta)). This holds also for boundary laws inherited from any actual exterior.
+
+Define a local exterior probe h_hat_F by averaging this interval calculation against independent Haar on its two active boundary blocks. This is a bounded cylinder of only the exterior links needed by the local interval action and the actual source stencil. It is gauge invariant when F is: the conditioned interval formula is equivariant, and the boundary Haar law is preserved by the corresponding gauge changes. The original h_F=E[F|exterior] and this local probe both average a function with the same small oscillation, so their pointwise difference has the displayed bound. The same construction works around G. On the true single-face line, M of order a^(gamma−1) with 0<gamma<1−2s makes the longitudinal collars shrink in physical extent as a^gamma, while this error still beats any cutoff power for the normalized sources. The locally truncated exterior probes are not evaluated under independent Wilson laws.
+
+For the actual **unconditional** or tilted covariance the exact total covariance is
+
+    Cov(F,G)=E Cov(F,G|exterior)
+                         + Cov(E[F|exterior], E[G|exterior]).
+
+The second term is **not** paid. The proved truncation can replace it by the actual covariance of the two localized exterior probes, up to the same vanishing physical error; that covariance is an interacting quantity, not a remaining technical dependence on how a far-away boundary was closed. In particular local neutral short cycles can be measurable in the exterior, and the earlier bare lower shows genuine latent star variance. No argument identifies this thin active chain with the complete ambient connected network or bounds the latter's neutral mean. This step supplies an actual physical-scale conditional upper in an interacting Wilson geometry, but does not establish a scalar trace moment, transfer spectral gap, common physical threshold or mass generation (Maxwell and log-soft comparators remain). The next task is an actual upper on the missing exterior-conditioned neutral covariance or a geometry that controls it rather than adding more single-chain attenuation. Independently checked; [119,809 actual-face incidence and conditional kernel checks](2026-12-02-verify-neutral-bottleneck-conditional-covariance.mjs), not a proof replay or novelty claim.

@@ -1,0 +1,40 @@
+# The regular part of the actual stopped Wilson trace is spatially localizable
+
+2026-12-02 UTC. This proves a uniform truncation bound for one part of the actual normalized stopped insertion. It separates the remaining forced-sector and coarse-covariance problems; it does not bound the full large-distance trace correlation.
+
+## Exact normalized stopped singleton, including the ratio
+
+Use the genuine [family insertion \(C.O\)](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Source/Construction.lean#L24-L69) with any fixed target degree-d coefficient \(v\) at its reference stop \(r=C.\mathrm{ref}(d)\). Fix \(N\ge r,p\), write \(T=C.\mathrm{factory}(d,N,p)\), and set \(P_m=T.\mathrm{entries}(m,T.\mathrm{terminal}^{-1}v)\). At level m the vacuum density is \(D_m(U)=\mathrm{Rep.eval}(U)>0\), and m decreases from N to r. The inserted density \(\mathcal I_m\) is the [Coefficient.density](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Source/Insertion.lean#L35-L64) of the same representation. By [Based.encode and unnormalized](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Source/Insertion.lean#L89-L115), \(\mathcal I_N=a_N^d D_N\,C.O(N,p,v;0)\), and its push has factor \(b_m^d\), where \(a_m=b_m a_{m+1}\). Dividing by \(a_m^dD_m\) gives the exact reverse-posterior recursion of [the two-marker calculation](2026-12-02-normalized-wilson-two-marker-covariance.md). The scale identity is also used in the pinned [integral_marked](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Source/Preservation.lean#L100-L118); no bare-source substitution is involved.
+
+At m=r the coefficient entry satisfies \(P_r.x=v\) by Based.reads. Denote the reference representation by \(\mathcal R\), its gas by \(Z_{\rm gas}(U)=\mathcal R.\mathrm{activities.gas}(U)>0\), and the represented support budgets by B (cover radius in native sites) and \(\kappa>0\) (support exponent). The actual conditional singleton is
+\[
+ f_r(U)=a_r^{-d}\left[
+ v_0+\mathrm{masked}\big(\mathrm{section}(F.\mathrm{scaled}(\theta_r)^{-1}F.\mathrm{core}(v))\big)(U)
+ +\sum_i\mathrm{masked}\big(P_r.\mathrm{regular}_i\big)(U)
+ +\frac{\sum_b P_r.\mathrm{marked}_b(U)}{Z_{\rm gas}(U)}
+ \right].
+\]
+Here masks have their actual supports and common threshold, and the marked sum is over the actual admissible exact-cover lists. The scalar \(\exp(\mathcal R.\mathrm{exponent})\) cancels between numerator and denominator in the forced term; the complete gas does not cancel there. Gauge invariance is preserved by the exact representation. For the real centered trace choose a representative \(v\) with nonzero core: a coefficient on the one-dimensional unit line alone produces an actual constant by Family.constant, whose limit cannot have the positive short-distance connected trace term. This shows why constant subtraction cannot simply erase the calibrated principal section, not that a particular scalar transport projection of the full singleton is nonzero.
+
+This statement directly audits the origin insertion. At other anchors it gives translated descriptions where the lattice translation agrees with the block centers (the transition covariance is [commute_tr](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/MULTISOURCE/Determined.lean#L17-L34)). It does not mix differently aligned blocking histories for the shifted pair or assert a joint translated-source bound.
+
+## Uniform regular-part tail in physical radius
+
+The source budget \(P_r.\mathrm{remBound}\) bounds
+\(\sum_i e^{\kappa\,\mathrm{coverNumber}_{B}(S_i)} c_i \le C_v\)
+for regular supports \(S_i=P_r.\mathrm{support}_i\) and pointwise masked sizes at most \(c_i\). This uses the zero-derivative case of [supBounds](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Masks.lean#L141-L168); the mask vanishes outside the healthy region. At the stop \(C_v\) is at most \((\mathrm{params}\,r).\mathrm{columns}\,\|F.\mathrm{core}(v)\|_{\mathrm{coeff}}\), independent of N and p. Each support contains the origin by Format.origin.
+
+The [actual cover definition](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Lattice/Support.lean#L43-L77) is important: the union of its B-balls is **connected** under unit adjacency. It is not an unconnected count of the small disconnected support pieces. If k such balls cover \(S_i\), take a lattice path in their union between 0 and an arbitrary site x of \(S_i\), and map each visited site to one ball containing it. Consecutive centers then differ by at most \(2B+1\) in the native torus max-distance and the two end center offsets are at most B each. Remove loops in this center walk, hence at most \(k-1\) hops. Thus \(d(0,x)\le (2B+1)k-1\). The [mask inspected support](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Masks.lean#L84-L112) adds at most one native site of radius in that metric.
+
+Truncate the regular sum to labels whose **inspected** support fits in a native ball of radius R, keeping the principal section once R contains its fixed inspected stencil. All discarded indices have \(k> R/(2B+1)\). Uniformly on all U, all such periods and N,
+\[
+ \big|a_r^{-d}(\mathrm{regular}-\mathrm{regular}_{\le R})(U)\big|
+ \le a_r^{-d} C_v \exp[-\kappa R/(2B+1)] .
+\]
+Thus at this fixed reference stop the regular part really has an exponentially localized approximation in physical radius \(a_r R\), not just a stencil at the finer cutoff. This is locality of a **function of the common coarse field**, not statistical independence or exponential decay in its Gibbs law.
+
+## Remaining forced-sector obstruction
+
+[Exact flag coverage and admissibility](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Activities.lean#L42-L56) and [gas](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Activities.lean#L114-L149) give exact two facts. If the coarse configuration has no flags anywhere, the gas is one and every marked forced term is absent. More generally a marked forced summand whose support is wholly in a healthy root ball must be zero, because a nonzero marked forced term requires nonempty inventory of flags in that support. This does not eliminate a longer marked forced term or bound its **relative** weight. Positivity of the whole gas, or tiny absolute activities, is not a uniform lower bound: in the algebra of an exact cover with one compulsory allowed address of weight \(\epsilon>0\), a marked value \(\zeta\) at that address enters the derivative ratio as \(\zeta/\epsilon\). This diagnostic is not asserted for an actual selected Wilson state; it falsifies replacing relative estimates by absolute budgets alone. In a first absolute expectation the gas cancels against \(D_r\), but in second moments one inverse gas remains.
+
+Internal independent review checked the posterior normalization and connected-cover estimate. The next concrete missing input is a normalized forced ratio or source-weighted bound under the actual reference density, and a genuine covariance bound between the surviving localized coarse probes. Neither the nonzero principal coefficient nor individual exponential locality removes an already-gauge-neutral coarse sheet. Also, the free parameter b of [constructionRun](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Independent/ConstructionRun.lean#L12-L31) is explicitly a kernel penalty; the [reference bar coupling](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean#L229-L241) is a separate variable. No strong-coupling replacement of the full coarse law has been justified.

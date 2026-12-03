@@ -1,0 +1,44 @@
+# Full-volume thermal closeness can hide the physical trace moment
+
+December 2, 2026 UTC. This is a quantitative falsification of a proposed bridge from the [actual microscopic Wilson covariance/energy bounds](2026-12-02-actual-wilson-equipartition-and-harmonic-mean.md) to the physical trace. It gives two local bounded-observable, reflection-positive **scalar comparison models**, with the same normalized thermal energy proxy and whole-volume total variation of order a⁴ at each fixed physical period, yet opposite finiteness of the first missing inverse moment after the trace-scale normalization. This is not a counterexample within the Wilson law or to any Wilson-specific source comparison. Unlike the [earlier finite probe counterexample](2026-12-02-exact-finite-trace-probes-and-ward-budget-obstruction.md), the comparison is between complete regulator laws, not a finite list of exact physical trace readings.
+
+## Match the scalar Ward budget and the total spectral mass
+
+Define ν(ds)=1_(0,1)(s) s^(-1/2)/log(e/s) ds and M_j=∫s^j ν(ds). Let
+
+    σ_soft(ds) = s² ν(ds),
+    σ_gapped = M₂ δ_(s_*),       s_*=sqrt(M₂/M₀)>0.
+
+The positive spectral measures have equal total mass M₂ and equal scalar Ward integrals ∫s^(-2)σ=M₀. They both have finite ∫s^(-1)σ. Their missing moment differs: the soft density contributes ∫_0^1 ds/[s log(e/s)]=∞, and the atom contributes a finite number. This is a logarithmic divergence, not a hidden atom at zero. For the standard massive four-dimensional Euclidean covariance kernel, the change of variables u=r sqrt(s) gives the soft two-point scale r^(-7)/log r (e.g. the u interval [1,2] supplies the lower), while the single atom decays exponentially. Positivity and the radial integral criterion give the different long-distance behavior after vacuum-plateau removal as well. As a tensor check, these trace measures are of the form produced at noncontact points by the conserved improvement (∂_μ∂_ν−δ_μν Δ)φ from generalized free scalar spectral weight ν (replace ν by s_*^(-2)σ_gapped for the atom, and normalize the trace factor). This does not give the improvement a nonzero translation charge or assert full stress Ward normalization.
+
+## Two complete positive microscopic laws
+
+At fixed physical side P use an even n⁴ torus lattice, a=P/n, and the physical positive nearest-neighbor scalar Laplacian L_a. On counting ℓ2 the massive physical covariance is a^(-4)(L_a+s)^(-1). For each i∈{soft,gapped} let Θ_a^i be a centered Gaussian with covariance obtained by integrating this kernel against σ_i. Let W_a be independent standard Gaussians at all sites. Use the microscopic records
+
+    X_a^i = W_a + a⁴ Θ_a^i,       U_a^i(x)=tanh X_a^i(x).
+
+This is a neutral scalar comparator, with bounded recorded U. The scalar lattice massive laws are reflection positive on each coordinate reflection (link-reflection cross factor from the nearest-neighbor quadratic is exp(cxy) with c≥0, a sum of positive rank-one terms, and site reflection splits across its boundary data). Independent Gaussian sums, limits of positive finite spectral sums, adding independent site noise, and pointwise measurable tanh preserve that positivity. There is no high-mode transfer cutoff assumption. The common thermal-energy proxy βh=3/4+U/4 has exactly mean 3/4 by sign symmetry in both laws and is bounded positive. This is a proxy only; it is not a Wilson plaquette price obtained from a gauge-link sample. The same comparison can be adjoined as an independent neutral spectator to a common Maxwell regulator, without altering their statistical distance.
+
+On counting ℓ2 the Gaussian covariance of X is I+a⁴S_i with S_i=spectral integral of (L_a+s)^(-1). The eigenvalues at Fourier momentum k are 1+a⁴ f_i(λ_a(k)), f_i(t)=∫σ_i(ds)/(t+s), λ_a(k)=4a^(-2)Σ_j sin²(a k_j/2). The difference satisfies
+
+    |f_soft(t)−f_gapped(t)| ≤ C (1+t)^(-2).
+
+For large t subtract 1/t inside the integral using the matched total mass; for bounded t use the finite ∫σ/s. On the fixed physical torus λ_a(k) dominates c|k|² for k in the principal zone. Therefore Σ_k |f_soft(λ_a(k))−f_gapped(λ_a(k))|²≤C_P, since the exponent is four in λ_a and the lattice dimension is four. The exact centered Gaussian entropy formula now gives the symmetric bound O_P(a⁸): for a common real Fourier basis its sum of both directions is half the sum of squared differences of covariance eigenvalues divided by their product, where each product is ≥1. By Pinsker the whole-volume TV is O_P(a⁴).
+
+Conversely their single normalized constant Fourier coordinate has variance difference exactly a⁴(√(M₂ M₀)−M₁)>0 by strict Cauchy-Schwarz. A fixed cosine test on that coordinate has expectation difference at least c a⁴, so TV is also Ω_P(a⁴). The coordinatewise tanh is invertible on its range and so preserves the comparison and the lower bound. In particular one can have actual full-microscopic-law closeness stronger than any power of 1/β along the logarithmic spacing clock, with no physical moment consequence.
+
+## Exact physical separated readout after normalization
+
+Read the bounded local microscopic token at the trace-size cutoff normalization a^(-4)U_a(x). Its sup is at most a^(-4). The zero-distance variance of X in both laws tends to 1 uniformly, because the 4D massive kernel diagonal is O_P(a^(-2)+1/s) and ∫σ/s is finite. For two distinct supports with strictly positive no-wrap clearance, their X cross covariance is a⁸ C_{σ_i,a}(x,y). These separated physical kernels are bounded uniformly at fixed P and converge to the respective periodic continuum kernels. One way to verify the uniformity over s∈(0,1] is to apply four discrete Fourier summations by parts in a coordinate of positive physical separation. Away from a fixed finite set of low physical k, four differences of the massive resolvent symbol cost C_P(1+|k|)^(-6), summable in dimension four. This follows by differentiating the lattice sine denominator and using comparability to |k|² in the principal zone also near its identified boundary. The fixed low modes are bounded by C_P(1+1/s). Dominated convergence after the Fourier differences and then in σ gives the separated assertion. No estimate is made on overlapping supports.
+
+For a unit standard Gaussian Z put c_0=E[Z tanh Z]>0. The first Gaussian Hermite coefficient of tanh of a centered variable of variance tending to 1 tends to c_0. The Hermite expansion of the cross covariance of the two bounded odd readouts gives first-order c_0² times their Gaussian cross covariance, up to a coefficient tending to zero, with the sum of higher orders bounded by C times the square of the small correlation. Consequently
+
+    a^(-8) Cov(U_a^i(x),U_a^i(y)) → c_0² C_{σ_i,P}(x−y)
+
+at separated physical points, and likewise for fixed smooth separated lattice smears by the uniform bound. The zero-means make plateau conventions harmless. Next send P→∞ in the periodic Gaussian kernel: at fixed physical separation the massless four-dimensional heat-kernel image term and the zero mode are controlled by the finite ∫σ/s, giving the usual infinite-volume Källén–Lehmann kernel. Equivalently use locally separated smears and the heat representation, first truncate time at finite T, then use the integrable spectral 1/s bound at large time. Thus the physically normalized trace-size scalar retains the soft versus gapped distinction even though the complete bounded microscopic regulator observations approach one another with TV of order a⁴. This is a separated assertion, not a statement about convergent coincident moments of the normalized cutoff records.
+
+## What this rules out, and what it does not
+
+One cannot get the required microscopic-to-physical inference from a power-in-β error budget, energy equipartition, complete bounded thermal covariance, or even the above much stronger full-volume TV estimate with no control of the physically normalized source. In a proof using only an a^(-4) sup envelope on each signed token, an absolute TV comparison of arbitrary whole laws would have to pay the product scale a^(-8); a source-weighted estimate can potentially replace that stringent norm or exploit an exact cancellation. The example does not supply a no-go for a precise Wilson-specific bridge. It does not reproduce the full actual hard-sector coefficient, site Ward charge, non-Abelian action, or an actual Wilson ensemble. Maxwell and this soft positive neutral spectator remain distinct falsifiers: unchanged local microscopic information can coexist with physically detectable soft weight, even with the scalar Ward integral held exactly fixed.
+
+Independent internal review checked the positive regulator, Fourier normalization, Hermite separation and precision. The [fixture](2026-12-02-verify-full-volume-hidden-trace-precision.mjs) checks matched masses, the constant-mode lower and finite Fourier precision; it is not a Wilson simulation or formal proof replay.

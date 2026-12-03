@@ -1,0 +1,47 @@
+# The full mixed plaquette Hessian survives after its directed tangents cancel
+
+December 2, 2026 UTC. This advances the [nonzero directed-bond curvature-gradient test](2026-12-02-native-mixed-overlap-curvature-gradient-nonzero.md) to the **complete mixed frame/straight contribution for a single normalized coarse plaquette**. It retains both orientations, the normalization of the means, their offset dispersion, and all mixed cross-bond terms. “Mixed” here is one ordered TC component of the product-Laplacian decomposition; it does not include TT, straight-only, radial route terms, or any claim about the complete source or typical Wilson ensemble.
+
+## Exact product and reversal formulas
+
+Let m_i for i=1,...,4 be the unit quaternion coarse bonds in the chosen plaquette orientation, including inversion where appropriate. Use s for the frame-array variation and v for the straight-array variation along the actual common fine edge/color derivative, as in the earlier overlap decomposition. Use τ for the background parameter. Write
+
+    α_i = (∂_s m_i) m_i^(-1),      γ_i = (∂_v m_i) m_i^(-1),
+    V_i = Im[(∂_s∂_v m_i) m_i^(-1)],
+    P_i = m_1...m_(i−1),           Q=m_1...m_4.
+
+The transformed first variations are α'_i=Ad_(P_i) α_i and γ'_i=Ad_(P_i) γ_i; let A and C be their respective sums. Differentiate the product, multiplying by Q^(-1). The imaginary part is Σ_i Ad_(P_i) V_i plus the ordered pairs Σ_(i<j)(α'_i×γ'_j+γ'_i×α'_j). The real part is exactly −A·C, either by combining the same-bond radial terms with all pairs or by differentiating |Q|²=1. The real part of the untrivialized Q_sv generally involves both parts.
+
+For each positive unit bond m, m^(-1)=quaternion conjugation, which is linear before differentiation. Therefore the mixed tangent of its inverse is exactly −Ad_(m^(-1)) V, while the radial part is unchanged. This is an identity for actual normalized m and does not invert an offset connector in place of it.
+
+The fully color-contracted mixed tangent of a positive bond, including the true connector and normalized-mean residuals, has the signed transverse symmetry of its principal vector. The frame velocity centering can be done per site for all bonds at once. With any fixed fine pure-gradient deformation at flat, the full projected mixed vector remains zero by gauge covariance: after left-trivialization the fine tangent bases rotate orthogonally, and the mean angular subtraction removes the introduced offset-independent site gauge. As in the [affine symmetry argument](2026-12-02-native-affine-overlap-symmetry-and-remainder.md), its linear jet on a quadratic potential is consequently proportional to Σ_(c≠d) ∂_c F_(c,d), with a coefficient independent of the bond location and axis. Opposite parallel bonds of a coarse plaquette see the same constant derivative for an integrated quadratic potential, and their opposite traversals cancel the corresponding same-bond mixed imaginary jets to first order; prefix transports are the identity at zeroth order. This cancellation says nothing about the real part −A·C.
+
+## Midpoint reflection isolates the complete radial contribution
+
+Take one plaquette in the d,c plane, with positive directions d,c and vertices (0,0), (L,0), (L,L), (0,L). Use the commuting background U_d(x)=exp(τ f(x_c) T), U_j=1 for j≠d, where f(x)= (x−L/2)²/2 and T is an imaginary unit. Its exact reflection c↦L−c preserves the link field (transverse d links unchanged, c links invert identity), swaps the patches as prescribed, and reverses the plaquette orientation. The exact equivariance of the native conditional quiet rule follows from the centered boxes, full signed order average, weights and unique admitted minimizers; here reflection swaps patches as well as relabeling their offsets. Simultaneous conjugation by the Cartan subgroup leaves every input invariant and forces every admitted centered frame, normalized bond and transport to lie in that subgroup. Rebasing within that subgroup does not conjugate the loop nontrivially. Thus Q=Q^(-1) at every sufficiently small τ and the quiet branch forces **Q=1 exactly**. This is not an assumption of flat local curvature: the bare flux varies across offsets. Consequently the entire mixed real plaquette coefficient in this test is determined by −A·C, including the cross-bond products, regardless of the imaginary mixed derivatives even beyond first order.
+
+For a positive bond and a fixed raw e and color ξ, denote by x and y the first flat angular frame coefficients at the tail and head (these lower-case symbols now denote scalars), and by ℓ_X,ℓ_Y the coefficients of τ(T×ξ) in those velocities. Take their exact roll-centered versions at every base value. Let R be the initial connector angle, M=E_w R, q=R−M. Orient the positive bond into the product with sign ε_i and then transport by its prefix: write η for the prefix angle, subtracting M for a reversed bond. For a color ξ perpendicular to T the signed transported coefficients, before multiplying by ε_i, are
+
+    α_1 = −E_w[q(x+y)],
+    α_2 = −(1/2) E_w[q²(x−y)]
+                + E_w[q(ℓ_X+ℓ_Y+2M y)] −2η α_1,
+    γ_0 = E_w j_C,
+    γ_1 = E_w[j_C(2(u_X+P_C+η)−q)].
+
+Here α_1 and γ_1 multiply τ(T×ξ), α_2 multiplies τ² ξ, and γ_0 multiplies ξ. For the parallel color the only needed frame coefficient is α_z=−E_w[q²(x−y)]/2 at order τ², and the straight zeroth coefficient is still γ_0. These formulas come from the imaginary numerator of the normalized mean derivative. For the frame part the numerator after multiplying by m^(-1) is E_w[a_X exp(τ q T)−exp(τ q T) Ad_m a_Y] to the needed order. The constant term in all angular derivatives cancels exactly by centering, so no unknown second angular jet enters. The real bond norm is 1+O(τ²) and does not change any needed coefficient because the frame zeroth coefficient is zero; the straight first coefficient likewise needs no norm correction. Offset angle expansion is odd in τ by a global color conjugation reversing T. The straight numerator inserts Ad_(h_X exp(τP_C T))j_C ξ before exp(τ q T). The prefix adjoints then give the displayed η terms. This calculation uses actual normalized derivatives, not the coherent-connector approximation.
+
+Sum signed coefficients over the four bonds, calling them A_1,A_2,A_z,B_0,B_1. The coefficient of τ² in the full ordered mixed scalar is exactly
+
+    − Σ_e [(2 A_2+A_z) B_0 + 2 A_1 B_1].
+
+There are two perpendicular colors and one parallel color. The coefficient of τ in the scalar vanishes due to orthogonality. Raw e ranges only over the two axial straight families since otherwise both straight terms vanish. The formula contains same-bond and all ordered cross-bond contributions to the real scalar, with no extra factor of two for the other Laplacian ordering.
+
+## Reproducible exact evaluation
+
+The [fixture](2026-12-02-verify-native-mixed-plaquette-radial.mjs) implements this finite contraction on the native geometry, L=3, J=4, H=(J+3)L=21. It uses the stationary frame coefficients in the [previous note](2026-12-02-native-mixed-overlap-curvature-gradient-nonzero.md). For a raw c-slot, a d-segment before insertion is at x_c, with y_d=e_d and 2P−S=(e_d−x_d) f(x_c). If the d-segment is after insertion, it is at y_c, with x_d=e_d and 2P−S=−(y_d−x_d)f(y_c). The remaining y-endpoint sums separate. In the k_y S average both endpoint choices are averaged, so both unused coordinates contribute uniform patch mass, regardless of their relative order. All other incidence terms use the exact predecessor-mask probability |M|!(3−|M|)!/4!. The two unused axes are independent in the common roll; when multiplying an angular mean by a straight mean, an axis before the raw direction costs 1/(2H+1), and an axis after it costs the one-dimensional roll collision probability. This accounts for the two independent offsets in products of means even when the underlying raw links are the same. No independence among gauge fields or arms is used.
+
+On the actual patch the exact rational result is **319599 modulo 1000003**, hence nonzero. In real arithmetic the coefficient is **11.15584642176663**. On the reduced H=2, J=1 test the coefficient is 0.47321810699588407, not claimed as native. The fixture also checks the complete radial algebra against 24 independent direct unit-quaternion normalized-mean cases with an exactly flat Cartan loop, with errors below 2e−10 in the extrapolated coefficients. Internal independent mathematical review checked inversion, reflection, the normalized variational algebra and the two raw-route order cases. These checks are not a Lean replay or external review.
+
+## Consequence and limit
+
+The large directed coefficient from the previous result does **not** independently give a full plaquette contribution. Its same-bond imaginary leading term cancels here, even if retained with connector and normalization corrections. Nevertheless the complete **mixed scalar** for the actual native patch is nonzero from the correlations of transported first derivatives. This falsifies a blanket deterministic mixed cancellation; it is not a lower bound on the full diffusion, and not a normalized physical-scale obstruction by itself. TT, the straight and route terms, the change from a prescribed smooth field to true stochastic input and arbitrary terminal-depth source weighting all remain to be paid. The neutral ambient covariance and the missing trace moment remain open. Do not infer a mass gap, a continuum order estimate, or novelty.

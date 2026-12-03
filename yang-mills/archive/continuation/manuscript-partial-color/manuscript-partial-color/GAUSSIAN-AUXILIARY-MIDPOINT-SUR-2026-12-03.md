@@ -1,0 +1,40 @@
+# Proper-color deletion on a positive Gaussian Wilson midpoint for fixed SU(r)
+
+December 3, 2026. Extend the [fixed SU(r) site result](SU-R-SITE-SOFT-COLOR-DELETION-2026-12-03.md) to an exact **auxiliary** kinetic midpoint while preserving the original compact Wilson marginal and its physical transfer spectrum. The Gaussian factorization is established prior art. The quantitative step here uses a gauge-equivariant polar readout to apply compact Casimir projections in that auxiliary Hilbert space. This is not a claim about the positive compact convolution square root for SU(r), nor about a continuum SU(r) trace or mass gap.
+
+## Known Gaussian split, and invariance of the auxiliary cut
+
+Use real Euclidean matrix coordinates ⟨u,v⟩=Re Tr(u* v) with u=U/√r and v=V/√r. They are unit vectors in real dimension 2r². For a standard real Gaussian γ,
+```
+exp[−β(1−⟨u,v⟩)] = ∫ q_β(z,u) q_β(z,v) dγ(z),
+q_β(z,u)=exp(−β+√β⟨z,u⟩).
+```
+This is the temporally gauged specialization of [Vairinhos–de Forcrand, equations (5)–(13) and Fig. 1](https://arxiv.org/pdf/1409.8442#page=2), with the established Fabricius–Haan linearization ancestry. In the normalized positive split, z conditional on the endpoints is Gaussian with mean √β(u+v) and identity covariance. Tensor the kernels over spatial edges, then compose with the actual site gauge average Π and spatial half multiplier M. The exact operator is R:L²(Haar)→L²(γ^edges), T=R*R, the ordinary physical Wilson site transfer. Both half kernels are pointwise nonnegative. The exact midpoint transfer is A=RR*/Λ, Λ=||T||. The equality ∫q_β(z,u)²dγ=1, product reference and Jensen for the gauge average show R is Hilbert–Schmidt on each finite page despite its unbounded pointwise z range. Thus the positive cyclic integrals and the polar isometry comparing the nonzero spectra are well-defined. The gauge actions on matrices are linear Gaussian isometries from physical left/right multiplication.
+
+Use the polar unitary P(z) of an invertible matrix (singular matrices are Haar/Gaussian-null), and define W(z)=P(z) exp[−i Arg(det(P(z)))/r]. This measurable determinant correction is homogeneous under positive rescaling and equivariant under independent left and right SU(r) actions: the determinant is unchanged by those actions. The branch cut is immaterial for this identity and harmless in the estimate below. In coordinates (W,Y) with Y=W* z, the joint reference gives W probability Haar independent of Y by left SU(r) invariance (Y is fixed along left orbits). This is ordinary Gaussian/polar disintegration, not a statement of independence in the Wilson endpoint-tilted law. Compare [Fasi–Robol, Remark 3.2](https://web.dm.unipi.it/robol/assets/pdf/sampling-unitary.pdf#page=8) on Haar determinant fibers. Incoming-link inversion is implemented by z→z*; the readout is W* there except at a null determinant phase boundary, so oriented pivot coordinates retain the same independent reference. Under right SU(r), W has the usual right multiplication while Y transforms internally. Thus diagonal-left projectors in the W pivot commute with the complete gauge action, and the residual matrix variables are retained, not silently dropped.
+
+## A true relative action estimate on the polar-readout plaquettes
+
+At fixed endpoint links, write z=√β(u+v)+ξ with ξ standard Gaussian. In a neighborhood of a unitary U the polar map and principal phase correction are smooth with a uniform derivative bound over the compact group (the determinant near U is near one). Applying this to z scaled by r^(1/2)/(2√β) gives a local Lipschitz comparison to U. Outside that fixed neighborhood the normalized compact link price is at most 2 while β||u−v||²+||ξ||²≥c_r β. Hence globally
+```
+β h(W(z)^* U) ≤ C_r [β h(U*V) + ||ξ||²].
+```
+Here and below h(U)=1−Re tr(U)/r. Use a four-link product telescope, with left/right translations and inverses preserving the Frobenius chord, to bound β h(W_p) by C_r β h(U_p) plus C_r times the four displayed one-link deviation bounds. For m edge-disjoint marked readout faces, the independent conditional ξ noises in the 4m indicated link slots cost at most C_r^m in an exponential moment with sufficiently small fixed t>0. Any unmarked link retains the exact native factor. Conditional endpoints may be gauge-rotated at the right end before this step; the true original temporal price h(U*V^g) is then the Wilson crossing face, and the left spatial price remains gauge invariant. Integrating those original gauge twists leaves the actual tilted step, not a pointwise change of normalization.
+
+Let E={βΣ_p h(W_p)≤Km}, D=1_(Eᶜ) on the Gaussian midpoint. The preceding bound and exponential Markov give the nonnegative **pointwise kernel** bound
+```
+R* D R ≤ exp[−(tK−C_r)m] · (actual site step tilted on m left spatial and 4m temporal faces).
+```
+The symbol on this line is kernel order only. Repeat that tilted site step N times on the original periodic page. The [genuine marked action bound for SU(r)](SU-R-SITE-SOFT-COLOR-DELETION-2026-12-03.md) applies to the resulting distinct site/time marks and pays exp(C_r mN) at the original partition. Since R*D R is PSD and has a nonnegative position kernel, the integer cyclic comparison gives
+```
+||R*D R/Λ||_(S_N) ≤ e^(−cm) (Tr A^N)^(1/N)
+```
+with any fixed required c by taking K large (compatible pages, bounded log(2+β)/N). Taking the Nth root at fixed group, spatial size and β over growing compatible periods also gives ||R*D R/Λ||≤e^(−cm). Both bounds are finite-regulator statements; no thermal approximation to a continuum state.
+
+## Casimir deletion with the exact auxiliary and original traces
+
+Choose the spatial proper-subset stars as in the site theorem, with an exposed face in each W readout. Left diagonal SU(r) action moves only the W pivot after expressing the other W's in relative coordinates; by the product Gaussian/Haar disintegration it fixes the corresponding residual Y variables under that left action. Condition them and the remaining W variables for the deterministic Haar uncertainty bound. The same Casimir reproducing diagonal O_r((1+J)^(r²−1)) and compact reference cap give ||P1_E||≤e^(−cm) for 1+J≤γ_r√β with sufficiently small γ_r. The proof requires disjoint star/face geometry exactly as in the site theorem, not conditional independence under the tilted Wilson law.
+
+The polar estimate now gives the same true lowest band ||PΠ_u||≤e^(−cm)(1+e^(u/2)). For same-period normalized propagation, A^(1/2) D A^(1/2) has the same nonzero eigenvalues as R*D R/Λ. Use ||D A^(1/2)||_(S_(2N))², the half step allocation and the good Haar term as in the [logarithmic deletion](LOGARITHMIC-MARK-SIGNED-DELETION-2026-12-03.md). This gives ||P A^ℓ||_(S_(N/ℓ))/(Tr A^N)^(ℓ/N)≤2e^(−cm) on eligible blank gaps for ℓ≤N/2. Signed site sources with their complete stencils strictly inside the chosen windows are retained: integrating each Gaussian split returns exactly the native site trace and original partition. The signed windows still need their usual even Schatten allocation or an independently qualified separated norm. The conjugate positivity and Haar-fiber steps are on the enlarged auxiliary space, not an identification of this law with the SU(2) compact midpoint.
+
+This construction gives a group-uniform **form of finite-regulator theorem for each fixed SU(r)**, with constants depending on r. The known auxiliary Gaussian and determinant-fiber ingredients are not contributions in themselves; the relative polar-readout action price feeding the proper-color deletion in the actual signed Wilson transfer is the candidate, with originality unresolved. No assertion of source-supported vacuum gap, retention of arbitrary readouts under continuum refinement, or a bound on the surviving neutral modes. Independent internal review checked the Hilbert–Schmidt factorization, Haar disintegration and global outside-chart estimate. [35,640 arithmetic checks](verify-gaussian-wilson-midpoint.mjs) exercise the Gaussian identity and rank-one quaternion special case.

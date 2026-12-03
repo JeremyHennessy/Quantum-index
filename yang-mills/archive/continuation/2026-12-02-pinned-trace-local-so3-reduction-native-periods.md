@@ -1,0 +1,48 @@
+# The actual normalized trace correlation reduces to local continuous quotient data
+
+December 2, 2026 UTC. This upgrades the earlier [center switching](2026-12-01-periodic-center-replica-cancellation.md) and [curvature-mean localization](2026-12-01-localize-periodic-quotient-means.md) to the **actual signed scalar trace label** on the native bare periods. Its surviving two-point function is that of genuinely local, regulator-dependent SO(3) field functions, with an error smaller than any cutoff power at fixed positive physical clearance. It is not a Markov property or clustering estimate for the continuous quotient.
+
+## The complete native token needs only local quotient links and physical face signs
+
+Let f_x(U) be one actual normalized native scalar trace token at anchor x, or its reflected real representative. The [pinned trace locality](2026-12-02-pinned-trace-buffered-coarse-norm-qualification.md) includes the running terminal normalization and bounds its bare link dependence by one fixed stencil. [Family.invariant and the local section](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Source/Construction.lean) give gauge invariance of these local tokens. Enclose each in a fixed-size contractible cubical box K_x inside the torus. Let Q be the SO(3) link quotient and z_p the physical sign of the real plaquette trace on its internal faces. Zero traces have probability zero and can be treated measurably.
+
+Take any two lift configurations with the same Q on K_x and the same internal physical face signs. Their relative link sign is a mod-two one-cochain whose coboundary vanishes on every internal face. Since the cubical box is contractible, it is a vertex sign gauge. Extend that gauge arbitrarily to the full lattice; it relates the two configurations on all links used by f_x. Thus f_x is determined by the local Q and this fixed internal face-sign set A_x, **without** requiring the polynomial to be independent of each link sign individually. This is why a local projected trace can be obtained even when it contains fundamental Wilson words and repeated links. No global sign choice or regular lift at a branch boundary is needed.
+
+## Use actual native periods for both replicas
+
+In the actual bare law on native pages, the [fractional Wilson moment](2026-12-02-native-bare-joint-scaled-energy-exponential-moment.md) gives for every finite set B of distinct marked faces
+
+    Pr(all physical traces on B are negative) ≤ (C exp(−cβ))^|B|.
+
+Indeed each negative face has Wilson price ≥1. This bound holds on the actual side divisible by four in the deep native range, not just on dyadic pages. It applies to each of the two true marginal replicas, even when the replicas share local or global Q and are not independent unconditionally. For a specified m-face disagreement forest or animal, choose which replica is negative at each marked face, sum its 2^m assignments, and apply Cauchy–Schwarz to the two marginal events. The result for that specified set is ≤(C exp(−c′β))^m.
+
+Use the shared-cube adjacency of faces, with bounded degree. The number of connected m-sets rooted at one face is bounded by an absolute exponential in m, by the spanning-tree walk count. Consequently let τ_β≤C exp(−cβ) tending to zero, and the probability of a disagreement component with a chosen root and size≥m is at most (C	au_eta^m/(1-	au_eta)). This reasoning uses the actual two marginals; it does not assume independently sampled physical signs or uniform conditional sign rarity.
+
+## Both covariance reduction and locality of the projected token
+
+First share **all** Q, and draw two independent true lifts given that Q. Their disagreement two-cochain is exact. A component in the shared-cube graph is closed. Each exact component that meets A_x but not A_y can be exchanged between the replicas, preserving both Wilson weights and both exact sign constraints. If every component meeting A_x is of this kind, the swap exchanges the complete f_x values (on its whole local sign set) without changing the two f_y values. Thus the two-replica formula for conditional covariance cancels on this event. The exceptional component connects A_x to A_y or is a nonexact closed component. Its size is at least the face-graph separation plus one in the first case, or at least order n² on the n⁴ torus in the second, by periodic plane parity: a nonzero flux on one coordinate two-plane repeats on each of its n² disjoint parallel translates because the component is closed. Therefore (mathbb E|operatorname{Cov}(f_x,f_y|Q)|) is at most the product of their sup norms times C τ_β^min(c dist(A_x,A_y),c n²) for separated boxes. The proof works for signed f_x as stated.
+
+Now let Q_(x,R) be the quotient links of all faces within a radius-R face-graph neighborhood of A_x, with cubical padding so all interior touching cubes are complete. Require R smaller than a fixed fraction of n so the padded lift is a contractible box. Draw two independent completions Q,Q′ given the shared window, then two independent full lifts with their respective conditional laws. Each replica is again a true bare Wilson marginal. In any cube wholly inside the shared window their sign parity constraints are the same. Consequently each disagreement component meeting A_x and avoiding the window boundary is closed: all disagreements in any of its touching cubes are in that component. Its dual closed surface lies in the lifted contractible box, so it is exact on the full torus. Swapping every such component meeting A_x preserves the two possibly different global affine lift classes, both weights (magnitudes coincide on the swapped faces) and the good event. By local gauge determination it exchanges the two f_x readings. The difference cancels conditionally on each fixed pair of completions in the absence of a reaching component. The reaching component has size at least order R.
+
+Let (m_x(Q)=E[f_x|Q]) and (m_{x,R}=E[f_x|Q_{(x,R)}]). Conditional Jensen on the two completions and the preceding cancellation give
+
+    ||m_x−m_(x,R)||₂ ≤ C ||f_x||∞ τ_β^(c R).
+
+For clarity, condition first on the two complete Q,Q′ to obtain (|m_x(Q)-m_x(Q')|le2||f_x||_inftyPr(	ext{reaches boundary}|Q,Q')). Square it using probability ≤1 and then integrate. The factor (c) absorbs this square root and geometric padding. This is a localization of the conditional mean only: local residual sign fluctuations need not be small in L² and are not removed on the diagonal. The result uses the true conditional expectation, not a new free-boundary sign model. No claim is made that (m_{x,R}) is a simple adjoint polynomial.
+
+## Apply the bound before the ordered continuum limits
+
+For two fixed separated physical trace packets F and G (including finite signed combinations), use the native quadrature weights with bounded absolute mass. Each constituent token has the actual [cutoff-power supremum](2026-12-02-source-weighted-macroscopic-high-staple-path-tail.md), (a^{-4-o(1)}). Write (F_R,G_R) for the same weighted sums of the local quotient means. First use conditional covariance to replace the full two-point covariance by that of the full Q means; distinct packet stencils have at least order a^(-1) separation for each fixed positive physical clearance. Then replace each full Q mean by its local-window counterpart using Cauchy in L² and the token sup norms. This gives, for each fixed separation,
+
+    |Cov(F,G)−Cov(F_R,G_R)|
+        ≤ a^(-8-o(1)) C [τ_β^(c/a)+τ_β^(cR)].
+
+Constants can depend on the chosen fixed supports and separation. Take R of order log(1/a) and keep the native logarithmic running. The halo aR→0 and both errors are smaller than any prescribed power of a. The same uses the inherited centering: conditional projection preserves each token mean, so exact finite signed mass cancellations are retained. No dependence on the number of tokens is introduced beyond the bounded absolute smear weights.
+
+For the [positive bare spatial cut](2026-12-02-positive-spatial-bare-cut-trace-moment.md), choose the whole local windows inside each packet's own half. Under reflection take the reflected conditional expectation (or symmetrize its version); the native Wilson law relabels Q and its windows. The localized signed packet then still has a **nonnegative** reflected norm, by bare Wilson reflection positivity applied to these actual half observables. Its ordered fixed-separation value equals the original full trace value by the estimate. No conditional-independence claim is made if one exposes only the quotient links on the cut, and the comparison is not relative to a signed expectation that may vanish.
+
+## Effect on C and D1
+
+For the actual grade-four trace, the discrete sign fibers and their nonlocal projection tails are no longer required in the remaining physical fixed-separation bound. One needs an interacting spatial estimate for the local continuously-valued SO(3) observables (m_{x,R}) under the actual quotient law, retaining their normalization and sign combinations. This does not supply even an unweighted separation rate, the missing inverse moment, or a fixed-output stochastic B estimate. Qualifying bounded bare normalized sources and preserving positive reflection do not exclude coherent/neutral or hidden low states. Maxwell can have no discrete-sign obstruction and still be gapless. No gap or literature-priority claim.
+
+Independent internal review checked local gauge determination, window exactness and cut normalization. The [finite cochain fixture](2026-12-02-verify-native-trace-quotient-locality.mjs) checks the local vertex-sign statement and disagreement-component swaps, not the continuous quotient covariance.

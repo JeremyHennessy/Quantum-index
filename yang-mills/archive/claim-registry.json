@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-11-17",
+  "baselineMain": "a60397f017c5c0bfc2bf88be046320a00c9d28de",
+  "scope": "research-only; no public app or approved UI changes",
+  "claims": [
+    {
+      "id": "YM-SPEC-01",
+      "status": "official-specification",
+      "statement": "Every compact simple G; nontrivial 4D Yang-Mills on R^4 satisfying required axioms with positive physical mass gap.",
+      "source": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6"
+    },
+    {
+      "id": "YM-EXT-01",
+      "status": "external-initial-assessment-unreproduced",
+      "statement": "2026-11-10 group assessment supports existence construction, not unique infinite-volume limit or mass gap.",
+      "source": "https://github.com/yang-mills-group/YM"
+    },
+    {
+      "id": "YM-TOY-01",
+      "status": "elementary-derivation-and-local-tests",
+      "statement": "diag(0,1,2) has spectral gap one for every n.",
+      "source": "gap-benchmark.mjs"
+    },
+    {
+      "id": "YM-TOY-02",
+      "status": "elementary-counterexample-and-local-tests",
+      "statement": "diag(0,1/n,2) has positive finite-n gaps but no uniform lower bound.",
+      "source": "gap-benchmark.mjs"
+    },
+    {
+      "id": "YM-IR-01",
+      "status": "open-no-proof",
+      "statement": "Noncircular physical-scale infrared estimate uniform across continuum and infinite-volume limits.",
+      "source": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6"
+    },
+    {
+      "id": "YM-BRIDGE-01",
+      "status": "open-no-proof",
+      "statement": "Carry justified lattice estimates to reconstructed continuum Hamiltonian spectrum, with verified phase and limit assumptions.",
+      "source": "https://github.com/yang-mills-group/YM"
+    },
+    {
+      "id": "YM-PLAQUETTE-01",
+      "status": "mathematically-derived-model-specific-not-formally-verified",
+      "statement": "For the explicitly defined class-function SU(2) one-plaquette Jacobi Hamiltonian with alpha=1,beta=1/2, min-max and a complete infinite-representation-tail quadratic-form estimate give E1-E0 >= 3/2 - sqrt(21/20)/2 > 79/80. This does not establish a 4D continuum physical mass gap or novelty.",
+      "source": "research/ym-mass-gap-20261117/PLAQUETTE_CERTIFICATE.md",
+      "verification": "11 local Node tests passed; on-branch model-control CI passed at 1b4fc4a7; human proof review and Lean formalization of this bound not performed"
+    },
+    {
+      "id": "YM-TRUNC-FAIL-01",
+      "status": "numerical-counterexample-to-fixed-truncation-accuracy",
+      "statement": "At alpha=0.01,beta=25, an eight-state one-plaquette truncation yields approximately 8.6903 while a 128-state truncation yields approximately 0.9969; without tail bounds a fixed cutoff is not a physical gap certificate.",
+      "source": "research/ym-mass-gap-20261117/plaquette-certificate.test.mjs",
+      "verification": "Independent NumPy reference and 11 local Node tests; numerical not an exact continuum statement"
+    },
+    {
+      "id": "YM-VOLUME-FAIL-01",
+      "status": "elementary-algebraic-counterexample-and-local-tests",
+      "statement": "For N noninteracting SU(2) single-plaquette copies with rank-one all-trivial-character P0, the norm of (I-P0) H_N P0 is beta sqrt(N), while the decoupled Hamiltonian's first gap is independent of N. Thus that global coupling norm is not automatically volume-uniform.",
+      "source": "research/ym-mass-gap-20261117/VOLUME_LEAKAGE_NEGATIVE_CONTROL.md",
+      "verification": "Direct orthogonality argument; five local Node tests passed; not an interacting lattice model"
+    },
+    {
+      "id": "YM-LOCAL-TAIL-HYP-01",
+      "status": "open-hypothesis-no-proof",
+      "statement": "A local, gauge-invariant, scale-adaptive high-representation tail estimate could in principle control physical infrared correlations through interacting Wilson-lattice limits. Need explicit two-plaquette Gauss-law calculation, source-verified Wigner-6j matrix elements, and countertests at varying coupling and size.",
+      "source": "research/ym-mass-gap-20261117/VOLUME_LEAKAGE_NEGATIVE_CONTROL.md",
+      "falsifier": "A failure of any proposed local bound to remain controlled with increased representation cutoff, physical volume, or continuum scaling rejects the specific estimate; even local success on finite graphs is not the Clay problem"
+    },
+    {
+      "id": "YM-PH2-GAUSS-01",
+      "status": "exact-finite-graph-derived-and-locally-tested-not-Lean-proved",
+      "statement": "For the connected two-square SU(2) open graph (six vertices, seven links) with no external charges and all link spins j<=1/2, exactly four Gauss-law-singlet spin-network states exist: (2jL,2jR,2jS)=(0,0,0),(1,0,1),(0,1,1),(1,1,0). Electric energies / alpha are 0,3,3,9/2.",
+      "source": "research/ym-mass-gap-20261117/CONNECTED_TWO_PLAQUETTE_AUDIT.md",
+      "verification": "Two independent Wilson matrix methods, explicit six-vertex gauge covariance, 12 local tests; full infinite interacting spectrum not calculated; novelty not assessed"
+    },
+    {
+      "id": "YM-PH2-TRIPLET-LEAK-01",
+      "status": "exact-local-representation-falsifier-with-independent-tests",
+      "statement": "For normalized right single-loop state |R> and left fundamental Wilson multiplication W_L, ||P_(jmax=1/2) W_L |R>||²=1/4 and ||(I-P) W_L |R>||²=3/4. This single operator action invalidates automatic negligible high-shared-link-spin leakage at that cutoff, but not all cutoff or continuum estimates.",
+      "source": "research/ym-mass-gap-20261117/CONNECTED_TWO_PLAQUETTE_AUDIT.md",
+      "verification": "SU(2) character convolution, 6j/CG magnitude check and independent exact Haar-degree cubature; 12 Node tests; no Lean proof or novelty claim"
+    },
+    {
+      "id": "YM-PH2-TAIL-01",
+      "status": "open-no-proof",
+      "statement": "For the complete, connected two-plaquette SU(2) jmax=1 electric/spin-network basis, reproduce all Wilson magnetic matrix elements independently, then formulate and falsify a scale-adaptive local representation-tail estimate. No four-dimensional uniform infrared bound is available.",
+      "source": "research/ym-mass-gap-20261117/CONNECTED_TWO_PLAQUETTE_AUDIT.md",
+      "falsifier": "If increasing complete spin cutoff or adverse couplings invalidates the proposed inequality, reject the inequality; never interpret a selective five-state gap as true convergence"
+    },
+    {
+      "id": "YM-PH2-FULL-TAIL-NORM-01",
+      "status": "exact-finite-graph-infinite-spin-identity-tested-not-Lean-proved",
+      "statement": "For the connected SU(2) two-plaquette graph and P the complete j<=1/2 link-spin singlet space, W=Wleft+Wright gives spectrum(PW(I-P)WP)={0,1,3/2,5/2}; hence ||(I-P)W P||=sqrt(5/2). This identity includes every omitted spin representation, not merely the explicit triplet.",
+      "source": "research/ym-mass-gap-20261117/FULL_TAIL_GAP_CERTIFICATE.md",
+      "verification": "Symbolic SU(2) Haar moments checked independently against 24-point exact fourth-moment cubature; local tests; scientific novelty not established"
+    },
+    {
+      "id": "YM-PH2-FINITE-GAP-01",
+      "status": "restricted-model-analytic-proof-not-Lean-formalized",
+      "statement": "For the complete untruncated connected two-plaquette physical SU(2) Hilbert space with H=alpha HE-beta(Wleft+Wright) at alpha=1,beta=1/2, minmax with complete high-spin tail and QHQ>=9/2 yields E1-E0>5/2 (chosen energy units). No infinite-volume or continuum implication.",
+      "source": "research/ym-mass-gap-20261117/FULL_TAIL_GAP_CERTIFICATE.md",
+      "verification": "Exact Sylvester determinant (15-4sqrt(11))/8>0, independent symbolic simplification and numerical controls; Lean proof and peer review still pending"
+    },
+    {
+      "id": "YM-PH2-FINITE-GAP-LIMIT-01",
+      "status": "method-failure-under-adverse-parameters",
+      "statement": "The same two-block comparison turns nonpositive for alpha=0.1,beta=1; this invalidates treating the strong-electric finite-graph certificate as a uniform physical scaling or continuum mass gap.",
+      "source": "research/ym-mass-gap-20261117/FULL_TAIL_GAP_CERTIFICATE.md",
+      "verification": "Direct evaluation of rigorous bound; no inference about exact weak-coupling spectral gap"
+    },
+    {
+      "id": "YM-PH3-COMPLETE-J1-01",
+      "status": "reproduced-complete-finite-cutoff-basis-independent-matrix-arithmetic",
+      "statement": "The connected SU(2) seven-link two-square graph at all-link cutoff j<=1 has exactly 11 physical Gauss-law singlet states. Full 11x11 Wilson matrices from exact Wigner 6j agree with independently normalized CG-projector/Haar integration within 1.5e-14 in local tests.",
+      "source": "research/ym-mass-gap-20261117/phase3/PHASE3_RESEARCH_REPORT.md",
+      "verification": "Detailed independent local 18-test suite passed (after corrected fixture ordering). New exact-commit GitHub tests required. Established source methods, no novelty claim."
+    },
+    {
+      "id": "YM-PH3-RAW-TAIL-FAIL-01",
+      "status": "elementary-analytic-all-cutoff-counterexample",
+      "statement": "For every J=n/2 and gauge-invariant boundary state chi_J(G), ||Q_J(WL+WR)chi_J(G)||^2=1+(J+1)/(2J+1)>3/2. Raw high-representation operator-norm leakage cannot vanish at fixed beta>0 solely by increasing J.",
+      "source": "research/ym-mass-gap-20261117/phase3/PHASE3_RESEARCH_REPORT.md",
+      "verification": "SU(2) character fusion and CG decomposition, exact 6j checked for n=1..6. Not asserted novel."
+    },
+    {
+      "id": "YM-PH3-ENERGY-WEIGHTED-OPEN-01",
+      "status": "conditional-bound-no-continuum-or-volume-proof",
+      "statement": "For this fixed finite graph, Q_J H Q_J >= [alpha C(J+1/2)-4 beta] Q_J. This supports investigation of energy-weighted Schur-type errors at fixed couplings, not physically uniform continuum/volume control.",
+      "source": "research/ym-mass-gap-20261117/phase3/PHASE3_RESEARCH_REPORT.md",
+      "falsifier": "Test energy-weighted estimate on a connected three-plaquette system and a physically justified coupling scaling, retaining adverse parameters."
+    },
+    {
+      "id": "YM-PH4-THREE-PLAQUETTE-J1-01",
+      "status": "verified-locally-finite-graph-no-4d-claim",
+      "statement": "The connected open SU2 three-plaquette chain with ten links/eight vertices has complete Gauss-law dimensions 8 (j<=1/2), 49 (j<=1), 187 (j<=3/2). All 49x49 magnetic entries agree between degree-qualified Haar 24-cell integration and independent CG product integration to 3e-13. The basis reconstruction is a shared dependency.",
+      "source": "research/ym-mass-gap-20261117/phase4/PHASE4_RESEARCH_REPORT.md",
+      "verification": "17 local Python regression tests; exact-head GitHub CI pending at write time; no formal Lean or peer review"
+    },
+    {
+      "id": "YM-PH4-RAW-TAIL-13-FOURTHS",
+      "status": "exact-rational-finite-model",
+      "statement": "For the three-plaquette complete j<=1/2 projector, K=PW²P-(PWP)² has exactly rational 8x8 entries and largest eigenvalue 13/4. Therefore ||QWP||²=13/4 in the full untruncated finite graph; the two-plaquette counterpart is 5/2.",
+      "source": "research/ym-mass-gap-20261117/phase4/PHASE4_RESEARCH_REPORT.md",
+      "verification": "Exact integer quaternion 24-cell moments and SymPy exact eigenvalues; independent CG one-step numerical check; no claim of literature novelty"
+    },
+    {
+      "id": "YM-PH4-LOCAL-ELECTRIC-FLOOR",
+      "status": "ordinary-mathematical-derivation-restricted-graph",
+      "statement": "For a trivalent or degree-2 simple plaquette ladder without triangles/parallel edges, if P_J limits all link spins to J, then Q_J H_E Q_J >= j*(2j+3) Q_J where j=J+1/2. This uses local Gauss-law triangle inequalities, convexity of Casimir, and distinct adjacent edges.",
+      "source": "research/ym-mass-gap-20261117/phase4/PHASE4_RESEARCH_REPORT.md",
+      "verification": "Proof in report, finite enumeration tests, no formal Lean theorem and no 4D uniform-gap inference"
+    },
+    {
+      "id": "YM-PH4-WEIGHTED-RESOLVENT",
+      "status": "conditional-standard-operator-inequality-not-original",
+      "statement": "If F=alpha*j*(2j+3)-z>2Np*beta, then (QHQ-z)^(-1)<=D^(-1)/(1-2Np*beta/F), D=alpha H_E|Q-z. Hence ||(QHQ-z)^(-1/2)QHP||² is bounded by beta² times the finite one-step energy-weighted matrix norm divided by (1-eta).",
+      "source": "research/ym-mass-gap-20261117/phase4/PHASE4_RESEARCH_REPORT.md",
+      "verification": "Quadratic-form comparison and inverse monotonicity; numerical matrix evaluations approximate; no new 4D result"
+    },
+    {
+      "id": "YM-PH4-GLOBAL-VOLUME-FAIL",
+      "status": "exact-counterexample-to-naive-volume-inference",
+      "statement": "At alpha=1,beta=1/2,z=0,J=1/2, the crude certified global bound on ||B(z)||² worsens from 5/24 for two plaquettes to 13/32 for three. At (2+1)D source scaling alpha=1,beta=1 (a=1,g²=2), the three-plaquette sufficient denominator is negative.",
+      "source": "research/ym-mass-gap-20261117/phase4/NEGATIVE_RESULTS.md",
+      "verification": "Exact finite-graph fractions and cutoff/physical-coupling negative controls; does not show true gap absent"
+    },
+    {
+      "id": "YM-PH4-RAW6J-SIGN-FAIL",
+      "status": "falsified-shortcut-retained",
+      "statement": "Naive multiplication of bare Wigner6j factors without vertex phase conventions yields a negative matrix element where independent full-link Haar and CG integration give the positive value +sqrt(2/3). The shortcut is rejected, not the actual recoupling formalism.",
+      "source": "research/ym-mass-gap-20261117/phase4/NEGATIVE_RESULTS.md",
+      "verification": "Explicit spin-network state pair, independent mathematical integration checks"
+    },
+    {
+      "id": "YM-PH4-LOCAL-CONDITIONAL-OPEN",
+      "status": "open-hypothesis-no-proof",
+      "statement": "Can a gauge-invariant local or conditionally localized energy-weighted estimate avoid the extensive 2Np beta penalty and support a physically uniform infrared bound in increasing lattice volume and then 4D continuum scaling? No such theorem established.",
+      "source": "research/ym-mass-gap-20261117/phase4/PHASE4_RESEARCH_REPORT.md",
+      "falsifier": "Test a connected four-plaquette graph with one local excitation and distinct global/local resolvent estimates, including coupling scaling; reject bounds that grow with volume or assume the gap"
+    },
+    {
+      "id": "YM-PH5-FOUR-PLAQUETTE-BASIS-01",
+      "status": "independently-tested-complete-jhalf-Hamiltonian-j1-basis-only",
+      "statement": "For open connected SU2 ladder of four squares (10 vertices, 13 links), full-link j<=1/2 physical Hilbert space dimension is 16 and all retained magnetic matrix elements are exactly reproduced by independent character-fusion and 8-axis Haar degree<=3 calculations. Complete link-spin j<=1 basis has dimension 233 and its electric Casimir spectrum is enumerated; the 233-state magnetic Hamiltonian is NOT independently validated.",
+      "source": "research/ym-mass-gap-20261117/phase5/PHASE5_RESEARCH_REPORT.md",
+      "verification": "15/15 local tests, source-phase4 comparison; pinned exact-head GitHub CI pending at this recording"
+    },
+    {
+      "id": "YM-PH5-LOCAL-BARE-01",
+      "status": "exact-finite-ladder-character-identity-not-novelty-assessed",
+      "statement": "For each finite N>=2, low-spin gauge-invariant psi_N=chi_1/2(G1), complete low-spin P_N and Q_N, ||Q_N W_N psi_N||^2=7/4 and beta^2<QWpsi,(alpha H_E-z)^(-1)QWpsi>=beta^2[1/(8alpha-z)+(3/4)/(13alpha/2-z)] if denominators positive. At alpha=1,beta=1/2,z=0 result 25/416, independent of N.",
+      "source": "research/ym-mass-gap-20261117/phase5/PHASE5_RESEARCH_REPORT.md",
+      "verification": "SU2 character fusion, exact half-spin Haar/character-matrix tests and known Phase2 triplet coefficient; no claim about full resolvent or mass gap"
+    },
+    {
+      "id": "YM-PH5-DISTANT-LOOP-FALSIFIER-01",
+      "status": "exact-perturbative-restricted-model-falsifier",
+      "statement": "Let eta_N=chi_spin1(G1) and R_N(beta)=<eta_N,[Q_N(alpha H_E-beta W_N)Q_N-z]^(-1)eta_N>. For each finite N>=3 within Neumann domain 2N|beta|<5alpha-z, exact coefficient of beta^2 equals [(15alpha-z)^(-1)+(1/3)(9alpha-z)^(-1)+(2/3)(12alpha-z)^(-1)+(N-2)(11alpha-z)^(-1)]/(8alpha-z)^2. At alpha=1,z=0, coefficient difference R4-R3 is +1/704, disproving strict invariance of the UNSUBTRACTED resolvent under adding a distant face.",
+      "source": "research/ym-mass-gap-20261117/phase5/PHASE5_RESEARCH_REPORT.md",
+      "verification": "Exact SU2 Wigner6j recoupling channel probabilities (1/3,2/3), fourth-moment Haar normalization, fraction algebra and local tests. Perturbative coefficient only; full finite-beta comparison not claimed"
+    },
+    {
+      "id": "YM-PH5-CONNECTED-RESPONSE-OPEN",
+      "status": "open-hypothesis-no-proof",
+      "statement": "Does a rigorously defined gauge-invariant connected/vacuum-subtracted local resolvent admit a bound independent of added distant plaquettes without assuming a mass gap? Prior unsbtracted resolvent localization was falsified at beta^2. No all-order, infinite-volume or 4D physical result yet.",
+      "source": "research/ym-mass-gap-20261117/phase5/NEGATIVE_RESULTS.md",
+      "falsifier": "Define explicit vacuum subtraction and test order beta^3,beta^4 with n=3,4 and adverse coupling, including noncircular spectral assumptions"
+    },
+    {
+      "id": "YM-PH6-PH5-REPRO-01",
+      "status": "exact-rational-reproduction-of-distinct-observable",
+      "statement": "The Phase5 high-spin-Q resolvent coefficients R3=743/190080 and R4=1013/190080 at alpha=1,z=0 differ by 1/704. This is NOT literally a subtraction term of the new vacuum-centered physical G_N.",
+      "source": "research/ym-mass-gap-20261117/phase6/PHASE6_RESEARCH_REPORT.md",
+      "verification": "Exact channel-denominator identity plus Phase5 prior recoupling tests"
+    },
+    {
+      "id": "YM-PH6-PHYSICAL-BETA2-01",
+      "status": "restricted-finite-volume-analytic-derivation-with-independent-algebraic-tests",
+      "statement": "For each finite open SU2 N-plaquette ladder N>=2, alpha>0,s>0, local O=W1, normalized interacting vacuum Omega and centered O, [beta²] G_N(s,beta) is independent of N; at alpha=s=1 exactly -6647/71280.",
+      "source": "research/ym-mass-gap-20261117/phase6/PHASE6_RESEARCH_REPORT.md",
+      "verification": "Five-term exact cancellation and independently constructed reachable-state sparse perturbation; initial local 13/13 tests; GitHub exact-head validation required; no novelty or continuum claim"
+    },
+    {
+      "id": "YM-PH6-OMISSION-FAIL-01",
+      "status": "exact-counterexamples-to-incomplete-vacuum-subtraction",
+      "statement": "Omitting second-order vacuum normalization leaves false per-remote-face beta² term 1/[9alpha²(s+3alpha)]; omitting the vacuum energy shift leaves 1/[3alpha(s+3alpha)^2]. Both are nonzero and must not be interpreted as physical propagation.",
+      "source": "research/ym-mass-gap-20261117/phase6/NEGATIVE_RESULTS.md",
+      "verification": "Symbolic identities and adversarial omission tests"
+    },
+    {
+      "id": "YM-PH6-CENTER-PARITY-01",
+      "status": "exact-finite-graph-center-symmetry",
+      "statement": "A -I center flip on one unique top link per plaquette unitarily maps H_N(beta) to H_N(-beta) and local O=W1 to -O. For the isolated analytic finite-volume ground G_N(s,beta) is even in beta; odd orders vanish.",
+      "source": "research/ym-mass-gap-20261117/phase6/PHASE6_RESEARCH_REPORT.md",
+      "verification": "Group-center argument and explicit matrix parity regression; no volume-uniform result"
+    },
+    {
+      "id": "YM-PH6-BETA4-OPEN",
+      "status": "open-no-proof",
+      "statement": "The first unresolved even volume-difference coefficient [beta^4](G4-G3) has not been computed with a full fusion-complete high-spin Hamiltonian. No true connected remote-interaction order or nonperturbative exponential decay is established.",
+      "source": "research/ym-mass-gap-20261117/phase6/NEGATIVE_RESULTS.md",
+      "falsifier": "Reproduce full exact beta4 coefficient with required SU2 spins and independent magnetic matrix checks; preserve failure if the proposed locality cancels imperfectly"
+    },
+    {
+      "id": "YM-PH7-LINKED-SUPPORT-01",
+      "status": "finite-volume-mathematical-derivation-not-Lean-or-peer-reviewed",
+      "statement": "For complete untruncated SU2 open N-square ladder, alpha,s>0 and finite N>=3, the physical vacuum-centered first-face resolvent G_N has [beta^k](G_N-G_(N-1))=0 whenever 0<=k<2(N-1). Proof: per-face central -I parity plus exact product-Haar/electric-vacuum cyclic factorization of disconnected active plaquette components.",
+      "source": "research/ym-mass-gap-20261117/phase7/PHASE7_RESEARCH_REPORT.md",
+      "verification": "Written physical Hilbert/domain proof with independent exact center on link variables and exact-rational cutoff/sparse support tests; local 16 new tests and inherited 13; no source novelty or 4D claim"
+    },
+    {
+      "id": "YM-PH7-DELTA4-EXACT-ZERO-01",
+      "status": "direct-corollary-of-restricted-analytic-finite-volume-theorem",
+      "statement": "For the full untruncated finite SU2 ladders, every alpha>0,s>0 satisfies [beta^4](G_4(s,beta)-G_3(s,beta))=0. First permitted remote-face order is beta^6, not necessarily nonzero.",
+      "source": "research/ym-mass-gap-20261117/phase7/PHASE7_RESEARCH_REPORT.md",
+      "verification": "Independent face-center parity + disconnected support factorization proof; selected cutoff exact rational checks are separate and not a full representation verification"
+    },
+    {
+      "id": "YM-PH7-TRUNC-MISLEADING-01",
+      "status": "exact-rational-negative-control",
+      "statement": "At alpha=s=1 the complete link-spin j<=1/2 *projected* model has [beta²]G=-589/3168, different from the untruncated Phase 6 result -6647/71280 by 1201/12960. Thus a projected coefficient cannot stand in for full high-spin contributions.",
+      "source": "research/ym-mass-gap-20261117/phase7/NEGATIVE_RESULTS.md",
+      "verification": "Independent exact Fraction coefficient recursion; Phase6 full-spin symbolic result checked unchanged"
+    },
+    {
+      "id": "YM-PH7-PROJECTED-BETA6-NOT-FULL",
+      "status": "truncation-only-diagnostic-not-a-full-spin-claim",
+      "statement": "In the complete j<=1/2 projected model, the exact-rational [beta^6](G4-G3)=-41497429/42323383872. This is NOT established for the full untruncated SU2 system.",
+      "source": "research/ym-mass-gap-20261117/phase7/NEGATIVE_RESULTS.md",
+      "verification": "Exact rational recursive perturbation calculation; high-spin non-invariance explicitly demonstrated at beta²"
+    },
+    {
+      "id": "YM-PH7-UNCENTERED-QUAL-01",
+      "status": "corrected-adversarial-assumption",
+      "statement": "Uncentered normalized two-point resolvents can still factorize under disconnected active couplings; centering is essential for the chosen connected physical observable, but lack of centering does not by itself imply remote nonlocality. Omitting the vacuum-energy shift does invalidate the factorization calculation.",
+      "source": "research/ym-mass-gap-20261117/phase7/NEGATIVE_RESULTS.md",
+      "verification": "A failed initial test assumption was corrected after comparing exact rational coefficients for disconnected active components"
+    },
+    {
+      "id": "YM-PH7-FULL-BETA6-OPEN",
+      "status": "open-no-proof",
+      "statement": "The full untruncated [beta^6](G4-G3) is not yet calculated. Minimal even connected support is beta_2² beta_3² beta_4², but whether its coefficient cancels remains unproved; no volume-uniform perturbation radius, continuum physical gap or 4D result is known.",
+      "source": "research/ym-mass-gap-20261117/phase7/PHASE7_RESEARCH_REPORT.md",
+      "falsifier": "Use exact SU2 fusion-complete reachable basis and independently verified higher-spin magnetic matrix elements plus interacting-vacuum fourth/sixth-order corrections"
+    },
+    {
+      "id": "YM-PH8-FULL-BETA6-EXACT-RESTRICTED-01",
+      "status": "exact-rational-restricted-finite-ladder-candidate-independent-local-controls-exact-head-ci-gated",
+      "statement": "On the complete untruncated physical no-charge SU(2) finite four-face open ladder with alpha=s=1 and interacting-vacuum-centered Wilson resolvent, the perturbatively complete mixed coefficient [b2² b3² b4²]G4|b1=0 equals +1504856360495713/3397652693362287360000. The physical model is infinite dimensional; only the contributing finite-order channels are enumerated. This is not an infinite-volume or continuum mass-gap result.",
+      "source": "research/ym-mass-gap-20261117/phase8/PHASE8_RESEARCH_REPORT.md",
+      "verification": "Independent center/factorization reduction; original-link spin bounds and 34-channel Gauss constraints; exact CG/Peter-Weyl versus degree-qualified quaternion Haar integrals; two rational perturbative algorithms. Both integrations share original-link Wigner-3j tensor construction, so independent full physical-basis correspondence review remains open. Exact-head workflow verdict is recorded separately in draft PR."
+    },
+    {
+      "id": "YM-PH8-GAUSS-FUSION-COMPLETE-01",
+      "status": "exact-finite-order-reachability-certificate-with-explicit-shared-basis-caveat",
+      "statement": "The target monomial contains precisely two W1 external, two each of W2,W3,W4 magnetic insertions. SU2 fundamental fusion bounds all original horizontal and outer-vertical j≤1/2 and all three shared-vertical j≤1. The full original-link Gauss singlet solutions within these bounds are 34; no higher representation can contribute to this coefficient. This is not an invariant finite-beta truncation.",
+      "source": "research/ym-mass-gap-20261117/phase8/PHASE8_RESEARCH_REPORT.md",
+      "verification": "Original phase8_probe enumeration and separately written original-13-link direct Gauss enumeration test_phase8_independent.py; the two CG/Haar magnetic integration routes share the underlying exact 3j network coefficient tensors."
+    },
+    {
+      "id": "YM-PH8-TRUNCATED-SIGN-FALSIFIED-01",
+      "status": "exact-negative-control-previous-projected-sign-inference-falsified",
+      "statement": "At alpha=s=1, the j≤1/2 projected sixth-order difference is −41497429/42323383872 whereas the full-spin finite-order target is positive; the projected sign is invalid for the physical response. Previous Phase 5 +1/704 unsubtracted Q resolvent and Phase 6 −6647/71280 centered full response remain distinct, preserved.",
+      "source": "research/ym-mass-gap-20261117/phase8/NEGATIVE_RESULTS.md",
+      "verification": "Exact rational two-method coefficient checks, one-face character-fusion control, and unchanged Phase 5–7 regressions."
+    },
+    {
+      "id": "YM-PH8-VOLUME-UNIFORM-CONTINUUM-OPEN-01",
+      "status": "open-unproved-bridge",
+      "statement": "No N-independent analyticity radius or absolute connected-Taylor-remainder bound for G_N(s,beta)−G_(N−1)(s,beta) has been established, and no continuum or 4D physical Yang–Mills mass-gap theorem follows. The elementary Kato bound shrinks as 1/N and is insufficient to settle the actual locality question.",
+      "source": "research/ym-mass-gap-20261117/phase8/NEGATIVE_RESULTS.md",
+      "falsifier": "Map assumptions of published weak-interaction lattice theorems to original-link SU2 Hamiltonian; distinguish any uniform gap or local ground-state expectation estimate from the specific connected imaginary-time resolvent and its coefficientwise l1 tail."
+    },
+    {
+      "id": "YM-PH9-STRONG-ELECTRIC-GAP-PRECEDENT-01",
+      "status": "established-published-weak-interaction-gap-applied-to-restricted-original-link-Hamiltonian",
+      "statement": "At fixed alpha>0 in the sufficiently small magnetic coupling region 2|beta|<=c_*(3alpha/4,5) with an unspecified positive published threshold, the unrestricted SU2 original-link Hamiltonian satisfies the hypotheses of established weakly interacting product-vacuum spectral-gap stability theorems. Each link local L2(SU2) has on-site gap 3alpha/4, Wilson multipliers are bounded local interactions of range <=5 and norm <=2|beta|. Its unique full ground is gauge invariant; restricting to Gauss singlets preserves the resulting N-uniform positive spectral gap. This is NOT novel or a continuum theorem.",
+      "source": "research/ym-mass-gap-20261117/phase9/PHASE9_RESEARCH_REPORT.md",
+      "verification": "Original-link geometric embedding and 2022 Henheik-Teufel-Wessel Theorem 3 hypotheses, cited earlier Yarotsky gap theorem; independent Phase 9 original-graph tests. Numerical threshold/gap unavailable; original 2006 periodic-translation assumptions are not silently imported."
+    },
+    {
+      "id": "YM-PH9-EQUALTIME-BOUND-KNOWN-01",
+      "status": "published-LPPL-theorem-application-equal-time-only",
+      "statement": "For bounded observables A supported on the four original links of face 1, under sufficiently small beta relative to alpha, the difference between N and N−1 face ground expectations obeys |omega_N(A)−omega_(N−1)(A)|<=exp(4c1+5c2)||A|| exp(−3c2(N−1)) for N>=3, with unspecified published c1,c2>0 independent of N. This is a direct application of 2022 Theorem 3 to a bounded last-face perturbation, not a new theorem or a claim for the global centered resolvent.",
+      "source": "research/ym-mass-gap-20261117/phase9/PRIOR_ART_AND_THEOREM_MAP.md",
+      "verification": "Four-link support Y={0,1,2,5}, last-face X_N={3(N−1),3(N−1)+1,3(N−1)+2,3N+2}, exact distance 3(N−1)−5 verified for N=3..24."
+    },
+    {
+      "id": "YM-PH9-CENTERED-G-UNIFORM-SCALAR-01",
+      "status": "conditional-on-established-real-beta-strong-coupling-gap-not-difference-locality",
+      "statement": "In the small real-coupling regime where the published theorem yields an N-uniform physical gap gamma_*>0, the complete vacuum-centered physical response satisfies 0<=G_N(s,beta)<=4/(s+gamma_*) for all s>0 and N, since Var(W1)<=||W1||²<=4. This does not bound G_N−G_(N−1) or absolute Taylor coefficients.",
+      "source": "research/ym-mass-gap-20261117/phase9/PHASE9_RESEARCH_REPORT.md",
+      "verification": "Elementary spectral theorem on the centered vacuum-orthogonal vector, with the physical gap derived from published product-vacuum stability rather than assumed."
+    },
+    {
+      "id": "YM-PH9-COMPLEX-RESOLVENT-TAIL-OPEN-01",
+      "status": "unproved-uniform-complex-coupling-analytic-lemma",
+      "statement": "The proposed absolute tail sum_(k>=2(N−1)) |c_(N,k)| |beta|^k <= A q^(N−1) for the true physical G_N−G_(N−1) remains OPEN. It would follow via Cauchy plus Phase7 support if the proper Riesz-projector analytic continuation F_N(s,z) had a common N-independent complex-beta disk |z|<=r and uniform bound M. Real-beta gap and equal-time LPPL do not establish this missing lemma.",
+      "source": "research/ym-mass-gap-20261117/phase9/ONE_PRECISE_OPEN_LEMMA.md",
+      "verification": "Conditional Cauchy formula gives A=2M/(1−beta0/r), q=(beta0/r)^2 for 0<=beta0<r; the physical uniform holomorphy and bound are explicitly NOT verified."
+    },
+    {
+      "id": "YM-PH9-CONTINUUM-TRANSFER-REJECTED-01",
+      "status": "rejected-unjustified-strong-coupling-to-continuum-inference",
+      "statement": "The fixed-spacing (2+1)D Hamiltonian convention alpha=g²/2, beta=2/(a²g²) has beta/alpha=4/(a²(g²)²). At fixed positive dimensionful g² this leaves any fixed sufficiently strong-electric small-beta/alpha regime as a->0; no four-dimensional all-compact-simple-group quantum Yang-Mills proof follows.",
+      "source": "research/ym-mass-gap-20261117/phase9/NEGATIVE_RESULTS.md",
+      "verification": "Exact rational scaling test plus source-qualified SU2 Hamiltonian convention. Coupling renormalization and physical scaling are not inferred from the simple test."
+    },
+    {
+      "id": "YM-PH10-REAL-LAPLACE-EXACT-01",
+      "status": "rigorous-elementary-finite-volume-spectral-calculus-identity-not-new-physics",
+      "statement": "For any fixed finite gauge-invariant SU2 N-plaquette Hamiltonian at real beta with H−E0>=0 and s>0, the exact physical vacuum-centered G_N(s,beta) equals ∫_0^∞e^(−st)<v_N,e^(−t(H−E0)}v_N>dt, v_N=(W1−<Ω,W1Ω>)Ω. The integrand equals <Ω,W1 e^(−tK)W1Ω>−<Ω,W1Ω>² and is nonnegative; no interacting gap is needed for integral convergence. No N-uniform beta derivatives, complex semigroup or infinite-volume limit is inferred.",
+      "source": "research/ym-mass-gap-20261117/phase10/DYNAMICAL_RESOLVENT_BRIDGE.md",
+      "verification": "Exact spectral theorem with operator-norm Bochner bound e^(−st); independent finite Hermitian two-level symbolic Laplace identity check; no SU2 finite-beta cutoff substitution."
+    },
+    {
+      "id": "YM-PH10-COMPLEX-LIE-SCHWINGER-RECOVERED-01",
+      "status": "published-theorem-applied-to-restricted-complex-eigenbranch-only",
+      "statement": "Del Vecchio–Fröhlich–Pizzo–Rossi (JFA 2020) Theorems 3.6 and 3.8 imply a common N-independent small complex magnetic-coupling disk with an analytic isolated vacuum-origin eigenbranch and uniform spectral distance for the full original-link SU2 ladder, after grouping links into N+1 nearest-neighbour column sites with onsite gap 3alpha/4 and bounded face-Wilson pair interactions ||W||<=2. The one-dimensional eigenbranch is gauge invariant and the physical restriction inherits isolation. This does NOT assert a uniform Riesz projection norm, global shifted-inverse bound, complex centered F_N bound or continuum theorem.",
+      "source": "research/ym-mass-gap-20261117/phase10/THEOREM_APPLICABILITY_AUDIT.md",
+      "verification": "Inspected primary university-hosted 2020 PDF §1.1–1.2 Eqs(1.4)–(1.17), Lemma 3.2 Eq(3.24), Theorems 3.6/3.8; exact column-site original-link locality and electric gap checked independently. No invented quantitative coupling threshold."
+    },
+    {
+      "id": "YM-PH10-GLOBAL-RIESZ-NORM-INFERENCE-FALSE-01",
+      "status": "exact-algebraic-falsification-of-general-complex-spectral-to-norm-inference-not-physical-su2-counterexample",
+      "statement": "A decoupled N-site analytic two-level model h(z)=[[0,−z],[−z,1]] has a common complex eigenbranch and uniform excitation spectral distance, but at z=i/4 its rank-one global Riesz projector has norm (2/sqrt(3))^N. Therefore complex spectral isolation does not by itself imply N-independent global Riesz projector or inverse norm bounds. This different toy model does not falsify the SU2 centered-local-resolvent conjecture; its own local centered response is exactly N-independent.",
+      "source": "research/ym-mass-gap-20261117/phase10/ONE_DECISIVE_LEMMA_OR_COUNTEREXAMPLE.md",
+      "verification": "Exact symbolic p²=p, hp=e_-p, Tr(p†p)=4/3, n-fold tensor norm, and centered local response for n=1,2; no numerical extrapolation."
+    },
+    {
+      "id": "YM-PH10-LOCAL-COMPLEX-FN-UNIFORM-OPEN-01",
+      "status": "open-nonselfadjoint-centered-resolvent-locality-lemma",
+      "statement": "For fixed alpha,s>0, the existence of an N-independent complex disk on which the Riesz-projection-defined centered physical F_N(s,z) has an invertible global shifted resolvent and a uniformly bounded scalar norm M remains UNKNOWN, despite a published common complex eigenbranch disk. Consequently the absolute connected coefficient-tail estimate via Cauchy plus Phase7 zeros remains conditional; the smallest useful test is a complex-coupling local dynamical/imaginary-time linked-cluster majorant for F_N, not a full global Riesz projection bound.",
+      "source": "research/ym-mass-gap-20261117/phase10/ONE_DECISIVE_LEMMA_OR_COUNTEREXAMPLE.md",
+      "verification": "Primary complex Lie-Schwinger source checked for actual conclusion; nonnormal toy falsifier rejects tempting norm inference; no theorem giving F_N uniform bound was admitted."
+    },
+    {
+      "id": "YM-PH10-CONTINUUM-BOUNDARY-01",
+      "status": "restricted-strong-electric-scope-not-four-dimensional-continuum",
+      "statement": "The published weak-coupling complex-eigenbranch theorem for the finite spatial SU2 strip holds only for sufficiently small |beta|/alpha. In the source-qualified (2+1)D convention alpha=g²/2, beta=2/(a²g²), beta/alpha=4/(a²(g²)²); fixed positive g² and a→0 exit that regime. No 4D construction or Yang–Mills mass-gap theorem follows.",
+      "source": "research/ym-mass-gap-20261117/phase10/NEGATIVE_RESULTS.md",
+      "verification": "Source-qualified Kogut–Susskind normalization and exact algebraic scaling; no continuum extrapolation."
+    },
+    {
+      "id": "YM-PH11-EXACT-LOCAL-PROBE-IDENTITY-01",
+      "status": "rigorously-derived-finite-volume-analytic-reduction-independent-exact-controls",
+      "statement": "For every finite no-charge original-link untruncated SU2 N-plaquette Hamiltonian and fixed alpha,s>0, where the vacuum-origin rank-one Riesz eigenbranch E_N(z), P_N(z) is isolated and H_N(z)-E_N(z)+s invertible, the gauge-neutral two-level probe shift obeys [lambda²](E_N^probe(z,lambda)-E_N(z))=-Tr[P_N O(H_N-E_N+s)^-1 O], and the physical holomorphic centered response F_N(s,z) equals minus that coefficient minus mu_N(z)²/s with mu=Tr(P_N O). Valid for locally admitted complex z with nonorthogonal P; no N-independent radius or continuum claim.",
+      "source": "research/ym-mass-gap-20261117/phase11/LOCAL_PROBE_IDENTITY.md",
+      "verification": "General analytic Feshbach/reduced-resolvent derivation including left/right normalization, explicit vacuum-pole subtraction and operator domains; independent exact 4x4 characteristic-polynomial and 2x2 Riesz check at z=0,1/3,i/5. Established standard perturbation method, no originality claim."
+    },
+    {
+      "id": "YM-PH11-LOCAL-SOURCE-AND-REAL-DEFECT-01",
+      "status": "rigorous-finite-volume-source-Hellmann-Feynman-and-real-uniform-minmax",
+      "statement": "For the same analytic finite-volume eigenbranch H_N(z,h)=H_N(z)-hW1, mu_N(z)=-[h](E_N(z,h)-E_N(z)). For real parameters in the ground-branch regime, |E_N^probe(z,lambda)-E_N(z)|<=2|lambda| and |E_N(z,h)-E_N(z)|<=2|h| independent of N, by the variational principle and ||W1||<=2. These real bounds do not prove jointly complex-uniform analyticity.",
+      "source": "research/ym-mass-gap-20261117/phase11/LOCAL_PROBE_IDENTITY.md",
+      "verification": "Analytic rank-one left/right eigenvalue derivative, exact independent 2x2 determinant derivative; real perturbation operator-norm inequality and min-max theorem."
+    },
+    {
+      "id": "YM-PH11-COMPLEX-DEFECT-POLYDISK-OPEN-01",
+      "status": "open-unproved-joint-complex-multiparameter-local-energy-majorant",
+      "statement": "The required N-independent common complex z×lambda and z×h bidisks and uniform bounds on D_N(z,lambda)=E_N^probe-E_N and L_N(z,h)=E_N(z,h)-E_N(z) remain UNPROVED. If established, Cauchy gives |F_N(s,z)|<=C_D/rho²+(C_h/eta)²/s and, combined with Phase7 exact support, an exponential absolute connected coefficient tail. This is a conditional implication, NOT a verified physical locality theorem.",
+      "source": "research/ym-mass-gap-20261117/phase11/ONE_DECISIVE_LEMMA_OR_COUNTEREXAMPLE.md",
+      "verification": "Derived exact finite-N probe/source identities, Cauchy coefficient bounds and Phase7 support theorem; 2020 paper one-parameter theorem does not explicitly imply required joint uniform defect estimates."
+    },
+    {
+      "id": "YM-PH11-2026-RESPONSE-THEOREM-SCOPE-01",
+      "status": "published-response-theory-relevant-but-not-directly-applicable",
+      "statement": "Henheik and Wessel, Response Theory for Locally Gapped Systems (J Stat Phys 193, article 151, 2026), uses uniformly finite-dimensional local Hilbert spaces and bounded SLT operators (section 2, Theorem 4.1) for local-gap adiabatic response. The original-link SU2 Hamiltonian has infinite-dimensional L²(SU2) local factors and unbounded electric Casimirs, so a direct application to its exact complex Riesz probe susceptibility is unqualified. Del Vecchio et al. 2020 proves single complex parameter eigenbranch analyticity, not the stated N-uniform joint source/probe energy-defect bounds.",
+      "source": "research/ym-mass-gap-20261117/phase11/LOCAL_ENERGY_SHIFT_THEOREM_AUDIT.md",
+      "verification": "Inspected full open 2026 primary article §1–2/4, original 2020 PDF §1.1 and Theorems 3.6/3.8, Yarotsky 2006 original Theorem1 and §2 multi-site Schwarz/cluster proof; access limits for 2004/2005 full text retained."
+    },
+    {
+      "id": "YM-PH11-CONTINUUM-DIRECTION-PIVOT-01",
+      "status": "scientific-relevance-decision-not-mathematical-no-go",
+      "statement": "The restricted SU2 finite spatial strip and its fixed-spacing strong-electric analytic regime do not establish a credible proven route to four-dimensional continuum Yang-Mills: beta/alpha=4/[a²(g²)²] under the source-qualified (2+1)D fixed g² scaling diverges as a→0. Recommended PIVOT from further routine strong-electric strip perturbative phases to a source-only audit of 4D constructive weak-coupling lattice gauge theory, reflection positivity, renormalization and the first rigorous continuum/infrared obstruction. A pivot is not a mathematical theorem or Clay progress.",
+      "source": "research/ym-mass-gap-20261117/phase11/CONTINUUM_RELEVANCE_DECISION.md",
+      "verification": "Official Jaffe-Witten Clay R4 all-compact-simple-groups target, source-qualified 2+1D coupling normalization and January 2026 mathematical-physics review; no continuum scaling claim promoted."
+    },
+    {
+      "id": "YM-PH12-4D-WILSON-REGULATOR-DEFINED-01",
+      "status": "source-qualified-finite-4d-regulator-definition-not-continuum-theorem",
+      "statement": "For finite 4D Euclidean periodic SU(2) Wilson lattice (aZ/LZ)^4, normalized fundamental trace, each oriented link SU2 and normalized Haar, the probability law dmu=Z^-1 exp[-b sum_p(1-1/2 ReTr U_p)] product_e dHaar is a positive gauge-invariant finite-regulator definition. A genuine physical continuum requires renormalized gauge-invariant fields, UV a->0 at specified bare-coupling running, IR L->infinity, OS positivity/reconstruction and a separate positive physical spectral gap. It is not the (2+1)D strong-electric model.",
+      "source": "research/ym-mass-gap-20261117/phase12/FOUR_DIMENSIONAL_REGULATOR_AUDIT.md",
+      "verification": "Official Jaffe-Witten §4, Nov10 2026 group assessment §3–6 Eq(3), checked reviewer Lean AcceptanceSpec.lean; no claim of continuum from positive finite Haar law."
+    },
+    {
+      "id": "YM-PH12-HISTORICAL-RESTRICTED-4D-01",
+      "status": "source-qualified-published-restricted-constructive-results-not-regulator-free-solution",
+      "statement": "Balaban 1987–1989 4D Wilson-lattice small-field/RG/large-field work has a small-effective-coupling hypothesis in the 1989 Theorem1; proof of companion estimate cited unpublished as of its 1989 introduction was not independently traced to a later publication. Magnen–Rivasseau–Sénéor 1993 pure SU2 four-dimensional regularized axial-gauge construction keeps a fixed infrared cutoff and covers the trivial topological sector. Osterwalder–Seiler 1978 fixed-lattice reflection positivity and strong-coupling infinite-volume analyticity do not complete a weak-bare-coupling continuum Yang–Mills existence/gap theorem.",
+      "source": "research/ym-mass-gap-20261117/phase12/CONSTRUCTIVE_4D_THEOREM_MAP.md",
+      "verification": "Primary author-uploaded 1993 article abstract/introduction; 1987/1989 journal metadata and 1989 available introductory theorem transcription (full theorem proof not independently audited); 1978 publisher abstract only. Historical regulator hypotheses explicitly retained."
+    },
+    {
+      "id": "YM-PH12-OCT26-LEAN-GROUP-CLAIM-NO-GAP-01",
+      "status": "technically-formalized-existence-claim-with-qualified-independent-group-assessment-no-gap",
+      "statement": "Yang-Mills group's 2026-11-10 assessment judges OpenAI's 2026-10-28 Lean construction of continuum pure YM from 4D Wilson scaling limits to establish QFT/Wightman existence for each compact simple group, via selected UV at fixed physical volume and subsequential IR/pure-phase OS reconstruction. Group reports verified kernel/axiom/Comparator checks but says full human understanding incomplete; uniqueness and a positive physical mass gap are expressly OPEN. Actual checks AcceptanceSpec.lean/CombinedAcceptance.lean encode a common Wilson family, selected OS/source properties, not a mass-gap theorem. External community acceptance and all physical semantics not independently reproduced here.",
+      "source": "research/ym-mass-gap-20261117/phase12/CONTEMPORARY_CLAIMS_REVIEW.md",
+      "verification": "Group Nov10 public full assessment §§4–12 and direct GitHub review of AcceptanceSpec blob c8ba61da441bd8052877d789d2f67de78a4cccd6 and CombinedAcceptance blob 2b22d1c94ca5b21fdfaae89e97e6c05ad7096af9; no claim we reran Lean."
+    },
+    {
+      "id": "YM-PH12-FULL-2026-PUBLISHED-GAP-CLAIM-UNQUALIFIED-01",
+      "status": "published-claim-full-proof-inaccessible-independent-acceptance-unverified",
+      "statement": "Faizal–Shabir, Fortschritte der Physik DOI10.1002/prop.70097, first published April 20 2026, claims 4D SU(N) reflection-positive continuum construction, uniform transfer gap, confinement and weak/strong trajectory identification. Publisher and arXiv abstract available but full proof and regulator-uniform estimates were inaccessible; publication alone does not establish independent mathematical acceptance or refutation. Other November 2026 preprints remain unreviewed or explicitly conditional. Clay still labels full existence-and-gap problem unsolved.",
+      "source": "research/ym-mass-gap-20261117/phase12/CONTEMPORARY_CLAIMS_REVIEW.md",
+      "verification": "Wiley DOI publisher bibliographic/abstract primary page, arxiv abstract 2606.19362 dated June9 2026, inspected dated Yang-Mills-group review scope; no line-by-line theorem audit possible."
+    },
+    {
+      "id": "YM-PH12-DENSE-OS-DECAY-OPEN-CLUSTER-SHORTCUT-FALSIFIED-01",
+      "status": "precise-open-conditional-physical-time-exponential-lemma-plus-exact-general-counterexample",
+      "statement": "Conditional on a selected 4D SU2 OS-positive continuum component with unique vacuum and dense centered gauge-invariant field-created states, it remains unproved that all their positive-time connected correlators satisfy C_f(t)<=K_f exp(-m t) for a single m>0 in physical units independent of cutoff, volume and f. Spectral calculus and density would then yield σ(H)⊂{0}∪[m,∞). Qualitative clustering plus reflection positivity does NOT imply a gap: exact ℂΩ⊕L²([0,∞),e^-λdλ), H=0⊕M_λ, C_A(t)=1/(1+t) has clustering and positive Euclidean semigroup but continuous spectrum to 0. This toy falsifies only the general inference, not SU2 YM.",
+      "source": "research/ym-mass-gap-20261117/phase12/ONE_OPEN_QUANTITATIVE_LEMMA.md",
+      "verification": "Exact spectral theorem with positive measure and strong limit e^-tH→P_vac; elementary Laplace integral yields 1/(1+t), non-exponential; selected source chain group's Nov10 assessment §8 item3 explicitly leaves mass gap open. No numerical simulator."
+    }
+  ]
+}
