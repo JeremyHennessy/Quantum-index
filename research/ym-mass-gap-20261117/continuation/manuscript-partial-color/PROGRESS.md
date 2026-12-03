@@ -27,3 +27,5 @@ Core priority audit: added exact discarded-block and whole-band precedents. Hard
 Theorem 2 paired allocation: a single actual midpoint step can be replaced by R*QR with a squared marked Schatten cost, without borrowing adjacent steps. Varying allowed projectors are covered by telescoping intact blank-step allocations. The norm square is classical; originality remains open.
 
 Open-cube scope comparison: the actual weak-coupling singlet spectrum and source benchmark is separate from Theorem 2. Primary citations distinguish U(1) finite-clock Mehler, U(N) axial-gauge free energy, and periodic finite-coupling SU(2) spectrum. Not added as a novelty claim.
+
+Targeted adversarial Theorem 2 audit passed for gauge covariance and separated star cap geometry. The proof now states exact pivot and relative-coordinate gauge transformations, making fibre independence explicit. Whole-manuscript novelty and final independent verification remain open.
