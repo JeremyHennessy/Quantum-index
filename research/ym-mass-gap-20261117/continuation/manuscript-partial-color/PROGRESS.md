@@ -22,6 +22,7 @@
 - **Unequal labels:** [shared bracket multiplier](UNEQUAL-LABEL-ANY-SIX-AT-QUARTER-2026-12-03.md) proves any-six quarter directness for asymptotically equal unequal labels, with exact finite cut-crossing criterion.
 - **Mixed exact ranks:** [a pair and six specified triple cuts](MIXED-PAIR-AND-TRIPLE-QUARTER-RANKS-2026-12-03.md) form rank R₂+6R₃ at quarter cutoff. Another family with one pair and three crossing triples has rank R₂+3R₃. Full mixed rank is open.
 - **Apolar priority comparison:** [inverse-system quotient](APOLAR-CUT-RANK-AND-PRIOR-ART-2026-12-03.md) identifies the classical algebra and isolates the non-distributive mixed rank; no priority upgrade.
+- **Fat-point priority check:** [Brambilla–Dumitrescu–Postinghel comparison](SHARED-LEG-RANK-CLASSICAL-FAT-POINT-COMPARISON-2026-12-03.md) recovers the exact dimensions of shared-leg intersections and the single pair rank by classical geometry, not the moving mixed sum.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
