@@ -75,3 +75,5 @@ Actual growing-box compact comparison: paired-sign averaging and an original rot
 Full-coupling conditional loop comparator: [Benassi–Ueltschi, Proposition 6.1](https://arxiv.org/pdf/1807.06564#page=15) gives the classical O(N) random-wire representation. The seam result adds the actual orthogonal holonomy trace transport and many-cycle penalty from conditional pairing switches and occupancy tails. This is absolute-kernel control, not normalized physical covariance or core manuscript novelty.
 
 Loop feature comparison: deletion/insertion of isolated short wires gives an exact conditional birth law under diagonal wire tilts and hence a Hellinger loss after cancelling both endpoint self-kernels. The source-weighted adjacent mismatch exception is separately paid at the original period. No claim of physical contraction or new core manuscript theorem follows.
+
+Relative-kernel limitation: the actual microscopic comparison gives an extensive trace-to-top ratio and an exact blocked bridge affinity, not physical-gap or temperature shortening control. This is a scope clarification, with an explicit positive-transfer countermodel; manuscript novelty remains unresolved.
