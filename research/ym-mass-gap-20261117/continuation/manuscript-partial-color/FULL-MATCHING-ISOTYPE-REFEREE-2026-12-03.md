@@ -1,0 +1,13 @@
+# Full matching relation bound in every fixed permutation isotype
+
+December 3, 2026. Additive check, equal labels only. In the notation of the [reviewed full matching result](FULL-MATCHING-RELATION-REFEREE-2026-12-03.md), take n≥6q+2, q=floor(K/2), 0≤K<n. For any fixed G≤S₆ and fixed complex irrep ρ of dimension d_ρ, the common kernel satisfies
+```
+dim (W_n)_ρ ≥ (d_ρ²/|G|)(D_n−15R₂+45J₂−15J₃−10R₃)−O_G(n²).
+```
+At K/n→1/4 this raises the liminf within each isotype to 229/384 (59.6354%). The isotype statement is not made for unequal labels. The earlier even-label cubic-scalar, zero-momentum, center-trivial periodic embedding retains its established construction with this stronger local bound; no physical energy or actual trace overlap follows.
+
+The ambient and cut-domain estimates in the [prior isotype proof](SYMMETRY-ISOTYPE-SURVIVORS-2026-12-03.md) are unchanged. The enlarged relation subspace is the direct sum over 15 perfect matchings by the reviewed bracket proof; permutation of slots maps matching kernels equivariantly. Only fixed matchings contribute to a nonidentity permutation trace. In a fixed matching, recouple the three pairs to integer spins j₁,j₂,j₃ in [0,n]. Each triangle-admissible tuple has one invariant, and the sum-map relation on that invariant is the sum-zero subspace in s active pair slots, hence dimension max(s−1,0), with s counting j≤q.
+
+If a nonidentity permutation of the matching permutes pair slots nontrivially, only preserved tuples contribute and these satisfy at least one equality, giving at most (n+1)² tuples with trace at most two each in absolute value. If all pairs are fixed as slots, at least one pair is reversed. It acts on spin j by (−1)^(n−j), from the degree of the pair bracket. For fixed other labels, triangle-admissible j are the contiguous integers from the absolute difference through the minimum of n and the sum. Depending on the other two soft slots, the multiplicity is respectively zero, 1_(j≤q), or 1+1_(j≤q). Summing the alternating sign over that interval with the indicated weight has absolute value at most two. Other reversal signs are fixed in this sum. Both cases yield 2(n+1)² per fixed matching and 30(n+1)² overall. The identity contribution is 45J₂−15J₃. Apply the finite-group character projection to each of the ambient, cut-domain, and verified relation spaces, then bound the equivariant rank by the cut domain minus the relation space. This is a lower bound, not exhaustion of the kernel.
+
+Root review independently checked the trace argument and 75563 exact integer alternating sums. This is an internal review, not novelty certification. The frozen manuscript and its readiness B are unchanged.
