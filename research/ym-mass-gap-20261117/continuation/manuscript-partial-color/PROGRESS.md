@@ -6,6 +6,7 @@
 - **Priority:** the [concentrated theorem-by-theorem audit](PRIORITY-DECISION-2026-12-03-1540UTC.md) identifies nontrivial candidate extensions, not certified priority. Readiness B remains.
 - **Collision ideal audit:** [exact equivalence](SEGRE-COLLISION-IDEAL-IDENTIFICATION-2026-12-03.md) to single-plane divisorial and single-node ideal-sheaf sections follows from classical geometry and representation theory. Ordinary homogeneous powers and sheaf sums are not interchangeable with the finite-degree range sum.
 - **Mixed-rank subfamily:** [a full four-triple fan](FOUR-TRIPLE-FAN-DIRECTNESS-2026-12-03.md) has rank exactly 4R₃ at quarter cutoff (plus R₂ for the shared pair). This does not settle the all-cut total.
+- **Global triple presentation:** [explicit polar quadratic powers](COMMON-QUADRATIC-NODE-PRESENTATION-2026-12-03.md) put all ten cuts in one cubic quotient and give exact rank 10 at zero cutoff for even n≥4. Plane constraints alone are insufficient at quarter cutoff.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
