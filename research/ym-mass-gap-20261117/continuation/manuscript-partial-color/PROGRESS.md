@@ -39,3 +39,5 @@ Interaction benchmark boundary: even incidence and charged crossing-transfer sup
 Separate interface diagnostic: the first closed return factors into actual open-link boundary operators and has a uniform physical-duration suppression only for the second-order charged propagation. This uses standard Haar tensor recoupling and the classical reduced resolvent; it is not counted as a manuscript novelty result or a t=1 comparison.
 
 Boundary return diagnostic: the low-band absolute open-link response has a checked O(k/beta+k a E) upper loss and an order-one lower loss at k proportional to beta. This uses classical Bessel-ratio/representation estimates adapted to the interacting partially projected block, not a novelty claim for those tools or a centered source bound.
+
+Boundary return diagnostic: by a standard reversible jump-form identity the exact first return reduces to a vacuum-centered conditional multiplication plus explicit low-band derivative and scalar-weight errors. Neither their dense physically normalized sum nor the centered response is paid. This is not a proof of a new manuscript theorem or of ambient decay.
