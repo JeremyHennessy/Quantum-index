@@ -1,6 +1,6 @@
 # Yang–Mills | live proof-obligation register
 
-**Research branch only. No mass-gap proof.** December 3 consolidated mandate. Frozen reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. [Immediately prior table](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-03-0640UTC.md) links the exact archive chain. No Phase 15, main merge, production, spending, publication or external researcher contact.
+**Research branch only. No mass-gap proof.** December 3 consolidated mandate. Frozen reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. [Immediately prior table](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-03-0700UTC.md) links the exact archive chain. No Phase 15, main merge, production, spending, publication or external researcher contact.
 
 ## Track A (primary)
 
