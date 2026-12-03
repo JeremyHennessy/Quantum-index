@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T22:44:36.206Z",
-  "finished_utc": "2026-12-03T22:46:24.147Z",
-  "base_commit": "299c5d05ec387bdf6463ef41e95b1d1d6fb7900e",
+  "started_utc": "2026-12-03T23:00:39.205Z",
+  "finished_utc": "2026-12-03T23:02:57.054Z",
+  "base_commit": "705e512d3414ff2af0db36af4b927ce4e8079611",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Exact Wilson one-layer conditional Haar approximation shows that all integrable same-word local benchmarks cancel against a centered separated source, including the surviving 1/4 singlet of the square. A common segment shared by mismatched loops instead leaves a nonconstant retained relative Gram. Reconciled concurrent conditional strip result as a side-exterior reduction, not ambient decay.",
-  "verification": "Independent internal referee PASS on conditional convolution, density tail, signed connected subtraction and common-transport Gram. 64 exact finite-group Haar averages and 84 exact convolution identities. No continuum or external verification.",
+  "summary": "Exact actual SU(2) single-link projection separates a native-type two-skew-slot quadratic into a retained relative-loop term and a type-two compensating term. An admissible opposite-side test has nonconstant Haar-neutral part of genuine thermal variance order beta^-2. This does not identify pinned Ψ or establish long-distance weight. Concurrent interacting-ribbon result retains the side-field term.",
+  "verification": "Independent internal referee PASS on exact projection, smooth high-pass geometry and actual-law ambient relative-loop variance bounds. 3,456 exact finite quaternion fixtures. No continuum simulation or external review.",
   "blockers": [
-    "No general control of the retained relative Gram or side-field means of original Wilson sources.",
-    "No established native stress expansion and size budget or critical inverse moment."
+    "The exact coefficient-level choice of pinned Ψ or an estimate controlling its combined source terms remains missing.",
+    "Neither local neutral variance nor ribbon endpoint screening controls separated normalized stress or the missing inverse moment."
   ],
-  "next_step": "Choose an actual normalized trace stencil and determine which relative-loop or side-field terms survive rather than estimating constants that already cancel.",
+  "next_step": "Test a source-independent comparison for the combined neutral and type-two exterior responses, or isolate a genuinely computable coefficient of the pinned choice without substituting a hand-picked stencil.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-matched-word-haar-and-retained-gram.md",
-    "continuation/verify-wilson-matched-word-haar.mjs",
-    "continuation/2026-12-03-wilson-connected-strip-physical-endpoint-screening.md"
+    "continuation/2026-12-03-wilson-native-type-slot-neutral-projection.md",
+    "continuation/verify-wilson-native-type-slot-neutral.mjs",
+    "continuation/2026-12-03-wilson-interacting-ribbon-typical-row-screening.md"
   ]
 }
