@@ -25,3 +25,5 @@ Dense auxiliary module: the matched radial polynomial projection extends to ever
 Core priority audit: added exact discarded-block and whole-band precedents. Hard low-link deletion cannot imply low proper-subset deletion (verified cubic paired-cup counterexample); vacuum/thermal probabilities alone do not give the uniform whole-band estimate. Min–max and the overlap strategy are established; whether the exact isotropic marked relative bound is original remains unresolved.
 
 Theorem 2 paired allocation: a single actual midpoint step can be replaced by R*QR with a squared marked Schatten cost, without borrowing adjacent steps. Varying allowed projectors are covered by telescoping intact blank-step allocations. The norm square is classical; originality remains open.
+
+Open-cube scope comparison: the actual weak-coupling singlet spectrum and source benchmark is separate from Theorem 2. Primary citations distinguish U(1) finite-clock Mehler, U(N) axial-gauge free energy, and periodic finite-coupling SU(2) spectrum. Not added as a novelty claim.
