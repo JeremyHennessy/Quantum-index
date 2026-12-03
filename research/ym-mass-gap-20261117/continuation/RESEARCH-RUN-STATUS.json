@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T18:59:47.651Z",
-  "finished_utc": "2026-12-03T19:02:35.780Z",
-  "base_commit": "47343bc2992243be6998f6e6629128937a70f200",
-  "disposition": "advance",
-  "priority": "Track A: D1 original-period high common energies for a Wilson coordinate source",
-  "summary": "A direct half-kernel Cauchy estimate improves the optimized thermal-tail prefactor for the proven Wilson coordinate-flow commutator; the complete stress source remains untreated. Separately, the 59.6354% lower survivor bound now holds inside each fixed equal-label symmetry isotype.",
-  "verification": "Separate adversarial internal review passed. 192 radii, 292 denominator comparisons, 4800 toy checks; exact frozen manuscript preserved. The new isotype trace argument was independently checked, including 75563 alternating sums.",
+  "started_utc": "2026-12-03T19:15:05.509Z",
+  "finished_utc": "2026-12-03T19:17:59.511Z",
+  "base_commit": "1078ceb254a1c0699ad97a9c5af717f244267459",
+  "disposition": "falsified",
+  "priority": "Track A: C/D1 source-local heat-bath relaxation obstruction",
+  "summary": "On qualified Wilson pages a nonzero separated native stress anchor forces positive gauge-invariant single-link heat-bath spectral weight at rates no larger than C a log(1/a). Uniform stochastic relaxation cannot stand in for the needed source estimate. Physical transfer energies are not constrained by this result.",
+  "verification": "Separate adversarial internal review passed. Exact adjacent-update algebra fixtures check 3904 precone coefficients and 24960 detailed-balance identities; these are not Wilson simulations.",
   "blockers": [
-    "No proof that the complete normalized native trace is a controlled local coordinate-flow commutator.",
-    "Actual source-local or global thermal suppression is not established."
+    "The original physically normalized stress weight at small transfer-energy differences remains unpaid.",
+    "No justified comparison identifies these update modes with physical transfer states."
   ],
-  "next_step": "Test a native coefficient subcomponent or a source-local thermal inequality that does not incorrectly charge remote spectators.",
+  "next_step": "Use actual source-weighted neutral dynamics or a physical transfer estimate; do not infer physical decay from a heat-bath convergence rate.",
   "evidence_paths": [
-    "continuation/2026-12-03-actual-wilson-complex-half-flow-tail.md",
-    "continuation/verify-complex-half-wilson-flow-tail.mjs",
-    "continuation/manuscript-partial-color/FULL-MATCHING-ISOTYPE-REFEREE-2026-12-03.md"
+    "continuation/2026-12-03-native-anchor-heatbath-low-mode-obstruction.md",
+    "continuation/verify-native-anchor-heatbath-lightcone.mjs"
   ]
 }
