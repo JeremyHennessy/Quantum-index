@@ -19,6 +19,7 @@
 - **Six cuts at quarter scale:** [exact exponent-simplex interpolation](SIX-TRIPLE-CUTS-AT-GROWING-QUARTER-2026-12-03.md) strengthens directness to n>3k+2. The growing quarter regime is established for this subfamily, not all ten.
 - **Mixed geometric six-family:** [four star lines plus any two coordinate lines](FOUR-STAR-PLUS-TWO-LINE-RANK-2026-12-03.md) is direct at quarter cutoff. This does not change the numerical bound for the entire cut system.
 - **Any six at quarter scale:** [complete incidence classification](ANY-SIX-TRIPLE-CUTS-AT-QUARTER-2026-12-03.md) shows that every six-cut selection is independent, not just the two named subfamilies. A dependence among all ten must involve at least seven.
+- **Unequal labels:** [shared bracket multiplier](UNEQUAL-LABEL-ANY-SIX-AT-QUARTER-2026-12-03.md) proves any-six quarter directness for asymptotically equal unequal labels, with exact finite cut-crossing criterion.
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
