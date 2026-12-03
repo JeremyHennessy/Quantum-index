@@ -81,3 +81,5 @@ Relative-kernel limitation: the actual microscopic comparison gives an extensive
 Full physical-slab discrete comparison: the genuine restored seam sign mask now has an operator-norm and same-period signed comparison through O(1/a) blank steps. Its kernel need not be PSD, so ordered positive-band and smooth-filter comparisons are explicitly distinguished. This does not scope in an angular or mass-gap theorem and does not change originality readiness.
 
 Continuous site-probe diagnostic: true vMF projection regularity and conflict-free pivots control an oscillatory two-step Wilson insertion on the neutral low band and in original signed traces. The native low-frequency trace and manuscript priority are unresolved.
+
+The three pair ranges within one fixed triple now have exact intersections and joint span, for unequal degrees and parity. Binary brackets plus classical strong Lefschetz supply the formula; exact modular finite checks reproduce it. The global quarter-cutoff rank and independent originality remain open.
