@@ -1,0 +1,39 @@
+# A genuine interacting two-lane Wilson tube loses direct memory across a physical buffer
+
+2026-12-03 UTC. The previous [direct relative tube comparison](2026-12-02-actual-radial-tube-conditional-contraction.md) treated active links that shared no spatial face. This result allows **a real spatial plaquette coupling between the active lanes at every time**. The actual conditional full two-lane kernel contracts even on the weak-coupling physical clock. It does not bound the correlated frozen exterior or the complete normalized trace.
+
+## Actual dimer geometry and the true exterior
+
+Select neighboring parallel transverse links in each spatial slice such that exactly one spatial plaquette contains both. Follow the pair in the normal direction, freezing the other links and normal connectors. On a nondegenerate embedded page the exact conditional action has three inactive staples H_(s,i) per active lane i and site s, two temporal neighbor bonds per lane, and the actual rung coupling β u_(s,1)·R_s u_(s,2). The other active link enters the genuine shared Wilson face; R_s is a fixed orthogonal quaternion isometry made from the frozen connectors. No approximation R_s≈I on tangent directions is assumed. Separate dimers may be packed provided no additional spatial face meets active links of different dimers.
+
+A good block of L sites has each |H_(s,i)|≥2.95. Let n_(s,i)=H_(s,i)/|H_(s,i)|. Require temporal adjacent unit field directions in each transported lane, and n_(s,1) and R_s n_(s,2) across the rung, to differ by at most δ=10^-4. These are deterministic frozen-exterior certificates. The two external endpoint **vectors of spins** can be arbitrary. Domain boundaries or periodic geometries with an unguarded alternate active path are not included.
+
+## Uniform large-cap entry and eight refinements
+
+At each fixed time condition on all other active times. Its two spins form a compact dimer with genuine ferromagnetic rung; transform the second variable by R_s just for this test. The two conditional exterior linear fields include the two arbitrary temporal neighbors per spin, so their lengths are ≥0.95 and their directions lie within arcsin(2/2.95)+2δ<0.76 radians of the common center. This is true even next to either externally fixed end.
+
+For fields h₁,h₂ in that cone, every maximizer of h₁·x+h₂·y+x·y lies inside an arbitrarily slightly larger common cone. Proof: for any strict supporting halfspace containing both field directions, reflect the negative normal component of either spin (leave positive components unchanged). Each nonzero reflected component strictly increases its unary contribution; the dot between the two spins is unchanged or increases. Intersect the supporting halfspaces. Uniform compactness gives a strictly positive energy gap to one spin outside its own cap of radius r₀=0.85. A product Haar ball of inverse-polynomial radius around any maximizer pays a polynomial normalization prefactor, so the **true conditional dimer** escapes these caps with probability Ce^(−cβ) after absorbing that prefactor. This holds for any external temporal values. A time union bound therefore starts the iteration for the full uncapped block.
+
+Inside radius r_j about its own center for each of the three dynamic neighbors, including the rung in its correct frame, a single spin's conditional vMF direction is at angle at most
+
+    atan[3 sin(r_j+2δ)/(2.95+3 cos(r_j+2δ))] < 0.62 r_j.
+
+Take r_(j+1)=0.75 r_j for eight rounds and lose one time layer at each outer end in each round. The conditional concentration about the vMF center yields exponentially small failure uniformly on the neighbor cap event; union with the previously failed event and iterate. As r₈<0.1, all spins in the central subblock and both its immediately neighboring boundary layers can be restricted to radius 0.1. The original block changes its normalization by at most C L exp(−cβ), uniformly in arbitrary **outer** endpoint vectors. The proof conditions on actual adjacent layers, not an assumed small-cap field from the start.
+
+## Relative memory over the entire actual interacting block
+
+Condition on the adjacent small-cap boundary layers of the central capped subblock. Each interior single-site negative log density has spherical Hessian at least
+
+    β[2.95 cos(0.1)+3 cos(0.2+2δ)] > 5β
+
+on its own cap, retaining both temporal interactions and the true rung under the fixed orthogonal frame. This also applies when interpolating a neighbor's field linearly, since the lower dot bound is convex in the external field. Intrinsic convexity and the Neumann Poincaré bound therefore give Wasserstein influence at most 1/5 per neighbor (differentiate a 1-Lipschitz expectation by the covariance with the change of its linear score). Summing influences along paths with true graph distance in the time direction yields O(ρ^(L−O(1))) change of the last central-spin means for a change of the first two-spin boundary, ρ<1. A rung never shortens time distance. Integrating their derivative of the log central partition in the two right endpoint vectors gives a log cross-ratio diameter Cβ ρ^(L−O(1)), as in the single-lane argument.
+
+The retained outer layers integrate as arbitrary positive kernels on the capped middle's boundary vectors and cannot enlarge its cross-odds diameter. The uniform probability of violating the inner caps adds O(L e^(−cβ)) to the full original log-odds diameter. Thus at L comparable to a sufficiently large constant times logβ, the **uncapped interacting dimer block** has small fixed projective diameter, with all of its true rung interactions.
+
+## Genuine Wilson probability and remaining support
+
+A low-magnitude three-staple sum forces a fixed spatial price for every central active spin. If temporal center directions are misaligned, compare each center to its actual spin via its incident spatial prices and then compare the transported spins by their actual temporal face. The same triangle argument for a bad rung criterion uses the **actual shared spatial face** between the two lanes, plus their individual frozen-star prices. Thus a bad block entails a fixed actual local cost, summable with bounded incidence. If fewer than half the O(m/logβ) disjoint blocks over a buffer of m sites are good, their distinct possible witnesses occupy O(m) faces and their total scaled price is ≥cβm/logβ. The true joint local exponential action moment pays that bad exterior with probability at most C exp(−cβm/logβ). No independence of temporal blocks or inactive fields is used to estimate this event. The usual projective log-oscillation contraction through good blocks, nonexpansion through the other blocks, then yields relative memory O(exp(−c m/logβ)) across the actual dimer buffer. At fixed positive physical distance m≈r/a both errors are superpolynomial on the logarithmic scaling clock. This can also pay the direct [shared-cavity linked score](2026-12-03-actual-shared-cavity-linked-coherent-score.md) when its end perturbations are supported on this dimer geometry.
+
+The frozen inactive exterior still carries correlations, and no scalar source or neutral transfer spectrum has been approximated by independent dimers. The result is a genuinely coupled two-lane conditional dynamic bound, compatible with a massless ambient comparator. It neither justifies tiling a whole cavity with these conditional lanes without retaining the pins nor gives a stress trace decay estimate.
+
+[Fixture](2026-12-03-verify-actual-interacting-wilson-dimer-tube-contraction.mjs): 4,096 compact dimer reflection controls, cap refinement bounds and central curvature margins. Independent internal check verified the joint cap entry, the exact rung isometry, relative partition comparison and actual bad-block witnesses. No primary literature priority or mass-gap conclusion.
