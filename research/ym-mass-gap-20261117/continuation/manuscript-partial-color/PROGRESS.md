@@ -45,3 +45,5 @@ Boundary return diagnostic: by a standard reversible jump-form identity the exac
 Separate centered-response diagnostic: the first actual weak plaquette activation produces a positive signed covariance on the beta-scale return. The input uses classical character products and analytic Riesz control; the limited weak-side result neither widens Theorem 2 nor changes manuscript readiness.
 
 Full-bulk response scope: finite-state precedent [Nagaoka, arXiv:1701.06119, §4 Theorem 3 Eq. (11)](https://arxiv.org/pdf/1701.06119#page=3) identifies the Markov score variance with the log-Perron Hessian. The Wilson-side use pays the conditioned open-link derivative and separates an endpoint term, but gives neither an independent originality claim nor a uniform susceptibility/physical decay estimate.
+
+Source comparison refinement: the unchanged original-period native signed windows admit holomorphic bounded-total-strength blank-step marks without coincident norms or a complex positivity assumption. This relies on existing real marked-moment input and classical Hölder/Cauchy; it neither provides physical decay nor changes manuscript readiness.
