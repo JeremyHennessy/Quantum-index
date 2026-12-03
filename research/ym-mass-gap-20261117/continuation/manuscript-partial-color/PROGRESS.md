@@ -61,3 +61,5 @@ Conditional comparator: classical O(4) infrared order ([Fröhlich–Simon–Spen
 Source rarity diagnostic: repeated native site masks plus conflict-free heat-bath pivots give a strong small-ball bound for the specific total-chord near-flat neighbourhood. This does not relax the unresolved full magnetic neutral-sector or priority requirements.
 
 Typical-seam curvature benchmark: native signed mask bounds plus good-anchor Poincaré give a static adjoint covariant graph floor of order 1/beta at full action. Neither this geometric spectrum nor the residual-angle size identifies physical transfer energies, and it does not change the core manuscript originality classification.
+
+Deterministic limitation: two noncommuting boundary fields, each with a c/beta covariant floor and thermal plaquette costs, can give exact global rotor minimizers with continuous inequivalent orientations. Do not interpret geometric spectral control as a full conditional operator convexity result or as evidence about manuscript originality.
