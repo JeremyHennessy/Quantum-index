@@ -51,3 +51,5 @@ Source comparison refinement: the unchanged original-period native signed window
 Separate signed-source diagnostic: deleted-interface centre flips give the classical Ising even-subgraph expansion and matching-colour quadratic bound. This permits dense distinct weak marks but aggregates repeated times and does not establish the original source norm on a modified action. Main manuscript scope and readiness are unchanged.
 
 Full seam diagnostic: exact centre/sign separation is established prior art ([Alexandru–Haymaker, hep-lat/0009013, Eq. (1)](https://arxiv.org/pdf/hep-lat/0009013#page=1), following Tomboulis). The new branch note is specifically the static seam conditional Ising law and its original normal-step signed-source exception bound. It is not a new general SO(3)/centre representation and does not change the core manuscript assessment.
+
+Full seam diagnostic: paired actual centre lifts give a same-period signed insertion bound on their dynamic disagreement walls. Local dual fillings and the centre orbit construction are established mathematical tools; no core novelty or physical neutral decay follows. The continuous orbit remains the target.
