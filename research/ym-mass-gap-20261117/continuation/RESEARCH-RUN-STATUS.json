@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T18:20:06.893Z",
-  "finished_utc": "2026-12-03T18:29:58.385Z",
-  "base_commit": "80b583b7466e11ee9b6e9e0d48f0baf4a50ab01f",
-  "disposition": "advance",
-  "priority": "Track B: SU(2) simultaneous soft-cut survivors",
-  "summary": "An internal referee verified the full perfect-matching relation bound. The asymptotic overall survivor lower bound at quarter cutoff rises to 229/384; the frozen manuscript and upper bound are unchanged. No physical mass-gap advance is claimed.",
-  "verification": "Independent proof review and exact-arithmetic check at n=2048; near-equal labels checked via shifted lattice counts. External priority remains unresolved.",
+  "started_utc": "2026-12-03T18:30:07.216Z",
+  "finished_utc": "2026-12-03T18:32:53.947Z",
+  "base_commit": "c8a741d09b4ad4d80aae345db9dd04906e9cc420",
+  "disposition": "falsified",
+  "priority": "D1: source-specific low-energy spectral weight",
+  "summary": "A fixed-source, uniformly positive gapped Markov transfer refutes upgrading the lower inverse moment by generic positivity or mixing at fixed original thermal period. No claim is made about divergence in Wilson theory.",
+  "verification": "Exact four-state diagonalization and semigroup minorization; 16 executable matrix fixtures. Orthogonal plateau subtraction and spectator cancellation checked.",
   "blockers": [
-    "The overall all-cut rank remains unresolved.",
-    "The surviving neutral sector is not controlled by this dimension bound; the physical stress-trace inverse moment remains open."
+    "Need a Wilson-specific bound on near-degenerate excited-state source weight at physical scale, or a compatible vacuum-first argument."
   ],
-  "next_step": "Return to the interacting low-frequency signed stress source: test whether its original-period local spectral weight can be bounded without discarding retained exterior means.",
+  "next_step": "Check which already verified native stress-source identities constrain near-degenerate excited-state matrix elements beyond positivity and the lower moment.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FULL-MATCHING-RELATION-REFEREE-2026-12-03.md",
-    "continuation/PROOF-OBLIGATION-REGISTER.md"
+    "continuation/2026-12-03-flat-rate-markov-ward-order-bohr-control.md",
+    "continuation/verify-flat-rate-markov-ward-order-bohr.mjs"
   ]
 }
