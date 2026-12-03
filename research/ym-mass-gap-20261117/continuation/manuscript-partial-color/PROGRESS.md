@@ -23,3 +23,5 @@ Pair rank: the fixed-cutoff exact formula 15R₂−45J₂+15J₃ holds for n+1>8
 Dense auxiliary module: the matched radial polynomial projection extends to every eligible Wilson link and step with arbitrarily small mesh-power cost, without discarding angular data. Kernel Taylor and positive quadrature precedents specifically narrow any priority question to the exact projection plus actual signed-transfer application. Not a core novelty claim; readiness stays B.
 
 Core priority audit: added exact discarded-block and whole-band precedents. Hard low-link deletion cannot imply low proper-subset deletion (verified cubic paired-cup counterexample); vacuum/thermal probabilities alone do not give the uniform whole-band estimate. Min–max and the overlap strategy are established; whether the exact isotropic marked relative bound is original remains unresolved.
+
+Theorem 2 paired allocation: a single actual midpoint step can be replaced by R*QR with a squared marked Schatten cost, without borrowing adjacent steps. Varying allowed projectors are covered by telescoping intact blank-step allocations. The norm square is classical; originality remains open.
