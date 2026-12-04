@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T18:29:51.238Z",
-  "finished_utc": "2026-12-04T18:31:31.129Z",
-  "base_commit": "da6ceb414a8c4dfbecb851f3b5eb4cf9b294b27b",
+  "started_utc": "2026-12-04T18:44:46.714Z",
+  "finished_utc": "2026-12-04T18:46:31.711Z",
+  "base_commit": "f896dd11f9b085efaea7d32e3f13afcf44759e6d",
   "disposition": "advance",
-  "priority": "Track A: actual Wilson endpoint/contact screening beyond Haar-preserving flows",
-  "summary": "State-dependent local endpoint flows have an actual original-law Fisher bound with exact half-Haar Jacobians. Balanced even endpoint changes carry frequency squared, while a genuine compact odd control has no comparable gain.",
-  "verification": "1,620 exact rational checks and separate internal mathematical review; compact odd comparator analytic.",
+  "priority": "Track A: separate actual spatial quartic contacts from the retained angular mark",
+  "summary": "Exact spatial aligned regression leaves a normalized angular square with O(beta^-1) approximation error and a true local fourth-chaos variance floor. The exact first contact is removed; the complete separated physical response is not bounded.",
+  "verification": "1,890 exact rational character and Hermite checks, and separate internal analytical referee.",
   "blockers": [
-    "The literal native endpoint corrections are not classified as these deformations.",
-    "No full normalized interacting scalar bound or critical inverse moment."
+    "The evidenced angular innovation can itself be removed locally; remote retained covariance remains unestimated.",
+    "No full native choice, normalized inverse moment or physical gap."
   ],
-  "next_step": "Identify actual native endpoint/source contributions in the paid class or move to a direct full interacting spectral upper bound.",
+  "next_step": "Investigate the coupled exterior angular predictors directly or establish a full signed spatial–temporal cancellation, not another isolated variance floor.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-nonhaar-endpoint-score-parity.md",
-    "continuation/verify-wilson-nonhaar-endpoint-score-parity.mjs"
+    "continuation/2026-12-04-wilson-spatial-quartic-regression-angular-residue.md",
+    "continuation/verify-wilson-spatial-quartic-regression-angular-residue.mjs"
   ]
 }
