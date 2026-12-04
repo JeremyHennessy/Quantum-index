@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T00:45:42.122Z",
-  "finished_utc": "2026-12-04T00:47:45.690Z",
-  "base_commit": "d165bf7a81605c7d7e757b644ec089d0223e0ff5",
-  "disposition": "falsified",
-  "priority": "C/D1: test dense extension of original-law forest screening",
-  "summary": "An exact low-temperature compact-spin comparator has a deterministic marked-action budget and exponential discount along every specified swap path, yet boundary response variance exceeds 0.98 on dense boxes. The result rules out the generic extension, not a Wilson-specific dense estimate.",
-  "verification": "Independent internal referee confirmed the two-state compact embedding, Peierls estimate and swap-boundary contradiction. Exact four-box tests. Continuous restricted-Haar extension uses the same analytic flip; neither comparator is the genuine Haar Wilson law.",
+  "started_utc": "2026-12-04T00:59:57.798Z",
+  "finished_utc": "2026-12-04T01:02:02.336Z",
+  "base_commit": "72203f5bd9ae3d2643ea56c9dd5a4737f718b9e5",
+  "disposition": "advance",
+  "priority": "Track B: theorem-level spectral deletion attribution",
+  "summary": "Direct primary-source attribution rules out novelty for the relative eigenvalue and log-angle comparison. Applying it sharpens the original Wilson finite-regulator vacuum-relative error to -log(1-epsilon^2)/a, with no extra band threshold. Wilson-specific angle and signed-source priority remain unresolved.",
+  "verification": "Independent internal referee and 1728 deterministic checks, including repeated eigenvalues and explicit failure of absolute vacuum-relative log majorization. Exact frozen manuscript retained.",
   "blockers": [
-    "A collective dense-cluster comparison must use Wilson-specific information beyond marginal action moments or a specified-path discount.",
-    "The retained exterior covariance of the pinned complete stress source still lacks a physical upper bound."
+    "No prior-art priority determination for the actual marked Wilson proper-color angle or same-period signed source.",
+    "No control of full normalized stress-trace spectral weight or continuum mass gap."
   ],
-  "next_step": "Give the manuscript track a separate bounded literature check on the actual midpoint deletion or original-period signed-source theorem; return to Track A with a genuinely Wilson-specific collective mechanism rather than the generic path union bound.",
+  "next_step": "Return to Track A and target a Wilson-specific source-weighted collective exterior estimate instead of a path-counting argument based solely on marginal action.",
   "evidence_paths": [
-    "continuation/2026-12-04-compact-swap-dense-path-obstruction.md",
-    "continuation/verify-compact-swap-dense-obstruction.mjs",
-    "continuation/2026-12-04-wilson-growing-forest-swap-bond-screening.md"
+    "continuation/manuscript-partial-color/RELATIVE-WILSON-DELETION-PRIORITY-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-relative-wilson-deletion.mjs",
+    "continuation/manuscript-partial-color/MANUSCRIPT.md"
   ]
 }
