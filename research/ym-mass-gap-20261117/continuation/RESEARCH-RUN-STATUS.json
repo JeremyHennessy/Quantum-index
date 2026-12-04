@@ -1,18 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T19:30:05.040Z",
-  "finished_utc": "2026-12-04T19:30:56.603Z",
-  "base_commit": "15c3d15e0930dd11da4eb28c609825b7ff7c1ba1",
+  "started_utc": "2026-12-04T19:44:56.539Z",
+  "finished_utc": "2026-12-04T19:46:20.379Z",
+  "base_commit": "c83cf397fed25aef6ba63a1156aa2a699a9cf4da",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Matched the actual isotropic Wilson two-step quartic packet exactly and bounded its isolated double commutator with a fourth-power frequency gain. No estimate of the full native source or critical moment.",
-  "verification": "7,200 exact integer assertions and separate internal mathematical review; no external peer review.",
+  "priority": "C/D1 and Track B",
+  "summary": "Common quartic subtraction removes the leading actual mass on the established Wilson microscopic band, including possible signed interference. For a mixed eight-cut family the quarter-cutoff rank is now enclosed within 7(n+1) and exact in three residue classes.",
+  "verification": "Separate internal referee for both derivations, 65,336 exact arithmetic/support checks; Track A retains the inherited mesoscopic chart hypotheses. No external review.",
   "blockers": [
-    "Joint original-period estimate for the mixed spatial remainder and the coupling derivative; native physical normalization and D1 remain open."
+    "No physical infrared upper bound; the certified band runs to high physical energies.",
+    "No full growing twenty-five-cut relation exhaustion or originality determination."
   ],
-  "next_step": "Test joint source cancellation for the remaining spatial and derivative terms on the original Wilson period before invoking refinement.",
+  "next_step": "Pivot from microscopic quartic diagnostics to source-preserving neutral dynamics at fixed physical separation.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-matched-quartic-commutator.md",
-    "continuation/verify-wilson-matched-quartic-commutator.mjs"
+    "continuation/2026-12-04-actual-wilson-quartic-band-relative-mass.md",
+    "continuation/manuscript-partial-color/EIGHT-CUT-QUARTER-RANK-2026-12-04.md",
+    "continuation/verify-ym-quartic-and-eight-cut.mjs"
   ]
 }
