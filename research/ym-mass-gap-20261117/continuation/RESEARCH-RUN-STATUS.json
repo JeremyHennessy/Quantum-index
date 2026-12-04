@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T17:59:58.774Z",
-  "finished_utc": "2026-12-04T18:01:03.727Z",
-  "base_commit": "5d40e34242b02ca22e8cf002eb43b51202eb3cb3",
-  "disposition": "advance",
-  "priority": "Track A: precision threshold for the matched Wilson cancellation",
-  "summary": "Fixed magnetic/electric detuning restores actual order-t² soft vacuum spectral weight on a contractible excitation of the compact anisotropic family. Order-t relative detuning is necessary for the previous order-t² amplitude cancellation at fixed kappa.",
-  "verification": "3,730 exact rational checks and 245 numerical character-rate calibrations; separate internal analytical review.",
+  "started_utc": "2026-12-04T18:15:48.669Z",
+  "finished_utc": "2026-12-04T18:17:28.124Z",
+  "base_commit": "11781bf9a8d85804b801422b85182273dba9f705",
+  "disposition": "falsified",
+  "priority": "Track A: literal native scalar versus deterministic kinetic–magnetic matching",
+  "summary": "Two exact Wilson stationary Cartan fluxes show opposite matched-score signs but equal nonzero literal native scalar signals. Uniform density identification by scalar rescaling plus periodic divergence/action-flow corrections is false. True contacts and spectral comparisons remain untested.",
+  "verification": "1,233,201 exact integer seam, geometry, stationary force and sign checks; separate internal mathematical referee. No claim to evaluate the opaque scalar section beyond its verified smooth-symbol contract.",
   "blockers": [
-    "No identification of the native isotropic observable or its time/space coefficient precision.",
-    "No complete original-period infrared bound, inverse moment or mass gap."
+    "No proved comparison including actual Haar/Jacobian contact and endpoint terms.",
+    "No original-law bound for complete normalized physical low-energy stress weight; inverse moment and mass gap remain open."
   ],
-  "next_step": "Read the literal native stress normalization and coefficient construction; test whether its local and contact-completed insertion admits provable matching at the actual physical scale.",
+  "next_step": "Examine the real native contact correction or bypass deterministic comparison with an interacting original-period spectral mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-matched-derivative-detuning-threshold.md",
-    "continuation/verify-wilson-matched-derivative-detuning-threshold.mjs"
+    "continuation/2026-12-04-native-scalar-cartesian-toron-matching-obstruction.md",
+    "continuation/verify-native-scalar-cartesian-toron-matching-obstruction.mjs"
   ]
 }
