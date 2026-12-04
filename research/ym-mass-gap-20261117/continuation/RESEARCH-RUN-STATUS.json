@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T04:44:37.879Z",
-  "finished_utc": "2026-12-04T04:47:45.512Z",
-  "base_commit": "83bfe264cb86da5e0851765e0ff87ecbeab7d705",
-  "disposition": "advance",
-  "priority": "Track B: exact mixed-cut ranks for arbitrary carriers",
-  "summary": "The matching plus two crossing triples has exact surviving dimension for arbitrary unequal weights and cutoffs, including blocks where the ranges oversubscribe the dimension.",
-  "verification": "Independent internal review and 560 modular rank certificates from independent six-spinor bracket expansions.",
+  "started_utc": "2026-12-04T05:00:39.688Z",
+  "finished_utc": "2026-12-04T05:02:08.168Z",
+  "base_commit": "a26259e5c69889f52a2f58d4b1707bd93883774d",
+  "disposition": "falsified",
+  "priority": "C/D1: native scalar response on coherent good-gap exteriors",
+  "summary": "The fixed native scalar retains a nonzero symmetric response after exact compact checkerboard integration, even with all local centered connector gaps of thermal scale. This rules out a local-geometry-only cancellation.",
+  "verification": "Independent internal review, 306 exact curl checks and 210 numerical axial derivative checks. Native limit derived from the pinned symbol, not guessed stencil coefficients.",
   "blockers": [
-    "The rank for all proper-subset cuts, literature originality, and the physical inverse spectral moment remain open."
+    "Actual exterior-law weight, separated connected scalar response and D1 physical inverse moment remain open."
   ],
-  "next_step": "Return to Track A with a signed-source or exterior-law mechanism, rather than another local spectral screening argument.",
+  "next_step": "Use a law-weighted separated-source test, not further deterministic good-frame calibration.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNEQUAL-FIVE-CUT-EXACT-RANK-2026-12-04.md",
-    "continuation/manuscript-partial-color/verify-unequal-five-cut-rank.mjs"
+    "continuation/2026-12-04-native-good-gap-ramp-coherent-response.md",
+    "continuation/verify-native-good-gap-ramp-response.mjs"
   ]
 }
