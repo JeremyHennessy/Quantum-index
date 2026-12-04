@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T22:15:29.601Z",
-  "finished_utc": "2026-12-04T22:16:22.110Z",
-  "base_commit": "a9f1eaebc125db11449b5f1970e16baa0ae00a0d",
-  "disposition": "advance",
-  "priority": "C/D1 conditional coherent-sector estimate",
-  "summary": "Localized the toron negative direction to a fixed physical slab and proved conditional suppression of its gauge-invariant rooted tube with arbitrary retained exterior. Paid the tube-restricted conditional source mean, not its complement.",
-  "verification": "23,787 interval and boundary checks, separate internal mathematical review. No external review.",
+  "started_utc": "2026-12-04T22:30:17.887Z",
+  "finished_utc": "2026-12-04T22:31:19.579Z",
+  "base_commit": "028d8206bf1bf882cead303e772f2396e8ecd7e0",
+  "disposition": "falsified",
+  "priority": "C/D1, coherent neutral action-descent mechanism",
+  "summary": "A periodic self-dual toron disproves uniform order-one Wilson descent via smooth same-bundle comparisons. Fixed-flux rough diagonal fields obey exact quadratic coercivity. No normalized stress weight bound.",
+  "verification": "Independent internal mathematical referee; 4279083 exact integer checks; 12341 numerical scalar probes. Frozen manuscript unchanged.",
   "blockers": [
-    "Typical near-flat collective transmission and the full physically normalized scalar remain unpaid."
+    "No source-weighted interacting upper bound on ambient neutral propagation or the normalized stress trace."
   ],
-  "next_step": "Move beyond the narrow toron tube to an original-law estimate for typical source-dependent exterior fluctuations.",
+  "next_step": "Pivot to a source-weighted neutral propagation estimate without assuming smooth action descent.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-toron-local-conditional-tube.md",
-    "continuation/verify-wilson-toron-local-conditional-tube.mjs"
+    "continuation/2026-12-04-wilson-self-dual-coherent-descent-obstruction.md",
+    "continuation/verify-wilson-self-dual-coherent-descent-obstruction.mjs"
   ]
 }
