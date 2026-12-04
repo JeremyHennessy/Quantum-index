@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T13:14:47.914Z",
-  "finished_utc": "2026-12-04T13:17:58.709Z",
-  "base_commit": "ae50293df12cf4a5499c14ea8d659b9309c65e0f",
+  "started_utc": "2026-12-04T13:30:31.796Z",
+  "finished_utc": "2026-12-04T13:32:37.044Z",
+  "base_commit": "602e6480288f32fd310f01165fbced25e2255f17",
   "disposition": "falsified",
-  "priority": "Track B: exhaustion of the full mixed cut kernel by pair matchings",
-  "summary": "At n=24, K=6 an extra alternating relation is forced by exact sign multiplicities. The known pair matchings are not exhaustive at this finite point, even though they are at n=16 and 20.",
-  "verification": "322 exact character/exterior-weight assertions; independent internal wedge-count and recoupling-sign review.",
+  "priority": "D1: near-frequency suppression for the actual normalized exterior-loop probe",
+  "summary": "Proved nonzero collapsing positive-Bohr weight for the exact nonlinear loop resolvent at all fixed parameters outside a discrete set on a fixed anisotropic Wilson regulator. It defeats a probe-form-only argument, not an isotropic Wilson estimate.",
+  "verification": "Independent internal grade, loop geometry and commutator check; 2,690 exact geometry and Haar moment assertions.",
   "blockers": [
-    "No later threshold or growing-quarter exact rank is known. Track A original halo low-frequency bound and the full native trace remain open."
+    "Actual isotropic low-energy halo weight and the complete signed native trace inverse moment remain open."
   ],
-  "next_step": "Track A: bound the original-period spectral weight of the explicit compact Wilson halo; Track B: construct the extra sign relation or bound unmatched relations along growing quarter cutoff.",
+  "next_step": "Use the combined isotropic geometry and normalization to seek an absolute upper bound on original-period low-frequency weight; do not repeat the anisotropic mechanism.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COMPLETE-CUT-SYMMETRY-OBSTRUCTION-2026-12-04.md",
-    "continuation/verify-complete-cut-symmetry-obstruction.mjs"
+    "continuation/2026-12-04-actual-exterior-loop-resolvent-bohr-obstruction.md",
+    "continuation/verify-actual-exterior-loop-resolvent-bohr-obstruction.mjs"
   ]
 }
