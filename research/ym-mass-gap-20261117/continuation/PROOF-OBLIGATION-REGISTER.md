@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-NEAR-FLAT-TORON.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-TORON-ORBIT-TUBE.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -145,5 +145,7 @@
 **Standard-Wilson negative-flux block suppression (Track A, internally checked):** [Original conditional ratio](2026-12-04-wilson-standard-law-negative-flux-block.md) pays the far-from-flat coherent center sector by exp(−cβH³) for large H at isotropic coupling when kρ>2/3, uniformly in retained exteriors. The core spatial gain is exact, with four spatial side terms and two time ends counted. This controls the negative-flux counterexample sector, not typical near-flat neutral transmission or the full scalar.
  
 **Near-flat Wilson toron instability (Track A, internally checked):** [Charged direction and exact probability estimate](2026-12-04-wilson-near-flat-toron-negative-direction.md) transfers the classical Nielsen–Olesen polarization to the actual fine-lattice Cartan witness. Two fixed Haar moves bound its negative-Hessian event by 2exp(−cβ), with the direction fixed in a chart. This is not a typical near-flat or gauge-orbit-invariant sector bound, and no continuum stress moment is inferred.
+
+**Gauge-invariant rooted toron tube (Track A, internally checked):** [Tree and orientation extension](2026-12-04-wilson-toron-rooted-gauge-orbit-tube.md) upgrades the fixed-chart result to a specified rooted gauge-orbit tube. The same action cost now has a mesh-independent Haar-orientation prefactor. It still does not control typical coherent curvature or the normalized scalar response. Scheduled receipt preserved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
