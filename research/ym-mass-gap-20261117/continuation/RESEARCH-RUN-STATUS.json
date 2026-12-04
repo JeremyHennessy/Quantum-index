@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T17:29:43.132Z",
-  "finished_utc": "2026-12-04T17:31:13.937Z",
-  "base_commit": "b6db4262f143d1abea642342a28815727f2d34f9",
-  "disposition": "falsified",
-  "priority": "Track A: general even-vacuum low-frequency suppression",
-  "summary": "A genuine anisotropic Wilson transfer with positive weak magnetic coupling retains order-one vacuum spectral weight for an even contractible plaquette at collapsing energy. The first four original-period Matsubara nodes amplify it. Not a statement about the physically matched stress trace.",
-  "verification": "1,935 exact and 91 numerical calibration checks; independent internal referee verified the analytic construction and limitations.",
+  "started_utc": "2026-12-04T17:45:17.758Z",
+  "finished_utc": "2026-12-04T17:46:35.204Z",
+  "base_commit": "7b17a05172f8eadffb2bdd1c299a6a2fc49567d9",
+  "disposition": "advance",
+  "priority": "Track A: actual matched Wilson kinetic–magnetic low-band cancellation",
+  "summary": "Uniform product-convolution defects yield O(t²) off-diagonal amplitudes, hence O(t⁴) positive original-period two-low weight for one exact matched anisotropic derivative at fixed spatial graph. No isotropic or native identification.",
+  "verification": "840 exact rational matrix identities, 3,536 numerical character checks and separate internal mathematical review.",
   "blockers": [
-    "Actual isotropic, fully normalized signed stress source and both-excited response still need an interacting upper estimate.",
-    "No D1 inverse moment or physical mass gap."
+    "Actual isotropic physically normalized signed native source and both-excited response remain uncontrolled.",
+    "No near-degenerate frequency power, critical inverse moment, or mass gap follows."
   ],
-  "next_step": "Pivot from general local even suppression to a matched-source cancellation or a bound specific to the actual original-period interacting scalar.",
+  "next_step": "Identify a comparable cancellation for the literal native source on actual physical pages, or obtain an independent bound on surviving interacting off-diagonal weight.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-even-plaquette-soft-vacuum-control.md",
-    "continuation/verify-wilson-even-plaquette-soft-vacuum-control.mjs"
+    "continuation/2026-12-04-wilson-matched-weak-temporal-derivative-cancellation.md",
+    "continuation/verify-wilson-matched-weak-temporal-derivative-cancellation.mjs"
   ]
 }
