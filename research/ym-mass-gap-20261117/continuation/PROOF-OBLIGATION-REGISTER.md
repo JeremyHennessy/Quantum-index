@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-WILSON-NEUTRAL-CUT.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-WILSON-FLOW-TWO-JET.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -135,5 +135,7 @@
 **Complete 25-cut rank at n=25 and n=26 (Track B, independent review pending):** [Exact full-family finite certificates](manuscript-partial-color/EXACT-N25-N26-FULL-CUT-RANKS-2026-12-04.md) reaches the reviewed matching upper bounds on two primes (1009,10007), with distinct point seeds and panels. At n=25: ambient/pair/full/survivor 8801/4320/4880/3921; at n=26: 9855/4560/5400/4455. In both cases M=1470 exhausts pair and full relation kernels conditional on the prior theorem. Reproduced n=4 and n=24 (4919 full rank, one unmatched relation) controls; 50 direct integer reference comparisons per invocation. Exact bounded-integer BLAS panel arithmetic, not tolerance rank. No eventual exhaustion, new asymptotic bound, originality or physical infrared estimate. Concurrent Ward-rate obstruction, independent character audit and receipt preserved.
 
 **Actual strong-coupling neutral cut (Track A, internally checked):** [Full-period strong-coupling benchmark](2026-12-04-wilson-strong-coupling-neutral-time-cut.md) combines exact Haar vanishing at lone temporal links with a convergent complex polymer disk and source-independent coupling radius. Each crossed unmarked cut costs at least four powers, giving a volume-independent decay exponent and λⱼ/λ₀≤(βₜ/β*)⁴ for the actual nonvacuum physical slice transfer after N→∞. Classical strong-coupling scope; absolute summability fails to be established on physical logarithmic refinement, and excited-to-excited soft weight is not paid.
+
+**Guarded Wilson-flow jets (Track A, internally checked):** [Original-law two-jet identity](2026-12-04-wilson-flow-two-jet-original-period.md) shows the first zero-time derivative preserves the undifferenced bare signal after scalar scaling. The centered second derivative reduces to explicit linear face marks and nonlinear adjacent products, whose original unbalanced mass is O(β⁻⁶W²) before any physical multiplier. No finite flow, native equivalence, or physical-zero-frequency bound. Scheduled receipt preserved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
