@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T14:30:33.980Z",
-  "finished_utc": "2026-12-04T14:31:50.920Z",
-  "base_commit": "62510f18c25ddd49cb8dbbd5d90f572cc58d87ee",
-  "disposition": "falsified",
-  "priority": "C/D1: gapless control for the contact-subtracted rectangle square",
-  "summary": "Exact conditional contact removal and horizontal differencing leave a positive gapless Maxwell spectrum with t^-12 covariance. This rules out inferring a physical threshold from that mechanism alone.",
-  "verification": "Independent internal contact and leading-tail review; explicit lattice dispersion density and 806 exact incidence/constant checks.",
+  "started_utc": "2026-12-04T14:44:33.147Z",
+  "finished_utc": "2026-12-04T14:46:08.604Z",
+  "base_commit": "a74ab614ff7d6de2df50a8a0cbc2458f2d70aa5c",
+  "disposition": "advance",
+  "priority": "Track B: exact alternating cut-image ranks across both carrier parities",
+  "summary": "All 18 alternating-sector pair and combined finite ranks at quarter cutoff n=16..33 are now exact; only n=24 has one additional alternating relation. Odd triples require symmetric multiplicity, including diagonals.",
+  "verification": "Exact modular lower ranks matched ambient/matching characteristic-zero ceilings; separate internal referee checked matching counts, lift and the explicit n=24 integer certificate.",
   "blockers": [
-    "The compact Wilson separated square covariance and native stress inverse moment remain unbounded."
+    "Other symmetry sectors, full-rank and growing-cutoff behavior, and manuscript originality remain unresolved.",
+    "Track A: the complete interacting Wilson normalized stress-trace moment remains open."
   ],
-  "next_step": "Seek interacting, source-weighted suppression beyond horizontal differences and exact contact removal; use this quantitative Maxwell benchmark to reject kinematic-only estimates.",
+  "next_step": "Return to the compact Wilson problem with a source-weighted test of genuine retained exterior neutral dynamics, not another Gaussian kinematic surrogate.",
   "evidence_paths": [
-    "continuation/2026-12-04-maxwell-rectangle-retained-soft-spectrum.md",
-    "continuation/verify-maxwell-rectangle-retained-soft-spectrum.mjs"
+    "continuation/manuscript-partial-color/FINITE-ALTERNATING-SECTOR-RANKS-2026-12-04.md",
+    "continuation/verify-finite-alternating-sector-ranks.mjs"
   ]
 }
