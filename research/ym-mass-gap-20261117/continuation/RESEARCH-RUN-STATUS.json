@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T12:45:50.803Z",
-  "finished_utc": "2026-12-04T12:46:59.106Z",
-  "base_commit": "665033e28531326aa7ec6086c5cd89ebd79249f3",
+  "started_utc": "2026-12-04T12:59:49.356Z",
+  "finished_utc": "2026-12-04T13:01:20.372Z",
+  "base_commit": "78a6dcc8c15c26c7b4aced78461328274d707ad9",
   "disposition": "advance",
-  "priority": "C/D1: conditional screening of the complete Wilson exterior loop",
-  "summary": "The whole twelve-link probe support fluctuates jointly in the actual full-strength Wilson column. Its conditional covariance is superpolynomially small at fixed physical time separation, uniformly across both nonlinear resolvent scales.",
-  "verification": "Independent internal referee and 81 exact geometry and loop-closure assertions.",
+  "priority": "C/D1: explicit localized observable for the surviving exterior channel",
+  "summary": "Reduced the complete nonlinear loop covariance at fixed physical time separation to two explicit local halo observables in the original Wilson law with any required mesh-power error on qualifying pages. Their ambient covariance, and the native trace moment, remain unbounded.",
+  "verification": "Two-copy anchored exchange, exact two-way boundary weight estimate, 55,303 exact finite checks; independent internal checks on anchored localization and maximum-over-probes estimate.",
   "blockers": [
-    "Ambient covariance of the shared exterior means and the full normalized physical stress-trace weight are not bounded."
+    "No interacting decay bound for the two actual halo observables or comparison to the complete normalized native stress trace."
   ],
-  "next_step": "Target the complete loop column's exterior mean under the ambient physical transfer rather than an additional local conditional innovation.",
+  "next_step": "Bound the original-period physical transfer pairing of these explicit, separated gauge-invariant halo insertions.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-complete-loop-column-screening.md",
-    "continuation/verify-actual-wilson-complete-loop-column-screening.mjs"
+    "continuation/2026-12-04-actual-wilson-loop-exterior-halo-reduction.md",
+    "continuation/verify-actual-wilson-loop-exterior-halo-reduction.mjs"
   ]
 }
