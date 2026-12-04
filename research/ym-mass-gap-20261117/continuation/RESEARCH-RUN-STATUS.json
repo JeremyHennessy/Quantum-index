@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T14:44:33.147Z",
-  "finished_utc": "2026-12-04T14:46:08.604Z",
-  "base_commit": "a74ab614ff7d6de2df50a8a0cbc2458f2d70aa5c",
+  "started_utc": "2026-12-04T15:00:03.612Z",
+  "finished_utc": "2026-12-04T15:01:31.682Z",
+  "base_commit": "0ae2f5dbe67d85828476a2c83557f860a61b7dfe",
   "disposition": "advance",
-  "priority": "Track B: exact alternating cut-image ranks across both carrier parities",
-  "summary": "All 18 alternating-sector pair and combined finite ranks at quarter cutoff n=16..33 are now exact; only n=24 has one additional alternating relation. Odd triples require symmetric multiplicity, including diagonals.",
-  "verification": "Exact modular lower ranks matched ambient/matching characteristic-zero ceilings; separate internal referee checked matching counts, lift and the explicit n=24 integer certificate.",
+  "priority": "C/D1: actual compact spatial rectangle sum and contact-only variance",
+  "summary": "A positive-density packing isolates orthogonal two-edge innovations in the actual compact Wilson spatial rectangle sum. Their thermal variance controls the coefficient square sum despite arbitrary plaquette subtraction, but the original two-step slab integral annihilates the entire innovation exactly.",
+  "verification": "Separate internal mathematical referee; 35,996 exact periodic-incidence, rank-three overlap and conditional-product checks.",
   "blockers": [
-    "Other symmetry sectors, full-rank and growing-cutoff behavior, and manuscript originality remain unresolved.",
-    "Track A: the complete interacting Wilson normalized stress-trace moment remains open."
+    "The retained exterior means still lack an actual interacting bound at physical separation.",
+    "Literal native source, inverse-5/2 moment and continuum threshold remain open."
   ],
-  "next_step": "Return to the compact Wilson problem with a source-weighted test of genuine retained exterior neutral dynamics, not another Gaussian kinematic surrogate.",
+  "next_step": "Bound the original coupled exterior-mean packet at fixed physical separation rather than sharpening the contact floor.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FINITE-ALTERNATING-SECTOR-RANKS-2026-12-04.md",
-    "continuation/verify-finite-alternating-sector-ranks.mjs"
+    "continuation/2026-12-04-actual-wilson-packed-rectangle-contact-coercivity.md",
+    "continuation/verify-actual-wilson-packed-rectangle-contact-coercivity.mjs"
   ]
 }
