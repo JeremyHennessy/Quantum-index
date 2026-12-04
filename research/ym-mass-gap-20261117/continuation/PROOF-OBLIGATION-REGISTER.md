@@ -98,4 +98,6 @@
 
 **Pure quartic finite-period control (Track A):** [Regular Maxwell thermal resonance](2026-12-04-maxwell-pure-quartic-thermal-zero-momentum.md) has an exact zero-momentum scattering density reaching zero after common Wick subtraction. A local patch pays Θ(N⁻¹²) raw density near ω=O(N⁻¹), but only Θ(N⁻⁶) contribution to its resolved local bin. Fixed-period raw inverse-moment divergence is not evidence the resolved or actual native response diverges.
 
+**Rank-free temporal quartic upper (Track A):** [Relative midpoint thermal estimate](2026-12-04-wilson-temporal-quartic-rank-free-thermal-bound.md) pays O(β⁻⁴) balanced squared residual per temporal edge on the actual compact Wilson law, with no magnetic leakage or physical-band rank factor. Fixed resolved soft bins inherit an explicit period cost. The temporal derivative, spatial angular remainder and native physical normalization remain open.
+
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
