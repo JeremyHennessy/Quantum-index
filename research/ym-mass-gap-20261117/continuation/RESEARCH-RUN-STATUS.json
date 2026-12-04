@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T02:45:08.153Z",
-  "finished_utc": "2026-12-04T02:46:22.872Z",
-  "base_commit": "77fc908b95dd05de6d467dd7927d3ae79611c19c",
-  "disposition": "falsified",
+  "started_utc": "2026-12-04T03:00:25.602Z",
+  "finished_utc": "2026-12-04T03:01:52.155Z",
+  "base_commit": "014b8269b878b9a64ee67ab25e613fdddc45146b",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Ruled out treating the hard parity quotient as kinematic removal of compact zero modes. An exact sign-even Wilson family retains mixed curvature, and a free comparator quantifies its low-frequency response and when diagonal source coefficients cancel it.",
-  "verification": "Separate referee passed compact geometry, Maxwell mode and normalization; 1088 tensor, 361 coefficient and 23716 exact face checks.",
+  "summary": "An exact Wilson black-link integration retains a physically normalized mixed-curvature signal on coherent untwisted exteriors; the reduced conditional Hessian and signed radial-source term are explicitly identified.",
+  "verification": "Separate internal referee passed exact conditional geometry, Hessian and source coefficient; 400 exact identities, 32000 checkerboard sites and 70 numerical Haar coefficients passed.",
   "blockers": [
-    "Interacting source overlap and magnetic contribution in the allowed neutral sector remain unbounded.",
-    "The scalar comparator is not the chosen normalized Wilson stress trace."
+    "The actual distribution and correlation of relative connector rotations have not been paid.",
+    "Neither the complete chosen native source nor the physical spectral measure is identified by the coherent conditional test."
   ],
-  "next_step": "Move from mode existence to an interacting source estimate in the remaining sector; do not infer it from the free coefficient test.",
+  "next_step": "Seek a genuine Wilson-law angular estimate or signed-source cancellation under correlated connectors, rather than another coherent conditional test.",
   "evidence_paths": [
-    "continuation/2026-12-04-untwisted-mixed-curvature-zero-mode.md",
-    "continuation/verify-untwisted-mixed-curvature-zero-mode.mjs"
+    "continuation/2026-12-04-wilson-checkerboard-coherent-source.md",
+    "continuation/verify-wilson-checkerboard-coherent-source.mjs"
   ]
 }
