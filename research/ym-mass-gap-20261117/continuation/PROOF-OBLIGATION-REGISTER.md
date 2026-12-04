@@ -96,4 +96,6 @@
 
 **Spatial–temporal Gaussian regression mismatch (Track A):** [Separated Maxwell test](2026-12-04-maxwell-spatial-temporal-quartic-regression-mismatch.md) finds uncanceled quadratic coefficients 10/3 and −5 for the two different aligned reference laws. The exact staggered zero-momentum quadratic density is asymptotic to 25ω⁴/(192π²); the quartic-only part decays faster. No inference for the genuine isotropic normalized trace or its invariant measure.
 
+**Pure quartic finite-period control (Track A):** [Regular Maxwell thermal resonance](2026-12-04-maxwell-pure-quartic-thermal-zero-momentum.md) has an exact zero-momentum scattering density reaching zero after common Wick subtraction. A local patch pays Θ(N⁻¹²) raw density near ω=O(N⁻¹), but only Θ(N⁻⁶) contribution to its resolved local bin. Fixed-period raw inverse-moment divergence is not evidence the resolved or actual native response diverges.
+
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
