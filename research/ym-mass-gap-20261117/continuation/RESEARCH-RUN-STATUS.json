@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T20:30:43.912Z",
-  "finished_utc": "2026-12-04T20:31:57.307Z",
-  "base_commit": "dd127d576fc71551b43a3f7dc661b129d4e531e0",
-  "disposition": "advance",
-  "priority": "Track B with Track A check",
-  "summary": "Extended exact/near-exact growing quarter-cutoff counting to a nine-cut overlap path. Rechecked the fixed-m original-period folded moment step; no physical small-frequency bound.",
-  "verification": "134,340 exact arithmetic and support checks; independent internal review of endpoint decomposition and relation filtration. Not external review.",
+  "started_utc": "2026-12-04T20:45:36.367Z",
+  "finished_utc": "2026-12-04T20:46:49.112Z",
+  "base_commit": "3afc9086d2a358453b5d5354c215233b96bce9b2",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "Ruled out any universal vanishing rate for the weighted undifferenced four-node response from the existing translation Ward hypotheses. A fixed comparison mixture can produce arbitrarily slow decay along a dyadic subsequence even at the same Ward budget.",
+  "verification": "Separate internal mathematical review, 34,848 exact dyadic and 32 numerical approach checks. No external review.",
   "blockers": [
-    "Cycles of overlaps and growing full-family rank; manuscript originality unconfirmed.",
-    "Undifferenced scalar low-frequency weight still lacks an interacting upper."
+    "Actual Wilson invariant-mass accumulation for the original undifferenced normalized trace; no new interacting soft bound."
   ],
-  "next_step": "Test the full undifferenced physical low-frequency weight without filtering or changing the source.",
+  "next_step": "Pivot to genuinely interacting neutral correlations or a Wilson-specific constraint on sparse low-energy mass.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/NINE-CUT-PATH-RANK-2026-12-04.md",
-    "continuation/verify-ym-nine-cut-path-rank.mjs"
+    "continuation/2026-12-04-ward-resolution-no-uniform-modulus.md",
+    "continuation/verify-ward-resolution-no-uniform-modulus.mjs"
   ]
 }
