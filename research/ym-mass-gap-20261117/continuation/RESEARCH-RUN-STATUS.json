@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T10:44:59.625Z",
-  "finished_utc": "2026-12-04T10:46:39.594Z",
-  "base_commit": "7b822bea2b4a74198b9bdbfa6dc31dffc4a8a21f",
+  "started_utc": "2026-12-04T11:00:27.069Z",
+  "finished_utc": "2026-12-04T11:02:05.744Z",
+  "base_commit": "e45b0727d8ff92540cb6e1baad20769bea886a07",
   "disposition": "advance",
-  "priority": "C/D1: signed source stability across the original-period magnetic seam",
-  "summary": "Actual crossing-link parity and kinetics replace an N² coherent time cost by O(Nβ) per face square in the deleted-seam weak-restoration window. The uniform relative bound applies to the same-period signed internal Laurent moments without an absolute-energy cutoff.",
-  "verification": "Independent internal referee and 226846 exact moment, counting and matching assertions. No continuum extrapolation.",
+  "priority": "C/D1: full-strength exterior-conditioned neutral score",
+  "summary": "In the actual filled Wilson law, staple-label swaps remove one directional component of the retained exterior score from remote invariant pairings. A same-trajectory-law countercontrol shows that the marked score itself cannot be recovered from the active conditional law.",
+  "verification": "Independent internal mathematical review; 1102 exact arithmetic checks of SU(2) target constraints and orbit moments.",
   "blockers": [
-    "Full Wilson seam activation, narrow-frequency weight and the missing trace moment are not controlled."
+    "The orbit-averaged neutral means, full seam, and complete physical stress-trace weight are unbounded by this argument."
   ],
-  "next_step": "Pivot from weak perturbations to a source-weighted bound on neutral temporal-rectangle returns in the filled interface.",
+  "next_step": "Test a source-dependent angular mechanism for the orbit-averaged neutral mean rather than another conditional innovation estimate.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-seam-thermal-clock-square.md",
-    "continuation/verify-wilson-seam-thermal-clock-square.mjs"
+    "continuation/2026-12-04-full-wilson-staple-orbit-score.md",
+    "continuation/verify-full-wilson-staple-orbit-score.mjs"
   ]
 }
