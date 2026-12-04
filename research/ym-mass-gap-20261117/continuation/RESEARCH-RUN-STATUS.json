@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T11:59:43.404Z",
-  "finished_utc": "2026-12-04T12:00:55.540Z",
-  "base_commit": "e04eb2958487710cc6d628f56071d7c68d12b32d",
-  "disposition": "advance",
-  "priority": "C: nontrivial retained exterior Wilson score",
-  "summary": "The actual retained Wilson score has a uniformly positive thermal-scale conditional variance on resampling one exterior link, including for the sum of all four side faces. This innovation cancels exactly from genuinely remote correlations.",
-  "verification": "Independent internal referee and 5199 exact Gaussian moment and precision arithmetic checks.",
+  "started_utc": "2026-12-04T12:15:02.681Z",
+  "finished_utc": "2026-12-04T12:15:47.209Z",
+  "base_commit": "5a06883d2ba1bb9556cdd642310114cc42584a5a",
+  "disposition": "falsified",
+  "priority": "C/D1: sufficiency of the connector divergence",
+  "summary": "The retained four-face score contains an exact undifferentiated exterior loop term. In the matched gauge-independent Maxwell control its nonzero algebraic tail survives the full projection and mixed terms, falsifying a divergence-only route.",
+  "verification": "Independent internal analysis of curl projection, differentiated kernel and Wick coefficient; 63232 exact chord and invariance assertions.",
   "blockers": [
-    "The retained mean shared with distant sources is not bounded; no complete stress-trace estimate."
+    "The actual Wilson separated covariance of the loop term and its full signed native-stress pairing are not known."
   ],
-  "next_step": "Pivot from local innovation estimates to a source-specific bound for the actual coupled neutral physical sector.",
+  "next_step": "Test a Wilson-specific original-law loop covariance bound at separated supports with the source normalization.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-retained-score-variance-floor.md",
-    "continuation/verify-actual-wilson-retained-score-variance-floor.mjs"
+    "continuation/2026-12-04-wilson-exterior-loop-energy-maxwell-covariance.md",
+    "continuation/verify-wilson-exterior-loop-energy-maxwell-covariance.mjs"
   ]
 }
