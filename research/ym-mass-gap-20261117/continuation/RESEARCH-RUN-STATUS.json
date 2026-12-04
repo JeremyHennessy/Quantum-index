@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T22:45:04.073Z",
-  "finished_utc": "2026-12-04T22:46:03.559Z",
-  "base_commit": "b6de558ebc776fd8c4609e443cb84d45d80ae190",
-  "disposition": "falsified",
-  "priority": "C/D1, source-visible neutral replica exchange",
-  "summary": "The actual conditional Wilson swap law has a thermal-scale frustrated triangle that survives all relabelings, with gauge-invariant side-probe covariance and a uniform conditional probability on specified exterior charts.",
-  "verification": "Independent internal referee; 57569 exact geometry/weight checks; 24 numerical scaling probes. Frozen manuscript unchanged.",
+  "started_utc": "2026-12-04T22:59:30.636Z",
+  "finished_utc": "2026-12-04T23:00:24.975Z",
+  "base_commit": "8f4a4b0f95e04210fd747d643f9baa609cfc1305",
+  "disposition": "advance",
+  "priority": "C/D1, signed neutral propagation versus retained exterior means",
+  "summary": "Exact private-sign elimination gives original-Wilson strip contraction at most 1/3 per qualified reference cell. Compensating exact exterior perturbations leave that sign law unchanged while the gauge-invariant end-source conditional means have nonzero product at arbitrary strip length.",
+  "verification": "Independent internal referee; 11757 exact geometry/transfer checks; 24 numerical source probes. Frozen manuscript unchanged.",
   "blockers": [
-    "Ambient exterior-chart probability, sign-sensitive long-distance neutral covariance, and normalized stress-trace low-energy weight remain unpaid."
+    "No actual exterior-averaged end-source bound and no full physical stress-trace low-energy estimate."
   ],
-  "next_step": "Keep the signs through interior elimination in a source-weighted interacting comparison.",
+  "next_step": "Pivot from additional conditional corridors to a source-weighted estimate on the ambient exterior law.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-replica-thermal-frustrated-triangle.md",
-    "continuation/verify-wilson-replica-thermal-frustrated-triangle.mjs"
+    "continuation/2026-12-04-wilson-replica-triangle-strip-exterior-bias.md",
+    "continuation/verify-wilson-replica-triangle-strip-exterior-bias.mjs"
   ]
 }
