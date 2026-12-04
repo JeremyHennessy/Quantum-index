@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T20:14:35.808Z",
-  "finished_utc": "2026-12-04T20:15:51.781Z",
-  "base_commit": "54f44d36e58c48ba4809296b9fe83f1ac7215ad9",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "A universal local spin filter has a cubic physical soft-tail bound under the Ward hypotheses, but precisely and necessarily loses the source channels needed for recovery. Rejected as a source-preserving route to D1.",
-  "verification": "48,160 exact arithmetic checks, independent internal review, and the standard stress decomposition checked against primary literature.",
+  "started_utc": "2026-12-04T20:30:43.912Z",
+  "finished_utc": "2026-12-04T20:31:57.307Z",
+  "base_commit": "dd127d576fc71551b43a3f7dc661b129d4e531e0",
+  "disposition": "advance",
+  "priority": "Track B with Track A check",
+  "summary": "Extended exact/near-exact growing quarter-cutoff counting to a nine-cut overlap path. Rechecked the fixed-m original-period folded moment step; no physical small-frequency bound.",
+  "verification": "134,340 exact arithmetic and support checks; independent internal review of endpoint decomposition and relation filtration. Not external review.",
   "blockers": [
-    "Unfiltered native Wilson scalar monopole and its original-period near-degenerate weight remain open."
+    "Cycles of overlaps and growing full-family rank; manuscript originality unconfirmed.",
+    "Undifferenced scalar low-frequency weight still lacks an interacting upper."
   ],
-  "next_step": "Use an undifferenced native scalar source; do not further optimize or invert the local polarization filter.",
+  "next_step": "Test the full undifferenced physical low-frequency weight without filtering or changing the source.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-magnetic-polynomial-spin-filter.md",
-    "continuation/verify-native-magnetic-polynomial-spin-filter.mjs"
+    "continuation/manuscript-partial-color/NINE-CUT-PATH-RANK-2026-12-04.md",
+    "continuation/verify-ym-nine-cut-path-rank.mjs"
   ]
 }
