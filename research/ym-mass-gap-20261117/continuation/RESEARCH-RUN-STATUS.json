@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T01:31:39.462Z",
-  "finished_utc": "2026-12-04T01:34:33.409Z",
-  "base_commit": "3bc633d82dfa7d57168851da0899102f8c2a3496",
+  "started_utc": "2026-12-04T01:45:55.249Z",
+  "finished_utc": "2026-12-04T01:48:03.405Z",
+  "base_commit": "140cba43946a55f2afece7d7956a623a494dc402",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Dense planar conditional screening in the original Wilson law: uniform cap transport on good rows and an additive, distance-weighted rare defect allowance under the actual marginal. No whole-plane good event and no path-entropy assumption.",
-  "verification": "Separate internal referee checked Haar chart and replica disintegration; 100 exact rational checks and 2800 killed-path iterates passed.",
+  "summary": "Jointly coupled growing slab in the actual Wilson conditional: lateral sensitivity decays on the slab thickness scale with a rare-defect allowance independent of lateral area, although common normal faces and connectors still carry collective dependence.",
+  "verification": "Separate internal referee passed the original-law geometry, weighted comparison and Gaussian mode. 1497 exact rational inequalities and 4360 Gaussian numerical residuals checked.",
   "blockers": [
-    "The shared side-field conditional mean is not controlled.",
-    "The small rare-defect exponent and Lipschitz estimate do not pay the full native physical normalization or the missing spectral moment."
+    "Common normal-face and connector means are not bounded.",
+    "Logarithmic running leaves the controlled thickness physically shrinking; normalization and the missing scalar moment remain unpaid."
   ],
-  "next_step": "Determine whether coupling adjacent side-field layers genuinely contracts the retained neutral mean with source-weighted control, or identify a Wilson-specific surviving mode.",
+  "next_step": "Pivot to a normal-face or connector covariance observable with actual source overlap instead of widening the conditional slab.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-dense-conditional-cap-screening.md",
-    "continuation/verify-wilson-dense-cap-screening.mjs"
+    "continuation/2026-12-04-wilson-coupled-slab-cap-screening.md",
+    "continuation/verify-wilson-slab-cap-screening.mjs"
   ]
 }
