@@ -80,4 +80,6 @@
 
 **Sharp detuning control (Track A):** [Actual Wilson vacuum threshold](2026-12-04-wilson-matched-derivative-detuning-threshold.md) shows that retaining O(t²) amplitudes of the matched weak-temporal derivative requires relative detuning O(t) at fixed small positive κ. Fixed nonzero detuning yields actual original-period vacuum weight Θ(t²) on a contractible rate-six cluster. This does not identify the isotropic native source; reconstruct its coefficients and corrections next.
 
+**Exact matched second-order residue (Track A):** [Sharp actual Wilson control](2026-12-04-wilson-exact-match-second-order-soft-residue.md) finds Θ(t⁴) vacuum weight under *zero* first-order detuning, enough to grow as t⁻³ in the original-period positive test on the stated anisotropic pages. A corrected comparison clock cancels the selected leading coefficient only to o(t²). No identified physical native cancellation or critical stress moment.
+
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
