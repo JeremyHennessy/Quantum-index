@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T01:14:37.631Z",
-  "finished_utc": "2026-12-04T01:16:29.244Z",
-  "base_commit": "5be04334028f9b22b55db506743ea78c871e3eaa",
+  "started_utc": "2026-12-04T01:31:39.462Z",
+  "finished_utc": "2026-12-04T01:34:33.409Z",
+  "base_commit": "3bc633d82dfa7d57168851da0899102f8c2a3496",
   "disposition": "advance",
-  "priority": "C/D1: effective source test in the weak Gaussian comparator",
-  "summary": "For the stated fixed symmetric polynomial class, the effective second Wick coefficient differs from the bare one by O(1/beta), so the noncompact free lattice Maxwell tail stays of order r^-8 with positive coefficient at weak variance. A tuned fixed-variance quartic can cancel it, unlike fixed coefficients along beta→infinity. No Wilson conclusion.",
-  "verification": "Independent internal referee checked singular Wick covariance, Fourier tail, leading tensor and symmetry. 160 exact integer Hermite-vs-Hessian fixtures. Comparator and physical units explicitly separated from the actual Wilson source.",
+  "priority": "C/D1",
+  "summary": "Dense planar conditional screening in the original Wilson law: uniform cap transport on good rows and an additive, distance-weighted rare defect allowance under the actual marginal. No whole-plane good event and no path-entropy assumption.",
+  "verification": "Separate internal referee checked Haar chart and replica disintegration; 100 exact rational checks and 2800 killed-path iterates passed.",
   "blockers": [
-    "The actual interacting effective source and any comparison accurate at the physical separated anchor are unproved.",
-    "The free action-density comparator is not the interacting stress trace. No missing inverse moment is paid."
+    "The shared side-field conditional mean is not controlled.",
+    "The small rare-defect exponent and Lipschitz estimate do not pay the full native physical normalization or the missing spectral moment."
   ],
-  "next_step": "Seek an original-law, source-weighted test of the interacting effective quadratic sector or a mechanism beyond Gaussian calibration for the full normalized trace.",
+  "next_step": "Determine whether coupling adjacent side-field layers genuinely contracts the retained neutral mean with source-weighted control, or identify a Wilson-specific surviving mode.",
   "evidence_paths": [
-    "continuation/2026-12-04-maxwell-fixed-polynomial-wick-tail.md",
-    "continuation/verify-maxwell-fixed-polynomial-wick.mjs",
-    "continuation/2026-12-04-maxwell-ward-high-pass-contact-falsifier.md"
+    "continuation/2026-12-04-wilson-dense-conditional-cap-screening.md",
+    "continuation/verify-wilson-dense-cap-screening.mjs"
   ]
 }
