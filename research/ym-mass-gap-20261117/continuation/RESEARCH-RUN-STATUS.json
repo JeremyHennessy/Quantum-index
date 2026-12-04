@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T23:30:06.530Z",
-  "finished_utc": "2026-12-04T23:31:40.460Z",
-  "base_commit": "20221ecea28c431447555d9ccf665a275a29c020",
+  "started_utc": "2026-12-04T23:45:18.818Z",
+  "finished_utc": "2026-12-04T23:46:22.838Z",
+  "base_commit": "c5a7f1295c7a3b5c20ecd7459cb34d2619021894",
   "disposition": "advance",
-  "priority": "C, ambient interacting decay and physical transfer in a controlled anisotropic regime",
-  "summary": "Exact blocked temporal bridges and full product-factor comparison bound ambient Wilson covariance without discarding retained exterior means; with small spatial-to-temporal product the actual vacuum nontrivial eigenratio is ≤4^(-1/m) for arbitrary temporal coupling.",
-  "verification": "Independent internal referee; 1608770 exact scope, geometric-envelope and influence-budget checks. Frozen manuscript unchanged.",
+  "priority": "C/D1, finite-period ambient Wilson comparison at strong spatial coupling",
+  "summary": "Keeping the actual closing Haar holonomies preserves finite-period ambient covariance contraction. The antipodal trace bounds whole positive soft frequency windows of centered slice multipliers across all common energies; spatial loop-holonomy correlations are also bounded in this anisotropic regime.",
+  "verification": "Independent internal referee; 24173866 exact seam incidence, graph distance and spectral-weight checks. Frozen manuscript unchanged.",
   "blockers": [
-    "Isotropic logarithmic refinement violates the face-block interaction budget; fixed original-period normalized stress and D1 remain open."
+    "No shrinking-frequency exponent, original normalized stress comparison, or strong enough influence bound at isotropic logarithmic refinement."
   ],
-  "next_step": "Find a source-weighted substitute for the full blocked spatial-action oscillation, without losing the ambient exterior mean.",
+  "next_step": "Measure whether an actual source-weighted oscillation bound can replace the perturbative face-block budget.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-anisotropic-bridge-ambient-clustering.md",
-    "continuation/verify-wilson-anisotropic-bridge-ambient-clustering.mjs"
+    "continuation/2026-12-04-wilson-periodic-bridge-holonomy-bohr.md",
+    "continuation/verify-wilson-periodic-bridge-holonomy-bohr.mjs"
   ]
 }
