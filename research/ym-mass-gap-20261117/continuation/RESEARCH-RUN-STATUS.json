@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T04:00:11.899Z",
-  "finished_utc": "2026-12-04T04:02:06.089Z",
-  "base_commit": "89ad5128bb038d1b0456ee8e40382fe7b07305c5",
+  "started_utc": "2026-12-04T04:15:11.698Z",
+  "finished_utc": "2026-12-04T04:17:08.959Z",
+  "base_commit": "b2d385612301c54c1fbe2e5c4770d1cae095464c",
   "disposition": "advance",
-  "priority": "C/D1: relative connector minimum versus centered dynamics",
-  "summary": "A sharp cubic small-ball law governs the actual Wilson auxiliary minimum connector mismatch, jointly from above and for a single packet from below. Absolute cost does not pay angular dynamics or physical decay.",
-  "verification": "Independent internal review checked both the upper tilt and lower orbit-packing arguments; 181,781 exact quaternion checks.",
+  "priority": "C/D1: centered connector rotational ambiguity",
+  "summary": "After subtracting the common local cost, the actual Wilson law bounds joint near-ties of optimal orientations with any sublevel exponent below 1/3. This does not control correlations of the surviving projective lines.",
+  "verification": "Independent internal referee checked the signed spectrum, exact determinant/SVD integral, tilted Wilson normalization and full-Haar treatment; 63,300 exact arithmetic checks.",
   "blockers": [
-    "Centered angular spectrum, transported coherence, and signed physical stress-trace overlap remain open."
+    "Source-weighted projective-line transport, ambient exterior covariance and the D1 inverse moment remain unpaid."
   ],
-  "next_step": "Test the centered rotational spectrum and gauge-covariant transport, rather than further absolute local moments.",
+  "next_step": "Test actual signed-source transport of the surviving line along regions of good local packet bounds; pivot if coherent paths remain uncontrolled.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-connector-minimum-sharp-small-ball.md",
-    "continuation/verify-wilson-connector-minimum-sharp-small-ball.mjs"
+    "continuation/2026-12-04-wilson-centered-connector-gap-small-ball.md",
+    "continuation/verify-wilson-centered-connector-gap.mjs"
   ]
 }
