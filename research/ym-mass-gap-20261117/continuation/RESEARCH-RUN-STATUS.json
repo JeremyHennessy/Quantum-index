@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T15:29:35.676Z",
-  "finished_utc": "2026-12-04T15:31:17.129Z",
-  "base_commit": "6d5eba8b0a284f5d315f13ca559a3ac8e446de03",
+  "started_utc": "2026-12-04T15:45:44.587Z",
+  "finished_utc": "2026-12-04T15:47:07.568Z",
+  "base_commit": "a3c569024c6d9fa0e76b8732ee6f991b0fd9902b",
   "disposition": "falsified",
-  "priority": "C/D1: does auxiliary mixed-response locality control the interacting scalar?",
-  "summary": "A normalized determinant density has a uniform thermal large-regulator limit equal to the original bare magnetic source but already has deterministic finite-link locality. Its matched Maxwell scalar is gapless despite that locality, excluding a geometry-only transfer of the response bound to ambient decay.",
-  "verification": "Separate internal review of the compact reduction; 46,700 exact walk/geometry checks, eight numerical tail checks, and analytic Maxwell quadratic spectral bounds.",
+  "priority": "C: horizontal exact gauge-invariant gradients versus diagonal coercivity",
+  "summary": "A gauge-invariant scalar in the genuine compact open Wilson law has exact weak-coupling H/D limit 2λ/(λ+n̄), tending to zero like the inverse square of box size. Removing vertical directions alone does not imply size-uniform diagonal comparison.",
+  "verification": "Separate internal review; fixed-box compact Laplace proof, 26,855 numerical incidence/eigenmode checks and 16 exact logical/Wick checks.",
   "blockers": [
-    "Still no interacting ambient bound for the original normalized stress trace; the bare magnetic source is not that entire trace."
+    "Ordered open-box stochastic statement, not periodic fixed-physical refinement or physical transfer.",
+    "Normalized ambient trace weight and common physical threshold remain open."
   ],
-  "next_step": "Pivot from evaluation-response locality to a dynamical estimate of the actual scalar Wilson measure with its retained exterior means, or return a meaningful blocked result.",
+  "next_step": "Do not repeat the diagonal-comparison mechanism; seek a source-specific mixed operator comparison or a distinct interacting physical scalar estimate.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-fundamental-determinant-neutral-source-obstruction.md",
-    "continuation/verify-wilson-fundamental-determinant-neutral-source.mjs"
+    "continuation/2026-12-04-open-wilson-horizontal-diagonal-coercivity-obstruction.md",
+    "continuation/verify-open-wilson-horizontal-diagonal-obstruction.mjs"
   ]
 }
