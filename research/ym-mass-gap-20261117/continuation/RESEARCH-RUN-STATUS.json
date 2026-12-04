@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T07:45:11.849Z",
-  "finished_utc": "2026-12-04T07:46:50.212Z",
-  "base_commit": "86a6a474cd0a56ef23586a2676d91070820212b4",
+  "started_utc": "2026-12-04T07:59:33.451Z",
+  "finished_utc": "2026-12-04T08:00:58.232Z",
+  "base_commit": "26b0d429bd90d7ba511dcf42b7b887fb218f3b81",
   "disposition": "advance",
-  "priority": "C/D1: summable conditional row in nested actual Wilson cavities",
-  "summary": "Exact two-cavity conditioning transfers the full compact covariance to the retained inner means. In an admissible common outer chart their conditional covariance has an L² absolute row tail bounded by R^-4 plus vanishing errors. The outer mean covariance is separate and a coherent comparison falsifies inferring its summability.",
-  "verification": "Independent internal referee and 3,400 exact covariance, Wick and shell checks.",
+  "priority": "C/D1: actual exterior response to homogeneous bare coupling",
+  "summary": "Actual conditional Wilson box variances exhaust the extensive bare action susceptibility after coupling averaging, leaving vanishing Fisher information per volume in the retained exterior. A coherent exponential-family control rules out inferring a pointwise response bound.",
+  "verification": "Independent internal referee and 3,900 exact score, replica variance and spike checks.",
   "blockers": [
-    "The ambient outer mean covariance, physical normalization and the missing inverse spectral moment remain uncontrolled."
+    "The original coupling response and separated harmonic or full physically normalized stress spectral weight are not bounded."
   ],
-  "next_step": "Find a bound on connected outer harmonic-energy means under their actual exterior law rather than adding more conditional-innovation estimates.",
+  "next_step": "Test whether a non-homogeneous signed variation can isolate a genuine separated exterior response without the pointwise curvature-spike obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-04-nested-wilson-conditional-neutral-covariance.md",
-    "continuation/verify-nested-wilson-conditional-neutral-covariance.mjs"
+    "continuation/2026-12-04-actual-wilson-exterior-fisher.md",
+    "continuation/verify-wilson-exterior-fisher.mjs"
   ]
 }
