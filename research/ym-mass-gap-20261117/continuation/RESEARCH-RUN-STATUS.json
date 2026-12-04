@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T09:59:48.810Z",
-  "finished_utc": "2026-12-04T10:01:36.545Z",
-  "base_commit": "b4a45a868447118617b091964436bd84fdee42fe",
-  "disposition": "falsified",
-  "priority": "C/D1: infer residual tightness from genuine positive clock padding",
-  "summary": "A strictly positive finite-range gapped comparator with both native blank delays physically positive and all fixed signed reflected moments bounded has a shrinking positive Bohr shell of order one whose whole weight is above o(volume) common-energy ceilings.",
-  "verification": "Independent internal referee and 4,682 exact active and spectator factorization and Gibbs-prefix checks.",
+  "started_utc": "2026-12-04T10:15:46.452Z",
+  "finished_utc": "2026-12-04T10:18:55.770Z",
+  "base_commit": "dc1c355048b2ca59a35e1c9362781ebf2de3cf8c",
+  "disposition": "advance",
+  "priority": "Track B: exact rank of the complete five-star plus one leaf edge",
+  "summary": "Localization at a leaf collision isolates all relations between the five star ranges and the extra leaf cut, including saturated SU(2) recoupling blocks. Exact equal-quarter survival for these six cuts is 213/256 in the growing limit.",
+  "verification": "Independent internal referee and 303 exact finite-rank or coefficient checks, including the n=9 quarter case and a saturated triangle.",
   "blockers": [
-    "No actual Wilson source-tail suppression; padding alone does not control shared spectator energy."
+    "Multiple extra leaf edges, full mixed families and manuscript originality remain unresolved; no physical energy inference."
   ],
-  "next_step": "Seek an original Wilson source-local spectator comparison or a concrete certified residual evaluation instead of another padding argument.",
+  "next_step": "Return to Track A and seek Wilson-specific common spectator removal for the actual signed source, or a concrete finite-page tail evaluation.",
   "evidence_paths": [
-    "continuation/2026-12-04-positive-padding-spectator-bohr-shell.md",
-    "continuation/verify-positive-padding-spectator-shell.mjs"
+    "continuation/manuscript-partial-color/EXACT-STAR-PLUS-LEAF-RANK-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-star-plus-leaf-rank.mjs"
   ]
 }
