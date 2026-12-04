@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T04:29:36.205Z",
-  "finished_utc": "2026-12-04T04:31:05.353Z",
-  "base_commit": "6fdfcc4342776fba0d4310d809966440590b18ed",
-  "disposition": "falsified",
-  "priority": "C/D1: coherent continuation through good connector packets",
-  "summary": "A noncommuting Wilson exterior with uniformly good thermal-scale angular gaps transports the preferred line almost unchanged over physical distances and retains a nonzero scaled bare mixed contrast after exact integration.",
-  "verification": "Independent internal referee and 84 numerical geometry checks; the scaling, gap and conditional source are established analytically.",
+  "started_utc": "2026-12-04T04:44:37.879Z",
+  "finished_utc": "2026-12-04T04:47:45.512Z",
+  "base_commit": "83bfe264cb86da5e0851765e0ff87ecbeab7d705",
+  "disposition": "advance",
+  "priority": "Track B: exact mixed-cut ranks for arbitrary carriers",
+  "summary": "The matching plus two crossing triples has exact surviving dimension for arbitrary unequal weights and cutoffs, including blocks where the ranges oversubscribe the dimension.",
+  "verification": "Independent internal review and 560 modular rank certificates from independent six-spinor bracket expansions.",
   "blockers": [
-    "Actual exterior-law probabilities, connected signed-source correlations and the physical inverse spectral moment remain open."
+    "The rank for all proper-subset cuts, literature originality, and the physical inverse spectral moment remain open."
   ],
-  "next_step": "Pivot from local spectral screening to a signed-source-specific cancellation or direct dynamic control of the actual retained exterior.",
+  "next_step": "Return to Track A with a signed-source or exterior-law mechanism, rather than another local spectral screening argument.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-good-connector-lines-coherent-source.md",
-    "continuation/verify-wilson-good-connector-lines.mjs"
+    "continuation/manuscript-partial-color/UNEQUAL-FIVE-CUT-EXACT-RANK-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-unequal-five-cut-rank.mjs"
   ]
 }
