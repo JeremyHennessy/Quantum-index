@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T05:30:18.272Z",
-  "finished_utc": "2026-12-04T05:31:49.361Z",
-  "base_commit": "212d435b694b6da1478806bd6a223066cdf959c3",
+  "started_utc": "2026-12-04T05:45:01.021Z",
+  "finished_utc": "2026-12-04T05:46:32.730Z",
+  "base_commit": "ad003c711759aa5b98f561120246ad742ef7c066",
   "disposition": "falsified",
-  "priority": "C/D1: gauge-aligned exchange locality",
-  "summary": "Exact segmented temporal alignment removes internal temporal factors from the positive exchange graph but relocates high-occupancy connections into spatial prefix factors or slab seams.",
-  "verification": "Independent internal review and 16,549 exact chart and hybrid-word checks.",
+  "priority": "C/D1: signed local Wilson exchange envelope",
+  "summary": "Sharp isolated Wilson plaquette tradeoff: a nonvanishing swap-invariant empty probability costs an order-one mean sign in the absolute law even with an optimally chosen envelope; exact signed spectators cancel instead.",
+  "verification": "Independent internal referee and 196,608 exact finite-orbit checks; SU(2) Haar thermal overlap proved analytically.",
   "blockers": [
-    "Signed gauge-quotient cancellations or another mechanism for the full original source remain unpaid."
+    "No signed upper bound on the complete interacting normalized trace; independent plaquettes do not control connected neutral transmission."
   ],
-  "next_step": "Pivot from absolute exchange connectivity to a signed covariance or normalized-source mechanism.",
+  "next_step": "Pivot away from local exchange envelopes to source-local magnetic transfer cancellation within physically near-degenerate bands.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-temporal-gauge-swap-locality-tradeoff.md",
-    "continuation/verify-wilson-temporal-gauge-swap-locality.mjs"
+    "continuation/2026-12-04-wilson-signed-envelope-cancellation-floor.md",
+    "continuation/verify-wilson-signed-envelope-cancellation-floor.mjs"
   ]
 }
