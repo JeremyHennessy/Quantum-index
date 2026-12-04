@@ -62,4 +62,6 @@
 
 **Quadratic guarded halo comparison (Track A, internally checked):** [Original-period square-root error budget](2026-12-04-native-guarded-halo-square-root-budget.md) uses exact conditional orthogonality and the common physical transfer seminorm. The halo error costs δ_R² rather than β⁻¹δ_R in the one-sided response upper bound; original guard, source normalization and L⁷ remain explicit. The full interacting normalized halo response itself is still unpaid (D1 open). Do not extend local error optimization without a source-suppression mechanism.
 
+**Exact true-anchor halo (Track A):** [Dirichlet substitution](2026-12-04-native-dirichlet-halo-exact-kernel.md) retains the actual two boundary links, so fitting stencils have identical original block kernels and every physical spectral weight is unchanged. The separate exterior-mean approximation pays β⁻¹ exp[−c(R−s)/(2p)] without a free-boundary density penalty. The ambient normalized neutral response, including the anchors, is still unbounded.
+
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
