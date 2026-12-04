@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T08:44:44.451893+00:00",
-  "finished_utc": "2026-12-04T08:48:45.579Z",
-  "base_commit": "543110582a1bd2b2177db7069298c614a31e310c",
+  "started_utc": "2026-12-04T09:00:31.308Z",
+  "finished_utc": "2026-12-04T09:03:16.501Z",
+  "base_commit": "34db8563f750f7224d353220e741d94ac1da6522",
   "disposition": "advance",
-  "priority": "Track B: exact equal-quarter five-star rank",
-  "summary": "Binary interpolation proves directness of all five shared-center SU(2) soft pair ranges at equal quarter scaling. The exact survivor fraction tends to 437/512 for these five cuts, not for the full mixed family.",
-  "verification": "Independent internal referee and 9,083 exact arithmetic checks; frozen manuscript unchanged.",
+  "priority": "C/D1: native Wilson probability control for a prescribed smooth coherent tube",
+  "summary": "At fixed physical scale, an explicit localized chromomagnetic descent gives an actual compact Wilson Haar injection that suppresses a fixed-frame smooth Cartan flux tube exponentially in the bare coupling, conditional on arbitrary remote exterior.",
+  "verification": "Independent internal referee checked the descent and Haar comparison; 127,385 exact seam, commutator, and mixed-product checks.",
   "blockers": [
-    "Full mixed cut rank and scientific priority remain unresolved. Dimension counting does not control low physical energies."
+    "No estimate for an orbit-saturated tube, thermally rough coherent exterior, full normalized stress source, or low physical spectral weight."
   ],
-  "next_step": "Return to Track A and test a source-weighted estimate for the outer shared neutral curvature at original coupling.",
+  "next_step": "Test whether a covariant downhill comparison can tolerate true thermal roughness under a source-weighted Wilson budget.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-EQUAL-QUARTER-STAR-DIRECTNESS-2026-12-04.md",
-    "continuation/manuscript-partial-color/verify-equal-quarter-star-directness.mjs"
+    "continuation/2026-12-04-actual-wilson-cartan-flux-smooth-tube.md",
+    "continuation/verify-wilson-cartan-flux-tube.mjs"
   ]
 }
