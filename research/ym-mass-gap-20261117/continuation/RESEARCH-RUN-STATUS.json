@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T21:29:56.699Z",
-  "finished_utc": "2026-12-04T21:31:01.395Z",
-  "base_commit": "d7a40dd8b9e3cc7b81ae9c416a2e39498a9eefd1",
-  "disposition": "falsified",
-  "priority": "C/D1 source-weighting obstruction",
-  "summary": "Found a genuine extensive coherent cross ratio in the actual temporal cut and constructed a slow, locally visible neutral mode for generalized spatial weights. This rules out deducing a volume-free original-law bound from pointwise localization alone.",
-  "verification": "25,566 exact central-flux/two-state assertions and separate internal review; no external review.",
+  "started_utc": "2026-12-04T21:45:08.160Z",
+  "finished_utc": "2026-12-04T21:46:18.391Z",
+  "base_commit": "b3cc582a86991ee7ce21b2b44b6e1b4beb355312",
+  "disposition": "advance",
+  "priority": "C/D1 standard Wilson coherent-sector test",
+  "summary": "Proved exterior-uniform conditional exponential suppression of the far-from-flat negative center-flux block in the actual standard Wilson law, including at large isotropic coupling. Typical near-flat neutral propagation remains open.",
+  "verification": "378,060 exact incidence checks and separate internal review of the conditional density ratio and patch/end counts. No external review.",
   "blockers": [
-    "Actual standard Wilson spatial weights and the normalized scalar source could behave differently; source-weighted suppression at physical scale remains open."
+    "The suppression only applies to the identified negative-flux sector; it does not control the full physically normalized scalar or near-flat coherent correlations."
   ],
-  "next_step": "Establish how the standard Wilson law weights the coherent neutral sectors, rather than optimizing pointwise estimates.",
+  "next_step": "Look for a comparable source-weighted penalty for coherent near-flat neutral fields on the standard Wilson law.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-gauss-cut-coherent-center-obstruction.md",
-    "continuation/verify-wilson-gauss-cut-coherent-center-obstruction.mjs"
+    "continuation/2026-12-04-wilson-standard-law-negative-flux-block.md",
+    "continuation/verify-wilson-standard-law-negative-flux-block.mjs"
   ]
 }
