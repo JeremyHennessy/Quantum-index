@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T21:14:23.040Z",
-  "finished_utc": "2026-12-04T21:15:31.006Z",
-  "base_commit": "229e76277ae651d515790f9fc61ce4aaca04e854",
-  "disposition": "advance",
-  "priority": "C/D1 anisotropic Wilson constraint",
-  "summary": "Proved a spatially localized fourth-order Gauss-projected one-cut interaction on actual Wilson pages without any smallness of the spatial action. Heat and vacuum bounds retain a slice-volume price; temporal coupling must remain small.",
-  "verification": "259 exact quaternion/majorant checks and separate internal mathematical review. No external review.",
+  "started_utc": "2026-12-04T21:29:56.699Z",
+  "finished_utc": "2026-12-04T21:31:01.395Z",
+  "base_commit": "d7a40dd8b9e3cc7b81ae9c416a2e39498a9eefd1",
+  "disposition": "falsified",
+  "priority": "C/D1 source-weighting obstruction",
+  "summary": "Found a genuine extensive coherent cross ratio in the actual temporal cut and constructed a slow, locally visible neutral mode for generalized spatial weights. This rules out deducing a volume-free original-law bound from pointwise localization alone.",
+  "verification": "25,566 exact central-flux/two-state assertions and separate internal review; no external review.",
   "blockers": [
-    "Local cut control has not been transferred to the complete normalized neutral response at physical refinement; global bound pays volume and does not cover large temporal coupling."
+    "Actual standard Wilson spatial weights and the normalized scalar source could behave differently; source-weighted suppression at physical scale remains open."
   ],
-  "next_step": "Test source-local removal of the extensive cut terms before using any global vacuum estimate.",
+  "next_step": "Establish how the standard Wilson law weights the coherent neutral sectors, rather than optimizing pointwise estimates.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-gauss-cut-arbitrary-spatial-action.md",
-    "continuation/verify-wilson-gauss-cut-arbitrary-spatial-action.mjs"
+    "continuation/2026-12-04-wilson-gauss-cut-coherent-center-obstruction.md",
+    "continuation/verify-wilson-gauss-cut-coherent-center-obstruction.mjs"
   ]
 }

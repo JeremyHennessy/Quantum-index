@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-GAUSS-CUT-SPATIAL.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-COHERENT-CENTER-CUT.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -139,5 +139,7 @@
 **Guarded Wilson-flow jets (Track A, internally checked):** [Original-law two-jet identity](2026-12-04-wilson-flow-two-jet-original-period.md) shows the first zero-time derivative preserves the undifferenced bare signal after scalar scaling. The centered second derivative reduces to explicit linear face marks and nonlinear adjacent products, whose original unbalanced mass is O(β⁻⁶W²) before any physical multiplier. No finite flow, native equivalence, or physical-zero-frequency bound. Scheduled receipt preserved.
 
 **Actual Gauss cut at arbitrary spatial coupling (Track A, internally checked):** [One-cut interaction estimate](2026-12-04-wilson-gauss-cut-arbitrary-spatial-action.md) identifies the leading b⁴ square term and bounds mixed log interaction of separated edits by connected temporal orders, with no smallness of the spatial action. The exact-period heat and Doob bounds still pay O(|V|b⁴) and the argument requires small temporal b. No weak-coupling normalized trace bound or D1 closure.
+
+**Coherent Gauss-cut obstruction (Track A, internally checked):** [Extensive center-flux cross ratio](2026-12-04-wilson-gauss-cut-coherent-center-obstruction.md) reaches Θ(|V|b⁴) in the actual temporal Wilson kernel. Concentrated generalized spatial weights make an exponentially slow Gauss-invariant mode with fixed plaquette overlap; this is not the standard Wilson spatial action. Pointwise or arbitrary-action localization cannot replace an original-law source-weighted estimate.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
