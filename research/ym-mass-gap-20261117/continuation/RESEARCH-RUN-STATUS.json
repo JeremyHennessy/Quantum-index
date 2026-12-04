@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T03:00:25.602Z",
-  "finished_utc": "2026-12-04T03:01:52.155Z",
-  "base_commit": "014b8269b878b9a64ee67ab25e613fdddc45146b",
+  "started_utc": "2026-12-04T03:15:40.511Z",
+  "finished_utc": "2026-12-04T03:18:02.269Z",
+  "base_commit": "2bec0c22527877c1a598a7ca1d84b0bfae5f79d6",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "An exact Wilson black-link integration retains a physically normalized mixed-curvature signal on coherent untwisted exteriors; the reduced conditional Hessian and signed radial-source term are explicitly identified.",
-  "verification": "Separate internal referee passed exact conditional geometry, Hessian and source coefficient; 400 exact identities, 32000 checkerboard sites and 70 numerical Haar coefficients passed.",
+  "priority": "Track B: simultaneous soft-cut dimension",
+  "summary": "The earlier full-matching lower bound was already proved. A separate five-cut calculation gives the exact combined rank for a perfect matching plus two crossing triples at growing quarter cutoff.",
+  "verification": "Independent internal proof review and exact modular ranks in 24,086 active recoupling blocks. The frozen manuscript is unchanged.",
   "blockers": [
-    "The actual distribution and correlation of relative connector rotations have not been paid.",
-    "Neither the complete chosen native source nor the physical spectral measure is identified by the coherent conditional test."
+    "Full mixed rank, literature originality, and the Track A inverse spectral moment remain open."
   ],
-  "next_step": "Seek a genuine Wilson-law angular estimate or signed-source cancellation under correlated connectors, rather than another coherent conditional test.",
+  "next_step": "Return to Track A: test for a normalized-source estimate or cancellation in the actual retained Wilson connector law.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-checkerboard-coherent-source.md",
-    "continuation/verify-wilson-checkerboard-coherent-source.mjs"
+    "continuation/manuscript-partial-color/EXACT-MATCHING-TWO-TRIPLE-RANK-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-matching-two-triple-rank.mjs"
   ]
 }
