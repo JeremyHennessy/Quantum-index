@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T00:00:44.065Z",
-  "finished_utc": "2026-12-04T00:02:53.115Z",
-  "base_commit": "831be6a4a75306dd17db8fd046b1abbdfd0aa75a",
-  "disposition": "falsified",
-  "priority": "C/D1: test a universal Ward-contact reduction",
-  "summary": "The smooth dimension-six ambiguity allowed by local contracts is not contact-only in free Maxwell. Its mixed action-density kernel is exactly 144/(pi^4 |x|^10), including a positive zero-momentum spectral density down to zero. This falsifies the structural Ward-contact inference, not an actual interacting Wilson bound.",
-  "verification": "Independent internal referee derived the axial coefficient and Ward distinction. Exact integer checks of 72 restricted and 24 divergence contractions, three direction classes proving isotropy, and exact angular moment.",
+  "started_utc": "2026-12-04T00:14:32.307Z",
+  "finished_utc": "2026-12-04T00:16:24.769Z",
+  "base_commit": "64f02cbf1c3d1f1f916d556b3ba4361106797ca6",
+  "disposition": "advance",
+  "priority": "C/D1: remove single-block local precision obstruction",
+  "summary": "The original shared-square Wilson pair admits an exact scalar reduction for the skew-slot test and a positive one-dimensional quadrature for any fixed-degree polynomial, with uniform O(beta+degree+log(1/error)) nodes and no thermal chart. A prescribed physical coefficient can be paid for this block, not its retained exterior covariance.",
+  "verification": "Independent internal referee pass on exact Haar slice, Taylor degree, original denominator and scalar expression. Six deterministic product-Haar cubature comparisons, maximum difference below 9.2e-10. Finite-precision implementation and actual native coefficients remain separate.",
   "blockers": [
-    "The Maxwell test is a comparator against a universal argument, not a compact Wilson or pinned trace computation.",
-    "A matched-source-specific identity or a relative physical estimate for the actual separated anchor remains missing."
+    "No interacting long-distance bound for the retained exterior function.",
+    "No generic iteration across overlapping blocks, since the conditional expectation need not remain polynomial."
   ],
-  "next_step": "Extract an exact conjugacy or response identity for the matched terminal map, or test relative physical source control from the true separated anchor rather than reusing local smooth contracts.",
+  "next_step": "Test a genuinely interacting estimate for the retained exterior polynomial response or a simultaneous nonoverlapping block geometry that preserves the full source and does not require iterating a rational conditional output.",
   "evidence_paths": [
-    "continuation/2026-12-04-maxwell-ward-high-pass-contact-falsifier.md",
-    "continuation/verify-maxwell-ward-high-pass-contact.mjs",
-    "continuation/2026-12-03-pinned-native-section-contracts-do-not-force-divergence.md"
+    "continuation/2026-12-04-wilson-two-link-exact-scalar-quadrature.md",
+    "continuation/verify-wilson-two-link-scalar-quadrature.mjs",
+    "continuation/2026-12-03-wilson-adjacent-two-link-exterior.md"
   ]
 }
