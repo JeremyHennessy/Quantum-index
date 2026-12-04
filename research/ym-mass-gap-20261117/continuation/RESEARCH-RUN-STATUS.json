@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T07:30:31.289Z",
-  "finished_utc": "2026-12-04T07:33:53.315Z",
-  "base_commit": "f487cf293b90e64e03fbaeb641ee36ad06d0f4ea",
+  "started_utc": "2026-12-04T07:45:11.849Z",
+  "finished_utc": "2026-12-04T07:46:50.212Z",
+  "base_commit": "86a6a474cd0a56ef23586a2676d91070820212b4",
   "disposition": "advance",
-  "priority": "Track B: exact rank beyond the pair-box criterion",
-  "summary": "Active-pivot rank counts all five overlapping cuts in a growing unequal SU(2) family outside the earlier regime: exactly m²(12m−3) of (m+1)²(15m+1) dimensions survive. Equal quarter scaling is not covered.",
-  "verification": "Independent internal referee; 451 modular kernel/combined-rank checks and 25 exact closed-form coefficient checks.",
+  "priority": "C/D1: summable conditional row in nested actual Wilson cavities",
+  "summary": "Exact two-cavity conditioning transfers the full compact covariance to the retained inner means. In an admissible common outer chart their conditional covariance has an L² absolute row tail bounded by R^-4 plus vanishing errors. The outer mean covariance is separate and a coherent comparison falsifies inferring its summability.",
+  "verification": "Independent internal referee and 3,400 exact covariance, Wick and shell checks.",
   "blockers": [
-    "Equal-label quarter star rank, the full mixed family and manuscript originality remain unresolved.",
-    "No implication for physical energies or D1."
+    "The ambient outer mean covariance, physical normalization and the missing inverse spectral moment remain uncontrolled."
   ],
-  "next_step": "Return to Track A and test a nested-collar estimate for the physically normalized retained harmonic energy, including the covariance of the outer conditional means.",
+  "next_step": "Find a bound on connected outer harmonic-energy means under their actual exterior law rather than adding more conditional-innovation estimates.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-ACTIVE-PIVOT-STAR-RANK-2026-12-04.md",
-    "continuation/manuscript-partial-color/verify-active-pivot-star-rank.mjs"
+    "continuation/2026-12-04-nested-wilson-conditional-neutral-covariance.md",
+    "continuation/verify-nested-wilson-conditional-neutral-covariance.mjs"
   ]
 }
