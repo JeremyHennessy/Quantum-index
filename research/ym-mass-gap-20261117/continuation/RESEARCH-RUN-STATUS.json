@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T05:45:01.021Z",
-  "finished_utc": "2026-12-04T05:46:32.730Z",
-  "base_commit": "ad003c711759aa5b98f561120246ad742ef7c066",
+  "started_utc": "2026-12-04T06:00:03.087Z",
+  "finished_utc": "2026-12-04T06:02:24.606Z",
+  "base_commit": "5f2d5645d2e39dcdbb5976b6b82bbc95f1fbf175",
   "disposition": "falsified",
-  "priority": "C/D1: signed local Wilson exchange envelope",
-  "summary": "Sharp isolated Wilson plaquette tradeoff: a nonvanishing swap-invariant empty probability costs an order-one mean sign in the absolute law even with an optimally chosen envelope; exact signed spectators cancel instead.",
-  "verification": "Independent internal referee and 196,608 exact finite-orbit checks; SU(2) Haar thermal overlap proved analytically.",
+  "priority": "D1: genuine magnetic dynamics at small transition difference",
+  "summary": "Two actual recoupled Wilson plaquette flips give a nonzero magnetic-band commutator for a local cubic scalar. On a homogeneous positive spatial activation with fixed temporal coupling, a shrinking positive frequency retains nonzero same-period weight.",
+  "verification": "Independent internal referee and 210,140 exact incidence/quaternion checks; complete degenerate block spectral argument on the actual transfer.",
   "blockers": [
-    "No signed upper bound on the complete interacting normalized trace; independent plaquettes do not control connected neutral transmission."
+    "Anisotropic fixed-regulator benchmark only; complete native stress and isotropic physical-limit source weights remain unpaid."
   ],
-  "next_step": "Pivot away from local exchange envelopes to source-local magnetic transfer cancellation within physically near-degenerate bands.",
+  "next_step": "Test the actual combined-source cancellation rather than trying to improve the bound using spatial scalar symmetry alone; give the manuscript a substantive next batch.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-signed-envelope-cancellation-floor.md",
-    "continuation/verify-wilson-signed-envelope-cancellation-floor.mjs"
+    "continuation/2026-12-04-wilson-local-cubic-magnetic-bohr-obstruction.md",
+    "continuation/verify-wilson-local-cubic-magnetic-bohr.mjs"
   ]
 }
