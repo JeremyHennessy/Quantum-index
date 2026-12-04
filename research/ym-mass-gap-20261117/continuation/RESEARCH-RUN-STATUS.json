@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T10:30:18.755Z",
-  "finished_utc": "2026-12-04T10:33:02.704Z",
-  "base_commit": "600053fc1e2726aa587ac100cd6df814dce36088",
+  "started_utc": "2026-12-04T10:44:59.625Z",
+  "finished_utc": "2026-12-04T10:46:39.594Z",
+  "base_commit": "7b822bea2b4a74198b9bdbfa6dc31dffc4a8a21f",
   "disposition": "advance",
-  "priority": "C/D1: original signed Bohr response when the Wilson seam is activated",
-  "summary": "A new centered same-period perturbation bound compares the complete signed Wilson Bohr test across nonzero magnetic seam activation, without any common-energy cutoff or exterior heat ratio. It is conditional on centered actual cut and source-path budgets.",
-  "verification": "Independent internal referee; 450 exact normalized path and reflected moment checks, plus 7,007 numerical scalar-symbol checks.",
+  "priority": "C/D1: signed source stability across the original-period magnetic seam",
+  "summary": "Actual crossing-link parity and kinetics replace an N² coherent time cost by O(Nβ) per face square in the deleted-seam weak-restoration window. The uniform relative bound applies to the same-period signed internal Laurent moments without an absolute-energy cutoff.",
+  "verification": "Independent internal referee and 226846 exact moment, counting and matching assertions. No continuum extrapolation.",
   "blockers": [
-    "Centered source-local seam budgets are not small by proof at full strength; D1 and physical gap remain open."
+    "Full Wilson seam activation, narrow-frequency weight and the missing trace moment are not controlled."
   ],
-  "next_step": "Find a source-local signed seam estimate that pays the centered response over a meaningful full-strength interval, rather than global seam oscillation.",
+  "next_step": "Pivot from weak perturbations to a source-weighted bound on neutral temporal-rectangle returns in the filled interface.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-centered-seam-bohr.md",
-    "continuation/verify-wilson-centered-seam-bohr.mjs"
+    "continuation/2026-12-04-wilson-seam-thermal-clock-square.md",
+    "continuation/verify-wilson-seam-thermal-clock-square.mjs"
   ]
 }
