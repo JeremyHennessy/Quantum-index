@@ -18,8 +18,9 @@ def ev(a,x):
     z=Q(0)
     for c in reversed(a):z=z*x+c
     return z
+
 def dd(values,nodes):
-    return sum(v/prod(x-y for j,y in enumerate(nodes) if i!=j) for i,(x,v) in enumerate(zip(nodes,values)))
+    return sum(v/prod(x-y for j,y in enumerate(nodes) if j!=i) for i,(x,v) in enumerate(zip(nodes,values)))
 T=[[Q(1)],[Q(0),Q(1)]]
 for n in range(2,65):T.append(add([Q(0)]+[2*x for x in T[-1]],[-x for x in T[-2]]))
 for n,a in enumerate(T):
