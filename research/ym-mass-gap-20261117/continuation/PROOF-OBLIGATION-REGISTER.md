@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-WILSON-FLOW-TWO-JET.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-GAUSS-CUT-SPATIAL.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -137,5 +137,7 @@
 **Actual strong-coupling neutral cut (Track A, internally checked):** [Full-period strong-coupling benchmark](2026-12-04-wilson-strong-coupling-neutral-time-cut.md) combines exact Haar vanishing at lone temporal links with a convergent complex polymer disk and source-independent coupling radius. Each crossed unmarked cut costs at least four powers, giving a volume-independent decay exponent and λⱼ/λ₀≤(βₜ/β*)⁴ for the actual nonvacuum physical slice transfer after N→∞. Classical strong-coupling scope; absolute summability fails to be established on physical logarithmic refinement, and excited-to-excited soft weight is not paid.
 
 **Guarded Wilson-flow jets (Track A, internally checked):** [Original-law two-jet identity](2026-12-04-wilson-flow-two-jet-original-period.md) shows the first zero-time derivative preserves the undifferenced bare signal after scalar scaling. The centered second derivative reduces to explicit linear face marks and nonlinear adjacent products, whose original unbalanced mass is O(β⁻⁶W²) before any physical multiplier. No finite flow, native equivalence, or physical-zero-frequency bound. Scheduled receipt preserved.
+
+**Actual Gauss cut at arbitrary spatial coupling (Track A, internally checked):** [One-cut interaction estimate](2026-12-04-wilson-gauss-cut-arbitrary-spatial-action.md) identifies the leading b⁴ square term and bounds mixed log interaction of separated edits by connected temporal orders, with no smallness of the spatial action. The exact-period heat and Doob bounds still pay O(|V|b⁴) and the argument requires small temporal b. No weak-coupling normalized trace bound or D1 closure.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
