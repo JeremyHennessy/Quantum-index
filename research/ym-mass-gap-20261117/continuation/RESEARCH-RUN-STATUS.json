@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T04:15:11.698Z",
-  "finished_utc": "2026-12-04T04:17:08.959Z",
-  "base_commit": "b2d385612301c54c1fbe2e5c4770d1cae095464c",
-  "disposition": "advance",
-  "priority": "C/D1: centered connector rotational ambiguity",
-  "summary": "After subtracting the common local cost, the actual Wilson law bounds joint near-ties of optimal orientations with any sublevel exponent below 1/3. This does not control correlations of the surviving projective lines.",
-  "verification": "Independent internal referee checked the signed spectrum, exact determinant/SVD integral, tilted Wilson normalization and full-Haar treatment; 63,300 exact arithmetic checks.",
+  "started_utc": "2026-12-04T04:29:36.205Z",
+  "finished_utc": "2026-12-04T04:31:05.353Z",
+  "base_commit": "6fdfcc4342776fba0d4310d809966440590b18ed",
+  "disposition": "falsified",
+  "priority": "C/D1: coherent continuation through good connector packets",
+  "summary": "A noncommuting Wilson exterior with uniformly good thermal-scale angular gaps transports the preferred line almost unchanged over physical distances and retains a nonzero scaled bare mixed contrast after exact integration.",
+  "verification": "Independent internal referee and 84 numerical geometry checks; the scaling, gap and conditional source are established analytically.",
   "blockers": [
-    "Source-weighted projective-line transport, ambient exterior covariance and the D1 inverse moment remain unpaid."
+    "Actual exterior-law probabilities, connected signed-source correlations and the physical inverse spectral moment remain open."
   ],
-  "next_step": "Test actual signed-source transport of the surviving line along regions of good local packet bounds; pivot if coherent paths remain uncontrolled.",
+  "next_step": "Pivot from local spectral screening to a signed-source-specific cancellation or direct dynamic control of the actual retained exterior.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-centered-connector-gap-small-ball.md",
-    "continuation/verify-wilson-centered-connector-gap.mjs"
+    "continuation/2026-12-04-wilson-good-connector-lines-coherent-source.md",
+    "continuation/verify-wilson-good-connector-lines.mjs"
   ]
 }
