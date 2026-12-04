@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T06:00:03.087Z",
-  "finished_utc": "2026-12-04T06:02:24.606Z",
-  "base_commit": "5f2d5645d2e39dcdbb5976b6b82bbc95f1fbf175",
-  "disposition": "falsified",
-  "priority": "D1: genuine magnetic dynamics at small transition difference",
-  "summary": "Two actual recoupled Wilson plaquette flips give a nonzero magnetic-band commutator for a local cubic scalar. On a homogeneous positive spatial activation with fixed temporal coupling, a shrinking positive frequency retains nonzero same-period weight.",
-  "verification": "Independent internal referee and 210,140 exact incidence/quaternion checks; complete degenerate block spectral argument on the actual transfer.",
+  "started_utc": "2026-12-04T06:15:24.900Z",
+  "finished_utc": "2026-12-04T06:20:06.421Z",
+  "base_commit": "e505f18dee612d70657c211b436525e4c76acec5",
+  "disposition": "advance",
+  "priority": "Track B: exact overlapping star-pair rank",
+  "summary": "For up to five cuts sharing one carrier, pair-box lift surjectivity alone yields an exact shifted invariant multiplicity; arbitrary cutoffs have a precise cokernel correction. Unequal test case retains 4 of 64 invariant dimensions.",
+  "verification": "Independent internal referee; 593 eligible modular bracket tests plus the unequal 64-dimensional example; classical invariant and Lefschetz ingredients attributed.",
   "blockers": [
-    "Anisotropic fixed-regulator benchmark only; complete native stress and isotropic physical-limit source weights remain unpaid."
+    "Equal quarter cutoff exceeds the single/pair condition; the obstruction homology rank and priority of the broader manuscript remain open. Track A native trace moment unchanged."
   ],
-  "next_step": "Test the actual combined-source cancellation rather than trying to improve the bound using spatial scalar symmetry alone; give the manuscript a substantive next batch.",
+  "next_step": "Resume primary Track A and test the complete combined native source rather than isolated spatial magnetic terms.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-local-cubic-magnetic-bohr-obstruction.md",
-    "continuation/verify-wilson-local-cubic-magnetic-bohr.mjs"
+    "continuation/manuscript-partial-color/EXACT-OVERLAPPING-STAR-PAIR-RANK-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-overlapping-star-pair-rank.mjs"
   ]
 }
