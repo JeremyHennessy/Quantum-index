@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-EIGHT-CUT-AND-QUARTIC-BAND.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-COMMUTATOR-ALL-FREQUENCY.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -111,5 +111,7 @@
 **Common-quartic relative band weight (Track A, internally checked modulo inherited chart estimates):** [Shared original-period band comparison](2026-12-04-actual-wilson-quartic-band-relative-mass.md) shows that common marginal subtraction removes the leading actual comparator mass on the certified microscopic band, with a relative O(d⁻⁴) error for the removed term versus the whole, even allowing signed interference. This band goes to large physical energies; no physical infrared estimate. Do not discard the removed term as a contact or refine this diagnostic in place of D1.
 
 **Growing mixed eight-cut rank (Track B, internally checked):** [Quarter-cutoff relation bound](manuscript-partial-color/EIGHT-CUT-QUARTER-RANK-2026-12-04.md) isolates one triple exactly and confines possible overlap of two others to the top two labels after the common star derivative. Rank is within 7(n+1) of 5R₂+3R₃, exact for n≡3,6,7 mod 8 (n≥16). The chosen subfamily has limiting survivor fraction 429/512, not a stronger bound for the full family. No originality or physical-energy claim.
+
+**All-frequency matched quartic commutator (Track A, independent review pending):** [Physical-spacing reduction](2026-12-04-wilson-quartic-commutator-all-frequency-reduction.md) extends the isolated double commutator to the entire unbalanced original-period four-frequency statistic via the exact higher-eigenvalue heat weight, with no common-energy cutoff. Full error <=C gamma² a⁴ L³ C_S(ell) for actual centered slice correlation at any 0<=ell<=2g; ultra-soft and high-frequency tails gain explicit factors. Exact shared-clock comparison I4(P_C)<=gamma² a⁴ I2(P_S) follows from AM-GM on the h-step geometric sum; the weaker inverse-three target must itself be paid. Physical normalization conditions explicit, no complete joint-source/D1 or gap claim. 4,974 exact and 1,178 numerical checks executed. Concurrent relative-band and eight-cut results and existing receipt preserved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
