@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T05:00:39.688Z",
-  "finished_utc": "2026-12-04T05:02:08.168Z",
-  "base_commit": "a26259e5c69889f52a2f58d4b1707bd93883774d",
+  "started_utc": "2026-12-04T05:15:05.430Z",
+  "finished_utc": "2026-12-04T05:16:48.318Z",
+  "base_commit": "39ac2c07174be4c127bffab84ee8fdb5b8efccd1",
   "disposition": "falsified",
-  "priority": "C/D1: native scalar response on coherent good-gap exteriors",
-  "summary": "The fixed native scalar retains a nonzero symmetric response after exact compact checkerboard integration, even with all local centered connector gaps of thermal scale. This rules out a local-geometry-only cancellation.",
-  "verification": "Independent internal review, 306 exact curl checks and 210 numerical axial derivative checks. Native limit derived from the pinned symbol, not guessed stencil coefficients.",
+  "priority": "C/D1: full-law signed exchange versus raw connectivity",
+  "summary": "The full Wilson two-copy exchange localizes the signed covariance to connected configurations. Actual joint vacancy bounds prove high-probability raw active crossings, so unaligned absolute path counting cannot pay spatial decay.",
+  "verification": "Independent internal review, exact quaternion-group switching and exhaustive small planar duality checks; original Wilson probability estimates are analytic.",
   "blockers": [
-    "Actual exterior-law weight, separated connected scalar response and D1 physical inverse moment remain open."
+    "Gauge-aligned or signed connected cancellations and the normalized physical inverse moment remain open."
   ],
-  "next_step": "Use a law-weighted separated-source test, not further deterministic good-frame calibration.",
+  "next_step": "Test a gauge-quotiented exchange or direct signed cancellation. Avoid using absolute raw occupancy as an infrared proxy.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-good-gap-ramp-coherent-response.md",
-    "continuation/verify-native-good-gap-ramp-response.mjs"
+    "continuation/2026-12-04-wilson-raw-hyperbond-crossing-obstruction.md",
+    "continuation/verify-wilson-raw-hyperbond-crossing.mjs"
   ]
 }
