@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T21:45:08.160Z",
-  "finished_utc": "2026-12-04T21:46:18.391Z",
-  "base_commit": "b3cc582a86991ee7ce21b2b44b6e1b4beb355312",
+  "started_utc": "2026-12-04T22:00:35.889Z",
+  "finished_utc": "2026-12-04T22:02:22.493Z",
+  "base_commit": "01848c9cd023b5e1a86c5886cef06ed38381ae21",
   "disposition": "advance",
-  "priority": "C/D1 standard Wilson coherent-sector test",
-  "summary": "Proved exterior-uniform conditional exponential suppression of the far-from-flat negative center-flux block in the actual standard Wilson law, including at large isotropic coupling. Typical near-flat neutral propagation remains open.",
-  "verification": "378,060 exact incidence checks and separate internal review of the conditional density ratio and patch/end counts. No external review.",
+  "priority": "C/D1 near-flat coherent witness",
+  "summary": "Established a persistent negative Wilson Hessian for the near-flat unit-flux toron and an exact original-law probability bound on its fixed-chart instability event. This pays a specific coherent direction, not typical neutral propagation.",
+  "verification": "87 numerical seam and Hessian checks, exact-action analytic proof and separate internal review; no external review.",
   "blockers": [
-    "The suppression only applies to the identified negative-flux sector; it does not control the full physically normalized scalar or near-flat coherent correlations."
+    "A typical-field, gauge-invariant source-weighted comparison and full normalized scalar infrared estimate remain open."
   ],
-  "next_step": "Look for a comparable source-weighted penalty for coherent near-flat neutral fields on the standard Wilson law.",
+  "next_step": "Determine whether the observed typical coherent field distribution admits a source-local controlled variation, rather than enlarge the toron-only conclusion.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-standard-law-negative-flux-block.md",
-    "continuation/verify-wilson-standard-law-negative-flux-block.mjs"
+    "continuation/2026-12-04-wilson-near-flat-toron-negative-direction.md",
+    "continuation/verify-wilson-near-flat-toron-negative-direction.mjs"
   ]
 }
