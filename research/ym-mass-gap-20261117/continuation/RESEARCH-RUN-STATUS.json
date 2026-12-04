@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T11:44:36.894Z",
-  "finished_utc": "2026-12-04T11:46:05.726Z",
-  "base_commit": "761610b7d07224db4002fe15360b22f8c44548e7",
+  "started_utc": "2026-12-04T11:59:43.404Z",
+  "finished_utc": "2026-12-04T12:00:55.540Z",
+  "base_commit": "e04eb2958487710cc6d628f56071d7c68d12b32d",
   "disposition": "advance",
-  "priority": "C/D1: actual retained Wilson side fields",
-  "summary": "The actual thermal retained plaquette score has an explicit transported quadratic proxy on O(log beta) slots with O(beta^(-1/3)) fixed-Lp error. The proof uses actual independent boundary draws and retains arbitrary orthogonal connector rotations.",
-  "verification": "Internal independent referee and 58037 exact arithmetic chord and Gaussian inverse bookkeeping assertions.",
+  "priority": "C: nontrivial retained exterior Wilson score",
+  "summary": "The actual retained Wilson score has a uniformly positive thermal-scale conditional variance on resampling one exterior link, including for the sum of all four side faces. This innovation cancels exactly from genuinely remote correlations.",
+  "verification": "Independent internal referee and 5199 exact Gaussian moment and precision arithmetic checks.",
   "blockers": [
-    "No ambient covariance bound for the retained quadratic forms or sufficient accuracy for the complete physically normalized stress trace."
+    "The retained mean shared with distant sources is not bounded; no complete stress-trace estimate."
   ],
-  "next_step": "Test the actual correlated transported quadratic forms at separated supports, not a further approximation of isolated tube integrals.",
+  "next_step": "Pivot from local innovation estimates to a source-specific bound for the actual coupled neutral physical sector.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-retained-score-gaussian-closure.md",
-    "continuation/verify-actual-wilson-retained-score-gaussian-closure.mjs"
+    "continuation/2026-12-04-actual-wilson-retained-score-variance-floor.md",
+    "continuation/verify-actual-wilson-retained-score-variance-floor.mjs"
   ]
 }
