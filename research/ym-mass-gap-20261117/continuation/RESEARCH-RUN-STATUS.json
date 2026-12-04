@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T09:00:31.308Z",
-  "finished_utc": "2026-12-04T09:03:16.501Z",
-  "base_commit": "34db8563f750f7224d353220e741d94ac1da6522",
-  "disposition": "advance",
-  "priority": "C/D1: native Wilson probability control for a prescribed smooth coherent tube",
-  "summary": "At fixed physical scale, an explicit localized chromomagnetic descent gives an actual compact Wilson Haar injection that suppresses a fixed-frame smooth Cartan flux tube exponentially in the bare coupling, conditional on arbitrary remote exterior.",
-  "verification": "Independent internal referee checked the descent and Haar comparison; 127,385 exact seam, commutator, and mixed-product checks.",
+  "started_utc": "2026-12-04T09:15:08.543Z",
+  "finished_utc": "2026-12-04T09:16:55.710Z",
+  "base_commit": "e1909734627c162d155e4ce410fe5cdc943126e9",
+  "disposition": "falsified",
+  "priority": "C/D1: deterministic robustness of the smooth Cartan descent",
+  "summary": "An exact compact alternating thermal-size curvature preserves the coherent primary flux but makes every charged Hessian direction in the fixed transverse-link slice positive and sends the former finite smooth shift uphill.",
+  "verification": "Independent internal referee and 16,115 exact arithmetic checks of the period-two block, Hessian algebra and alternating flux.",
   "blockers": [
-    "No estimate for an orbit-saturated tube, thermally rough coherent exterior, full normalized stress source, or low physical spectral weight."
+    "The comparator gives neither the law of rough exteriors nor a source-weighted collective covariance estimate."
   ],
-  "next_step": "Test whether a covariant downhill comparison can tolerate true thermal roughness under a source-weighted Wilson budget.",
+  "next_step": "Target the actual-law interacting source weight rather than use another prescribed coherent descent.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-cartan-flux-smooth-tube.md",
-    "continuation/verify-wilson-cartan-flux-tube.mjs"
+    "continuation/2026-12-04-wilson-alternating-rough-descent.md",
+    "continuation/verify-wilson-alternating-rough-descent.mjs"
   ]
 }
