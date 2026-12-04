@@ -1,20 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T19:44:56.539Z",
-  "finished_utc": "2026-12-04T19:46:20.379Z",
-  "base_commit": "c83cf397fed25aef6ba63a1156aa2a699a9cf4da",
+  "started_utc": "2026-12-04T20:00:21.225Z",
+  "finished_utc": "2026-12-04T20:01:29.049Z",
+  "base_commit": "634a1ceae3930aad70997cdaf447bfb8b7fdce1d",
   "disposition": "advance",
-  "priority": "C/D1 and Track B",
-  "summary": "Common quartic subtraction removes the leading actual mass on the established Wilson microscopic band, including possible signed interference. For a mixed eight-cut family the quarter-cutoff rank is now enclosed within 7(n+1) and exact in three residue classes.",
-  "verification": "Separate internal referee for both derivations, 65,336 exact arithmetic/support checks; Track A retains the inherited mesoscopic chart hypotheses. No external review.",
+  "priority": "C/D1",
+  "summary": "Established a summable physical inverse-seven tail for mean-zero stress contrasts under the conserved continuum tensor assumptions, and a finite relative trace estimate at equal monopole strength. No full undifferenced trace or original-period Wilson estimate.",
+  "verification": "13,789 exact arithmetic checks and separate internal review of shell factors, angular parity, IR control and scope; no external review.",
   "blockers": [
-    "No physical infrared upper bound; the certified band runs to high physical energies.",
-    "No full growing twenty-five-cut relation exhaustion or originality determination."
+    "Undifferenced collective neutral contribution; original-period Wilson identification and uniformity are still unpaid."
   ],
-  "next_step": "Pivot from microscopic quartic diagnostics to source-preserving neutral dynamics at fixed physical separation.",
+  "next_step": "Treat the undifferenced scalar monopole on the original Wilson scale without spatial compensation.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-quartic-band-relative-mass.md",
-    "continuation/manuscript-partial-color/EIGHT-CUT-QUARTER-RANK-2026-12-04.md",
-    "continuation/verify-ym-quartic-and-eight-cut.mjs"
+    "continuation/2026-12-04-full-stress-physical-contrast.md",
+    "continuation/verify-full-stress-physical-contrast.mjs"
   ]
 }
