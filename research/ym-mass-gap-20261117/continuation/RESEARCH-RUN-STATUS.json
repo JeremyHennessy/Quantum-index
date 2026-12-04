@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T06:29:37.217Z",
-  "finished_utc": "2026-12-04T06:31:15.319Z",
-  "base_commit": "0e171672b8cfdd86429009ea7d52ec59acdc09fb",
-  "disposition": "falsified",
-  "priority": "D1: cancellation between actual bare electric and magnetic marks",
-  "summary": "On a fixed anisotropic Wilson page, the two parts of a combined bare strip source cannot cancel the magnetic slope commutator: distinct center-parity entries detect every nonconstant spatial or temporal profile.",
-  "verification": "Independent internal referee and 494,909 exact incidence, contraction and profile checks; analytic positive same-period block argument.",
+  "started_utc": "2026-12-04T06:45:02.047Z",
+  "finished_utc": "2026-12-04T06:47:31.146Z",
+  "base_commit": "1ae2e0bdcc82a9c682979ec44f99ff17aed9f324",
+  "disposition": "advance",
+  "priority": "C/D1: actual fixed-section signed thermal polynomial moments",
+  "summary": "The original isotropic compact Wilson law matches fixed-stencil leading polynomial moments to the centered lattice curl Gaussian in shrinking windows, retaining then bounding the true exterior mean. This gives a precise local RMS diagnostic and improved free-tail factors for the actual section-defect pairs.",
+  "verification": "Independent internal referee and 4,305 exact curl/Wick checks; actual-law relative chart density and genuine exterior moments used analytically.",
   "blockers": [
-    "Fixed anisotropic linear bare marks, not the actual native stencil or isotropic physical limit; complete normalized trace and retained exterior means still unpaid."
+    "The selected defect's quadratic coefficients remain unidentified; absolute thermal error does not reach physical separation or normalized precision. D1 remains open."
   ],
-  "next_step": "Stop extending the anisotropic counterexample; test source-weighted control of the actual fixed-section defect or of interacting retained exterior means.",
+  "next_step": "Check coefficient-level information available for the selected section and seek a source-weighted bridge that does not amplify the thermal chart error at physical separation.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-combined-bare-magnetic-electric-rigidity.md",
-    "continuation/verify-wilson-combined-bare-rigidity.mjs"
+    "continuation/2026-12-04-actual-wilson-native-section-polynomial-moment-bridge.md",
+    "continuation/verify-native-section-polynomial-moment-bridge.mjs"
   ]
 }
