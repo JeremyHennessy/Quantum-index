@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T09:15:08.543Z",
-  "finished_utc": "2026-12-04T09:16:55.710Z",
-  "base_commit": "e1909734627c162d155e4ce410fe5cdc943126e9",
-  "disposition": "falsified",
-  "priority": "C/D1: deterministic robustness of the smooth Cartan descent",
-  "summary": "An exact compact alternating thermal-size curvature preserves the coherent primary flux but makes every charged Hessian direction in the fixed transverse-link slice positive and sends the former finite smooth shift uphill.",
-  "verification": "Independent internal referee and 16,115 exact arithmetic checks of the period-two block, Hessian algebra and alternating flux.",
+  "started_utc": "2026-12-04T09:29:25.483Z",
+  "finished_utc": "2026-12-04T09:33:01.423Z",
+  "base_commit": "4938bdc2e05cb8a42f7c91f3deb705f2e1801548",
+  "disposition": "advance",
+  "priority": "C/D1: actual full signed-source window precision",
+  "summary": "The original Wilson signed-source squared weights differ from logarithmic electric compressions by quadratic, not linear, leakage, with explicit resolution costs for shrinking Bohr windows inside fixed absolute-energy endpoints.",
+  "verification": "Independent internal referee and 5,616 exact rational corner and signed-matrix checks, with auxiliary crossing parity checks.",
   "blockers": [
-    "The comparator gives neither the law of rough exteriors nor a source-weighted collective covariance estimate."
+    "No absolute suppression result for the original spectral weight, high common energies, or missing normalized inverse moment."
   ],
-  "next_step": "Target the actual-law interacting source weight rather than use another prescribed coherent descent.",
+  "next_step": "Use the certified resolution on a concrete interacting low-Bohr source window or establish a source-local high-common-energy estimate.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-alternating-rough-descent.md",
-    "continuation/verify-wilson-alternating-rough-descent.mjs"
+    "continuation/2026-12-04-wilson-quadratic-signed-source-leakage.md",
+    "continuation/verify-wilson-quadratic-source-leakage.mjs"
   ]
 }
