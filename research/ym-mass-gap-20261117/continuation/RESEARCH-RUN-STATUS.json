@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T13:45:07.477Z",
-  "finished_utc": "2026-12-04T13:46:14.257Z",
-  "base_commit": "e29bcc09a38d7e059c05d360753ecede71b0b54d",
+  "started_utc": "2026-12-04T13:59:38.556Z",
+  "finished_utc": "2026-12-04T14:00:53.979Z",
+  "base_commit": "a33be20c6eae186433377d91725eb074d1d4861c",
   "disposition": "falsified",
-  "priority": "D1: equal-coupling relative low-frequency suppression for the exact loop probe",
-  "summary": "Tying spatial and temporal Wilson couplings together does not give the exact dimensionless loop probe an extra Bohr power relative to its thermal cluster weight at fixed strong lattice coupling. The absolute weight still vanishes there.",
-  "verification": "Independent internal spectral-pencil and normalization review; 502 exact grade and rational algebra assertions.",
+  "priority": "D1: localization of the isotropic bare-derivative cancellation",
+  "summary": "The exact marked Wilson strip loses the homogeneous derivative's leading relative cancellation when its temporal or magnetic profile is localized, with distinct tested orders. This is fixed strong lattice coupling, not the physically normalized trace.",
+  "verification": "Independent internal weighted-pencil and original-period check; 3,608 exact rational diagnostics.",
   "blockers": [
-    "No bound on the original physically normalized signed native stress response at weak lattice coupling and fixed physical separation."
+    "The actual physical weak-coupling source, its contact/flux corrections and the native inverse moment remain open."
   ],
-  "next_step": "Target a cancellation of the complete signed source at physical weak coupling, rather than another local-probe or small-coupling test.",
+  "next_step": "Identify the cancellation of the complete signed trace at physical weak coupling; stop spending cycles on neighboring small-b controls.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-isotropic-loop-resolvent-relative-bohr-obstruction.md",
-    "continuation/verify-actual-isotropic-loop-resolvent-relative-bohr-obstruction.mjs"
+    "continuation/2026-12-04-actual-isotropic-local-bare-profile-bohr-rigidity.md",
+    "continuation/verify-actual-isotropic-local-bare-profile-bohr-rigidity.mjs"
   ]
 }
