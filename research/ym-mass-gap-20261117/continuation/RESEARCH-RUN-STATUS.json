@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T05:15:05.430Z",
-  "finished_utc": "2026-12-04T05:16:48.318Z",
-  "base_commit": "39ac2c07174be4c127bffab84ee8fdb5b8efccd1",
+  "started_utc": "2026-12-04T05:30:18.272Z",
+  "finished_utc": "2026-12-04T05:31:49.361Z",
+  "base_commit": "212d435b694b6da1478806bd6a223066cdf959c3",
   "disposition": "falsified",
-  "priority": "C/D1: full-law signed exchange versus raw connectivity",
-  "summary": "The full Wilson two-copy exchange localizes the signed covariance to connected configurations. Actual joint vacancy bounds prove high-probability raw active crossings, so unaligned absolute path counting cannot pay spatial decay.",
-  "verification": "Independent internal review, exact quaternion-group switching and exhaustive small planar duality checks; original Wilson probability estimates are analytic.",
+  "priority": "C/D1: gauge-aligned exchange locality",
+  "summary": "Exact segmented temporal alignment removes internal temporal factors from the positive exchange graph but relocates high-occupancy connections into spatial prefix factors or slab seams.",
+  "verification": "Independent internal review and 16,549 exact chart and hybrid-word checks.",
   "blockers": [
-    "Gauge-aligned or signed connected cancellations and the normalized physical inverse moment remain open."
+    "Signed gauge-quotient cancellations or another mechanism for the full original source remain unpaid."
   ],
-  "next_step": "Test a gauge-quotiented exchange or direct signed cancellation. Avoid using absolute raw occupancy as an infrared proxy.",
+  "next_step": "Pivot from absolute exchange connectivity to a signed covariance or normalized-source mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-raw-hyperbond-crossing-obstruction.md",
-    "continuation/verify-wilson-raw-hyperbond-crossing.mjs"
+    "continuation/2026-12-04-wilson-temporal-gauge-swap-locality-tradeoff.md",
+    "continuation/verify-wilson-temporal-gauge-swap-locality.mjs"
   ]
 }
