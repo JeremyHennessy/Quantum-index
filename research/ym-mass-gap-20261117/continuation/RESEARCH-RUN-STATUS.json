@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T01:59:53.723Z",
-  "finished_utc": "2026-12-04T02:03:19.665Z",
-  "base_commit": "fd2a81e9b3b957808328b0ab6c1b8733ea848a33",
+  "started_utc": "2026-12-04T02:15:11.312Z",
+  "finished_utc": "2026-12-04T02:18:39.319Z",
+  "base_commit": "697bfdcfdcc109a5e96c71c4dd9fdbc797e13ec4",
   "disposition": "advance",
-  "priority": "Track B / same-period signed source",
-  "summary": "Verified prior attribution for the even trace-ideal majorant. Factorized genuine windows admit non-even lengths at the original period; a strictly positive transfer comparator forbids a generic signed-envelope-only upgrade.",
-  "verification": "Primary Simon and Rosen texts checked; separate internal referee and 146 exact integer fixtures passed.",
+  "priority": "C/D1",
+  "summary": "The periodic parity term does not vanish pointwise, but the actual Wilson marked-action bound pays the localized center-sign innovation at arbitrary mesh precision for polynomial source norms and fixed physical transverse area.",
+  "verification": "Primary open-base derivation checked; separate internal referee, 1024 exact parity covariance laws and all 4096 assignments of a small torus passed.",
   "blockers": [
-    "Complete native temporal stress window is not known to admit an adequate factorization.",
-    "Envelope-only interpolation can incur unbounded thermal inflation; Wilson-specific originality is unresolved."
+    "Covariance of the retained continuous quotient means remains uncontrolled.",
+    "Winding sources and the complete normalized stress trace are not qualified by this sign estimate."
   ],
-  "next_step": "Return to the retained normal-face and connector covariance; reserve the next manuscript batch for the Wilson-specific estimate, not generic trace inequalities.",
+  "next_step": "Investigate sign-even representative modes and their overlap with the native source without importing the twisted finite-torus gap.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/SIGNED-WINDOW-SCHATTEN-PRIORITY-2026-12-04.md",
-    "continuation/manuscript-partial-color/verify-signed-window-minorant.mjs",
-    "continuation/manuscript-partial-color/LITERATURE.md"
+    "continuation/2026-12-04-periodic-wilson-sign-innovation.md",
+    "continuation/verify-periodic-wilson-sign-innovation.mjs"
   ]
 }
