@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T13:59:38.556Z",
-  "finished_utc": "2026-12-04T14:00:53.979Z",
-  "base_commit": "a33be20c6eae186433377d91725eb074d1d4861c",
-  "disposition": "falsified",
-  "priority": "D1: localization of the isotropic bare-derivative cancellation",
-  "summary": "The exact marked Wilson strip loses the homogeneous derivative's leading relative cancellation when its temporal or magnetic profile is localized, with distinct tested orders. This is fixed strong lattice coupling, not the physically normalized trace.",
-  "verification": "Independent internal weighted-pencil and original-period check; 3,608 exact rational diagnostics.",
+  "started_utc": "2026-12-04T14:14:40.546Z",
+  "finished_utc": "2026-12-04T14:15:48.140Z",
+  "base_commit": "f579edbe6600b1e2355a6b22eb58bc86a322b3d0",
+  "disposition": "advance",
+  "priority": "C/D1: exact transfer contact split for the thermal rectangle correction",
+  "summary": "Removed the local private-link noise exactly in the original slab kernel and isolated a leading exterior square mismatch with an O(β^-1) original-period packet error. The retained local variance does not bound separated propagation.",
+  "verification": "Independent internal fixed-end kernel and leading-constant check; 18,333 exact support and affine averaging assertions.",
   "blockers": [
-    "The actual physical weak-coupling source, its contact/flux corrections and the native inverse moment remain open."
+    "Actual long-distance covariance of the retained square and identification with the complete normalized stress trace remain open."
   ],
-  "next_step": "Identify the cancellation of the complete signed trace at physical weak coupling; stop spending cycles on neighboring small-b controls.",
+  "next_step": "Test the separated response of the explicit exterior square under the full original transfer, not another local variance bound.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-isotropic-local-bare-profile-bohr-rigidity.md",
-    "continuation/verify-actual-isotropic-local-bare-profile-bohr-rigidity.mjs"
+    "continuation/2026-12-04-actual-rectangle-correction-contact-and-exterior.md",
+    "continuation/verify-actual-rectangle-correction-contact-and-exterior.mjs"
   ]
 }
