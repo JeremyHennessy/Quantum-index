@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T07:15:16.623Z",
-  "finished_utc": "2026-12-04T07:17:35.090Z",
-  "base_commit": "cd24d04040bb4f996ce42647002b7fe0a744564d",
+  "started_utc": "2026-12-04T07:30:31.289Z",
+  "finished_utc": "2026-12-04T07:33:53.315Z",
+  "base_commit": "f487cf293b90e64e03fbaeb641ee36ad06d0f4ea",
   "disposition": "advance",
-  "priority": "C/D1: coefficient-independent retained harmonic mean",
-  "summary": "The actual Wilson scalar-stencil exterior means share one harmonic energy term; staggered inversion excludes its first derivative in the matched proxy defect and yields an exterior-weighted bound.",
-  "verification": "Independent internal referee and 9,893 exact staggered-grid, harmonic, and inversion/quadratic checks.",
+  "priority": "Track B: exact rank beyond the pair-box criterion",
+  "summary": "Active-pivot rank counts all five overlapping cuts in a growing unequal SU(2) family outside the earlier regime: exactly m²(12m−3) of (m+1)²(15m+1) dimensions survive. Equal quarter scaling is not covered.",
+  "verification": "Independent internal referee; 451 modular kernel/combined-rank checks and 25 exact closed-form coefficient checks.",
   "blockers": [
-    "No fixed physical control of the common harmonic covariance or physically normalized chart error; D1 remains open."
+    "Equal-label quarter star rank, the full mixed family and manuscript originality remain unresolved.",
+    "No implication for physical energies or D1."
   ],
-  "next_step": "Test if the common exterior energy can be transferred across nested physical collars without losing its full covariance; keep the manuscript counting track active.",
+  "next_step": "Return to Track A and test a nested-collar estimate for the physically normalized retained harmonic energy, including the covariance of the outer conditional means.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-native-common-harmonic-energy-regression.md",
-    "continuation/verify-native-common-harmonic-energy-regression.mjs"
+    "continuation/manuscript-partial-color/EXACT-ACTIVE-PIVOT-STAR-RANK-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-active-pivot-star-rank.mjs"
   ]
 }
