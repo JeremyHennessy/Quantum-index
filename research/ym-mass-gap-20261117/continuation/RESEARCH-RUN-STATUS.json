@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T16:30:44.663Z",
-  "finished_utc": "2026-12-04T16:32:17.029Z",
-  "base_commit": "defd90d5df1f105261016fd6bda8c39ecc063d1e",
+  "started_utc": "2026-12-04T16:45:21.749Z",
+  "finished_utc": "2026-12-04T16:46:46.958Z",
+  "base_commit": "1e04eff0fd466028185c0f5f1548b4f1a6f403b3",
   "disposition": "advance",
-  "priority": "D1: positive original-period replacement for the complete retained native exterior response",
-  "summary": "On the qualified native pages with an already adequate in-block guard, explicit finite original-action Haar halos replace the exterior means with a paid error and produce a genuine positive same-period physical test. The exact exterior itself need not be positive.",
-  "verification": "Separate internal mathematical referee, 4,097 exact multi-time swap checks and 306 numerical time-kernel checks.",
+  "priority": "Track B: exact finite mixed-cut ranks in two S6 isotypes",
+  "summary": "Exact pair/complete rank multiplicities 67/81 in [4,2] and 44/52 in [4,1,1] at n=24 inclusive K=6. Resolved six of eleven isotypes at this finite cutoff. No new original-period interacting trace bound, asymptotic result, or originality claim.",
+  "verification": "Exact modular rank and independent subgroup character ceilings; separate internal referee checked induction, signs, rational lift and subtraction once bounds match.",
   "blockers": [
-    "No actual interacting upper bound for the remaining complete halo response.",
-    "Guard sufficiency and source weights must hold on the chosen pages; the complete native spectral limit and mass gap remain open."
+    "Five finite isotypes, growing-cutoff exhaustion and manuscript originality remain open.",
+    "Track A D1 still requires an interacting bound on the complete guarded halo response at native physical normalization."
   ],
-  "next_step": "Use this finite supported original-action auxiliary mark only where the existing guard qualifies, and test a source-weighted bound on its full interacting response rather than another conditional localization.",
+  "next_step": "Track A: test a source-weighted interacting bound for the complete original-period guarded halo, retaining the exterior covariance and all near-zero transition weights.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-guarded-positive-four-frequency-halo.md",
-    "continuation/verify-native-guarded-positive-four-frequency-halo.mjs"
+    "continuation/manuscript-partial-color/TWO-MARKED-CUT-RANKS-N24-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-two-marked-cut-ranks-n24.mjs"
   ]
 }
