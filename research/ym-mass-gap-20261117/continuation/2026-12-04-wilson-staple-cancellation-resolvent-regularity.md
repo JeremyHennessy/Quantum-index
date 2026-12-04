@@ -122,7 +122,7 @@ uniformly in lambda and in the entire endpoint/Bohr window, with no absolute end
 
 ## 5. Reproducibility
 
-Executed Python 3.12-series environment with NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0 (package versions checked); the Python patch version was not recorded by this fixture. The following is the final executed fixture. The initial direct SymPy normalization equality assertion failed; a follow-up symbolic simplification attempt timed out. The final check uses the explicit r=2 sin(theta) substitution, with the exact expected value retained. Nested floating-point quadrature emitted a roundoff warning for the sample at R=2; its output is an illustrative consistency check, not an interval certificate. The analytic convolution and submersion proof above is independent of numerical integration.
+Executed Python 3.13.5 environment with NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0 (versions checked in the working container). The initially recorded Python version was corrected by running python --version. The following is the final executed fixture. The initial direct SymPy normalization equality assertion failed; a follow-up symbolic simplification attempt timed out. The final check uses the explicit r=2 sin(theta) substitution, with the exact expected value retained. Nested floating-point quadrature emitted a roundoff warning for the sample at R=2; its output is an illustrative consistency check, not an interval certificate. The analytic convolution and submersion proof above is independent of numerical integration.
 
 ```python
 from fractions import Fraction as Q
