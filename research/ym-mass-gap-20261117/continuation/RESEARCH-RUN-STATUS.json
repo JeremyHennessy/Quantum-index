@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T11:15:33.477Z",
-  "finished_utc": "2026-12-04T11:16:19.169Z",
-  "base_commit": "8a7b06ded7be61ed44051744a9b3d52dc381a4b5",
+  "started_utc": "2026-12-04T11:29:54.997Z",
+  "finished_utc": "2026-12-04T11:32:51.774Z",
+  "base_commit": "51589a79afae8808099f38d508fd6789636dc3dd",
   "disposition": "advance",
-  "priority": "C: angular residue versus orbit-common propagation",
-  "summary": "Prescribed full-coupling Wilson axial exteriors with identical conditional trajectory and one-slot score laws can have different separated quadratic score correlations. A positive radial tilt excludes long-distance angular propagation in those exteriors with a uniform exponential in lattice steps.",
-  "verification": "Independent internal mathematical referee and 13770 exact coefficient, angular factor, and arc checks.",
+  "priority": "Track B: exact neutral SU(2) pair-cut rank",
+  "summary": "Exact seven-cut rank for five star cuts plus two disjoint leaf cuts, with unequal-label saturation terms. At equal quarter-scale cutoffs the subfamily survival limit is 623/768.",
+  "verification": "Independent internal referee; four exact modular bracket ranks including n=9 with 283 of 505 survivors, and 35 arithmetic triple-count checks.",
   "blockers": [
-    "No estimate for typical Wilson exteriors, the radial/orbit-common covariance, or the actual normalized stress trace."
+    "Overlapping extra leaf edges, the full mixed projector family, and scientific originality remain unresolved. No physical energy conclusion."
   ],
-  "next_step": "Reassess the orbit-common mechanism under actual Wilson exterior weighting; resume an independent manuscript rank batch next.",
+  "next_step": "Return to the primary actual Wilson neutral-source problem; use the disjoint collision result as a controlled benchmark for future overlapping leaf cuts.",
   "evidence_paths": [
-    "continuation/2026-12-04-full-wilson-axial-angular-screening.md",
-    "continuation/verify-full-wilson-axial-angular-screening.mjs"
+    "continuation/manuscript-partial-color/EXACT-STAR-PLUS-TWO-DISJOINT-LEAVES-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-star-plus-two-disjoint-leaves.mjs"
   ]
 }
