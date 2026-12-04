@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T22:30:17.887Z",
-  "finished_utc": "2026-12-04T22:31:19.579Z",
-  "base_commit": "028d8206bf1bf882cead303e772f2396e8ecd7e0",
+  "started_utc": "2026-12-04T22:45:04.073Z",
+  "finished_utc": "2026-12-04T22:46:03.559Z",
+  "base_commit": "b6de558ebc776fd8c4609e443cb84d45d80ae190",
   "disposition": "falsified",
-  "priority": "C/D1, coherent neutral action-descent mechanism",
-  "summary": "A periodic self-dual toron disproves uniform order-one Wilson descent via smooth same-bundle comparisons. Fixed-flux rough diagonal fields obey exact quadratic coercivity. No normalized stress weight bound.",
-  "verification": "Independent internal mathematical referee; 4279083 exact integer checks; 12341 numerical scalar probes. Frozen manuscript unchanged.",
+  "priority": "C/D1, source-visible neutral replica exchange",
+  "summary": "The actual conditional Wilson swap law has a thermal-scale frustrated triangle that survives all relabelings, with gauge-invariant side-probe covariance and a uniform conditional probability on specified exterior charts.",
+  "verification": "Independent internal referee; 57569 exact geometry/weight checks; 24 numerical scaling probes. Frozen manuscript unchanged.",
   "blockers": [
-    "No source-weighted interacting upper bound on ambient neutral propagation or the normalized stress trace."
+    "Ambient exterior-chart probability, sign-sensitive long-distance neutral covariance, and normalized stress-trace low-energy weight remain unpaid."
   ],
-  "next_step": "Pivot to a source-weighted neutral propagation estimate without assuming smooth action descent.",
+  "next_step": "Keep the signs through interior elimination in a source-weighted interacting comparison.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-self-dual-coherent-descent-obstruction.md",
-    "continuation/verify-wilson-self-dual-coherent-descent-obstruction.mjs"
+    "continuation/2026-12-04-wilson-replica-thermal-frustrated-triangle.md",
+    "continuation/verify-wilson-replica-thermal-frustrated-triangle.mjs"
   ]
 }
