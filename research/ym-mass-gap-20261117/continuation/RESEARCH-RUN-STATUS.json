@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T20:00:21.225Z",
-  "finished_utc": "2026-12-04T20:01:29.049Z",
-  "base_commit": "634a1ceae3930aad70997cdaf447bfb8b7fdce1d",
-  "disposition": "advance",
+  "started_utc": "2026-12-04T20:14:35.808Z",
+  "finished_utc": "2026-12-04T20:15:51.781Z",
+  "base_commit": "54f44d36e58c48ba4809296b9fe83f1ac7215ad9",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Established a summable physical inverse-seven tail for mean-zero stress contrasts under the conserved continuum tensor assumptions, and a finite relative trace estimate at equal monopole strength. No full undifferenced trace or original-period Wilson estimate.",
-  "verification": "13,789 exact arithmetic checks and separate internal review of shell factors, angular parity, IR control and scope; no external review.",
+  "summary": "A universal local spin filter has a cubic physical soft-tail bound under the Ward hypotheses, but precisely and necessarily loses the source channels needed for recovery. Rejected as a source-preserving route to D1.",
+  "verification": "48,160 exact arithmetic checks, independent internal review, and the standard stress decomposition checked against primary literature.",
   "blockers": [
-    "Undifferenced collective neutral contribution; original-period Wilson identification and uniformity are still unpaid."
+    "Unfiltered native Wilson scalar monopole and its original-period near-degenerate weight remain open."
   ],
-  "next_step": "Treat the undifferenced scalar monopole on the original Wilson scale without spatial compensation.",
+  "next_step": "Use an undifferenced native scalar source; do not further optimize or invert the local polarization filter.",
   "evidence_paths": [
-    "continuation/2026-12-04-full-stress-physical-contrast.md",
-    "continuation/verify-full-stress-physical-contrast.mjs"
+    "continuation/2026-12-04-native-magnetic-polynomial-spin-filter.md",
+    "continuation/verify-native-magnetic-polynomial-spin-filter.mjs"
   ]
 }
