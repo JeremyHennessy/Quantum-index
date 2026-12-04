@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T14:14:40.546Z",
-  "finished_utc": "2026-12-04T14:15:48.140Z",
-  "base_commit": "f579edbe6600b1e2355a6b22eb58bc86a322b3d0",
-  "disposition": "advance",
-  "priority": "C/D1: exact transfer contact split for the thermal rectangle correction",
-  "summary": "Removed the local private-link noise exactly in the original slab kernel and isolated a leading exterior square mismatch with an O(β^-1) original-period packet error. The retained local variance does not bound separated propagation.",
-  "verification": "Independent internal fixed-end kernel and leading-constant check; 18,333 exact support and affine averaging assertions.",
+  "started_utc": "2026-12-04T14:30:33.980Z",
+  "finished_utc": "2026-12-04T14:31:50.920Z",
+  "base_commit": "62510f18c25ddd49cb8dbbd5d90f572cc58d87ee",
+  "disposition": "falsified",
+  "priority": "C/D1: gapless control for the contact-subtracted rectangle square",
+  "summary": "Exact conditional contact removal and horizontal differencing leave a positive gapless Maxwell spectrum with t^-12 covariance. This rules out inferring a physical threshold from that mechanism alone.",
+  "verification": "Independent internal contact and leading-tail review; explicit lattice dispersion density and 806 exact incidence/constant checks.",
   "blockers": [
-    "Actual long-distance covariance of the retained square and identification with the complete normalized stress trace remain open."
+    "The compact Wilson separated square covariance and native stress inverse moment remain unbounded."
   ],
-  "next_step": "Test the separated response of the explicit exterior square under the full original transfer, not another local variance bound.",
+  "next_step": "Seek interacting, source-weighted suppression beyond horizontal differences and exact contact removal; use this quantitative Maxwell benchmark to reject kinematic-only estimates.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-rectangle-correction-contact-and-exterior.md",
-    "continuation/verify-actual-rectangle-correction-contact-and-exterior.mjs"
+    "continuation/2026-12-04-maxwell-rectangle-retained-soft-spectrum.md",
+    "continuation/verify-maxwell-rectangle-retained-soft-spectrum.mjs"
   ]
 }
