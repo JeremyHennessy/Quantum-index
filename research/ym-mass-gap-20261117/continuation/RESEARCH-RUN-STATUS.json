@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T06:45:02.047Z",
-  "finished_utc": "2026-12-04T06:47:31.146Z",
-  "base_commit": "1ae2e0bdcc82a9c682979ec44f99ff17aed9f324",
+  "started_utc": "2026-12-04T07:00:16.769Z",
+  "finished_utc": "2026-12-04T07:02:18.261Z",
+  "base_commit": "8ffc691a94e66a577d9a9ca54c68f4ed91ad391b",
   "disposition": "advance",
-  "priority": "C/D1: actual fixed-section signed thermal polynomial moments",
-  "summary": "The original isotropic compact Wilson law matches fixed-stencil leading polynomial moments to the centered lattice curl Gaussian in shrinking windows, retaining then bounding the true exterior mean. This gives a precise local RMS diagnostic and improved free-tail factors for the actual section-defect pairs.",
-  "verification": "Independent internal referee and 4,305 exact curl/Wick checks; actual-law relative chart density and genuine exterior moments used analytically.",
+  "priority": "C/D1: selected native section coefficient provenance",
+  "summary": "A Cartan higher-jet direction proves compulsory quadratic mismatch for every recovery-form witness against a positive plaquette proxy. The pinned selection interface allows both matching and mismatching sections, so the literal chosen stencil is not identified.",
+  "verification": "Pinned producer code reread, independent internal referee, and 8,940 exact radial/circulation/signed-symmetry checks.",
   "blockers": [
-    "The selected defect's quadratic coefficients remain unidentified; absolute thermal error does not reach physical separation or normalized precision. D1 remains open."
+    "Need exact quadratic coefficients or a recovery-form equality for the literal selected section. No microscopic coefficient result buys physical decay or the D1 moment."
   ],
-  "next_step": "Check coefficient-level information available for the selected section and seek a source-weighted bridge that does not amplify the thermal chart error at physical separation.",
+  "next_step": "Do not keep comparing guessed sections; return to a source-weighted estimate uniform over the known true section class or actual retained exterior means.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-native-section-polynomial-moment-bridge.md",
-    "continuation/verify-native-section-polynomial-moment-bridge.mjs"
+    "continuation/2026-12-04-native-recovery-witness-quadratic-provenance.md",
+    "continuation/verify-native-recovery-witness-quadratic-provenance.mjs"
   ]
 }
