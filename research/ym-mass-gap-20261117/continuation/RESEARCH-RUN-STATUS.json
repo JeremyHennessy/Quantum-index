@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T17:14:24.132Z",
-  "finished_utc": "2026-12-04T17:16:07.047Z",
-  "base_commit": "625b17d2bae45384823b120b77b304353376235e",
-  "disposition": "advance",
-  "priority": "Track A: isolate actual vacuum and ambient excited-endpoint stress weight",
-  "summary": "Exact reflection-even endpoint reduction kills both vacuum legs of the residual. Reflection-odd vacuum weight has a one-power bound with the actual open-block source norm; both-excited pairs remain genuinely present.",
-  "verification": "2,750 exact rational checks and separate internal operator review. Fixed compact pages, not a claim of external verification.",
+  "started_utc": "2026-12-04T17:29:43.132Z",
+  "finished_utc": "2026-12-04T17:31:13.937Z",
+  "base_commit": "b6db4262f143d1abea642342a28815727f2d34f9",
+  "disposition": "falsified",
+  "priority": "Track A: general even-vacuum low-frequency suppression",
+  "summary": "A genuine anisotropic Wilson transfer with positive weak magnetic coupling retains order-one vacuum spectral weight for an even contractible plaquette at collapsing energy. The first four original-period Matsubara nodes amplify it. Not a statement about the physically matched stress trace.",
+  "verification": "1,935 exact and 91 numerical calibration checks; independent internal referee verified the analytic construction and limitations.",
   "blockers": [
-    "Normalized even predictor and full periodic both-excited contribution remain unbounded.",
-    "No certified uniform odd source norm, critical moment, or positive threshold."
+    "Actual isotropic, fully normalized signed stress source and both-excited response still need an interacting upper estimate.",
+    "No D1 inverse moment or physical mass gap."
   ],
-  "next_step": "Test a source-specific interacting bound for the actual even predictor or the original-period both-excited response, with no vacuum substitution.",
+  "next_step": "Pivot from general local even suppression to a matched-source cancellation or a bound specific to the actual original-period interacting scalar.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-vacuum-endpoint-parity-split.md",
-    "continuation/verify-native-vacuum-endpoint-parity-split.mjs"
+    "continuation/2026-12-04-wilson-even-plaquette-soft-vacuum-control.md",
+    "continuation/verify-wilson-even-plaquette-soft-vacuum-control.mjs"
   ]
 }
