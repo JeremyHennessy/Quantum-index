@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T01:45:55.249Z",
-  "finished_utc": "2026-12-04T01:48:03.405Z",
-  "base_commit": "140cba43946a55f2afece7d7956a623a494dc402",
+  "started_utc": "2026-12-04T01:59:53.723Z",
+  "finished_utc": "2026-12-04T02:03:19.665Z",
+  "base_commit": "fd2a81e9b3b957808328b0ab6c1b8733ea848a33",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Jointly coupled growing slab in the actual Wilson conditional: lateral sensitivity decays on the slab thickness scale with a rare-defect allowance independent of lateral area, although common normal faces and connectors still carry collective dependence.",
-  "verification": "Separate internal referee passed the original-law geometry, weighted comparison and Gaussian mode. 1497 exact rational inequalities and 4360 Gaussian numerical residuals checked.",
+  "priority": "Track B / same-period signed source",
+  "summary": "Verified prior attribution for the even trace-ideal majorant. Factorized genuine windows admit non-even lengths at the original period; a strictly positive transfer comparator forbids a generic signed-envelope-only upgrade.",
+  "verification": "Primary Simon and Rosen texts checked; separate internal referee and 146 exact integer fixtures passed.",
   "blockers": [
-    "Common normal-face and connector means are not bounded.",
-    "Logarithmic running leaves the controlled thickness physically shrinking; normalization and the missing scalar moment remain unpaid."
+    "Complete native temporal stress window is not known to admit an adequate factorization.",
+    "Envelope-only interpolation can incur unbounded thermal inflation; Wilson-specific originality is unresolved."
   ],
-  "next_step": "Pivot to a normal-face or connector covariance observable with actual source overlap instead of widening the conditional slab.",
+  "next_step": "Return to the retained normal-face and connector covariance; reserve the next manuscript batch for the Wilson-specific estimate, not generic trace inequalities.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-coupled-slab-cap-screening.md",
-    "continuation/verify-wilson-slab-cap-screening.mjs"
+    "continuation/manuscript-partial-color/SIGNED-WINDOW-SCHATTEN-PRIORITY-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-signed-window-minorant.mjs",
+    "continuation/manuscript-partial-color/LITERATURE.md"
   ]
 }
