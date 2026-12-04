@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T09:45:17.315Z",
-  "finished_utc": "2026-12-04T09:47:08.337Z",
-  "base_commit": "6a3a9900c227cc3075538913b5f37c6284f88e80",
-  "disposition": "advance",
-  "priority": "C/D1: moving endpoint-energy ceiling and same-page signed Bohr tail",
-  "summary": "Full signed Wilson Bohr filters retain quadratic compression precision with endpoint energies up to order a^-1 log(1/a). The unrestricted bounded filter has a finite-page enclosure that charges a computable residual from the compressed source; a positive-frequency PSD comparator shows the residual cannot be dropped.",
-  "verification": "Independent internal referee and 3,610 exact ratio, trace, and positive-tail checks.",
+  "started_utc": "2026-12-04T09:59:48.810Z",
+  "finished_utc": "2026-12-04T10:01:36.545Z",
+  "base_commit": "b4a45a868447118617b091964436bd84fdee42fe",
+  "disposition": "falsified",
+  "priority": "C/D1: infer residual tightness from genuine positive clock padding",
+  "summary": "A strictly positive finite-range gapped comparator with both native blank delays physically positive and all fixed signed reflected moments bounded has a shrinking positive Bohr shell of order one whose whole weight is above o(volume) common-energy ceilings.",
+  "verification": "Independent internal referee and 4,682 exact active and spectator factorization and Gibbs-prefix checks.",
   "blockers": [
-    "No computed native-source residual or proof of its smallness; the physical inverse moment and mass gap remain open."
+    "No actual Wilson source-tail suppression; padding alone does not control shared spectator energy."
   ],
-  "next_step": "Apply the enclosure to a concrete actual interacting source page or derive a source-local bound on the charged residual.",
+  "next_step": "Seek an original Wilson source-local spectator comparison or a concrete certified residual evaluation instead of another padding argument.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-moving-ceiling-bohr.md",
-    "continuation/verify-wilson-moving-ceiling-bohr.mjs"
+    "continuation/2026-12-04-positive-padding-spectator-bohr-shell.md",
+    "continuation/verify-positive-padding-spectator-shell.mjs"
   ]
 }
