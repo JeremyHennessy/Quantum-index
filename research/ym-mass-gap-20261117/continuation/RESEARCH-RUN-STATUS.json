@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T16:14:23.688Z",
-  "finished_utc": "2026-12-04T16:16:15.259Z",
-  "base_commit": "37ed2155f40119198b1af45b6675a726ce8e9dbc",
-  "disposition": "falsified",
-  "priority": "D1: can the exterior four-frequency response retain spectral positivity?",
-  "summary": "A matched periodic Maxwell transverse curvature source with complete selected temporal columns has strictly negative exterior four-frequency response, at most −17/64 times the positive original response. The signed filtered statistic, not variance, changes sign.",
-  "verification": "Separate internal referee; analytic reciprocal divided differences; 3,325 exact assertions and 40 direct pinned-Laplacian/conditional-solve checks.",
+  "started_utc": "2026-12-04T16:30:44.663Z",
+  "finished_utc": "2026-12-04T16:32:17.029Z",
+  "base_commit": "defd90d5df1f105261016fd6bda8c39ecc063d1e",
+  "disposition": "advance",
+  "priority": "D1: positive original-period replacement for the complete retained native exterior response",
+  "summary": "On the qualified native pages with an already adequate in-block guard, explicit finite original-action Haar halos replace the exterior means with a paid error and produce a genuine positive same-period physical test. The exact exterior itself need not be positive.",
+  "verification": "Separate internal mathematical referee, 4,097 exact multi-time swap checks and 306 numerical time-kernel checks.",
   "blockers": [
-    "No interacting bound on the actual Wilson exterior-mean response.",
-    "This is a high-spatial-mode free falsifier; native stress spectral correspondence and mass gap remain open."
+    "No actual interacting upper bound for the remaining complete halo response.",
+    "Guard sufficiency and source weights must hold on the chosen pages; the complete native spectral limit and mass gap remain open."
   ],
-  "next_step": "Seek a source-weighted upper bound on the actual original signed exterior functional without assuming conditional spectral positivity.",
+  "next_step": "Use this finite supported original-action auxiliary mark only where the existing guard qualifies, and test a source-weighted bound on its full interacting response rather than another conditional localization.",
   "evidence_paths": [
-    "continuation/2026-12-04-maxwell-four-frequency-exterior-negative.md",
-    "continuation/verify-maxwell-four-frequency-exterior-negative.mjs"
+    "continuation/2026-12-04-native-guarded-positive-four-frequency-halo.md",
+    "continuation/verify-native-guarded-positive-four-frequency-halo.mjs"
   ]
 }
