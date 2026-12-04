@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T07:59:33.451Z",
-  "finished_utc": "2026-12-04T08:00:58.232Z",
-  "base_commit": "26b0d429bd90d7ba511dcf42b7b887fb218f3b81",
+  "started_utc": "2026-12-04T08:14:50.997Z",
+  "finished_utc": "2026-12-04T08:16:04.270Z",
+  "base_commit": "4096b8488c333262ecb6e1d316140854385a12b4",
   "disposition": "advance",
-  "priority": "C/D1: actual exterior response to homogeneous bare coupling",
-  "summary": "Actual conditional Wilson box variances exhaust the extensive bare action susceptibility after coupling averaging, leaving vanishing Fisher information per volume in the retained exterior. A coherent exponential-family control rules out inferring a pointwise response bound.",
-  "verification": "Independent internal referee and 3,900 exact score, replica variance and spike checks.",
+  "priority": "C/D1: separated signed bare-action response under actual tilted Wilson laws",
+  "summary": "A two-parameter actual Wilson estimate controls the absolute crossed susceptibility per volume of disjoint box groups after tilt averaging. A coherent comparator shows that this need not control the original unperturbed coupling.",
+  "verification": "Independent internal referee and 4,032 exact rank, mixed covariance and binary spike checks.",
   "blockers": [
-    "The original coupling response and separated harmonic or full physically normalized stress spectral weight are not bounded."
+    "No native-point, source-local, or physically normalized stress-trace estimate."
   ],
-  "next_step": "Test whether a non-homogeneous signed variation can isolate a genuine separated exterior response without the pointwise curvature-spike obstruction.",
+  "next_step": "Pivot from pressure averaging to a separated native-law source estimate that does not require choosing a favorable coupling.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-exterior-fisher.md",
-    "continuation/verify-wilson-exterior-fisher.mjs"
+    "continuation/2026-12-04-actual-wilson-signed-block-fisher.md",
+    "continuation/verify-wilson-signed-block-fisher.mjs"
   ]
 }
