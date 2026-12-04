@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T08:14:50.997Z",
-  "finished_utc": "2026-12-04T08:16:04.270Z",
-  "base_commit": "4096b8488c333262ecb6e1d316140854385a12b4",
+  "started_utc": "2026-12-04T08:30:09.328Z",
+  "finished_utc": "2026-12-04T08:32:34.373Z",
+  "base_commit": "2330c7d4f2a892d5f14b02a28850de0fc7d8fa3d",
   "disposition": "advance",
-  "priority": "C/D1: separated signed bare-action response under actual tilted Wilson laws",
-  "summary": "A two-parameter actual Wilson estimate controls the absolute crossed susceptibility per volume of disjoint box groups after tilt averaging. A coherent comparator shows that this need not control the original unperturbed coupling.",
-  "verification": "Independent internal referee and 4,032 exact rank, mixed covariance and binary spike checks.",
+  "priority": "C/D1: native-law gauge-compatible nested harmonic jumps",
+  "summary": "At the original Wilson coupling, boundary-calibrated harmonic curvature norms at a common anchor differ by O(h^-2) in fixed finite moments between admitted nested windows. The differences sum over microscopic dyadic scales without a depth loss, but the common outer curvature is retained.",
+  "verification": "Independent internal referee and 3,719 exact cochain geometry/projection checks.",
   "blockers": [
-    "No native-point, source-local, or physically normalized stress-trace estimate."
+    "The actual common harmonic energy at fixed physical separation and physical stress-trace normalization remain uncontrolled."
   ],
-  "next_step": "Pivot from pressure averaging to a separated native-law source estimate that does not require choosing a favorable coupling.",
+  "next_step": "Pursue a source-weighted estimate on the shared outer curvature rather than optimizing microscopic jumps; continue the standalone manuscript audit in a separate batch.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-signed-block-fisher.md",
-    "continuation/verify-wilson-signed-block-fisher.mjs"
+    "continuation/2026-12-04-actual-native-nested-harmonic-gauge.md",
+    "continuation/verify-native-nested-harmonic-gauge.mjs"
   ]
 }
