@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T13:30:31.796Z",
-  "finished_utc": "2026-12-04T13:32:37.044Z",
-  "base_commit": "602e6480288f32fd310f01165fbced25e2255f17",
+  "started_utc": "2026-12-04T13:45:07.477Z",
+  "finished_utc": "2026-12-04T13:46:14.257Z",
+  "base_commit": "e29bcc09a38d7e059c05d360753ecede71b0b54d",
   "disposition": "falsified",
-  "priority": "D1: near-frequency suppression for the actual normalized exterior-loop probe",
-  "summary": "Proved nonzero collapsing positive-Bohr weight for the exact nonlinear loop resolvent at all fixed parameters outside a discrete set on a fixed anisotropic Wilson regulator. It defeats a probe-form-only argument, not an isotropic Wilson estimate.",
-  "verification": "Independent internal grade, loop geometry and commutator check; 2,690 exact geometry and Haar moment assertions.",
+  "priority": "D1: equal-coupling relative low-frequency suppression for the exact loop probe",
+  "summary": "Tying spatial and temporal Wilson couplings together does not give the exact dimensionless loop probe an extra Bohr power relative to its thermal cluster weight at fixed strong lattice coupling. The absolute weight still vanishes there.",
+  "verification": "Independent internal spectral-pencil and normalization review; 502 exact grade and rational algebra assertions.",
   "blockers": [
-    "Actual isotropic low-energy halo weight and the complete signed native trace inverse moment remain open."
+    "No bound on the original physically normalized signed native stress response at weak lattice coupling and fixed physical separation."
   ],
-  "next_step": "Use the combined isotropic geometry and normalization to seek an absolute upper bound on original-period low-frequency weight; do not repeat the anisotropic mechanism.",
+  "next_step": "Target a cancellation of the complete signed source at physical weak coupling, rather than another local-probe or small-coupling test.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-exterior-loop-resolvent-bohr-obstruction.md",
-    "continuation/verify-actual-exterior-loop-resolvent-bohr-obstruction.mjs"
+    "continuation/2026-12-04-actual-isotropic-loop-resolvent-relative-bohr-obstruction.md",
+    "continuation/verify-actual-isotropic-loop-resolvent-relative-bohr-obstruction.mjs"
   ]
 }
