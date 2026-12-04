@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-1630UTC.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-CONJUGATE-STANDARD.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -53,5 +53,7 @@
 **Exterior projection positivity falsifier (Track A, internally checked):** [Periodic Maxwell column test](2026-12-04-maxwell-four-frequency-exterior-negative.md) gives I_E≤−17I/64 for a genuine time-local transverse curvature smear; the full statistic I remains positive. Translation/reflection-covariant conditioning alone cannot give the retained response a positive physical spectral representation. High spatial mode, free control only; the interacting native exterior statistic remains unpaid.
 
 **Guarded physical halo replacement (Track A, internally checked):** [Complete native halo proxy](2026-12-04-native-guarded-positive-four-frequency-halo.md) gives a positive original-period four-frequency response for explicit finite original-action Haar-integral marks that fit within the existing blank guard, with paid replacement error. No positivity is assigned to the exact exterior statistic. Bounding the full interacting halo response itself remains open.
+
+**Conjugate-standard complete-cut rank (Track B, independent review pending):** [Exact marked alternating rank](manuscript-partial-color/CONJUGATE-STANDARD-CUT-RANK-N24-2026-12-04.md) resolves a fourth S6 isotype at n=24, K=6. S5-sign pair/full ranks 38/47 follow from exact modular minors at primes 65521 and 1009 meeting independent matching and known alternating-relation ceilings. Subtract the previously certified S6-sign ranks, giving conjugate-standard pair/full multiplicities 36/45 in ambient multiplicity 53; all 13 matching multiplicities account for its kernel and the nine triple multiplicities add independently. In ordinary dimensions 225 of 265 are removed, leaving 40. Seven other isotypes and full/growing ranks remain open. First two slower approaches timed out; the successful Clebsch–Gordan selected-row fixture is preserved byte-for-byte. No novelty or physical energy claim. Return to Track A's actual interacting guarded halo response, whose upper bound is still absent.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
