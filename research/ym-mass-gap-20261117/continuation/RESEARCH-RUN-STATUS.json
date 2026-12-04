@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T11:29:54.997Z",
-  "finished_utc": "2026-12-04T11:32:51.774Z",
-  "base_commit": "51589a79afae8808099f38d508fd6789636dc3dd",
+  "started_utc": "2026-12-04T11:44:36.894Z",
+  "finished_utc": "2026-12-04T11:46:05.726Z",
+  "base_commit": "761610b7d07224db4002fe15360b22f8c44548e7",
   "disposition": "advance",
-  "priority": "Track B: exact neutral SU(2) pair-cut rank",
-  "summary": "Exact seven-cut rank for five star cuts plus two disjoint leaf cuts, with unequal-label saturation terms. At equal quarter-scale cutoffs the subfamily survival limit is 623/768.",
-  "verification": "Independent internal referee; four exact modular bracket ranks including n=9 with 283 of 505 survivors, and 35 arithmetic triple-count checks.",
+  "priority": "C/D1: actual retained Wilson side fields",
+  "summary": "The actual thermal retained plaquette score has an explicit transported quadratic proxy on O(log beta) slots with O(beta^(-1/3)) fixed-Lp error. The proof uses actual independent boundary draws and retains arbitrary orthogonal connector rotations.",
+  "verification": "Internal independent referee and 58037 exact arithmetic chord and Gaussian inverse bookkeeping assertions.",
   "blockers": [
-    "Overlapping extra leaf edges, the full mixed projector family, and scientific originality remain unresolved. No physical energy conclusion."
+    "No ambient covariance bound for the retained quadratic forms or sufficient accuracy for the complete physically normalized stress trace."
   ],
-  "next_step": "Return to the primary actual Wilson neutral-source problem; use the disjoint collision result as a controlled benchmark for future overlapping leaf cuts.",
+  "next_step": "Test the actual correlated transported quadratic forms at separated supports, not a further approximation of isolated tube integrals.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-STAR-PLUS-TWO-DISJOINT-LEAVES-2026-12-04.md",
-    "continuation/manuscript-partial-color/verify-star-plus-two-disjoint-leaves.mjs"
+    "continuation/2026-12-04-actual-wilson-retained-score-gaussian-closure.md",
+    "continuation/verify-actual-wilson-retained-score-gaussian-closure.mjs"
   ]
 }
