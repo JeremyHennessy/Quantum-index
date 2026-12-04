@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T00:14:32.307Z",
-  "finished_utc": "2026-12-04T00:16:24.769Z",
-  "base_commit": "64f02cbf1c3d1f1f916d556b3ba4361106797ca6",
+  "started_utc": "2026-12-04T00:29:31.300Z",
+  "finished_utc": "2026-12-04T00:31:33.430Z",
+  "base_commit": "59b1dcaeff89864bef9c24a7ba32ebc86ab6ef04",
   "disposition": "advance",
-  "priority": "C/D1: remove single-block local precision obstruction",
-  "summary": "The original shared-square Wilson pair admits an exact scalar reduction for the skew-slot test and a positive one-dimensional quadrature for any fixed-degree polynomial, with uniform O(beta+degree+log(1/error)) nodes and no thermal chart. A prescribed physical coefficient can be paid for this block, not its retained exterior covariance.",
-  "verification": "Independent internal referee pass on exact Haar slice, Taylor degree, original denominator and scalar expression. Six deterministic product-Haar cubature comparisons, maximum difference below 9.2e-10. Finite-precision implementation and actual native coefficients remain separate.",
+  "priority": "C/D1: fixed-degree precision over a dense disjoint coupled-pair layer",
+  "summary": "For fixed total degree, a single layer of arbitrarily many internally coupled Wilson pairs has precision controlled by source degree, not number of pairs. The original shared-square interactions and exterior law remain. The retained exterior response and infrared decay are still unpaid.",
+  "verification": "Independent internal referee passed cone, geometry and tensor-degree argument; exact fixtures in 60 algebra cases and 1448 selected torus sites. Classical Bernstein derivative input credited. Distinct concurrent swap-bond screening awaits its own referee.",
   "blockers": [
-    "No interacting long-distance bound for the retained exterior function.",
-    "No generic iteration across overlapping blocks, since the conditional expectation need not remain polynomial."
+    "A fixed-degree disjoint layer does not control correlations carried by its common exterior.",
+    "A second overlapping layer need not retain the fixed-degree polynomial and original conditional density."
   ],
-  "next_step": "Test a genuinely interacting estimate for the retained exterior polynomial response or a simultaneous nonoverlapping block geometry that preserves the full source and does not require iterating a rational conditional output.",
+  "next_step": "Pivot to the retained exterior: scrutinize the concurrent swap-bond path estimate and whether its side response can be controlled without discarding the fixed native trace.",
   "evidence_paths": [
+    "continuation/2026-12-04-dimension-free-wilson-pair-layer.md",
+    "continuation/verify-dimension-free-wilson-pair-layer.mjs",
     "continuation/2026-12-04-wilson-two-link-exact-scalar-quadrature.md",
-    "continuation/verify-wilson-two-link-scalar-quadrature.mjs",
-    "continuation/2026-12-03-wilson-adjacent-two-link-exterior.md"
+    "continuation/2026-12-04-wilson-growing-forest-swap-bond-screening.md"
   ]
 }
