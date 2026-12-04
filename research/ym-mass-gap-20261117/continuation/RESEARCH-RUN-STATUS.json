@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T18:44:46.714Z",
-  "finished_utc": "2026-12-04T18:46:31.711Z",
-  "base_commit": "f896dd11f9b085efaea7d32e3f13afcf44759e6d",
-  "disposition": "advance",
-  "priority": "Track A: separate actual spatial quartic contacts from the retained angular mark",
-  "summary": "Exact spatial aligned regression leaves a normalized angular square with O(beta^-1) approximation error and a true local fourth-chaos variance floor. The exact first contact is removed; the complete separated physical response is not bounded.",
-  "verification": "1,890 exact rational character and Hermite checks, and separate internal analytical referee.",
+  "started_utc": "2026-12-04T18:59:35.391Z",
+  "finished_utc": "2026-12-04T19:01:31.651Z",
+  "base_commit": "0764d16617ea23629c2d986a7cb22e42c866bfa3",
+  "disposition": "falsified",
+  "priority": "Track A: compare spatial and temporal aligned regressions in one separated signal",
+  "summary": "On one free lattice Maxwell comparator the two aligned reference subtractions leave a nonzero combined quadratic channel with zero-momentum density of order omega^4. This rules out judging the combined residual as pure fourth chaos merely from the two local regressions.",
+  "verification": "2,720 exact rational checks, five numerical lattice integrals, and separate internal mathematical review of the leading coefficient.",
   "blockers": [
-    "The evidenced angular innovation can itself be removed locally; remote retained covariance remains unestimated.",
-    "No full native choice, normalized inverse moment or physical gap."
+    "No identification of actual native coefficients or interacting Wilson spectral limit with this Gaussian comparison.",
+    "Complete normalized stress response and physical mass gap remain open."
   ],
-  "next_step": "Investigate the coupled exterior angular predictors directly or establish a full signed spatial–temporal cancellation, not another isolated variance floor.",
+  "next_step": "Pursue an original-law spectral estimate or an independently justified common subtraction for the actual signed complete source; do not assume angle-by-angle aligned regressions suffice.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-spatial-quartic-regression-angular-residue.md",
-    "continuation/verify-wilson-spatial-quartic-regression-angular-residue.mjs"
+    "continuation/2026-12-04-maxwell-spatial-temporal-quartic-regression-mismatch.md",
+    "continuation/verify-maxwell-spatial-temporal-quartic-regression-mismatch.mjs"
   ]
 }

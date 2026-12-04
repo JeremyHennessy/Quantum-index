@@ -94,4 +94,6 @@
 
 **Spatial quartic angular residue (Track A):** [Exact original-law spatial regression](2026-12-04-wilson-spatial-quartic-regression-angular-residue.md) gives a zero-kernel contact subtraction and a surviving angular square 4[β(1−y)]² at thermal scale with O(β⁻¹) Lᵖ error. An actual local fourth-chaos variance floor proves it is not constant; that innovation is itself removable against a partner outside the second link. Ambient covariance and full normalized D1 remain unpaid.
 
+**Spatial–temporal Gaussian regression mismatch (Track A):** [Separated Maxwell test](2026-12-04-maxwell-spatial-temporal-quartic-regression-mismatch.md) finds uncanceled quadratic coefficients 10/3 and −5 for the two different aligned reference laws. The exact staggered zero-momentum quadratic density is asymptotic to 25ω⁴/(192π²); the quartic-only part decays faster. No inference for the genuine isotropic normalized trace or its invariant measure.
+
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
