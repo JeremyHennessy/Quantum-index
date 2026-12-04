@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T09:29:25.483Z",
-  "finished_utc": "2026-12-04T09:33:01.423Z",
-  "base_commit": "4938bdc2e05cb8a42f7c91f3deb705f2e1801548",
+  "started_utc": "2026-12-04T09:45:17.315Z",
+  "finished_utc": "2026-12-04T09:47:08.337Z",
+  "base_commit": "6a3a9900c227cc3075538913b5f37c6284f88e80",
   "disposition": "advance",
-  "priority": "C/D1: actual full signed-source window precision",
-  "summary": "The original Wilson signed-source squared weights differ from logarithmic electric compressions by quadratic, not linear, leakage, with explicit resolution costs for shrinking Bohr windows inside fixed absolute-energy endpoints.",
-  "verification": "Independent internal referee and 5,616 exact rational corner and signed-matrix checks, with auxiliary crossing parity checks.",
+  "priority": "C/D1: moving endpoint-energy ceiling and same-page signed Bohr tail",
+  "summary": "Full signed Wilson Bohr filters retain quadratic compression precision with endpoint energies up to order a^-1 log(1/a). The unrestricted bounded filter has a finite-page enclosure that charges a computable residual from the compressed source; a positive-frequency PSD comparator shows the residual cannot be dropped.",
+  "verification": "Independent internal referee and 3,610 exact ratio, trace, and positive-tail checks.",
   "blockers": [
-    "No absolute suppression result for the original spectral weight, high common energies, or missing normalized inverse moment."
+    "No computed native-source residual or proof of its smallness; the physical inverse moment and mass gap remain open."
   ],
-  "next_step": "Use the certified resolution on a concrete interacting low-Bohr source window or establish a source-local high-common-energy estimate.",
+  "next_step": "Apply the enclosure to a concrete actual interacting source page or derive a source-local bound on the charged residual.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-quadratic-signed-source-leakage.md",
-    "continuation/verify-wilson-quadratic-source-leakage.mjs"
+    "continuation/2026-12-04-wilson-moving-ceiling-bohr.md",
+    "continuation/verify-wilson-moving-ceiling-bohr.mjs"
   ]
 }
