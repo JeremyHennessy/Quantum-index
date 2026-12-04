@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-QUARTIC-TEMPORAL-REGRESSION.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-MAGNETIC-DRESSED-QUARTIC.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -99,5 +99,7 @@
 **Pure quartic finite-period control (Track A):** [Regular Maxwell thermal resonance](2026-12-04-maxwell-pure-quartic-thermal-zero-momentum.md) has an exact zero-momentum scattering density reaching zero after common Wick subtraction. A local patch pays Θ(N⁻¹²) raw density near ω=O(N⁻¹), but only Θ(N⁻⁶) contribution to its resolved local bin. Fixed-period raw inverse-moment divergence is not evidence the resolved or actual native response diverges.
 
 **Rank-free temporal quartic upper (Track A):** [Relative midpoint thermal estimate](2026-12-04-wilson-temporal-quartic-rank-free-thermal-bound.md) pays O(β⁻⁴) balanced squared residual per temporal edge on the actual compact Wilson law, with no magnetic leakage or physical-band rank factor. Fixed resolved soft bins inherit an explicit period cost. The temporal derivative, spatial angular remainder and native physical normalization remain open.
+
+**Unbalanced all-energy temporal quartic error (Track A, independent review pending):** [Magnetic-dressed two-sided form and Schatten estimate](2026-12-04-wilson-quartic-magnetic-dressed-remainder.md) independently reproduces the concurrent ODE and sharpens |R_j/r_j|<=C J^2/beta^4. The unnormalized one-edge strengthened comparison gives two-sided form order for the actual magnetic sandwich. The original-period Schatten estimate extends the concurrent balanced/soft-bin result to all positive Bohr frequencies, including unbalanced weights and high common energies: error mass <=C beta^-4 W^2 and full four-frequency test <=C L^7 beta^-4 W^2, W=sum|w_e|. High electric-cost tail has exponential extra suppression. No band rank or magnetic leakage norm, but no low-frequency gain or paid physical normalization; spatial/derivative and full native response remain open. 3,096 exact and 170 high-precision scalar checks executed; operator argument awaits independent review. Do not double-count the overlapping ODE result. Concurrent receipt preserved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
