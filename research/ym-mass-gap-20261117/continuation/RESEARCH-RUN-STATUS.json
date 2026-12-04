@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T08:30:09.328Z",
-  "finished_utc": "2026-12-04T08:32:34.373Z",
-  "base_commit": "2330c7d4f2a892d5f14b02a28850de0fc7d8fa3d",
+  "started_utc": "2026-12-04T08:44:44.451893+00:00",
+  "finished_utc": "2026-12-04T08:48:45.579Z",
+  "base_commit": "543110582a1bd2b2177db7069298c614a31e310c",
   "disposition": "advance",
-  "priority": "C/D1: native-law gauge-compatible nested harmonic jumps",
-  "summary": "At the original Wilson coupling, boundary-calibrated harmonic curvature norms at a common anchor differ by O(h^-2) in fixed finite moments between admitted nested windows. The differences sum over microscopic dyadic scales without a depth loss, but the common outer curvature is retained.",
-  "verification": "Independent internal referee and 3,719 exact cochain geometry/projection checks.",
+  "priority": "Track B: exact equal-quarter five-star rank",
+  "summary": "Binary interpolation proves directness of all five shared-center SU(2) soft pair ranges at equal quarter scaling. The exact survivor fraction tends to 437/512 for these five cuts, not for the full mixed family.",
+  "verification": "Independent internal referee and 9,083 exact arithmetic checks; frozen manuscript unchanged.",
   "blockers": [
-    "The actual common harmonic energy at fixed physical separation and physical stress-trace normalization remain uncontrolled."
+    "Full mixed cut rank and scientific priority remain unresolved. Dimension counting does not control low physical energies."
   ],
-  "next_step": "Pursue a source-weighted estimate on the shared outer curvature rather than optimizing microscopic jumps; continue the standalone manuscript audit in a separate batch.",
+  "next_step": "Return to Track A and test a source-weighted estimate for the outer shared neutral curvature at original coupling.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-native-nested-harmonic-gauge.md",
-    "continuation/verify-native-nested-harmonic-gauge.mjs"
+    "continuation/manuscript-partial-color/EXACT-EQUAL-QUARTER-STAR-DIRECTNESS-2026-12-04.md",
+    "continuation/manuscript-partial-color/verify-equal-quarter-star-directness.mjs"
   ]
 }
