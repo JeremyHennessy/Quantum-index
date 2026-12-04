@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-PRIVATE-OVERLAP.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-SYMMETRY-SEAM-PRIORITY.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -157,5 +157,7 @@
 **Signed strip with explicit exterior forcing (Track A, internally checked):** [Original Wilson triangle strip](2026-12-04-wilson-replica-triangle-strip-exterior-bias.md) sums each frustrated cell, gives contraction at most 1/3 in the exact thermal strip, and constructs an unchanged sign law with nondecaying conditional-mean product for gauge-invariant end probes. No lower or upper bound on ambient covariance and no D1 closure.
 
 **Strip support-closure diagnostic (Track A, internally checked):** [Freeing four marked private swaps](2026-12-04-wilson-replica-strip-private-overlap-zero.md) removes the prescribed end bias on a replica-symmetric remaining chart, preserves the exact strip coefficient, and admits a tuned zero of the probe overlap with strictly positive local conditional variance. No ambient or full trace estimate; scheduled receipt preserved.
+
+**Commuting symmetry versus actual local deletion (Track B, internally checked):** [Primary-paper seam audit](manuscript-partial-color/SYMMETRY-SEAM-PRIOR-ART-2026-12-04.md) credits the exact projected same-period and signed source formulas of Della Morte–Giusti. A one-mark proper-subset cutoff of the original Wilson midpoint provably has nonzero off-diagonal return for every finite cutoff and β>0, so those commuting formulas cannot collapse its repeated seams. Quantitative noncommuting error priority and readiness B remain unresolved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
