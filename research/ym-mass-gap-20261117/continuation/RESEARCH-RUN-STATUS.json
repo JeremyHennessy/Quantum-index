@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T03:44:47.608Z",
-  "finished_utc": "2026-12-04T03:47:12.493Z",
-  "base_commit": "1d172189f0222a0685abef89127f9234b455290a",
+  "started_utc": "2026-12-04T04:00:11.899Z",
+  "finished_utc": "2026-12-04T04:02:06.089Z",
+  "base_commit": "89ad5128bb038d1b0456ee8e40382fe7b07305c5",
   "disposition": "advance",
-  "priority": "C/D1: typical neutral connector frames",
-  "summary": "Actual Wilson joint control of degenerate connector frames yields exponential suppression of paths formed entirely from bad frames. A projective line remains outside that estimate.",
-  "verification": "Independent internal proof review; 41,472 exact quaternion identities and 1,792 periodic routings checked.",
+  "priority": "C/D1: relative connector minimum versus centered dynamics",
+  "summary": "A sharp cubic small-ball law governs the actual Wilson auxiliary minimum connector mismatch, jointly from above and for a single packet from below. Absolute cost does not pay angular dynamics or physical decay.",
+  "verification": "Independent internal review checked both the upper tilt and lower orbit-packing arguments; 181,781 exact quaternion checks.",
   "blockers": [
-    "Transport of the surviving line in the good-frame region and its overlap with the signed physical source remain unpaid."
+    "Centered angular spectrum, transported coherence, and signed physical stress-trace overlap remain open."
   ],
-  "next_step": "Test whether the retained projective line admits gauge-covariant transport with a source-weighted contraction or a verified obstruction.",
+  "next_step": "Test the centered rotational spectrum and gauge-covariant transport, rather than further absolute local moments.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-connector-frame-joint-small-ball.md",
-    "continuation/verify-wilson-connector-frame-joint-small-ball.mjs"
+    "continuation/2026-12-04-wilson-connector-minimum-sharp-small-ball.md",
+    "continuation/verify-wilson-connector-minimum-sharp-small-ball.mjs"
   ]
 }
