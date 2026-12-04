@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T15:45:44.587Z",
-  "finished_utc": "2026-12-04T15:47:07.568Z",
-  "base_commit": "a3c569024c6d9fa0e76b8732ee6f991b0fd9902b",
-  "disposition": "falsified",
-  "priority": "C: horizontal exact gauge-invariant gradients versus diagonal coercivity",
-  "summary": "A gauge-invariant scalar in the genuine compact open Wilson law has exact weak-coupling H/D limit 2λ/(λ+n̄), tending to zero like the inverse square of box size. Removing vertical directions alone does not imply size-uniform diagonal comparison.",
-  "verification": "Separate internal review; fixed-box compact Laplace proof, 26,855 numerical incidence/eigenmode checks and 16 exact logical/Wick checks.",
+  "started_utc": "2026-12-04T16:00:22.933Z",
+  "finished_utc": "2026-12-04T16:02:56.778Z",
+  "base_commit": "b7eedd427abc0604dd52b2ab72ac922775688e86",
+  "disposition": "advance",
+  "priority": "Track B: resolve two nonalternating symmetry components of the n=24 full cut map",
+  "summary": "At n=24, K=6 the exact trivial rank is 15 and the exact standard multiplicity rank is 25. Matching relations exhaust both; their triple images add the full triple-domain rank, unlike the alternating component.",
+  "verification": "Separate internal referee for subgroup fixed spaces and independent ambient/domain/matching counts; modular image lower ranks meet characteristic-zero upper bounds in both fixed spaces.",
   "blockers": [
-    "Ordered open-box stochastic statement, not periodic fixed-physical refinement or physical transfer.",
-    "Normalized ambient trace weight and common physical threshold remain open."
+    "Eight other S6 components, full n=24 rank, growing-cutoff behavior and manuscript originality remain open.",
+    "Track A: the actual signed original-period physical response needs a quantitative interacting upper bound."
   ],
-  "next_step": "Do not repeat the diagonal-comparison mechanism; seek a source-specific mixed operator comparison or a distinct interacting physical scalar estimate.",
+  "next_step": "Return to Track A and test an actual Wilson bound for the positive four-frequency signed-source response, rather than a new frequency representation.",
   "evidence_paths": [
-    "continuation/2026-12-04-open-wilson-horizontal-diagonal-coercivity-obstruction.md",
-    "continuation/verify-open-wilson-horizontal-diagonal-obstruction.mjs"
+    "continuation/manuscript-partial-color/TRIVIAL-AND-STANDARD-CUT-RANKS-N24-2026-12-04.md",
+    "continuation/verify-trivial-standard-cut-ranks-n24.mjs"
   ]
 }
