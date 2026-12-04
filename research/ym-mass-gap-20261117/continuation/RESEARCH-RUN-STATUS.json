@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T02:15:11.312Z",
-  "finished_utc": "2026-12-04T02:18:39.319Z",
-  "base_commit": "697bfdcfdcc109a5e96c71c4dd9fdbc797e13ec4",
+  "started_utc": "2026-12-04T02:29:44.586Z",
+  "finished_utc": "2026-12-04T02:31:52.698Z",
+  "base_commit": "08b86a5ad9cb1af7eb869a817631561be9cfd9e2",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The periodic parity term does not vanish pointwise, but the actual Wilson marked-action bound pays the localized center-sign innovation at arbitrary mesh precision for polynomial source norms and fixed physical transverse area.",
-  "verification": "Primary open-base derivation checked; separate internal referee, 1024 exact parity covariance laws and all 4096 assignments of a small torus passed.",
+  "summary": "Identified the exact continuous Wilson quotient after conditioning out rare sign defects. On finite physical pages the cost is smaller than every polynomial mesh power; an exact odd corner configuration shows that the global parity restriction cannot be dropped by comparing local actions.",
+  "verification": "Separate internal referee passed the quotient and corner construction; 39100 quaternion face evaluations and 70 integer parity checks passed.",
   "blockers": [
-    "Covariance of the retained continuous quotient means remains uncontrolled.",
-    "Winding sources and the complete normalized stress trace are not qualified by this sign estimate."
+    "No covariance or light-source bound in the retained even continuous sector.",
+    "Global error is not volume-uniform at fixed transverse size; the unsigned odd-sector integrated weight is unestimated."
   ],
-  "next_step": "Investigate sign-even representative modes and their overlap with the native source without importing the twisted finite-torus gap.",
+  "next_step": "Test an actual sign-even representative probe on the continuous neutral modes, retaining the hard parity and a physical source budget.",
   "evidence_paths": [
-    "continuation/2026-12-04-periodic-wilson-sign-innovation.md",
-    "continuation/verify-periodic-wilson-sign-innovation.mjs"
+    "continuation/2026-12-04-wilson-hard-parity-quotient.md",
+    "continuation/verify-wilson-hard-parity-quotient.mjs"
   ]
 }
