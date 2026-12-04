@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T18:15:48.669Z",
-  "finished_utc": "2026-12-04T18:17:28.124Z",
-  "base_commit": "11781bf9a8d85804b801422b85182273dba9f705",
-  "disposition": "falsified",
-  "priority": "Track A: literal native scalar versus deterministic kinetic–magnetic matching",
-  "summary": "Two exact Wilson stationary Cartan fluxes show opposite matched-score signs but equal nonzero literal native scalar signals. Uniform density identification by scalar rescaling plus periodic divergence/action-flow corrections is false. True contacts and spectral comparisons remain untested.",
-  "verification": "1,233,201 exact integer seam, geometry, stationary force and sign checks; separate internal mathematical referee. No claim to evaluate the opaque scalar section beyond its verified smooth-symbol contract.",
+  "started_utc": "2026-12-04T18:29:51.238Z",
+  "finished_utc": "2026-12-04T18:31:31.129Z",
+  "base_commit": "da6ceb414a8c4dfbecb851f3b5eb4cf9b294b27b",
+  "disposition": "advance",
+  "priority": "Track A: actual Wilson endpoint/contact screening beyond Haar-preserving flows",
+  "summary": "State-dependent local endpoint flows have an actual original-law Fisher bound with exact half-Haar Jacobians. Balanced even endpoint changes carry frequency squared, while a genuine compact odd control has no comparable gain.",
+  "verification": "1,620 exact rational checks and separate internal mathematical review; compact odd comparator analytic.",
   "blockers": [
-    "No proved comparison including actual Haar/Jacobian contact and endpoint terms.",
-    "No original-law bound for complete normalized physical low-energy stress weight; inverse moment and mass gap remain open."
+    "The literal native endpoint corrections are not classified as these deformations.",
+    "No full normalized interacting scalar bound or critical inverse moment."
   ],
-  "next_step": "Examine the real native contact correction or bypass deterministic comparison with an interacting original-period spectral mechanism.",
+  "next_step": "Identify actual native endpoint/source contributions in the paid class or move to a direct full interacting spectral upper bound.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-scalar-cartesian-toron-matching-obstruction.md",
-    "continuation/verify-native-scalar-cartesian-toron-matching-obstruction.mjs"
+    "continuation/2026-12-04-wilson-nonhaar-endpoint-score-parity.md",
+    "continuation/verify-wilson-nonhaar-endpoint-score-parity.mjs"
   ]
 }
