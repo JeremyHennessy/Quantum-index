@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T17:00:50.236Z",
-  "finished_utc": "2026-12-04T17:02:15.464Z",
-  "base_commit": "1f58d5ac8eb4c7a9d2555af4ca2b052f63a7c053",
+  "started_utc": "2026-12-04T17:14:24.132Z",
+  "finished_utc": "2026-12-04T17:16:07.047Z",
+  "base_commit": "625b17d2bae45384823b120b77b304353376235e",
   "disposition": "advance",
-  "priority": "Track A C/D1: quadratic native guarded-halo comparison at the original period",
-  "summary": "Exact orthogonality of the discarded innovation and retained halo discrepancy gives a physical square-root response enclosure. One-sided reconstruction spends the squared halo error, with the same full signed mark and period. The interacting response itself remains unpaid.",
-  "verification": "3,032 exact rational finite checks. Independent internal referee checked the original-period seminorm, both orientations and all signs; not external review.",
+  "priority": "Track A: isolate actual vacuum and ambient excited-endpoint stress weight",
+  "summary": "Exact reflection-even endpoint reduction kills both vacuum legs of the residual. Reflection-odd vacuum weight has a one-power bound with the actual open-block source norm; both-excited pairs remain genuinely present.",
+  "verification": "2,750 exact rational checks and separate internal operator review. Fixed compact pages, not a claim of external verification.",
   "blockers": [
-    "No full interacting upper bound for the remaining normalized halo response.",
-    "An already sufficient guard, true source budget and separate limit identification are required. No inverse moment or mass gap was established."
+    "Normalized even predictor and full periodic both-excited contribution remain unbounded.",
+    "No certified uniform odd source norm, critical moment, or positive threshold."
   ],
-  "next_step": "Try an interacting source-specific suppression mechanism for the full physical low-frequency halo weight; do not spend another batch only improving localization error.",
+  "next_step": "Test a source-specific interacting bound for the actual even predictor or the original-period both-excited response, with no vacuum substitution.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-guarded-halo-square-root-budget.md",
-    "continuation/verify-native-guarded-halo-square-root-budget.mjs"
+    "continuation/2026-12-04-native-vacuum-endpoint-parity-split.md",
+    "continuation/verify-native-vacuum-endpoint-parity-split.mjs"
   ]
 }
