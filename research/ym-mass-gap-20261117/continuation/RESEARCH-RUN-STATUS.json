@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T07:00:16.769Z",
-  "finished_utc": "2026-12-04T07:02:18.261Z",
-  "base_commit": "8ffc691a94e66a577d9a9ca54c68f4ed91ad391b",
+  "started_utc": "2026-12-04T07:15:16.623Z",
+  "finished_utc": "2026-12-04T07:17:35.090Z",
+  "base_commit": "cd24d04040bb4f996ce42647002b7fe0a744564d",
   "disposition": "advance",
-  "priority": "C/D1: selected native section coefficient provenance",
-  "summary": "A Cartan higher-jet direction proves compulsory quadratic mismatch for every recovery-form witness against a positive plaquette proxy. The pinned selection interface allows both matching and mismatching sections, so the literal chosen stencil is not identified.",
-  "verification": "Pinned producer code reread, independent internal referee, and 8,940 exact radial/circulation/signed-symmetry checks.",
+  "priority": "C/D1: coefficient-independent retained harmonic mean",
+  "summary": "The actual Wilson scalar-stencil exterior means share one harmonic energy term; staggered inversion excludes its first derivative in the matched proxy defect and yields an exterior-weighted bound.",
+  "verification": "Independent internal referee and 9,893 exact staggered-grid, harmonic, and inversion/quadratic checks.",
   "blockers": [
-    "Need exact quadratic coefficients or a recovery-form equality for the literal selected section. No microscopic coefficient result buys physical decay or the D1 moment."
+    "No fixed physical control of the common harmonic covariance or physically normalized chart error; D1 remains open."
   ],
-  "next_step": "Do not keep comparing guessed sections; return to a source-weighted estimate uniform over the known true section class or actual retained exterior means.",
+  "next_step": "Test if the common exterior energy can be transferred across nested physical collars without losing its full covariance; keep the manuscript counting track active.",
   "evidence_paths": [
-    "continuation/2026-12-04-native-recovery-witness-quadratic-provenance.md",
-    "continuation/verify-native-recovery-witness-quadratic-provenance.mjs"
+    "continuation/2026-12-04-actual-native-common-harmonic-energy-regression.md",
+    "continuation/verify-native-common-harmonic-energy-regression.mjs"
   ]
 }
