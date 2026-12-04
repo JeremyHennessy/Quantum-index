@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T15:14:53.553Z",
-  "finished_utc": "2026-12-04T15:16:37.397Z",
-  "base_commit": "f9ff8cbe38060cfad418f2a70495ed649b70bd5c",
-  "disposition": "advance",
-  "priority": "C: actual Wilson auxiliary transport across growing nontrivial spin sectors",
-  "summary": "Original-law Green screening extends uniformly to all nontrivial spins up to a constant times sqrt(beta), with no mass regulator needed. The neutral tensor singlet remains the exact scalar Laplacian, so color screening alone cannot bound the physical normalized trace.",
-  "verification": "Separate internal mathematical referee; 9,600 exact Casimir/resonance checks and 51,345 numerical angular/Chebyshev consistency checks.",
+  "started_utc": "2026-12-04T15:29:35.676Z",
+  "finished_utc": "2026-12-04T15:31:17.129Z",
+  "base_commit": "6d5eba8b0a284f5d315f13ca559a3ac8e446de03",
+  "disposition": "falsified",
+  "priority": "C/D1: does auxiliary mixed-response locality control the interacting scalar?",
+  "summary": "A normalized determinant density has a uniform thermal large-regulator limit equal to the original bare magnetic source but already has deterministic finite-link locality. Its matched Maxwell scalar is gapless despite that locality, excluding a geometry-only transfer of the response bound to ambient decay.",
+  "verification": "Separate internal review of the compact reduction; 46,700 exact walk/geometry checks, eight numerical tail checks, and analytic Maxwell quadratic spectral bounds.",
   "blockers": [
-    "No identified representation of the complete normalized physical stress response as screened nontrivial Green blocks.",
-    "The interacting scalar source weight at small positive physical frequency remains unbounded."
+    "Still no interacting ambient bound for the original normalized stress trace; the bare magnetic source is not that entire trace."
   ],
-  "next_step": "Pivot to genuine scalar dynamics in the retained Wilson sector; use growing-spin screening only where a source-specific representation justifies it.",
+  "next_step": "Pivot from evaluation-response locality to a dynamical estimate of the actual scalar Wilson measure with its retained exterior means, or return a meaningful blocked result.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-growing-spin-green-screening.md",
-    "continuation/verify-actual-wilson-growing-spin-green-screening.mjs"
+    "continuation/2026-12-04-wilson-fundamental-determinant-neutral-source-obstruction.md",
+    "continuation/verify-wilson-fundamental-determinant-neutral-source.mjs"
   ]
 }
