@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-STAR-TWO-TRIPLES.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-04-QUARTIC-SECTION.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -81,5 +81,7 @@
 **Sharp detuning control (Track A):** [Actual Wilson vacuum threshold](2026-12-04-wilson-matched-derivative-detuning-threshold.md) shows that retaining O(t²) amplitudes of the matched weak-temporal derivative requires relative detuning O(t) at fixed small positive κ. Fixed nonzero detuning yields actual original-period vacuum weight Θ(t²) on a contractible rate-six cluster. This does not identify the isotropic native source; reconstruct its coefficients and corrections next.
 
 **Exact matched second-order residue (Track A):** [Sharp actual Wilson control](2026-12-04-wilson-exact-match-second-order-soft-residue.md) finds Θ(t⁴) vacuum weight under *zero* first-order detuning, enough to grow as t⁻³ in the original-period positive test on the stated anisotropic pages. A corrected comparison clock cancels the selected leading coefficient only to o(t²). No identified physical native cancellation or critical stress moment.
+
+**Matched quadratic section / quartic thermal ambiguity (Track A, independent review pending):** [Actual compact Wilson conditional variance](2026-12-04-native-quartic-section-thermal-ambiguity.md) constructs an eligible signed scalar quartic slot correction leaving the entire local quadratic form and smooth weight-four projection unchanged, with centered norm Theta(beta^-2) on qualifying isotropic Wilson pages. The all-axis single-link variance uses a Legendre fourth-mode/radial polynomial split and an actual private edge. The literal choice, terminal price, normalization and frozen manuscript are not identified or changed. The local innovation can cancel exactly in separated tests; ambient retained response and C/D1 remain unpaid. 3467 exact algebra checks executed; no independent referee or novelty claim.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
