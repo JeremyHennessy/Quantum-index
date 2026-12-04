@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T12:59:49.356Z",
-  "finished_utc": "2026-12-04T13:01:20.372Z",
-  "base_commit": "78a6dcc8c15c26c7b4aced78461328274d707ad9",
-  "disposition": "advance",
-  "priority": "C/D1: explicit localized observable for the surviving exterior channel",
-  "summary": "Reduced the complete nonlinear loop covariance at fixed physical time separation to two explicit local halo observables in the original Wilson law with any required mesh-power error on qualifying pages. Their ambient covariance, and the native trace moment, remain unbounded.",
-  "verification": "Two-copy anchored exchange, exact two-way boundary weight estimate, 55,303 exact finite checks; independent internal checks on anchored localization and maximum-over-probes estimate.",
+  "started_utc": "2026-12-04T13:14:47.914Z",
+  "finished_utc": "2026-12-04T13:17:58.709Z",
+  "base_commit": "ae50293df12cf4a5499c14ea8d659b9309c65e0f",
+  "disposition": "falsified",
+  "priority": "Track B: exhaustion of the full mixed cut kernel by pair matchings",
+  "summary": "At n=24, K=6 an extra alternating relation is forced by exact sign multiplicities. The known pair matchings are not exhaustive at this finite point, even though they are at n=16 and 20.",
+  "verification": "322 exact character/exterior-weight assertions; independent internal wedge-count and recoupling-sign review.",
   "blockers": [
-    "No interacting decay bound for the two actual halo observables or comparison to the complete normalized native stress trace."
+    "No later threshold or growing-quarter exact rank is known. Track A original halo low-frequency bound and the full native trace remain open."
   ],
-  "next_step": "Bound the original-period physical transfer pairing of these explicit, separated gauge-invariant halo insertions.",
+  "next_step": "Track A: bound the original-period spectral weight of the explicit compact Wilson halo; Track B: construct the extra sign relation or bound unmatched relations along growing quarter cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-04-actual-wilson-loop-exterior-halo-reduction.md",
-    "continuation/verify-actual-wilson-loop-exterior-halo-reduction.mjs"
+    "continuation/manuscript-partial-color/COMPLETE-CUT-SYMMETRY-OBSTRUCTION-2026-12-04.md",
+    "continuation/verify-complete-cut-symmetry-obstruction.mjs"
   ]
 }
