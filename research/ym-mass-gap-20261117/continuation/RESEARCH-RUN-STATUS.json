@@ -1,21 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T00:29:31.300Z",
-  "finished_utc": "2026-12-04T00:31:33.430Z",
-  "base_commit": "59b1dcaeff89864bef9c24a7ba32ebc86ab6ef04",
-  "disposition": "advance",
-  "priority": "C/D1: fixed-degree precision over a dense disjoint coupled-pair layer",
-  "summary": "For fixed total degree, a single layer of arbitrarily many internally coupled Wilson pairs has precision controlled by source degree, not number of pairs. The original shared-square interactions and exterior law remain. The retained exterior response and infrared decay are still unpaid.",
-  "verification": "Independent internal referee passed cone, geometry and tensor-degree argument; exact fixtures in 60 algebra cases and 1448 selected torus sites. Classical Bernstein derivative input credited. Distinct concurrent swap-bond screening awaits its own referee.",
+  "started_utc": "2026-12-04T00:45:42.122Z",
+  "finished_utc": "2026-12-04T00:47:45.690Z",
+  "base_commit": "d165bf7a81605c7d7e757b644ec089d0223e0ff5",
+  "disposition": "falsified",
+  "priority": "C/D1: test dense extension of original-law forest screening",
+  "summary": "An exact low-temperature compact-spin comparator has a deterministic marked-action budget and exponential discount along every specified swap path, yet boundary response variance exceeds 0.98 on dense boxes. The result rules out the generic extension, not a Wilson-specific dense estimate.",
+  "verification": "Independent internal referee confirmed the two-state compact embedding, Peierls estimate and swap-boundary contradiction. Exact four-box tests. Continuous restricted-Haar extension uses the same analytic flip; neither comparator is the genuine Haar Wilson law.",
   "blockers": [
-    "A fixed-degree disjoint layer does not control correlations carried by its common exterior.",
-    "A second overlapping layer need not retain the fixed-degree polynomial and original conditional density."
+    "A collective dense-cluster comparison must use Wilson-specific information beyond marginal action moments or a specified-path discount.",
+    "The retained exterior covariance of the pinned complete stress source still lacks a physical upper bound."
   ],
-  "next_step": "Pivot to the retained exterior: scrutinize the concurrent swap-bond path estimate and whether its side response can be controlled without discarding the fixed native trace.",
+  "next_step": "Give the manuscript track a separate bounded literature check on the actual midpoint deletion or original-period signed-source theorem; return to Track A with a genuinely Wilson-specific collective mechanism rather than the generic path union bound.",
   "evidence_paths": [
-    "continuation/2026-12-04-dimension-free-wilson-pair-layer.md",
-    "continuation/verify-dimension-free-wilson-pair-layer.mjs",
-    "continuation/2026-12-04-wilson-two-link-exact-scalar-quadrature.md",
+    "continuation/2026-12-04-compact-swap-dense-path-obstruction.md",
+    "continuation/verify-compact-swap-dense-obstruction.mjs",
     "continuation/2026-12-04-wilson-growing-forest-swap-bond-screening.md"
   ]
 }
