@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T11:00:27.069Z",
-  "finished_utc": "2026-12-04T11:02:05.744Z",
-  "base_commit": "e45b0727d8ff92540cb6e1baad20769bea886a07",
+  "started_utc": "2026-12-04T11:15:33.477Z",
+  "finished_utc": "2026-12-04T11:16:19.169Z",
+  "base_commit": "8a7b06ded7be61ed44051744a9b3d52dc381a4b5",
   "disposition": "advance",
-  "priority": "C/D1: full-strength exterior-conditioned neutral score",
-  "summary": "In the actual filled Wilson law, staple-label swaps remove one directional component of the retained exterior score from remote invariant pairings. A same-trajectory-law countercontrol shows that the marked score itself cannot be recovered from the active conditional law.",
-  "verification": "Independent internal mathematical review; 1102 exact arithmetic checks of SU(2) target constraints and orbit moments.",
+  "priority": "C: angular residue versus orbit-common propagation",
+  "summary": "Prescribed full-coupling Wilson axial exteriors with identical conditional trajectory and one-slot score laws can have different separated quadratic score correlations. A positive radial tilt excludes long-distance angular propagation in those exteriors with a uniform exponential in lattice steps.",
+  "verification": "Independent internal mathematical referee and 13770 exact coefficient, angular factor, and arc checks.",
   "blockers": [
-    "The orbit-averaged neutral means, full seam, and complete physical stress-trace weight are unbounded by this argument."
+    "No estimate for typical Wilson exteriors, the radial/orbit-common covariance, or the actual normalized stress trace."
   ],
-  "next_step": "Test a source-dependent angular mechanism for the orbit-averaged neutral mean rather than another conditional innovation estimate.",
+  "next_step": "Reassess the orbit-common mechanism under actual Wilson exterior weighting; resume an independent manuscript rank batch next.",
   "evidence_paths": [
-    "continuation/2026-12-04-full-wilson-staple-orbit-score.md",
-    "continuation/verify-full-wilson-staple-orbit-score.mjs"
+    "continuation/2026-12-04-full-wilson-axial-angular-screening.md",
+    "continuation/verify-full-wilson-axial-angular-screening.mjs"
   ]
 }
