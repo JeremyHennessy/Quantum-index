@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-03T23:45:32.064Z",
-  "finished_utc": "2026-12-03T23:47:16.398Z",
-  "base_commit": "79a7eae8445fde0cf453ff28c084d908f65d51e1",
-  "disposition": "advance",
-  "priority": "C/D1: eliminate the actual private hinge jointly",
-  "summary": "Under the exact actual original Wilson two-link conditional law, the thermal-scale centred remote pairing reduces to the specified exterior quadratic |4a/7+b|², with local Lp comparison and the exact Gaussian noise constant 78/35. The retained exterior response, chosen complete Ψ and inverse moment remain unpriced.",
-  "verification": "Independent internal referee pass; 384 deterministic word, chart and Gaussian checks; actual exterior tails use the marked-action proof. No physical-scale or novelty claim.",
+  "started_utc": "2026-12-04T00:00:44.065Z",
+  "finished_utc": "2026-12-04T00:02:53.115Z",
+  "base_commit": "831be6a4a75306dd17db8fd046b1abbdfd0aa75a",
+  "disposition": "falsified",
+  "priority": "C/D1: test a universal Ward-contact reduction",
+  "summary": "The smooth dimension-six ambiguity allowed by local contracts is not contact-only in free Maxwell. Its mixed action-density kernel is exactly 144/(pi^4 |x|^10), including a positive zero-momentum spectral density down to zero. This falsifies the structural Ward-contact inference, not an actual interacting Wilson bound.",
+  "verification": "Independent internal referee derived the axial coefficient and Ward distinction. Exact integer checks of 72 restricted and 24 divergence contractions, three direction classes proving isotropy, and exact angular moment.",
   "blockers": [
-    "The error is at thermal precision only, not that of the physically normalized full source.",
-    "No fixed-physical-distance decay bound on the retained exterior square or exact identification with pinned Ψ."
+    "The Maxwell test is a comparator against a universal argument, not a compact Wilson or pinned trace computation.",
+    "A matched-source-specific identity or a relative physical estimate for the actual separated anchor remains missing."
   ],
-  "next_step": "Pivot from local eliminations alone: test a source-level exact cancellation or physically weighted comparison of retained mean contributions on the original full pinned scalar, with the two-loop residual as negative control.",
+  "next_step": "Extract an exact conjugacy or response identity for the matched terminal map, or test relative physical source control from the true separated anchor rather than reusing local smooth contracts.",
   "evidence_paths": [
-    "continuation/2026-12-03-wilson-adjacent-two-link-exterior.md",
-    "continuation/verify-wilson-adjacent-two-link-exterior.mjs",
-    "continuation/2026-12-03-wilson-combined-slot-mean-thermal-variance.md"
+    "continuation/2026-12-04-maxwell-ward-high-pass-contact-falsifier.md",
+    "continuation/verify-maxwell-ward-high-pass-contact.mjs",
+    "continuation/2026-12-03-pinned-native-section-contracts-do-not-force-divergence.md"
   ]
 }
