@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T12:30:02.559Z",
-  "finished_utc": "2026-12-04T12:31:27.155Z",
-  "base_commit": "19ff0786b9f3893455d9eb4d7776fa542780621e",
+  "started_utc": "2026-12-04T12:45:50.803Z",
+  "finished_utc": "2026-12-04T12:46:59.106Z",
+  "base_commit": "665033e28531326aa7ec6086c5cd89ebd79249f3",
   "disposition": "advance",
-  "priority": "C/D1: original full exterior Wilson loop contribution",
-  "summary": "Exact exterior loop energy admits a positive finite same-period spectral probe comparison with arbitrary uniform mesh-power accuracy and total probe weight near one. A strictly positive reversible transfer falsifies reduction to only the linear loop aggregate by reflection positivity.",
-  "verification": "Internal independent mathematical referee; 4660 combined floating-point scalar-approximation and exact reversible-kernel assertions.",
+  "priority": "C/D1: conditional screening of the complete Wilson exterior loop",
+  "summary": "The whole twelve-link probe support fluctuates jointly in the actual full-strength Wilson column. Its conditional covariance is superpolynomially small at fixed physical time separation, uniformly across both nonlinear resolvent scales.",
+  "verification": "Independent internal referee and 81 exact geometry and loop-closure assertions.",
   "blockers": [
-    "A common original-law spectral upper bound for the probes and the complete signed stress source remain unpaid."
+    "Ambient covariance of the shared exterior means and the full normalized physical stress-trace weight are not bounded."
   ],
-  "next_step": "Look for an interacting actual Wilson probe estimate uniform in the resolvent scale; do not treat a finite probe certificate as decay.",
+  "next_step": "Target the complete loop column's exterior mean under the ambient physical transfer rather than an additional local conditional innovation.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-exterior-loop-resolvent-spectral-certificate.md",
-    "continuation/verify-wilson-exterior-loop-resolvent-spectral-certificate.mjs"
+    "continuation/2026-12-04-actual-wilson-complete-loop-column-screening.md",
+    "continuation/verify-actual-wilson-complete-loop-column-screening.mjs"
   ]
 }
