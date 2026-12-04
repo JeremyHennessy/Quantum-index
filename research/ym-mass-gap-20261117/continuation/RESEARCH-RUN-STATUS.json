@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T12:15:02.681Z",
-  "finished_utc": "2026-12-04T12:15:47.209Z",
-  "base_commit": "5a06883d2ba1bb9556cdd642310114cc42584a5a",
-  "disposition": "falsified",
-  "priority": "C/D1: sufficiency of the connector divergence",
-  "summary": "The retained four-face score contains an exact undifferentiated exterior loop term. In the matched gauge-independent Maxwell control its nonzero algebraic tail survives the full projection and mixed terms, falsifying a divergence-only route.",
-  "verification": "Independent internal analysis of curl projection, differentiated kernel and Wick coefficient; 63232 exact chord and invariance assertions.",
+  "started_utc": "2026-12-04T12:30:02.559Z",
+  "finished_utc": "2026-12-04T12:31:27.155Z",
+  "base_commit": "19ff0786b9f3893455d9eb4d7776fa542780621e",
+  "disposition": "advance",
+  "priority": "C/D1: original full exterior Wilson loop contribution",
+  "summary": "Exact exterior loop energy admits a positive finite same-period spectral probe comparison with arbitrary uniform mesh-power accuracy and total probe weight near one. A strictly positive reversible transfer falsifies reduction to only the linear loop aggregate by reflection positivity.",
+  "verification": "Internal independent mathematical referee; 4660 combined floating-point scalar-approximation and exact reversible-kernel assertions.",
   "blockers": [
-    "The actual Wilson separated covariance of the loop term and its full signed native-stress pairing are not known."
+    "A common original-law spectral upper bound for the probes and the complete signed stress source remain unpaid."
   ],
-  "next_step": "Test a Wilson-specific original-law loop covariance bound at separated supports with the source normalization.",
+  "next_step": "Look for an interacting actual Wilson probe estimate uniform in the resolvent scale; do not treat a finite probe certificate as decay.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-exterior-loop-energy-maxwell-covariance.md",
-    "continuation/verify-wilson-exterior-loop-energy-maxwell-covariance.mjs"
+    "continuation/2026-12-04-wilson-exterior-loop-resolvent-spectral-certificate.md",
+    "continuation/verify-wilson-exterior-loop-resolvent-spectral-certificate.mjs"
   ]
 }
