@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T12:15:43.590Z",
-  "finished_utc": "2026-12-05T12:17:06.597Z",
-  "base_commit": "38fe3efed3c7ea5d325879864786332c4777bc64",
+  "started_utc": "2026-12-05T12:29:33.539Z",
+  "finished_utc": "2026-12-05T12:32:38.189Z",
+  "base_commit": "588f058208f35c28a19d278bd517446a3a92cbd1",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The actual fully activated Wilson strip exponentially suppresses the extreme histories that broke worst-boundary contraction. Uniform source-weighted tail with no coupling logarithm; separate arbitrary-position bound for periodic time. Typical neutral covariance remains open.",
-  "verification": "Separate internal referee; 32,000 exact quaternion identities, 5,304 flat wrap checks, 525 cyclic moment diagnostics.",
+  "priority": "Track B: mixed-cut counting and originality",
+  "summary": "Exact common-plane jet kernels translate pair and triple cutoffs to smaller degrees. The first depth detecting all single ranges is provably too shallow to certify conjectural full mixed saturation. Classical quintic explicitly credited; readiness stays B.",
+  "verification": "Separate internal referee; 1,200 exact plane, ten node incidence, and 4,800 finite shift/degree checks.",
   "blockers": [
-    "The complete normalized stress trace projected onto typical, coherently correlated exterior histories; no physical inverse moment yet."
+    "True moving mixed rank; originality of standalone project-specific theorem; Track A normalized low-energy weight still open."
   ],
-  "next_step": "Track B manuscript counting/originality next; for Track A, an actual connected inequality on typical exterior histories.",
+  "next_step": "Return to primary Track A and seek a typical-history connected estimate; for Track B, analyze the residual mixed jet kernel rather than treating separate injectivity as a global rank proof.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-filled-strip-source-weighted-temporal-tails.md"
+    "continuation/manuscript-partial-color/COMMON-PLANE-JET-KERNEL-2026-12-05.md"
   ]
 }

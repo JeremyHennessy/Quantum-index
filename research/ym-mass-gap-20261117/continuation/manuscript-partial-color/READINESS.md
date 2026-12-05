@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## Exact scope of the plane-jet shortcut — December 5
+
+The [common-plane jet analysis](COMMON-PLANE-JET-KERNEL-2026-12-05.md) identifies exactly which pair and triple directions vanish from the tests. Even the first depth that detects every direction separately lacks the capacity to certify the conjectural combined rank. The common quintic divisor is explicit prior art. No change to readiness B or to the frozen paper.
+
 ## Cox-ring shortcut ruled out — December 5
 
 [The new all-degree obstruction](COX-INITIAL-POWER-NONCOMMUTATION-2026-12-05.md) shows that taking the pair-weighted Cox initial ideal before adding the boundary powers can miss every exclusion and give the full ambient dimension. The exact moving quotient still needs the initial ideal of the combined constraints or an independent rank proof. No change to readiness B.
