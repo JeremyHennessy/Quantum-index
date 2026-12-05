@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-05-BRIDGE-TILT-SEPARATION.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-05-INTERACTING-STRIP.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -165,5 +165,7 @@
 **Finite-period ambient anisotropic bridge (Track A, internally checked):** [Periodic extension](2026-12-04-wilson-periodic-bridge-holonomy-bohr.md) keeps the closing Haar holonomies, bounds their spatial correlation and gives a full original-period positive spectral-window upper bound for centered slice multipliers at arbitrary temporal coupling with (1+βₜ)βₛ sufficiently small. Neither isotropic nor a δ-power/native moment bound.
 
 **Isotropic bridge reference falsifier (Track A, internally checked):** [One activated Wilson face](2026-12-05-wilson-isotropic-bridge-tilt-separation.md) yields TV tending to 1, linear relative entropy and exponentially large likelihood moments versus pinned independent kinetic bridges. No ambient full-action, physical threshold or D1 conclusion.
+
+**Interacting compact-strip benchmark (Track A, internally checked):** [Fixed-row weak-coupling covariance](2026-12-05-wilson-interacting-open-strip-neutral-covariance.md) retains shared-edge transmission and gives an explicit limiting covariance, length-uniform Gaussian upper envelope, and positive equal-time lower bound at every finite separation. No compact convergence uniform in row length, full-lattice exterior or D1 estimate. Scheduled receipt unchanged.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
