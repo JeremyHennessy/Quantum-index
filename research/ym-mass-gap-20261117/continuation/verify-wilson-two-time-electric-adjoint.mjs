@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3],a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2],a[0]*b[2]-a[1]*b[3]+a[2]*b[0]+a[3]*b[1],a[0]*b[3]+a[1]*b[2]-a[2]*b[1]+a[3]*b[0]];
+const inv=q=>[q[0],-q[1],-q[2],-q[3]];
+const conj=(a,b)=>mul(mul(a,b),inv(a)), path=(...xs)=>xs.reduce(mul);
+const pair=(a,b,c)=>a.slice(1).reduce((s,x,i)=>s+x*conj(b,c)[i+1],0);
+const imag=q=>[0,...q.slice(1)], pull=(a,v,b)=>path(a,v,inv(b));
+const units=[];
+for(let i=0;i<4;i++) for(const s of [-1,1]) units.push(Array.from({length:4},(_,j)=>i===j?s:0));
+for(let m=0;m<16;m++) units.push(Array.from({length:4},(_,j)=>(m>>j)&1?.5:-.5));
+let state=6712523;
+const q=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return units[Math.floor(state/2**32*24)];};
+let pullbacks=0,covariance=0,independent=0,sign=0,erased=0;
+for(let r=1;r<=8;r++) for(let j=0;j<512;j++){
+ const U=Array.from({length:r+2},q),tx=Array.from({length:r+1},q),ty=Array.from({length:r+1},q);
+ const gx=Array.from({length:r+2},q),gy=Array.from({length:r+2},q);
+ const hol=(s,u,t,v)=>path(u,v[s],inv(U[s+1]),inv(t[s]));
+ const A=imag(hol(0,U[0],tx,ty)), B=imag(hol(r,U[r],tx,ty));
+ const line=path(...tx.slice(0,r)), literal=pair(A,line,B);
+ assert.equal(pair(A,line,inv(B)), -literal||0);sign++;
+ const pulled=U.map((u,s)=>s?pull(path(...tx.slice(0,s)),u,path(...ty.slice(0,s))):u);
+ const a=imag(mul(pulled[0],inv(pulled[1]))),b=imag(mul(pulled[r],inv(pulled[r+1])));
+ assert.equal(pair(a,[1,0,0,0],b),literal);pullbacks++;
+ const Ug=U.map((u,s)=>pull(gx[s],u,gy[s]));
+ const tg=tx.map((u,s)=>pull(gx[s],u,gx[s+1])), vg=ty.map((u,s)=>pull(gy[s],u,gy[s+1]));
+ const Hg=s=>imag(path(Ug[s],vg[s],inv(Ug[s+1]),inv(tg[s])));
+ assert.equal(pair(Hg(0),path(...tg.slice(0,r)),Hg(r)),literal);covariance++;
+ assert.equal(units.reduce((v,g)=>v+pair(A,g,B),0),0);independent++;
+ if(literal!==0)erased++;
+}
+assert(erased>1000);
+console.log(JSON.stringify({pullbacks,covariance,independent,sign,nonzeroErased:erased}));

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T02:59:53.220Z",
-  "finished_utc": "2026-12-05T03:00:41.024Z",
-  "base_commit": "2b17ece9ccd4e456f1420bd0434dfbe5e1cf3a81",
+  "started_utc": "2026-12-05T03:15:21.700Z",
+  "finished_utc": "2026-12-05T03:16:27.470Z",
+  "base_commit": "c245a7ce4b605c04f6a5695fae5f6af069dcee75",
   "disposition": "advance",
-  "priority": "Track A/D1: signed one-step Wilson connector with actual time rungs",
-  "summary": "Proved an original-period two-sided soft-cut deletion bound for an actual noncentral SU(2) Wilson source whose connector goes to the later slice and comes back within one step. Native signed sign and both kinetic weights are retained; no bound on the retained neutral signal.",
-  "verification": "Independent internal referee; 70,480 exact gauge/weight checks and 1,024 numerical mixed-derivative checks. Incorrect unpulled late path disagrees in 2,927 exact cases.",
+  "priority": "Track A/D1: original-period surviving adjoint propagation of a literal temporal source",
+  "summary": "For the actual forward electric-face pair linked only by temporal transport, the normalized periodic expectation is a strictly negative sum of squared norms through the adjoint transfer sector; an intermediate singlet projection spuriously gives zero. Uniform raw thermal magnitude is at most three, without decay.",
+  "verification": "Independent internal referee reviewed the arbitrary nonwinding interval, strict sign and uniform ceiling. Fixture passed 16,384 exact quaternion checks, with 3,225 nonzero cases erased by independent color averaging.",
   "blockers": [
-    "A multi-step connector needs compatible intermediate gauge sectors; projecting its open factors independently is not justified.",
-    "Still no upper bound on the full normalized stress-trace spectral weight or its inverse-five-halves moment."
+    "No physical-time decay of the genuine source-weighted adjoint propagation is established.",
+    "No upper bound on the complete normalized neutral stress-trace spectral weight or its missing inverse moment."
   ],
-  "next_step": "Test the intermediate gauge projection on the shortest genuine two-step connector. First determine whether a charged transfer sector is indispensable; compare it with the source-weighted original-period budget before any generalization.",
+  "next_step": "Test whether the charged squared-norm source can be compared to the full signed trace without losing the normalization; if no such comparison is justified, return to interacting neutral propagation rather than extending a raw charged-channel model.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-rung-temporal-skew-soft-cut.md",
-    "continuation/verify-wilson-two-rung-temporal-skew.mjs"
+    "continuation/2026-12-05-wilson-two-time-electric-adjoint-insertion.md",
+    "continuation/verify-wilson-two-time-electric-adjoint.mjs"
   ]
 }
