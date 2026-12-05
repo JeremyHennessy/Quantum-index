@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T01:29:32.856Z",
-  "finished_utc": "2026-12-05T01:30:29.266Z",
-  "base_commit": "bfa21584d42bf25c30ea835abb3c9586c498b531",
+  "started_utc": "2026-12-05T01:45:33.937Z",
+  "finished_utc": "2026-12-05T01:46:46.417Z",
+  "base_commit": "06483128ff7fb7411c8446c3d7bd7a16a611bf62",
   "disposition": "advance",
-  "priority": "D1: original-site spatial mark, fixed SU(r) proper-color deletion",
-  "summary": "Native ordinary site plaquette marks retain quadratic soft-color leakage at their exact Wilson source times; enlargement by the fundamental Casimir radius suffices in fixed SU(r). A trivial-channel identity shows the compressed thermal multiplier itself can still have its full β prefactor.",
-  "verification": "Independent internal referee and 285,334 exact finite Casimir/cutoff checks; original period and frozen manuscript preserved.",
+  "priority": "D1: original-period literal temporal mark crossing a soft cut",
+  "summary": "A thermal SU(2) temporal plaquette crossing the original step has cut error bounded by a logarithm times squared soft leakage, without an explicit β prefactor. Fixed products of distinct links in one step pay a corresponding logarithmic power.",
+  "verification": "Separate internal referee, 147,000 exact signed matrix checks and 12,600 numerical Bessel checks. Original period and frozen manuscript verified unchanged.",
   "blockers": [
-    "Temporal plaquettes are marked kinetic kernels, not site multipliers.",
-    "Full normalized native stress pair, absolute low-frequency source weight, and the mass gap remain open."
+    "Thermal elementary source normalization is not the complete physical stress normalization.",
+    "Surviving neutral source weight and original inverse-five-halves moment are still open."
   ],
-  "next_step": "Derive an original-period cut-error bound for a temporal plaquette crossing an actual native cut, without replacing the marked kinetic operator by a spatial multiplier.",
+  "next_step": "Combine the actual spatial and temporal finite-regulator marks at the exact signed source level, test physical-normalization budgets and avoid inferring an absolute spectral bound from cut closeness alone.",
   "evidence_paths": [
-    "continuation/2026-12-05-native-site-plaquette-soft-cut-su-r.md",
-    "continuation/verify-native-site-plaquette-soft-cut-su-r.mjs"
+    "continuation/2026-12-05-native-temporal-plaquette-soft-cut-log-quadratic.md",
+    "continuation/verify-native-temporal-plaquette-soft-cut-log-quadratic.mjs"
   ]
 }
