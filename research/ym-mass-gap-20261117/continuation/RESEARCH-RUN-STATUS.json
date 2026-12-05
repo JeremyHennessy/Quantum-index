@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T09:29:55.798Z",
-  "finished_utc": "2026-12-05T09:31:40.400Z",
-  "base_commit": "d238bd977fc2b2f29732e6ddf55fddd6c0a266e7",
-  "disposition": "falsified",
-  "priority": "C/D1: crossed-distance neutral transfer in actual interacting Wilson strip",
-  "summary": "The fixed-strip compact vacuum weak-coupling limit has a crossover at time proportional to the square root of distance; the leading neutral scalar covariance vanishes on the scaled crossover, refuting a generic-power crossed-distance lower envelope. Physical-scale exterior remains unpaid.",
-  "verification": "Separate internal referee; 4,543 exact inverse-recurrence checks and 284 numerical diagnostics.",
+  "started_utc": "2026-12-05T09:45:14.455Z",
+  "finished_utc": "2026-12-05T09:47:19.305Z",
+  "base_commit": "a1e8d8b01f5f941569b3dc11e6b5a19f2d45512f",
+  "disposition": "advance",
+  "priority": "C/D1: drive complete native polynomial through one retained-field layer",
+  "summary": "One plaquette-disjoint growing layer admits a uniform polynomial conditional replacement for arbitrary fixed per-link degree, including repeated hits and the qualified physically normalized native source. No rare-field or independent-later-layer assumption.",
+  "verification": "Separate internal referee, 5,461 Haar word comparisons, 136 radial contraction checks, and 11,016 pole-power comparisons.",
   "blockers": [
-    "No uniform finite-coupling control of growing strips.",
-    "Neither normalized ambient stress nor low physical spectral weight follows."
+    "No upper bound on separated covariance of the full retained polynomial.",
+    "The exterior law after one conditional layer is coupled; its repeated elimination is unpaid."
   ],
-  "next_step": "Do not optimize the isolated strip. Test retained exterior dynamics directly with the complete native scalar rather than static or one-channel comparators.",
+  "next_step": "Test the newly produced retained polynomial against the interacting effective exterior action, not against independent layer marginals.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-strip-neutral-crossed-distance-cancellation.md",
-    "continuation/verify-wilson-strip-neutral-crossed-distance.mjs"
+    "continuation/2026-12-05-native-repeated-link-polynomial-elimination.md",
+    "continuation/verify-native-repeated-link-polynomial-elimination.mjs"
   ]
 }
