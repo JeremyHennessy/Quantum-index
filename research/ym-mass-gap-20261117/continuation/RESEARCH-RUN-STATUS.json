@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T08:44:39.742Z",
-  "finished_utc": "2026-12-05T08:46:34.575Z",
-  "base_commit": "91849b72d12bb2fdf359cd32f56a294e81d5d966",
-  "disposition": "advance",
-  "priority": "C/D1: full-strength spatial deletion and bare center overlap rate",
-  "summary": "Full deletion of arbitrary distinct spatial marks costs O(1+log(2+β)/N) per mark in log partition. The actual bare center overlap has leading exponent −βm with no fractional tilt loss. Center-even scalar decay is not implied.",
-  "verification": "Independent internal referee checked reflected boundary allocation and temporal forest; 761,856 exact combinatorial checks.",
+  "started_utc": "2026-12-05T08:59:48.107Z",
+  "finished_utc": "2026-12-05T09:01:22.875Z",
+  "base_commit": "34996249a958016aad7bd2a6dbe736a16baa9262",
+  "disposition": "falsified",
+  "priority": "C/D1: continuous Wilson overlap versus actual retained exterior",
+  "summary": "Opposite small-angle rotations on an arbitrary face-disjoint link family have a sharp original-law affinity exponent, even when the normalized midpoint is close to Wilson and both rotated exterior marginals coincide exactly. This falsifies inferring retained covariance suppression from that full-law affinity.",
+  "verification": "Independent internal referee; 19,208 exact quaternion checks and 14,280 numerical checks of weighted inequalities.",
   "blockers": [
-    "Center-even normalized native scalar and continuous exterior means remain uncontrolled.",
-    "Sign-erasure error for odd physical components still needs a quantitative normalization check."
+    "No upper bound on the actual connected covariance of the two exterior means.",
+    "The complete normalized stress source has not been controlled by such rotations."
   ],
-  "next_step": "Pivot from sign estimates to the actual continuous neutral exterior contribution in the center-even source.",
+  "next_step": "Leave conditional-overlap screening; test interactions when the retained exterior itself must transmit the neutral source, with a substantive manuscript originality batch in the next window.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-sharp-spatial-deletion-and-center-rate.md",
-    "continuation/verify-wilson-sharp-spatial-deletion.mjs"
+    "continuation/2026-12-05-wilson-continuous-rotation-midpoint-obstruction.md",
+    "continuation/verify-wilson-continuous-rotation-midpoint.mjs"
   ]
 }
