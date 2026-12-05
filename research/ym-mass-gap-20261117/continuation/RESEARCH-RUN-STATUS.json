@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T02:45:00.337Z",
-  "finished_utc": "2026-12-05T02:46:16.590Z",
-  "base_commit": "b77154bc1b986c83729cf68f96c8e2e1ac828feb",
+  "started_utc": "2026-12-05T02:59:53.220Z",
+  "finished_utc": "2026-12-05T03:00:41.024Z",
+  "base_commit": "2b17ece9ccd4e456f1420bd0434dfbe5e1cf3a81",
   "disposition": "advance",
-  "priority": "Track B: exact prior-art overlap and quantitative kinetic dressing obstruction",
-  "summary": "Primary literature already contains the same transported color observable after exact SU(2) specialization. A bounded one-link multiplier of fixed bandwidth nevertheless has unbounded conjugation by the Wilson kinetic half-power, so a genuine weighted estimate is required. Originality of the finite-period nonreducing deletion bound is not established.",
-  "verification": "Separate internal review, theorem/equation-level primary-source comparison and 41,920 exact finite fixture checks. Frozen manuscript unchanged.",
+  "priority": "Track A/D1: signed one-step Wilson connector with actual time rungs",
+  "summary": "Proved an original-period two-sided soft-cut deletion bound for an actual noncentral SU(2) Wilson source whose connector goes to the later slice and comes back within one step. Native signed sign and both kinetic weights are retained; no bound on the retained neutral signal.",
+  "verification": "Independent internal referee; 70,480 exact gauge/weight checks and 1,024 numerical mixed-derivative checks. Incorrect unpulled late path disagrees in 2,927 exact cases.",
   "blockers": [
-    "No exhaustive priority determination for the quantitative noncentral deletion estimate.",
-    "Track A still lacks a bound for the complete normalized native stress pair and surviving neutral weight."
+    "A multi-step connector needs compatible intermediate gauge sectors; projecting its open factors independently is not justified.",
+    "Still no upper bound on the full normalized stress-trace spectral weight or its inverse-five-halves moment."
   ],
-  "next_step": "Return to Track A: take one actual time-crossing connector and keep its relative kinetic matrix weights on the original clock.",
+  "next_step": "Test the intermediate gauge projection on the shortest genuine two-step connector. First determine whether a charged transfer sector is indispensable; compare it with the source-weighted original-period budget before any generalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/NONCENTRAL-MARKED-DELETION-PRIOR-ART-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-noncentral-mark-prior-art.mjs"
+    "continuation/2026-12-05-wilson-two-rung-temporal-skew-soft-cut.md",
+    "continuation/verify-wilson-two-rung-temporal-skew.mjs"
   ]
 }
