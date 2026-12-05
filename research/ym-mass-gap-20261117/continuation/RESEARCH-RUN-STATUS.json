@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T05:00:26.627Z",
-  "finished_utc": "2026-12-05T05:01:37.352Z",
-  "base_commit": "fd94fb47b7d923eb88ca9d79692c44ecdc051e53",
+  "started_utc": "2026-12-05T05:14:50.328Z",
+  "finished_utc": "2026-12-05T05:15:45.440Z",
+  "base_commit": "41362420ff0516d68baca9f22948c0cb6e7f0d81",
   "disposition": "advance",
-  "priority": "Track A/C: source-local cancellation of full-strength Wilson pendant pulses",
-  "summary": "Peeled an arbitrary eligible pendant-pulse forest in the actual period, with a relative marginal error independent of background size or pulse strength. This removes a class of spectator normalization costs but does not control repeated edges, cycles, or the neutral core.",
-  "verification": "Separate internal referee plus 5,328 exact compact fixture comparisons, including signed expectations and staggered pulse times.",
+  "priority": "Track A/C: source-local elimination and sharp heat crossover for a repeated private Wilson track",
+  "summary": "An actual two-pulse private track yields a single positive convolution factor without charging the dense neighbor background. At full coupling its effective horizontal heat clock is (d+2)/β: long returns cancel uniformly, while adjacent returns have exponential pointwise twist contrast with exact rate 3/2. No typical-field neutral-decay estimate follows.",
+  "verification": "Independent internal referee, 13,824 exact finite convolution checks and 18,721 numerical angular checks.",
   "blockers": [
-    "The cyclic or repeated-track core is not peelable and can carry genuine neutral correlation.",
-    "No source-weighted decay bound on the complete physically normalized stress trace."
+    "Need a source-weighted law for short repeated coherent returns, not a pointwise projection.",
+    "The complete normalized stress-trace moment and neutral physical separation remain open."
   ],
-  "next_step": "Test the smallest nonpeelable structure, a repeated-edge core next to an already activated background. Seek a connected source-local ratio or a precise obstruction, not another global normalization estimate.",
+  "next_step": "Test the short-repeat conditioned likelihood against actual nonflat Wilson side and background laws; distinguish a large rare contrast from a typical contribution before changing the physical argument.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-pendant-pulse-relative-normalization.md",
-    "continuation/verify-wilson-pendant-pulse-relative-normalization.mjs"
+    "continuation/2026-12-05-wilson-repeated-pendant-heat-crossover.md",
+    "continuation/verify-wilson-repeated-pendant-heat-crossover.mjs"
   ]
 }
