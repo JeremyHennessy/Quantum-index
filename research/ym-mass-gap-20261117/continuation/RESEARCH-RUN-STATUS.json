@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T15:15:27.510Z",
-  "finished_utc": "2026-12-05T15:17:59.086Z",
-  "base_commit": "19e165182c9f20eb6739338cd24e1c4c934741fb",
-  "disposition": "advance",
-  "priority": "Track A / D1: source-specific soft planar response of the actual compact transfer",
-  "summary": "On a genuinely coupled growing planar Wilson square, the matched signed spatial–temporal quadratic source suppresses mesoscopic soft weight from b^-4 to b^-8, with explicit positive limits and no claim of gap. This distinguishes source overlap from the existence of soft modes.",
-  "verification": "Independent internal referee passed exact one-step mark, Gaussian Wick coefficient, soft scaling and weighted compact comparison. Diagnostic quadrature and scaling checks passed.",
+  "started_utc": "2026-12-05T15:30:21.991Z",
+  "finished_utc": "2026-12-05T15:32:33.650Z",
+  "base_commit": "1f462905c6caf5d618617bfc8e8dddd9891b22d6",
+  "disposition": "falsified",
+  "priority": "Track A / D1: polarization and localization test for the planar source cancellation",
+  "summary": "Exact two-polarization Maxwell spectral densities show the matched subtraction cannot give generic localized low-energy suppression: both spatially localized channels have the same leading Ω^7 density. Even optimized real scalar retuning at nonzero timelike ratio cannot remove the leading weight.",
+  "verification": "Independent internal referee passed signs, normalization and limits. Diagnostics: 601 polarization tests, 30300 kinematic and 30300 optimization checks, 301 exact radial identities.",
   "blockers": [
-    "Planar spatial section still shrinks physically; vacuum-only result and specified quadratic source, not the original-period literal 4D stress trace. Inverse moment remains open."
+    "A Wilson-specific interacting bound for the full normalized stress trace and the missing inverse moment remain open. The free energy-momentum density is not the interacting invariant-mass measure."
   ],
-  "next_step": "Test which coefficients or angular structures of the complete signed native stress source preserve or defeat this cancellation before attempting physical-scale source transfer.",
+  "next_step": "Pivot from trying to port the planar subtraction generically. Study the actual native source's first nonzero transverse frequency coupling under Wilson-specific interacting magnetic dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-planar-matched-quadratic-soft-source.md",
-    "continuation/verify-wilson-planar-matched-quadratic-soft-source.mjs"
+    "continuation/2026-12-05-maxwell-polarized-local-matched-source-obstruction.md",
+    "continuation/verify-maxwell-polarized-local-matched-source-obstruction.mjs"
   ]
 }
