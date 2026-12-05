@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T00:59:41.956Z",
-  "finished_utc": "2026-12-05T01:00:52.777Z",
-  "base_commit": "f010ed69a6f91214bc1d888ad4b5b7899ba0a2ed",
+  "started_utc": "2026-12-05T01:15:36.313Z",
+  "finished_utc": "2026-12-05T01:16:39.051Z",
+  "base_commit": "84921b6e8b8bd43899afa5cfa1964b122d0896bc",
   "disposition": "advance",
-  "priority": "Track B: original-period noncommuting Wilson deletion; Track A source-weighting control",
-  "summary": "Coherent trace deletion at arbitrary ordered cuts is bounded by 2S/(1+S) using original-period Gibbs losses. A single bounded mark obeys a square-root budget; two centered marks at distinct cuts fail that budget in an exact finite control.",
-  "verification": "Separate internal adversarial referee and 16,240 exact finite rational checks. Classical sequential-measurement ingredients attributed. Frozen manuscript unchanged.",
+  "priority": "D1 / Wilson mark-conditioned cut costs (restricted actual auxiliary midpoint)",
+  "summary": "A collocated Wilson midpoint plaquette changes each active proper-subset highest weight by at most one. Swallowing that layer gives quadratic leakage for the exact original-period marked step without requiring a blank between cut and mark.",
+  "verification": "Separate internal referee check and 27,456 exact geometry, algebra and projector fixture checks. Frozen manuscript unchanged.",
   "blockers": [
-    "The normalized Wilson stress pair needs actual source-weighted cut costs. The new unmarked estimate does not give an absolute interacting neutral low-frequency upper bound.",
-    "The exact theorem's originality is not established."
+    "The supported source is an auxiliary midpoint plaquette, not the native complete physically normalized stress source.",
+    "No absolute low-frequency weight or ambient neutral covariance bound."
   ],
-  "next_step": "Return to Track A: test a source-weighted cut cost for separated interacting magnetic marks, with the centered two-mark comparator as a mandatory falsifier.",
+  "next_step": "Test a genuine native-source component at the original site cut, keeping the shifted soft sectors and pricing kinetic transport without an unproved modular envelope.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ORIGINAL-PERIOD-PROJECTION-DISK-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-original-period-projection-disk.mjs"
+    "continuation/2026-12-05-wilson-collocated-plaquette-soft-cut.md",
+    "continuation/verify-wilson-collocated-plaquette-soft-cut.mjs",
+    "continuation/2026-12-05-original-period-two-source-conditioned-deletion.md"
   ]
 }
