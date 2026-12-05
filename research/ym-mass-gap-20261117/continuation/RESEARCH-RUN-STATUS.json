@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T10:15:37.565Z",
-  "finished_utc": "2026-12-05T10:17:34.488Z",
-  "base_commit": "14d61bb8008a6ffad6cea4ce6287e935bf05647d",
-  "disposition": "advance",
-  "priority": "C/D1: source-weighted actual exterior comparison at full likelihood tilt",
-  "summary": "Exact retained star Taylor remainders satisfy a joint full-tilt log moment O(M/β^J), including rare zero-staple cases, and give a normalized source-weighted comparison while preserving higher-body interactions.",
-  "verification": "Separate internal referee checked all-field and full-tilt estimates; 255 orthant checks, 960 exact layer-cake tests, 576 numerical Bessel checks.",
+  "started_utc": "2026-12-05T10:30:30.384Z",
+  "finished_utc": "2026-12-05T10:33:22.792Z",
+  "base_commit": "8922e3b21322a6ac3385ae967cf5b780f3c61981",
+  "disposition": "falsified",
+  "priority": "Track B: theorem-level Cox initial-power audit",
+  "summary": "For an admissible family of pair-weighted term orders, taking the Cox initial ideal before imposing known boundary powers keeps every degree-nD standard monomial. A true pair cut already removes cubic-order dimension at the equal-quarter cutoff. Thus the shortcut cannot yield the true mixed rank.",
+  "verification": "Separate internal referee; exact graded coefficient-rank fixture at n=3 and n=4, backed by an all-degree spanning proof using the credited classical degree-one theorem.",
   "blockers": [
-    "The volume and physical-normalization cost remains unpaid at logarithmic coupling on fixed physical boxes.",
-    "No upper bound on ambient normalized stress covariance."
+    "No exact rank for general growing mixed cuts.",
+    "No general priority or physical mass-gap claim."
   ],
-  "next_step": "Track B next substantive batch: compare growing mixed-cut constraints with the closest invariant-ideal precedents. Then return to connected, rather than absolute extensive, Wilson remainder control.",
+  "next_step": "Return to Track A: replace the extensive full-tilt action comparison with a connected source-weighted response bound that does not charge spectator volume.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-retained-star-full-tilt-remainder.md",
-    "continuation/verify-wilson-retained-star-full-tilt-remainder.mjs"
+    "continuation/manuscript-partial-color/COX-INITIAL-POWER-NONCOMMUTATION-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-cox-initial-power-noncommutation.mjs"
   ]
 }

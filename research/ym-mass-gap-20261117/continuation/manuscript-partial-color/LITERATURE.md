@@ -125,3 +125,8 @@ See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2
 - [Unequal star plus two triple cuts](UNEQUAL-STAR-PLUS-TWO-TRIPLE-DIRECTNESS-2026-12-05.md): independently checked common capped derivative criterion extends the seven-cut direct sum to growing unequal labels and cutoffs. Classical bracket and binary jet inputs credited; no all-family or priority claim.
 
 - [Signed Segre character audit](EQUIVARIANT-SEGRE-AMBIENT-CHARACTER-AUDIT-2026-12-05.md): HMSV arXiv:0710.5916 §2.1 identifies the signed outer carrier action; the equivariant Hilbert series and ambient-sector bias are direct consequences, independently checked. They do not determine the moving-power cut quotient or actual rank.
+
+
+## December 5: initial ideals and moving boundary powers
+
+[Castravet, Notations 1.2–1.3](https://arxiv.org/pdf/0705.0070#page=2), [Bernal Guillén–Maclagan, Theorem 1.1](https://arxiv.org/pdf/1712.08193#page=1), and [Howard–Millson–Snowden–Vakil, Theorem 1.2](https://arxiv.org/pdf/0909.3230#page=2) are established inputs for the [pair-weighted initial-power obstruction](COX-INITIAL-POWER-NONCOMMUTATION-2026-12-05.md). The obstruction is an application to the particular moving quotient, not a new Cox presentation or proof that another term order cannot work. The known Cox initial ideal by itself cannot be substituted for the simultaneous boundary-power quotient in this order: it misses even the leading loss. Exact mixed syzygies and originality of the wider manuscript remain unresolved.

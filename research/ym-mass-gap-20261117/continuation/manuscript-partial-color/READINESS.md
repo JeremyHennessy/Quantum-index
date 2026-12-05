@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## Cox-ring shortcut ruled out — December 5
+
+[The new all-degree obstruction](COX-INITIAL-POWER-NONCOMMUTATION-2026-12-05.md) shows that taking the pair-weighted Cox initial ideal before adding the boundary powers can miss every exclusion and give the full ambient dimension. The exact moving quotient still needs the initial ideal of the combined constraints or an independent rank proof. No change to readiness B.
+
 ## Symmetry bias in the lower certificate — December 5
 
 [This checked calculation](QUARTER-VIRTUAL-SYMMETRY-SECOND-ORDER-2026-12-05.md) measures how the guaranteed survivor multiplicities shift by symmetry as the carrier label grows. The two contributing classes are single and triple transpositions; the single-transposition term depends on both the carrier parity and the rounded cutoff parity. The exact mixed-cut rank and originality remain unresolved. No change to the frozen paper or readiness B.
