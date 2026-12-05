@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T15:44:31.904Z",
-  "finished_utc": "2026-12-05T15:46:23.369Z",
-  "base_commit": "8dbd1187f486c3e371fe53da06da9a4cdb61972d",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "On the original mesoscopic planar SU(2) Wilson vacuum, the true fixed-Haar common log-coupling derivative has nonzero soft-window susceptibility and gives four times the leading magnetic marked weight, not the four-power gain of the opposed mark. The vacuum fidelity metric tends to 3/8 per face. No result at fixed physical scale or for the complete native trace.",
-  "verification": "Separate internal mathematical referee on fixed-Haar derivative, normalization, resolved compact eigenvector and marked comparison; 1,440 numerical amplitude checks, four Gaussian quadratures and 450 mesh assertions.",
+  "started_utc": "2026-12-05T15:59:53.868Z",
+  "finished_utc": "2026-12-05T16:01:59.687Z",
+  "base_commit": "77d9812c5505f1b060e522e82c9ec20f3a155de5",
+  "disposition": "advance",
+  "priority": "Track B: exact critical mixed-filter node defect",
+  "summary": "At n=32, the first critical grading, the actual 25-cut soft sum has zero intersection with the common order-six plane-jet kernel. Both possible node components are absent. This is not the full rank or an all-size result.",
+  "verification": "Separate internal mathematical referee plus rank 15 in two exact prime-field certificates using different factor partitions. Frozen manuscript unchanged.",
   "blockers": [
-    "Complete native signed trace, retained exterior means, and original-period low physical-frequency source weight remain uncontrolled."
+    "Critical gradings n=32L with L≥2, full mixed rank, and independent originality assessment remain open.",
+    "The primary four-dimensional normalized trace moment is unchanged."
   ],
-  "next_step": "Pivot from formal source cancellation to source-local interacting magnetic dynamics of the retained neutral sector.",
+  "next_step": "Return to Track A: test source-local magnetic transmission with the full retained exterior covariance.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-planar-log-coupling-fidelity.md",
-    "continuation/verify-planar-log-coupling-fidelity.mjs"
+    "continuation/manuscript-partial-color/CRITICAL-N32-PLANE-JET-KERNEL-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-critical-n32-plane-jet-kernel.mjs"
   ]
 }
