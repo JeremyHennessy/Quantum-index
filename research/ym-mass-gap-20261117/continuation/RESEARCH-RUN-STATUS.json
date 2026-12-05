@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T05:14:50.328Z",
-  "finished_utc": "2026-12-05T05:15:45.440Z",
-  "base_commit": "41362420ff0516d68baca9f22948c0cb6e7f0d81",
+  "started_utc": "2026-12-05T05:29:50.903Z",
+  "finished_utc": "2026-12-05T05:31:00.873Z",
+  "base_commit": "e7491dcea34e09a4a28608cff8f15cc678dc5081",
   "disposition": "advance",
-  "priority": "Track A/C: source-local elimination and sharp heat crossover for a repeated private Wilson track",
-  "summary": "An actual two-pulse private track yields a single positive convolution factor without charging the dense neighbor background. At full coupling its effective horizontal heat clock is (d+2)/β: long returns cancel uniformly, while adjacent returns have exponential pointwise twist contrast with exact rate 3/2. No typical-field neutral-decay estimate follows.",
-  "verification": "Independent internal referee, 13,824 exact finite convolution checks and 18,721 numerical angular checks.",
+  "priority": "Track A/C: actual typical-field short-return likelihood obstruction",
+  "summary": "Two adjacent full-strength pulses produce a retained-law total variation change bounded away from zero even on ordinary thermal shells, with both true interacting Wilson sides and a free neighbor crossing ring. Not a dense-background or normalized physical-trace result.",
+  "verification": "Independent internal referee and 484 numerical local-kernel checks. Main lower bound is analytical on the true period.",
   "blockers": [
-    "Need a source-weighted law for short repeated coherent returns, not a pointwise projection.",
-    "The complete normalized stress-trace moment and neutral physical separation remain open."
+    "No established typical short-return comparison for a neighbor already inside a dense active core.",
+    "The complete signed, physically normalized stress-trace covariance remains unbounded at fixed physical separation."
   ],
-  "next_step": "Test the short-repeat conditioned likelihood against actual nonflat Wilson side and background laws; distinguish a large rare contrast from a typical contribution before changing the physical argument.",
+  "next_step": "Use the independently verified short-return likelihood to test a source-conditioned cancellation rather than further raw total variation. Allocate the next batch to Track B before pursuing another local mark.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-repeated-pendant-heat-crossover.md",
-    "continuation/verify-wilson-repeated-pendant-heat-crossover.mjs"
+    "continuation/2026-12-05-wilson-short-repeat-thermal-likelihood-floor.md",
+    "continuation/verify-wilson-short-repeat-thermal-likelihood-floor.mjs"
   ]
 }
