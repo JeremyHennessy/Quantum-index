@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T19:30:12.472Z",
-  "finished_utc": "2026-12-05T19:31:20.684Z",
-  "base_commit": "974af193f989965665b44af7fb8caaaac81eebe0",
+  "started_utc": "2026-12-05T19:45:20.248Z",
+  "finished_utc": "2026-12-05T19:46:29.584Z",
+  "base_commit": "fc41b3c64e25be3a432ff8257ee182b7e5e808eb",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Identified a connected m^-2 compact response between distant prescribed unbalanced increments on the closed seam; balancing removes the cycle term in the limiting kernel without removing the time-zero chord.",
-  "verification": "Separate internal review and 16,506 resolvent, 4,159 floor and 8,253 balanced numerical checks.",
+  "summary": "Certified literal crossing-energy covariances on the compact closed seam. The time-even sum retains a connected m^-2 term; the time-odd difference loses that term at the prescribed flat side profiles.",
+  "verification": "Separate internal reviewer passed; 30,836 covariance block and 14,612 energy checks.",
   "blockers": [
-    "No known balance condition for the complete stress trace.",
-    "The physical-scale signed ambient overlap and missing inverse moment are open."
+    "No identification of the physical native stress source with the tested time-odd direction.",
+    "Actual ambient decay and missing inverse spectral moment remain open."
   ],
-  "next_step": "Seek a source-specific identity or interacting ambient estimate for the collective cycle component; do not identify chosen balanced comparisons with the native stress trace.",
+  "next_step": "Next manuscript cycle: internally verify the new odd-residue two-point argument. In Track A, investigate native overlap or pivot away from flat seam parity.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-closed-seam-connected-floor.md",
-    "continuation/verify-wilson-closed-seam-connected-floor.mjs"
+    "continuation/2026-12-05-wilson-closed-seam-literal-energy.md",
+    "continuation/verify-wilson-closed-seam-literal-energy.mjs"
   ]
 }
