@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T23:30:26.870Z",
-  "finished_utc": "2026-12-05T23:31:46.720Z",
-  "base_commit": "eda671a4a3b3eac9fbf4e78aea81b232b1980bd6",
+  "started_utc": "2026-12-05T23:44:51.670Z",
+  "finished_utc": "2026-12-05T23:46:06.754Z",
+  "base_commit": "e4c47b09fd7fe31b01ae522cfbe593ff7cfb596a",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Established an actual selected native relative covariance asymptotic in a growing microscopic window and sharpened inversion-even proxy defect rates to d^-10 and d^-12 up to the true-law chart remainder.",
-  "verification": "Separate internal review of uniform centered comparison, independent offset difference operators and scaling quantifiers. Fixture checked 140 continuum tensor/cancellation diagnostics.",
+  "summary": "Isolated the actual retained harmonic energy covariance and proved an additional cancellation of the leading averaged harmonic–Gaussian cross term in a centered compatible cavity, improving the microscopic chart remainder.",
+  "verification": "Separate internal review of covariance split, independent chart relabeling, color-contracted symmetry, and offset cancellation; exact integer diagnostic on 24,576 group terms and 192 off-contact tensors.",
   "blockers": [
-    "The chart remainder is not source-weighted at fixed physical separation.",
-    "Same leading law in massless Gaussian theory; no inverse spectral moment or mass gap."
+    "Retained harmonic energy covariance across physically separated cavities remains open.",
+    "The result remains at thermal microscopic normalization; no inverse-5/2 moment or mass gap."
   ],
-  "next_step": "Find a source-weighted estimate on the correlated exterior remainder rather than another Gaussian multipole refinement.",
+  "next_step": "Seek source-weighted control of the actual retained energy covariance between distinct cavities; reserve the next manuscript batch for scaling along n=32L.",
   "evidence_paths": [
-    "continuation/2026-12-05-native-relative-mesoscopic-inversion-tail.md",
-    "continuation/verify-native-mesoscopic-inversion-tail.mjs"
+    "continuation/2026-12-05-native-symmetric-harmonic-cross-cancellation.md",
+    "continuation/verify-native-harmonic-cross-trace-cancellation.mjs"
   ]
 }
