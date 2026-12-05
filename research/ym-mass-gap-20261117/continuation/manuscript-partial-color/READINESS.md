@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## All-size survival by symmetry — December 5
+
+The [independent character audit](INDEPENDENT-QUARTER-CHARACTER-AUDIT-2026-12-05.md) proves that every one of the eleven permutation-symmetry types has surviving invariant directions for each equal highest weight n≥25 after applying all 25 quarter-cutoff filters. It reproduces the earlier symmetry obstruction list and sharpens the strict bare character positivity threshold to n≥41. It does not count the survivors exactly, rule out extra relations, establish scientific originality, or measure physical energy. The frozen manuscript and readiness B are unchanged.
+
 ## Latest research in plain language — December 4
 
 We have now counted exactly how many mathematical directions survive **all 25 pair and triple filters** at five particular finite sizes. At highest weight 16, 630 of 2,465 directions survive; at highest weight 20, 2,266 of 4,641 survive. In both of these tests the established matching relations account for the entire kernel of the cut-range sum map. At smaller tested sizes there are additional relations. See the [complete finite-family calculation and reproducible exact arithmetic](EXACT-FULL-25-CUT-FINITE-RANKS-2026-12-04.md). This new additive result awaits separate internal mathematical review. It is not a proof for growing labels, a physical population count, or a change to the frozen manuscript or its published bounds.
