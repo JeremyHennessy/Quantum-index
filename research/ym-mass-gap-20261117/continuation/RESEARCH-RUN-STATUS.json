@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T19:00:43.178Z",
-  "finished_utc": "2026-12-05T19:01:49.434Z",
-  "base_commit": "6d0eddac15d837998aad8ccd1b2fc9eb552304dd",
+  "started_utc": "2026-12-05T19:15:27.791Z",
+  "finished_utc": "2026-12-05T19:17:06.282Z",
+  "base_commit": "f5fadfaa03364e84794dd3c8f904790c5dca943f",
   "disposition": "advance",
-  "priority": "Track B: complete mixed-cut plane jets",
-  "summary": "Extended the uniform critical detection theorem to n=32L+22, and isolated the only possible defect on n=32L+11 to one five-dimensional irreducible. Neither the full rank nor originality is established.",
-  "verification": "Separate internal mathematical review; 3,000 critical grades, 400 ordered triple pairs and 900 complement identities checked.",
+  "priority": "C/D1",
+  "summary": "Established a joint positive-energy exponential bound for actual open-sided Wilson cylinders with arbitrary original periods. The bound pays disk overlaps but does not turn positive plaquette energy into coherent circulation cancellation.",
+  "verification": "Separate internal referee checked positive transfer and Gauss projection, original trace and overlap. Exact proxy: 1,260 trace comparisons, 7,997 noncommuting factor pairs.",
   "blockers": [
-    "The five-dimensional odd residue is not eliminated.",
-    "Full mixed-cut rank, priority and the physical mass gap remain open."
+    "Positive disk subdivision still pays the full coherent area threshold.",
+    "No signed physically normalized stress-trace decay or inverse moment."
   ],
-  "next_step": "Return to the primary neutral-sector research next; on the next manuscript cycle test the second diagonal derivatives on the odd residual or compute the actual n=11 intersection.",
+  "next_step": "Pivot from positive energy to a signed, connected neutral response; test what is actually left after shared exterior and reference means cancel.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-critical-plane-jet-residue-classes.mjs"
+    "continuation/2026-12-05-wilson-open-side-joint-energy-moment.md",
+    "continuation/verify-wilson-open-side-joint-energy-moment.mjs"
   ]
 }
