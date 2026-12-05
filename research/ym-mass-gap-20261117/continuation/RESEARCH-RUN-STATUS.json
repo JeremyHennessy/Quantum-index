@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T20:29:31.091Z",
-  "finished_utc": "2026-12-05T20:31:15.094Z",
-  "base_commit": "6e0c6fb59493813c8b9761fcb25b372a51f63903",
-  "disposition": "falsified",
+  "started_utc": "2026-12-05T20:44:30.664Z",
+  "finished_utc": "2026-12-05T20:45:49.131Z",
+  "base_commit": "14226f56e1b30e5a14a58cb0da4880087e50cb1a",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Computed the exact single-square compact Wilson bridge rate for an individual weakened kinetic face; the conditional moment is exponentially large near antipodal endpoints despite the uniform operator-form bound.",
-  "verification": "Separate internal referee; 600 minimizers, 600 rate inequalities and 600,600 finite grid comparisons.",
+  "summary": "Bounded the actual original-period Gibbs-weighted antipodal bridge contribution exponentially on the genuine one-square Wilson transfer, uniformly in compatible N, despite the conditional moment blow-up.",
+  "verification": "Separate internal review; 16 actual one-square transfer quadrature checks, diagnostic only.",
   "blockers": [
-    "No actual source-weighted probability bound for rare bridge anchors or complete signed native response.",
-    "Fixed physical separation and the inverse spectral moment remain open."
+    "No native source-weighted bound for the full physical geometry.",
+    "Fixed physical separation and inverse moment remain open."
   ],
-  "next_step": "Use the actual bridge endpoint weights or a separated source norm rather than pointwise form-to-bridge domination.",
+  "next_step": "Next manuscript cycle: determine the n=11 intersection by exact algebra. Later Track A: move beyond one-square hypotheses using a justified separated native source norm.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-single-square-bridge-price.md",
-    "continuation/verify-wilson-single-square-bridge-price.mjs"
+    "continuation/2026-12-05-wilson-original-period-bridge-weight.md",
+    "continuation/verify-wilson-original-period-bridge-weight.mjs"
   ]
 }
