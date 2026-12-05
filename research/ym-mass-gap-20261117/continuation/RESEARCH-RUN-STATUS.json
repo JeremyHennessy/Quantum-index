@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T07:00:47.751Z",
-  "finished_utc": "2026-12-05T07:02:15.726Z",
-  "base_commit": "db179ac6120f7696d0221e345a209c289a91b44c",
+  "started_utc": "2026-12-05T07:14:46.668Z",
+  "finished_utc": "2026-12-05T07:16:25.158Z",
+  "base_commit": "f61590609d07f1d93de5ccec8502bb443c1b96b7",
   "disposition": "advance",
-  "priority": "C/D1: literal Wilson temporal quartic and its surviving exterior angular term",
-  "summary": "Exact entire-slab elimination preserves the temporal quartic in separated pairings. Its compensated leading exterior angular dispersion differs on two exteriors with identical full temporal-link Gibbs bath.",
-  "verification": "Separate internal referee checked exact geometry, moments and coherent control; fixture passed 768 symbolic, 192 coherent pair, and 17,496 layout checks.",
+  "priority": "D1: nonzero contact subtraction in a physical-window variance budget",
+  "summary": "Proved a volume-uniform local fourth-chaos variance floor for each temporal quartic star. This conditional contact variance is absent from the exact separated physical pairings; the surviving retained variance can replace the full variance in the finite-period spectral bound.",
+  "verification": "Independent internal review of the conditional limit, fourth-order orthogonality, weighted bath factorization and scope; 23 exact Gaussian checks and 450 exact variance checks.",
   "blockers": [
-    "No ambient covariance estimate for the retained dispersion or signed spatial–temporal sum.",
-    "The O(beta^-1) simplification does not by itself pay physical normalization; no stronger inverse moment."
+    "No bound on the physically amplified retained variance or its decay at fixed physical separation.",
+    "No full signed stress-trace or missing inverse-moment bound."
   ],
-  "next_step": "Test a genuinely separated signed-source inequality using the exact retained expression (rather than improving local bath precision), or pivot if the collective exterior obstruction repeats.",
+  "next_step": "Pivot from local star elimination to an actual magnetic low-physical-band source estimate or its verified falsification; the retained exterior obstruction persists after contact subtraction.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-full-slab-quartic-exterior-dispersion.md",
-    "continuation/verify-wilson-full-slab-quartic-exterior-dispersion.mjs"
+    "continuation/2026-12-05-wilson-quartic-contact-variance-budget.md",
+    "continuation/verify-wilson-quartic-contact-variance-budget.mjs"
   ]
 }
