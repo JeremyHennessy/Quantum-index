@@ -117,3 +117,5 @@ Additional actual-transfer one-loop comparator: [Narayanan–Wolff, hep-lat/9502
 ### Transported noncentral marks and kinetic dressing
 
 See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2026-12-05.md): the transported color observable has exact antecedents and the original-period proper-color deletion estimate remains a potential extension, not a priority claim.
+
+- [Projection prior art and sharp two-mark Gibbs modulus](TWO-MARK-GIBBS-MODULUS-PRIORITY-AUDIT-2026-12-05.md): Gao/O’Donnell–Venkateswaran and detectability-lemma scope; standard Hölder gives the optimal generic marked-loss exponent at commuting cuts, not short-arc uniformity. The actual Wilson-specific signed estimates remain originality-unresolved.
