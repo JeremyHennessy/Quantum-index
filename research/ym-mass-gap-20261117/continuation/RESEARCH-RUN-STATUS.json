@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T06:00:18.505Z",
-  "finished_utc": "2026-12-05T06:01:32.218Z",
-  "base_commit": "c447054e38aa1f9987bcc672c069cf8e80865b49",
+  "started_utc": "2026-12-05T06:15:03.963Z",
+  "finished_utc": "2026-12-05T06:16:02.215Z",
+  "base_commit": "e60354a366eb128bdc008e7e806c35320590faa6",
   "disposition": "advance",
-  "priority": "C: true-period connected covariance of adjacent thermal scalar marks",
-  "summary": "The two-full-pulse mirror Wilson seam has a volume-uniform nonzero connected covariance at thermal normalization, improving the unscaled fundamental character lower bound from order beta^-10 to beta^-2. This is a microscopic lower bound with the other seam magnetic terms absent.",
-  "verification": "Separate internal adversarial referee checked the compact limit, noncollapse, literal mark uniform integrability and Gram lower bound. Fixture: 1,156 numerical compact kernel values and 400 exact finite Gram identities.",
+  "priority": "C: source-weighted response bound of the two-pulse interacting seam",
+  "summary": "Uniform geometric control of high-index boundary responses for arbitrary signed bulk probes, with exact connected centering and explicit original-period error. The low-index responses have no proved spatial decay.",
+  "verification": "Separate internal referee verified normalization, geometric tail and conditional mark reduction. Fixture passed 512 exact tail-ratio checks and 720 signed covariance comparisons.",
   "blockers": [
-    "No fixed physical separation or fully active seam bound.",
-    "No inference to the complete normalized stress trace, inverse moment, or mass gap."
+    "No bound at fixed physical distance for the surviving low-index responses.",
+    "The weak-coupling error does not pay physical normalization; no complete stress-trace or mass-gap inference."
   ],
-  "next_step": "Test whether the scalar response can be bounded above by an integrable physical-distance envelope when the two marks are moved into the interacting bulk; the previous relative period comparison pays only the crossing rings.",
+  "next_step": "Pivot to a Wilson-side upper bound on the low-index bulk-to-boundary covariance, not further optimizing the seam rank truncation.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-adjacent-pulse-thermal-scalar-covariance.md",
-    "continuation/verify-wilson-adjacent-pulse-thermal-scalar-covariance.mjs"
+    "continuation/2026-12-05-wilson-two-pulse-bulk-response-truncation.md",
+    "continuation/verify-wilson-two-pulse-bulk-response-truncation.mjs"
   ]
 }
