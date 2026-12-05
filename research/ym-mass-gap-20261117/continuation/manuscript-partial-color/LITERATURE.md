@@ -123,3 +123,5 @@ See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2
 - [Star-dependence and classical plethysm](STAR-DEPENDENCE-AND-PLETHYSM-PRIORITY-2026-12-05.md): intersections predicted by classical fat-point theory do not give full span rank. Verified an exact one-dimensional common kernel and 21 addition-map relations in a five-cut equal-label example, with all pairwise intersections zero. Quarter-asymptotic and originality claims unchanged.
 
 - [Unequal star plus two triple cuts](UNEQUAL-STAR-PLUS-TWO-TRIPLE-DIRECTNESS-2026-12-05.md): independently checked common capped derivative criterion extends the seven-cut direct sum to growing unequal labels and cutoffs. Classical bracket and binary jet inputs credited; no all-family or priority claim.
+
+- [Signed Segre character audit](EQUIVARIANT-SEGRE-AMBIENT-CHARACTER-AUDIT-2026-12-05.md): HMSV arXiv:0710.5916 §2.1 identifies the signed outer carrier action; the equivariant Hilbert series and ambient-sector bias are direct consequences, independently checked. They do not determine the moving-power cut quotient or actual rank.

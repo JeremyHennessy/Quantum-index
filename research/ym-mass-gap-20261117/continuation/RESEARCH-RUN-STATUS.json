@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T07:59:33.783Z",
-  "finished_utc": "2026-12-05T08:01:11.151Z",
-  "base_commit": "75720f6d0a35b85fc85458642d5b63c2ea31e433",
+  "started_utc": "2026-12-05T08:15:26.596Z",
+  "finished_utc": "2026-12-05T08:17:06.304Z",
+  "base_commit": "f0b8185d53f1d9397067ab6ec75b2ba0f98fb2cc",
   "disposition": "advance",
-  "priority": "D1: source-specific suppression of an actual same-parity excited transition",
-  "summary": "Three connected Wilson faces yield a reflection-even excited pair with beta^-3 spacing. The nonuniform even midpoint mark sees it, while an analytic center-symmetry argument bounds the unscaled combined uniform quartic pair response by O(beta^-1) over all original compatible periods.",
-  "verification": "Separate internal referee verified magnetic excursion algebra, true source assembly and analytic evenness; 12 exact band checks, two exact source checks and 8,738 parity paths.",
+  "priority": "Track B: independent signed Segre ambient-character check and attribution",
+  "summary": "Verified an exact all-degree ambient character formula from the established signed Segre hypersurface, and isolated an explicit quadratic parity bias from two conjugacy classes. This independently checks the ambient part of the all-cut capacity calculation but cannot determine the actual rank.",
+  "verification": "Separate referee independently checked the degree-one spectra, cubic relation sign and pole constants; 11 exact characteristic factors and 1,826 exact trace comparison cases passed.",
   "blockers": [
-    "Weak magnetic anisotropy and one selected even pair only.",
-    "No uniform physical-prefactor, all-band, fixed-distance or complete stress-trace bound."
+    "The ambient formula is a consequence of prior art, not scientific originality.",
+    "Moving-power cut ranks, mixed syzygies and originality of the actual Wilson result still unresolved."
   ],
-  "next_step": "Pivot from further weak-field small-graph examples; reassess whether the source-specific center selection has an actual isotropic or physical-window replacement. Continue manuscript audit on its next allocated cycle.",
+  "next_step": "Return to Track A: test a mechanism beyond weak-field analytic evenness for suppressing the spatial-even actual source at physical scale.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-even-three-face-bohr-uniform-packet.md",
-    "continuation/verify-wilson-even-three-face-bohr-uniform-packet.mjs"
+    "continuation/manuscript-partial-color/EQUIVARIANT-SEGRE-AMBIENT-CHARACTER-AUDIT-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-equivariant-segre-ambient-character-audit.mjs"
   ]
 }
