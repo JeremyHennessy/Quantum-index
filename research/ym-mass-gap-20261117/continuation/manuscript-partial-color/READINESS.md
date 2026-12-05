@@ -123,3 +123,7 @@ Calvin's concurrent [matched weak-temporal derivative cancellation](../2026-12-0
 ## Second critical all-cut node test — December 5
 
 [Exact n=64 certificate](CRITICAL-N64-PLANE-JET-KERNEL-2026-12-05.md): at the second critical grading, coefficients outside every soft range have rank 65 on the whole kernel of the plane-jet test. There are no invisible node directions at either n=32 or n=64. Two exact modular computations and separate internal review passed; all larger gradings, the full representation rank, and originality remain open. Do not extrapolate a general theorem from finite rank checks. The frozen manuscript remains readiness B.
+
+## Uniform critical plane-jet detection — December 5
+
+[Uniform Jack-theoretic proof](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) eliminates both node components for every grading n=32L with inclusive cutoff 8L and plane-jet depth 6L, not by extrapolating the n=32 and n=64 minors. Separate internal mathematical review checked the circular orthogonality and the standard-representation obstruction; primary classical Jack/Segre ingredients are attributed. This is injectivity on the actual mixed image, not a formula for the rank of the 25-cut domain map. Originality is not yet established and the frozen manuscript/readiness B remain unchanged.
