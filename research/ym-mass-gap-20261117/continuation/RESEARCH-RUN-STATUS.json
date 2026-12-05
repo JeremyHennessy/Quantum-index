@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T14:14:43.944Z",
-  "finished_utc": "2026-12-05T14:16:29.446Z",
-  "base_commit": "f9e971cd229975c5c10e67f7cff9e23598190f7f",
+  "started_utc": "2026-12-05T14:30:28.255Z",
+  "finished_utc": "2026-12-05T14:32:52.760Z",
+  "base_commit": "77b960aa35079eadc126991cc6e0f3543322941b",
   "disposition": "advance",
-  "priority": "Track A / C and D1: relative compact transfer at growing open time",
-  "summary": "Exact compact open-strip spatial eigenratios remain bounded by 1/2 (general) and 1/8 (scalar) uniformly for 1≤T≤β^(1/16). A relative one-cell comparison avoids the exponentially small Gaussian top eigenvalue; open-row covariance has an exp(CT) cost, stationary covariance does not.",
-  "verification": "Independent internal referee passed; 17520 quaternion product, 2107 cap density, 1009 growth exponent and 1100 kernel overlap numerical checks.",
+  "priority": "Track A / C and D1: exact time-slice transfer applied to a normalized thermal source",
+  "summary": "The actual finite-coupling open Wilson strip has vacuum thermal plaquette covariance bounded by C·8^(−m) for all Euclidean times m, uniformly at widths q≤β^(1/16). A relative exact one-step quotient comparison pays the true source norm without restricting the time history.",
+  "verification": "Separate internal referee passed rooted quotient, relative norm and source cost. Diagnostic checks: 13500 gauge, 13500 linearization, 4900 incidence, 300 oscillator and 30300 weighted-mode checks.",
   "blockers": [
-    "Time depth still physically shrinking at logarithmic coupling; full transverse Wilson geometry, periodic time and the complete normalized scalar stress-trace inverse moment are not controlled."
+    "The strip cross section is physically shrinking at logarithmic coupling; full transverse neutral dynamics and the complete normalized scalar stress-trace inverse moment are not controlled."
   ],
-  "next_step": "Test a different mechanism at longer time: compare temporal local patches under a source-weighted conditioned normalization rather than adding past increments and paying their cubic error over the entire history.",
+  "next_step": "Test whether an interface-local time-slice transfer decomposition can combine neighboring strips without losing control of their shared exterior neutral covariance.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-growing-time-relative-strip-transfer.md",
-    "continuation/verify-wilson-growing-time-relative-strip-transfer.mjs"
+    "continuation/2026-12-05-wilson-time-slice-thermal-source-uniform-covariance.md",
+    "continuation/verify-wilson-time-slice-thermal-source-uniform-covariance.mjs"
   ]
 }
