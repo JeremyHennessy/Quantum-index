@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "coi7-euclid-successor-review-v1",
+  "reviewedAt": "2026-12-05",
+  "validAsOf": "2026-12-05",
+  "publicationStatus": "RESEARCH_ONLY_NOT_RUNTIME",
+  "predecessorProjection": {
+    "commit": "77d373eba23443fb14012515bc44a5c355d341ad",
+    "reviewedThrough": "2026-11-21",
+    "unchanged": true
+  },
+  "historicalInputs": [
+    {
+      "path": "research/COI0_OBSERVATORY_AND_RELEASE_CENSUS_2026-10-30.json",
+      "expectedGitBlob": "f4f600632a852f21daea3cacb9e66e9c889ae9d2"
+    },
+    {
+      "path": "research/COI4_EUCLID_DR1_FOUNDATION_DELIVERY_2026-11-12.json",
+      "expectedGitBlob": "091482eabf68bb21a28ad193a2972ab949fb321b"
+    }
+  ],
+  "existingIds": {
+    "programmeId": "euclid",
+    "foundationReleaseId": "euclid-dr1-foundation",
+    "foundationMilestoneId": "euclid-dr1-foundation-2026"
+  },
+  "foundation": {
+    "actualReleaseDate": "2026-11-12",
+    "state": "released",
+    "access": "public-observational-products",
+    "catalogServices": "incremental-population-documented",
+    "wideSurveyAreaSquareDegreesApprox": 1900,
+    "individualFileDownloadVerified": false,
+    "interactiveQueryVerified": false,
+    "fullCatalogCompletenessVerified": false,
+    "sourceIds": [
+      "esa-release",
+      "irsa-overview",
+      "ensci-dr1"
+    ]
+  },
+  "complete": {
+    "state": "forecast-not-confirmed-released",
+    "expected": "mid-2027",
+    "actualReleaseDate": null,
+    "higherLevelProducts": [
+      "galaxy clustering",
+      "weak lensing"
+    ],
+    "sourceIds": [
+      "irsa-overview",
+      "ensci-dr1"
+    ]
+  },
+  "sources": [
+    {
+      "id": "esa-release",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
+      "publishedOn": "2026-11-12",
+      "checkedAt": "2026-12-05",
+      "locator": "Publication date and introductory paragraphs; Brand new science and discovery",
+      "scope": "Achieved release and approximate footprint only"
+    },
+    {
+      "id": "irsa-overview",
+      "publisher": "NASA/IPAC IRSA",
+      "url": "https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html",
+      "publishedOn": null,
+      "checkedAt": "2026-12-05",
+      "locator": "Overview; Accessing Euclid DR1 Data; incremental catalog service note",
+      "scope": "Archive documentation and future product scope; no actual query or download tested"
+    },
+    {
+      "id": "ensci-dr1",
+      "publisher": "Euclid NASA Science Center",
+      "url": "https://euclid.caltech.edu/page/euclid-dr1",
+      "publishedOn": null,
+      "checkedAt": "2026-12-05",
+      "locator": "DR1 Release Dates; DR1 Data Access; DR1 Data Content",
+      "scope": "Independent release timeline and expected higher-level products"
+    }
+  ],
+  "scienceEvidencePromoted": false,
+  "runtimeUseAuthorized": false,
+  "validationContract": {
+    "status": "successor implementation and independent gates outstanding",
+    "requireExactDate": "2026-12-05",
+    "rejectOtherDates": true,
+    "requireExactHistoricalBlobHashes": true,
+    "rejectMissingOrMutatedSourceIdentity": true,
+    "rejectFabricatedAccessOrEvidenceClaims": true,
+    "preservePredecessorProjectionAndTests": true,
+    "requireIndependentNodeChromiumWebKitAndVisualReviewBeforePromotion": true
+  },
+  "limitations": [
+    "This is a dated documentation receipt, not a new projection implementation or an operational status feed.",
+    "No source modification dates established for IRSA or ENSCI; checkedAt is retrieval date only.",
+    "No individual data access or completeness tests performed.",
+    "No change to historical records, approved UI or publication status authorized."
+  ]
+}
