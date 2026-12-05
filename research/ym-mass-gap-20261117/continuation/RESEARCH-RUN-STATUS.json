@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T16:44:28.046Z",
-  "finished_utc": "2026-12-05T16:46:10.532Z",
-  "base_commit": "f6fec86c19978dbe85a7e519113678baa4c01f35",
+  "started_utc": "2026-12-05T16:59:50.221Z",
+  "finished_utc": "2026-12-05T17:01:47.492Z",
+  "base_commit": "344b55409b25770a2c042e97863bce59912c4184",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The all-active Wilson law has a global conditional thermal scalar density ceiling and conditional exponential bounds on narrow side patterns aimed by the opposite history. A continuous coherent-bit control retains these kinds of bounds while its neutral correlation tends to one.",
-  "verification": "Separate internal mathematical referee; 90,720 direct scalar fiber cases, including 77,760 high-bath cases, and 1,085 Chernoff checks.",
+  "priority": "Track B: exact critical mixed-filter node defect",
+  "summary": "At n=64, the second critical grading, the actual 25-cut soft sum again has zero intersection with the common plane-jet kernel; an exact rank-65 certificate eliminates both possible node components. No all-size or full mixed rank result.",
+  "verification": "Separate internal mathematical review, rank 65 in two primes with independently ordered expansions, and ten polynomial evaluation checks.",
   "blockers": [
-    "Coarse physically relevant neutral covariance, complete normalized trace, and its inverse moment remain open."
+    "Critical gradings n=32L for L≥3 and full mixed rank are open; no originality or physical mass-gap claim."
   ],
-  "next_step": "Pivot to genuinely interacting coarse magnetic dynamics rather than derive further marginal or precise-pattern ceilings.",
+  "next_step": "Return to Track A coarse magnetic dynamics; when next on Track B seek a uniform mathematical argument for the critical sequence.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-full-seam-conditional-pattern.md",
-    "continuation/verify-wilson-full-seam-conditional-pattern.mjs"
+    "continuation/manuscript-partial-color/CRITICAL-N64-PLANE-JET-KERNEL-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-critical-n64-plane-jet-kernel.mjs"
   ]
 }

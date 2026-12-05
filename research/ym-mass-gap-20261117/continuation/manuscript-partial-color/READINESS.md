@@ -119,3 +119,7 @@ Calvin's concurrent [matched weak-temporal derivative cancellation](../2026-12-0
 ## First critical all-cut node test — December 5
 
 [Exact n=32 certificate](CRITICAL-N32-PLANE-JET-KERNEL-2026-12-05.md): a characteristic-zero minor rules out both possible node components at the first critical grading, so the common plane jets distinguish the true mixed image there. Verified in two prime calculations and separate internal review. The full 25-cut rank, general critical sequence, and originality remain open. Frozen manuscript and readiness B are unchanged.
+
+## Second critical all-cut node test — December 5
+
+[Exact n=64 certificate](CRITICAL-N64-PLANE-JET-KERNEL-2026-12-05.md): at the second critical grading, coefficients outside every soft range have rank 65 on the whole kernel of the plane-jet test. There are no invisible node directions at either n=32 or n=64. Two exact modular computations and separate internal review passed; all larger gradings, the full representation rank, and originality remain open. Do not extrapolate a general theorem from finite rank checks. The frozen manuscript remains readiness B.
