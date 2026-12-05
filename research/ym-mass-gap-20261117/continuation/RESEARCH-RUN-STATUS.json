@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T03:59:48.972Z",
-  "finished_utc": "2026-12-05T04:01:14.160Z",
-  "base_commit": "10059d38d3c13686b906b313d8c708ee0117bf3a",
+  "started_utc": "2026-12-05T04:15:48.652Z",
+  "finished_utc": "2026-12-05T04:16:43.459Z",
+  "base_commit": "10d448ac5590b4b2983b948a472d09b7bce38040",
   "disposition": "advance",
-  "priority": "Track A/C: nonperturbative neutral coupling under two actual full-strength magnetic pulses",
-  "summary": "Proved a polynomial neutral covariance lower bound for actual mirrored interacting Wilson blocks with one crossing face fully restored at two adjacent times. Exact character integration and relative periodic errors keep the two full strengths. No statement about the fully active interface or fixed-distance physical trace.",
-  "verification": "Separate internal referee; 24,576 exact checks of low-degree character integrations, Haar moments, and covariance determinants.",
+  "priority": "Track A/C: nonperturbative multipulse neutral coupling for one active interface face",
+  "summary": "Proved an exact positive Gram representation after opening the long complementary arcs for arbitrary pulses on a single crossing face. Extra pulse recouplings do not cancel the numerator from a selected pair in mirror covariance, but the denominator can grow; a uniform physical-strength or complete trace bound is still absent.",
+  "verification": "Separate internal referee, 4,638 exact finite tensor algebra checks; classical reflection positivity credited.",
   "blockers": [
-    "Additional full-strength pulses generate higher contractions not controlled by this two-pulse factorization.",
-    "The complete normalized stress covariance, continuum behavior and surviving spectral weight remain unpaid."
+    "Different crossing faces sharing an edge have not been included in this derivation.",
+    "No physical-scale upper or inverse-five-halves moment for the normalized trace."
   ],
-  "next_step": "Test whether an additional pulse preserves the Gram positivity on the actual matched period, or introduces a recoupling obstruction. Do not assume the two-pulse sign extends to a full seam.",
+  "next_step": "Test the exact tensor network for two distinct full-strength faces sharing one crossing edge. Identify which cancellations or bounds survive shared-edge couplings without inferring full-seam decay.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-full-strength-two-pulse-neutral-seam.md",
-    "continuation/verify-wilson-full-strength-two-pulse-neutral-seam.mjs"
+    "continuation/2026-12-05-wilson-single-face-multipulse-gram.md",
+    "continuation/verify-wilson-single-face-multipulse-gram.mjs"
   ]
 }
