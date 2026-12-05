@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## Moving-label stability of the actual rank — December 5
+
+[Actual mixed-rank stability](NEIGHBORING-MIXED-RANK-STABILITY-2026-12-05.md) controls changes in the full rank, surviving dimension and relation dimension across nearby carrier and cutoff data. An asymptotic result on one bounded-gap progression would transfer to all sizes and to nearby unequal labels. No rank limit or originality is established; frozen manuscript and readiness B unchanged.
+
 ## All-cut joint plane jets and critical defect — December 5
 
 The [full-family certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md) includes the ten non-star pairs and proves a sufficient depth for joint detection of the actual mixed sum. Near the threshold it reduces invisible directions to ordinary node jets, and [the critical theorem](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) proves zero invisible dimension at n=32L. The [residue extension](CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md) proves the same at n=32L+22 and [the complementary-indicator argument](ODD-CRITICAL-PLANE-JET-TWO-POINT-2026-12-05.md) eliminates the last possible defect at n=32L+11 for L≥1. The [exact n=11 certificate](CRITICAL-N11-EXACT-MIXED-RANK-2026-12-05.md) closes the final exact even critical grade and gives finite rank 520, with 350 survivors. The general mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.

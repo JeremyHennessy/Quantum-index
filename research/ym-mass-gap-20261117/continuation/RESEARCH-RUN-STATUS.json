@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T22:45:24.101Z",
-  "finished_utc": "2026-12-05T22:46:20.289Z",
-  "base_commit": "829be13189bb38269b862435643adc6e4982919c",
+  "started_utc": "2026-12-05T22:59:28.157Z",
+  "finished_utc": "2026-12-05T23:01:03.200Z",
+  "base_commit": "b833cf4714a34d42d55c01f2f9f21d21bc5cafcd",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Proved a nonzero centered signed bare scalar pairing with the square of the actual periodic slab boundary increment, limit −3(1−1/√2) after the rotor score is controlled in iterated limits.",
-  "verification": "Separate internal referee checked covariance convergence, rotor score bound and coefficient; 36 numerical differentiated Haar diagnostics agree with finite differences.",
+  "priority": "Track B manuscript counting",
+  "summary": "Established quantitative stability of the actual mixed-cut rank under carrier/cutoff changes. A leading-order quarter rank proof on one bounded-gap progression would transfer to all equal grades and nearby unequal carriers.",
+  "verification": "Separate internal referee checked bracket injections, parity and recoupling count estimate. Exact finite-field diagnostics checked 250 containments.",
   "blockers": [
-    "The scalar is a whole-slab bare action, includes potential contacts, and is not the native trace.",
-    "No fixed physical separation or missing inverse-5/2 moment."
+    "No proof of asymptotic rank or eventual matching relation exhaustion, and no originality certification.",
+    "Track A stress-trace moment remains open."
   ],
-  "next_step": "Return to the standalone manuscript scaling or priority audit, then test an actual native noncontact scalar mark rather than another global quadratic response.",
+  "next_step": "Return to the primary native, contact-subtracted scalar overlap. For the manuscript, target leading rank on a single critical progression rather than more residue enumerations.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-pulse-signed-action-response.md",
-    "continuation/verify-wilson-two-pulse-signed-action-response.mjs"
+    "continuation/manuscript-partial-color/NEIGHBORING-MIXED-RANK-STABILITY-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-neighboring-mixed-rank-stability.mjs"
   ]
 }
