@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T01:15:36.313Z",
-  "finished_utc": "2026-12-05T01:16:39.051Z",
-  "base_commit": "84921b6e8b8bd43899afa5cfa1964b122d0896bc",
+  "started_utc": "2026-12-05T01:29:32.856Z",
+  "finished_utc": "2026-12-05T01:30:29.266Z",
+  "base_commit": "bfa21584d42bf25c30ea835abb3c9586c498b531",
   "disposition": "advance",
-  "priority": "D1 / Wilson mark-conditioned cut costs (restricted actual auxiliary midpoint)",
-  "summary": "A collocated Wilson midpoint plaquette changes each active proper-subset highest weight by at most one. Swallowing that layer gives quadratic leakage for the exact original-period marked step without requiring a blank between cut and mark.",
-  "verification": "Separate internal referee check and 27,456 exact geometry, algebra and projector fixture checks. Frozen manuscript unchanged.",
+  "priority": "D1: original-site spatial mark, fixed SU(r) proper-color deletion",
+  "summary": "Native ordinary site plaquette marks retain quadratic soft-color leakage at their exact Wilson source times; enlargement by the fundamental Casimir radius suffices in fixed SU(r). A trivial-channel identity shows the compressed thermal multiplier itself can still have its full β prefactor.",
+  "verification": "Independent internal referee and 285,334 exact finite Casimir/cutoff checks; original period and frozen manuscript preserved.",
   "blockers": [
-    "The supported source is an auxiliary midpoint plaquette, not the native complete physically normalized stress source.",
-    "No absolute low-frequency weight or ambient neutral covariance bound."
+    "Temporal plaquettes are marked kinetic kernels, not site multipliers.",
+    "Full normalized native stress pair, absolute low-frequency source weight, and the mass gap remain open."
   ],
-  "next_step": "Test a genuine native-source component at the original site cut, keeping the shifted soft sectors and pricing kinetic transport without an unproved modular envelope.",
+  "next_step": "Derive an original-period cut-error bound for a temporal plaquette crossing an actual native cut, without replacing the marked kinetic operator by a spatial multiplier.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-collocated-plaquette-soft-cut.md",
-    "continuation/verify-wilson-collocated-plaquette-soft-cut.mjs",
-    "continuation/2026-12-05-original-period-two-source-conditioned-deletion.md"
+    "continuation/2026-12-05-native-site-plaquette-soft-cut-su-r.md",
+    "continuation/verify-native-site-plaquette-soft-cut-su-r.mjs"
   ]
 }
