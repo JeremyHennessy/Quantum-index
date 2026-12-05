@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T00:00:45.787Z",
-  "finished_utc": "2026-12-05T00:02:08.108Z",
-  "base_commit": "67aeb09a09bf324c1f0e4c156f60816499b6a127",
-  "disposition": "falsified",
-  "priority": "C/D1, adequacy of the independent kinetic bridge as an isotropic reference",
-  "summary": "In a pinned exact one-plaquette block, switching on the original isotropic spatial term produces almost disjoint event probabilities versus the independent kinetic bridges, even with exact normalization.",
-  "verification": "Independent internal referee; 168975 exact residue-class, threshold and binomial-budget checks. Frozen manuscript unchanged.",
+  "started_utc": "2026-12-05T00:15:07.329Z",
+  "finished_utc": "2026-12-05T00:16:09.150Z",
+  "base_commit": "8dfc6b780a2d73f323993361ebe615827f30c4b8",
+  "disposition": "advance",
+  "priority": "C, actual isotropic compact interacting covariance in a growing direction",
+  "summary": "Rotating the full compact Wilson ladder transfer yields an ambient exact-source decay bound uniformly in arbitrary long spatial length and sufficiently large equal coupling at fixed open time width; Gaussian boundary overlap explains a barrier to width-uniform use of the same argument.",
+  "verification": "Independent internal referee; 18216 exact transfer-factorization checks; 820 numerical Gaussian mode checks. Frozen manuscript unchanged.",
   "blockers": [
-    "A controlled interacting block reference and long-distance bounds for the full normalized trace remain open."
+    "Finite-coupling threshold and boundary constants are not uniform in transverse width; periodic/full exterior and the physically normalized trace are not covered."
   ],
-  "next_step": "Use an interacting block reference instead of the discarded kinetic-reference correction at isotropic coupling.",
+  "next_step": "Replace global boundary overlap by a local marked comparison valid on growing interacting widths, or identify an explicit surviving neutral obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-isotropic-bridge-tilt-separation.md",
-    "continuation/verify-wilson-isotropic-bridge-tilt-separation.mjs"
+    "continuation/2026-12-05-wilson-rotated-open-ladder-uniform-length.md",
+    "continuation/verify-wilson-rotated-open-ladder-uniform-length.mjs"
   ]
 }
