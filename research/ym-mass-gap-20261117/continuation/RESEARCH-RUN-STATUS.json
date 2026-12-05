@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T23:15:40.675Z",
-  "finished_utc": "2026-12-05T23:16:37.171Z",
-  "base_commit": "3cf2d1cae12319d2272f0dc8d80a0b9baa0e8ae4",
+  "started_utc": "2026-12-05T23:30:26.870Z",
+  "finished_utc": "2026-12-05T23:31:46.720Z",
+  "base_commit": "eda671a4a3b3eac9fbf4e78aea81b232b1980bd6",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Computed the compact two-pulse weak-coupling/large-disk depth profile of the bare spatial scalar pairing with the squared loop fluctuation. Noncontact covariance persists at fixed lattice depth but vanishes at diverging depth in this order of limits, with the rotor contribution explicitly bounded.",
-  "verification": "Separate internal review of fixed-box scaling, Wick, rotor mean covariance and Dirichlet depth profile; 9,312 matrix inversions and 150 layer checks.",
+  "summary": "Established an actual selected native relative covariance asymptotic in a growing microscopic window and sharpened inversion-even proxy defect rates to d^-10 and d^-12 up to the true-law chart remainder.",
+  "verification": "Separate internal review of uniform centered comparison, independent offset difference operators and scaling quantifiers. Fixture checked 140 continuum tensor/cancellation diagnostics.",
   "blockers": [
-    "Not a native signed trace, four-dimensional exterior law, or physical-scale comparison.",
-    "Missing physical stress-trace inverse-5/2 moment remains open."
+    "The chart remainder is not source-weighted at fixed physical separation.",
+    "Same leading law in massless Gaussian theory; no inverse spectral moment or mass gap."
   ],
-  "next_step": "Pivot from two-pulse bare action to a local native source after the prescribed subtraction, with actual separated supports.",
+  "next_step": "Find a source-weighted estimate on the correlated exterior remainder rather than another Gaussian multipole refinement.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-pulse-spatial-depth-response.md",
-    "continuation/verify-wilson-two-pulse-spatial-depth-response.mjs"
+    "continuation/2026-12-05-native-relative-mesoscopic-inversion-tail.md",
+    "continuation/verify-native-mesoscopic-inversion-tail.mjs"
   ]
 }
