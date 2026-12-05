@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T22:30:12.429Z",
-  "finished_utc": "2026-12-05T22:31:28.054Z",
-  "base_commit": "86dd8225ad20f4f1467e9840450b8443a5bbea68",
+  "started_utc": "2026-12-05T22:45:24.101Z",
+  "finished_utc": "2026-12-05T22:46:20.289Z",
+  "base_commit": "829be13189bb38269b862435643adc6e4982919c",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The compact two-link temporal circle retains typical boundary fluctuations. Integrating the closing holonomy yields an explicit rotor density and an iterated growing-disk variance √2−1 per color, rather than suppression.",
-  "verification": "Separate internal referee independently checked the fixed-box Laplace and Schur reduction, rotor concentration, and Dirichlet limit. Diagnostic: 10,100 mode inversions and 49 rectangles.",
+  "summary": "Proved a nonzero centered signed bare scalar pairing with the square of the actual periodic slab boundary increment, limit −3(1−1/√2) after the rotor score is controlled in iterated limits.",
+  "verification": "Separate internal referee checked covariance convergence, rotor score bound and coefficient; 36 numerical differentiated Haar diagnostics agree with finite differences.",
   "blockers": [
-    "Only two time links and iterated weak-coupling/rectangle limit; not continuum or full-dimensional ambient control.",
-    "The original physically normalized stress-trace overlap and inverse-5/2 moment remain open."
+    "The scalar is a whole-slab bare action, includes potential contacts, and is not the native trace.",
+    "No fixed physical separation or missing inverse-5/2 moment."
   ],
-  "next_step": "Test whether the contact-subtracted scalar source carries the typical neutral boundary change rather than further varying the two-pulse covariance.",
+  "next_step": "Return to the standalone manuscript scaling or priority audit, then test an actual native noncontact scalar mark rather than another global quadratic response.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-pulse-rotor-boundary.md",
-    "continuation/verify-wilson-two-pulse-rotor-boundary.mjs"
+    "continuation/2026-12-05-wilson-two-pulse-signed-action-response.md",
+    "continuation/verify-wilson-two-pulse-signed-action-response.mjs"
   ]
 }
