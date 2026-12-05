@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T15:00:06.761Z",
-  "finished_utc": "2026-12-05T15:03:33.995Z",
-  "base_commit": "de66cdf971c38d8d3b247c1f3e1ab5f3126e4d9e",
+  "started_utc": "2026-12-05T15:15:27.510Z",
+  "finished_utc": "2026-12-05T15:17:59.086Z",
+  "base_commit": "19e165182c9f20eb6739338cd24e1c4c934741fb",
   "disposition": "advance",
-  "priority": "Track B: complete mixed-sum plane-jet certification",
-  "summary": "Extended the positive torus certificate from one star to all 25 soft cuts. Joint plane-jet injection holds beyond explicit thresholds; the possible near-threshold invisible part injects into node jets and has dimension 0, 1, 9 or 10 at the critical n=32L grading.",
-  "verification": "Independent internal proof review passed, including the node pullback and permutation action. Exact support, rounding, jet dimension and node-orbit diagnostics passed.",
+  "priority": "Track A / D1: source-specific soft planar response of the actual compact transfer",
+  "summary": "On a genuinely coupled growing planar Wilson square, the matched signed spatial–temporal quadratic source suppresses mesoscopic soft weight from b^-4 to b^-8, with explicit positive limits and no claim of gap. This distinguishes source overlap from the existence of soft modes.",
+  "verification": "Independent internal referee passed exact one-step mark, Gaussian Wick coefficient, soft scaling and weighted compact comparison. Diagnostic quadrature and scaling checks passed.",
   "blockers": [
-    "Which critical defect components occur, the full mixed rank and scientific originality remain open.",
-    "Track A full stress-trace inverse moment remains open."
+    "Planar spatial section still shrinks physically; vacuum-only result and specified quadratic source, not the original-period literal 4D stress trace. Inverse moment remains open."
   ],
-  "next_step": "Return to Track A and test collective changes when coupling many contiguous rows; for Track B, independently determine whether either critical node component is attained.",
+  "next_step": "Test which coefficients or angular structures of the complete signed native stress source preserve or defeat this cancellation before attempting physical-scale source transfer.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-full-mixed-plane-jets-and-node-defect.mjs"
+    "continuation/2026-12-05-wilson-planar-matched-quadratic-soft-source.md",
+    "continuation/verify-wilson-planar-matched-quadratic-soft-source.mjs"
   ]
 }
