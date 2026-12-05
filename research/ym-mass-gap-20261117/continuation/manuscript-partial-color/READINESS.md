@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## Symmetry bias in the lower certificate — December 5
+
+[This checked calculation](QUARTER-VIRTUAL-SYMMETRY-SECOND-ORDER-2026-12-05.md) measures how the guaranteed survivor multiplicities shift by symmetry as the carrier label grows. The two contributing classes are single and triple transpositions; the single-transposition term depends on both the carrier parity and the rounded cutoff parity. The exact mixed-cut rank and originality remain unresolved. No change to the frozen paper or readiness B.
+
 ## All-size survival by symmetry — December 5
 
 The [independent character audit](INDEPENDENT-QUARTER-CHARACTER-AUDIT-2026-12-05.md) proves that every one of the eleven permutation-symmetry types has surviving invariant directions for each equal highest weight n≥25 after applying all 25 quarter-cutoff filters. It reproduces the earlier symmetry obstruction list and sharpens the strict bare character positivity threshold to n≥41. It does not count the survivors exactly, rule out extra relations, establish scientific originality, or measure physical energy. The frozen manuscript and readiness B are unchanged.

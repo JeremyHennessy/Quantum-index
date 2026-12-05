@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T08:59:48.107Z",
-  "finished_utc": "2026-12-05T09:01:22.875Z",
-  "base_commit": "34996249a958016aad7bd2a6dbe736a16baa9262",
-  "disposition": "falsified",
-  "priority": "C/D1: continuous Wilson overlap versus actual retained exterior",
-  "summary": "Opposite small-angle rotations on an arbitrary face-disjoint link family have a sharp original-law affinity exponent, even when the normalized midpoint is close to Wilson and both rotated exterior marginals coincide exactly. This falsifies inferring retained covariance suppression from that full-law affinity.",
-  "verification": "Independent internal referee; 19,208 exact quaternion checks and 14,280 numerical checks of weighted inequalities.",
+  "started_utc": "2026-12-05T09:14:29.810Z",
+  "finished_utc": "2026-12-05T09:18:15.944Z",
+  "base_commit": "5ea1ece5969d4c378be869c5ca7010d2b7a38cff",
+  "disposition": "advance",
+  "priority": "Track B: symmetry correction to the quarter-cutoff lower certificate",
+  "summary": "At order n² only ordinary and triple transpositions affect the virtual lower certificate beyond its total dimension, with explicit parity and rounded-cutoff corrections. The actual excess relation module is not determined.",
+  "verification": "Independent internal referee verified the signed rational-cone period and reproduced four parity cases. Executed 583 exact class comparisons and 14,400 exact coefficient checks.",
   "blockers": [
-    "No upper bound on the actual connected covariance of the two exterior means.",
-    "The complete normalized stress source has not been controlled by such rotations."
+    "Actual mixed-cut kernel and lost symmetry multiplicities are not determined.",
+    "Originality unresolved; no physical energy estimate."
   ],
-  "next_step": "Leave conditional-overlap screening; test interactions when the retained exterior itself must transmit the neutral source, with a substantive manuscript originality batch in the next window.",
+  "next_step": "Return to Track A: test whether a genuinely coupled retained exterior transports the neutral source after removing local conditional fluctuations.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-continuous-rotation-midpoint-obstruction.md",
-    "continuation/verify-wilson-continuous-rotation-midpoint.mjs"
+    "continuation/manuscript-partial-color/QUARTER-VIRTUAL-SYMMETRY-SECOND-ORDER-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-quarter-virtual-symmetry-second-order.mjs"
   ]
 }
