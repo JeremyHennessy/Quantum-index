@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T13:30:36.694Z",
-  "finished_utc": "2026-12-05T13:32:33.367Z",
-  "base_commit": "f0ac7039209501741eb778de3782c6e0518af1e9",
+  "started_utc": "2026-12-05T13:45:48.112Z",
+  "finished_utc": "2026-12-05T13:49:30.204Z",
+  "base_commit": "4c343b10cb9f12a3036104d3592b61fd8f40b9c3",
   "disposition": "advance",
-  "priority": "Track A / C and D1: winding-mediated exterior means",
-  "summary": "At fixed q,T first, the fully active compact spatial ring's Gaussian limit retains its exact Haar-tilted holonomy. Both conditional rung-history covariance and shared-holonomy means are bounded; one quadratic exterior contribution is strictly positive and has sharp winding-square asymptotics.",
-  "verification": "Independent internal referee passed gauge charts, twisted determinant and Gaussian density/covariance bounds. Diagnostic checks: 2550 determinants, 38250 Green blocks, 35700 canonical-correlation caps and 2550 chi-square scalars.",
+  "priority": "Track B: joint mixed-sum jet certification",
+  "summary": "A positive torus coefficient pairing proves common-plane jets jointly injective at explicit sufficient depths on the sum of five star-pair ranges and any chosen triples. It also gives a shifted support test at shallower depths. This does not determine the mixed rank or cover non-star pairs.",
+  "verification": "Separate internal proof review passed; exact fixture: 150 positive Gram identities, 43670 monomial support shifts, 3997 quarter-cutoff rounding tests.",
   "blockers": [
-    "No uniform nonlinear comparison at finite coupling in growing physical boxes; full transverse contractible neutral propagation and the normalized stress-trace inverse moment remain open."
+    "Full all-cut asymptotic rank and originality remain unresolved.",
+    "Track A full physically normalized Wilson stress-trace moment is still open."
   ],
-  "next_step": "Return to Track B's mixed counting saturation next; for Track A, isolate source-local nonlinear compact conditioning that distinguishes winding-mediated and contractible covariance without a full-volume likelihood ratio.",
+  "next_step": "Return to Track A source-weighted nonlinear compact dynamics; for Track B seek a chart-independent pairing or decisive obstruction covering the ten non-star pairs.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-filled-ring-holonomy-covariance.md",
-    "continuation/verify-wilson-filled-ring-holonomy-covariance.mjs"
+    "continuation/manuscript-partial-color/TORUS-PAIRING-JOINT-PLANE-JETS-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-torus-pairing-joint-plane-jets.mjs"
   ]
 }
