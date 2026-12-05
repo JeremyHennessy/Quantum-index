@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T21:14:50.403Z",
-  "finished_utc": "2026-12-05T21:16:06.803Z",
-  "base_commit": "122c618322434e6263ce25e81c60a30e57a28702",
+  "started_utc": "2026-12-05T21:31:09.816Z",
+  "finished_utc": "2026-12-05T21:32:11.173Z",
+  "base_commit": "80962f8439f52d011eda9c15209ea993a8ceccdd",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Extended the original-period weighted antipodal bridge bound from one square to a growing open planar rectangle while preserving actual Wilson interactions and Gauss projection. Useful at link count o(beta).",
-  "verification": "Separate internal review, plus 6,618 axial reconstructions and 10,000 ordered transport checks.",
+  "summary": "Removed spatial-size and time-period losses for actual marked antipodal bridge events in the full periodic Wilson law; transferred the full rare-event rate to a qualified physically normalized trace-source cut weight.",
+  "verification": "Separate internal review; 5,083 exact budgets, 576 cut placements, and 2,880 reflection identities.",
   "blockers": [
-    "The true normalization still costs a spatial-volume exponential; the proved scale is shrinking.",
-    "The native source and inverse stress-trace moment are unqualified."
+    "The targeted rare tails do not control typical coherent contributions or off-cut events.",
+    "No complete signed stress-trace decay or inverse spectral moment."
   ],
-  "next_step": "Test whether the one marked plaquette's bridge cost can be localized by a relative partition or separated source inequality rather than enlarging this microscopic box.",
+  "next_step": "Address the typical coherent contribution with a source-specific test rather than further optimizing the rare large-angle budget.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-planar-strip-bridge-weight.md",
-    "continuation/verify-wilson-planar-strip-bridge-weight.mjs"
+    "continuation/2026-12-05-wilson-source-weighted-local-bridge.md",
+    "continuation/verify-wilson-source-weighted-local-bridge.mjs"
   ]
 }
