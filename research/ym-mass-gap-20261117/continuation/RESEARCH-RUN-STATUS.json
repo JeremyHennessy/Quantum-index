@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T18:29:22.483Z",
-  "finished_utc": "2026-12-05T18:30:39.891Z",
-  "base_commit": "8de88b42e3a72bfa1e13d4f44fd7151b4c5b8495",
+  "started_utc": "2026-12-05T18:44:55.126Z",
+  "finished_utc": "2026-12-05T18:46:04.974Z",
+  "base_commit": "687f63c9e65572055d1090ca15a10a28feb66c5b",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Derived the actual opened compact Wilson two-pulse simple-cycle kernel on a growing prescribed cap, retaining its coherent relative cycle holonomy even at zero temporal increments. No ambient decay result.",
-  "verification": "Separate internal review of compact pulse ordering, affine Gaussian normalization, and growing error; executed 1,200 direct Gaussian quadratic-form and determinant comparisons.",
+  "summary": "Upgraded the closed Wilson seam from prescribed profiles to a normalized signed comparison for actual side histories. Kept correlated cycle holonomies, controlled tails without independence, and paid the original period under the stated conditions. No physical-scale decay.",
+  "verification": "Separate internal referee reviewed disk geometry, source-weighted tails and normalization; 10,000 exact quaternion gluing checks and strict exponent check executed.",
   "blockers": [
-    "Actual joint source-weighted loop holonomy and temporal-increment law at fixed physical separation remains uncontrolled.",
+    "The proved expanding seam still shrinks physically at logarithmic coupling.",
     "Complete normalized stress-trace low-energy moment remains open."
   ],
-  "next_step": "Test actual side-law control for one elementary closed seam, paying coherent holonomy and its dependence on normalized temporal sources without replacing the joint law.",
+  "next_step": "After the manuscript cycle, test an interacting source-weighted control that does not lose disk area in the retained circulation or pivot away from shrinking-seam comparisons.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-closed-seam-two-pulse.md",
-    "continuation/verify-wilson-closed-seam-two-pulse.mjs"
+    "continuation/2026-12-05-wilson-closed-seam-actual-side-law.md",
+    "continuation/verify-wilson-closed-seam-actual-side-law.mjs"
   ]
 }
