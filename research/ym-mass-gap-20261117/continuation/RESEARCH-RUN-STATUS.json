@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T00:29:43.016Z",
-  "finished_utc": "2026-12-05T00:30:47.352Z",
-  "base_commit": "b6d858bf3263167bd9f18fb5df9fbbc002d283ab",
-  "disposition": "advance",
-  "priority": "C, source-local boundary control in the interacting Gaussian ladder reference",
-  "summary": "Identified the exact crossing-plaquette covariance in the fixed-box Wilson Gaussian limit; a local Dirichlet Green comparison removes the global boundary-overlap penalty uniformly across box sizes after the limit.",
-  "verification": "Independent internal referee; 143325 exact modular covariance and Dirichlet-operator checks. Frozen manuscript unchanged.",
+  "started_utc": "2026-12-05T00:44:50.484Z",
+  "finished_utc": "2026-12-05T00:46:06.681Z",
+  "base_commit": "7a652641db1670f87d1fc28f1164d8eda976aab9",
+  "disposition": "falsified",
+  "priority": "C, width-uniform Gaussian extrapolation of the normal plaquette bound",
+  "summary": "The normal mark kills the transverse constant potential mode but still couples to the first positive mode, yielding a rate of order 1/H and squared covariance of order r^(-6) at proportional width in the Maxwell comparator.",
+  "verification": "Independent internal referee; 707264 exact slab-incidence checks; 707281 numerical mode/asymptotic probes. Frozen manuscript unchanged.",
   "blockers": [
-    "Source-local finite-coupling comparison at simultaneously growing dimensions, full-dimensional exterior and normalized stress D1 remain open."
+    "No interacting width-uniform suppression of the surviving neutral band or normalized stress D1 inequality."
   ],
-  "next_step": "Test whether source-local nonlinear/compact error can be paid without a volume-wide Gaussian approximation.",
+  "next_step": "Test genuinely interacting low transverse dynamics rather than treating the one-cell incidence floor as width-uniform.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-open-ladder-local-gaussian-boundaries.md",
-    "continuation/verify-wilson-open-ladder-local-gaussian-boundaries.mjs"
+    "continuation/2026-12-05-maxwell-normal-plaquette-thickness-crossover.md",
+    "continuation/verify-maxwell-normal-plaquette-thickness-crossover.mjs"
   ]
 }
