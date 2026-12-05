@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T11:45:33.908Z",
-  "finished_utc": "2026-12-05T11:47:08.156Z",
-  "base_commit": "9ee4baec9e33ceefb6d0c8d42840f0b6eb36e589",
-  "disposition": "advance",
+  "started_utc": "2026-12-05T12:00:27.865Z",
+  "finished_utc": "2026-12-05T12:02:24.391Z",
+  "base_commit": "1187c97919cb913702787af8992d4a9acb60cc23",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Genuine compact neutral strip contraction survives arbitrarily many suitably separated magnetic sheets with a quadratic sum of gap errors and no additional sheet-count factor. Three-sheet factor shows why the total clock cannot replace those individual gap budgets.",
-  "verification": "Separate internal referee; 2,400 normalization and 30 three-sheet finite quaternion comparator checks.",
+  "summary": "Exact filled-time Wilson cell falsifies extending the sparse worst-boundary contraction. A pair with equal total endpoint increments has sharp log cross ratio (2(3−√5)+o(1))βT. This does not estimate actual source-weighted covariance.",
+  "verification": "Separate internal mathematical referee; 18,000 local energy, 280 class-path and 70 finite cross-ratio checks.",
   "blockers": [
-    "Fully active time, transverse cross-links, and complete physically normalized periodic stress trace remain uncontrolled."
+    "Actual normalized Wilson source projection under fluctuating, filled-time exterior paths; full periodic trace and inverse moment."
   ],
-  "next_step": "Address source-selected interacting time-dense magnetic propagation, without extending sparse-sheet estimates past their assumptions.",
+  "next_step": "Pivot from uniform conditional corridors to source-weighted interacting bounds; reserve the next discrete batch for manuscript counting/originality work.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-many-sheet-neutral-strip.md"
+    "continuation/2026-12-05-wilson-filled-time-boundary-diameter.md"
   ]
 }
