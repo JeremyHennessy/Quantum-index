@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T07:29:56.305Z",
-  "finished_utc": "2026-12-05T07:31:34.391Z",
-  "base_commit": "a9af6ddb4737100ed0ab86379186255b281bcd9f",
-  "disposition": "falsified",
-  "priority": "D1: genuine magnetic excited-pair countercontrol to simultaneous resolution and thermal visibility",
-  "summary": "An actual compact anisotropic Wilson transfer on a linked two-square graph has an excited-to-excited scalar transition of spacing beta^-3 at common energy beta^-1. The selected original-period filter contribution maximizes at order beta^3 on unresolved periods of order beta; resolving it removes its thermal population.",
-  "verification": "Separate internal referee verified the positive magnetic perturbation, reducing subspace and full-partition bound. 6,320 exact algebra checks, six numerical Bessel calculations and eight period diagnostics passed.",
+  "started_utc": "2026-12-05T07:45:50.513Z",
+  "finished_utc": "2026-12-05T07:47:28.226Z",
+  "base_commit": "44ab6fd20bedf5be9846f6a7478b1d53c5b181da",
+  "disposition": "advance",
+  "priority": "D1: actual shared-edge magnetic dynamics in the excited physical band",
+  "summary": "Equal magnetic couplings on two shared-edge faces produce a calculated physical singlet splitting c^2 beta^-3/84. A time-even signed midpoint scalar sees it, but spatial-even sources are excluded by reflection. The previously observed resolution-versus-occupation obstruction persists with genuine magnetic mixing.",
+  "verification": "Separate internal referee verified the physical kinetic band, shared-link 0/2 recoupling, analytic perturbation and source selection. 242 exact Haar checks, 600 exact perturbation checks and six Bessel diagnostics.",
   "blockers": [
-    "No evidence this pair survives the isotropic physical limit or couples to the complete stress trace.",
-    "No uniform interacting source bound jointly in the Bohr difference and common endpoint energy."
+    "Anisotropic finite graph; spatial-even complete source not covered.",
+    "No upper bound on joint low-Bohr source weight and common energies in the actual isotropic continuum limit."
   ],
-  "next_step": "Test a genuine source-weighted bound retaining both frequency and common energy, not a separate absolute heat trace or a vacuum approximation.",
+  "next_step": "Check a genuine spatial-even combined source using its signed coefficients and interacting physical energy selection, rather than weakening the symmetry requirements or repeating the anisotropic pair.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-loop-soft-excited-bohr-control.md",
-    "continuation/verify-wilson-two-loop-soft-excited-bohr-control.mjs"
+    "continuation/2026-12-05-wilson-shared-edge-magnetic-bohr-splitting.md",
+    "continuation/verify-wilson-shared-edge-magnetic-bohr-splitting.mjs"
   ]
 }
