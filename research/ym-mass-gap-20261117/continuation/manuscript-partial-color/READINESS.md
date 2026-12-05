@@ -6,7 +6,7 @@ The literature comparison finds established ingredients and substantive differen
 
 ## All-cut joint plane jets and critical defect — December 5
 
-The [full-family certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md) includes the ten non-star pairs and proves a sufficient depth for joint detection of the actual mixed sum. Near the threshold it reduces invisible directions to ordinary node jets, and [the critical theorem](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) proves zero invisible dimension at n=32L. The [residue extension](CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md) proves the same at n=32L+22 and leaves one five-dimensional candidate at n=32L+11. Complete mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.
+The [full-family certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md) includes the ten non-star pairs and proves a sufficient depth for joint detection of the actual mixed sum. Near the threshold it reduces invisible directions to ordinary node jets, and [the critical theorem](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) proves zero invisible dimension at n=32L. The [residue extension](CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md) proves the same at n=32L+22 and [the complementary-indicator argument](ODD-CRITICAL-PLANE-JET-TWO-POINT-2026-12-05.md) eliminates the last possible defect at n=32L+11 for L≥1. The single grade n=11, complete mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.
 
 ## Joint plane-jet test for a mixed subfamily — December 5
 

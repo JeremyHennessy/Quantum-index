@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T19:45:20.248Z",
-  "finished_utc": "2026-12-05T19:46:29.584Z",
-  "base_commit": "fc41b3c64e25be3a432ff8257ee182b7e5e808eb",
+  "started_utc": "2026-12-05T20:00:11.329Z",
+  "finished_utc": "2026-12-05T20:01:21.266Z",
+  "base_commit": "bef136d5229e94a2b1a933c40e77fa67f5229366",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Certified literal crossing-energy covariances on the compact closed seam. The time-even sum retains a connected m^-2 term; the time-odd difference loses that term at the prescribed flat side profiles.",
-  "verification": "Separate internal reviewer passed; 30,836 covariance block and 14,612 energy checks.",
+  "priority": "Track B: complete mixed-cut plane jets",
+  "summary": "Proved critical detection on the third progression for n=43,75,107,..., so n=11 is the only remaining exact even critical grade. Does not compute the full rank.",
+  "verification": "Separate internal referee plus 96 exact modular Jack cases, including eight checks of smallest-grade equality.",
   "blockers": [
-    "No identification of the physical native stress source with the tested time-odd direction.",
-    "Actual ambient decay and missing inverse spectral moment remain open."
+    "Actual mixed-span intersection at n=11 remains open.",
+    "Complete rank and originality remain unresolved; no mass-gap implication."
   ],
-  "next_step": "Next manuscript cycle: internally verify the new odd-residue two-point argument. In Track A, investigate native overlap or pivot away from flat seam parity.",
+  "next_step": "Return to Track A. For Track B, obtain a characteristic-zero finite rank certificate or explicit mixed-span identity at n=11.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-closed-seam-literal-energy.md",
-    "continuation/verify-wilson-closed-seam-literal-energy.mjs"
+    "continuation/manuscript-partial-color/ODD-CRITICAL-PLANE-JET-TWO-POINT-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-odd-critical-plane-jet-two-point.mjs"
   ]
 }
