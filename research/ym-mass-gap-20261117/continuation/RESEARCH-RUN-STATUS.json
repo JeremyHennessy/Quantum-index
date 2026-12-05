@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T02:15:07.759Z",
-  "finished_utc": "2026-12-05T02:16:03.024Z",
-  "base_commit": "43d154f9923e2d16f57999f1a5e89d74cfde89aa",
+  "started_utc": "2026-12-05T02:29:57.614Z",
+  "finished_utc": "2026-12-05T02:30:55.187Z",
+  "base_commit": "532c599fbca1a403b317e5bfd8597853d1b004b6",
   "disposition": "advance",
-  "priority": "D1: a genuine color-sensitive common-origin temporal plaquette pair",
-  "summary": "A shared-origin skew pairing is exactly a noncentral kinetic insertion. Its proper-subset angular shift is at most two labels; original-period cut error is quadratic up to squared logarithms using the actual strengthened kernel.",
-  "verification": "Separate internal referee and 69,823 exact local/directional fixture checks; original clock and frozen manuscript preserved.",
+  "priority": "D1: fixed actual spatial connector for a noncentral temporal mark",
+  "summary": "A literal different-origin temporal skew pair linked by a fixed earlier-slice Wilson path admits a finite-block kinetic dressing and original-period soft-cut comparison. Constants and logarithmic power depend on the declared path length.",
+  "verification": "Separate internal referee, 441,000 exact band algebra and 76,992 numerical envelope checks. Frozen manuscript unchanged.",
   "blockers": [
-    "Different-origin connector paths and the exact full native stencil do not follow from the common-origin pair.",
-    "No upper bound on the surviving physically normalized stress spectral weight or ambient neutral covariance."
+    "Paths through time or growing in lattice length and the complete physically normalized native stencil remain open.",
+    "Deletion stability does not bound surviving neutral propagation or the low-frequency stress moment."
   ],
-  "next_step": "Test one actual connector-transported color pair cut by the native stencil; only extend the same-step result if the transport and shifted charge estimates survive exactly.",
+  "next_step": "Return to the manuscript track for a theorem-level prior-art check of noncentral marked soft deletion, then resume Track A with one genuine temporal connector in the native stencil.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-common-origin-temporal-skew-soft-cut.md",
-    "continuation/verify-wilson-common-origin-temporal-skew.mjs",
-    "continuation/2026-12-05-wilson-repeated-temporal-mark-multipliers.md"
+    "continuation/2026-12-05-wilson-transported-temporal-skew-soft-cut.md",
+    "continuation/verify-wilson-transported-temporal-skew.mjs"
   ]
 }
