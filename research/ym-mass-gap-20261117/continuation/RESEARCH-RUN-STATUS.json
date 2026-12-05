@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-04T23:45:18.818Z",
-  "finished_utc": "2026-12-04T23:46:22.838Z",
-  "base_commit": "c5a7f1295c7a3b5c20ecd7459cb34d2619021894",
-  "disposition": "advance",
-  "priority": "C/D1, finite-period ambient Wilson comparison at strong spatial coupling",
-  "summary": "Keeping the actual closing Haar holonomies preserves finite-period ambient covariance contraction. The antipodal trace bounds whole positive soft frequency windows of centered slice multipliers across all common energies; spatial loop-holonomy correlations are also bounded in this anisotropic regime.",
-  "verification": "Independent internal referee; 24173866 exact seam incidence, graph distance and spectral-weight checks. Frozen manuscript unchanged.",
+  "started_utc": "2026-12-05T00:00:45.787Z",
+  "finished_utc": "2026-12-05T00:02:08.108Z",
+  "base_commit": "67aeb09a09bf324c1f0e4c156f60816499b6a127",
+  "disposition": "falsified",
+  "priority": "C/D1, adequacy of the independent kinetic bridge as an isotropic reference",
+  "summary": "In a pinned exact one-plaquette block, switching on the original isotropic spatial term produces almost disjoint event probabilities versus the independent kinetic bridges, even with exact normalization.",
+  "verification": "Independent internal referee; 168975 exact residue-class, threshold and binomial-budget checks. Frozen manuscript unchanged.",
   "blockers": [
-    "No shrinking-frequency exponent, original normalized stress comparison, or strong enough influence bound at isotropic logarithmic refinement."
+    "A controlled interacting block reference and long-distance bounds for the full normalized trace remain open."
   ],
-  "next_step": "Measure whether an actual source-weighted oscillation bound can replace the perturbative face-block budget.",
+  "next_step": "Use an interacting block reference instead of the discarded kinetic-reference correction at isotropic coupling.",
   "evidence_paths": [
-    "continuation/2026-12-04-wilson-periodic-bridge-holonomy-bohr.md",
-    "continuation/verify-wilson-periodic-bridge-holonomy-bohr.mjs"
+    "continuation/2026-12-05-wilson-isotropic-bridge-tilt-separation.md",
+    "continuation/verify-wilson-isotropic-bridge-tilt-separation.mjs"
   ]
 }
