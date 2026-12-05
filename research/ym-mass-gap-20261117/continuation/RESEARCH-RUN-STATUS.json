@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T10:59:29.953Z",
-  "finished_utc": "2026-12-05T11:01:19.461Z",
-  "base_commit": "92af6f991686941fb262658d061c916592a5938c",
+  "started_utc": "2026-12-05T11:15:18.950Z",
+  "finished_utc": "2026-12-05T11:17:26.924Z",
+  "base_commit": "f64f2c660372ae897312d6d979ebcd8048b4cda5",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Exact one-star Chebyshev log comparison fails unrestricted site reflection positivity for all D≥1. Facewise pre-integration polynomial approximation instead preserves gauge invariance and transfer positivity with tunable mesh-power accuracy. No neutral decay follows.",
-  "verification": "Separate internal adversarial review; 840 exact sign checks, two Fourier-negative examples, 1,220 Poisson-tail checks.",
+  "summary": "Sharp periodic source-projection variance on actual decoupled SU(2) Wilson squares is volume independent even where worst-boundary full-field total variation tends to one. The interacting isotropic trace remains open.",
+  "verification": "Separate internal referee; 192 periodic variance comparisons, 39,200 midpoint checks, 272 Bessel envelope checks.",
   "blockers": [
-    "No ambient connected upper bound on the physically normalized surviving neutral source at fixed physical separation or paid inverse-5/2 moment."
+    "Actual filled Wilson magnetic cross terms in the exterior mean of the fully normalized trace remain unpaid."
   ],
-  "next_step": "Test a connected estimate for the surviving neutral sector in a positive retained representation, not another action approximation.",
+  "next_step": "Seek source-weighted control of the cross terms when magnetic coupling reconnects the bridge components; do not require global worst-boundary TV.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-polynomial-reflection-test.md"
+    "continuation/2026-12-05-wilson-neutral-bridge-variance-versus-tv.md"
   ]
 }
