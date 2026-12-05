@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T04:15:48.652Z",
-  "finished_utc": "2026-12-05T04:16:43.459Z",
-  "base_commit": "10d448ac5590b4b2983b948a472d09b7bce38040",
+  "started_utc": "2026-12-05T04:30:50.889Z",
+  "finished_utc": "2026-12-05T04:31:41.888Z",
+  "base_commit": "63c183f94439b23fcce41b1e399f849df080bea4",
   "disposition": "advance",
-  "priority": "Track A/C: nonperturbative multipulse neutral coupling for one active interface face",
-  "summary": "Proved an exact positive Gram representation after opening the long complementary arcs for arbitrary pulses on a single crossing face. Extra pulse recouplings do not cancel the numerator from a selected pair in mirror covariance, but the denominator can grow; a uniform physical-strength or complete trace bound is still absent.",
-  "verification": "Separate internal referee, 4,638 exact finite tensor algebra checks; classical reflection positivity credited.",
+  "priority": "Track A/C: shared crossing tracks under full-strength magnetic pulses",
+  "summary": "Verified the opened-arc Gram representation for bipartite active Wilson face graphs, even with shared crossing links. An explicit two-face fundamental return differs from the independent-face answer by a strictly positive Wilson radial variance. No full-period, density-uniform, or stress-trace bound.",
+  "verification": "Separate internal referee; 5,673 exact fixture checks and 11 central-Wilson radial numerical checks.",
   "blockers": [
-    "Different crossing faces sharing an edge have not been included in this derivation.",
-    "No physical-scale upper or inverse-five-halves moment for the normalized trace."
+    "The normalized joint feature weights are not controlled in a dense fully active seam.",
+    "No bound at fixed physical separation for the complete stress-trace response."
   ],
-  "next_step": "Test the exact tensor network for two distinct full-strength faces sharing one crossing edge. Identify which cancellations or bounds survive shared-edge couplings without inferring full-seam decay.",
+  "next_step": "Return to Track B for a substantive originality check. For Track A, stop widening the active graph until a source-local background normalization estimate or a genuinely different interaction mechanism is available.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-single-face-multipulse-gram.md",
-    "continuation/verify-wilson-single-face-multipulse-gram.mjs"
+    "continuation/2026-12-05-wilson-bipartite-shared-crossing-gram.md",
+    "continuation/verify-wilson-bipartite-shared-crossing-gram.mjs"
   ]
 }
