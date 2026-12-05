@@ -1,19 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T10:44:58.148Z",
-  "finished_utc": "2026-12-05T10:46:38.403Z",
-  "base_commit": "ee99e320dea8d3c6cce127db8024e98ad68e43ca",
+  "started_utc": "2026-12-05T10:59:29.953Z",
+  "finished_utc": "2026-12-05T11:01:19.461Z",
+  "base_commit": "92af6f991686941fb262658d061c916592a5938c",
   "disposition": "advance",
-  "priority": "C/D1: full physical-volume first-layer source comparison",
-  "summary": "A shared differentiable polynomial log partition yields a positive retained action with all-field normalized likelihood control. Degree O((1+β)log(1/a)) pays physical finite-box volume and polynomial normalized source budgets in one layer, with no independent-star approximation.",
-  "verification": "Separate internal referee; 3,264 pole derivative, 100 connected ratio and 24 common-source derivative diagnostics.",
+  "priority": "C/D1",
+  "summary": "Exact one-star Chebyshev log comparison fails unrestricted site reflection positivity for all D≥1. Facewise pre-integration polynomial approximation instead preserves gauge invariance and transfer positivity with tunable mesh-power accuracy. No neutral decay follows.",
+  "verification": "Separate internal adversarial review; 840 exact sign checks, two Fourier-negative examples, 1,220 Poisson-tail checks.",
   "blockers": [
-    "Positive polynomial comparison transfers covariance but does not make it small.",
-    "Physical propagation in the retained many-body model and arbitrary further refinement remain unproved."
+    "No ambient connected upper bound on the physically normalized surviving neutral source at fixed physical separation or paid inverse-5/2 moment."
   ],
-  "next_step": "Test a connected estimate using the comparator's actual gauge-invariant many-body terms or identify why a prospective iteration necessarily loses source control.",
+  "next_step": "Test a connected estimate for the surviving neutral sector in a positive retained representation, not another action approximation.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-physical-volume-polynomial-marginal.md",
-    "continuation/verify-wilson-physical-volume-polynomial-marginal.mjs"
+    "continuation/2026-12-05-wilson-polynomial-reflection-test.md"
   ]
 }
