@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T12:29:33.539Z",
-  "finished_utc": "2026-12-05T12:32:38.189Z",
-  "base_commit": "588f058208f35c28a19d278bd517446a3a92cbd1",
-  "disposition": "advance",
-  "priority": "Track B: mixed-cut counting and originality",
-  "summary": "Exact common-plane jet kernels translate pair and triple cutoffs to smaller degrees. The first depth detecting all single ranges is provably too shallow to certify conjectural full mixed saturation. Classical quintic explicitly credited; readiness stays B.",
-  "verification": "Separate internal referee; 1,200 exact plane, ten node incidence, and 4,800 finite shift/degree checks.",
+  "started_utc": "2026-12-05T12:45:28.806Z",
+  "finished_utc": "2026-12-05T12:47:26.940Z",
+  "base_commit": "e22bc08b41299a23c777a31bef2afce5da35612a",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "Fully activated Wilson prescribed histories with identical endpoint links and arbitrarily small thermal-scale deficits still give a growing cross ratio after the fixed-length compact weak-coupling limit. An endpoint plus action-cap uniform bound is insufficient.",
+  "verification": "Separate internal referee; 35 quadratic solves, 210 angular integrals and 840 thermal action checks.",
   "blockers": [
-    "True moving mixed rank; originality of standalone project-specific theorem; Track A normalized low-energy weight still open."
+    "Probability and complete source weight of coherent paths in the true physical Wilson regime; no stress-trace inverse moment."
   ],
-  "next_step": "Return to primary Track A and seek a typical-history connected estimate; for Track B, analyze the residual mixed jet kernel rather than treating separate injectivity as a global rank proof.",
+  "next_step": "Pivot toward a true source-weighted coherence estimate or a different physical transfer route; no more enlarging worst-boundary strip tests.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COMMON-PLANE-JET-KERNEL-2026-12-05.md"
+    "continuation/2026-12-05-wilson-thermal-sized-coherent-boundary-diameter.md"
   ]
 }
