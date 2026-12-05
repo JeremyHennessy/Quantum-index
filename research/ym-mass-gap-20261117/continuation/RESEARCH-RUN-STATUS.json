@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T06:45:42.458Z",
-  "finished_utc": "2026-12-05T06:48:33.746Z",
-  "base_commit": "4adff83e113274939554497041cdda0b59e33864",
+  "started_utc": "2026-12-05T07:00:47.751Z",
+  "finished_utc": "2026-12-05T07:02:15.726Z",
+  "base_commit": "db179ac6120f7696d0221e345a209c289a91b44c",
   "disposition": "advance",
-  "priority": "Track B: all-size symmetry coverage of actual simultaneous soft-cut survivors",
-  "summary": "Every one of the eleven permutation symmetry types survives the full 25-filter family at each equal highest weight n>=25. Independent character arithmetic also gives sharp strict bare H-C positivity from n=41 and reproduces the earlier six-size obstruction list.",
-  "verification": "Independent referee checked the all-size polynomial, complement-exchange and matching signs. A bounded-weight recurrence and Murnaghan–Nakayama independently checked all 5,280 cubics (including extra fourth-difference samples), 121 orthogonality checks and the finite matching interval.",
+  "priority": "C/D1: literal Wilson temporal quartic and its surviving exterior angular term",
+  "summary": "Exact entire-slab elimination preserves the temporal quartic in separated pairings. Its compensated leading exterior angular dispersion differs on two exteriors with identical full temporal-link Gibbs bath.",
+  "verification": "Separate internal referee checked exact geometry, moments and coherent control; fixture passed 768 symbolic, 192 coherent pair, and 17,496 layout checks.",
   "blockers": [
-    "The virtual survivor lower bounds do not compute actual multiplicities or enforce matching-relation exhaustion.",
-    "Originality, complete mixed rank, and physical conclusions are unresolved."
+    "No ambient covariance estimate for the retained dispersion or signed spatial–temporal sum.",
+    "The O(beta^-1) simplification does not by itself pay physical normalization; no stronger inverse moment."
   ],
-  "next_step": "Return to Track A: test the physical source overlap of the surviving exterior scalar rather than assuming local conditional screening controls ambient decay.",
+  "next_step": "Test a genuinely separated signed-source inequality using the exact retained expression (rather than improving local bath precision), or pivot if the collective exterior obstruction repeats.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/INDEPENDENT-QUARTER-CHARACTER-AUDIT-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-independent-quarter-character-audit.mjs"
+    "continuation/2026-12-05-wilson-full-slab-quartic-exterior-dispersion.md",
+    "continuation/verify-wilson-full-slab-quartic-exterior-dispersion.mjs"
   ]
 }
