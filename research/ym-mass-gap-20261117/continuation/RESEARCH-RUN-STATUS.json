@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T08:15:26.596Z",
-  "finished_utc": "2026-12-05T08:17:06.304Z",
-  "base_commit": "f0b8185d53f1d9397067ab6ec75b2ba0f98fb2cc",
+  "started_utc": "2026-12-05T08:30:35.040Z",
+  "finished_utc": "2026-12-05T08:32:29.007Z",
+  "base_commit": "85873de48eb0622abd841824d9a2113024b6547b",
   "disposition": "advance",
-  "priority": "Track B: independent signed Segre ambient-character check and attribution",
-  "summary": "Verified an exact all-degree ambient character formula from the established signed Segre hypersurface, and isolated an explicit quadratic parity bias from two conjugacy classes. This independently checks the ambient part of the all-cut capacity calculation but cannot determine the actual rank.",
-  "verification": "Separate referee independently checked the degree-one spectra, cubic relation sign and pole constants; 11 exact characteristic factors and 1,826 exact trace comparison cases passed.",
+  "priority": "C/D1: actual isotropic physical center-flip overlap",
+  "summary": "An interposed bare spatial center flip changing m face signs per slice has exponentially small original-period Schatten and vacuum-relative operator norm, including bounded gauge-invariant spatial prefactors. Center-even native scalar remains unpaid.",
+  "verification": "Separate internal referee checked the exact sign change and polar trace comparison; 1,872 exact trace and 9,900 interpolation tests.",
   "blockers": [
-    "The ambient formula is a consequence of prior art, not scientific originality.",
-    "Moving-power cut ranks, mixed syzygies and originality of the actual Wilson result still unresolved."
+    "No proof that the complete normalized scalar source reduces to suppressed flip insertions.",
+    "Closed flips and neutral exterior correlations are not controlled."
   ],
-  "next_step": "Return to Track A: test a mechanism beyond weak-field analytic evenness for suppressing the spatial-even actual source at physical scale.",
+  "next_step": "Test a center-orbit decomposition of the actual signed source, looking for an irreducible even contribution rather than assigning the flip decay to the scalar.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EQUIVARIANT-SEGRE-AMBIENT-CHARACTER-AUDIT-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-equivariant-segre-ambient-character-audit.mjs"
+    "continuation/2026-12-05-wilson-isotropic-bare-center-insertion-screening.md",
+    "continuation/verify-wilson-isotropic-bare-center-insertion-screening.mjs"
   ]
 }
