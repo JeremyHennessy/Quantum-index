@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T09:45:14.455Z",
-  "finished_utc": "2026-12-05T09:47:19.305Z",
-  "base_commit": "a1e8d8b01f5f941569b3dc11e6b5a19f2d45512f",
+  "started_utc": "2026-12-05T10:00:21.741Z",
+  "finished_utc": "2026-12-05T10:01:43.303Z",
+  "base_commit": "13ae2392d46ad1b52e8ff868fe91794879e89d94",
   "disposition": "advance",
-  "priority": "C/D1: drive complete native polynomial through one retained-field layer",
-  "summary": "One plaquette-disjoint growing layer admits a uniform polynomial conditional replacement for arbitrary fixed per-link degree, including repeated hits and the qualified physically normalized native source. No rare-field or independent-later-layer assumption.",
-  "verification": "Separate internal referee, 5,461 Haar word comparisons, 136 radial contraction checks, and 11,016 pole-power comparisons.",
+  "priority": "C/D1: genuine nonlinear interaction after one Wilson elimination layer",
+  "summary": "An exact three-white-link mixed difference after checkerboard elimination has leading nonzero order β⁻² at thermal scale, also visible with opposite sign in the original-star conditional energy. This excludes exact or arbitrary mesh-power uniform pairwise closure, not an averaged source-weighted comparison.",
+  "verification": "Separate internal referee; 1,728 torus checks, 1,331 staple checks, one exact derivative check, 18 numerical mixed-difference comparisons.",
   "blockers": [
-    "No upper bound on separated covariance of the full retained polynomial.",
-    "The exterior law after one conditional layer is coupled; its repeated elimination is unpaid."
+    "No uniform typical-mass estimate for the prescribed exterior perturbations.",
+    "No bound on complete normalized stress covariance or later angular interaction accumulation."
   ],
-  "next_step": "Test the newly produced retained polynomial against the interacting effective exterior action, not against independent layer marginals.",
+  "next_step": "Investigate source-weighted treatment of the genuine retained nonlinear interactions, rather than reusing pairwise conditional Wilson estimates.",
   "evidence_paths": [
-    "continuation/2026-12-05-native-repeated-link-polynomial-elimination.md",
-    "continuation/verify-native-repeated-link-polynomial-elimination.mjs"
+    "continuation/2026-12-05-wilson-checkerboard-irreducible-three-link-interaction.md",
+    "continuation/verify-wilson-checkerboard-three-link-interaction.mjs"
   ]
 }
