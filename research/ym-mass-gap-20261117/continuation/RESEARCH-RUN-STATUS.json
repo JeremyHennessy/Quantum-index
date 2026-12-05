@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T21:45:24.566Z",
-  "finished_utc": "2026-12-05T21:46:27.017Z",
-  "base_commit": "01d48cf95d5185d5f78813aa897e4e19f1436a97",
+  "started_utc": "2026-12-05T22:00:01.053Z",
+  "finished_utc": "2026-12-05T22:01:54.420Z",
+  "base_commit": "132d021c7d9b922274203b9d3d12961a8d7a08a7",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Extended the localized marked bridge tail to an off-cut signed two-source expectation in an exact orthogonal-reflection geometry, preserving the rare exponent with separated source norms.",
-  "verification": "Separate internal referee; exact 65,536-state reflection-algebra proxy and 24 inequality checks.",
+  "priority": "Track B: exact mixed rank at nearby odd grades",
+  "summary": "Certified four additional complete 25-cut ranks at n=7,9,13,15 and proved the known pair matching relations exhaust the finite relation space in each.",
+  "verification": "Independent internal review; twelve exact modular runs at six sizes including two previous controls; upper rank certified in characteristic zero in the new rows.",
   "blockers": [
-    "Typical small correlated Wilson fluctuations and arbitrary geometries are not controlled.",
-    "No complete stress-trace decay or inverse spectral moment."
+    "No growing-grade mixed-cut rank theorem or confirmed originality.",
+    "No physical Yang–Mills low-energy conclusion."
   ],
-  "next_step": "Return to manuscript as scheduled. For Track A use the rare budget where applicable but concentrate on the surviving typical source component.",
+  "next_step": "Return to Track A next. For Track B, prioritize a genuine stability theorem or a targeted literature comparison over further isolated finite counts.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-off-cut-two-marker-tail.md",
-    "continuation/verify-wilson-off-cut-two-marker-tail.mjs"
+    "continuation/manuscript-partial-color/ODD-NEARBY-EXACT-MIXED-CUT-RANKS-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-nearby-quarter-mixed-cut-ranks.mjs"
   ]
 }

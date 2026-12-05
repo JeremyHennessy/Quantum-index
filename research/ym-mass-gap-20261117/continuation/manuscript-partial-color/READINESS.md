@@ -8,6 +8,10 @@ The literature comparison finds established ingredients and substantive differen
 
 The [full-family certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md) includes the ten non-star pairs and proves a sufficient depth for joint detection of the actual mixed sum. Near the threshold it reduces invisible directions to ordinary node jets, and [the critical theorem](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) proves zero invisible dimension at n=32L. The [residue extension](CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md) proves the same at n=32L+22 and [the complementary-indicator argument](ODD-CRITICAL-PLANE-JET-TWO-POINT-2026-12-05.md) eliminates the last possible defect at n=32L+11 for L≥1. The [exact n=11 certificate](CRITICAL-N11-EXACT-MIXED-RANK-2026-12-05.md) closes the final exact even critical grade and gives finite rank 520, with 350 survivors. The general mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.
 
+## Nearby exact mixed ranks — December 5
+
+[Four new exact grades](ODD-NEARBY-EXACT-MIXED-CUT-RANKS-2026-12-05.md) show matching-relation saturation at n=7, 9, 13 and 15. The ten triple spaces inject jointly modulo the pair sum at those finite sizes. General rank and originality remain open.
+
 ## Joint plane-jet test for a mixed subfamily — December 5
 
 The [positive torus certificate](TORUS-PAIRING-JOINT-PLANE-JETS-2026-12-05.md) bounds how deep plane jets must go to capture the **sum** of the five star pair ranges with any chosen triples, not just individual directions. It does not determine the rank of that sum, cover the ten non-star pairs, or resolve scientific priority. Readiness B and the frozen manuscript are unchanged.
