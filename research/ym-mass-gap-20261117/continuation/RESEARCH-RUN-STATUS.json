@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T07:14:46.668Z",
-  "finished_utc": "2026-12-05T07:16:25.158Z",
-  "base_commit": "f61590609d07f1d93de5ccec8502bb443c1b96b7",
-  "disposition": "advance",
-  "priority": "D1: nonzero contact subtraction in a physical-window variance budget",
-  "summary": "Proved a volume-uniform local fourth-chaos variance floor for each temporal quartic star. This conditional contact variance is absent from the exact separated physical pairings; the surviving retained variance can replace the full variance in the finite-period spectral bound.",
-  "verification": "Independent internal review of the conditional limit, fourth-order orthogonality, weighted bath factorization and scope; 23 exact Gaussian checks and 450 exact variance checks.",
+  "started_utc": "2026-12-05T07:29:56.305Z",
+  "finished_utc": "2026-12-05T07:31:34.391Z",
+  "base_commit": "a9af6ddb4737100ed0ab86379186255b281bcd9f",
+  "disposition": "falsified",
+  "priority": "D1: genuine magnetic excited-pair countercontrol to simultaneous resolution and thermal visibility",
+  "summary": "An actual compact anisotropic Wilson transfer on a linked two-square graph has an excited-to-excited scalar transition of spacing beta^-3 at common energy beta^-1. The selected original-period filter contribution maximizes at order beta^3 on unresolved periods of order beta; resolving it removes its thermal population.",
+  "verification": "Separate internal referee verified the positive magnetic perturbation, reducing subspace and full-partition bound. 6,320 exact algebra checks, six numerical Bessel calculations and eight period diagnostics passed.",
   "blockers": [
-    "No bound on the physically amplified retained variance or its decay at fixed physical separation.",
-    "No full signed stress-trace or missing inverse-moment bound."
+    "No evidence this pair survives the isotropic physical limit or couples to the complete stress trace.",
+    "No uniform interacting source bound jointly in the Bohr difference and common endpoint energy."
   ],
-  "next_step": "Pivot from local star elimination to an actual magnetic low-physical-band source estimate or its verified falsification; the retained exterior obstruction persists after contact subtraction.",
+  "next_step": "Test a genuine source-weighted bound retaining both frequency and common energy, not a separate absolute heat trace or a vacuum approximation.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-quartic-contact-variance-budget.md",
-    "continuation/verify-wilson-quartic-contact-variance-budget.mjs"
+    "continuation/2026-12-05-wilson-two-loop-soft-excited-bohr-control.md",
+    "continuation/verify-wilson-two-loop-soft-excited-bohr-control.mjs"
   ]
 }
