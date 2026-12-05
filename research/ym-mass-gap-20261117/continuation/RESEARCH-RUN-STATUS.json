@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T12:45:28.806Z",
-  "finished_utc": "2026-12-05T12:47:26.940Z",
-  "base_commit": "e22bc08b41299a23c777a31bef2afce5da35612a",
-  "disposition": "falsified",
+  "started_utc": "2026-12-05T13:00:07.615Z",
+  "finished_utc": "2026-12-05T13:02:03.064Z",
+  "base_commit": "c34030daa5c2575841b73e2ccfdb8784149fb543",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Fully activated Wilson prescribed histories with identical endpoint links and arbitrarily small thermal-scale deficits still give a growing cross ratio after the fixed-length compact weak-coupling limit. An endpoint plus action-cap uniform bound is insufficient.",
-  "verification": "Separate internal referee; 35 quadratic solves, 210 angular integrals and 840 thermal action checks.",
+  "summary": "Gauge-covariant recurrence tubes around the thermal-size anchored histories are exponentially rare under the actual full compact law, uniformly over amplitudes/orientations in the class. The typical rough collective contribution remains open.",
+  "verification": "Separate internal referee; 61,655 color, 920,270 conflict, and 252 angular cap diagnostics.",
   "blockers": [
-    "Probability and complete source weight of coherent paths in the true physical Wilson regime; no stress-trace inverse moment."
+    "Residual source-weighted collective covariance under actual rough histories; no inverse moment or physical threshold."
   ],
-  "next_step": "Pivot toward a true source-weighted coherence estimate or a different physical transfer route; no more enlarging worst-boundary strip tests.",
+  "next_step": "Attack the residual normalized neutral response through physical transfer or actual collective rough-field covariance, rather than optimizing rare tubes.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-thermal-sized-coherent-boundary-diameter.md"
+    "continuation/2026-12-05-wilson-coherent-recurrence-source-tubes.md"
   ]
 }
