@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T13:14:33.967Z",
-  "finished_utc": "2026-12-05T13:17:06.382Z",
-  "base_commit": "0307b0cd88bbe2265b81baadefd0855ef3c7cb72",
+  "started_utc": "2026-12-05T13:30:36.694Z",
+  "finished_utc": "2026-12-05T13:32:33.367Z",
+  "base_commit": "f0ac7039209501741eb778de3782c6e0518af1e9",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "In the filled compact strip's fixed-box Gaussian limit, actual typical rung histories contract in maximal correlation uniformly in time length, at 3^-d and 3^-2d for color scalars. Not a compact physical-scale estimate.",
-  "verification": "Separate internal referee; 40 mode, 6,104 correlation, 5,480 Markov and 6,104 centered-square checks.",
+  "priority": "Track A / C and D1: winding-mediated exterior means",
+  "summary": "At fixed q,T first, the fully active compact spatial ring's Gaussian limit retains its exact Haar-tilted holonomy. Both conditional rung-history covariance and shared-holonomy means are bounded; one quadratic exterior contribution is strictly positive and has sharp winding-square asymptotics.",
+  "verification": "Independent internal referee passed gauge charts, twisted determinant and Gaussian density/covariance bounds. Diagnostic checks: 2550 determinants, 38250 Green blocks, 35700 canonical-correlation caps and 2550 chi-square scalars.",
   "blockers": [
-    "Transfer of typical-law contraction to compact nonlinear physical-scale histories with the complete normalized stress source."
+    "No uniform nonlinear comparison at finite coupling in growing physical boxes; full transverse contractible neutral propagation and the normalized stress-trace inverse moment remain open."
   ],
-  "next_step": "Seek a source-weighted nonlinear comparison of the retained history transfer that does not depend on worst-boundary row contraction.",
+  "next_step": "Return to Track B's mixed counting saturation next; for Track A, isolate source-local nonlinear compact conditioning that distinguishes winding-mediated and contractible covariance without a full-volume likelihood ratio.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-typical-rung-history-gaussian-contraction.md"
+    "continuation/2026-12-05-wilson-filled-ring-holonomy-covariance.md",
+    "continuation/verify-wilson-filled-ring-holonomy-covariance.mjs"
   ]
 }
