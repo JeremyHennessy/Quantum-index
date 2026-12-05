@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T03:44:55.423Z",
-  "finished_utc": "2026-12-05T03:45:57.841Z",
-  "base_commit": "5f04859575e111f33e14f6385527c7e3a62d05d7",
+  "started_utc": "2026-12-05T03:59:48.972Z",
+  "finished_utc": "2026-12-05T04:01:14.160Z",
+  "base_commit": "10059d38d3c13686b906b313d8c708ee0117bf3a",
   "disposition": "advance",
-  "priority": "Track B: projector prior art and the optimal generic two-mark leakage modulus",
-  "summary": "Verified the sharp generic small-loss exponent for two fixed-time marks under a commuting cut, with counterexamples showing no uniform error for a shrinking arc fraction. Classified generic mathematics as prior/standard; the actual recoupled Wilson source estimate remains originality-unresolved.",
-  "verification": "Primary theorem-level comparison, independent internal review, and 175,111 exact finite fixture checks. Frozen manuscript unchanged.",
+  "priority": "Track A/C: nonperturbative neutral coupling under two actual full-strength magnetic pulses",
+  "summary": "Proved a polynomial neutral covariance lower bound for actual mirrored interacting Wilson blocks with one crossing face fully restored at two adjacent times. Exact character integration and relative periodic errors keep the two full strengths. No statement about the fully active interface or fixed-distance physical trace.",
+  "verification": "Separate internal referee; 24,576 exact checks of low-degree character integrations, Haar moments, and covariance determinants.",
   "blockers": [
-    "No exhaustive priority resolution for the Wilson contribution.",
-    "Track A's complete normalized neutral covariance still lacks a physical-scale bound."
+    "Additional full-strength pulses generate higher contractions not controlled by this two-pulse factorization.",
+    "The complete normalized stress covariance, continuum behavior and surviving spectral weight remain unpaid."
   ],
-  "next_step": "Return to Track A: test a genuinely neutral Wilson magnetic propagation mechanism instead of another finite-band or one-step connector estimate.",
+  "next_step": "Test whether an additional pulse preserves the Gram positivity on the actual matched period, or introduces a recoupling obstruction. Do not assume the two-pulse sign extends to a full seam.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-MARK-GIBBS-MODULUS-PRIORITY-AUDIT-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-two-mark-gibbs-modulus.mjs"
+    "continuation/2026-12-05-wilson-full-strength-two-pulse-neutral-seam.md",
+    "continuation/verify-wilson-full-strength-two-pulse-neutral-seam.mjs"
   ]
 }
