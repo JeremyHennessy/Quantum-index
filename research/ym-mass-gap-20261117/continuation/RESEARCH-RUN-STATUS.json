@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T15:30:21.991Z",
-  "finished_utc": "2026-12-05T15:32:33.650Z",
-  "base_commit": "1f462905c6caf5d618617bfc8e8dddd9891b22d6",
+  "started_utc": "2026-12-05T15:44:31.904Z",
+  "finished_utc": "2026-12-05T15:46:23.369Z",
+  "base_commit": "8dbd1187f486c3e371fe53da06da9a4cdb61972d",
   "disposition": "falsified",
-  "priority": "Track A / D1: polarization and localization test for the planar source cancellation",
-  "summary": "Exact two-polarization Maxwell spectral densities show the matched subtraction cannot give generic localized low-energy suppression: both spatially localized channels have the same leading Ω^7 density. Even optimized real scalar retuning at nonzero timelike ratio cannot remove the leading weight.",
-  "verification": "Independent internal referee passed signs, normalization and limits. Diagnostics: 601 polarization tests, 30300 kinematic and 30300 optimization checks, 301 exact radial identities.",
+  "priority": "C/D1",
+  "summary": "On the original mesoscopic planar SU(2) Wilson vacuum, the true fixed-Haar common log-coupling derivative has nonzero soft-window susceptibility and gives four times the leading magnetic marked weight, not the four-power gain of the opposed mark. The vacuum fidelity metric tends to 3/8 per face. No result at fixed physical scale or for the complete native trace.",
+  "verification": "Separate internal mathematical referee on fixed-Haar derivative, normalization, resolved compact eigenvector and marked comparison; 1,440 numerical amplitude checks, four Gaussian quadratures and 450 mesh assertions.",
   "blockers": [
-    "A Wilson-specific interacting bound for the full normalized stress trace and the missing inverse moment remain open. The free energy-momentum density is not the interacting invariant-mass measure."
+    "Complete native signed trace, retained exterior means, and original-period low physical-frequency source weight remain uncontrolled."
   ],
-  "next_step": "Pivot from trying to port the planar subtraction generically. Study the actual native source's first nonzero transverse frequency coupling under Wilson-specific interacting magnetic dynamics.",
+  "next_step": "Pivot from formal source cancellation to source-local interacting magnetic dynamics of the retained neutral sector.",
   "evidence_paths": [
-    "continuation/2026-12-05-maxwell-polarized-local-matched-source-obstruction.md",
-    "continuation/verify-maxwell-polarized-local-matched-source-obstruction.mjs"
+    "continuation/2026-12-05-wilson-planar-log-coupling-fidelity.md",
+    "continuation/verify-planar-log-coupling-fidelity.mjs"
   ]
 }
