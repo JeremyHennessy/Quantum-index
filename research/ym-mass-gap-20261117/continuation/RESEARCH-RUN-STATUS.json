@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T00:44:50.484Z",
-  "finished_utc": "2026-12-05T00:46:06.681Z",
-  "base_commit": "7a652641db1670f87d1fc28f1164d8eda976aab9",
-  "disposition": "falsified",
-  "priority": "C, width-uniform Gaussian extrapolation of the normal plaquette bound",
-  "summary": "The normal mark kills the transverse constant potential mode but still couples to the first positive mode, yielding a rate of order 1/H and squared covariance of order r^(-6) at proportional width in the Maxwell comparator.",
-  "verification": "Independent internal referee; 707264 exact slab-incidence checks; 707281 numerical mode/asymptotic probes. Frozen manuscript unchanged.",
+  "started_utc": "2026-12-05T00:59:41.956Z",
+  "finished_utc": "2026-12-05T01:00:52.777Z",
+  "base_commit": "f010ed69a6f91214bc1d888ad4b5b7899ba0a2ed",
+  "disposition": "advance",
+  "priority": "Track B: original-period noncommuting Wilson deletion; Track A source-weighting control",
+  "summary": "Coherent trace deletion at arbitrary ordered cuts is bounded by 2S/(1+S) using original-period Gibbs losses. A single bounded mark obeys a square-root budget; two centered marks at distinct cuts fail that budget in an exact finite control.",
+  "verification": "Separate internal adversarial referee and 16,240 exact finite rational checks. Classical sequential-measurement ingredients attributed. Frozen manuscript unchanged.",
   "blockers": [
-    "No interacting width-uniform suppression of the surviving neutral band or normalized stress D1 inequality."
+    "The normalized Wilson stress pair needs actual source-weighted cut costs. The new unmarked estimate does not give an absolute interacting neutral low-frequency upper bound.",
+    "The exact theorem's originality is not established."
   ],
-  "next_step": "Test genuinely interacting low transverse dynamics rather than treating the one-cell incidence floor as width-uniform.",
+  "next_step": "Return to Track A: test a source-weighted cut cost for separated interacting magnetic marks, with the centered two-mark comparator as a mandatory falsifier.",
   "evidence_paths": [
-    "continuation/2026-12-05-maxwell-normal-plaquette-thickness-crossover.md",
-    "continuation/verify-maxwell-normal-plaquette-thickness-crossover.mjs"
+    "continuation/manuscript-partial-color/ORIGINAL-PERIOD-PROJECTION-DISK-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-original-period-projection-disk.mjs"
   ]
 }

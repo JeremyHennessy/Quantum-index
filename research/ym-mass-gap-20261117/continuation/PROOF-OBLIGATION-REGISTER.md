@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-05-MAXWELL-THICKNESS.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-05-PROJECTION-DISK.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -173,5 +173,7 @@
 **Local Gaussian marked boundary comparison (Track A, internally checked):** [Actual-mark fixed-box limit and Dirichlet Green formula](2026-12-05-wilson-open-ladder-local-gaussian-boundaries.md) bounds local crossing curvature covariance and its open boundary error without a global overlap. Uniform in the limit family, not compact at growing width or in the full dimensional exterior.
 
 **Gaussian thickness obstruction for the actual type of normal mark (Track A, internally checked):** [Maxwell slab comparison](2026-12-05-maxwell-normal-plaquette-thickness-crossover.md) computes exact fixed-width exponential asymptotics and a nonzero joint algebraic coefficient when width grows with separation. The widening obstruction survives removal of the constant transverse mode; not an interacting Wilson bound.
+
+**Uneven original-period noncommuting deletion (Track B, internally checked):** [Coherent thermal disk](manuscript-partial-color/ORIGINAL-PERIOD-PROJECTION-DISK-2026-12-05.md) controls any genuine ordered set of projection cuts by `2S/(1+S)` using the sum S of original Gibbs losses. A single bounded mark costs at most its norm times √(2S); an exact separated two-mark control defeats the same unweighted estimate. Source-weighted Wilson costs still needed for the stress pair. Classical sequential-measurement ingredients attributed; originality unresolved and readiness B unchanged.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
