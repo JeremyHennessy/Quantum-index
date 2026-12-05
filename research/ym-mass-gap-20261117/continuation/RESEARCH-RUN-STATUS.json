@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T04:30:50.889Z",
-  "finished_utc": "2026-12-05T04:31:41.888Z",
-  "base_commit": "63c183f94439b23fcce41b1e399f849df080bea4",
+  "started_utc": "2026-12-05T04:44:57.270Z",
+  "finished_utc": "2026-12-05T04:47:14.073Z",
+  "base_commit": "4806528f514df1c60a9dd76e3db10deff49a5af4",
   "disposition": "advance",
-  "priority": "Track A/C: shared crossing tracks under full-strength magnetic pulses",
-  "summary": "Verified the opened-arc Gram representation for bipartite active Wilson face graphs, even with shared crossing links. An explicit two-face fundamental return differs from the independent-face answer by a strictly positive Wilson radial variance. No full-period, density-uniform, or stress-trace bound.",
-  "verification": "Separate internal referee; 5,673 exact fixture checks and 11 central-Wilson radial numerical checks.",
+  "priority": "Track B: exact shared-leg relation benchmarks and classical counting attribution",
+  "summary": "Verified exact combined ranks in equal and unequal star cuts whose pairwise intersections all vanish. The equal n=4, K=3 example has rank 64 out of 65 and 21 independent addition-map relations. Classical fat-point and symmetric-power ingredients were attributed; no quarter-scale or originality claim.",
+  "verification": "Separate internal referee, exact modular lower certificates paired with characteristic-zero upper bounds, and 22,650 arithmetic rank-sum checks.",
   "blockers": [
-    "The normalized joint feature weights are not controlled in a dense fully active seam.",
-    "No bound at fixed physical separation for the complete stress-trace response."
+    "No exact full-family equal-quarter rank or resolved scientific priority.",
+    "No transfer-energy conclusion from the counting examples."
   ],
-  "next_step": "Return to Track B for a substantive originality check. For Track A, stop widening the active graph until a source-local background normalization estimate or a genuinely different interaction mechanism is available.",
+  "next_step": "Return to Track A and try to control source-local normalization under additional magnetic activations, rather than count more positive but globally normalized contributions.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-bipartite-shared-crossing-gram.md",
-    "continuation/verify-wilson-bipartite-shared-crossing-gram.mjs"
+    "continuation/manuscript-partial-color/STAR-DEPENDENCE-AND-PLETHYSM-PRIORITY-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-star-dependence-and-plethysm.mjs"
   ]
 }
