@@ -138,3 +138,7 @@ See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2
 ## Joint star/triple plane-jet testing — December 5
 
 [Certificate](TORUS-PAIRING-JOINT-PLANE-JETS-2026-12-05.md). The classical divisor and invariant ring are attributed in the previous plane-jet audit (van Straten, Elsenhans–Jahnel, HMSV). The pullback is the complete product of binary brackets; the positive Hermitian test is ordinary torus Parseval with the Vandermonde inversion identity. Joint injectivity on the specified mixed sum and the cutoff-shift application are internally verified, but their originality has not been established. This is not a substitute for the moving-rank or Wilson transfer prior-art audits.
+
+## Complete-cut plane jets and node defect — December 5
+
+[Full-family support certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md). The Segre cubic, its matching-plane divisor, and its ordinary nodes are classical, with linked primary literature in the geometry notes. Pair determinant powers and the Vandermonde coefficient pairing are also classical tools. The additional upper pair-degree support separation and the resulting near-threshold node module constraint for the simultaneous mixed sum are internally checked; no priority claim or relationship to physical gap is established.

@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## All-cut joint plane jets and critical defect — December 5
+
+The [full-family certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md) includes the ten non-star pairs and proves a sufficient depth for joint detection of the actual mixed sum. Near the threshold it reduces invisible directions to ordinary node jets, and at one exact progression permits only four dimensions. It does not determine which occurs, the complete mixed rank, or originality. Readiness B and frozen manuscript unchanged.
+
 ## Joint plane-jet test for a mixed subfamily — December 5
 
 The [positive torus certificate](TORUS-PAIRING-JOINT-PLANE-JETS-2026-12-05.md) bounds how deep plane jets must go to capture the **sum** of the five star pair ranges with any chosen triples, not just individual directions. It does not determine the rank of that sum, cover the ten non-star pairs, or resolve scientific priority. Readiness B and the frozen manuscript are unchanged.

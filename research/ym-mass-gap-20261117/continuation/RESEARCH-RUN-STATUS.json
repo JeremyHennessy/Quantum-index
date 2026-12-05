@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T14:45:50.935Z",
-  "finished_utc": "2026-12-05T14:47:51.325Z",
-  "base_commit": "a3d16485260de01a7137ea9cbe665084aeca9ad0",
+  "started_utc": "2026-12-05T15:00:06.761Z",
+  "finished_utc": "2026-12-05T15:03:33.995Z",
+  "base_commit": "de66cdf971c38d8d3b247c1f3e1ab5f3126e4d9e",
   "disposition": "advance",
-  "priority": "Track A / C and D1: genuine coupled interface and original-period source",
-  "summary": "Two fully coupled rows have nonzero local thermal seam covariance in the true compact vacuum and original long-period trace. The actual scalar transfer nevertheless bounds the matched-period positive near-degenerate weight by an excited-trace tail within this narrow geometry.",
-  "verification": "Independent internal referee passed geometry, source norms and normalized trace. Diagnostics: 4160 scalar rates, 2080 seams, 133120 resolvent bounds, 15900 spectral-weight checks.",
+  "priority": "Track B: complete mixed-sum plane-jet certification",
+  "summary": "Extended the positive torus certificate from one star to all 25 soft cuts. Joint plane-jet injection holds beyond explicit thresholds; the possible near-threshold invisible part injects into node jets and has dimension 0, 1, 9 or 10 at the critical n=32L grading.",
+  "verification": "Independent internal proof review passed, including the node pullback and permutation action. Exact support, rounding, jet dimension and node-orbit diagnostics passed.",
   "blockers": [
-    "Spatial section still physically shrinking; no fixed physical spatial separation, full transverse neutral propagation or physically normalized stress-trace inverse moment."
+    "Which critical defect components occur, the full mixed rank and scientific originality remain open.",
+    "Track A full stress-trace inverse moment remains open."
   ],
-  "next_step": "Give Track B its next batch on the joint mixed counting/originality question, then return to Track A and test whether interface interactions across many contiguous rows strengthen the low neutral mode or defeat the narrow-strip uniform estimates.",
+  "next_step": "Return to Track A and test collective changes when coupling many contiguous rows; for Track B, independently determine whether either critical node component is attained.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-coupled-row-periodic-seam-covariance.md",
-    "continuation/verify-wilson-coupled-row-periodic-seam-covariance.mjs"
+    "continuation/manuscript-partial-color/FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-full-mixed-plane-jets-and-node-defect.mjs"
   ]
 }
