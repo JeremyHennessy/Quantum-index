@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T16:30:35.369Z",
-  "finished_utc": "2026-12-05T16:32:10.921Z",
-  "base_commit": "e07323960fc27d748b2b998b0b3ba845c3c172c5",
+  "started_utc": "2026-12-05T16:44:28.046Z",
+  "finished_utc": "2026-12-05T16:46:10.532Z",
+  "base_commit": "f6fec86c19978dbe85a7e519113678baa4c01f35",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Actual multi-face Wilson seam contraction for disjoint crossing tracks and adjacent full pulses with correlated side law: the guaranteed gap below perfect transmission is at least exponentially small in the number of active faces. A genuine-kernel coherent side control proves that joint exponential ceilings alone do not give a size-independent gap.",
-  "verification": "Separate internal mathematical referee checked joint kinetic moment comparison, direct core estimate, period error and exact coherent control; 1,500 budget checks, 700 pattern checks, seven kernel-ratio calculations.",
+  "summary": "The all-active Wilson law has a global conditional thermal scalar density ceiling and conditional exponential bounds on narrow side patterns aimed by the opposite history. A continuous coherent-bit control retains these kinds of bounds while its neutral correlation tends to one.",
+  "verification": "Separate internal mathematical referee; 90,720 direct scalar fiber cases, including 77,760 high-bath cases, and 1,085 Chernoff checks.",
   "blockers": [
-    "The whole active transverse interface, including shared edges and source-weighted correlated side dynamics, remains uncontrolled.",
-    "No complete physically normalized stress-trace estimate."
+    "Coarse physically relevant neutral covariance, complete normalized trace, and its inverse moment remain open."
   ],
-  "next_step": "Test a Wilson-specific transverse likelihood or connected response estimate capable of discriminating coherent side patterns; abandon moment-only iteration.",
+  "next_step": "Pivot to genuinely interacting coarse magnetic dynamics rather than derive further marginal or precise-pattern ceilings.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-multiple-adjacent-seam-contraction.md",
-    "continuation/verify-wilson-multiple-adjacent-seam-contraction.mjs"
+    "continuation/2026-12-05-wilson-full-seam-conditional-pattern.md",
+    "continuation/verify-wilson-full-seam-conditional-pattern.mjs"
   ]
 }
