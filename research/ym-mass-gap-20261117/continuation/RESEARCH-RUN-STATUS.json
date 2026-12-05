@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T11:15:18.950Z",
-  "finished_utc": "2026-12-05T11:17:26.924Z",
-  "base_commit": "f64f2c660372ae897312d6d979ebcd8048b4cda5",
+  "started_utc": "2026-12-05T11:30:37.246Z",
+  "finished_utc": "2026-12-05T11:32:40.790Z",
+  "base_commit": "81858e2b200757ec3bd34e2656fa475a44abcbd2",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Sharp periodic source-projection variance on actual decoupled SU(2) Wilson squares is volume independent even where worst-boundary full-field total variation tends to one. The interacting isotropic trace remains open.",
-  "verification": "Separate internal referee; 192 periodic variance comparisons, 39,200 midpoint checks, 272 Bessel envelope checks.",
+  "summary": "Actual two-sheet Wilson magnetic reconnection yields exact positive character chain; complete paired-plaquette exterior covariance contracts over arbitrarily many spatial cells. One cell has a matching positive scaling law. Not the full stress trace or filled action.",
+  "verification": "Separate internal mathematical referee; 56,250 kernel, 90 one-cell, 450 chain checks.",
   "blockers": [
-    "Actual filled Wilson magnetic cross terms in the exterior mean of the fully normalized trace remain unpaid."
+    "Full-time and transverse magnetic action, complete periodic physically normalized trace and its inverse moment."
   ],
-  "next_step": "Seek source-weighted control of the cross terms when magnetic coupling reconnects the bridge components; do not require global worst-boundary TV.",
+  "next_step": "Test whether a third magnetic sheet preserves source-weighted contraction without requiring full-field mixing.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-neutral-bridge-variance-versus-tv.md"
+    "continuation/2026-12-05-wilson-two-sheet-magnetic-neutral-strip.md"
   ]
 }
