@@ -28,7 +28,7 @@ On flipped faces the two factors \(M M_U\) multiply to \(e^{-\beta}\) per face; 
 \[
  \operatorname{Tr}(L^N)/Z_\mathrm{raw}=\exp(-\beta mN+f(1)).
 \]
-The equality follows by cyclic kinetic splitting: the spatial action with precisely those faces deleted is the partition derivative at \(\alpha=1\). The denominator remains the original partition. The Schatten norm of \(LU\) equals that of \(L\). If a bounded gauge-invariant multiplier \(F\) is inserted before \(U\), the same calculation gives \(R F U R^*=J^*F J U\) with \(J=(M M_U)^{1/2}K^{1/2}\), because \(F\) commutes with both multipliers. It need not commute with \(U\). Hölder then pays a factor of \(\|F\|_\infty\).
+The equality follows by cyclic kinetic splitting: the spatial action with precisely those faces deleted is the modified partition at \(\alpha=1\). The denominator remains the original partition. The Schatten norm of \(LU\) equals that of \(L\). If a bounded gauge-invariant multiplier \(F\) is inserted before \(U\), the same calculation gives \(R F U R^*=J^*F J U\) with \(J=(M M_U)^{1/2}K^{1/2}\), because \(F\) commutes with both multipliers. It need not commute with \(U\). Hölder then pays a factor of \(\|F\|_\infty\).
 
 Writing \(A=T/\|T\|\), \(Z=\operatorname{Tr}A^N\), it follows on the original period that
 \[
@@ -36,7 +36,7 @@ Writing \(A=T/\|T\|\), \(Z=\operatorname{Tr}A^N\), it follows on the original pe
  \le \|F\|_\infty
  \exp\big[-c_0(\beta-C(1+\log(2+\beta)/N))m\big].
 \]
-Along admitted pages with bounded \(\log(2+\beta)/N\), this gives \(e^{-c\beta m}\) for sufficiently large \(\beta\). Taking \(N\to\infty\) through compatible periods at **fixed spatial box and fixed coupling** also gives the vacuum-normalized operator norm bound with \(1+\log(2+\beta)/N\) replaced by \(1\). Thus for physical energy projectors \(\Pi_{[0,E_i]}\) of \(-a^{-1}\log A\) the bare spin-changing insertion satisfies
+Along admitted pages with bounded \(\log(2+\beta)/N\), this gives \(e^{-c\beta m}\) for sufficiently large \(\beta\). Taking \(N\to\infty\) through compatible periods at **fixed spatial box and fixed coupling** also gives the vacuum-normalized operator norm bound with \(1+\log(2+\beta)/N\) replaced by \(1\). Thus for physical energy projectors \(\Pi_{[0,E_i]}\) of \(-a^{-1}\log A\) the bare center-flip insertion satisfies
 \[
  \|\Pi_{[0,E_1]} F U\Pi_{[0,E_2]}\|
  \le e^{a(E_1+E_2)/2}\|F\|_\infty e^{-c\beta m},
