@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T13:00:07.615Z",
-  "finished_utc": "2026-12-05T13:02:03.064Z",
-  "base_commit": "c34030daa5c2575841b73e2ccfdb8784149fb543",
+  "started_utc": "2026-12-05T13:14:33.967Z",
+  "finished_utc": "2026-12-05T13:17:06.382Z",
+  "base_commit": "0307b0cd88bbe2265b81baadefd0855ef3c7cb72",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Gauge-covariant recurrence tubes around the thermal-size anchored histories are exponentially rare under the actual full compact law, uniformly over amplitudes/orientations in the class. The typical rough collective contribution remains open.",
-  "verification": "Separate internal referee; 61,655 color, 920,270 conflict, and 252 angular cap diagnostics.",
+  "summary": "In the filled compact strip's fixed-box Gaussian limit, actual typical rung histories contract in maximal correlation uniformly in time length, at 3^-d and 3^-2d for color scalars. Not a compact physical-scale estimate.",
+  "verification": "Separate internal referee; 40 mode, 6,104 correlation, 5,480 Markov and 6,104 centered-square checks.",
   "blockers": [
-    "Residual source-weighted collective covariance under actual rough histories; no inverse moment or physical threshold."
+    "Transfer of typical-law contraction to compact nonlinear physical-scale histories with the complete normalized stress source."
   ],
-  "next_step": "Attack the residual normalized neutral response through physical transfer or actual collective rough-field covariance, rather than optimizing rare tubes.",
+  "next_step": "Seek a source-weighted nonlinear comparison of the retained history transfer that does not depend on worst-boundary row contraction.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-coherent-recurrence-source-tubes.md"
+    "continuation/2026-12-05-wilson-typical-rung-history-gaussian-contraction.md"
   ]
 }
