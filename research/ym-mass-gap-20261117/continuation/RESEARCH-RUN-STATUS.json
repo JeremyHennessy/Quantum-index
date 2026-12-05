@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T03:15:21.700Z",
-  "finished_utc": "2026-12-05T03:16:27.470Z",
-  "base_commit": "c245a7ce4b605c04f6a5695fae5f6af069dcee75",
+  "started_utc": "2026-12-05T03:30:41.088Z",
+  "finished_utc": "2026-12-05T03:31:46.691Z",
+  "base_commit": "55eb8b48208c49a680c42d2f0141d9a2f319610f",
   "disposition": "advance",
-  "priority": "Track A/D1: original-period surviving adjoint propagation of a literal temporal source",
-  "summary": "For the actual forward electric-face pair linked only by temporal transport, the normalized periodic expectation is a strictly negative sum of squared norms through the adjoint transfer sector; an intermediate singlet projection spuriously gives zero. Uniform raw thermal magnitude is at most three, without decay.",
-  "verification": "Independent internal referee reviewed the arbitrary nonwinding interval, strict sign and uniform ceiling. Fixture passed 16,384 exact quaternion checks, with 3,225 nonzero cases erased by independent color averaging.",
+  "priority": "Track A/D1: actual neutral connected component of the time-linked Wilson electric square",
+  "summary": "The actual original-period centered square is exactly one third of a nonnegative neutral temporal-face covariance plus a strictly positive spin-two term. This gives a scalar comparison without incorrectly inferring a neutral bound from the spin-one first moment. Neither physical decay nor a bound on the complete stress trace follows.",
+  "verification": "Independent internal referee, 89,626 exact finite checks and 1,024 numerical derivative checks; classical SU(2) sector decomposition attributed.",
   "blockers": [
-    "No physical-time decay of the genuine source-weighted adjoint propagation is established.",
-    "No upper bound on the complete normalized neutral stress-trace spectral weight or its missing inverse moment."
+    "No source-weighted upper bound on the centered second moment at fixed physical separation.",
+    "The full native stress-trace source is not identified with this single neutral mark."
   ],
-  "next_step": "Test whether the charged squared-norm source can be compared to the full signed trace without losing the normalization; if no such comparison is justified, return to interacting neutral propagation rather than extending a raw charged-channel model.",
+  "next_step": "Pivot from fixed-geometry color identities: next batch test manuscript prior-art overlap for the original-period nonreducing deletion. On return to Track A, demand a physical-scale bound for the entire centered square or a cancellation for the actual full trace.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-time-electric-adjoint-insertion.md",
-    "continuation/verify-wilson-two-time-electric-adjoint.mjs"
+    "continuation/2026-12-05-wilson-square-neutral-spin-two-split.md",
+    "continuation/verify-wilson-square-neutral-spin-two.mjs"
   ]
 }
