@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T14:00:20.019Z",
-  "finished_utc": "2026-12-05T14:02:25.022Z",
-  "base_commit": "beb66570c6f0344708c869cc2c5261a3d1fb74ac",
+  "started_utc": "2026-12-05T14:14:43.944Z",
+  "finished_utc": "2026-12-05T14:16:29.446Z",
+  "base_commit": "f9e971cd229975c5c10e67f7cff9e23598190f7f",
   "disposition": "advance",
-  "priority": "Track A / C and D1: finite-coupling typical strip covariance",
-  "summary": "The actual fully active compact open strip has ambient covariance decay uniform in spatial width at sufficiently large finite coupling for each fixed time depth: rates 1/2 for bounded marks and 1/8 for scalar marks. Exact one-cell operator convergence avoids whole-strip density comparison.",
-  "verification": "Independent internal referee passed. Diagnostic checks: 12880 oscillator, 64400 ground transform, 12880 scalar quadratic and 26400 normalized finite-row covariance identities.",
+  "priority": "Track A / C and D1: relative compact transfer at growing open time",
+  "summary": "Exact compact open-strip spatial eigenratios remain bounded by 1/2 (general) and 1/8 (scalar) uniformly for 1≤T≤β^(1/16). A relative one-cell comparison avoids the exponentially small Gaussian top eigenvalue; open-row covariance has an exp(CT) cost, stationary covariance does not.",
+  "verification": "Independent internal referee passed; 17520 quaternion product, 2107 cap density, 1009 growth exponent and 1100 kernel overlap numerical checks.",
   "blockers": [
-    "Coupling threshold depends on time depth; the Gaussian open-boundary ground overlap decays exponentially with time depth.",
-    "Full transverse neutral propagation, complete normalized stress trace and its inverse moment remain open."
+    "Time depth still physically shrinking at logarithmic coupling; full transverse Wilson geometry, periodic time and the complete normalized scalar stress-trace inverse moment are not controlled."
   ],
-  "next_step": "Seek relative source-weighted one-cell error control or exact boundary normalization that does not lose a product overlap as time depth grows.",
+  "next_step": "Test a different mechanism at longer time: compare temporal local patches under a source-weighted conditioned normalization rather than adding past increments and paying their cubic error over the entire history.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-finite-coupling-strip-scalar-contraction.md",
-    "continuation/verify-wilson-finite-coupling-strip-scalar-contraction.mjs"
+    "continuation/2026-12-05-wilson-growing-time-relative-strip-transfer.md",
+    "continuation/verify-wilson-growing-time-relative-strip-transfer.mjs"
   ]
 }
