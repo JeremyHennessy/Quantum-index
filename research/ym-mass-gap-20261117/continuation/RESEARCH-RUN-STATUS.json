@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T18:44:55.126Z",
-  "finished_utc": "2026-12-05T18:46:04.974Z",
-  "base_commit": "687f63c9e65572055d1090ca15a10a28feb66c5b",
+  "started_utc": "2026-12-05T19:00:43.178Z",
+  "finished_utc": "2026-12-05T19:01:49.434Z",
+  "base_commit": "6d0eddac15d837998aad8ccd1b2fc9eb552304dd",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Upgraded the closed Wilson seam from prescribed profiles to a normalized signed comparison for actual side histories. Kept correlated cycle holonomies, controlled tails without independence, and paid the original period under the stated conditions. No physical-scale decay.",
-  "verification": "Separate internal referee reviewed disk geometry, source-weighted tails and normalization; 10,000 exact quaternion gluing checks and strict exponent check executed.",
+  "priority": "Track B: complete mixed-cut plane jets",
+  "summary": "Extended the uniform critical detection theorem to n=32L+22, and isolated the only possible defect on n=32L+11 to one five-dimensional irreducible. Neither the full rank nor originality is established.",
+  "verification": "Separate internal mathematical review; 3,000 critical grades, 400 ordered triple pairs and 900 complement identities checked.",
   "blockers": [
-    "The proved expanding seam still shrinks physically at logarithmic coupling.",
-    "Complete normalized stress-trace low-energy moment remains open."
+    "The five-dimensional odd residue is not eliminated.",
+    "Full mixed-cut rank, priority and the physical mass gap remain open."
   ],
-  "next_step": "After the manuscript cycle, test an interacting source-weighted control that does not lose disk area in the retained circulation or pivot away from shrinking-seam comparisons.",
+  "next_step": "Return to the primary neutral-sector research next; on the next manuscript cycle test the second diagonal derivatives on the odd residual or compute the actual n=11 intersection.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-closed-seam-actual-side-law.md",
-    "continuation/verify-wilson-closed-seam-actual-side-law.mjs"
+    "continuation/manuscript-partial-color/CRITICAL-PLANE-JET-RESIDUES-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-critical-plane-jet-residue-classes.mjs"
   ]
 }
