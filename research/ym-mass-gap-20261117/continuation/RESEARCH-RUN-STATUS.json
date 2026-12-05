@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T10:00:21.741Z",
-  "finished_utc": "2026-12-05T10:01:43.303Z",
-  "base_commit": "13ae2392d46ad1b52e8ff868fe91794879e89d94",
+  "started_utc": "2026-12-05T10:15:37.565Z",
+  "finished_utc": "2026-12-05T10:17:34.488Z",
+  "base_commit": "14d61bb8008a6ffad6cea4ce6287e935bf05647d",
   "disposition": "advance",
-  "priority": "C/D1: genuine nonlinear interaction after one Wilson elimination layer",
-  "summary": "An exact three-white-link mixed difference after checkerboard elimination has leading nonzero order β⁻² at thermal scale, also visible with opposite sign in the original-star conditional energy. This excludes exact or arbitrary mesh-power uniform pairwise closure, not an averaged source-weighted comparison.",
-  "verification": "Separate internal referee; 1,728 torus checks, 1,331 staple checks, one exact derivative check, 18 numerical mixed-difference comparisons.",
+  "priority": "C/D1: source-weighted actual exterior comparison at full likelihood tilt",
+  "summary": "Exact retained star Taylor remainders satisfy a joint full-tilt log moment O(M/β^J), including rare zero-staple cases, and give a normalized source-weighted comparison while preserving higher-body interactions.",
+  "verification": "Separate internal referee checked all-field and full-tilt estimates; 255 orthant checks, 960 exact layer-cake tests, 576 numerical Bessel checks.",
   "blockers": [
-    "No uniform typical-mass estimate for the prescribed exterior perturbations.",
-    "No bound on complete normalized stress covariance or later angular interaction accumulation."
+    "The volume and physical-normalization cost remains unpaid at logarithmic coupling on fixed physical boxes.",
+    "No upper bound on ambient normalized stress covariance."
   ],
-  "next_step": "Investigate source-weighted treatment of the genuine retained nonlinear interactions, rather than reusing pairwise conditional Wilson estimates.",
+  "next_step": "Track B next substantive batch: compare growing mixed-cut constraints with the closest invariant-ideal precedents. Then return to connected, rather than absolute extensive, Wilson remainder control.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-checkerboard-irreducible-three-link-interaction.md",
-    "continuation/verify-wilson-checkerboard-three-link-interaction.mjs"
+    "continuation/2026-12-05-wilson-retained-star-full-tilt-remainder.md",
+    "continuation/verify-wilson-retained-star-full-tilt-remainder.mjs"
   ]
 }
