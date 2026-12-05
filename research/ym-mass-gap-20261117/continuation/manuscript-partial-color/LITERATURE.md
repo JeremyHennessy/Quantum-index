@@ -121,3 +121,5 @@ See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2
 - [Projection prior art and sharp two-mark Gibbs modulus](TWO-MARK-GIBBS-MODULUS-PRIORITY-AUDIT-2026-12-05.md): Gao/O’Donnell–Venkateswaran and detectability-lemma scope; standard Hölder gives the optimal generic marked-loss exponent at commuting cuts, not short-arc uniformity. The actual Wilson-specific signed estimates remain originality-unresolved.
 
 - [Star-dependence and classical plethysm](STAR-DEPENDENCE-AND-PLETHYSM-PRIORITY-2026-12-05.md): intersections predicted by classical fat-point theory do not give full span rank. Verified an exact one-dimensional common kernel and 21 addition-map relations in a five-cut equal-label example, with all pairwise intersections zero. Quarter-asymptotic and originality claims unchanged.
+
+- [Unequal star plus two triple cuts](UNEQUAL-STAR-PLUS-TWO-TRIPLE-DIRECTNESS-2026-12-05.md): independently checked common capped derivative criterion extends the seven-cut direct sum to growing unequal labels and cutoffs. Classical bracket and binary jet inputs credited; no all-family or priority claim.

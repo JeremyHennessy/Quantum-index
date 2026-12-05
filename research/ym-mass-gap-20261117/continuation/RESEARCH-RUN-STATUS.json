@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T05:29:50.903Z",
-  "finished_utc": "2026-12-05T05:31:00.873Z",
-  "base_commit": "e7491dcea34e09a4a28608cff8f15cc678dc5081",
+  "started_utc": "2026-12-05T05:45:28.908Z",
+  "finished_utc": "2026-12-05T05:47:12.969Z",
+  "base_commit": "15fb42b47b715c239d9d72d0ca2b099b827eb4f9",
   "disposition": "advance",
-  "priority": "Track A/C: actual typical-field short-return likelihood obstruction",
-  "summary": "Two adjacent full-strength pulses produce a retained-law total variation change bounded away from zero even on ordinary thermal shells, with both true interacting Wilson sides and a free neighbor crossing ring. Not a dense-background or normalized physical-trace result.",
-  "verification": "Independent internal referee and 484 numerical local-kernel checks. Main lower bound is analytical on the true period.",
+  "priority": "Track B: exact seven-cut rank for growing unequal representation labels",
+  "summary": "Verified a weighted extension of the equal five-star plus two triple direct-sum theorem, with an explicit growing unequal family. At m=4 the selected seven cuts remove precisely 4,253 of 19,909 invariant dimensions. Classical ingredients credited; scientific priority and all-cut rank unresolved.",
+  "verification": "Independent internal referee of the equal and unequal proofs; 44,339 exact inequality checks and 13,032 independent arithmetic comparisons.",
   "blockers": [
-    "No established typical short-return comparison for a neighbor already inside a dense active core.",
-    "The complete signed, physically normalized stress-trace covariance remains unbounded at fixed physical separation."
+    "No all-25-cut exact growing rank or resolved originality.",
+    "No inference to physical energies, normalized sources, or the mass gap."
   ],
-  "next_step": "Use the independently verified short-return likelihood to test a source-conditioned cancellation rather than further raw total variation. Allocate the next batch to Track B before pursuing another local mark.",
+  "next_step": "Return to Track A and isolate a signed source response to short repeated Wilson pulses, with true-law normalization rather than the raw marginal total variation.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-short-repeat-thermal-likelihood-floor.md",
-    "continuation/verify-wilson-short-repeat-thermal-likelihood-floor.mjs"
+    "continuation/manuscript-partial-color/UNEQUAL-STAR-PLUS-TWO-TRIPLE-DIRECTNESS-2026-12-05.md",
+    "continuation/manuscript-partial-color/verify-unequal-star-plus-two-triple-directness.mjs"
   ]
 }
