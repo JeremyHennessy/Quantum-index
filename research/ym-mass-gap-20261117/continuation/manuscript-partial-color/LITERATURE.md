@@ -113,3 +113,7 @@ Additional actual-transfer one-loop comparator: [Narayanan–Wolff, hep-lat/9502
 ## Same-period signed windows: operator-theory audit, December 4
 
 [Simon, Pacific J. Math. 97 (1981), equations (1)–(3)](https://msp.org/pjm/1981/97-2/pjm-v97-n2-p20-s.pdf#page=2) establishes even trace-ideal pointwise domination and non-even generic failure. [Rosen (1996), (1.2)–(1.3), Theorem 1.2](https://doi.org/10.4153/CJM-1996-009-9) distinguishes the positive-minorant problem. The [Wilson-window audit](SIGNED-WINDOW-SCHATTEN-PRIORITY-2026-12-04.md) checks this obstruction with a strictly positive, positive definite Markov envelope, proves the factorized-site alternative with no period inflation, and displays the exact envelope-only interpolation cost. Generic trace inequalities are established. The Wilson-specific original-period defect estimate and full native source remain distinct and not newly certified.
+
+### Transported noncentral marks and kinetic dressing
+
+See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2026-12-05.md): the transported color observable has exact antecedents and the original-period proper-color deletion estimate remains a potential extension, not a priority claim.
