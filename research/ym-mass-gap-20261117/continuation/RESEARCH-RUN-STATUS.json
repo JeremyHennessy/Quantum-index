@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T12:00:27.865Z",
-  "finished_utc": "2026-12-05T12:02:24.391Z",
-  "base_commit": "1187c97919cb913702787af8992d4a9acb60cc23",
-  "disposition": "falsified",
+  "started_utc": "2026-12-05T12:15:43.590Z",
+  "finished_utc": "2026-12-05T12:17:06.597Z",
+  "base_commit": "38fe3efed3c7ea5d325879864786332c4777bc64",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Exact filled-time Wilson cell falsifies extending the sparse worst-boundary contraction. A pair with equal total endpoint increments has sharp log cross ratio (2(3−√5)+o(1))βT. This does not estimate actual source-weighted covariance.",
-  "verification": "Separate internal mathematical referee; 18,000 local energy, 280 class-path and 70 finite cross-ratio checks.",
+  "summary": "The actual fully activated Wilson strip exponentially suppresses the extreme histories that broke worst-boundary contraction. Uniform source-weighted tail with no coupling logarithm; separate arbitrary-position bound for periodic time. Typical neutral covariance remains open.",
+  "verification": "Separate internal referee; 32,000 exact quaternion identities, 5,304 flat wrap checks, 525 cyclic moment diagnostics.",
   "blockers": [
-    "Actual normalized Wilson source projection under fluctuating, filled-time exterior paths; full periodic trace and inverse moment."
+    "The complete normalized stress trace projected onto typical, coherently correlated exterior histories; no physical inverse moment yet."
   ],
-  "next_step": "Pivot from uniform conditional corridors to source-weighted interacting bounds; reserve the next discrete batch for manuscript counting/originality work.",
+  "next_step": "Track B manuscript counting/originality next; for Track A, an actual connected inequality on typical exterior histories.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-filled-time-boundary-diameter.md"
+    "continuation/2026-12-05-wilson-filled-strip-source-weighted-temporal-tails.md"
   ]
 }
