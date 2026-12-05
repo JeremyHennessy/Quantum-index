@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T06:15:03.963Z",
-  "finished_utc": "2026-12-05T06:16:02.215Z",
-  "base_commit": "e60354a366eb128bdc008e7e806c35320590faa6",
+  "started_utc": "2026-12-05T06:29:43.291Z",
+  "finished_utc": "2026-12-05T06:30:57.617Z",
+  "base_commit": "a778a959a3f0eb4695fe84c0712ef5559fd8a733",
   "disposition": "advance",
-  "priority": "C: source-weighted response bound of the two-pulse interacting seam",
-  "summary": "Uniform geometric control of high-index boundary responses for arbitrary signed bulk probes, with exact connected centering and explicit original-period error. The low-index responses have no proved spatial decay.",
-  "verification": "Separate internal referee verified normalization, geometric tail and conditional mark reduction. Fixture passed 512 exact tail-ratio checks and 720 signed covariance comparisons.",
+  "priority": "C: actual first two damped boundary responses after temporal link elimination",
+  "summary": "Identified the two low-index boundary responses as explicit functions of one temporal staple-misalignment scalar with volume-uniform O(beta^-1) error. Remote pairings exactly cancel the eliminated-link innovations; actual exterior covariance remains unpaid.",
+  "verification": "Separate internal referee verified one-link geometry, Bessel expansion and Lp control; 240 quadratures for each of two responses.",
   "blockers": [
-    "No bound at fixed physical distance for the surviving low-index responses.",
-    "The weak-coupling error does not pay physical normalization; no complete stress-trace or mass-gap inference."
+    "No upper bound for the correlated misalignment scalars at fixed physical distance.",
+    "No estimate for full stress-trace normalization or missing inverse moment."
   ],
-  "next_step": "Pivot to a Wilson-side upper bound on the low-index bulk-to-boundary covariance, not further optimizing the seam rank truncation.",
+  "next_step": "Reassess seam-local work: it reduces responses but does not bound exterior covariance. Continue a substantive Track B batch, then return to Track A via the physical transfer of the surviving collective source rather than additional bath moments.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-two-pulse-bulk-response-truncation.md",
-    "continuation/verify-wilson-two-pulse-bulk-response-truncation.mjs"
+    "continuation/2026-12-05-wilson-damped-boundary-staple-response.md",
+    "continuation/verify-wilson-damped-boundary-staple-response.mjs"
   ]
 }
