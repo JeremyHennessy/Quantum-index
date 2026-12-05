@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T18:00:01.531Z",
-  "finished_utc": "2026-12-05T18:02:59.727Z",
-  "base_commit": "cff987868b73910d843923765b7755e4fa55059a",
+  "started_utc": "2026-12-05T18:15:19.439Z",
+  "finished_utc": "2026-12-05T18:17:25.358Z",
+  "base_commit": "ce705a13347c2464f28cf51af6864be059b8080b",
   "disposition": "advance",
-  "priority": "Track B: uniform critical mixed-filter node defect",
-  "summary": "Proved zero critical plane-jet defect for the actual mixed 25-cut image at every n=32L, cutoff 8L and depth 6L. The proof rules out both prospective node components by circular Jack orthogonality and translation invariance.",
-  "verification": "Separate internal mathematical referee on both representations, finite torus form and positivity; 119,883 exact adjoint checks, 4,848,630 support checks and 40 node-map checks.",
+  "priority": "C/D1",
+  "summary": "Derived the actual joint compact-to-Gaussian two-pulse tree-interface kernel with shared crossing tracks and one common frame. Proved a relative approximation on a growing prescribed cap and fixed-tree comparison against actual interacting side marginals. Prescribed disjoint-edge response is nonzero on a path.",
+  "verification": "Independent internal reviewer checked both fixed and growing tree cases; 4,800 exact structural reconstructions, 4,800 linearizations, 19,600 resolvent cases, 180 angular checks and 49 growth checks.",
   "blockers": [
-    "Full rank of the 25-cut domain map, other critical progressions, and scientific originality are not established.",
-    "No advancement of the four-dimensional physical inverse moment."
+    "No control of full active seam cycles or growing typical side profiles at physical separation.",
+    "No complete normalized stress-trace bound."
   ],
-  "next_step": "Return to Track A; for Track B check theorem-level precedent and whether the critical injection changes the actual joint-rank method.",
+  "next_step": "Test the collective neutral component induced by an actual seam cycle and whether the physical source can distinguish it.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-uniform-critical-mixed-plane-jet-kernel.mjs"
+    "continuation/2026-12-05-wilson-shared-tree-adjacent-pulse-kernel.md",
+    "continuation/verify-wilson-shared-tree-adjacent-pulse-kernel.mjs"
   ]
 }
