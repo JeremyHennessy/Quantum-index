@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T17:30:48.001Z",
-  "finished_utc": "2026-12-05T17:32:24.528Z",
-  "base_commit": "2e22cf6719a003915118a78b9af361de00de852e",
+  "started_utc": "2026-12-05T17:44:55.470Z",
+  "finished_utc": "2026-12-05T17:46:37.718Z",
+  "base_commit": "796ee8252d905f7061cb86da434f4fdf17b2dc4b",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "An actual adjacent magnetic connection of weak relative strength g/β has a rank-one first connected term with coefficient asymptotic to (g/β)^2/6 and uniform cubic-plus-period error. Retained staple moments give a strictly nonzero leading contribution.",
-  "verification": "Separate internal mathematical reviewer; 65,448 Taylor identities/inequalities, 646 label checks, 178 scaled Bessel cases and five variance diagnostics.",
+  "summary": "On thin interacting Wilson strips the actual two-pulse seam correlation has a product of genuine temporal decay bounds for all labels and pulse strengths through full β, with an explicit separate period error. Fixed physical time is reached only in the physically shrinking transverse geometry.",
+  "verification": "Separate internal mathematical review; 24,750 finite trace controls, 90 two-response controls, 23,040 relative period inequalities.",
   "blockers": [
-    "Physical-distance bulk response and the complete signed stress trace are unbounded by this local comparison.",
-    "No estimate at general seam activation or for a full interface."
+    "Full transverse geometry and the normalized native stress trace remain uncontrolled."
   ],
-  "next_step": "Use original connected bulk-to-boundary observables to test collective magnetic transport at fixed physical distances, not additional scalar kernel expansions.",
+  "next_step": "Target interacting transverse coupling of many retained neutral modes without using the thin-strip scalar ratio.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-weak-adjacent-seam-response.md",
-    "continuation/verify-wilson-weak-adjacent-seam-response.mjs"
+    "continuation/2026-12-05-wilson-periodic-seam-temporal-propagation.md",
+    "continuation/verify-wilson-periodic-seam-temporal-propagation.mjs"
   ]
 }
