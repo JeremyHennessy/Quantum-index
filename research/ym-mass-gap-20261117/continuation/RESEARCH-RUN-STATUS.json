@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T16:14:57.370Z",
-  "finished_utc": "2026-12-05T16:17:13.571Z",
-  "base_commit": "f59caf6796920b4171f30e7d1671ab2ea4444d7a",
+  "started_utc": "2026-12-05T16:30:35.369Z",
+  "finished_utc": "2026-12-05T16:32:10.921Z",
+  "base_commit": "e07323960fc27d748b2b998b0b3ba845c3c172c5",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "For one fully activated crossing face at two adjacent times, the true original-period compact Wilson law has a strict maximal-correlation upper bound on arbitrary opposite interior-history marks, uniform in side volume and coupling under the relative period hypothesis. No Gaussian limit or source relocation. Other magnetic seams stay inactive.",
-  "verification": "Separate internal mathematical referee checked all-regulator bridge, tail, Dirichlet and relative-period proofs; 2,010 bridge, 20,402 angle and 999 relative-period diagnostics passed.",
+  "summary": "Actual multi-face Wilson seam contraction for disjoint crossing tracks and adjacent full pulses with correlated side law: the guaranteed gap below perfect transmission is at least exponentially small in the number of active faces. A genuine-kernel coherent side control proves that joint exponential ceilings alone do not give a size-independent gap.",
+  "verification": "Separate internal mathematical referee checked joint kinetic moment comparison, direct core estimate, period error and exact coherent control; 1,500 budget checks, 700 pattern checks, seven kernel-ratio calculations.",
   "blockers": [
-    "Multiple simultaneous interfaces and the correlated retained exterior are not controlled.",
-    "No physical-scale stress trace or inverse-moment bound."
+    "The whole active transverse interface, including shared edges and source-weighted correlated side dynamics, remains uncontrolled.",
+    "No complete physically normalized stress-trace estimate."
   ],
-  "next_step": "Test whether the strict neutral contraction survives simultaneous restorations in the actual retained exterior, without replacing it by independent channels.",
+  "next_step": "Test a Wilson-specific transverse likelihood or connected response estimate capable of discriminating coherent side patterns; abandon moment-only iteration.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-adjacent-pulse-neutral-contraction.md",
-    "continuation/verify-wilson-adjacent-pulse-neutral-contraction.mjs"
+    "continuation/2026-12-05-wilson-multiple-adjacent-seam-contraction.md",
+    "continuation/verify-wilson-multiple-adjacent-seam-contraction.mjs"
   ]
 }
