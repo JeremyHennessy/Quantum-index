@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T14:30:28.255Z",
-  "finished_utc": "2026-12-05T14:32:52.760Z",
-  "base_commit": "77b960aa35079eadc126991cc6e0f3543322941b",
+  "started_utc": "2026-12-05T14:45:50.935Z",
+  "finished_utc": "2026-12-05T14:47:51.325Z",
+  "base_commit": "a3d16485260de01a7137ea9cbe665084aeca9ad0",
   "disposition": "advance",
-  "priority": "Track A / C and D1: exact time-slice transfer applied to a normalized thermal source",
-  "summary": "The actual finite-coupling open Wilson strip has vacuum thermal plaquette covariance bounded by C·8^(−m) for all Euclidean times m, uniformly at widths q≤β^(1/16). A relative exact one-step quotient comparison pays the true source norm without restricting the time history.",
-  "verification": "Separate internal referee passed rooted quotient, relative norm and source cost. Diagnostic checks: 13500 gauge, 13500 linearization, 4900 incidence, 300 oscillator and 30300 weighted-mode checks.",
+  "priority": "Track A / C and D1: genuine coupled interface and original-period source",
+  "summary": "Two fully coupled rows have nonzero local thermal seam covariance in the true compact vacuum and original long-period trace. The actual scalar transfer nevertheless bounds the matched-period positive near-degenerate weight by an excited-trace tail within this narrow geometry.",
+  "verification": "Independent internal referee passed geometry, source norms and normalized trace. Diagnostics: 4160 scalar rates, 2080 seams, 133120 resolvent bounds, 15900 spectral-weight checks.",
   "blockers": [
-    "The strip cross section is physically shrinking at logarithmic coupling; full transverse neutral dynamics and the complete normalized scalar stress-trace inverse moment are not controlled."
+    "Spatial section still physically shrinking; no fixed physical spatial separation, full transverse neutral propagation or physically normalized stress-trace inverse moment."
   ],
-  "next_step": "Test whether an interface-local time-slice transfer decomposition can combine neighboring strips without losing control of their shared exterior neutral covariance.",
+  "next_step": "Give Track B its next batch on the joint mixed counting/originality question, then return to Track A and test whether interface interactions across many contiguous rows strengthen the low neutral mode or defeat the narrow-strip uniform estimates.",
   "evidence_paths": [
-    "continuation/2026-12-05-wilson-time-slice-thermal-source-uniform-covariance.md",
-    "continuation/verify-wilson-time-slice-thermal-source-uniform-covariance.mjs"
+    "continuation/2026-12-05-wilson-coupled-row-periodic-seam-covariance.md",
+    "continuation/verify-wilson-coupled-row-periodic-seam-covariance.mjs"
   ]
 }
