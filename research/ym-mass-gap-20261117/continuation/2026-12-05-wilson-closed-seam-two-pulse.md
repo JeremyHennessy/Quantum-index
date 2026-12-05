@@ -1,0 +1,34 @@
+# Closing the shared Wilson seam retains an explicit circulation term
+
+December 5, 2026 UTC · Track A, C/D1 · base 8de88b42e3a72bfa1e13d4f44fd7151b4c5b8495.
+
+The [two-pulse tree estimate](2026-12-05-wilson-shared-tree-adjacent-pulse-kernel.md) does not extend to a closed cycle by assigning independent first-pulse differences to its edges. For one simple cycle this batch computes the missing term, and compares the normalized Gaussian formula relatively to the actual compact Wilson kernel on a growing prescribed cap. This is distinct from the [filled ring](2026-12-05-wilson-filled-ring-holonomy-covariance.md), which integrates a retained flat holonomy in a different geometry and gives a winding response of local rung probes.
+
+## Actual compact conditioning
+
+Use the same compatible two-side Wilson geometry and original period as for the tree. Take a consistently oriented nonaliasing cycle of m crossing faces, all pulsed at both times 0 and 1 at strength β; all other crossing magnetic faces stay absent, and the sides retain their full actions. As before, each distinct opened crossing-track arc has relative heat-kernel error, with total \(O(\eta)\), \(\eta=m\epsilon_{N-1}+M\epsilon_N\) for M total crossing tracks, when small. This changes neither the side-law weights nor the number of shared tracks. Work conditional on the two side histories.
+
+On each side, gauge the m−1 time-zero tree edges to identity independently and transport time-one edges into these actual spatial frames via the temporal connectors. The chord is not gauge-removable. In the oriented convention for face \(L_e X_v R_e^{-1}X_u^{-1}\), write the two initial chord matrices as \(\exp(a/\sqrt\beta),\exp(b/\sqrt\beta)\); the two time-one side edge matrices are \(\exp(\ell_e/\sqrt\beta)L_e^0,\exp(\rho_e/\sqrt\beta)R_e^0\). Thus \(\ell,\rho\) are scaled logs of transported thermal temporal plaquette increments, not time-one chord logs with the time-zero part omitted. Divide the first-pulse Haar constants on the tree only. Then root \(H\) is Haar, the m−1 tree differences have independent central \(k_\beta\) laws, and the m vertex temporal increments have independent central \(k_\beta\) laws. The first chord pulse and all time-one pulses remain in the raw expectation, each as \(\exp[-\beta(1-\operatorname{Re}U)]\le1\). The opening estimate applies before any such integration. Classical exact compact recoupling, including shared links, is treated by [Oeckl and Pfeiffer](https://arxiv.org/abs/hep-th/0008095); no priority claim is made here.
+
+## Gaussian integration on the correct affine cycle
+
+Let \(A\) be edge-vertex incidence and \(P\) the orthogonal projection onto the constant oriented edge vector, \(Q=I-P\), all acting independently on three colors. Set
+\[
+ h=a-\operatorname{Ad}_{H}b,\quad c=P e_m h,\quad
+ d_e=\ell_e-\operatorname{Ad}_{H}\rho_e .
+\]
+In the linearized first faces the tree components \(z_1,\ldots,z_{m-1}\) are independent standard normal and \(z_m=h-\sum_{i<m}z_i\). This is the closing-edge equation, obtained by telescoping the first-order differences along the tree. Multiplying the tree density by the first chord pulse gives a density proportional to \(\exp(-\|z\|^2/2)\) on \(Pz=c\). The coordinate map to this affine plane has Gram determinant \(m\) per color, so the total mass is \(m^{-3/2}\exp(-\|c\|^2/2)\) and the probability law has mean c and covariance Q. Independent standard vertex increments \(\xi\) produce the second-time log \(z+d+A\xi\). Consequently \(I+Q+AA^\ast\) is identity on the cycle component and \(2I+AA^\ast\) on its orthogonal complement. If \(B_G\) is the raw Gaussian expectation, its profile-independent prefactor is \(m^{-3/2}\det_Q(2I+AA^\ast)^{-3/2}\), with determinant over edges only. Dividing by the zero profile therefore gives exactly
+\[
+ K_G=\int \exp\!\left[-\tfrac12\left(
+ \|c\|^2+\|c+Pd\|^2+
+ \langle Qd,(2I+AA^\ast)^{-1}Qd\rangle\right)\right]\,dH .
+\]
+The cycle variance is zero before the second Boltzmann insertion. Treating every initial edge as independently thermal instead gives the wrong factor on this mode.
+
+## Growing prescribed cap and a detectable neutral response
+
+Use \(m\le\beta^{1/32}\), \(\|a\|,\|b\|,\|\ell_e\|,\|\rho_e\|\le S=\beta^{1/96}\), and cap each tree log and vertex increment at \(R=\beta^{1/24}\). The exact tree and vertex densities compare relatively to their standard Gaussian versions with log error \(O(m(1+R^4)/\beta)\); their omitted mass is \(O(m e^{-c_0R^2})\). Both remaining compact and Gaussian weights are at most one. Tree frames are within \(O(mR/\sqrt\beta)\) of the root, and on nonchord faces the total replacement and squared-action error is \(O(m^2R^3/\sqrt\beta+m R^4/\beta)\), as for the tree. The two chord products have total log length \(O(mR/\sqrt\beta)\): the BCH error in scaled variables is \(O((mR)^2/\sqrt\beta)\), and the total error in their two squared actions is \(O(m^3R^3/\sqrt\beta+(mR)^4/\beta)=O(\beta^{-9/32})\) on the cap. Temporal plaquette factors and the initial chord are kept in their actual order until this step. Since \(B_G\ge m^{-3/2}\exp[-C m(1+S^2)]\) uniformly on the profile cap and \(R^2=\beta^{1/12}\gg m(1+S^2)\), the tail error is relative. At both the selected profile and zero profile this proves \(K_\beta/K_G=1+O(\beta^{-1/4})\) in the opened law, with the additional \(O(\eta)\) relative error at the original period.
+
+Set \(\ell=\rho=0\). Then \(K_G=\int \exp[-|a-\operatorname{Ad}_{H}b|^2/m]\,dH\). Dividing by \(K_G(a,0)K_G(0,b)\) gives \(\sinh(u)/u\) with \(u=2|a||b|/m\), interpreted as 1 at zero. The quartic coefficient is \(2/(3m^2)\) in \(|a|^2|b|^2\). This is a nonzero conditional response of two coherent loop holonomies even when the transported temporal side increments are zero. For \(|a|,|b|\) proportional to \(\sqrt m\) within the profile cap, the response is of order one and does not decay with m. This is a prescribed-profile statement, not a typical-history estimate and not a claim that loops with that circulation carry order-one probability. An Abelian Gaussian cycle likewise retains an unscreened circulation component; no mass-generation inference is available.
+
+Separate internal review verified the affine density and both compact pulse errors. [Reproducible fixture](verify-wilson-closed-seam-two-pulse.mjs) directly integrates the tree and vertex variables by Gaussian elimination, checking 1,200 quadratic forms and determinant ratios, independently of the cycle projection formula. These numerical checks are not the proof or peer review. A decisive next step is to control the actual joint cycle holonomy and time-increment law in a full interacting side, with source weighting; neither the pointwise cap nor the closed-cycle formula establishes fixed-physical-separation ambient decay, the inverse stress-trace moment, or a mass gap.
