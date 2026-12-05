@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T22:59:28.157Z",
-  "finished_utc": "2026-12-05T23:01:03.200Z",
-  "base_commit": "b833cf4714a34d42d55c01f2f9f21d21bc5cafcd",
+  "started_utc": "2026-12-05T23:15:40.675Z",
+  "finished_utc": "2026-12-05T23:16:37.171Z",
+  "base_commit": "3cf2d1cae12319d2272f0dc8d80a0b9baa0e8ae4",
   "disposition": "advance",
-  "priority": "Track B manuscript counting",
-  "summary": "Established quantitative stability of the actual mixed-cut rank under carrier/cutoff changes. A leading-order quarter rank proof on one bounded-gap progression would transfer to all equal grades and nearby unequal carriers.",
-  "verification": "Separate internal referee checked bracket injections, parity and recoupling count estimate. Exact finite-field diagnostics checked 250 containments.",
+  "priority": "C/D1",
+  "summary": "Computed the compact two-pulse weak-coupling/large-disk depth profile of the bare spatial scalar pairing with the squared loop fluctuation. Noncontact covariance persists at fixed lattice depth but vanishes at diverging depth in this order of limits, with the rotor contribution explicitly bounded.",
+  "verification": "Separate internal review of fixed-box scaling, Wick, rotor mean covariance and Dirichlet depth profile; 9,312 matrix inversions and 150 layer checks.",
   "blockers": [
-    "No proof of asymptotic rank or eventual matching relation exhaustion, and no originality certification.",
-    "Track A stress-trace moment remains open."
+    "Not a native signed trace, four-dimensional exterior law, or physical-scale comparison.",
+    "Missing physical stress-trace inverse-5/2 moment remains open."
   ],
-  "next_step": "Return to the primary native, contact-subtracted scalar overlap. For the manuscript, target leading rank on a single critical progression rather than more residue enumerations.",
+  "next_step": "Pivot from two-pulse bare action to a local native source after the prescribed subtraction, with actual separated supports.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/NEIGHBORING-MIXED-RANK-STABILITY-2026-12-05.md",
-    "continuation/manuscript-partial-color/verify-neighboring-mixed-rank-stability.mjs"
+    "continuation/2026-12-05-wilson-two-pulse-spatial-depth-response.md",
+    "continuation/verify-wilson-two-pulse-spatial-depth-response.mjs"
   ]
 }
