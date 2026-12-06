@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T21:29:57.956193+00:00",
-  "finished_utc": "2026-12-06T21:33:00.750Z",
-  "base_commit": "f02512789a0503ba0da0843ed1f1de9652d0d7b3",
+  "started_utc": "2026-12-06T21:44:21.772725+00:00",
+  "finished_utc": "2026-12-06T21:46:03.575Z",
+  "base_commit": "01263b09e9298d362c4a50e64c9055c301d96569",
   "disposition": "advance",
-  "priority": "Track A / D1 complete fixed-geometry compact neutral detuning",
-  "summary": "Full rooted Wilson second-order off-diagonal has weak-face limit inside (1.559609, 1.559610). The actual four-face cluster splits at order β⁻¹ at small fixed λ, not uniformly in joint parameters.",
-  "verification": "256 exact integer BCH checks, exact incidence and Wick contractions, independent unnormalized Hermite computation with outward BigInt intervals.",
+  "priority": "Track A / D1 actual common action score in the split four-face doublet",
+  "summary": "A physical chart-dilation cancellation suppresses the common logarithmic Wilson coupling score to O(β⁻²) at fixed λ. First allowed coefficient uses the order-four effective block and order-two compressed dilation.",
+  "verification": "735 exact jet checks and 735 failure controls, fixed-λ analytic chart and eigenvector derivation; no native stress identification.",
   "blockers": [
-    "Signed source overlap and normalized frequency weight in the split sector still unproved.",
-    "No uniform refining-geometry limit, full stress inverse moment or physical mass gap."
+    "This β⁻² score bound does not pay the inverse fifth at β⁻¹ detuning.",
+    "Independent local signed source, original-scale weight, full stress inverse moment and physical gap remain open."
   ],
-  "next_step": "Calculate actual signed source overlap on the split neutral block and test whether its detuning pays the positive inverse-weight budget.",
+  "next_step": "Test an independent actual local spatial/kinetic profile rather than identifying the uniform action derivative with the native source.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-complete-doublet-splitting.md",
-    "continuation/verify-compact-crossing-direct-geometry.mjs",
-    "continuation/verify-compact-crossing-complete-doublet-sign.mjs"
+    "continuation/2026-12-06-compact-crossing-common-action-score.md",
+    "continuation/verify-compact-crossing-common-action-score.mjs"
   ]
 }
