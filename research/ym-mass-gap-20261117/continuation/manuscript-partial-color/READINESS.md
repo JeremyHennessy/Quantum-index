@@ -4,6 +4,16 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 6 symmetry and counting checkpoint
+
+The [matching-relation referee](FULL-MATCHING-RELATION-REFEREE-2026-12-03.md) and [exact leading-opening ceiling](MIXED-LEADING-EXACT-VOLUME-2026-12-06.md) give the latest additive survey bounds: liminf at least 229/384 (59.6354%) and limsup at most 101/128 (78.90625%). The frozen manuscript retains its original interval. These are dimension bounds, not measured physical populations, a convergent fraction, or a mass-gap result.
+
+- [All ten complementary triple cut ranges](ALL-TEN-TRIPLE-NODE-JET-DIRECTNESS-2026-12-06.md) are direct throughout the stated growing quarter-cutoff regime (n≥25). The full mixed pair/triple rank is unresolved.
+- [Actual isotype equidistribution](ACTUAL-MIXED-RANK-ISOTYPE-EQUIDISTRIBUTION-2026-12-06.md) reduces the leading full mixed-rank calculation to the permutation-invariant sector (leading ambient fraction 1/720). [Exact finite invariant-sector certificates](TRIVIAL-MIXED-CUT-RANK-N48-N56-N64-2026-12-06.md) at grades 48, 56 and 64 meet their matching-corrected ceilings but do not establish eventual equality.
+- [Degree-19 orbit interpolation](DEGREE-19-ORBIT-SEPARATOR-CERTIFICATE-2026-12-06.md), an additive custodian calculation, reduces the S6 separator degree from 719 to 19 and the common cutoff shift from 2157 to 57. Both exact modular runs attained rank 720. A separate mathematical referee has not yet reviewed this new improvement; it is not a new asymptotic fraction or an observed speedup.
+
+Track B next: establish the leading invariant-sector rank or a structural relation obstruction and complete theorem-level priority comparisons. Track A remains primary: the actual normalized signed low-frequency source, original-period common-energy control, and physical-scale geometry. No readiness upgrade, release, external contact, or frozen manuscript change.
+
 ## Latest counting certificate and independent arithmetic audit — December 6 UTC
 
 The [exact rational-volume bound](MIXED-LEADING-EXACT-VOLUME-2026-12-06.md) and [all-positive-grade single-bracket count at n=8k](MIXED-LEADING-EXACT-EHRHART-COUNT-2026-12-06.md) certify a stronger survivor limsup ceiling of 101/128 = 78.90625% on the stated moving-quarter regime. The exact certified-opening count is 54k³+106k²+50k−2. The [separate Bellman dynamic-programming audit](INDEPENDENT-EHRHART-COUNT-DP-AUDIT-2026-12-06.md) independently reproduced the counts at n=8,16,24,32 through 716,100 exact cut optimizations. This verifies those finite cases independently, not the entire Ehrhart period computation or the exact mixed rank. The frozen paper's earlier 56.706%–82.813% interval is preserved verbatim as its historical result; the new additive ceiling is not a physical population estimate or a proof of a limiting survivor fraction. Readiness B and the unresolved originality review remain unchanged.
