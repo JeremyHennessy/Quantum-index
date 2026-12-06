@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T15:44:52.609Z",
-  "finished_utc": "2026-12-06T15:46:49.597Z",
-  "base_commit": "e7dc93f147e71bd2b8df504f5ebbba708437b2a9",
+  "started_utc": "2026-12-06T16:00:46.109Z",
+  "finished_utc": "2026-12-06T16:05:01.201Z",
+  "base_commit": "13431fc2d402286f993a850ad0832ccd6a24f29a",
   "disposition": "advance",
-  "priority": "Track A D1 / genuine signed temporal packets in actual anisotropic Wilson regime",
-  "summary": "A signed reflection-symmetric temporal packet, not merely a slice multiplier, admits rank-free original-period soft mass control at all common energies in the verified small blocked magnetic regime. A quantitatively paid exponentially moving truncated inverse-five resolution is allowed.",
-  "verification": "Independent internal referee on packet reflection, period, dependency and resolution limits; 220,623 numerical and interval diagnostics.",
+  "priority": "Track B / minimal support of mixed pair–triple relations",
+  "summary": "At n=8, a triangle is the unique three-edge pair support with a mixed image among the ten triple cuts. Its two directions transform by triangle sign and complementary standard symmetry. Two-edge supports at that grade and three-edge supports at n=5,6,10,12 are excluded.",
+  "verification": "Internal mathematical referee; 80 modular lower-rank cases and 15 exact BigInt ordinary/Reynolds rank cases.",
   "blockers": [
-    "The genuinely isotropic Wilson regime violates the blocked magnetic oscillation assumption.",
-    "The mass below the moving resolution and the complete physical trace remain unbounded."
+    "No conclusion about growing-cutoff rank, originality, or physical energies.",
+    "Track A still lacks the complete isotropic normalized stress-trace bound."
   ],
-  "next_step": "Test a source-weighted substitute for the blocked oscillation in the actual interacting law, including retained exterior modes instead of omitting closure influences.",
+  "next_step": "Return to Track A: test a source-weighted substitute for blocked magnetic oscillation including the ambient closure.",
   "evidence_paths": [
-    "continuation/2026-12-06-anisotropic-signed-packet-original-period-soft-bound.md",
-    "continuation/verify-anisotropic-signed-packet-original-period-soft-bound.mjs"
+    "continuation/manuscript-partial-color/THREE-PAIR-MIXED-TRIANGLE-SUPPORT-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-three-pair-mixed-support.mjs"
   ]
 }
