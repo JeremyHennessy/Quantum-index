@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Mixed advance, Dec 6:** [two disjoint pair cuts plus eight noncorner triple cuts](EXACT-TWO-PAIR-EIGHT-TRIPLE-JET-BOOTSTRAP-2026-12-06.md) have exact rank 2R₂−J₂+8R₃ at quarter cutoff for n≥16. Projected-line vanishing boosts both ruling capacities until all triple coefficients vanish. Separate internal review and exact modular witnesses; no full-rank or priority claim.
+
 **Mixed advance, Dec 6:** [two opposite pair collisions and five triple cuts](EXACT-TWO-PAIR-FIVE-TRIPLE-NODE-JETS-2026-12-06.md) have exact rank 2R₂−J₂+5R₃ at the common quarter cutoff for n≥16. Exact local plane divisibility, not a tangent-only shortcut, isolates additional jets. Full 25-cut rank and originality are open; frozen manuscript unchanged.
 
 **Mixed advance, Dec 6:** [two pair collisions and four transverse triple cuts](EXACT-TWO-PAIR-FOUR-TRIPLE-NODE-JET-RANK-2026-12-06.md) have exact rank 2R₂−J₂+4R₃ on the declared finite regime including the growing quarter cutoff. It preserves, rather than ignores, the pair intersection. Other mixed relations and priority remain open.

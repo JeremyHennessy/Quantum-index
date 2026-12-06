@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T10:44:23.958Z",
-  "finished_utc": "2026-12-06T10:47:04.533Z",
-  "base_commit": "92a393c0b61ec446ce39bf823610aa06f26bd66f",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / actual compact period-to-vacuum comparison obstruction",
-  "summary": "A three-face SU(2) Wilson ladder with positive magnetic coupling on every face has exponential agreement with its same-coupling vacuum at all short lags, while positive inverse-fifth weight diverges along the tuned sequence even in a fixed common-energy band.",
-  "verification": "Separate internal referee checked the exact physical product reference, positive coupling restoration with nonisolated bands, and original-period normalization. 2764 diagnostic checks passed.",
+  "started_utc": "2026-12-06T11:00:34.875Z",
+  "finished_utc": "2026-12-06T11:02:46.099Z",
+  "base_commit": "88250a73ffd48d10f3e39f62b8da8db292344f4b",
+  "disposition": "advance",
+  "priority": "Track B / exact mixed rank for two pairs and eight triples",
+  "summary": "A two-anchor projected-line jet bootstrap gives exact rank 2R2-J2+8R3 for two disjoint pair cuts and all eight noncorner triple cuts at quarter cutoff for n>=16.",
+  "verification": "Separate internal mathematical referee; 1210 modular bracket witnesses attained rank 543 in the n=16 fixture; 21189 cutoff instances checked.",
   "blockers": [
-    "This tuned anisotropic benchmark is not the native fixed-coupling continuum theory. No native stress moment or mass gap established."
+    "The two corner triple cuts and other pair cuts are not controlled. Full 25-cut rank, research originality and physical gap remain open."
   ],
-  "next_step": "Do not treat purity or Euclidean wrap-error rates as bounds on inverse moments. Seek a Wilson-specific source-frequency and common-energy estimate at the native isotropic law; next slot allocated to Track B.",
+  "next_step": "Keep the frozen paper intact. Continue Track A, then investigate whether a relation supported at the omitted corners survives the order bootstrap.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-periodic-seam-inverse-moment-obstruction.md",
-    "continuation/verify-wilson-periodic-seam-inverse-moment-obstruction.mjs"
+    "continuation/manuscript-partial-color/EXACT-TWO-PAIR-EIGHT-TRIPLE-JET-BOOTSTRAP-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-exact-two-pair-eight-triple-jet-bootstrap.mjs"
   ]
 }
