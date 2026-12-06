@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Second exact support threshold, Dec 6:** [Exact n=12 support threshold](N12-MIXED-SUPPORT-FOURTEEN-CUTS-2026-12-06.md) proves the five-dimensional sign-twisted standard mixed intersection has zero support on ≤13 pair edges; every 14-edge subset contributes one line. This falsifies extrapolating the n=8 support pattern even at identical admitted highest weights. Exact ranks and stabilizer obstruction; no growing theorem or priority certification.
+
 **Exact finite support filtration, Dec 6:** [Complete finite support filtration](EXACT-MIXED-SUPPORT-FILTRATION-2026-12-06.md) resolves all 60 mixed dimensions at n=8, K=2: triangles give 40, four-stars 45, K4 orbits 55, and K3,3 orbits 60. There is no gain at five, seven, or eight edges. Exact rank census, explicit sign witnesses, and classical branching agree; this is not a growing-label or priority result. The frozen manuscript and readiness B are unchanged. Next: determine if the mechanism persists in another certified degree before extending the paper.
 
 **Four-edge localization, Dec 6:** [Exact finite certificate](FOUR-EDGE-MIXED-SUPPORT-2026-12-06.md). At highest weight n=8 and cutoff K=2, the 60-dimensional mixed intersection is generated through four edges only in a 45-dimensional subspace: 40 triangle directions and five from the star orbit. The residual has types [3,1,1,1] and [2,2,2]. Growing degree and originality remain unresolved.

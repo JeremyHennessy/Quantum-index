@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T18:44:51.624Z",
-  "finished_utc": "2026-12-06T18:46:41.883Z",
-  "base_commit": "2166f4411aaa149a0b5021f832c11d5cce80c802",
+  "started_utc": "2026-12-06T19:00:27.164Z",
+  "finished_utc": "2026-12-06T19:03:38.688Z",
+  "base_commit": "60b19c97d8bd9b371b020d9305b9521fdf6bfcb9",
   "disposition": "advance",
-  "priority": "Track A / C-D1 joint compact and weak-face same-period comparison",
-  "summary": "On the actual fixed four-face compact Wilson row, the jointly refined endpoint covariance differs from the same-period Gaussian covariance by O(β⁻¹ᐟ²λ⁻⁹ᐟ² log β). This pays the relative λ³ scale when λ≥β^(−κ), fixed κ<1/15 and N√λ in a compact positive range.",
-  "verification": "Conditional private-link inversion and Gaussian derivative enclosure, Schur and weighted Hilbert–Schmidt estimates, same-period projected trace telescoping; 4,608 independent quaternion/source reconstructions and separate power accounting.",
+  "priority": "Track B / exact support threshold at a second exceptional grade",
+  "summary": "At n=12, inclusive quarter K=3, all five mixed directions are in the sign-twisted standard module; thirteen pair cuts cannot support any nonzero mixed vector. Fourteen cuts give one line per omission, spanning all five. The n=8 filtration does not generalize unchanged.",
+  "verification": "Two exact modular rank lower certificates at 690 panels each matched characteristic-zero ceilings; entire prior exact combined rank, explicit stabilizer line, 720-permutation character checksum and independent exterior-weight DP.",
   "blockers": [
-    "No growing spatial size or native stress normalization.",
-    "No uniform inverse-frequency comparison within a compact packet or control of hidden nonlinear detunings."
+    "No higher-degree threshold theorem or established scientific priority.",
+    "The actual native stress inverse moment remains unresolved."
   ],
-  "next_step": "Test whether source weights inside genuinely near-degenerate compact packets admit a usable cancellation; do not extrapolate finite-lag comparison to an inverse moment.",
+  "next_step": "Resume Track A with source-weighted control inside compact close-frequency packets; retain the degree-specific support conclusion for the manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-06-joint-compact-crossing-block-bounds.md",
-    "continuation/verify-joint-compact-crossing-block-bounds.mjs"
+    "continuation/manuscript-partial-color/N12-MIXED-SUPPORT-FOURTEEN-CUTS-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-n12-mixed-support-fourteen-cuts.mjs"
   ]
 }
