@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T08:44:55.245Z",
-  "finished_utc": "2026-12-06T08:47:09.182Z",
-  "base_commit": "93cfab326f269f995c083370b21eb668b995cd35",
+  "started_utc": "2026-12-06T09:00:49.151Z",
+  "finished_utc": "2026-12-06T09:04:11.201Z",
+  "base_commit": "d6c5ad139901813bcdfd48f072366575c664af68",
   "disposition": "advance",
-  "priority": "Track A C/D1 / many-face original-period ambient covariance",
-  "summary": "For the compact shared-branch fan followed by its ordered many-face oscillator limit, distinct bounded face marks have an explicit r^-2 interior covariance. The true single gauge twist contributes at leading order. A shrinking temporal layer instead carries order r^-1 common-mode covariance.",
-  "verification": "Separate internal referee verified the exact thermal twist posterior, Gaussian determinant and both interior coefficients, plus the equal-time result. Direct quadrature passed 24 checks, including a finite-r negative control and the temporal layer.",
+  "priority": "Track B / actual mixed pair–triple node-jet rank",
+  "summary": "Two disjoint carrier-pair ranges with their genuine intersection and four precisely selected complementary triple cuts have exact combined rank 2R2−J2+4R3 at growing quarter cutoff. Two shared-node ruling grids isolate the four triple slots. A common bracket multiplier transfers this separation and all-ten triple-only directness to near-equal unequal labels.",
+  "verification": "Separate internal referee checked node orders, grid incidence, binary interpolation and finite cutoffs. At n=16 an independent exact modular evaluation tested 746 actual bracket witnesses and certified mixed rank 403.",
   "blockers": [
-    "Anisotropic fan with a universal shared branch, bounded scalar mark and ordered compact then many-face limit. No hypercubic spatial decay, mesh-uniform large-volume estimate or native inverse stress moment."
+    "The exact result covers a six-cut subfamily, not all 25 pair/triple syzygies; literature priority and physical gap are not certified."
   ],
-  "next_step": "For the next Track B cycle audit the actual mixed pair/triple node-jet interactions. On Track A look for source-weighted propagation without a universal shared edge, paying the compact joint volume and thermal time limits.",
+  "next_step": "Return to Track A; test ambient physical dynamics without a universal shared branch or the joint growing thermal-time normalization before attempting transfer to the native stress source.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-growing-fan-ambient-twist-covariance.md",
-    "continuation/verify-wilson-growing-fan-ambient-twist-covariance.mjs"
+    "continuation/manuscript-partial-color/EXACT-TWO-PAIR-FOUR-TRIPLE-NODE-JET-RANK-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-exact-two-pair-four-triple-node-jet-rank.mjs"
   ]
 }

@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Mixed advance, Dec 6:** [two pair collisions and four transverse triple cuts](EXACT-TWO-PAIR-FOUR-TRIPLE-NODE-JET-RANK-2026-12-06.md) have exact rank 2R₂−J₂+4R₃ on the declared finite regime including the growing quarter cutoff. It preserves, rather than ignores, the pair intersection. Other mixed relations and priority remain open.
+
 **Current milestone, Dec 6:** [all ten triple cuts are independent through growing quarter cutoff](ALL-TEN-TRIPLE-NODE-JET-DIRECTNESS-2026-12-06.md). The exact rank is 10 binom(k+3,3) under 3⌊b/2⌋>2k, proved by two-ruling grid jets and separately checked. This supersedes the earlier triple-only open statuses below, retained as historical findings. Mixed pair/triple relations, physical obligations and readiness B remain open; frozen paper unchanged.
 
 - **Counting:** frozen 871/1536 liminf and 53/64 limsup remain intact. [Independently checked additive full matching result](FULL-MATCHING-RELATION-REFEREE-2026-12-03.md) raises the overall liminf to 229/384 (59.6354%), including near-equal unequal labels; fixed isotypes retain the earlier bound. Fresh review and independent figures include unequal labels, parity, complementary cuts and noncommuting ranges.
