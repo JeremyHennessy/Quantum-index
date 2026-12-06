@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T13:44:53.419Z",
-  "finished_utc": "2026-12-06T13:46:09.726Z",
-  "base_commit": "d34f122bebd8977f733e5ec233ebb24876ada560",
+  "started_utc": "2026-12-06T14:00:23.806Z",
+  "finished_utc": "2026-12-06T14:03:18.386Z",
+  "base_commit": "f09f28133af46878df4745757e51572f77f521cf",
   "disposition": "advance",
-  "priority": "Track A C/D1 / source-weighted neutral selection in the actual adjacent Wilson strip benchmark",
-  "summary": "Computed the first vacuum-to-neutral acoustic overlap for directional original spatial and temporal log-coupling weights. Nonnegative central profiles cannot cancel it; zero spatial mean alone does not cancel it either.",
-  "verification": "Separate internal referee; 569344 exact arithmetic checks and 216 numerical independent coefficient/profile diagnostics.",
+  "priority": "Track B / sharp local bound and prior-art attribution for mixed rank",
+  "summary": "The local lower-triangular corner constraints have the exact strip dimension, and the top-grade cost drops to 4e_k+12. The published ambient fat-point and Segre geometry do not settle global lift.",
+  "verification": "Independent internal proof review; 24036 exact fixture checks including 54 modular ruling/rectangle instances. Primary literature read at exact sections.",
   "blockers": [
-    "Ordered fixed-graph weak limit or qualitative diagonal only; no native physically normalized stress source identification.",
-    "Other thermal legs, interacting exterior means and physical inverse moment remain open."
+    "Simultaneous global lifting, complete 25-cut asymptotic rank and research priority remain unresolved.",
+    "The native physical stress-trace moment remains open in Track A."
   ],
-  "next_step": "Pivot away from strip window tuning toward actual interacting physical source and original-period normalization.",
+  "next_step": "Investigate cross-anchor compatibility or a concrete failure of global lift, rather than re-estimating local jets.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-adjacent-weighted-acoustic-overlap.md",
-    "continuation/verify-isotropic-adjacent-weighted-acoustic-overlap.mjs"
+    "continuation/manuscript-partial-color/TWO-CORNER-LOCAL-SHARPNESS-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-two-corner-local-sharpness.mjs"
   ]
 }

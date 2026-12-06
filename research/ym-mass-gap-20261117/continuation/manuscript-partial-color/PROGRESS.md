@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Local sharpness, Dec 6:** [exact projected corner layers and sharper finite ceiling](TWO-CORNER-LOCAL-SHARPNESS-2026-12-06.md) show the local strip count is already sharp and reduce the top-grade cost to 4e_k+12. Further leading improvement requires cross-anchor or global constraints. Classical Segre geometry and polynomial apolarity are prior art; originality and global rank remain open.
+
 **Both corners, Dec 6:** [graded defect bound](TWO-CORNER-GRADED-DEFECT-2026-12-06.md) narrows the two-pair/all-ten-triple survivor interval to 685/768–257/288 (liminf/limsup). The proof controls both corners together using triangular ordinary jets. No exact total rank, stronger full-family bound, or originality claim.
 
 **Mixed advance, Dec 6:** [asymmetric one-corner theorem](ONE-CORNER-TWO-PAIR-NINE-TRIPLE-RANK-2026-12-06.md) gives exact 2R₂−J₂+9R₃ at growing quarter cutoff. The second corner has an explicit defect ceiling and exact rank with the first at n=16. Separate internal review confirmed the asymmetric induction. Whole 25-cut rank and novelty remain open; frozen manuscript unchanged.
