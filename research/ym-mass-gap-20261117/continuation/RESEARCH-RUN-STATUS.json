@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T05:14:59.550Z",
-  "finished_utc": "2026-12-06T05:16:18.292Z",
-  "base_commit": "e9a0f675e02dbb770b9875fccfdfaef56b7848e5",
+  "started_utc": "2026-12-06T05:30:24.809Z",
+  "finished_utc": "2026-12-06T05:31:28.405Z",
+  "base_commit": "d034957b30c1bd576c512acc9097c04b0e0c9a19",
   "disposition": "advance",
-  "priority": "C/D1 / actual coupling derivative versus bare neutral fusion mark",
-  "summary": "The genuine uniform Wilson logarithmic coupling scores have vanishing order-1/m intracluster response after division by epsilon, in both complete selected fusion clusters. A high-label-uniform temporal derivative bound controls leakage.",
-  "verification": "Separate internal referee and 32724 exact arithmetic checks.",
+  "priority": "C/D1 / spatially profiled temporal Wilson score in actual resonant band",
+  "summary": "An orientation-matched midpoint profile gives a genuine nonzero scaled fusion packet proportional to the squared second derivative of the profile. The leading packet vanishes for affine profiles.",
+  "verification": "Separate internal review and 23138 exact midpoint and dimer checks.",
   "blockers": [
-    "Selected clusters of a weak anisotropic strip; localized scores and all other thermal energies not covered.",
-    "No fixed physical-scale, complete signed stress-trace estimate."
+    "One complete selected anisotropic two-loop band, dilute thermal clock; no general source normalization or all-energy bound.",
+    "No bound on four-dimensional fixed-scale stress-trace decay."
   ],
-  "next_step": "Test a spatially localized Wilson derivative with the same weighted leakage, rather than assume cancellation of the uniform score implies local suppression.",
+  "next_step": "Seek an interacting comparison at fixed spatial separation: test if local second-difference cancellation pays, or fails, when multiple magnetic channels overlap rather than forming isolated dimers.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-strip-actual-coupling-score-fusion-cancellation.md",
-    "continuation/verify-wilson-strip-actual-coupling-score-fusion-cancellation.mjs"
+    "continuation/2026-12-06-wilson-strip-profiled-temporal-score-fusion-curvature.md",
+    "continuation/verify-wilson-strip-profiled-temporal-score-fusion-curvature.mjs"
   ]
 }
