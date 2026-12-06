@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T08:29:48.515Z",
-  "finished_utc": "2026-12-06T08:32:09.436Z",
-  "base_commit": "03b2f7481f7f439ea75b979b9a40238be18d105d",
+  "started_utc": "2026-12-06T08:44:55.245Z",
+  "finished_utc": "2026-12-06T08:47:09.182Z",
+  "base_commit": "93cfab326f269f995c083370b21eb668b995cd35",
   "disposition": "advance",
-  "priority": "Track A C/D1 / genuine shared-branch physical dynamics",
-  "summary": "In the fully interacting compact theta graph with three growing branches, the original-period normalized transfer converges to a two-vector coupled oscillator restricted to common Gauss singlets. For equal branches an actual odd bounded face contrast retains a mixed positive-frequency line at (1+sqrt(3))*τ/L.",
-  "verification": "Separate internal review checked the exact compact action, core/compactness and min-max convergence, normalized high-energy trace tails, and the nonzero mark coefficient. Fixture passed 587 compact algebra and Gaussian quadrature checks.",
+  "priority": "Track A C/D1 / many-face original-period ambient covariance",
+  "summary": "For the compact shared-branch fan followed by its ordered many-face oscillator limit, distinct bounded face marks have an explicit r^-2 interior covariance. The true single gauge twist contributes at leading order. A shrinking temporal layer instead carries order r^-1 common-mode covariance.",
+  "verification": "Separate internal referee verified the exact thermal twist posterior, Gaussian determinant and both interior coefficients, plus the equal-time result. Direct quadrature passed 24 checks, including a finite-r negative control and the temporal layer.",
   "blockers": [
-    "Only two spatial faces, strongly anisotropic clock, and an odd bounded face mark. No ambient interacting four-dimensional stress-trace bound."
+    "Anisotropic fan with a universal shared branch, bounded scalar mark and ordered compact then many-face limit. No hypercubic spatial decay, mesh-uniform large-volume estimate or native inverse stress moment."
   ],
-  "next_step": "Avoid repeating two-face coefficients. Test a family whose number of overlapping faces grows, with a local normalized source and volume-independent original-period comparison.",
+  "next_step": "For the next Track B cycle audit the actual mixed pair/triple node-jet interactions. On Track A look for source-weighted propagation without a universal shared edge, paying the compact joint volume and thermal time limits.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-growing-theta-odd-singlet-clock.md",
-    "continuation/verify-wilson-growing-theta-odd-singlet-clock.mjs"
+    "continuation/2026-12-06-wilson-growing-fan-ambient-twist-covariance.md",
+    "continuation/verify-wilson-growing-fan-ambient-twist-covariance.mjs"
   ]
 }
