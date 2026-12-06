@@ -139,3 +139,5 @@ Calvin's concurrent [matched weak-temporal derivative cancellation](../2026-12-0
 ## Uniform critical plane-jet detection — December 5
 
 [Uniform Jack-theoretic proof](UNIFORM-CRITICAL-MIXED-PLANE-JET-KERNEL-2026-12-05.md) eliminates both node components for every grading n=32L with inclusive cutoff 8L and plane-jet depth 6L, not by extrapolating the n=32 and n=64 minors. Separate internal mathematical review checked the circular orthogonality and the standard-representation obstruction; primary classical Jack/Segre ingredients are attributed. This is injectivity on the actual mixed image, not a formula for the rank of the 25-cut domain map. Originality is not yet established and the frozen manuscript/readiness B remain unchanged.
+
+**Additive December 6 grid certificate (not in the frozen paper):** [Full mixed-family rational-cube bound](MIXED-LEADING-RATIONAL-CUBES-2026-12-06.md) tightens the survivor limsup to 6561/8192, with a separately reproduced integer certificate. No exact mixed rank or originality claim. Readiness B remains unchanged.

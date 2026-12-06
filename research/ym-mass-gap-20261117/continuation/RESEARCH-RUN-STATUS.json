@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T00:44:27.485Z",
-  "finished_utc": "2026-12-06T00:46:08.463Z",
-  "base_commit": "15deba49dd3c0822f0e44f1df99f023b252e981c",
+  "started_utc": "2026-12-06T00:59:38.286Z",
+  "finished_utc": "2026-12-06T01:00:51.994Z",
+  "base_commit": "641356bbc6e4077e80450469ad071be371e9d4cd",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Closed the periodic-wrap step for a sparse activated compact Wilson magnetic strip: exact cyclic expansion retains temporal rotors and bounds actual ambient column-local covariance by (24 sum δ_i²)^d at fixed period and separation.",
-  "verification": "Separate internal adversarial review of twisted closures, proper runs, the full-cycle term and same-law covariance; 120 exact finite cyclic examples and 1680 nonempty-subset checks.",
+  "priority": "Track B / exact full-family mixed rank",
+  "summary": "Improved the full 25-cut asymptotic survivor upper bound from 311/384 to 6561/8192 (80.0903%) with 3568 disjoint rational leading-opening cubes outside the cyclic union.",
+  "verification": "Independent enumeration reproduced 3568 eligible cubes. Exact vertex checks across all 64³ cubes and 3568 explicit midpoint graph checks; affine proof holds for all dilations and rank stability transfers to all grades.",
   "blockers": [
-    "Sparse activated strip with private links only; no dense-action approximation.",
-    "Complete normalized stress source, inverse-5/2 moment and physical gap remain open."
+    "Exact limiting full-family rank remains open.",
+    "Frozen manuscript unchanged, readiness B; originality unresolved.",
+    "No implication for physical energies or Yang–Mills mass gap."
   ],
-  "next_step": "Next scheduled manuscript batch: test additional exact leading regions for the full mixed-cut rank. On Track A, do not repeat separated-sheet estimates; test a source-weighted dense activation comparison.",
+  "next_step": "Return to Track A actual dense magnetic dynamics at normalized source scale; future counting batch should seek an exact rank mechanism rather than infer equality from leading terms.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-periodic-many-sheet-neutral-strip.md",
-    "continuation/verify-wilson-periodic-many-sheet-neutral-strip.mjs"
+    "continuation/manuscript-partial-color/MIXED-LEADING-RATIONAL-CUBES-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-mixed-leading-rational-cubes.mjs"
   ]
 }
