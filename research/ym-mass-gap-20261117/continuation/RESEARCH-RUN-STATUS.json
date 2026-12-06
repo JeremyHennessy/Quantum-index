@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T18:00:50.657Z",
-  "finished_utc": "2026-12-06T18:05:12.310Z",
-  "base_commit": "a58338c2ec36a6f4c849b782dda02a980d54b4c7",
+  "started_utc": "2026-12-06T18:15:02.889Z",
+  "finished_utc": "2026-12-06T18:16:51.466Z",
+  "base_commit": "6917eaa18e1401219cfc37458dc67c58ce018031",
   "disposition": "advance",
-  "priority": "Track B / exact finite mixed pair–triple support filtration",
-  "summary": "At (n,K)=(8,2), mixed-image spans at 3 through 9 pair edges have dimensions 40,45,45,55,55,55,60. K4 support supplies the ten-dimensional residual constituent and K3,3 supplies the last five.",
-  "verification": "84 exact BigInt orbit ranks, complete labeled count, seven signed stabilizer checks, separate character projection and hook dimensions; finite n only.",
+  "priority": "Track A / C-D1 original-period retained common twist",
+  "summary": "The ordered compact Wilson crossing-block limit at finite scaled period T has a strictly positive λ³ retained-mean contribution at every lag, asymptotically T⁻² as T tends to zero and exp(−2Tω_min) as T tends to infinity.",
+  "verification": "Original projected fixed-period weighted trace convergence, exact twisted image formula, independent copy variance sign, 4950 direct image checks, 60 covariance comparisons and exact two-face thermal endpoint coefficient.",
   "blockers": [
-    "No general growing-degree support theorem or established scientific priority.",
-    "The original-period native scalar weight and exterior-neutral covariance remain open."
+    "No simultaneous compact/soft-block limit, growing geometry, or comparison with the native stress source.",
+    "The retained lag-independent term is not the complete diagonal plateau, and the weighted positive Bohr shell remains open."
   ],
-  "next_step": "Return to the normalized non-vacuum compact Wilson response on the crossing strip, retaining the common Gauss twist; later test the support mechanism in another certified degree.",
+  "next_step": "Compute the actual plateau-subtracted positive exchange-frequency weight using the simultaneous Gauss projection.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-MIXED-SUPPORT-FILTRATION-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-exact-mixed-support-filtration.mjs",
-    "continuation/manuscript-partial-color/exact-mixed-support-filtration-ranks.json"
+    "continuation/2026-12-06-isotropic-crossing-block-thermal-twist.md",
+    "continuation/verify-isotropic-crossing-block-thermal-twist.mjs"
   ]
 }
