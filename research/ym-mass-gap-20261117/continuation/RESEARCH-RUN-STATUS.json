@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T03:30:25.011Z",
-  "finished_utc": "2026-12-06T03:32:12.536Z",
-  "base_commit": "6524e7743c4486382ee7b6f5fa6850cba979f3b9",
-  "disposition": "falsified",
-  "priority": "D1 / genuine translation Ward control in one vacuum",
-  "summary": "A one-vacuum free-species scalar improvement violates the first missing trace moment, but cannot be completed to a tempered translation-generating stress in the crossed polynomial form-factor class. Temperedness forces a common polynomial degree, while the unit translation charges force divergent spin-2 weight in one fixed compact band.",
-  "verification": "Independent internal check of the trace shell measure, forward charge normalization, positive spin-2 band and common-degree growth argument; 312 exact arithmetic checks. Not external peer review.",
+  "started_utc": "2026-12-06T03:45:44.582Z",
+  "finished_utc": "2026-12-06T03:46:57.515Z",
+  "base_commit": "79a8be88fe22fa5469334cf652eac37c6c486dca",
+  "disposition": "advance",
+  "priority": "C / magnetic dynamics of a growing neutral band",
+  "summary": "Derived an exact second-order signless path Laplacian for a growing true Gauss-singlet band with all strip faces magnetized equally; the uniform vacuum mark concentrates on one band edge, while an interior face sees the arcsine law.",
+  "verification": "Separate internal check of representation channels, uniform contour remainder, and both source limits; 33835 exact checks.",
   "blockers": [
-    "Polynomial diagonal form factors are an explicit scope condition; this does not exclude arbitrary local or interacting stresses.",
-    "No upper estimate for the complete Wilson trace, nor any mass-gap proof."
+    "Growing length but width one, weak anisotropic coupling and vacuum-source observation only.",
+    "No full thermal or normalized four-dimensional stress estimate."
   ],
-  "next_step": "Return to actual original-period magnetic propagation and test source-weighted control of coherent neutral contributions, not another free-species Ward construction.",
+  "next_step": "Test source-weighted coupling at the original finite period and common excited energies; retain side covariance, and do not generalize the anisotropic strip to the physical limit.",
   "evidence_paths": [
-    "continuation/2026-12-06-single-vacuum-spin-two-multiplicity-obstruction.md",
-    "continuation/verify-single-vacuum-spin-two-multiplicity-obstruction.mjs"
+    "continuation/2026-12-06-wilson-strip-collective-magnetic-band.md",
+    "continuation/verify-wilson-strip-collective-magnetic-band.mjs"
   ]
 }
