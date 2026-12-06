@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T06:14:31.567440+00:00",
-  "finished_utc": "2026-12-06T06:16:04.806Z",
-  "base_commit": "c2aaa6a56c5a2d9564f269cb9e5bff83ccf952ac",
-  "disposition": "falsified",
-  "priority": "C/D1 / local true transfer score and all-active-energy tails",
-  "summary": "An actual differentiated local transfer in a uniformly gapped finite-range interacting comparator has a double-commutator mark, no zero atom and all fixed source-weighted active-energy exponential moments, yet its finite-period inverse-fifth positive Bohr moment diverges.",
-  "verification": "Separate internal referee; 289,684 finite interacting-state, normalization and exact exponent checks; analytic estimates uniform in volume and local cutoff.",
+  "started_utc": "2026-12-06T06:29:48.723878+00:00",
+  "finished_utc": "2026-12-06T06:31:47.402Z",
+  "base_commit": "f54ef077aa4729629ae483bd95770be09404b9aa",
+  "disposition": "advance",
+  "priority": "C/D1 / anisotropic actual local thermal-to-vacuum source comparison",
+  "summary": "A full specification comparison of the original anisotropic Wilson closing block gives exponential, volume-uniform local Euclidean covariance accuracy for actual thermally normalized temporal plaquettes without bounding global heat.",
+  "verification": "Separate internal referee and 2,480 exact finite-group bridge and boundary-comparison checks.",
   "blockers": [
-    "Comparator is not Wilson and does not identify its Bohr measure with the physical stress-trace measure."
+    "Small spatial coupling is required; the result is not the isotropic full signed stress source and gives no unregulated or shrinking Bohr-window control."
   ],
-  "next_step": "Derive a joint normalized Wilson detuning estimate conditional on active common energy, or a vacuum-first remainder summable at shrinking resolution. Do not reuse independent energy and second-order commutator bounds as sufficient.",
+  "next_step": "Find a comparison across a fully magnetized separator with full physical source moments, or isolate an actual isotropic obstruction rather than improve anisotropic constants.",
   "evidence_paths": [
-    "continuation/2026-12-06-local-transfer-score-superclose-thermal-doublets.md",
-    "continuation/verify-local-transfer-score-superclose-thermal-doublets.mjs"
+    "continuation/2026-12-06-wilson-local-thermal-vacuum-seam-transfer.md",
+    "continuation/verify-wilson-local-thermal-vacuum-seam-transfer.mjs"
   ]
 }
