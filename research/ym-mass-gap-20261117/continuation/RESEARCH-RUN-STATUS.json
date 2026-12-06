@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T09:30:00Z",
-  "finished_utc": "2026-12-06T09:31:17.754Z",
-  "base_commit": "c3cda78d5c9724a828e205ae5a98598ab2bdfb7d",
+  "started_utc": "2026-12-06T09:45:48.475Z",
+  "finished_utc": "2026-12-06T09:48:14.159Z",
+  "base_commit": "d6cd9a1087800526ccdb35e707d83c3e3cf5659c",
   "disposition": "advance",
-  "priority": "Track A C/D1 / joint growing thermal width and neutral propagation",
-  "summary": "In the ordered adjacent compact Wilson oscillator limit, when the thermal period grows linearly in face count, the full projected covariance has a retained gauge-angle contribution of order length^-4 and a strictly positive lag drop of the same order. Fixed-period exponential lag screening is not uniform.",
-  "verification": "Separate internal referee checked the ordered limits, discrete resolvent domination, strict lag drop, Gaussian constants and retained covariance. 171 numerical checks including independent tridiagonal solves passed.",
+  "priority": "Track A C/D1 / signed quadratic action benchmark with retained exterior means",
+  "summary": "For the singlet-projected adjacent Wilson oscillator benchmark, the true signed Gaussian action score has a positive order L^-4 connected coefficient at separated reflected faces at sufficiently small fixed T=period/length. After multiplying by T^2, its opposite-sign conditional coefficient tends to 21/2−π²; the reflected retained-mean term is nonnegative.",
+  "verification": "Separate internal referee checked the temporal-contact convention, complete frequency sum, reflected overlap, and the opposite-sign limit. Fifty-one numerical and exact-formula agreement checks passed.",
   "blockers": [
-    "Restricted anisotropic ordered compact limit and bounded face marks; native normalized signed stress inverse moment remains unpaid."
+    "The signed Gaussian action insertion is not the differentiated compact transfer; the full native four-dimensional normalized stress moment remains unpaid."
   ],
-  "next_step": "Test the signed spatial and kinetic action derivative in the same macroscopic comparison with contact subtraction; then return to the original-period native signed-source bound rather than extending bare-mark scaling.",
+  "next_step": "Pivot to the compact/native trace comparison; seek a fixed-physical-scale source-weighted bound rather than another isolated oscillator scaling result.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-adjacent-growing-period.md",
-    "continuation/verify-wilson-adjacent-growing-period.mjs"
+    "continuation/2026-12-06-wilson-adjacent-signed-action.md",
+    "continuation/verify-wilson-adjacent-signed-action.mjs"
   ]
 }
