@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T13:00:43.371Z",
-  "finished_utc": "2026-12-06T13:03:01.400Z",
-  "base_commit": "4e5b92a43998b2174bebee0232fd33dfa0cc8a37",
+  "started_utc": "2026-12-06T13:15:47.297Z",
+  "finished_utc": "2026-12-06T13:17:43.041Z",
+  "base_commit": "a3ad41a0bbf7673f5da31807193d449943c88107",
   "disposition": "advance",
-  "priority": "Track B / simultaneous two-corner triangular jet defect",
-  "summary": "Bounded the relation defect for both corners together at growing quarter cutoff; selected twelve-cut survivor limsup at most 257/288.",
-  "verification": "Separate internal referee; 403 binary modular ruling cases, 1811 marginal jet counts, and 997 quarter sizes with exact normalized arithmetic.",
+  "priority": "Track A C/D1 / matched score on an arbitrary fixed connected adjacent-path graph",
+  "summary": "Exact physical inversion and dilation cancellation extend the original-isotropic-coupling positive soft upper to every fixed connected adjacent-face count, with complete algebraic degeneracy clusters retained.",
+  "verification": "Separate internal referee and 756138 finite checks; exact relative traces, adjacency Gram, Mehler units and original-period power budgets.",
   "blockers": [
-    "No general exact equality, no stronger full-family rank bound, and no resolved originality."
+    "Constants and arithmetic windows deteriorate with graph size; none is uniform in simultaneous physical refinement.",
+    "The complete native stress normalization, missing inverse moment and gap remain open."
   ],
-  "next_step": "Test liftability of the surviving triangular strips or pivot to the full-family invariant quotient; do not treat allowed local jets as actual relations.",
+  "next_step": "Check growing-geometry obstruction and distinguish generic cancellation from actual normalized native low modes; avoid assuming fixed-graph estimates pass to four dimensions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CORNER-GRADED-DEFECT-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-two-corner-graded-defect.mjs"
+    "continuation/2026-12-06-isotropic-adjacent-path-full-log-score.md",
+    "continuation/verify-isotropic-adjacent-path-full-log-score.mjs"
   ]
 }
