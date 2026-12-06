@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T14:30:02.936Z",
-  "finished_utc": "2026-12-06T14:32:24.649Z",
-  "base_commit": "83df25fc4eca3ccbe860b85a2251b589f1c95bc1",
+  "started_utc": "2026-12-06T14:44:37.299Z",
+  "finished_utc": "2026-12-06T14:46:17.918Z",
+  "base_commit": "01ea5d56a21561f22dbc7dd20fa60605b9846716",
   "disposition": "falsified",
-  "priority": "Track A D1 / compact magnetic-temporal score mechanism",
-  "summary": "The true single-square compact Wilson kernel has a four-corner cross-ratio derivative tending to 8−4√2; exact regular coordinate pullback plus endpoint reweights cannot remove nonzero temporal-coupling variation at sufficiently large β.",
-  "verification": "Independent internal check of exact gauge quotient, cancellation and geodesic Laplace maximum; 47,938 numerical diagnostics.",
+  "priority": "Track A D1 / actual thermal chart coordinate normal form",
+  "summary": "The order-β^-1 compact kernel correction on the actual open Wilson square cannot be removed by endpoint weights and coordinate transport even on an interior thermal chart, in the mixed-derivative seminorm.",
+  "verification": "Independent internal referee on expansion coefficient and analytic obstruction; local diagonal stability and 3,234 numerical diagnostic checks.",
   "blockers": [
-    "The invariant tests extreme configurations in a one-step fixed square. It gives no source-weighted lower or upper bound on the native normalized trace.",
-    "Common-energy interacting low-mode suppression and exterior covariance remain open."
+    "A mixed-derivative seminorm is not a source-weighted original-period thermal norm.",
+    "No bound on the original native source weight near zero or retained ambient covariance."
   ],
-  "next_step": "Require measured original-period remainder control for a typical-field flow, or pivot to a physical operator mechanism not requiring exact coordinate transport.",
+  "next_step": "Pivot from coordinate equivalence to source-weighted comparisons of the actual physical transfer bands.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-square-compact-coordinate-flow-obstruction.md",
-    "continuation/verify-wilson-square-compact-coordinate-flow-obstruction.mjs"
+    "continuation/2026-12-06-wilson-square-typical-quartic-transport-obstruction.md",
+    "continuation/verify-wilson-square-typical-quartic-transport-obstruction.mjs"
   ]
 }
