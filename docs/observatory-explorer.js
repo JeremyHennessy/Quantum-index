@@ -1,7 +1,7 @@
 /* Observatory Explorer is intentionally separate from the approved Quantum Index renderer. */
 (() => {
   "use strict";
-  const DATA_URL="./observatory-registry.json";
+  const DATA_URL="./observatory-registry-current-2026-12-06.json";
   const domains=[
     {id:"all",label:"All research",symbol:"✦"},
     {id:"cmb",label:"Cosmic origins",symbol:"◎"},
