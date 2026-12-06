@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T13:29:51.570Z",
-  "finished_utc": "2026-12-06T13:31:51.303Z",
-  "base_commit": "6fecc34bb5f2487dea300527a00497f9c0e8a46f",
+  "started_utc": "2026-12-06T13:44:53.419Z",
+  "finished_utc": "2026-12-06T13:46:09.726Z",
+  "base_commit": "d34f122bebd8977f733e5ec233ebb24876ada560",
   "disposition": "advance",
-  "priority": "Track A C/D1 / growing neutral acoustic shell of the complete matched log score",
-  "summary": "Exact Gaussian mode selection and original-period singlet trace give cubic per-face soft weight in lattice units, obstructing a width-uniform extrapolation of the checked fixed-graph score cancellation. Fixed-r compact limit or existential diagonal only.",
-  "verification": "Separate internal referee; 33,278 exact oscillator checks and 840 numerical dispersion/window diagnostics.",
+  "priority": "Track A C/D1 / source-weighted neutral selection in the actual adjacent Wilson strip benchmark",
+  "summary": "Computed the first vacuum-to-neutral acoustic overlap for directional original spatial and temporal log-coupling weights. Nonnegative central profiles cannot cancel it; zero spatial mean alone does not cancel it either.",
+  "verification": "Separate internal referee; 569344 exact arithmetic checks and 216 numerical independent coefficient/profile diagnostics.",
   "blockers": [
-    "No quantitative joint coupling/refinement bound or identification with the full native physically normalized stress source.",
-    "Source-weighted physical exterior covariance and the first missing stress trace moment remain open."
+    "Ordered fixed-graph weak limit or qualitative diagonal only; no native physically normalized stress source identification.",
+    "Other thermal legs, interacting exterior means and physical inverse moment remain open."
   ],
-  "next_step": "Pivot from generic cluster isolation to interacting, physically normalized suppression; the complete matched score still sees a neutral radial excitation as its strip grows.",
+  "next_step": "Pivot away from strip window tuning toward actual interacting physical source and original-period normalization.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-adjacent-growing-acoustic-score.md",
-    "continuation/verify-isotropic-adjacent-growing-acoustic-score.mjs"
+    "continuation/2026-12-06-isotropic-adjacent-weighted-acoustic-overlap.md",
+    "continuation/verify-isotropic-adjacent-weighted-acoustic-overlap.mjs"
   ]
 }
