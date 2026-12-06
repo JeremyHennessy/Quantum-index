@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T09:15:33.183Z",
-  "finished_utc": "2026-12-06T09:17:56.150Z",
-  "base_commit": "555eb80699d1cb8a7f92770a6cbf3d8c69897334",
+  "started_utc": "2026-12-06T09:30:00Z",
+  "finished_utc": "2026-12-06T09:31:17.754Z",
+  "base_commit": "c3cda78d5c9724a828e205ae5a98598ab2bdfb7d",
   "disposition": "advance",
-  "priority": "Track A C/D1 / retained ambient response without universally shared edges",
-  "summary": "In the compact adjacent-path Wilson chain followed by its ordered oscillator limit, the true gauge angle has non-Gaussian width 1/r. Distinct distant face marks have an explicit positive r^-2 covariance with a nonzero retained-mean term. The lag-dependent part is exponentially small in face distance at fixed thermal width.",
-  "verification": "Separate internal referee checked compact localization, genuine common projection, angle posterior, spatial resolvent bounds, and both coefficients. Fifty-two numerical checks independently compared mode images and the Matsubara resolvent and tested the explicit limiting coefficients.",
+  "priority": "Track A C/D1 / joint growing thermal width and neutral propagation",
+  "summary": "In the ordered adjacent compact Wilson oscillator limit, when the thermal period grows linearly in face count, the full projected covariance has a retained gauge-angle contribution of order length^-4 and a strictly positive lag drop of the same order. Fixed-period exponential lag screening is not uniform.",
+  "verification": "Separate internal referee checked the ordered limits, discrete resolvent domination, strict lag drop, Gaussian constants and retained covariance. 171 numerical checks including independent tridiagonal solves passed.",
   "blockers": [
-    "The compact diffusion clock is anisotropic and taken at fixed r before a large-face limit. A fixed thermal period and bounded face marks do not supply a joint hypercubic, native signed stress or inverse moment bound."
+    "Restricted anisotropic ordered compact limit and bounded face marks; native normalized signed stress inverse moment remains unpaid."
   ],
-  "next_step": "Test the first growing-thermal-width regime in the adjacent geometry, where nonzero Matsubara frequencies may compete with the static part, or find a sharper route on the native full signed source.",
+  "next_step": "Test the signed spatial and kinetic action derivative in the same macroscopic comparison with contact subtraction; then return to the original-period native signed-source bound rather than extending bare-mark scaling.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-adjacent-path-retained-twist.md",
-    "continuation/verify-wilson-adjacent-path-retained-twist.mjs"
+    "continuation/2026-12-06-wilson-adjacent-growing-period.md",
+    "continuation/verify-wilson-adjacent-growing-period.mjs"
   ]
 }
