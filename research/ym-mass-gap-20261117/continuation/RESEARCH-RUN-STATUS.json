@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T22:30:12.128341+00:00",
-  "finished_utc": "2026-12-06T22:31:40.966Z",
-  "base_commit": "97d4e525d3d8b8ec1775849e49ceaaa0a99fe38f",
+  "started_utc": "2026-12-06T22:44:58.823540+00:00",
+  "finished_utc": "2026-12-06T22:47:47.136Z",
+  "base_commit": "638968a5dbdba8ba38d57b4c3ae3abecfc93528f",
   "disposition": "advance",
-  "priority": "Track A / D1 actual compact reflection-odd action exclusion and even shape criterion",
-  "summary": "Exact reflected Wilson action profiles cannot detect the split pair; each compact eigenstate is reflection-even. The leading actual spatial action shape score is the normalized transverse derivative of the full second-order splitting matrix.",
-  "verification": "512 quaternion reflection/common gauge checks, 6,480 exact commutator cases, compact gauge symmetry and differentiable chart/Riesz argument.",
+  "priority": "Track A / D1 actual even strong-face Wilson score cancellation at leading weak-face order",
+  "summary": "Full traceless doublet coefficient has a strong-weight-independent weak-face limit: exact direct rooted and virtual odd contributions cancel the dependence in both traceless components.",
+  "verification": "Integer midpoint-difference Wick contraction, exact Hermite virtual vectors with factored high transfer, zero off-diagonal dependence and equal normalized diagonal dependence, differentiated ordered-limit analysis.",
   "blockers": [
-    "Nonzero or suppressed actual even-profile determinant has not been established.",
-    "No native stress comparison, physical-separation bound, full inverse moment or mass gap."
+    "Subleading or independent signed even coefficients remain unpaid.",
+    "No joint limit, native stress identification, full inverse moment or physical mass gap."
   ],
-  "next_step": "Evaluate an actual even shape derivative of the effective diagonal difference, or use structural source selection beyond the four-face case.",
+  "next_step": "Compute a decisive subleading signed coefficient only if it supports native source control; otherwise pivot to actual physical-scale source geometry.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-reflection-shape-score.md",
-    "continuation/verify-compact-crossing-reflection-shape.mjs"
+    "continuation/2026-12-06-compact-crossing-strong-shape-cancellation.md",
+    "continuation/verify-compact-crossing-strong-shape-cancellation.mjs"
   ]
 }
