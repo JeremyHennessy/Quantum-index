@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T17:14:57.907Z",
-  "finished_utc": "2026-12-06T17:16:53.609Z",
-  "base_commit": "1a28a65da034d139aacde2f8ce3cf9bb2eeb4c8a",
+  "started_utc": "2026-12-06T17:29:41.548Z",
+  "finished_utc": "2026-12-06T17:31:04.988Z",
+  "base_commit": "5767073fc555499fc25b777649408b49ff47d405",
   "disposition": "advance",
-  "priority": "Track A / C–D1 actually interacting crossing face and exterior means",
-  "summary": "On the actual compact three-square row, conditioning on the middle cylinder makes the two ends independent, but their retained means have strictly positive covariance in the fixed-geometry weak-coupling long-period limit. Weak-face onset is 27λ²/16384 with a nonanalytic λ^(5/2) correction.",
-  "verification": "Exact Haar Gibbs factorization, weighted-HS vacuum comparison, independent symmetric-block spectral check and Stieltjes cofactor derivation, 1,050,624 numerical probes.",
+  "priority": "Track A / C–D1 neutral retained means across a coupled weak block",
+  "summary": "Actual open compact Wilson rows with any fixed m≥2 weak crossing faces have retained-mean covariance asymptotic to a positive coefficient times λ³ after the stated compact limit, rather than a product of single-face prices. The limiting coefficient is a corner of one collective matrix square root.",
+  "verification": "Exact factorization, Schur elimination, first-path and dominated-limit proof. Independent dense and continued-fraction checks at 15,872 inputs; 786,432 numerical quadrature points and exact m=2 normalization.",
   "blockers": [
-    "No bound uniform in growing strip width or fixed physical spatial separation.",
-    "Full native normalized stress trace, near-zero physical spectral weight and inverse moment remain open."
+    "No finite-coupling estimate uniform in growing compact width or fixed physical distance.",
+    "Native normalized scalar stress overlap, physical near-zero spectral control and inverse moment remain open."
   ],
-  "next_step": "Test interacting separator blocks with the retained neutral conditional-mean term unsuppressed.",
+  "next_step": "Try a compact width-uniform source-weighted comparison; distinguish transverse gap loss from fixed-width weak-block control.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-crossing-face-cusp.md",
-    "continuation/verify-isotropic-crossing-face-cusp.mjs"
+    "continuation/2026-12-06-isotropic-weak-crossing-block.md",
+    "continuation/verify-isotropic-weak-crossing-block.mjs"
   ]
 }
