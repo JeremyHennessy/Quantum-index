@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T16:14:44.742Z",
-  "finished_utc": "2026-12-06T16:17:26.358Z",
-  "base_commit": "0f78419717a2e82052f0bc23d75ee5defbf82db3",
+  "started_utc": "2026-12-06T16:29:51.711Z",
+  "finished_utc": "2026-12-06T16:32:30.660Z",
+  "base_commit": "9b8d18771d441bde26d0bce9dcf09673779bce57",
   "disposition": "advance",
-  "priority": "Track A / D1 signed source with the full joint Gauss projection at isotropic coupling",
-  "summary": "On actual compact isotropic Wilson bouquets, full angular one-petal contraction prices the common Gauss twist and gives an original-period signed-packet soft mass bound independent of unmarked petals. A nonradial two-petal singlet calibrates the retained source.",
-  "verification": "Independent internal mathematical review and 11,960 finite-trace, spectator and calibration diagnostics, not a Wilson simulation.",
+  "priority": "Track A / D1 genuinely shared-link source cell with arbitrary articulation exterior",
+  "summary": "An isotropic shared-link dimer preserves its full marked original-period detuning bounds and approaches its exact vacuum source covariance uniformly over arbitrary finite articulation spectators, even without an exterior gap. Its nonzero thermal cross-face covariance falsifies the independent-square reference.",
+  "verification": "Separate internal review of the rooted kernel, long-arc covariance, full-root parity and exact positive frequency masking; 40,402 diagnostics.",
   "blockers": [
-    "Exact factorization fails with shared links; arbitrary root valence does not embed in the cubic lattice.",
-    "Complete native normalized stress-trace response and the untruncated inverse moment remain uncontrolled."
+    "Source-exterior attachments across links or multiple vertices evade the scalar twist comparison.",
+    "Complete native normalized four-dimensional stress source and untruncated infrared moment remain open."
   ],
-  "next_step": "Test the first genuine shared-link correction against the twisted source trace bound, with conditional exterior and original normalization retained.",
+  "next_step": "Analyze the two-vertex shared-link attachment as a rooted transfer with independent boundary twists and determine whether the open boundary spin can be locally paid.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-root-bouquet-original-period.md",
-    "continuation/verify-isotropic-root-bouquet-original-period.mjs"
+    "continuation/2026-12-06-isotropic-dimer-articulation-exterior.md",
+    "continuation/verify-isotropic-dimer-articulation.mjs"
   ]
 }
