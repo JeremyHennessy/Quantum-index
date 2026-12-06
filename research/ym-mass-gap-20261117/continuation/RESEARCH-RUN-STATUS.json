@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T22:00:46.627780+00:00",
-  "finished_utc": "2026-12-06T22:03:54.234Z",
-  "base_commit": "88b0e621cb5608056bf81663ec6b7e94b8aef1cb",
+  "started_utc": "2026-12-06T22:15:17.954954+00:00",
+  "finished_utc": "2026-12-06T22:16:06.200Z",
+  "base_commit": "0362cf95f1f0dff8308b5e05ead89922b206c0c8",
   "disposition": "advance",
-  "priority": "Track B / separating projected matching ambiguity from genuine mixed relations",
-  "summary": "At inclusive cutoff ten, all nonzero alternating matching ambiguities span a common line. Exact ranks exclude additional alternating mixed relations at n=36,38,40,42, including quarter-cutoff n=40.",
-  "verification": "Independent exact three-pair exterior recoupling and certified modular minors meet rational ceilings. The separate wedge²/wedge⁴ full-coordinate calculation agrees at n=40; n=24 positive control retained.",
+  "priority": "Track A / D1 local compact marks see the split and fail uniform inverse fifth",
+  "summary": "A fixed bounded gauge-invariant rooted quartic detects the genuine compact split. A pair gives a rotation-independent check. Bare positive weight Θ(β⁻⁴) at Θ(β⁻¹) yields inverse-fifth growth at fixed λ and original fixed N.",
+  "verification": "12 exact Gaussian moments, 6,560 rotation identities, weighted actual compact kernel comparison and original-trace thermal normalization.",
   "blockers": [
-    "No conclusion in the other symmetry types or for all growing cutoffs.",
-    "Manuscript originality unresolved; readiness remains B. Track A native stress inverse moment remains open."
+    "Constructed quartics are not the physical normalized scalar stress trace.",
+    "No fixed physical separation, all common-energy inverse control, uniform joint regulator bound or mass gap."
   ],
-  "next_step": "Choose a non-sign isotype or a structural, stable-degree triple-image exclusion rather than continuing a sign-only sweep.",
+  "next_step": "Relate the actual prescribed signed source to the detected two-dimensional mark span, or prove its exclusion, instead of assuming generic bounded local observables have tame inverse moments.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CUTOFF-TEN-ALTERNATING-QUOTIENT-RANK-2026-12-06.md",
-    "continuation/verify-cutoff-ten-alternating-quotient.mjs"
+    "continuation/2026-12-06-compact-crossing-local-quartic-detectors.md",
+    "continuation/verify-compact-crossing-local-quartic-marks.mjs"
   ]
 }
