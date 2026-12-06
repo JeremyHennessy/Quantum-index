@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T21:15:35.857Z",
-  "finished_utc": "2026-12-06T21:17:30.253Z",
-  "base_commit": "33aca783381b88cdca41445b3045d4b57a3d3bff",
+  "started_utc": "2026-12-06T21:29:57.956193+00:00",
+  "finished_utc": "2026-12-06T21:33:00.750Z",
+  "base_commit": "f02512789a0503ba0da0843ed1f1de9652d0d7b3",
   "disposition": "advance",
-  "priority": "Track A / D1 actual odd virtual neutral doublet matrix",
-  "summary": "Exact rooted integer cancellations yield a finite weak-face limit of the genuine odd virtual matrix. Its off-diagonal is numerically negative, approximately −0.113256, in the original spatial comparison basis.",
-  "verification": "Exact leading determinant sums; separate limiting derivative Fock computation and nine finite-lambda full Fock checks. Numerical entries not interval enclosures.",
+  "priority": "Track A / D1 complete fixed-geometry compact neutral detuning",
+  "summary": "Full rooted Wilson second-order off-diagonal has weak-face limit inside (1.559609, 1.559610). The actual four-face cluster splits at order β⁻¹ at small fixed λ, not uniformly in joint parameters.",
+  "verification": "256 exact integer BCH checks, exact incidence and Wick contractions, independent unnormalized Hermite computation with outward BigInt intervals.",
   "blockers": [
-    "Direct even BCH recursion still needs a matrix evaluation; no total detuning lower bound.",
-    "Complete stress source, inverse fifth and four-dimensional limit remain open."
+    "Signed source overlap and normalized frequency weight in the split sector still unproved.",
+    "No uniform refining-geometry limit, full stress inverse moment or physical mass gap."
   ],
-  "next_step": "Evaluate the even geometric BCH matrix from the exact conditional Wick kernel and combine it with the known components.",
+  "next_step": "Calculate actual signed source overlap on the split neutral block and test whether its detuning pays the positive inverse-weight budget.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-virtual-doublet-limit.md",
-    "continuation/verify-compact-crossing-virtual-doublet-limit.mjs"
+    "continuation/2026-12-06-compact-crossing-complete-doublet-splitting.md",
+    "continuation/verify-compact-crossing-direct-geometry.mjs",
+    "continuation/verify-compact-crossing-complete-doublet-sign.mjs"
   ]
 }
