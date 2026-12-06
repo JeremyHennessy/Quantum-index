@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Exact finite support filtration, Dec 6:** [Complete finite support filtration](EXACT-MIXED-SUPPORT-FILTRATION-2026-12-06.md) resolves all 60 mixed dimensions at n=8, K=2: triangles give 40, four-stars 45, K4 orbits 55, and K3,3 orbits 60. There is no gain at five, seven, or eight edges. Exact rank census, explicit sign witnesses, and classical branching agree; this is not a growing-label or priority result. The frozen manuscript and readiness B are unchanged. Next: determine if the mechanism persists in another certified degree before extending the paper.
+
 **Four-edge localization, Dec 6:** [Exact finite certificate](FOUR-EDGE-MIXED-SUPPORT-2026-12-06.md). At highest weight n=8 and cutoff K=2, the 60-dimensional mixed intersection is generated through four edges only in a 45-dimensional subspace: 40 triangle directions and five from the star orbit. The residual has types [3,1,1,1] and [2,2,2]. Growing degree and originality remain unresolved.
 
 **Three-edge localization, Dec 6:** [Exact mixed triangle certificate](THREE-PAIR-MIXED-TRIANGLE-SUPPORT-2026-12-06.md). At n=8, a triangle is the unique three-edge pair support with a mixed image among the ten triple cuts. Its two directions transform by triangle sign and complementary standard symmetry. Growing-degree rank, priority and readiness are unchanged.

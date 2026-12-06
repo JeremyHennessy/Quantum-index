@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T17:44:40.603Z",
-  "finished_utc": "2026-12-06T17:46:04.745Z",
-  "base_commit": "75ff1df4127e7a6442ef547791b1a10fb3abe242",
+  "started_utc": "2026-12-06T18:00:50.657Z",
+  "finished_utc": "2026-12-06T18:05:12.310Z",
+  "base_commit": "a58338c2ec36a6f4c849b782dda02a980d54b4c7",
   "disposition": "advance",
-  "priority": "Track A / D1 slow neutral two-soft-quanta cost in ordered Wilson-strip limit",
-  "summary": "For each fixed crossing block m≥2, the collective covariance has a λ⁻¹/² lag scale. Its two-soft-quanta p-th inverse-energy weight is asymptotic to an explicitly positive coefficient times λ^(3−p/2), with fifth power costing √λ and sixth retaining positive weight in the declared ordered limit.",
-  "verification": "Distinct-root soft-block elimination, high contour resolvent control, exact pair/Laplace-square coefficient; independent Jacobi comparators and 5,160 lag-profile checks.",
+  "priority": "Track B / exact finite mixed pair–triple support filtration",
+  "summary": "At (n,K)=(8,2), mixed-image spans at 3 through 9 pair edges have dimensions 40,45,45,55,55,55,60. K4 support supplies the ten-dimensional residual constituent and K3,3 supplies the last five.",
+  "verification": "84 exact BigInt orbit ranks, complete labeled count, seven signed stabilizer checks, separate character projection and hook dimensions; finite n only.",
   "blockers": [
-    "No simultaneous compact/weak-face limit or full-dimensional analogue.",
-    "No native stress spectral comparison with thermally occupied near-coincident energies or fixed physical separation."
+    "No general growing-degree support theorem or established scientific priority.",
+    "The original-period native scalar weight and exterior-neutral covariance remain open."
   ],
-  "next_step": "Return to normalized actual thermal source and try a non-vacuum source-weighted compare; evaluate Track B finite support filtration in its existing slot.",
+  "next_step": "Return to the normalized non-vacuum compact Wilson response on the crossing strip, retaining the common Gauss twist; later test the support mechanism in another certified degree.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-crossing-block-clock.md",
-    "continuation/verify-isotropic-crossing-block-clock.mjs"
+    "continuation/manuscript-partial-color/EXACT-MIXED-SUPPORT-FILTRATION-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-exact-mixed-support-filtration.mjs",
+    "continuation/manuscript-partial-color/exact-mixed-support-filtration-ranks.json"
   ]
 }
