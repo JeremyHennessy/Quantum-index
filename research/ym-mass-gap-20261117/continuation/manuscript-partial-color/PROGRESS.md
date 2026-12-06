@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Both corners, Dec 6:** [graded defect bound](TWO-CORNER-GRADED-DEFECT-2026-12-06.md) narrows the two-pair/all-ten-triple survivor interval to 685/768–257/288 (liminf/limsup). The proof controls both corners together using triangular ordinary jets. No exact total rank, stronger full-family bound, or originality claim.
+
 **Mixed advance, Dec 6:** [asymmetric one-corner theorem](ONE-CORNER-TWO-PAIR-NINE-TRIPLE-RANK-2026-12-06.md) gives exact 2R₂−J₂+9R₃ at growing quarter cutoff. The second corner has an explicit defect ceiling and exact rank with the first at n=16. Separate internal review confirmed the asymmetric induction. Whole 25-cut rank and novelty remain open; frozen manuscript unchanged.
 
 **Mixed advance, Dec 6:** [two disjoint pair cuts plus eight noncorner triple cuts](EXACT-TWO-PAIR-EIGHT-TRIPLE-JET-BOOTSTRAP-2026-12-06.md) have exact rank 2R₂−J₂+8R₃ at quarter cutoff for n≥16. Projected-line vanishing boosts both ruling capacities until all triple coefficients vanish. Separate internal review and exact modular witnesses; no full-rank or priority claim.

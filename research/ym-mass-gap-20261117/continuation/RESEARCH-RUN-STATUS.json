@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T12:45:11.663Z",
-  "finished_utc": "2026-12-06T12:47:44.806Z",
-  "base_commit": "026de04276f7781f3111cf15bb97226f4eb684eb",
+  "started_utc": "2026-12-06T13:00:43.371Z",
+  "finished_utc": "2026-12-06T13:03:01.400Z",
+  "base_commit": "4e5b92a43998b2174bebee0232fd33dfa0cc8a37",
   "disposition": "advance",
-  "priority": "Track A C/D1 / full temporal and magnetic log-score suppression on the actual isotropic two-square graph",
-  "summary": "Physical inversion removes the half-power chart correction; the full matched Wilson log-score is a dilation commutator in the Gaussian limit and yields an actual positive original-period soft-shell upper bound.",
-  "verification": "Separate internal referee and 15813 finite checks; exact Gaussian conditional norm, BCH parity and true time powers.",
+  "priority": "Track B / simultaneous two-corner triangular jet defect",
+  "summary": "Bounded the relation defect for both corners together at growing quarter cutoff; selected twelve-cut survivor limsup at most 257/288.",
+  "verification": "Separate internal referee; 403 binary modular ruling cases, 1811 marginal jet counts, and 997 quarter sizes with exact normalized arithmetic.",
   "blockers": [
-    "Fixed two-square graph only; no uniform cluster estimate in growing four-dimensional geometry and no native trace identification.",
-    "The physical inverse moment and mass gap remain open."
+    "No general exact equality, no stronger full-family rank bound, and no resolved originality."
   ],
-  "next_step": "Investigate actual interacting higher-mode cluster corrections at increasing geometry, or pivot if dilation cancellation does not survive physical normalization; no claim based on constant-size extrapolation.",
+  "next_step": "Test liftability of the surviving triangular strips or pivot to the full-family invariant quotient; do not treat allowed local jets as actual relations.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-two-square-matched-full-log-score.md",
-    "continuation/verify-isotropic-two-square-matched-full-log-score.mjs"
+    "continuation/manuscript-partial-color/TWO-CORNER-GRADED-DEFECT-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-two-corner-graded-defect.mjs"
   ]
 }

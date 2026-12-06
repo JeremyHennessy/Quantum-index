@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-1245.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-1300.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -12,7 +12,7 @@
 | **B: Nonlinear stochastic refinement** | [Fixed-output sparse stability](2026-12-02-native-sparse-fixed-output-two-way-entropy.md) and [dense conditionally centred marks](2026-12-03-actual-native-dense-centered-plaquette-stability.md) preserve only the stated source budgets. | Need source-weighted typical nonflat dense/coherent multiscale control at fixed output; uncentred means and physically amplified errors remain. Pursue only where it supports D1/C. |
 | **D2/E: Physical threshold and scope** | [Contact-free positive-time tests](2026-12-01-contact-free-positive-time-spectral-test.md) and verified bounded-energy comparison infrastructure. | A scalar moment, even if proved, cannot establish a common positive threshold on a dense physical family in the prescribed limit order. |
 
-**Track B manuscript:** [One-corner nine-triple mixed rank](manuscript-partial-color/ONE-CORNER-TWO-PAIR-NINE-TRIPLE-RANK-2026-12-06.md) gives exact 2R₂−J₂+9R₃ at the growing quarter cutoff. With both corners, the possible defect is bounded by an explicit ordinary jet count; both corners are independently certified together at n=16 only. Full 25-cut growing rank, originality and readiness B remain open. Frozen manuscript unchanged.
+**Track B manuscript:** [Two-pair/all-ten-triple graded defect](manuscript-partial-color/TWO-CORNER-GRADED-DEFECT-2026-12-06.md) uses total-order corner jets to bound the selected-family survivor limsup by 257/288, versus baseline lower 685/768. The exact nine-triple theorem is preserved; general both-corner equality and the full 25-cut rank are not proved. Originality and readiness B remain open. Frozen manuscript unchanged.
 
 [Seven-cut rank](manuscript-partial-color/EXACT-STAR-PLUS-TWO-DISJOINT-LEAVES-2026-12-04.md) splits two disjoint leaf collisions in one primary localization, finds exact unequal-cluster formulas, and verifies 623/768 quarter-limit survival for that subfamily only.
 
