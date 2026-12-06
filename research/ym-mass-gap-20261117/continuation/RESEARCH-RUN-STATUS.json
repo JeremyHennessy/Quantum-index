@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T14:00:23.806Z",
-  "finished_utc": "2026-12-06T14:03:18.386Z",
-  "base_commit": "f09f28133af46878df4745757e51572f77f521cf",
-  "disposition": "advance",
-  "priority": "Track B / sharp local bound and prior-art attribution for mixed rank",
-  "summary": "The local lower-triangular corner constraints have the exact strip dimension, and the top-grade cost drops to 4e_k+12. The published ambient fat-point and Segre geometry do not settle global lift.",
-  "verification": "Independent internal proof review; 24036 exact fixture checks including 54 modular ruling/rectangle instances. Primary literature read at exact sections.",
+  "started_utc": "2026-12-06T14:14:55.432Z",
+  "finished_utc": "2026-12-06T14:16:49.425Z",
+  "base_commit": "8de6fd52242db994beb9649c63d4a3925078263c",
+  "disposition": "falsified",
+  "priority": "Track A D1 / finite original-period Euclidean identification",
+  "summary": "Generic finite-lag inference fails even with exact time-grid equality and exact inverse-four equality. Same-Hamiltonian actual local differentiated comparators can have finite versus infinite inverse fifth.",
+  "verification": "Separate internal referee on finite interpolation; countable extension by summable block formulas; 1,890 exact rational analog checks.",
   "blockers": [
-    "Simultaneous global lifting, complete 25-cut asymptotic rank and research priority remain unresolved.",
-    "The native physical stress-trace moment remains open in Track A."
+    "Comparator does not estimate the actual Wilson signed native source or its ordered physical limit.",
+    "Need actual interacting common-energy/detuning suppression beyond the finite Euclidean grid."
   ],
-  "next_step": "Investigate cross-anchor compatibility or a concrete failure of global lift, rather than re-estimating local jets.",
+  "next_step": "Test a genuine source-specific dynamical restriction in the actual Wilson transfer, rather than fit more fixed finite Euclidean lags.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CORNER-LOCAL-SHARPNESS-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-two-corner-local-sharpness.mjs"
+    "continuation/2026-12-06-all-lattice-lags-exact-bohr-nonidentifiability.md",
+    "continuation/verify-all-lattice-lags-exact-bohr-nonidentifiability.mjs"
   ]
 }
