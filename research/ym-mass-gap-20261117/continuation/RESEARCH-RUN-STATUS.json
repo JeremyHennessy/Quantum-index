@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T04:00:31.774Z",
-  "finished_utc": "2026-12-06T04:02:21.613Z",
-  "base_commit": "cb54740a3eb9a42f03cb855e09e384e03f798bec",
+  "started_utc": "2026-12-06T04:15:22.210Z",
+  "finished_utc": "2026-12-06T04:16:37.416Z",
+  "base_commit": "933452d86be59ed33fdd4427093c8965c9379565",
   "disposition": "advance",
-  "priority": "Track B / actual mixed-cut rank symmetry reduction",
-  "summary": "Proved equidistribution up to O(n²) of the actual mixed rank, survivor and relation dimensions over permutation isotypes. The trivial S6 sector alone determines any leading rank limit; no limit or value established.",
-  "verification": "Separate internal proof review plus 1444 exact finite-field checks on the full 720-point orbit and translate matrix.",
+  "priority": "C/D1 / original-period occupied neutral strip and source weight",
+  "summary": "Proved complete thermal partition convergence and nonzero occupation of the interacting singleton band. A local even mark retains positive intraband Bohr weight at order 1/m; the uniform even mark does not at this order on that band.",
+  "verification": "Separate internal check of spin-network gas, actual-period normalization, and source transport; 3820 exact arithmetic checks.",
   "blockers": [
-    "Trivial-sector leading rank still unknown; no improved asymptotic constant or manuscript originality determination.",
-    "Separate Track A physical stress-trace moment remains open."
+    "One-width open strip and weak anisotropic magnetic coupling; selected band and bare marks only.",
+    "Absolute physically normalized four-dimensional stress, other common energies and a positive threshold remain open."
   ],
-  "next_step": "Track A next: test original-period source weight at common excited energies. Next Track B batch: construct a useful trivial-sector rank certificate on one bounded-gap progression.",
+  "next_step": "Test the neutral multiparticle sectors or a side-coupled fully active geometry; do not claim a uniform-mark suppression just from the singleton band.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ACTUAL-MIXED-RANK-ISOTYPE-EQUIDISTRIBUTION-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-actual-mixed-rank-isotype-equidistribution.mjs"
+    "continuation/2026-12-06-wilson-strip-poisson-thermal-bohr-band.md",
+    "continuation/verify-wilson-strip-poisson-thermal-bohr-band.mjs"
   ]
 }
