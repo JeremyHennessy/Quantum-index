@@ -1,0 +1,22 @@
+# Quarter-cutoff trivial symmetry ranks via explicit three-pair recoupling
+
+December 6, 2026 UTC · Track B · base `2be70e325e99c342f81b98ea7b03431c0171ecc7`. This addresses the trivial S₆ symmetry type, not the earlier alternating one. The [actual isotype equidistribution theorem](ACTUAL-MIXED-RANK-ISOTYPE-EQUIDISTRIBUTION-2026-12-06.md) makes this the relevant component for a future leading-order computation. At the tested quarter cutoffs the characteristic-zero pair rank reaches the matching upper bound, and the entire trivial triple component is independent modulo the pair image.
+
+| n | K=n/4 | ambient trivial | pair domain | triple domain | matching kernel | pair rank | full rank | trivial survivors |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|24|6|29|13|3|1|12|15|14 (existing control)|
+|40|10|91|41|7|5|36|43|48|
+|48|12|141|80|13|13|67|80|61|
+|56|14|207|93|16|13|80|96|111|
+
+## Explicit lower rank without dense highest-vector reduction on four carriers
+
+Let V=Symⁿ(C²) with even n. The fixed-sector reduction from [the n=24 proof](TRIVIAL-AND-STANDARD-CUT-RANKS-N24-2026-12-04.md) replaces the six carrier space by Sym⁶V, and the pair/triple maps by commutative products of appropriate singlet slots. The present certificate uses a separate pair recoupling. The equivariant map Sym²V⊗Sym²V→Sym⁴V is surjective, so tensoring with the soft pair and projecting onto invariants is still surjective onto its pre-product invariant domain. Each Sym²V has one copy of physical spin j for even j, 0≤j≤n. Enumerate unordered spin triples a≤b≤c≤a+b, all even, 2a≤K, keeping repeats. Permuting equally sized pair blocks produces phase (−1)^(a+b+c)=+1 on the singlet, so the lowest spin can always be put on the soft pair and one sorted coupling is enough. This uses only complete even-pair recoupling, not independence among the resulting columns.
+
+For each such triple use the invariant in the three auxiliary spinors with bracket powers a+b−c, a+c−b, b+c−a. Embed each binary form ladder by (2j−l)! F^l applied to the bracket highest vector in Sym²V (with any fixed nonzero scalar normalization). The highest vector includes the squared central monomial exactly once when indices coincide. Evaluate the degree-six coefficient by partitioning its monomial into ordered pairs of **multisets**; repeated monomial indices do not justify multiplying the coefficient by a number of labeled assignments. The triple side instead uses the raising-map unit pivots on Sym³ and the appropriate parity of the equal-side multiplicity product. Full row rank over the prime on nonnegative weights certifies that its free-variable basis lifts to the rational highest subspace; the explicitly constructed pair brackets need no rational lifting argument.
+
+The [reproducer](../verify-quarter-trivial-recoupled-ranks.mjs) checks characteristic-zero ceilings using exact weight differences and matching stabilizers, and lower ranks by exact mod-65,521 minors on every 101st weight-zero coordinate. Restricting rows cannot increase rank. The n=24 baseline is a positive control. At n=40 there are 114 recoupled pair candidates, seven triple columns and 1,176 tested coordinates; at n=48 there are 220 pair candidates, 13 triple columns and 2,737 tested coordinates; at n=56 there are 260 pair candidates, 16 triple columns and 5,635 tested coordinates. The wedge-free original Sym²/Sym⁴ full-coordinate calculation at n=40 independently gives 36/43, and the recoupled calculation also repeats those ranks with prime 1,009 and a different every-107th coordinate restriction. In each case the pair and combined modular lower ranks meet the distinct rational upper bounds, so the result excludes all additional relations in this isotype, not just relations visible on a randomly chosen model.
+
+## Limits
+
+The full finite-n rank still has other isotypes. Neither the finite count nor the previously proved O(n²) equidistribution error can turn these finite rows into an exact full rank or a large-n limit. The Classical Clebsch–Gordan, commutative multiplication and minor steps are not presented as original. Originality and all growing-cutoff questions remain open; frozen manuscript and readiness B unchanged. Next seek a predictable leading-rank family in the trivial sector, such as a proof of a stable nonvanishing minor pattern, rather than infer a limiting survivor constant from finite saturation. No physical energy conclusion follows.

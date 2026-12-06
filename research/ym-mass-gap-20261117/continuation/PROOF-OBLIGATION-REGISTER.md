@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-2245.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-2300.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -12,7 +12,7 @@
 | **B: Nonlinear stochastic refinement** | [Fixed-output sparse stability](2026-12-02-native-sparse-fixed-output-two-way-entropy.md) and [dense conditionally centred marks](2026-12-03-actual-native-dense-centered-plaquette-stability.md) preserve only the stated source budgets. | Need source-weighted typical nonflat dense/coherent multiscale control at fixed output; uncentred means and physically amplified errors remain. Pursue only where it supports D1/C. |
 | **D2/E: Physical threshold and scope** | [Contact-free positive-time tests](2026-12-01-contact-free-positive-time-spectral-test.md) and verified bounded-energy comparison infrastructure. | A scalar moment, even if proved, cannot establish a common positive threshold on a dense physical family in the prescribed limit order. |
 
-**Track B manuscript:** [Cutoff-ten quotient and ranks](manuscript-partial-color/CUTOFF-TEN-ALTERNATING-QUOTIENT-RANK-2026-12-06.md) identifies one common ambient ambiguity line for all projected matching entries and proves no extra alternating relation at n=36,38,40,42, K=10. At n=40 the exact pair/combined sign ranks are 11/13; the stable matching kernel is exhausted in this symmetry type only. Next seek a structural separation or a non-sign certificate. Frozen manuscript and readiness B unchanged.
+**Track B manuscript:** [Trivial quarter-cutoff ranks](manuscript-partial-color/QUARTER-TRIVIAL-RECOUPLED-RANKS-2026-12-06.md) proves exact pair/full ranks 36/43, 67/80 and 80/96 at n=40,48,56, with no extra relation beyond matchings in this isotype. The [alternating rank and quotient result](manuscript-partial-color/CUTOFF-TEN-ALTERNATING-QUOTIENT-RANK-2026-12-06.md) is retained. Next use a structural leading-rank minor or a genuinely new symmetry reduction, not finite extrapolation. Frozen manuscript and readiness B unchanged.
 
 [Seven-cut rank](manuscript-partial-color/EXACT-STAR-PLUS-TWO-DISJOINT-LEAVES-2026-12-04.md) splits two disjoint leaf collisions in one primary localization, finds exact unequal-cluster formulas, and verifies 623/768 quarter-limit survival for that subfamily only.
 
