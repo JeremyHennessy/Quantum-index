@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T21:44:21.772725+00:00",
-  "finished_utc": "2026-12-06T21:46:03.575Z",
-  "base_commit": "01263b09e9298d362c4a50e64c9055c301d96569",
+  "started_utc": "2026-12-06T22:00:46.627780+00:00",
+  "finished_utc": "2026-12-06T22:03:54.234Z",
+  "base_commit": "88b0e621cb5608056bf81663ec6b7e94b8aef1cb",
   "disposition": "advance",
-  "priority": "Track A / D1 actual common action score in the split four-face doublet",
-  "summary": "A physical chart-dilation cancellation suppresses the common logarithmic Wilson coupling score to O(β⁻²) at fixed λ. First allowed coefficient uses the order-four effective block and order-two compressed dilation.",
-  "verification": "735 exact jet checks and 735 failure controls, fixed-λ analytic chart and eigenvector derivation; no native stress identification.",
+  "priority": "Track B / separating projected matching ambiguity from genuine mixed relations",
+  "summary": "At inclusive cutoff ten, all nonzero alternating matching ambiguities span a common line. Exact ranks exclude additional alternating mixed relations at n=36,38,40,42, including quarter-cutoff n=40.",
+  "verification": "Independent exact three-pair exterior recoupling and certified modular minors meet rational ceilings. The separate wedge²/wedge⁴ full-coordinate calculation agrees at n=40; n=24 positive control retained.",
   "blockers": [
-    "This β⁻² score bound does not pay the inverse fifth at β⁻¹ detuning.",
-    "Independent local signed source, original-scale weight, full stress inverse moment and physical gap remain open."
+    "No conclusion in the other symmetry types or for all growing cutoffs.",
+    "Manuscript originality unresolved; readiness remains B. Track A native stress inverse moment remains open."
   ],
-  "next_step": "Test an independent actual local spatial/kinetic profile rather than identifying the uniform action derivative with the native source.",
+  "next_step": "Choose a non-sign isotype or a structural, stable-degree triple-image exclusion rather than continuing a sign-only sweep.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-common-action-score.md",
-    "continuation/verify-compact-crossing-common-action-score.mjs"
+    "continuation/manuscript-partial-color/CUTOFF-TEN-ALTERNATING-QUOTIENT-RANK-2026-12-06.md",
+    "continuation/verify-cutoff-ten-alternating-quotient.mjs"
   ]
 }
