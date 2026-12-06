@@ -46,6 +46,16 @@ test('subject lanes and metadata search are genuinely interactive',async({page})
 });
 
 test('source record, planned release and problem links retain their precise states',async({page})=>{
+  // Preserve the original October 30 scenario and every assertion; the current
+  // registry is verified separately in issue158-euclid-current.spec.mjs.
+  await page.route('**/docs/observatory-registry-current-2026-12-06.json',async route=>{
+    const archived=await route.fetch({url:new URL('observatory-registry.json',route.request().url()).href});
+    expect(archived.status()).toBe(200);
+    const historic=await archived.json();
+    expect(historic.reviewedAt).toBe('2026-10-30');
+    expect(historic.releases.find(r=>r.id==='euclid-dr1-foundation').access).toBe('planned-no-observational-products');
+    await route.fulfill({response:archived});
+  });
   const errors=await openExplorer(page);
   await page.locator('#registrySearch').fill('Euclid');
   await expect(page.locator('#programmeList .programme-card')).toHaveCount(1);

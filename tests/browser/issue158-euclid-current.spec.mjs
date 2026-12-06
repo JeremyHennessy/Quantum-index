@@ -6,6 +6,8 @@ test('Current-source Euclid status is accurate in unchanged Observatory visual p
   expect((await page.goto('/docs/observatory-explorer.html?programme=euclid',{waitUntil:'domcontentloaded'}))?.status()).toBe(200);
   await expect.poll(()=>page.evaluate(()=>window.QI_OBSERVATORY_PREVIEW_READY===true)).toBe(true);
   const detail=page.locator('#programmeDetail');
+  await expect(detail).toContainText('Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.');
+  await expect(detail).not.toContainText('Q2 public; DR1 Foundation scheduled, not completed.');
   const foundation=detail.locator('.release-card').filter({has:page.locator('strong').filter({hasText:/^Euclid DR1 Foundation$/})});
   await expect(foundation).toHaveCount(1);
   await expect(foundation.locator('.access-badge')).toHaveText('Public observational products');
@@ -25,5 +27,10 @@ test('Current-source Euclid status is accurate in unchanged Observatory visual p
   expect(data.studies.every(s=>s.evidencePromoted===false)).toBe(true);
   await page.locator('#registrySearch').fill('Euclid');
   await expect(page.locator('#programmeList')).toContainText('Euclid');
+  const card=page.locator('#programmeList .programme-card');
+  await expect(card).toHaveCount(1);
+  await expect(card).toContainText('Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.');
+  await expect(card).not.toContainText('Q2 public; DR1 Foundation scheduled, not completed.');
+  await expect(detail).toContainText('Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.');
   expect(errors).toEqual([]);
 });

@@ -34,7 +34,10 @@ test('Current data matches the exact bounded source-qualified projection',()=>{
   assert.equal(ids.size,current.sources.length);
   for(const r of current.releases)for(const id of r.sourceIds)assert.ok(ids.has(id));
   for(const m of current.milestones)for(const id of m.sourceIds)assert.ok(ids.has(id));
-  assert.deepEqual(current.programmes,archive.programmes);
+  assert.equal(archive.programmes.find(p=>p.id==='euclid').reviewNote,'Q2 public; DR1 Foundation scheduled, not completed.');
+  assert.deepEqual(current.programmes,archive.programmes.map(p=>p.id==='euclid'?{
+    ...p,reviewNote:'Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.'
+  }:p));
   assert.deepEqual(current.studies,archive.studies);
 });
 test('Exactly one approved Observatory JS DATA_URL line changes, no renderer/layout drift',()=>{
@@ -60,6 +63,8 @@ test('Fabricated delivery, fake new cosmology, wrong historic state and expired 
   forged(x=>x.sources.find(s=>s.id==='esa-release').url='https://example.invalid');
   const wrong=copy(archive);wrong.releases.find(r=>r.id==='euclid-dr1-foundation').access='public-observational-products';
   assert.throws(()=>deriveCurrentEuclidRegistry(wrong,receipt,'2026-12-06'),/fail-closed/);
+  const wrongNote=copy(archive);wrongNote.programmes.find(p=>p.id==='euclid').reviewNote='unqualified programme summary';
+  assert.throws(()=>deriveCurrentEuclidRegistry(wrongNote,receipt,'2026-12-06'),/fail-closed/);
   const duplicate=copy(archive);duplicate.sources.push(copy(duplicate.sources[0]));
   assert.throws(()=>deriveCurrentEuclidRegistry(duplicate,receipt,'2026-12-06'),/fail-closed/);
 });

@@ -7,9 +7,10 @@ export function deriveCurrentEuclidRegistry(archive,receipt,asOf){
   check(asOf==='2026-12-06','source-reviewed as-of day required');
   check(archive?.schemaVersion==='coi0-research-v1'&&archive.reviewedAt==='2026-10-30'&&
     archive.publicationStatus==='RESEARCH_ONLY_NOT_RUNTIME','historical registry scope');
+  const programme=archive.programmes?.find(p=>p.id==='euclid');
   const old=archive.releases?.find(r=>r.id==='euclid-dr1-foundation');
   const milestone=archive.milestones?.find(m=>m.id==='euclid-dr1-foundation-2026');
-  check(archive.programmes?.some(p=>p.id==='euclid')&&old?.programmeId==='euclid'&&
+  check(programme?.reviewNote==='Q2 public; DR1 Foundation scheduled, not completed.'&&old?.programmeId==='euclid'&&
     old.access==='planned-no-observational-products'&&old.availableOn==='2026-11-12'&&
     old.claimReviewStatus==='discovery-metadata-only'&&
     milestone?.state==='planned'&&milestone.confirmedActual===false&&
@@ -53,6 +54,10 @@ export function deriveCurrentEuclidRegistry(archive,receipt,asOf){
       url:irsa.url,publisher:'NASA/IPAC IRSA',checkedAt:'2026-12-06',
       reviewScope:'Foundation products public since Nov 12; catalogue services incremental; Complete mid-2027, no verified per-file access'}
   );
+  // The existing programme card and inspector both render reviewNote verbatim.
+  data.programmes=data.programmes.map(p=>p.id==='euclid'?{
+    ...p,reviewNote:'Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.'
+  }:p);
   data.releases=data.releases.map(x=>x.id==='euclid-dr1-foundation'?{
     ...x,access:'public-observational-products',sourceIds:[ESA,IRSA,...x.sourceIds],
     reviewNotes:'Source-checked 2026-12-06: ESA and NASA/IPAC IRSA confirm DR1-Foundation publicly released 2026-11-12. Most Foundation observational products are public; catalog services continue incremental population. Individual downloads, completeness and interactive queries were not independently verified. DR1 Complete and higher-level weak-lensing/galaxy-clustering products remain expected mid-2027. No new cosmological Evidence or dark-energy constraint admitted.'
