@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T18:15:02.889Z",
-  "finished_utc": "2026-12-06T18:16:51.466Z",
-  "base_commit": "6917eaa18e1401219cfc37458dc67c58ce018031",
+  "started_utc": "2026-12-06T18:29:29.385Z",
+  "finished_utc": "2026-12-06T18:31:01.980Z",
+  "base_commit": "99f583c6fc3643e9e831bc37121c61d1e12fd3b2",
   "disposition": "advance",
-  "priority": "Track A / C-D1 original-period retained common twist",
-  "summary": "The ordered compact Wilson crossing-block limit at finite scaled period T has a strictly positive λ³ retained-mean contribution at every lag, asymptotically T⁻² as T tends to zero and exp(−2Tω_min) as T tends to infinity.",
-  "verification": "Original projected fixed-period weighted trace convergence, exact twisted image formula, independent copy variance sign, 4950 direct image checks, 60 covariance comparisons and exact two-face thermal endpoint coefficient.",
+  "priority": "Track A / D1 projected thermal plateau and exchange Bohr weight",
+  "summary": "The exact two-weak-face singlet limit has a full plateau and a nonzero smallest positive soft exchange packet, positive for the self-source and negative for the cross-source. A higher pair at detuning Θ(λ²) is exponentially paid in the same ordered benchmark.",
+  "verification": "Invariant ring and normalized creation/exchange commutators; comparison with 1,253,376 independent twisted-kernel angle samples at 153 temperatures/lags and five high detuning evaluations.",
   "blockers": [
-    "No simultaneous compact/soft-block limit, growing geometry, or comparison with the native stress source.",
-    "The retained lag-independent term is not the complete diagonal plateau, and the weighted positive Bohr shell remains open."
+    "No control on compact nonlinear detunings, arbitrary mode counts, or the complete native source.",
+    "A Gaussian benchmark remains compatible with gapless theories; the native weighted inverse stress moment is open."
   ],
-  "next_step": "Compute the actual plateau-subtracted positive exchange-frequency weight using the simultaneous Gauss projection.",
+  "next_step": "Test whether thermally occupied near-cancellations have usable polynomial detuning in the compact interacting problem, or delimit this mechanism and pivot.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-crossing-block-thermal-twist.md",
-    "continuation/verify-isotropic-crossing-block-thermal-twist.mjs"
+    "continuation/2026-12-06-isotropic-crossing-block-projected-exchange.md",
+    "continuation/verify-isotropic-crossing-block-projected-exchange.mjs"
   ]
 }
