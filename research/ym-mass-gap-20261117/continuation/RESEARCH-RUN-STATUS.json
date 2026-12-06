@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T10:14:54.153Z",
-  "finished_utc": "2026-12-06T10:16:40.647Z",
-  "base_commit": "91c43a4de5dac6cb018e6cb49134b6d524d15c48",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / true compact separated coupling-score convergence",
-  "summary": "At each fixed adjacent-chain face count the actual compact normalized Wilson log-coupling insertions converge in two separated original-period traces to the signed Gaussian score. This carries the noncancellation benchmark to an ordered limit of true differentiated compact transfers.",
-  "verification": "Separate internal referee verified the operator signs, dressed spatial form bound, low-matrix convergence and high-energy trace tails; 3924 numerical checks passed.",
+  "started_utc": "2026-12-06T10:30:53.819Z",
+  "finished_utc": "2026-12-06T10:33:06.723Z",
+  "base_commit": "33861f053e3af50516f299bf1d4e153228862e77",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / actual native conditional spatial-predictor obstruction",
+  "summary": "For the actual compact normalized native scalar at thermal scale, no predictor knowing every link except a particular one or two temporal links has vanishing mean-square error. The lower bound adds over separated translates; the residual is exactly contact so the entire separated covariance remains in the exterior means.",
+  "verification": "Separate internal referee and 3077 finite diagnostic checks; exact conditional Haar score and original Wilson moment bound.",
   "blockers": [
-    "No compact convergence uniform in face count, no native signed four-dimensional stress-trace bound, and no inverse moment."
+    "The physically normalized separated upper bound and the inverse stress-trace moment are still open. No decay follows from the residual."
   ],
-  "next_step": "Return to the native physically normalized source: test whether a comparable dressing pays its true window-dependent physical prefactor and rare-source contributions.",
+  "next_step": "Pivot from one-step or spatial predictor comparison to the physical dynamics of the retained exterior means or a summable vacuum-first comparison.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-compact-adjacent-action.md",
-    "continuation/verify-wilson-compact-adjacent-action.mjs"
+    "continuation/2026-12-06-native-two-temporal-link-conditional-variance.md",
+    "continuation/verify-native-two-temporal-link-conditional-variance.mjs"
   ]
 }
