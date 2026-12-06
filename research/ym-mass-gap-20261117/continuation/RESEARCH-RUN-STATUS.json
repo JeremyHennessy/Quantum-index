@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T01:15:45.928Z",
-  "finished_utc": "2026-12-06T01:17:11.410Z",
-  "base_commit": "b75ecbdb14b53e4fb7dbe880e263f7cfca819e9b",
+  "started_utc": "2026-12-06T01:29:45.847Z",
+  "finished_utc": "2026-12-06T01:31:06.221Z",
+  "base_commit": "4cb46ea1d802fb9fe596e115d58611fb26ee6f7a",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Proved an exact Gauss-projected girth-power gap bound and ambient covariance suppression between dense Wilson slabs at the original period, with just two physically shrinking clear gaps. One restored midpoint plaquette can already change its local marginal by TV tending to one.",
-  "verification": "Separate internal adversarial review checked graph support, cyclic sharpness, gauge projection and slab normalization; 8388 exact graph-subset checks in 108 comparator instances.",
+  "summary": "Proved a source-sensitive dense-restoration bound across two clear subgaps: one-sided changes absorb exactly and the residual is the product of subgap errors. A compact cycle identifies the leading connected coefficient, suppressed by actual midpoint character variance ~6/β² under strong restoration.",
+  "verification": "Separate internal referee checked the original-period normalization and variance-relative compact cycle estimate. 1600 exact factorization, 1600 residual, and 1800 independent-copy fixture checks.",
   "blockers": [
-    "Two fully kinetic gaps remain required; no restoration estimate for complete normalized stress source.",
-    "Inverse-5/2 moment and physical spectral threshold remain open."
+    "Still requires clear subgaps on both periodic routes.",
+    "The compact-cycle coefficient is not a four-dimensional stress or physical mass estimate."
   ],
-  "next_step": "Test signed source-specific response to restoring magnetic factors inside a clear cut; do not infer closeness from small deleted fraction.",
+  "next_step": "Do not iterate sparse clearing. Look for a nonperturbative bound on a fully magnetized connector's actual exterior responses or a precise counterexample for that strategy.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-periodic-gauss-girth-quiet-gaps.md",
-    "continuation/verify-wilson-periodic-gauss-girth-quiet-gaps.mjs"
+    "continuation/2026-12-06-wilson-dense-restoration-connected-product.md",
+    "continuation/verify-wilson-dense-restoration-connected-product.mjs"
   ]
 }
