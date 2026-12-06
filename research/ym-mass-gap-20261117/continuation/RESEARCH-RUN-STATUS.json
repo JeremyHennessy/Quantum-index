@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T13:15:47.297Z",
-  "finished_utc": "2026-12-06T13:17:43.041Z",
-  "base_commit": "a3ad41a0bbf7673f5da31807193d449943c88107",
+  "started_utc": "2026-12-06T13:29:51.570Z",
+  "finished_utc": "2026-12-06T13:31:51.303Z",
+  "base_commit": "6fecc34bb5f2487dea300527a00497f9c0e8a46f",
   "disposition": "advance",
-  "priority": "Track A C/D1 / matched score on an arbitrary fixed connected adjacent-path graph",
-  "summary": "Exact physical inversion and dilation cancellation extend the original-isotropic-coupling positive soft upper to every fixed connected adjacent-face count, with complete algebraic degeneracy clusters retained.",
-  "verification": "Separate internal referee and 756138 finite checks; exact relative traces, adjacency Gram, Mehler units and original-period power budgets.",
+  "priority": "Track A C/D1 / growing neutral acoustic shell of the complete matched log score",
+  "summary": "Exact Gaussian mode selection and original-period singlet trace give cubic per-face soft weight in lattice units, obstructing a width-uniform extrapolation of the checked fixed-graph score cancellation. Fixed-r compact limit or existential diagonal only.",
+  "verification": "Separate internal referee; 33,278 exact oscillator checks and 840 numerical dispersion/window diagnostics.",
   "blockers": [
-    "Constants and arithmetic windows deteriorate with graph size; none is uniform in simultaneous physical refinement.",
-    "The complete native stress normalization, missing inverse moment and gap remain open."
+    "No quantitative joint coupling/refinement bound or identification with the full native physically normalized stress source.",
+    "Source-weighted physical exterior covariance and the first missing stress trace moment remain open."
   ],
-  "next_step": "Check growing-geometry obstruction and distinguish generic cancellation from actual normalized native low modes; avoid assuming fixed-graph estimates pass to four dimensions.",
+  "next_step": "Pivot from generic cluster isolation to interacting, physically normalized suppression; the complete matched score still sees a neutral radial excitation as its strip grows.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-adjacent-path-full-log-score.md",
-    "continuation/verify-isotropic-adjacent-path-full-log-score.mjs"
+    "continuation/2026-12-06-isotropic-adjacent-growing-acoustic-score.md",
+    "continuation/verify-isotropic-adjacent-growing-acoustic-score.mjs"
   ]
 }
