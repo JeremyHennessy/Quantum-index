@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T11:15:49.621Z",
-  "finished_utc": "2026-12-06T11:18:21.911Z",
-  "base_commit": "4adb56e704cdf245787973822fcf3aa007b67bfd",
+  "started_utc": "2026-12-06T11:30:00.000Z",
+  "finished_utc": "2026-12-06T11:32:14.449Z",
+  "base_commit": "ee94770de4c1ac5c328b997a167a7b9bdc189a8e",
   "disposition": "advance",
-  "priority": "Track A C/D1 / all-common-energy native guarded frequency enclosure",
-  "summary": "True original blank guards regularize the paired logarithms at both axes, extending the positive full Wilson grid to whole finite-page Bohr windows with no absolute energy cutoff.",
-  "verification": "Separate internal referee and 65591 finite diagnostics, with true-period normalization and explicit certified shorter heat ratio.",
+  "priority": "Track A C/D1 / original-period fixed-budget Wilson frequency comparison",
+  "summary": "Removed the shorter heat-trace penalty for complete signed Bohr comparisons on commensurate blank-guard pages using a trace-order-preserving complex-power perturbation estimate.",
+  "verification": "Separate internal referee, 104056 finite diagnostics, original-period and frequency checks, PSD Wilson-grid and restricted placement verified.",
   "blockers": [
-    "No evaluated four-dimensional shell bound, no volume-uniform cost, and no inverse moment."
+    "Actual low-frequency shell mass and source normalization remain open; general incommensurate placement requires further source structure."
   ],
-  "next_step": "Seek a spectator-cancelled stability estimate or a genuine source-specific bound on paired narrow frequencies, not an absolute energy cap.",
+  "next_step": "Use physical source factorization where available to generalize the comparison, or use its fixed-period cost to test a genuine near-zero source-weight bound; no further endpoint heat cap.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-guarded-all-energy-bohr-grid.md",
-    "continuation/verify-native-guarded-all-energy-bohr-grid.mjs"
+    "continuation/2026-12-06-native-original-period-schatten-bohr-comparison.md",
+    "continuation/verify-native-original-period-schatten-bohr-comparison.mjs"
   ]
 }
