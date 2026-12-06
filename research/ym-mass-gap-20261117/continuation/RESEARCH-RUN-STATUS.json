@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T11:45:01.489Z",
-  "finished_utc": "2026-12-06T11:46:30.016Z",
-  "base_commit": "a4cc8cc7a3c2e3f8d6a55f9cb3ef83640bc5120b",
+  "started_utc": "2026-12-06T11:59:29.355Z",
+  "finished_utc": "2026-12-06T12:03:04.804Z",
+  "base_commit": "253e366d64332adbc1ac887709ce3e1f8cb88203",
   "disposition": "advance",
-  "priority": "Track A C/D1 / native signed source on incommensurate guarded periods",
-  "summary": "Exact raw quaternion slab factorization removes the divisibility requirement from the full-frequency original-period Wilson comparison without a shorter heat-trace ratio.",
-  "verification": "Separate internal referee, 120554 finite diagnostics, exact signed paths and original thermal budget; confirmed no additional Gauss projection at marked seams.",
+  "priority": "Track B / asymmetric mixed-rank bootstrap with a common corner",
+  "summary": "The exact selected rank extends to two pair cuts plus nine triple cuts; a projected ordinary jet count bounds the remaining two-corner defect and both fit exactly at n=16.",
+  "verification": "Separate internal referee; 24169 eligible cutoff cases, 9773 strict recurrence steps, and 1442 exact modular witnesses.",
   "blockers": [
-    "The actual low-energy shell mass, retained exterior means and ordered physical limits remain unresolved."
+    "No two-corner equality at growing cutoff; no full 25-cut asymptotic rank, priority confirmation or physical inference."
   ],
-  "next_step": "Use the sharper comparison only to test a source-specific quantitative shell bound; do not treat arbitrarily small grid error as small mass.",
+  "next_step": "Use the two-corner injection and total-order tangent restrictions to rule out actual residual relations, or pursue complete-family asymptotics by a genuinely different mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-incommensurate-original-period-bohr-comparison.md",
-    "continuation/verify-native-incommensurate-original-period-bohr-comparison.mjs"
+    "continuation/manuscript-partial-color/ONE-CORNER-TWO-PAIR-NINE-TRIPLE-RANK-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-one-corner-two-pair-nine-triple-rank.mjs"
   ]
 }
