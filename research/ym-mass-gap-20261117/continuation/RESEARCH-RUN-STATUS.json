@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T05:44:58.424Z",
-  "finished_utc": "2026-12-06T05:46:16.095Z",
-  "base_commit": "ca79f568862b8e510defb348daecfa96279ca36f",
-  "disposition": "falsified",
-  "priority": "C/D1 / all-common-energy extension of affine source cancellation",
-  "summary": "An exact higher-color neutral Wilson transition creates an affine-score second Bohr moment in the complete Casimir-60 cluster at the original period, disproving a source-wide affine cancellation.",
-  "verification": "Separate internal referee and 414 exact recoupling, label and first-moment checks.",
+  "started_utc": "2026-12-06T06:00:03.635Z",
+  "finished_utc": "2026-12-06T06:06:07.480Z",
+  "base_commit": "fddd32a5bdd00d88f3ad5c56f2122d3a69226231",
+  "disposition": "advance",
+  "priority": "Track B / actual mixed cut rank on growing grades",
+  "summary": "Certified pair rank 36 and full mixed rank 43 of 91 in the S6-fixed sector at n=40, K=10, with no additional relation in that sector beyond verified matchings.",
+  "verification": "Projected and unprojected exact modular image ranks; independent internal referee checked rational lifting, recurrence and upper ceilings; reproduced previous n=32 ranks.",
   "blockers": [
-    "Selected dilute anisotropic moment lower bound; no separated frequency packet, all-energy estimate or native physical stress bound."
+    "The n=64 certificate did not complete in the available execution window. Finite rank equality is not a growing-grade result or a physical energy bound."
   ],
-  "next_step": "Pivot from low-band profile fitting to a genuine source-weighted or connected fixed-physical-scale mechanism; retain the higher-color control.",
+  "next_step": "Return to Track A's source-weighted physical-scale bound. For the next Track B cycle seek a growing-grade control on the excess kernel.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-strip-affine-score-higher-color-obstruction.md",
-    "continuation/verify-wilson-strip-affine-score-higher-color-obstruction.mjs"
+    "continuation/manuscript-partial-color/TRIVIAL-MIXED-CUT-RANK-N40-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n40.mjs"
   ]
 }
