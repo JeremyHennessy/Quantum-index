@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T12:15:07.695Z",
-  "finished_utc": "2026-12-06T12:18:21.407Z",
-  "base_commit": "9851efa45873023c9ae1639061d00312fef7adc6",
+  "started_utc": "2026-12-06T12:29:47.824Z",
+  "finished_utc": "2026-12-06T12:32:06.589Z",
+  "base_commit": "31347fffa051dc9871d761442686552a2f614ec5",
   "disposition": "advance",
-  "priority": "Track A C/D1 / actual Wilson magnetic rank-cut soft response",
-  "summary": "Local Wilson magnetic curvature bounds a coupling-averaged inverse-one original-period response across a strict spectral rank cut, with rank-independent cost in a fixed relative corridor.",
-  "verification": "Separate internal referee and 145241 finite diagnostics; gapped pointwise falsifier, original period, ties and rank weighting checked.",
+  "priority": "Track A C/D1 / fixed-coupling native profile compression with quantified inverse-five error",
+  "summary": "Five placements of the exact same native signed packet preserve even profile moments through fourth order and bound the complete original-period inverse-five spectral-measure change.",
+  "verification": "Separate internal referee and 39272 finite diagnostics; exact moments, original period weights and three-point negative control.",
   "blockers": [
-    "Coupling integration cannot be evaluated at the original coupling.",
-    "The complete normalized stress trace and inverse fifth remain unpaid."
+    "The true low-energy tail shared by the profiles is still uncontrolled; no uniform anchor costs established here."
   ],
-  "next_step": "Seek control at a native point from verified Wilson dynamics, or pivot away from coupling averaging; do not iterate an averaged inequality as though pointwise.",
+  "next_step": "Use the compressed native profile to attack the shared low-energy weight only if it removes a real source obstruction; do not report profile error as decay.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-magnetic-rank-cut-coupling-average.md",
-    "continuation/verify-wilson-magnetic-rank-cut-coupling-average.mjs"
+    "continuation/2026-12-06-native-five-translate-inverse-five-stability.md",
+    "continuation/verify-native-five-translate-inverse-five-stability.mjs"
   ]
 }
