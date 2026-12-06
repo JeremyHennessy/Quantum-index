@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T06:45:44.877201+00:00",
-  "finished_utc": "2026-12-06T06:47:22.915Z",
-  "base_commit": "c174f3e9b18832b983330592f6d66349eaf8c1b6",
+  "started_utc": "2026-12-06T06:59:42.935Z",
+  "finished_utc": "2026-12-06T07:05:15.585Z",
+  "base_commit": "8119b0689bf0cf7c22847b407e6cd7b4a800fbb8",
   "disposition": "advance",
-  "priority": "C/D1 / fully activated isotropic source-weighted thermal detunings",
-  "summary": "A weighted compact-kernel rate for the actual isotropic square isolates a logarithmically growing radial band. All small positive original-period detunings of its normalized thermal plaquette mark lie in the high tail and obey an explicit beta-power-to-period upper bound.",
-  "verification": "Separate internal review of the band edge and original-period marked bound; 37,212 exact spectral and weight inequalities. Analytic compact kernel rate.",
+  "priority": "Track B / exact full-family fixed-sector cut rank",
+  "summary": "Exact characteristic-zero mixed ranks 80,96,152 at n=48,56,64 in the S6-invariant sector. A noncrossing graph witness closes the grade-64 sampling shortfall; matching ceilings are reached, not assumed. No leading-rank or mass-gap claim.",
+  "verification": "Separate internal review of the graph-lift certificate and ceiling, degree-4 transvectant checks over 65519 for grades 48/56, and deterministic 152-column graph witness re-evaluation over 65519 at grade 64.",
   "blockers": [
-    "The band spacing is fixed-geometry special; no increasing transverse volume or physical native signed stress identification. No inverse moment proved."
+    "Finite ranks do not prove uniform matching-relation exhaustion, the asymptotic survivor fraction, or physical energies."
   ],
-  "next_step": "Pivot from immediate band-spacing extrapolation to a connected multi-cell test of resonant neutral clusters and local mark weights, with actual isotropic kinetics.",
+  "next_step": "Resume Track A with actual connected isotropic neutral clusters; next Track B batch target a characteristic-zero estimate of the unmatched-kernel growth rather than more finite grades.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-wilson-square-log-band-thermal-detuning.md",
-    "continuation/verify-isotropic-wilson-square-log-band-thermal-detuning.mjs"
+    "continuation/manuscript-partial-color/TRIVIAL-MIXED-CUT-RANK-N48-N56-N64-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n48-n56.mjs",
+    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n64-bracket-evaluation.mjs"
   ]
 }
