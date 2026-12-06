@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T07:30:30.145Z",
-  "finished_utc": "2026-12-06T07:32:34.329Z",
-  "base_commit": "1d1b421b0d110118d1c8905f441312648efb15c8",
+  "started_utc": "2026-12-06T07:44:57.924669Z",
+  "finished_utc": "2026-12-06T07:46:49.409Z",
+  "base_commit": "22b305cc2a40fb230237bc7334cb4dda9b739298",
   "disposition": "advance",
-  "priority": "C/D1 / actual compact repeated-frequency marked thermal packet",
-  "summary": "A true isotropic cube face sees nonzero T-to-D near-degenerate thermal weight with squared amplitude 1/9 and log detuning about 0.703/beta. An axis-balanced combination has O(beta^-2) selected first-cluster weight, and the corner sum has exact T-to-D exclusion by C3.",
-  "verification": "Internal review checked marked source, compact splitting, original period, inversion parity and corner rotation; 13,732 exact arithmetic checks.",
+  "priority": "C/D1 / actual temporal and spatial source balance",
+  "summary": "The actual fully isotropic unit-cube corner log-coupling mark has positive selected T-to-O compact detuning weight q^N/(16 Z_G,N) at fixed even period. Its temporal non-diagonal source tensor cannot be canceled by reweighting spatial faces; exact corner symmetry still forbids T-to-D.",
+  "verification": "Separate internal mathematical review of rooted-Gaussian edge rows, signs, oscillator number compression, C3 and thermal step factors; 5,333 exact checks.",
   "blockers": [
-    "This is a fixed compact box, fixed thermal period for the positive limit, and a selected spatial mark. No physical-volume control, full signed stress, or inverse moment."
+    "Fixed lattice geometry, bounded bare source and a compact first cluster; no full native trace or physical-scale spectral estimate."
   ],
-  "next_step": "Check actual temporal-plus-spatial derivative source on the split neutral band for genuine physical balancing; do not infer a stress result from spatial axis weights alone.",
+  "next_step": "Pivot from fixed-cube marks to a physical-scale normalized exterior-response or source-local common-energy mechanism, preserving the full mixed temporal tensor.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-cube-first-cluster-marked-detunings.md",
-    "continuation/verify-isotropic-cube-first-cluster-marked-detunings.mjs"
+    "continuation/2026-12-06-isotropic-cube-corner-temporal-nonretuning.md",
+    "continuation/verify-isotropic-cube-corner-temporal-nonretuning.mjs"
   ]
 }
