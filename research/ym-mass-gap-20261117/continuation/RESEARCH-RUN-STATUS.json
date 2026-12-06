@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T07:15:32.902Z",
-  "finished_utc": "2026-12-06T07:17:36.733Z",
-  "base_commit": "3a38ceb5651b78d365baef99814d1c2098baeea5",
+  "started_utc": "2026-12-06T07:30:30.145Z",
+  "finished_utc": "2026-12-06T07:32:34.329Z",
+  "base_commit": "1d1b421b0d110118d1c8905f441312648efb15c8",
   "disposition": "advance",
-  "priority": "C/D1 / surviving compact isotropic neutral clusters",
-  "summary": "In the fully activated shared-edge two-square transfer, a logarithmically growing set of low Gaussian bidegree clusters is separated at a beta-power window. True odd face contrast has identically zero intra-cluster positive Bohr weight; a single face has O(beta^-1/3) low weight plus the original-period high tail.",
-  "verification": "Separate internal review of kinetic convention, algebraic separation, marked disk perturbation, parity, and balanced trace; 162,377 exact arithmetic checks.",
+  "priority": "C/D1 / actual compact repeated-frequency marked thermal packet",
+  "summary": "A true isotropic cube face sees nonzero T-to-D near-degenerate thermal weight with squared amplitude 1/9 and log detuning about 0.703/beta. An axis-balanced combination has O(beta^-2) selected first-cluster weight, and the corner sum has exact T-to-D exclusion by C3.",
+  "verification": "Internal review checked marked source, compact splitting, original period, inversion parity and corner rotation; 13,732 exact arithmetic checks.",
   "blockers": [
-    "The adjacent actual two-cube limit already has repeated spatial frequencies and a non-scalar local number block. No full signed physical stress, growing-volume uniformity or inverse moment."
+    "This is a fixed compact box, fixed thermal period for the positive limit, and a selected spatial mark. No physical-volume control, full signed stress, or inverse moment."
   ],
-  "next_step": "Test whether the actual first neutral splitting commutes with the non-scalar local number operator in the first two-cube repeated-frequency band; use the complete compact correction rather than a bare Hessian.",
+  "next_step": "Check actual temporal-plus-spatial derivative source on the split neutral band for genuine physical balancing; do not infer a stress result from spatial axis weights alone.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-two-square-soft-cluster-parity.md",
-    "continuation/verify-isotropic-two-square-soft-cluster-parity.mjs"
+    "continuation/2026-12-06-isotropic-cube-first-cluster-marked-detunings.md",
+    "continuation/verify-isotropic-cube-first-cluster-marked-detunings.mjs"
   ]
 }
