@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 
-const gitBlob = b => createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${b.length}\\0`),b])).digest('hex');
+const gitBlob = b => createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+String.fromCharCode(0)),b])).digest('hex');
 const suffix = "\n/* Owner-approved, Physics-only mobile header opacity; reversible removal of this exact suffix. */\n@media(max-width:430px){.site-header{background-color:rgb(255,255,255)}}\n";
 const css = fs.readFileSync('docs/physics-explorer.css','utf8');
 
@@ -11,7 +11,7 @@ test('Owner-approved mobile opacity is the only delta to immutable approved Phys
   assert.ok(css.endsWith(suffix),'Only the reviewed mobile opacity suffix may be appended');
   const prior = Buffer.from(css.slice(0,-suffix.length));
   assert.equal(gitBlob(prior),'05214700468583d1ddec9571769a8f6219550fd0');
-  assert.match(suffix,/@media\\(max-width:430px\\)\\{\\.site-header\\{background-color:rgb\\(255,255,255\\)\\}\\}/);
+  assert.ok(suffix.includes('@media(max-width:430px){.site-header{background-color:rgb(255,255,255)}}'));
 });
 
 test('Observatory and Physics HTML and JavaScript retain the approved source bytes', () => {
