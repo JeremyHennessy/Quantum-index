@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T23:14:25.765553+00:00",
-  "finished_utc": "2026-12-06T23:15:55.185Z",
-  "base_commit": "515742ad1cc849d723608190396b90e28b123263",
+  "started_utc": "2026-12-06T23:30:36.952121+00:00",
+  "finished_utc": "2026-12-06T23:32:11.723Z",
+  "base_commit": "6e1f5fe8a4df677d10964e9bf96de17e7f52446f",
   "disposition": "advance",
-  "priority": "Track A / C,D1 exact local temporal Wilson odd-source common-energy budget",
-  "summary": "A top-minus-bottom temporal-link Wilson derivative has a uniform hard odd endpoint and a complete original-period small-frequency mass bound, exponentially suppressed on the joint soft thermal clock.",
-  "verification": "3,072 rooted quaternion tests, 3,072 signed-link permutations, 8,920 rational thermal comparisons; exact gauge reflection and weighted compact operator argument.",
+  "priority": "Track A / C,D1 obstruction to widening the hard odd-sector comparison",
+  "summary": "Adding a third weak face produces an actual compact odd singlet at order √λ. A normalized local compact determinant detects this line with positive original-period mass in the joint regime.",
+  "verification": "Exact Schur and invariant algebra; 136 independent Jacobi comparisons and weighted compact source/partition bounds with κ<1/12.",
   "blockers": [
-    "No frequency power below the window and no claim for the surviving even sector.",
-    "Native stress inverse moment, physical-scale comparison and mass gap remain open."
+    "No actual signed temporal or native stress overlap proved for this line.",
+    "No bound in fixed physical geometry or on the full inverse moment."
   ],
-  "next_step": "Work on the surviving even source or a physical spatial scale bridge, rather than inferring a native result from this odd action profile.",
+  "next_step": "Test a specified Wilson action score against the soft odd determinant rather than assuming the two-face hard budget extends.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-transverse-link-budget.md",
-    "continuation/verify-compact-crossing-transverse-link-selection.mjs"
+    "continuation/2026-12-06-compact-crossing-three-weak-odd-state.md",
+    "continuation/verify-compact-crossing-three-weak-odd.mjs"
   ]
 }
