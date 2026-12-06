@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T10:30:53.819Z",
-  "finished_utc": "2026-12-06T10:33:06.723Z",
-  "base_commit": "33861f053e3af50516f299bf1d4e153228862e77",
+  "started_utc": "2026-12-06T10:44:23.958Z",
+  "finished_utc": "2026-12-06T10:47:04.533Z",
+  "base_commit": "92a393c0b61ec446ce39bf823610aa06f26bd66f",
   "disposition": "falsified",
-  "priority": "Track A C/D1 / actual native conditional spatial-predictor obstruction",
-  "summary": "For the actual compact normalized native scalar at thermal scale, no predictor knowing every link except a particular one or two temporal links has vanishing mean-square error. The lower bound adds over separated translates; the residual is exactly contact so the entire separated covariance remains in the exterior means.",
-  "verification": "Separate internal referee and 3077 finite diagnostic checks; exact conditional Haar score and original Wilson moment bound.",
+  "priority": "Track A C/D1 / actual compact period-to-vacuum comparison obstruction",
+  "summary": "A three-face SU(2) Wilson ladder with positive magnetic coupling on every face has exponential agreement with its same-coupling vacuum at all short lags, while positive inverse-fifth weight diverges along the tuned sequence even in a fixed common-energy band.",
+  "verification": "Separate internal referee checked the exact physical product reference, positive coupling restoration with nonisolated bands, and original-period normalization. 2764 diagnostic checks passed.",
   "blockers": [
-    "The physically normalized separated upper bound and the inverse stress-trace moment are still open. No decay follows from the residual."
+    "This tuned anisotropic benchmark is not the native fixed-coupling continuum theory. No native stress moment or mass gap established."
   ],
-  "next_step": "Pivot from one-step or spatial predictor comparison to the physical dynamics of the retained exterior means or a summable vacuum-first comparison.",
+  "next_step": "Do not treat purity or Euclidean wrap-error rates as bounds on inverse moments. Seek a Wilson-specific source-frequency and common-energy estimate at the native isotropic law; next slot allocated to Track B.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-two-temporal-link-conditional-variance.md",
-    "continuation/verify-native-two-temporal-link-conditional-variance.mjs"
+    "continuation/2026-12-06-wilson-periodic-seam-inverse-moment-obstruction.md",
+    "continuation/verify-wilson-periodic-seam-inverse-moment-obstruction.mjs"
   ]
 }
