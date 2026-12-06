@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T20:59:51.503Z",
-  "finished_utc": "2026-12-06T21:01:18.339Z",
-  "base_commit": "322a7a7784cd666b7f56cd5a88b11fbb3585fcd3",
+  "started_utc": "2026-12-06T21:15:35.857Z",
+  "finished_utc": "2026-12-06T21:17:30.253Z",
+  "base_commit": "33aca783381b88cdca41445b3045d4b57a3d3bff",
   "disposition": "advance",
-  "priority": "Track B / actual projected matching ambiguity",
-  "summary": "At inclusive cutoff ten the first distinct odd-spin matched channel (3,5,7) has a nonzero alternating projection exactly for even n at least 20. This gives an actual counterexample to extending the slotwise diagnostic, including the quarter-scale grade n=40.",
-  "verification": "Exact exterior ladders and invariant checks in 15 finite grades; independent single-coefficient formula, polynomial degree bound, and positive exact Newton differences for all even n at least 36.",
+  "priority": "Track A / D1 actual odd virtual neutral doublet matrix",
+  "summary": "Exact rooted integer cancellations yield a finite weak-face limit of the genuine odd virtual matrix. Its off-diagonal is numerically negative, approximately −0.113256, in the original spatial comparison basis.",
+  "verification": "Exact leading determinant sums; separate limiting derivative Fock computation and nine finite-lambda full Fock checks. Numerical entries not interval enclosures.",
   "blockers": [
-    "Does not classify mixed support when the cutoff reaches ten.",
-    "Theorem priority and manuscript readiness remain unresolved."
+    "Direct even BCH recursion still needs a matrix evaluation; no total detuning lower bound.",
+    "Complete stress source, inverse fifth and four-dimensional limit remain open."
   ],
-  "next_step": "Determine the dimension and geometry of the projected matching-image span at the larger cutoff.",
+  "next_step": "Evaluate the even geometric BCH matrix from the exact conditional Wick kernel and combine it with the known components.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FIRST-NONZERO-PROJECTED-MATCHING-AMBIGUITY-2026-12-06.md",
-    "continuation/verify-first-nonzero-projected-matching-ambiguity.mjs"
+    "continuation/2026-12-06-compact-crossing-virtual-doublet-limit.md",
+    "continuation/verify-compact-crossing-virtual-doublet-limit.mjs"
   ]
 }
