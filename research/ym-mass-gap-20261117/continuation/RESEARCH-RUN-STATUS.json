@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T23:30:36.952121+00:00",
-  "finished_utc": "2026-12-06T23:32:11.723Z",
-  "base_commit": "6e1f5fe8a4df677d10964e9bf96de17e7f52446f",
+  "started_utc": "2026-12-06T23:45:09.176915+00:00",
+  "finished_utc": "2026-12-06T23:46:37.379Z",
+  "base_commit": "affce5fe5365727d177ad7eef97838d71ea2f6d4",
   "disposition": "advance",
-  "priority": "Track A / C,D1 obstruction to widening the hard odd-sector comparison",
-  "summary": "Adding a third weak face produces an actual compact odd singlet at order √λ. A normalized local compact determinant detects this line with positive original-period mass in the joint regime.",
-  "verification": "Exact Schur and invariant algebra; 136 independent Jacobi comparisons and weighted compact source/partition bounds with κ<1/12.",
+  "priority": "Track A / C,D1 actual central temporal Wilson source overlap on the widened odd band",
+  "summary": "The central temporal top-minus-bottom Wilson derivative has a nonzero joint-regime vacuum matrix element of order β⁻½λ^¼. Its selected inverse-fifth cost tends to zero despite a determinant proxy with much greater weight.",
+  "verification": "Exact conditional-mean differentiation, nonzero Schur-root entry by positive resolvent, independent determinant fixture with seven finite-λ comparisons, whole-operator magnetic chart bounds.",
   "blockers": [
-    "No actual signed temporal or native stress overlap proved for this line.",
-    "No bound in fixed physical geometry or on the full inverse moment."
+    "This pays one vacuum line only, not all common energies or detunings.",
+    "No identification with the complete native stress or physical-scale mass gap."
   ],
-  "next_step": "Test a specified Wilson action score against the soft odd determinant rather than assuming the two-face hard budget extends.",
+  "next_step": "Pay the non-vacuum same-period band for an actual source, or pivot to surviving even stress geometry.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-three-weak-odd-state.md",
-    "continuation/verify-compact-crossing-three-weak-odd.mjs"
+    "continuation/2026-12-06-compact-crossing-central-temporal-odd-line.md",
+    "continuation/verify-compact-crossing-central-link-odd-line.mjs"
   ]
 }
