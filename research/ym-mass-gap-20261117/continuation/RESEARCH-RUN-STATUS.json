@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T02:30:49.393Z",
-  "finished_utc": "2026-12-06T02:32:33.389Z",
-  "base_commit": "bf3759f66ec2c2ddf4a450d45d422a804c1aa1d6",
-  "disposition": "advance",
-  "priority": "D1 / growing planar original-period signed source",
-  "summary": "Computed the original-period compact planar positive Bohr weights jointly for b up to (log β)^(1/3): four extra powers for the signed step with the exact thermal Gauss-singlet multiplier.",
-  "verification": "Separate internal review of original period, twist, weighted HS transfer and all-energy factors. 198 exact coefficients and 19635 explicit occupation terms.",
+  "started_utc": "2026-12-06T02:45:40.289Z",
+  "finished_utc": "2026-12-06T02:46:55.713Z",
+  "base_commit": "ec7e5c0289ea027baa5d09f503295a9b3c3d36ce",
+  "disposition": "falsified",
+  "priority": "D1 / localized matched source",
+  "summary": "Proved localization destroys the uniform source's extra soft powers on the actual original-period compact planar patch: a smooth interior bump has sharp positive soft weight of order b^-4, not b^-8.",
+  "verification": "Separate internal review verified the weighted conditioning, sharp lower and all-common-energy thermal upper, cutoff comparison and correct time period. 1156 factorization and 3468 power checks.",
   "blockers": [
-    "Mesoscopic planar geometry and strong chart limits; not the full four-dimensional stress trace.",
-    "Suppression persists in the Gaussian comparator and does not pay the physical inverse moment."
+    "Mesoscopic planar matched marker, not the complete normalized native trace.",
+    "The Wilson physical inverse moment remains unpaid."
   ],
-  "next_step": "Seek a transfer/source control surviving physical logarithmic refinement; do not infer the full trace from the matched planar source.",
+  "next_step": "Next manuscript cycle: seek independent leading terms from cancellations beyond the single-product certificate. For Track A pivot to a Wilson-specific physical normalization or independent suppression mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-planar-original-period-signed-soft-weight.md",
-    "continuation/verify-wilson-planar-original-period-signed-soft-weight.mjs"
+    "continuation/2026-12-06-wilson-localized-signed-positive-soft-obstruction.md",
+    "continuation/verify-wilson-localized-signed-positive-soft-obstruction.mjs"
   ]
 }
