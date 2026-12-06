@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T05:00:51.498Z",
-  "finished_utc": "2026-12-06T05:03:57.922Z",
-  "base_commit": "29f76109480bf69fbeecae14ddcdd26343980128",
+  "started_utc": "2026-12-06T05:14:59.550Z",
+  "finished_utc": "2026-12-06T05:16:18.292Z",
+  "base_commit": "e9a0f675e02dbb770b9875fccfdfaef56b7848e5",
   "disposition": "advance",
-  "priority": "Track B / actual trivial-isotype mixed rank on the critical progression",
-  "summary": "At n=32,K=8 exact modular rank and independent characteristic-zero ceilings certify pair rank 28 and mixed rank 34 of 54 in the trivial S6 sector, with exactly 20 survivors.",
-  "verification": "Internal referee verified independent slot dimensions and pivot lifting; modular image reached both ceilings.",
+  "priority": "C/D1 / actual coupling derivative versus bare neutral fusion mark",
+  "summary": "The genuine uniform Wilson logarithmic coupling scores have vanishing order-1/m intracluster response after division by epsilon, in both complete selected fusion clusters. A high-label-uniform temporal derivative bound controls leakage.",
+  "verification": "Separate internal referee and 32724 exact arithmetic checks.",
   "blockers": [
-    "One grade of one isotype does not determine the leading rank or establish originality.",
-    "The full physical stress estimate remains open (Track A)."
+    "Selected clusters of a weak anisotropic strip; localized scores and all other thermal energies not covered.",
+    "No fixed physical-scale, complete signed stress-trace estimate."
   ],
-  "next_step": "Test additional critical grades, then bound or exhibit the growing excess kernel rather than extrapolate finite ranks.",
+  "next_step": "Test a spatially localized Wilson derivative with the same weighted leakage, rather than assume cancellation of the uniform score implies local suppression.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TRIVIAL-MIXED-CUT-RANK-N32-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n32.mjs"
+    "continuation/2026-12-06-wilson-strip-actual-coupling-score-fusion-cancellation.md",
+    "continuation/verify-wilson-strip-actual-coupling-score-fusion-cancellation.mjs"
   ]
 }
