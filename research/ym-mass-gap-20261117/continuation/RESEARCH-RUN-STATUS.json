@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T15:29:28.990Z",
-  "finished_utc": "2026-12-06T15:31:09.105Z",
-  "base_commit": "bfe8d5b3f3dfa13e978cb0db8666c7b6e44fda3e",
-  "disposition": "falsified",
-  "priority": "Track A D1 / conditional mechanism for the physical detuning clock",
-  "summary": "Absolute or squared physical detuning damping fails configuration-space positivity on an actual finite connected Wilson page. Any positive unital comparison must incur a positive two-function error on that page.",
-  "verification": "Independent internal referee on actual quotient, rational Jensen, vacuum row and quantitative test; 4,400 exact integer diagnostics.",
+  "started_utc": "2026-12-06T15:44:52.609Z",
+  "finished_utc": "2026-12-06T15:46:49.597Z",
+  "base_commit": "e7dc93f147e71bd2b8df504f5ebbba708437b2a9",
+  "disposition": "advance",
+  "priority": "Track A D1 / genuine signed temporal packets in actual anisotropic Wilson regime",
+  "summary": "A signed reflection-symmetric temporal packet, not merely a slice multiplier, admits rank-free original-period soft mass control at all common energies in the verified small blocked magnetic regime. A quantitatively paid exponentially moving truncated inverse-five resolution is allowed.",
+  "verification": "Independent internal referee on packet reflection, period, dependency and resolution limits; 220,623 numerical and interval diagnostics.",
   "blockers": [
-    "The result is a no-go for a direct Markov lift, not a measured native source bound or a uniform limit.",
-    "Actual near-detuned source weight and ambient endpoint/exterior covariance remain uncontrolled."
+    "The genuinely isotropic Wilson regime violates the blocked magnetic oscillation assumption.",
+    "The mass below the moving resolution and the complete physical trace remain unbounded."
   ],
-  "next_step": "Pursue a source-specific signed spectral comparison rather than treat the absolute detuning clock as a conditional transition kernel.",
+  "next_step": "Test a source-weighted substitute for the blocked oscillation in the actual interacting law, including retained exterior modes instead of omitting closure influences.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-doubled-detuning-markov-obstruction.md",
-    "continuation/verify-wilson-doubled-detuning-markov-obstruction.mjs"
+    "continuation/2026-12-06-anisotropic-signed-packet-original-period-soft-bound.md",
+    "continuation/verify-anisotropic-signed-packet-original-period-soft-bound.mjs"
   ]
 }
