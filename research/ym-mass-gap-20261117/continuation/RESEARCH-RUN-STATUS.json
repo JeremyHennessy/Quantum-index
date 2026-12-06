@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T00:29:30.628Z",
-  "finished_utc": "2026-12-06T00:30:44.702Z",
-  "base_commit": "1ba9e781eee6df07bb11daf83ee3f687a23fc7a9",
-  "disposition": "falsified",
+  "started_utc": "2026-12-06T00:44:27.485Z",
+  "finished_utc": "2026-12-06T00:46:08.463Z",
+  "base_commit": "15deba49dd3c0822f0e44f1df99f023b252e981c",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Falsified uniform neighboring lattice-shell contraction for the actual native source: exact regressions have order s^-4 norm and bounded clipped shell witnesses have correlation 1−O(1/r) on at least half the steps of a doubling band.",
-  "verification": "Separate internal review checked uniform window, original-law moment weighting, exact tower, gauge-orbit measurability and bounded clipping. Verified 624 tower and 624 clipping diagnostics.",
+  "summary": "Closed the periodic-wrap step for a sparse activated compact Wilson magnetic strip: exact cyclic expansion retains temporal rotors and bounds actual ambient column-local covariance by (24 sum δ_i²)^d at fixed period and separation.",
+  "verification": "Separate internal adversarial review of twisted closures, proper runs, the full-cycle term and same-law covariance; 120 exact finite cyclic examples and 1680 nonempty-subset checks.",
   "blockers": [
-    "Microscopic band only, not a fixed physical distance.",
-    "Actual interacting physical spectral weight and inverse-5/2 moment remain unpaid."
+    "Sparse activated strip with private links only; no dense-action approximation.",
+    "Complete normalized stress source, inverse-5/2 moment and physical gap remain open."
   ],
-  "next_step": "Pivot from lattice shell contraction to a concrete magnetic-dynamical or fixed-physical source-weighted mechanism, without deleting retained neutral modes.",
+  "next_step": "Next scheduled manuscript batch: test additional exact leading regions for the full mixed-cut rank. On Track A, do not repeat separated-sheet estimates; test a source-weighted dense activation comparison.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-shell-tower-retention-obstruction.md",
-    "continuation/verify-native-shell-tower-retention.mjs"
+    "continuation/2026-12-06-wilson-periodic-many-sheet-neutral-strip.md",
+    "continuation/verify-wilson-periodic-many-sheet-neutral-strip.mjs"
   ]
 }
