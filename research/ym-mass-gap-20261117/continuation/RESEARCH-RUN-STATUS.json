@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T04:30:48.026Z",
-  "finished_utc": "2026-12-06T04:31:51.767Z",
-  "base_commit": "a4f30e7dd45621a5fd3ba9d2f5cfd0eb190c409e",
+  "started_utc": "2026-12-06T04:45:19.110Z",
+  "finished_utc": "2026-12-06T04:46:23.354Z",
+  "base_commit": "96b5f77ba17e1f6cd6254ba3de6b397866d1e725",
   "disposition": "advance",
-  "priority": "C/D1 / resonant neutral two-loop dynamics at the original period",
-  "summary": "Exact kinetic degeneracy lets the compact magnetic transfer fuse a separated face pair into a three-face perimeter. The uniform even mark has positive order-1/m off-plateau weight at the resulting first-order splitting, unlike the singleton band at its second-order clock.",
-  "verification": "Separate internal referee passed; 10735 exact quaternion-moment and parity checks.",
+  "priority": "C/D1 / complete three-loop Casimir cluster and spectator fusion",
+  "summary": "A separated spectator preserves a positive scaled uniform-mark second Bohr moment in the complete interacting Casimir-36 cluster with the full original-period partition.",
+  "verification": "Independent internal referee and 49515 exact arithmetic checks.",
   "blockers": [
-    "Selected anisotropic open strip, band and bare mark, with shrinking unscaled frequencies and absolute weight.",
-    "No four-dimensional normalized stress-trace upper bound; exterior covariance and inverse moment remain open."
+    "Second moment only at the dilute anisotropic strip clock; no separated soft packet or finite-density estimate.",
+    "No nonperturbative four-dimensional normalized stress-trace bound."
   ],
-  "next_step": "Test whether resonant neutral channels survive at nonzero occupation density or under the actual signed source, before any all-common-energy transfer bound.",
+  "next_step": "Test source specificity: compare the genuine coupled Wilson derivative mark to the bare even mark on resonant clusters, or pivot to a fixed physical-scale mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-strip-resonant-two-loop-bohr-band.md",
-    "continuation/verify-wilson-strip-resonant-two-loop-bohr-band.mjs"
+    "continuation/2026-12-06-wilson-strip-spectator-fusion-sum-rule.md",
+    "continuation/verify-wilson-strip-spectator-fusion-sum-rule.mjs"
   ]
 }
