@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T20:00:49.718Z",
-  "finished_utc": "2026-12-06T20:02:06.233Z",
-  "base_commit": "d477c52282da05e035f196e4c8bb5c45ad283089",
+  "started_utc": "2026-12-06T20:14:36.359Z",
+  "finished_utc": "2026-12-06T20:15:54.080Z",
+  "base_commit": "5e6bcc8dfcc2bebdd6ff5440c1005a1505eb7947",
   "disposition": "advance",
-  "priority": "Track B / exact support modulo soft-cut matching",
-  "summary": "At n=24 and K=6 the exceptional alternating relation necessarily uses all 25 cut slots, not only large subsets. The pair support proof is general for even n and cutoffs up to nine conditional on matching-kernel exhaustion.",
-  "verification": "Edgewise sign-projection invariance, independent triple uniqueness and 69,889 exact arithmetic checks; uses previous finite-rank certificates, no external review.",
+  "priority": "Track A / D1 exact spatial quartic neutral-cluster coefficient",
+  "summary": "The actual direct spatial compact Wilson coefficient on the first repeated neutral doublet is nonscalar, with normalized off-diagonal tending to sqrt(5)ab/9. The total effective coefficient is not yet determined.",
+  "verification": "Exact Bargmann/Fock integer contractions, independent off-diagonal tensor derivation, six finite-lambda Jacobi checks; internal only.",
   "blockers": [
-    "At cutoff ten distinct odd-spin intermediate channels defeat the triangle-only proof.",
-    "Growing-label rank and manuscript originality not resolved; no physical-energy claim."
+    "The direct kinetic/Haar and virtual-odd second-order terms could cancel the spatial coefficient.",
+    "No actual near-zero inverse-weight estimate or four-dimensional limit."
   ],
-  "next_step": "Test the first distinct odd-spin channels at cutoff ten for an actual nonzero projected matching ambiguity.",
+  "next_step": "Compute the direct temporal/link-density and Haar second-order terms in the same doublet before adding virtual mixing.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/N24-ALTERNATING-FULL-TWENTY-FIVE-SLOT-SUPPORT-2026-12-06.md",
-    "continuation/verify-n24-alternating-full-support.mjs"
+    "continuation/2026-12-06-compact-crossing-doublet-magnetic-quartic.md",
+    "continuation/verify-compact-crossing-doublet-magnetic-quartic.mjs"
   ]
 }
