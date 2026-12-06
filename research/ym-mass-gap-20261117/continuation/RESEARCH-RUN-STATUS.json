@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T11:30:00.000Z",
-  "finished_utc": "2026-12-06T11:32:14.449Z",
-  "base_commit": "ee94770de4c1ac5c328b997a167a7b9bdc189a8e",
+  "started_utc": "2026-12-06T11:45:01.489Z",
+  "finished_utc": "2026-12-06T11:46:30.016Z",
+  "base_commit": "a4cc8cc7a3c2e3f8d6a55f9cb3ef83640bc5120b",
   "disposition": "advance",
-  "priority": "Track A C/D1 / original-period fixed-budget Wilson frequency comparison",
-  "summary": "Removed the shorter heat-trace penalty for complete signed Bohr comparisons on commensurate blank-guard pages using a trace-order-preserving complex-power perturbation estimate.",
-  "verification": "Separate internal referee, 104056 finite diagnostics, original-period and frequency checks, PSD Wilson-grid and restricted placement verified.",
+  "priority": "Track A C/D1 / native signed source on incommensurate guarded periods",
+  "summary": "Exact raw quaternion slab factorization removes the divisibility requirement from the full-frequency original-period Wilson comparison without a shorter heat-trace ratio.",
+  "verification": "Separate internal referee, 120554 finite diagnostics, exact signed paths and original thermal budget; confirmed no additional Gauss projection at marked seams.",
   "blockers": [
-    "Actual low-frequency shell mass and source normalization remain open; general incommensurate placement requires further source structure."
+    "The actual low-energy shell mass, retained exterior means and ordered physical limits remain unresolved."
   ],
-  "next_step": "Use physical source factorization where available to generalize the comparison, or use its fixed-period cost to test a genuine near-zero source-weight bound; no further endpoint heat cap.",
+  "next_step": "Use the sharper comparison only to test a source-specific quantitative shell bound; do not treat arbitrarily small grid error as small mass.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-original-period-schatten-bohr-comparison.md",
-    "continuation/verify-native-original-period-schatten-bohr-comparison.mjs"
+    "continuation/2026-12-06-native-incommensurate-original-period-bohr-comparison.md",
+    "continuation/verify-native-incommensurate-original-period-bohr-comparison.mjs"
   ]
 }
