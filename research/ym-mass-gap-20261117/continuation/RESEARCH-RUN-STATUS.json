@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T20:29:52.685Z",
-  "finished_utc": "2026-12-06T20:31:11.908Z",
-  "base_commit": "855786ca6af6fc2f1237570d38b32f6fce7345e0",
+  "started_utc": "2026-12-06T20:45:06.323Z",
+  "finished_utc": "2026-12-06T20:46:26.532Z",
+  "base_commit": "9ef4f00017ca2900f245d8e7b38625c799b196cf",
   "disposition": "advance",
-  "priority": "Track A / D1 intrinsic temporal Wilson doublet coefficient",
-  "summary": "The exact intrinsic temporal density contribution on the first neutral doublet has positive off-diagonal of order λ. External Haar gives no off-diagonal; the direct spatial mixing remains order one.",
-  "verification": "Conditional Gaussian Fourier moments and normal ordering, exact 13-column incidence and 81 derivative checks, six finite-lambda ratios.",
+  "priority": "Track A / D1 actual finite nonlinear temporal doublet calculation",
+  "summary": "The nonlinear rooted temporal coefficients are explicit through second order. The full virtual contribution has at most 30 Gaussian occupation labels, so the fixed-geometry doublet coefficient has an exact finite calculation.",
+  "verification": "Conditional Gaussian determinant/Wick derivation, exact cubic coefficients and occupation census, 288 independent quaternion log comparisons.",
   "blockers": [
-    "Nonlinear rooted logarithm and virtual odd contributions remain unpaid and could cancel the direct spatial term.",
-    "There is no full compact splitting, relative mark bound, inverse fifth or four-dimensional limit."
+    "The direct geometry and virtual matrix elements have not been summed; they may cancel each other and the spatial coefficient.",
+    "No full compact splitting, marked inverse fifth or four-dimensional physical control."
   ],
-  "next_step": "Derive the nonlinear rooted BCH contribution, preserving its cancellations with virtual odd coupling.",
+  "next_step": "Evaluate the two-by-two direct geometry and virtual matrices in the same physical singlet basis.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-doublet-intrinsic-temporal.md",
-    "continuation/verify-compact-crossing-doublet-intrinsic-temporal.mjs"
+    "continuation/2026-12-06-compact-crossing-rooted-bch-finite-doublet.md",
+    "continuation/verify-compact-crossing-rooted-bch-finite-doublet.mjs"
   ]
 }
