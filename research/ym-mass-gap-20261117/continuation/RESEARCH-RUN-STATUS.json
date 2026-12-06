@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T17:29:41.548Z",
-  "finished_utc": "2026-12-06T17:31:04.988Z",
-  "base_commit": "5767073fc555499fc25b777649408b49ff47d405",
+  "started_utc": "2026-12-06T17:44:40.603Z",
+  "finished_utc": "2026-12-06T17:46:04.745Z",
+  "base_commit": "75ff1df4127e7a6442ef547791b1a10fb3abe242",
   "disposition": "advance",
-  "priority": "Track A / C–D1 neutral retained means across a coupled weak block",
-  "summary": "Actual open compact Wilson rows with any fixed m≥2 weak crossing faces have retained-mean covariance asymptotic to a positive coefficient times λ³ after the stated compact limit, rather than a product of single-face prices. The limiting coefficient is a corner of one collective matrix square root.",
-  "verification": "Exact factorization, Schur elimination, first-path and dominated-limit proof. Independent dense and continued-fraction checks at 15,872 inputs; 786,432 numerical quadrature points and exact m=2 normalization.",
+  "priority": "Track A / D1 slow neutral two-soft-quanta cost in ordered Wilson-strip limit",
+  "summary": "For each fixed crossing block m≥2, the collective covariance has a λ⁻¹/² lag scale. Its two-soft-quanta p-th inverse-energy weight is asymptotic to an explicitly positive coefficient times λ^(3−p/2), with fifth power costing √λ and sixth retaining positive weight in the declared ordered limit.",
+  "verification": "Distinct-root soft-block elimination, high contour resolvent control, exact pair/Laplace-square coefficient; independent Jacobi comparators and 5,160 lag-profile checks.",
   "blockers": [
-    "No finite-coupling estimate uniform in growing compact width or fixed physical distance.",
-    "Native normalized scalar stress overlap, physical near-zero spectral control and inverse moment remain open."
+    "No simultaneous compact/weak-face limit or full-dimensional analogue.",
+    "No native stress spectral comparison with thermally occupied near-coincident energies or fixed physical separation."
   ],
-  "next_step": "Try a compact width-uniform source-weighted comparison; distinguish transverse gap loss from fixed-width weak-block control.",
+  "next_step": "Return to normalized actual thermal source and try a non-vacuum source-weighted compare; evaluate Track B finite support filtration in its existing slot.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-weak-crossing-block.md",
-    "continuation/verify-isotropic-weak-crossing-block.mjs"
+    "continuation/2026-12-06-isotropic-crossing-block-clock.md",
+    "continuation/verify-isotropic-crossing-block-clock.mjs"
   ]
 }
