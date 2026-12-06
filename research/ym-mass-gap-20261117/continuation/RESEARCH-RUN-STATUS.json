@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T23:00:05.622703+00:00",
-  "finished_utc": "2026-12-06T23:04:31.748Z",
-  "base_commit": "2be70e325e99c342f81b98ea7b03431c0171ecc7",
+  "started_utc": "2026-12-06T23:14:25.765553+00:00",
+  "finished_utc": "2026-12-06T23:15:55.185Z",
+  "base_commit": "515742ad1cc849d723608190396b90e28b123263",
   "disposition": "advance",
-  "priority": "Track B / exact nonalternating trivial ranks at three higher quarter cutoffs",
-  "summary": "Trivial pair/full ranks 36/43, 67/80 and 80/96 at n=40,48,56. Triple images independent modulo pairs at each finite checkpoint.",
-  "verification": "Exact three-pair symmetric recoupling and modular coordinate minors meet rational ceilings. n=40 repeated with prime 1009 and the independent full-coordinate Sym²/Sym⁴ construction.",
+  "priority": "Track A / C,D1 exact local temporal Wilson odd-source common-energy budget",
+  "summary": "A top-minus-bottom temporal-link Wilson derivative has a uniform hard odd endpoint and a complete original-period small-frequency mass bound, exponentially suppressed on the joint soft thermal clock.",
+  "verification": "3,072 rooted quaternion tests, 3,072 signed-link permutations, 8,920 rational thermal comparisons; exact gauge reflection and weighted compact operator argument.",
   "blockers": [
-    "Other finite symmetry types and the growing-cutoff asymptotic remain unresolved.",
-    "Scientific originality unresolved; manuscript readiness remains B."
+    "No frequency power below the window and no claim for the surviving even sector.",
+    "Native stress inverse moment, physical-scale comparison and mass gap remain open."
   ],
-  "next_step": "Seek a structural leading-rank or stable-minor mechanism in the trivial sector; no finite extrapolation.",
+  "next_step": "Work on the surviving even source or a physical spatial scale bridge, rather than inferring a native result from this odd action profile.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/QUARTER-TRIVIAL-RECOUPLED-RANKS-2026-12-06.md",
-    "continuation/verify-quarter-trivial-recoupled-ranks.mjs"
+    "continuation/2026-12-06-compact-crossing-transverse-link-budget.md",
+    "continuation/verify-compact-crossing-transverse-link-selection.mjs"
   ]
 }
