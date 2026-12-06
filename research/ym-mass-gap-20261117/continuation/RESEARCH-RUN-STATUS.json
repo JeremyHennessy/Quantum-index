@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T00:14:27.055Z",
-  "finished_utc": "2026-12-06T00:15:56.484Z",
-  "base_commit": "faee9ca518dfb6e6f7ea39ee47519d561c0e434c",
-  "disposition": "advance",
+  "started_utc": "2026-12-06T00:29:30.628Z",
+  "finished_utc": "2026-12-06T00:30:44.702Z",
+  "base_commit": "1ba9e781eee6df07bb11daf83ee3f687a23fc7a9",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Identified the actual harmonic energies of two disjoint retained shells as carrying the full leading native scalar covariance in a slow diverging microscopic regime, despite exact factorization of conditional interiors.",
-  "verification": "Separate internal review of Markov factoring, annealed matched-gauge moment bounds, smaller-core harmonic regression and rate transfer. Exact diagnostics: 96 Markov and 120 Wick cases.",
+  "summary": "Falsified uniform neighboring lattice-shell contraction for the actual native source: exact regressions have order s^-4 norm and bounded clipped shell witnesses have correlation 1−O(1/r) on at least half the steps of a doubling band.",
+  "verification": "Separate internal review checked uniform window, original-law moment weighting, exact tower, gauge-orbit measurability and bounded clipping. Verified 624 tower and 624 clipping diagnostics.",
   "blockers": [
-    "The disjoint shells still sit in a common physically shrinking parent chart.",
-    "The complete trace at fixed physical separation and inverse-5/2 moment remain unpaid."
+    "Microscopic band only, not a fixed physical distance.",
+    "Actual interacting physical spectral weight and inverse-5/2 moment remain unpaid."
   ],
-  "next_step": "Change the mechanism from conditional decoupling to a source-weighted interacting estimate on correlated retained neutral shell data.",
+  "next_step": "Pivot from lattice shell contraction to a concrete magnetic-dynamical or fixed-physical source-weighted mechanism, without deleting retained neutral modes.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-disjoint-shell-energy-covariance.md",
-    "continuation/verify-native-disjoint-shell-covariance.mjs"
+    "continuation/2026-12-06-native-shell-tower-retention-obstruction.md",
+    "continuation/verify-native-shell-tower-retention.mjs"
   ]
 }
