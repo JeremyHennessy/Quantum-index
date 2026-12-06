@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T19:29:28.980Z",
-  "finished_utc": "2026-12-06T19:30:36.659Z",
-  "base_commit": "828a4810ac02976059aa0fa5851dd13961dbf76e",
+  "started_utc": "2026-12-06T19:44:59.019Z",
+  "finished_utc": "2026-12-06T19:46:07.731Z",
+  "base_commit": "ceeb1daa73643a8d8a064ca3fa56b21eb76d5f45",
   "disposition": "advance",
-  "priority": "Track A / D1 actual compact neutral multiplets",
-  "summary": "Actual compact low-energy neutral clusters have exact Gaussian ranks and a logarithmic intercluster separation. A quadratic mark is scalar within each comparison multiplet, bounding the almost-zero positive self weight before inverse-frequency weighting.",
-  "verification": "Marked Schur and Riesz projection bounds, original-period high common-energy tail, and 26,897 exact/quantitative fixture checks; not external review.",
+  "priority": "Track A / D1 actual compact neutral virtual parity",
+  "summary": "First-order compact chart perturbations are parity odd. The Gaussian odd singlet compression contains a high quantum and has an absolute separation; therefore actual low neutral splittings and intra-cluster marked amplitudes only enter at second perturbative order.",
+  "verification": "Parity-resolved kernel and Schur complement; 1,740 quaternion and matrix checks; finite fixed-geometry proof, internal verification only.",
   "blockers": [
-    "No lower bound or relative source estimate at actual compact splittings inside repeated multiplets.",
-    "Fixed anisotropic four-face benchmark; full native normalized stress, physical-scale volume and inverse fifth unresolved."
+    "Direct compact second-order matrix and relative mark versus actual detuning remain unpaid.",
+    "Full normalized stress source and the four-dimensional inverse fifth remain open."
   ],
-  "next_step": "Calculate the effective splitting and marked commutator inside the first rank-two compact neutral multiplet.",
+  "next_step": "Compute the combined direct quartic and virtual-odd second-order matrix in the first rank-two compact neutral cluster.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-neutral-multiplet-bound.md",
-    "continuation/verify-compact-crossing-neutral-multiplet-bound.mjs"
+    "continuation/2026-12-06-compact-crossing-parity-virtual-splitting.md",
+    "continuation/verify-compact-crossing-parity-virtual-splitting.mjs"
   ]
 }
