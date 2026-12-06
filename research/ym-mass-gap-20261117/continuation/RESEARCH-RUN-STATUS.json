@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T20:45:06.323Z",
-  "finished_utc": "2026-12-06T20:46:26.532Z",
-  "base_commit": "9ef4f00017ca2900f245d8e7b38625c799b196cf",
+  "started_utc": "2026-12-06T20:59:51.503Z",
+  "finished_utc": "2026-12-06T21:01:18.339Z",
+  "base_commit": "322a7a7784cd666b7f56cd5a88b11fbb3585fcd3",
   "disposition": "advance",
-  "priority": "Track A / D1 actual finite nonlinear temporal doublet calculation",
-  "summary": "The nonlinear rooted temporal coefficients are explicit through second order. The full virtual contribution has at most 30 Gaussian occupation labels, so the fixed-geometry doublet coefficient has an exact finite calculation.",
-  "verification": "Conditional Gaussian determinant/Wick derivation, exact cubic coefficients and occupation census, 288 independent quaternion log comparisons.",
+  "priority": "Track B / actual projected matching ambiguity",
+  "summary": "At inclusive cutoff ten the first distinct odd-spin matched channel (3,5,7) has a nonzero alternating projection exactly for even n at least 20. This gives an actual counterexample to extending the slotwise diagnostic, including the quarter-scale grade n=40.",
+  "verification": "Exact exterior ladders and invariant checks in 15 finite grades; independent single-coefficient formula, polynomial degree bound, and positive exact Newton differences for all even n at least 36.",
   "blockers": [
-    "The direct geometry and virtual matrix elements have not been summed; they may cancel each other and the spatial coefficient.",
-    "No full compact splitting, marked inverse fifth or four-dimensional physical control."
+    "Does not classify mixed support when the cutoff reaches ten.",
+    "Theorem priority and manuscript readiness remain unresolved."
   ],
-  "next_step": "Evaluate the two-by-two direct geometry and virtual matrices in the same physical singlet basis.",
+  "next_step": "Determine the dimension and geometry of the projected matching-image span at the larger cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-rooted-bch-finite-doublet.md",
-    "continuation/verify-compact-crossing-rooted-bch-finite-doublet.mjs"
+    "continuation/manuscript-partial-color/FIRST-NONZERO-PROJECTED-MATCHING-AMBIGUITY-2026-12-06.md",
+    "continuation/verify-first-nonzero-projected-matching-ambiguity.mjs"
   ]
 }
