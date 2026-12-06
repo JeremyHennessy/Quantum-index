@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T19:00:27.164Z",
-  "finished_utc": "2026-12-06T19:03:38.688Z",
-  "base_commit": "60b19c97d8bd9b371b020d9305b9521fdf6bfcb9",
+  "started_utc": "2026-12-06T19:14:26.831Z",
+  "finished_utc": "2026-12-06T19:16:02.386Z",
+  "base_commit": "49c9b89ef4ee21bb8e565eba8c06c3f17df8cbb1",
   "disposition": "advance",
-  "priority": "Track B / exact support threshold at a second exceptional grade",
-  "summary": "At n=12, inclusive quarter K=3, all five mixed directions are in the sign-twisted standard module; thirteen pair cuts cannot support any nonzero mixed vector. Fourteen cuts give one line per omission, spanning all five. The n=8 filtration does not generalize unchanged.",
-  "verification": "Two exact modular rank lower certificates at 690 panels each matched characteristic-zero ceilings; entire prior exact combined rank, explicit stabilizer line, 720-permutation character checksum and independent exterior-weight DP.",
+  "priority": "Track A / D1 actual compact self-source exchange weight",
+  "summary": "The positive Gaussian exchange packet is preserved as actual compact midpoint spectral mass in a shrinking scaled window, with its exact limiting coefficient and packet-only inverse-power asymptotic. No assumption about isolated compact eigenstates.",
+  "verification": "Eleven original-period lags, positive degree-eight/ten Chebyshev tests, 3,048 exact filter checks, unchanged frozen manuscript.",
   "blockers": [
-    "No higher-degree threshold theorem or established scientific priority.",
-    "The actual native stress inverse moment remains unresolved."
+    "The almost-zero compact spectral response and the full native normalized stress trace remain open.",
+    "Four fixed spatial faces, joint range κ<1/15, no continuum threshold."
   ],
-  "next_step": "Resume Track A with source-weighted control inside compact close-frequency packets; retain the degree-specific support conclusion for the manuscript.",
+  "next_step": "Search for an actual compact source-suppression rule near zero, with the plateau-motion counterexample as a control.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/N12-MIXED-SUPPORT-FOURTEEN-CUTS-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-n12-mixed-support-fourteen-cuts.mjs"
+    "continuation/2026-12-06-compact-crossing-exchange-packet.md",
+    "continuation/verify-compact-crossing-exchange-packet.mjs"
   ]
 }
