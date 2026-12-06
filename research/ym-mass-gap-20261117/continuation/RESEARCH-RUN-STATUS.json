@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T04:45:19.110Z",
-  "finished_utc": "2026-12-06T04:46:23.354Z",
-  "base_commit": "96b5f77ba17e1f6cd6254ba3de6b397866d1e725",
+  "started_utc": "2026-12-06T05:00:51.498Z",
+  "finished_utc": "2026-12-06T05:03:57.922Z",
+  "base_commit": "29f76109480bf69fbeecae14ddcdd26343980128",
   "disposition": "advance",
-  "priority": "C/D1 / complete three-loop Casimir cluster and spectator fusion",
-  "summary": "A separated spectator preserves a positive scaled uniform-mark second Bohr moment in the complete interacting Casimir-36 cluster with the full original-period partition.",
-  "verification": "Independent internal referee and 49515 exact arithmetic checks.",
+  "priority": "Track B / actual trivial-isotype mixed rank on the critical progression",
+  "summary": "At n=32,K=8 exact modular rank and independent characteristic-zero ceilings certify pair rank 28 and mixed rank 34 of 54 in the trivial S6 sector, with exactly 20 survivors.",
+  "verification": "Internal referee verified independent slot dimensions and pivot lifting; modular image reached both ceilings.",
   "blockers": [
-    "Second moment only at the dilute anisotropic strip clock; no separated soft packet or finite-density estimate.",
-    "No nonperturbative four-dimensional normalized stress-trace bound."
+    "One grade of one isotype does not determine the leading rank or establish originality.",
+    "The full physical stress estimate remains open (Track A)."
   ],
-  "next_step": "Test source specificity: compare the genuine coupled Wilson derivative mark to the bare even mark on resonant clusters, or pivot to a fixed physical-scale mechanism.",
+  "next_step": "Test additional critical grades, then bound or exhibit the growing excess kernel rather than extrapolate finite ranks.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-strip-spectator-fusion-sum-rule.md",
-    "continuation/verify-wilson-strip-spectator-fusion-sum-rule.mjs"
+    "continuation/manuscript-partial-color/TRIVIAL-MIXED-CUT-RANK-N32-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n32.mjs"
   ]
 }
