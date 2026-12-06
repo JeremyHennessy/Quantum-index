@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T03:15:28.140Z",
-  "finished_utc": "2026-12-06T03:16:36.573Z",
-  "base_commit": "d35322c5bf63f35edbe8b151e86d6010a05190c6",
+  "started_utc": "2026-12-06T03:30:25.011Z",
+  "finished_utc": "2026-12-06T03:32:12.536Z",
+  "base_commit": "6524e7743c4486382ee7b6f5fa6850cba979f3b9",
   "disposition": "falsified",
-  "priority": "D1 / localized thermal two-channel counterterm",
-  "summary": "Ruled out restoring the uniform signed-source power gain by a static bounded spatial retuning: every nonzero smooth interior temporal profile leaves a combined pair-creation/exchange positive soft weight of sharp order b^-4 on the actual compact planar thermal period.",
-  "verification": "Separate internal check of oscillator signs, singlet paths and compact source comparison; 22680 exact two-channel rational identities.",
+  "priority": "D1 / genuine translation Ward control in one vacuum",
+  "summary": "A one-vacuum free-species scalar improvement violates the first missing trace moment, but cannot be completed to a tempered translation-generating stress in the crossed polynomial form-factor class. Temperedness forces a common polynomial degree, while the unit translation charges force divergent spin-2 weight in one fixed compact band.",
+  "verification": "Independent internal check of the trace shell measure, forward charge normalization, positive spin-2 band and common-degree growth argument; 312 exact arithmetic checks. Not external peer review.",
   "blockers": [
-    "Restricted planar mesoscopic source family only; other counterterms and complete native trace not covered.",
-    "The physical inverse moment and continuum gap remain open."
+    "Polynomial diagonal form factors are an explicit scope condition; this does not exclude arbitrary local or interacting stresses.",
+    "No upper estimate for the complete Wilson trace, nor any mass-gap proof."
   ],
-  "next_step": "Change mechanism after localized and retuned failures. Test native spatial Ward completion or actual interacting color-neutral magnetic dynamics, without treating the bare planar signed mark as the stress trace.",
+  "next_step": "Return to actual original-period magnetic propagation and test source-weighted control of coherent neutral contributions, not another free-species Ward construction.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-localized-retuning-two-channel-obstruction.md",
-    "continuation/verify-wilson-localized-retuning-two-channel-obstruction.mjs"
+    "continuation/2026-12-06-single-vacuum-spin-two-multiplicity-obstruction.md",
+    "continuation/verify-single-vacuum-spin-two-multiplicity-obstruction.mjs"
   ]
 }
