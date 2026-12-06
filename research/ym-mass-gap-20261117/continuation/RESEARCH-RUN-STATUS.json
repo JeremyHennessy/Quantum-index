@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T15:14:49.189Z",
-  "finished_utc": "2026-12-06T15:17:29.707Z",
-  "base_commit": "e96debfd3d45746264c6e355e4e1c5bf5c3cea72",
-  "disposition": "advance",
-  "priority": "Track A D1 / original-period low-common-energy balanced Wilson bridge",
-  "summary": "Exact two-end balance of a real Wilson bridge score gives a rank-free original-period bound proportional to (exp(ma b)−1)^2 for the balanced part at common endpoint energies ≤b. Endpoint score stays separate.",
-  "verification": "Independent internal referee on the exact split and spectral factors; 2,368 finite diagnostics including a bounded near-detuned balanced comparator.",
+  "started_utc": "2026-12-06T15:29:28.990Z",
+  "finished_utc": "2026-12-06T15:31:09.105Z",
+  "base_commit": "bfe8d5b3f3dfa13e978cb0db8666c7b6e44fda3e",
+  "disposition": "falsified",
+  "priority": "Track A D1 / conditional mechanism for the physical detuning clock",
+  "summary": "Absolute or squared physical detuning damping fails configuration-space positivity on an actual finite connected Wilson page. Any positive unital comparison must incur a positive two-function error on that page.",
+  "verification": "Independent internal referee on actual quotient, rational Jensen, vacuum row and quantitative test; 4,400 exact integer diagnostics.",
   "blockers": [
-    "Original endpoint contribution, native stress normalization and high common-energy near-detuning are not controlled.",
-    "Finite Lp source control does not give the required uniform wavefunction increment or infinity budget for the physical limit."
+    "The result is a no-go for a direct Markov lift, not a measured native source bound or a uniform limit.",
+    "Actual near-detuned source weight and ambient endpoint/exterior covariance remain uncontrolled."
   ],
-  "next_step": "Try to control the actual endpoint response or to access the original-period local increment bound without replacing true common energies by detuning.",
+  "next_step": "Pursue a source-specific signed spectral comparison rather than treat the absolute detuning clock as a conditional transition kernel.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-balanced-bridge-low-common-energy.md",
-    "continuation/verify-wilson-balanced-bridge-low-common-energy.mjs"
+    "continuation/2026-12-06-wilson-doubled-detuning-markov-obstruction.md",
+    "continuation/verify-wilson-doubled-detuning-markov-obstruction.mjs"
   ]
 }
