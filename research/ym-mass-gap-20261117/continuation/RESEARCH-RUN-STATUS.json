@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T16:29:51.711Z",
-  "finished_utc": "2026-12-06T16:32:30.660Z",
-  "base_commit": "9b8d18771d441bde26d0bce9dcf09673779bce57",
+  "started_utc": "2026-12-06T16:44:31.546Z",
+  "finished_utc": "2026-12-06T16:46:56.849Z",
+  "base_commit": "601e0d007dae17c9303106ded8eba20e0cc17dc1",
   "disposition": "advance",
-  "priority": "Track A / D1 genuinely shared-link source cell with arbitrary articulation exterior",
-  "summary": "An isotropic shared-link dimer preserves its full marked original-period detuning bounds and approaches its exact vacuum source covariance uniformly over arbitrary finite articulation spectators, even without an exterior gap. Its nonzero thermal cross-face covariance falsifies the independent-square reference.",
-  "verification": "Separate internal review of the rooted kernel, long-arc covariance, full-root parity and exact positive frequency masking; 40,402 diagnostics.",
+  "priority": "Track A / D1 actual two-vertex exterior and open boundary spin",
+  "summary": "On an isotropic shared-link dimer, the sharp open right-boundary charged deficit is Θ(β⁻¹) and the charged source weight costs at most Cβ^{3/2}(1−c/β)^{N−2}. Both original Gauss twists are retained through an arbitrary edge/face-disjoint two-vertex exterior.",
+  "verification": "Separate internal referee on exact kernel, both sides of the charged estimate, weighted trace and two Gauss projectors; 120,064 finite diagnostics.",
   "blockers": [
-    "Source-exterior attachments across links or multiple vertices evade the scalar twist comparison.",
-    "Complete native normalized four-dimensional stress source and untruncated infrared moment remain open."
+    "Cross-interface magnetic plaquettes or shared exterior links break regional factorization.",
+    "The complete native normalized stress trace and untruncated inverse moment remain open."
   ],
-  "next_step": "Analyze the two-vertex shared-link attachment as a rooted transfer with independent boundary twists and determine whether the open boundary spin can be locally paid.",
+  "next_step": "Test the weakest genuine nonfactorizing crossing-face or shared-link coupling against the established two-boundary charge budget, including neutral transmission.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-dimer-articulation-exterior.md",
-    "continuation/verify-isotropic-dimer-articulation.mjs"
+    "continuation/2026-12-06-isotropic-dimer-two-boundary-charge.md",
+    "continuation/verify-isotropic-dimer-two-boundary.mjs"
   ]
 }
