@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T08:14:45.842Z",
-  "finished_utc": "2026-12-06T08:17:57.202Z",
-  "base_commit": "6c6b50f6052d20b2654aa4525d673986cabeb053",
+  "started_utc": "2026-12-06T08:29:48.515Z",
+  "finished_utc": "2026-12-06T08:32:09.436Z",
+  "base_commit": "03b2f7481f7f439ea75b979b9a40238be18d105d",
   "disposition": "advance",
-  "priority": "Track A C/D1 / full original-period magnetic collective dynamics",
-  "summary": "The actual fully magnetized compact Wilson g-cycle converges in the critical joint clock to a Dirichlet half-line oscillator with the original normalized thermal trace. A bounded Wilson face mark has a nonzero detuning packet at physical frequency 2τ/L, even when the cycle edge count grows. At a faster clock Nh→∞ the corresponding connected mark covariance at fixed separation fraction vanishes.",
-  "verification": "Separate internal referee checked variational compactness, local form limit, original-period uneven split tails, and the exact mark matrix element. Four projected numerical fixtures and cutoff comparison corroborate, but do not certify the operator limit.",
+  "priority": "Track A C/D1 / genuine shared-branch physical dynamics",
+  "summary": "In the fully interacting compact theta graph with three growing branches, the original-period normalized transfer converges to a two-vector coupled oscillator restricted to common Gauss singlets. For equal branches an actual odd bounded face contrast retains a mixed positive-frequency line at (1+sqrt(3))*τ/L.",
+  "verification": "Separate internal review checked the exact compact action, core/compactness and min-max convergence, normalized high-energy trace tails, and the nonzero mark coefficient. Fixture passed 587 compact algebra and Gaussian quadrature checks.",
   "blockers": [
-    "One spatial face, strongly anisotropic refinement and bounded face mark; no coupled four-dimensional normalized stress source or weighted inverse stress-trace moment bound."
+    "Only two spatial faces, strongly anisotropic clock, and an odd bounded face mark. No ambient interacting four-dimensional stress-trace bound."
   ],
-  "next_step": "Test a genuinely coupled growing spatial geometry with shared links and complete original-period source support, without tensorizing neutral singlets.",
+  "next_step": "Avoid repeating two-face coefficients. Test a family whose number of overlapping faces grows, with a local normalized source and volume-independent original-period comparison.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-growing-cycle-physical-clock.md",
-    "continuation/verify-wilson-growing-cycle-physical-clock.mjs"
+    "continuation/2026-12-06-wilson-growing-theta-odd-singlet-clock.md",
+    "continuation/verify-wilson-growing-theta-odd-singlet-clock.mjs"
   ]
 }
