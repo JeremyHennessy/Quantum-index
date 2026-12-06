@@ -1,0 +1,37 @@
+# All-common-energy low-frequency bound on the fully magnetized compact Wilson square
+
+December 6, 2026 UTC · Track A D1 · base `fac5fa8ced8eaac8ee5ccaef643f476d647b232c`. The [fully filled freezing counterexample](2026-12-06-wilson-fully-magnetized-cycle-freezing.md) had a diverging temporal-to-spatial anisotropy. Here the opposite result holds for a spatial Wilson square with all times magnetized and bounded positive coupling ratio, **on the original periodic time loop**. Unlike the [prior stationary isotropic benchmark](2026-12-01-isotropic-wilson-single-plaquette-spectrum.md), this pays all thermally occupied common-energy pairs, including arbitrarily high labels and potentially near-degenerate differences. The geometry is still a fixed single square, not four-dimensional Yang–Mills.
+
+## Uniform radial control for bounded ratio
+
+Let b_t=β→∞ and b_s=γβ with γ∈[γ_-,γ_+]⊂(0,∞). This includes isotropy at γ=1. Use normalized temporal link densities and omit all scalar multipliers from the transfer, which cancel at the original period. The Gauss-projected physical square is the class-function space of the holonomy U. Its one-step operator is S=MKM with K the fourfold Wilson convolution and M(U)=exp[−γβ(1−Re U)/2]. Let A(U)=γβ(1−Re U); it is the actual plaquette marker at that mesh, not the full stress trace.
+
+As in the prior stationary benchmark, rescale the principal logarithm by √β and include the square root of the Haar Jacobian at each kernel endpoint. On the fixed radial subspace of L²(R³), extend by zero outside the principal ball. The transformed kernels and their versions weighted by any fixed endpoint polynomial converge in Hilbert–Schmidt norm to
+```text
+(8π)^(-3/2) exp[−(1+2γ)(|x|²+|y|²)/8 + x·y/4].
+```
+For completeness the normalized single-step increment density in rescaled coordinates has an integrable Gaussian bound by 1−cos θ≥2θ²/π² and has the usual Gaussian local limit. The fourfold local convolution limit follows by integrating over three independent increments, with a global bound on the remaining scaled density. The two magnetic end factors give a common Gaussian envelope for all γ in the compact positive interval, and the Haar square-root corrections are bounded. The actual rescaled A tends to γ|x|²/2 and is bounded by γ_+|x|²/2, so weighting by A on either side has the same convergence. Uniformity in γ follows by applying these bounds along any convergent sequence in the compact interval. No thermodynamic or spatial limit occurs in this argument.
+
+The Gaussian ground state is exp(−c_γ|x|²) up to scale, with c_γ=√[γ(1+γ)]/4. Its normalized ground-state transition is the Gaussian autoregression with parameter ρ_γ=(√(1+γ)−√γ)² and coordinate variance v=1/√[γ(1+γ)]. The [Hermite expansion](https://dlmf.nist.gov/18.18.E28) gives on radial functions one level per even total degree: the ratios are ρ_γ^(2j), j=0,1,… . The exact compact ratios r_j of T=S/λ_top(S), ordered decreasingly including multiplicities, converge for every fixed j uniformly to these values by norm convergence. The first radial eigenvector is simple in the limit. If Ω is the exact vacuum, and F=A−⟨Ω,AΩ⟩, then |F_01|²→(3/2)γ/(1+γ): the limiting centered quadratic is exactly the first radial excitation and its variance is (3/2)γ²v². Weighted convergence of FΩ follows by applying the weighted kernel to the ground eigen-equation; the norm convergence with separated top and first modes then gives the overlap. The compact interval ensures the limiting top is uniformly positive and the first overlap bounded below. Also, uniformly for all sufficiently large β, Tr T²≤C and ||FT||_HS≤C. Centering here is at the vacuum solely for convenience; all finite-period connected covariances of A and F agree.
+
+## Same-period wrap asymptotic with genuine signed centering
+
+For original period N=k+ℓ with k,ℓ≥2, let Z=Tr T^N. Expand the exact numerator Tr(T^k F T^ℓ F) in the true compact spectral basis. Since F_00=0, the leading part is |F_01|²(r₁^k+r₁^ℓ). The other vacuum transitions cost at most C(r₂^k+r₂^ℓ) by ||FΩ||²≤C. For every pair with both indices ≥1 use r_i^k r_j^ℓ ≤ r₁^(N−2) r_j²; the sum of r_j²|F_ij|² over both indices is ||FT||_HS², independent of the number of states. Thus the excited-pair numerator costs C r₁^(N−2). The partition error is Z−1≤r₁^(N−2)Tr T². The absolute periodic F mean is ≤C r₁^(N−2), from F_00=0 and Cauchy–Schwarz applied to Σ r_j²|F_jj| using the two uniform trace bounds. Hence
+```text
+Cov_N(A_0,A_k)
+ = |F_01|² (r₁^k+r₁^ℓ)
+   + O(r₂^k+r₂^ℓ+r₁^(N−2)).
+```
+Because r₂/r₁ is uniformly bounded away from one and |F_01|² stays positive, this is a relative asymptotic whenever min(k,ℓ)→∞, even if N and β vary together. At the midpoint the leading two orientations give twice the one-way vacuum contribution. This uses the exact compact r₁, not its limiting Gaussian value raised to a growing power. At fixed positive physical delay the signal decays exponentially in the number of lattice steps in this fixed-square control.
+
+## Strictly positive low Bohr weight falls faster than any prescribed exponential in N
+
+Let ω_* satisfy 0<ω_*<min_(γ interval)[−2 logρ_γ]. Include either orientation or only the positive one in the balanced original-period measure with pair weight r_i^(N/2)r_j^(N/2)|F_ij|²/Z. Restrict to **strictly positive absolute** log difference at most ω_*. At physical mesh a this covers every fixed physical-frequency window for all sufficiently small a, since physical energy is −log r_i/a. For any fixed J, uniform convergence through radial level J+1 gives adjacent compact log spacing greater than ω_* for indices j=0,…,J once β is large enough. Monotonicity of ordered eigenvalues then excludes all selected strictly positive pairs with smaller index ≤J, including transitions to arbitrarily high common energies. Thus the same weighted trace bound, now with both indices ≥J+1 and N≥4, gives
+```text
+W_low ≤ C r_(J+1)^(N−2).
+```
+For every c>0 choose J with sup_γ ρ_γ^(2(J+1))<exp(−2c), then choose β sufficiently large so r_(J+1)≤exp(−2c) on the whole ratio interval. Since N−2≥N/2, W_low≤C exp(−cN) for all N≥4 at these β. Exact zero differences, including diagonal thermal plateaux or degeneracies at high levels, were excluded in this rate argument; do not promote it to an unfiltered inverse moment. Nor does exponentially small total mass control an inverse moment at a fixed regulator if arbitrarily tiny nonzero differences remain. No use was made of a global high-energy cutoff, assumed small total occupation of a growing lattice, or a vacuum substitution at finite N.
+
+This result diagnoses why the equal-coupling **fixed-square** model cannot exhibit the needed physical neutral obstruction: all fixed radial excitations are separated at the lattice clock and remaining common energies are paid by the actual same-period source trace. It neither establishes an interacting isotropic bound as the spatial graph grows nor constructs continuum stress weight or a mass gap. A useful next step must retain collective modes at fixed physical spatial scale instead of replicating the square.
+
+Separate internal review checked the ratio-uniform Gaussian limit, overlap, wrap errors and the quantifier over arbitrary soft-window rates. The [exact algebra fixture](verify-wilson-square-periodic-all-bohr-tail.mjs) tests 1,440 cases each for the weighted excited tail, genuine positive near-difference window and decomposition of the main vacuum term; it does not certify the compact spectral limit on its own.

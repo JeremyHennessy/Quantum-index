@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T02:00:30.614Z",
-  "finished_utc": "2026-12-06T02:02:11.956Z",
-  "base_commit": "4d8665d23f64f6f96d7ae2f1f2b6e39037cebead",
+  "started_utc": "2026-12-06T02:15:53.464Z",
+  "finished_utc": "2026-12-06T02:17:19.561Z",
+  "base_commit": "fac5fa8ced8eaac8ee5ccaef643f476d647b232c",
   "disposition": "advance",
-  "priority": "Track B / exact opening certificate volume",
-  "summary": "Computed the exact combined opening volume of all 25 individual bracket crossing certificates. Survivor limsup improves from 80.0903% to 101/128 (78.90625%).",
-  "verification": "Exact rational polyhedral certificate and 820 exact primal/dual flow checks. Separate internal review independently reproduced 576 spanning trees and corroborated volumes by sampling; no second exact integration claimed.",
+  "priority": "D1 / original-period controls",
+  "summary": "Proved a ratio-uniform, fully magnetized compact square's relative periodic wrap asymptotic and arbitrary fixed exponential suppression for strictly positive low Bohr weight across all common energies at the original period.",
+  "verification": "Separate internal review checked Gaussian overlap and arbitrary-rate quantifiers; 1440 cases each for excited tail, genuine near-difference and vacuum-term decompositions.",
   "blockers": [
-    "Individual bracket certificates do not determine the actual sum rank or existence of a limiting survivor fraction.",
-    "Frozen manuscript and readiness B unchanged; originality unresolved.",
-    "No physical-energy or mass-gap result."
+    "Fixed spatial square; no estimate for growing connected 4D spatial lattice or complete normalized stress.",
+    "No inverse moment or positive physical threshold established."
   ],
-  "next_step": "Return to Track A normalized isotropic Wilson dynamics. For Track B, seek rank additions from leading terms produced by relations rather than regrid the now exact individual-cut volume.",
+  "next_step": "Pursue a connected growing-volume source mechanism that leaves collective neutral modes present; do not replicate fixed-square bounds.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/MIXED-LEADING-EXACT-VOLUME-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-mixed-leading-exact-volume.mjs"
+    "continuation/2026-12-06-wilson-square-periodic-all-bohr-tail.md",
+    "continuation/verify-wilson-square-periodic-all-bohr-tail.mjs"
   ]
 }
