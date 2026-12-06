@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T01:29:45.847Z",
-  "finished_utc": "2026-12-06T01:31:06.221Z",
-  "base_commit": "4cb46ea1d802fb9fe596e115d58611fb26ee6f7a",
-  "disposition": "advance",
+  "started_utc": "2026-12-06T01:45:34.744Z",
+  "finished_utc": "2026-12-06T01:47:30.796Z",
+  "base_commit": "7a26c552becf249c73af717e22dd8764f39b1c21",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Proved a source-sensitive dense-restoration bound across two clear subgaps: one-sided changes absorb exactly and the residual is the product of subgap errors. A compact cycle identifies the leading connected coefficient, suppressed by actual midpoint character variance ~6/β² under strong restoration.",
-  "verification": "Separate internal referee checked the original-period normalization and variance-relative compact cycle estimate. 1600 exact factorization, 1600 residual, and 1800 independent-copy fixture checks.",
+  "summary": "Falsified temporal suppression from strong magnetic filling alone: a compact fully magnetized periodic Wilson cycle on an explicit anisotropic clock has scaled scalar covariance tending to 2 uniformly at fixed physical delay.",
+  "verification": "Separate internal referee examined original-period transfer, radial limit and clock; 110 exact trace examples with 927 adjacent differences.",
   "blockers": [
-    "Still requires clear subgaps on both periodic routes.",
-    "The compact-cycle coefficient is not a four-dimensional stress or physical mass estimate."
+    "Anisotropic fixed graph and surviving static plateau; no conclusion for isotropic 4D or plateau-subtracted stress.",
+    "Physical normalized low-energy stress weight and inverse-5/2 moment remain open."
   ],
-  "next_step": "Do not iterate sparse clearing. Look for a nonperturbative bound on a fully magnetized connector's actual exterior responses or a precise counterexample for that strategy.",
+  "next_step": "Next manuscript batch: pursue mixed-rank exactness or a literature-grade check; return Track A to isotropic, source-specific magnetic clock control rather than repeat sparse clearing.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-dense-restoration-connected-product.md",
-    "continuation/verify-wilson-dense-restoration-connected-product.mjs"
+    "continuation/2026-12-06-wilson-fully-magnetized-cycle-freezing.md",
+    "continuation/verify-wilson-fully-magnetized-cycle-freezing.mjs"
   ]
 }
