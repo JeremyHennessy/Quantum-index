@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T18:29:29.385Z",
-  "finished_utc": "2026-12-06T18:31:01.980Z",
-  "base_commit": "99f583c6fc3643e9e831bc37121c61d1e12fd3b2",
+  "started_utc": "2026-12-06T18:44:51.624Z",
+  "finished_utc": "2026-12-06T18:46:41.883Z",
+  "base_commit": "2166f4411aaa149a0b5021f832c11d5cce80c802",
   "disposition": "advance",
-  "priority": "Track A / D1 projected thermal plateau and exchange Bohr weight",
-  "summary": "The exact two-weak-face singlet limit has a full plateau and a nonzero smallest positive soft exchange packet, positive for the self-source and negative for the cross-source. A higher pair at detuning Θ(λ²) is exponentially paid in the same ordered benchmark.",
-  "verification": "Invariant ring and normalized creation/exchange commutators; comparison with 1,253,376 independent twisted-kernel angle samples at 153 temperatures/lags and five high detuning evaluations.",
+  "priority": "Track A / C-D1 joint compact and weak-face same-period comparison",
+  "summary": "On the actual fixed four-face compact Wilson row, the jointly refined endpoint covariance differs from the same-period Gaussian covariance by O(β⁻¹ᐟ²λ⁻⁹ᐟ² log β). This pays the relative λ³ scale when λ≥β^(−κ), fixed κ<1/15 and N√λ in a compact positive range.",
+  "verification": "Conditional private-link inversion and Gaussian derivative enclosure, Schur and weighted Hilbert–Schmidt estimates, same-period projected trace telescoping; 4,608 independent quaternion/source reconstructions and separate power accounting.",
   "blockers": [
-    "No control on compact nonlinear detunings, arbitrary mode counts, or the complete native source.",
-    "A Gaussian benchmark remains compatible with gapless theories; the native weighted inverse stress moment is open."
+    "No growing spatial size or native stress normalization.",
+    "No uniform inverse-frequency comparison within a compact packet or control of hidden nonlinear detunings."
   ],
-  "next_step": "Test whether thermally occupied near-cancellations have usable polynomial detuning in the compact interacting problem, or delimit this mechanism and pivot.",
+  "next_step": "Test whether source weights inside genuinely near-degenerate compact packets admit a usable cancellation; do not extrapolate finite-lag comparison to an inverse moment.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-crossing-block-projected-exchange.md",
-    "continuation/verify-isotropic-crossing-block-projected-exchange.mjs"
+    "continuation/2026-12-06-joint-compact-crossing-block-bounds.md",
+    "continuation/verify-joint-compact-crossing-block-bounds.mjs"
   ]
 }
