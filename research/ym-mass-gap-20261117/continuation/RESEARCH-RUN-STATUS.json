@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T02:59:48.408Z",
-  "finished_utc": "2026-12-06T03:01:42.181Z",
-  "base_commit": "f5b8df9ed5386424a8a7c9f90a09589fe786cfb5",
+  "started_utc": "2026-12-06T03:15:28.140Z",
+  "finished_utc": "2026-12-06T03:16:36.573Z",
+  "base_commit": "d35322c5bf63f35edbe8b151e86d6010a05190c6",
   "disposition": "falsified",
-  "priority": "Track B / cancellations beyond individual leading openings",
-  "summary": "Exact projection rules out improving the asymptotic opening-volume bound with a single two-power Plücker pencil, while finite full-rank comparisons exhibit 65–454 additional directions from richer cancellations in tested grades.",
-  "verification": "Exact clipping for all 15 quartets and integer leading counts on 11 grades; separate internal review of the jet, containment and boundary arguments.",
+  "priority": "D1 / localized thermal two-channel counterterm",
+  "summary": "Ruled out restoring the uniform signed-source power gain by a static bounded spatial retuning: every nonzero smooth interior temporal profile leaves a combined pair-creation/exchange positive soft weight of sharp order b^-4 on the actual compact planar thermal period.",
+  "verification": "Separate internal check of oscillator signs, singlet paths and compact source comparison; 22680 exact two-channel rational identities.",
   "blockers": [
-    "Exact full-family limiting rank and manuscript originality remain unresolved.",
-    "No change to frozen manuscript or physical spectrum."
+    "Restricted planar mesoscopic source family only; other counterterms and complete native trace not covered.",
+    "The physical inverse moment and continuum gap remain open."
   ],
-  "next_step": "Track A next; for Track B pivot to cancellations coupling different common factors, quadruples, or triple-cut bases rather than a single pencil.",
+  "next_step": "Change mechanism after localized and retuned failures. Test native spatial Ward completion or actual interacting color-neutral magnetic dynamics, without treating the bare planar signed mark as the stress trace.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ONE-PLUCKER-PENCIL-OPENING-OBSTRUCTION-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-one-plucker-pencil-opening.mjs"
+    "continuation/2026-12-06-wilson-localized-retuning-two-channel-obstruction.md",
+    "continuation/verify-wilson-localized-retuning-two-channel-obstruction.mjs"
   ]
 }
