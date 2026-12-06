@@ -87,3 +87,6 @@
 /* Fourteen categories need a usable scroll region without hiding any subject. */
 @media(min-width:1051px){.side-rail .domain-nav{position:sticky;top:84px;max-height:calc(100vh - 107px);overflow:auto;overscroll-behavior:contain;padding-right:3px;scrollbar-width:thin}}
 @media(max-width:1050px){.side-rail .domain-nav{position:static;max-height:none;overflow-x:auto;overscroll-behavior-x:contain}}
+
+/* Owner-approved, Physics-only mobile header opacity; reversible removal of this exact suffix. */
+@media(max-width:430px){.site-header{background-color:rgb(255,255,255)}}
