@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Global support, Dec 6:** [alternating exclusion](TWO-PAIR-GLOBAL-ALTERNATING-EXCLUSION-2026-12-06.md) eliminates the known complete-family mixed line from any pair support inside one triple split. At n=24 this gives exact two-pair/all-triple ranks 1536 disjoint and 1580 overlapping using the existing complete-family certificate. No growing-cutoff or originality claim.
+
 **Local sharpness, Dec 6:** [exact projected corner layers and sharper finite ceiling](TWO-CORNER-LOCAL-SHARPNESS-2026-12-06.md) show the local strip count is already sharp and reduce the top-grade cost to 4e_k+12. Further leading improvement requires cross-anchor or global constraints. Classical Segre geometry and polynomial apolarity are prior art; originality and global rank remain open.
 
 **Both corners, Dec 6:** [graded defect bound](TWO-CORNER-GRADED-DEFECT-2026-12-06.md) narrows the two-pair/all-ten-triple survivor interval to 685/768–257/288 (liminf/limsup). The proof controls both corners together using triangular ordinary jets. No exact total rank, stronger full-family bound, or originality claim.

@@ -1,0 +1,27 @@
+# A global support obstruction for mixed alternating cut relations
+
+December 6, 2026 UTC · Track B · six equal SU(2) carriers. This bypasses the two-corner local jet test at one finite grade; it does not solve the growing-grade rank problem.
+
+## Pair support and a common permutation character
+
+Let \(U_e\) be the soft highest-weight \(K_2\) range of the pair e, \(W_S\) the soft highest-weight \(k\) range of an unordered complementary triple split, and \(W=\sum_S W_S\), all in \({\rm Inv}(V_n^{\otimes 6})\). Assume \(n-k>K_2\). For every pair e internal to either side of a fixed split S, the Clebsch–Gordan triangle inequality requires its weight to be at least \(n-k\) throughout \(W_S\): fusing the third carrier of weight n to the pair of weight a cannot yield weight smaller than \(|a-n|\). Both sides have the same triple weight on a full singlet. Hence \(U_e\perp W_S\) for these e. The inner product is the carrier unitary one; the conclusion concerns the actual orthogonal range, not a polynomial filtration.
+
+Suppose \(w\in W\) transforms by a common scalar character under a permutation subgroup transitive on the unordered triple splits. If also \(w\in\sum_{e\in F}U_e\) where all edges of F lie inside the two sides of some split, then \(w\perp W_S\). Its transformation property and unitarity imply that \(w\perp W_{S'}\) for every split. Therefore \(w=0\). In particular **no nonzero alternating mixed image can be supported on any two pair cut slots**. Two overlapping edges fit in one side; two disjoint edges fit in opposite sides. The statement also excludes any support contained in the union of the two internal triangles; membership means a sum of range vectors, not absence of weight on other noncommuting projections.
+
+As a separate combinatorial check in the disjoint case, a vector with scalar S6 symmetry in a two-range sum lies in all three two-range sums for each perfect matching. Its three commuting pair projectors then require at least two soft pairs. For any fixed split one may choose a matching with one internal pair on each side and one crossing pair; at least one internal pair must be soft on every admitted joint sector. This gives the same orthogonality. The simple internal-edge argument applies more generally and does not require simultaneous diagonalization. Neither argument rules out a vector with a nonzero alternating **component** that does not itself transform by the character.
+
+## Application at \(n=24,\ K_2=k=6\)
+
+The [complete family finite-rank certificate](COMPLETE-N24-CUT-RANK-CERTIFICATE-2026-12-04.md) gives ranks 4080 for all pair ranges and 4919 after adding the ten triple ranges, conditional on its finite sector certificates. The [explicit alternating relation](EXPLICIT-MIXED-ALTERNATING-RELATION-2026-12-04.md) has nonzero pair and triple **image**, not just nonzero cut-slot data (the exhibited exterior triple column is nonzero). Let P denote the sum of all pair ranges. With nominal triple total \(10R_3=840\), the rank deficit identity is
+\[
+(4080+840)-4919=(840-\dim W)+\dim(P\cap W)=1.
+\]
+The explicitly nonzero alternating image makes the last dimension at least one. Both summands are nonnegative, so all triple slices sum directly and the mixed intersection is exactly the alternating line. Thus the above local support constraint excludes **any** mixing with that line for a two-pair selection at this degree, and never assumes genericity of relative position.
+
+A single pair rank is 370. The disjoint pair intersection is 44 by independent highest-weight triangle counting, giving selected rank \(2(370)-44+840=1536\) and \(7825-1536=6289\) survivors. For overlapping pairs the intersection is zero: in the invariant polynomial model each pair soft cut is divisible by the indicated bracket to power \(n-\lfloor K_2/2\rfloor=21\) (see the [exact pair collision ideal](SEGRE-COLLISION-IDEAL-IDENTIFICATION-2026-12-03.md)). Distinct brackets are relatively prime in the raw spinor polynomial UFD. Their product would require degree at least 42 at the shared carrier, whose actual degree is 24, so there is no nonzero polynomial. The selected rank is \(2(370)+840=1580\), with 6245 survivors. The rank statements depend on the cited full-family certificate unless a separate direct lower minor already reaches the independent rank ceiling.
+
+## Limits, verification and attribution
+
+This internal argument turns a known global alternating relation into an exclusion for selected supports. The permutation action, Clebsch–Gordan triangle bound, and polynomial setting are classical; see [Howard–Millson–Snowden–Vakil](https://arxiv.org/abs/0906.2437) for the underlying invariant algebra. No new novelty claim, mass-gap information, or stronger asymptotic fraction follows. For higher grades a non-alternating mixed vector could be supported on two pair cuts; ruling that out requires genuinely new cross-anchor constraints or a complete sector analysis. The frozen manuscript and readiness B are unchanged.
+
+A separate internal referee checked both support proofs, the overlapping cut UFD argument and the finite rank dependency. The [independent exact arithmetic fixture](verify-two-pair-global-alternating-exclusion.mjs) checks 1,563 equalities and incidences, including highest-weight dimensions and pair intersection by triangle enumeration. The audit distinguishes the proof from finite arithmetic and prior whole-family certificates.

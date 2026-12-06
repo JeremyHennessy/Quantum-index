@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T14:44:37.299Z",
-  "finished_utc": "2026-12-06T14:46:17.918Z",
-  "base_commit": "01ea5d56a21561f22dbc7dd20fa60605b9846716",
-  "disposition": "falsified",
-  "priority": "Track A D1 / actual thermal chart coordinate normal form",
-  "summary": "The order-β^-1 compact kernel correction on the actual open Wilson square cannot be removed by endpoint weights and coordinate transport even on an interior thermal chart, in the mixed-derivative seminorm.",
-  "verification": "Independent internal referee on expansion coefficient and analytic obstruction; local diagonal stability and 3,234 numerical diagnostic checks.",
+  "started_utc": "2026-12-06T14:59:54.216Z",
+  "finished_utc": "2026-12-06T15:04:00.461Z",
+  "base_commit": "a7b4f05744c28cb9d02abbb2ab4d7e4771515958",
+  "disposition": "advance",
+  "priority": "Track B / global support of mixed soft-cut relations",
+  "summary": "A common permutation-character mixed vector cannot be supported on pair cuts internal to a single triple split. At n=24 the prior full-certificate mixed line is excluded from all two-pair selections, giving exact selected ranks 1536 and 1580.",
+  "verification": "Independent internal referee on the representation argument and finite certificate dependency; 1,563 independent exact arithmetic checks. An optional direct lower-minor recomputation did not complete and is not claimed.",
   "blockers": [
-    "A mixed-derivative seminorm is not a source-weighted original-period thermal norm.",
-    "No bound on the original native source weight near zero or retained ambient covariance."
+    "Finite exact ranks depend on the prior complete-family sector certificates and do not settle other grades.",
+    "Non-alternating global mixed relations, originality and the Yang–Mills mass gap remain open."
   ],
-  "next_step": "Pivot from coordinate equivalence to source-weighted comparisons of the actual physical transfer bands.",
+  "next_step": "Test whether the surviving potential relations in the two-corner selection can be excluded without assuming the permutation type of the ambient mixed kernel.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-square-typical-quartic-transport-obstruction.md",
-    "continuation/verify-wilson-square-typical-quartic-transport-obstruction.mjs"
+    "continuation/manuscript-partial-color/TWO-PAIR-GLOBAL-ALTERNATING-EXCLUSION-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-two-pair-global-alternating-exclusion.mjs"
   ]
 }
