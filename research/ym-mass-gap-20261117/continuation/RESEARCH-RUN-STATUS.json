@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-05T23:44:51.670Z",
-  "finished_utc": "2026-12-05T23:46:06.754Z",
-  "base_commit": "e4c47b09fd7fe31b01ae522cfbe593ff7cfb596a",
+  "started_utc": "2026-12-05T23:59:33.205Z",
+  "finished_utc": "2026-12-06T00:02:34.875Z",
+  "base_commit": "97c10ed558f0e5f0286f3ab9ac958056bd78ea81",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Isolated the actual retained harmonic energy covariance and proved an additional cancellation of the leading averaged harmonic–Gaussian cross term in a centered compatible cavity, improving the microscopic chart remainder.",
-  "verification": "Separate internal review of covariance split, independent chart relabeling, color-contracted symmetry, and offset cancellation; exact integer diagnostic on 24,576 group terms and 192 off-contact tensors.",
+  "priority": "Track B manuscript scaling",
+  "summary": "Strengthened the full mixed survivor limsup upper bound from 623/768 to 311/384, by exact growing-rank lower certificates on two new opening regions along multiples of 32 and rank-stability transfer.",
+  "verification": "Separate internal referee checked graph feasibility, cyclic comparison, reflection and exact lattice counts; 116,384 fixture certificates checked.",
   "blockers": [
-    "Retained harmonic energy covariance across physically separated cavities remains open.",
-    "The result remains at thermal microscopic normalization; no inverse-5/2 moment or mass gap."
+    "Exact asymptotic survivor fraction, matching saturation and originality remain unresolved.",
+    "No physical energy claim; primary stress-trace moment remains open."
   ],
-  "next_step": "Seek source-weighted control of the actual retained energy covariance between distinct cavities; reserve the next manuscript batch for scaling along n=32L.",
+  "next_step": "Return to Track A retained neutral energy covariance at physical separation; eventual Track B quantify the union of feasible opening polytopes, not more finite-grade enumeration.",
   "evidence_paths": [
-    "continuation/2026-12-05-native-symmetric-harmonic-cross-cancellation.md",
-    "continuation/verify-native-harmonic-cross-trace-cancellation.mjs"
+    "continuation/manuscript-partial-color/MIXED-LEADING-OPEN-REGIONS-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-mixed-leading-open-regions.mjs"
   ]
 }
