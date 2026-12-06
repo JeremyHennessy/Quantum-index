@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T11:59:29.355Z",
-  "finished_utc": "2026-12-06T12:03:04.804Z",
-  "base_commit": "253e366d64332adbc1ac887709ce3e1f8cb88203",
+  "started_utc": "2026-12-06T12:15:07.695Z",
+  "finished_utc": "2026-12-06T12:18:21.407Z",
+  "base_commit": "9851efa45873023c9ae1639061d00312fef7adc6",
   "disposition": "advance",
-  "priority": "Track B / asymmetric mixed-rank bootstrap with a common corner",
-  "summary": "The exact selected rank extends to two pair cuts plus nine triple cuts; a projected ordinary jet count bounds the remaining two-corner defect and both fit exactly at n=16.",
-  "verification": "Separate internal referee; 24169 eligible cutoff cases, 9773 strict recurrence steps, and 1442 exact modular witnesses.",
+  "priority": "Track A C/D1 / actual Wilson magnetic rank-cut soft response",
+  "summary": "Local Wilson magnetic curvature bounds a coupling-averaged inverse-one original-period response across a strict spectral rank cut, with rank-independent cost in a fixed relative corridor.",
+  "verification": "Separate internal referee and 145241 finite diagnostics; gapped pointwise falsifier, original period, ties and rank weighting checked.",
   "blockers": [
-    "No two-corner equality at growing cutoff; no full 25-cut asymptotic rank, priority confirmation or physical inference."
+    "Coupling integration cannot be evaluated at the original coupling.",
+    "The complete normalized stress trace and inverse fifth remain unpaid."
   ],
-  "next_step": "Use the two-corner injection and total-order tangent restrictions to rule out actual residual relations, or pursue complete-family asymptotics by a genuinely different mechanism.",
+  "next_step": "Seek control at a native point from verified Wilson dynamics, or pivot away from coupling averaging; do not iterate an averaged inequality as though pointwise.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ONE-CORNER-TWO-PAIR-NINE-TRIPLE-RANK-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-one-corner-two-pair-nine-triple-rank.mjs"
+    "continuation/2026-12-06-wilson-magnetic-rank-cut-coupling-average.md",
+    "continuation/verify-wilson-magnetic-rank-cut-coupling-average.mjs"
   ]
 }
