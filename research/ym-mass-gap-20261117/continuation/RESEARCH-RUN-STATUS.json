@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T01:45:34.744Z",
-  "finished_utc": "2026-12-06T01:47:30.796Z",
-  "base_commit": "7a26c552becf249c73af717e22dd8764f39b1c21",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "Falsified temporal suppression from strong magnetic filling alone: a compact fully magnetized periodic Wilson cycle on an explicit anisotropic clock has scaled scalar covariance tending to 2 uniformly at fixed physical delay.",
-  "verification": "Separate internal referee examined original-period transfer, radial limit and clock; 110 exact trace examples with 927 adjacent differences.",
+  "started_utc": "2026-12-06T02:00:30.614Z",
+  "finished_utc": "2026-12-06T02:02:11.956Z",
+  "base_commit": "4d8665d23f64f6f96d7ae2f1f2b6e39037cebead",
+  "disposition": "advance",
+  "priority": "Track B / exact opening certificate volume",
+  "summary": "Computed the exact combined opening volume of all 25 individual bracket crossing certificates. Survivor limsup improves from 80.0903% to 101/128 (78.90625%).",
+  "verification": "Exact rational polyhedral certificate and 820 exact primal/dual flow checks. Separate internal review independently reproduced 576 spanning trees and corroborated volumes by sampling; no second exact integration claimed.",
   "blockers": [
-    "Anisotropic fixed graph and surviving static plateau; no conclusion for isotropic 4D or plateau-subtracted stress.",
-    "Physical normalized low-energy stress weight and inverse-5/2 moment remain open."
+    "Individual bracket certificates do not determine the actual sum rank or existence of a limiting survivor fraction.",
+    "Frozen manuscript and readiness B unchanged; originality unresolved.",
+    "No physical-energy or mass-gap result."
   ],
-  "next_step": "Next manuscript batch: pursue mixed-rank exactness or a literature-grade check; return Track A to isotropic, source-specific magnetic clock control rather than repeat sparse clearing.",
+  "next_step": "Return to Track A normalized isotropic Wilson dynamics. For Track B, seek rank additions from leading terms produced by relations rather than regrid the now exact individual-cut volume.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-fully-magnetized-cycle-freezing.md",
-    "continuation/verify-wilson-fully-magnetized-cycle-freezing.mjs"
+    "continuation/manuscript-partial-color/MIXED-LEADING-EXACT-VOLUME-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-mixed-leading-exact-volume.mjs"
   ]
 }
