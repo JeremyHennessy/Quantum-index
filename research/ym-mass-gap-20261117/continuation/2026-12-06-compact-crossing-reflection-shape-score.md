@@ -1,0 +1,36 @@
+# Reflection selection and the surviving actual spatial Wilson score on the split doublet
+
+December 6, 2026 UTC · Track A/D1 · base `97d4e525d3d8b8ec1775849e49ceaaa0a99fe38f`. In the actual four-face Wilson row, both left-minus-right spatial action contrasts have **exactly zero** weight at the newly split neutral pair. In contrast, the independent reflection-even Wilson shape scores are not decided by the splitting alone: their first allowed coefficient is the change in direction of the complete interacting two-by-two splitting matrix, not its magnitude. This identifies the remaining Wilson-action calculation without identifying the full native stress trace.
+
+## 1. Exact odd-source exclusion on the actual row
+
+In the original gauge-invariant Hilbert space let R be reflection about the midpoint of the four-face row. Its bottom-and-vertical spanning tree is preserved. In axial tree gauge the complete old tree variables are identity, so changing the root along the reflected tree only makes a common conjugation. A reflected oriented face is its inverse, with face order reversed. On invariant rooted functions the actual action is therefore represented by g_i→g_(3−i)^(-1), and by x_i→−x_(3−i) exactly in principal logarithms. Spatial weights (1,λ,λ,1), the temporal link product, Haar measure, Gauss projection and magnetic endpoints are invariant. In particular R commutes with the actual compact transfer. The sign convention of orienting clockwise or counterclockwise changes no result.
+
+The two soft oscillator linear combinations have opposite reflection parity (simultaneous face inversion reverses both signs, which is irrelevant here). Both vectors of the Gaussian doublet have occupation two in each soft mode and zero in the high modes, hence are reflection-even. Since the invariant embedded compact two-dimensional Riesz projector converges in norm to the Gaussian one at fixed λ, its range is likewise entirely reflection-even for sufficiently small t=β⁻½. Explicitly an R-odd unit vector in its range would have zero Gaussian projection and force the projector norm difference to be at least one. Thus the exact compact split does not alter the parity conclusion.
+
+Write H_i=β w_i(1−Re g_i), i=0,…,3. The compact matrix elements of H_0−H_3 and H_1−H_2 between the two split states vanish exactly, not just to low perturbative order. The same selection applies to a derivative of the actual temporal weights antisymmetric under reflection: differentiating the compact intertwining identity gives R·dot T·R=−dot T. It also applies to odd spatial contrasts centered or multiplied by a scalar depending on β.
+
+More strongly, no transition touching either of these two eigenstates and receiving nonzero weight from an odd source can lie in a fixed smaller positive-frequency window around their split, for each fixed λ. Such a transition must end in an R-odd state, which has transfer eigenvalue separated from the Gaussian cluster center by the external isolation at that fixed λ and norm convergence on the odd sector. This statement is about rows incident to this particular pair, not arbitrary transitions between all the other even and odd states. It does not assume all odd-under-reflection physical states are high or identify reflection with chart inversion parity.
+
+## 2. Even spatial Wilson action directions
+
+Vary the positive spatial weights independently in a small neighborhood of the chosen fixed positive λ point, keeping the temporal scale β and the scaled logarithm chart fixed. For a direction w_i(ε)=w_i exp(ε v_i), the exact physical score is the derivative of the same compact transfer with respect to ε, in normalized midpoint convention. Since each magnetic half multiplier differentiates to −Σ_i v_i H_i/2, its off-diagonal is
+
+    M_v,ij = −(z_i+z_j)/(2√(z_i z_j)) ⟨x_i, Σ_i v_i H_i x_j⟩.
+
+Any scalar from normalizing the transfer vanishes off-diagonal. In the moving Gaussian S,T frame and its direct Riesz transport, write the actual compressed transfer as
+
+    K(t,w) = z₀(w) I + t² K₂(w) + O_w(t⁴).
+
+This expansion can be differentiated in the original shape parameter at fixed t. On a compact neighborhood of the positive spatial weights, the fixed-λ Gaussian envelope has strictly positive magnetic width; an inserted shape derivative costs only a polynomial log factor, as follows directly by differentiating the exact magnetic endpoints. The rooted Taylor expansion and cap-tail proof therefore give the operator expansion and one derivative, with extra Taylor order to absorb logarithms. The external gap around the Gaussian occupation cluster persists on a small enough neighborhood. The Gaussian connection within S,T is zero: the varying real normal-mode eigenvectors and vacuum widths act by a normalized invertible real linear change of position variables; its infinitesimal generator consists of x_i∂_j and the half divergence. In fixed oscillator coordinates, the off-mode terms change at least one occupation, and the diagonal terms are dilation generators with no fixed-occupation matrix element. Direct transport plus parity gives a compressed connection Θ(t)=O_w(t²) (first-order combinations pair an odd and an even vector). Polar normalization and a separated Riesz contour give the derivative bounds as in the operator expansion.
+
+Accordingly the physical derivative compressed in this frame is ∂_v K−[K,Θ]. The commutator costs O_w(t⁴), since the order-zero part of K is scalar. In the ordered real eigenbasis of K₂ let d=(K₂,SS−K₂,TT)/2, e=K₂,ST. The leading normalized off-diagonal squared for the actual spatial action direction is
+
+    lim_(t→0) t⁻⁴ |M_v,+−|²
+      = [(d ∂_v e−e ∂_v d)²/(d²+e²)] / z₀².
+
+This follows by diagonalizing the real traceless matrix (equivalently by the exact two-by-two commutator). The denominator is nonzero by the certified split; z₀ uses the same scalar normalization as K₂. The formula recovers the exact recorded odd-profile zero, but is not a positivity claim for an even profile. Finding a direction with nonzero determinant would give bare normalized-score Bohr weight Θ(t⁴) and inverse-fifth growth Θ(t⁻⁶) for this one line at fixed original N≥2; a zero determinant pays only suppression of this coefficient. The low-energy test now specifically needs the differentiated **diagonal difference** as well as the off-diagonal, or a mechanism proving both vary proportionally. Ordinary source size, a bare quartic detector or a nonzero split alone does not establish it.
+
+## Checks and scope
+
+[Fixture](verify-compact-crossing-reflection-shape.mjs): 512 independent quaternion inversion/common-gauge checks plus 6,480 exact commutator checks, including zero derivatives parallel to the effective matrix and nonzero transverse ones. The exact symmetry uses the actual reflection-invariant action; the fixture is not spectroscopy. Maxwell variants also obey reflection selection, and a hidden low-energy state or a log-soft sector can survive it. A comparison of all thermally occupied clusters, fixed physical separation and matching to the complete signed stress stencil remain open. Next either compute a genuine even-profile derivative or assess a structural source projection in the full construction rather than inferring from the localized quartic.

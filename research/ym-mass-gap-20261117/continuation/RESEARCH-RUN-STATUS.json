@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T22:15:17.954954+00:00",
-  "finished_utc": "2026-12-06T22:16:06.200Z",
-  "base_commit": "0362cf95f1f0dff8308b5e05ead89922b206c0c8",
+  "started_utc": "2026-12-06T22:30:12.128341+00:00",
+  "finished_utc": "2026-12-06T22:31:40.966Z",
+  "base_commit": "97d4e525d3d8b8ec1775849e49ceaaa0a99fe38f",
   "disposition": "advance",
-  "priority": "Track A / D1 local compact marks see the split and fail uniform inverse fifth",
-  "summary": "A fixed bounded gauge-invariant rooted quartic detects the genuine compact split. A pair gives a rotation-independent check. Bare positive weight Θ(β⁻⁴) at Θ(β⁻¹) yields inverse-fifth growth at fixed λ and original fixed N.",
-  "verification": "12 exact Gaussian moments, 6,560 rotation identities, weighted actual compact kernel comparison and original-trace thermal normalization.",
+  "priority": "Track A / D1 actual compact reflection-odd action exclusion and even shape criterion",
+  "summary": "Exact reflected Wilson action profiles cannot detect the split pair; each compact eigenstate is reflection-even. The leading actual spatial action shape score is the normalized transverse derivative of the full second-order splitting matrix.",
+  "verification": "512 quaternion reflection/common gauge checks, 6,480 exact commutator cases, compact gauge symmetry and differentiable chart/Riesz argument.",
   "blockers": [
-    "Constructed quartics are not the physical normalized scalar stress trace.",
-    "No fixed physical separation, all common-energy inverse control, uniform joint regulator bound or mass gap."
+    "Nonzero or suppressed actual even-profile determinant has not been established.",
+    "No native stress comparison, physical-separation bound, full inverse moment or mass gap."
   ],
-  "next_step": "Relate the actual prescribed signed source to the detected two-dimensional mark span, or prove its exclusion, instead of assuming generic bounded local observables have tame inverse moments.",
+  "next_step": "Evaluate an actual even shape derivative of the effective diagonal difference, or use structural source selection beyond the four-face case.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-local-quartic-detectors.md",
-    "continuation/verify-compact-crossing-local-quartic-marks.mjs"
+    "continuation/2026-12-06-compact-crossing-reflection-shape-score.md",
+    "continuation/verify-compact-crossing-reflection-shape.mjs"
   ]
 }
