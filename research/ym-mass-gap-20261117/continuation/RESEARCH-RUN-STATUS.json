@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T17:00:35.692Z",
-  "finished_utc": "2026-12-06T17:02:40.291Z",
-  "base_commit": "7d402cd7d34713af216d667b180522bd3f9de657",
+  "started_utc": "2026-12-06T17:14:57.907Z",
+  "finished_utc": "2026-12-06T17:16:53.609Z",
+  "base_commit": "1a28a65da034d139aacde2f8ce3cf9bb2eeb4c8a",
   "disposition": "advance",
-  "priority": "Track B / exact finite mixed-cut relation locality",
-  "summary": "At n=8, K=2, 40 of 60 mixed pair/triple dimensions have triangle generators, and four-edge stars add five. Verified 15-dimensional residual [3,1,1,1] plus [2,2,2]; no physical or priority claim.",
-  "verification": "Characteristic-zero ranks across nine graph orbits; alternate 83 general-spinor panels modulo 1009; exact leaf-generator and character checks.",
+  "priority": "Track A / C–D1 actually interacting crossing face and exterior means",
+  "summary": "On the actual compact three-square row, conditioning on the middle cylinder makes the two ends independent, but their retained means have strictly positive covariance in the fixed-geometry weak-coupling long-period limit. Weak-face onset is 27λ²/16384 with a nonanalytic λ^(5/2) correction.",
+  "verification": "Exact Haar Gibbs factorization, weighted-HS vacuum comparison, independent symmetric-block spectral check and Stieltjes cofactor derivation, 1,050,624 numerical probes.",
   "blockers": [
-    "The two residual types have no generators supported on at most four pairs. Growing-degree rank and originality remain unresolved.",
-    "Actual complete physical normalized stress-trace inverse moment remains open."
+    "No bound uniform in growing strip width or fixed physical spatial separation.",
+    "Full native normalized stress trace, near-zero physical spectral weight and inverse moment remain open."
   ],
-  "next_step": "Next primary cycle: test an actual crossing magnetic interaction; next Track B: separate the two residual types by minimal support.",
+  "next_step": "Test interacting separator blocks with the retained neutral conditional-mean term unsuppressed.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FOUR-EDGE-MIXED-SUPPORT-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-four-edge-mixed-support.mjs",
-    "continuation/manuscript-partial-color/verify-four-edge-mixed-characters.mjs"
+    "continuation/2026-12-06-isotropic-crossing-face-cusp.md",
+    "continuation/verify-isotropic-crossing-face-cusp.mjs"
   ]
 }
