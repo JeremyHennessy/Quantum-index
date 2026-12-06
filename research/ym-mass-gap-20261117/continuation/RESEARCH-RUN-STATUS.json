@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T06:29:48.723878+00:00",
-  "finished_utc": "2026-12-06T06:31:47.402Z",
-  "base_commit": "f54ef077aa4729629ae483bd95770be09404b9aa",
+  "started_utc": "2026-12-06T06:45:44.877201+00:00",
+  "finished_utc": "2026-12-06T06:47:22.915Z",
+  "base_commit": "c174f3e9b18832b983330592f6d66349eaf8c1b6",
   "disposition": "advance",
-  "priority": "C/D1 / anisotropic actual local thermal-to-vacuum source comparison",
-  "summary": "A full specification comparison of the original anisotropic Wilson closing block gives exponential, volume-uniform local Euclidean covariance accuracy for actual thermally normalized temporal plaquettes without bounding global heat.",
-  "verification": "Separate internal referee and 2,480 exact finite-group bridge and boundary-comparison checks.",
+  "priority": "C/D1 / fully activated isotropic source-weighted thermal detunings",
+  "summary": "A weighted compact-kernel rate for the actual isotropic square isolates a logarithmically growing radial band. All small positive original-period detunings of its normalized thermal plaquette mark lie in the high tail and obey an explicit beta-power-to-period upper bound.",
+  "verification": "Separate internal review of the band edge and original-period marked bound; 37,212 exact spectral and weight inequalities. Analytic compact kernel rate.",
   "blockers": [
-    "Small spatial coupling is required; the result is not the isotropic full signed stress source and gives no unregulated or shrinking Bohr-window control."
+    "The band spacing is fixed-geometry special; no increasing transverse volume or physical native signed stress identification. No inverse moment proved."
   ],
-  "next_step": "Find a comparison across a fully magnetized separator with full physical source moments, or isolate an actual isotropic obstruction rather than improve anisotropic constants.",
+  "next_step": "Pivot from immediate band-spacing extrapolation to a connected multi-cell test of resonant neutral clusters and local mark weights, with actual isotropic kinetics.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-local-thermal-vacuum-seam-transfer.md",
-    "continuation/verify-wilson-local-thermal-vacuum-seam-transfer.mjs"
+    "continuation/2026-12-06-isotropic-wilson-square-log-band-thermal-detuning.md",
+    "continuation/verify-isotropic-wilson-square-log-band-thermal-detuning.mjs"
   ]
 }
