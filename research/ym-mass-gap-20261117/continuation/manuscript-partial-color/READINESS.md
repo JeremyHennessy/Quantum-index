@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## Latest counting certificate and independent arithmetic audit — December 6 UTC
+
+The [exact rational-volume bound](MIXED-LEADING-EXACT-VOLUME-2026-12-06.md) and [all-positive-grade single-bracket count at n=8k](MIXED-LEADING-EXACT-EHRHART-COUNT-2026-12-06.md) certify a stronger survivor limsup ceiling of 101/128 = 78.90625% on the stated moving-quarter regime. The exact certified-opening count is 54k³+106k²+50k−2. The [separate Bellman dynamic-programming audit](INDEPENDENT-EHRHART-COUNT-DP-AUDIT-2026-12-06.md) independently reproduced the counts at n=8,16,24,32 through 716,100 exact cut optimizations. This verifies those finite cases independently, not the entire Ehrhart period computation or the exact mixed rank. The frozen paper's earlier 56.706%–82.813% interval is preserved verbatim as its historical result; the new additive ceiling is not a physical population estimate or a proof of a limiting survivor fraction. Readiness B and the unresolved originality review remain unchanged.
+
 ## Improved full-family upper bound — December 6 UTC
 
 [Two leading-monomial regions](MIXED-LEADING-OPEN-REGIONS-2026-12-06.md) add independently certified directions at every positive multiple of 32 and improve the mixed survivor upper bound to 311/384. The neighboring-rank theorem transfers the limsup bound to all grades. This is not an exact survivor fraction or an originality certification. Readiness B and the frozen manuscript are unchanged.
