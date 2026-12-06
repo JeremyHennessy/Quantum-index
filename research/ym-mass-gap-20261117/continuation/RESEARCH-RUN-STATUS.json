@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T12:29:47.824Z",
-  "finished_utc": "2026-12-06T12:32:06.589Z",
-  "base_commit": "31347fffa051dc9871d761442686552a2f614ec5",
+  "started_utc": "2026-12-06T12:45:11.663Z",
+  "finished_utc": "2026-12-06T12:47:44.806Z",
+  "base_commit": "026de04276f7781f3111cf15bb97226f4eb684eb",
   "disposition": "advance",
-  "priority": "Track A C/D1 / fixed-coupling native profile compression with quantified inverse-five error",
-  "summary": "Five placements of the exact same native signed packet preserve even profile moments through fourth order and bound the complete original-period inverse-five spectral-measure change.",
-  "verification": "Separate internal referee and 39272 finite diagnostics; exact moments, original period weights and three-point negative control.",
+  "priority": "Track A C/D1 / full temporal and magnetic log-score suppression on the actual isotropic two-square graph",
+  "summary": "Physical inversion removes the half-power chart correction; the full matched Wilson log-score is a dilation commutator in the Gaussian limit and yields an actual positive original-period soft-shell upper bound.",
+  "verification": "Separate internal referee and 15813 finite checks; exact Gaussian conditional norm, BCH parity and true time powers.",
   "blockers": [
-    "The true low-energy tail shared by the profiles is still uncontrolled; no uniform anchor costs established here."
+    "Fixed two-square graph only; no uniform cluster estimate in growing four-dimensional geometry and no native trace identification.",
+    "The physical inverse moment and mass gap remain open."
   ],
-  "next_step": "Use the compressed native profile to attack the shared low-energy weight only if it removes a real source obstruction; do not report profile error as decay.",
+  "next_step": "Investigate actual interacting higher-mode cluster corrections at increasing geometry, or pivot if dilation cancellation does not survive physical normalization; no claim based on constant-size extrapolation.",
   "evidence_paths": [
-    "continuation/2026-12-06-native-five-translate-inverse-five-stability.md",
-    "continuation/verify-native-five-translate-inverse-five-stability.mjs"
+    "continuation/2026-12-06-isotropic-two-square-matched-full-log-score.md",
+    "continuation/verify-isotropic-two-square-matched-full-log-score.mjs"
   ]
 }
