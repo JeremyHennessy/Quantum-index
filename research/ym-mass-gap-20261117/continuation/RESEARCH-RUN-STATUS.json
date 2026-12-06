@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T10:00:36.770Z",
-  "finished_utc": "2026-12-06T10:03:11.925Z",
-  "base_commit": "1ad312d08fa228e3eeae5ef80622bdc1c8f55a70",
+  "started_utc": "2026-12-06T10:14:54.153Z",
+  "finished_utc": "2026-12-06T10:16:40.647Z",
+  "base_commit": "91c43a4de5dac6cb018e6cb49134b6d524d15c48",
   "disposition": "advance",
-  "priority": "Track B / exact seven-cut mixed rank and proof audit",
-  "summary": "Two disjoint pair cuts and five declared triple cuts have exact rank 2R₂−J₂+5R₃ throughout the proved regime, including common quarter cutoffs for n≥16. At each anchor an exact ruling divisor removes a contaminated column in every homogeneous degree, allowing asymmetric jet inequalities.",
-  "verification": "Separate internal referee checked the divisor quotient, incidence and crossing-range step. Actual bracket fixtures gave rank 438 from 862 witnesses at n=16 and checked 1009 cutoff margins.",
+  "priority": "Track A C/D1 / true compact separated coupling-score convergence",
+  "summary": "At each fixed adjacent-chain face count the actual compact normalized Wilson log-coupling insertions converge in two separated original-period traces to the signed Gaussian score. This carries the noncancellation benchmark to an ordered limit of true differentiated compact transfers.",
+  "verification": "Separate internal referee verified the operator signs, dressed spatial form bound, low-matrix convergence and high-energy trace tails; 3924 numerical checks passed.",
   "blockers": [
-    "Not a full 25-cut rank theorem. Classical inputs are credited; scientific originality and readiness B remain unresolved."
+    "No compact convergence uniform in face count, no native signed four-dimensional stress-trace bound, and no inverse moment."
   ],
-  "next_step": "Return to Track A physical signed-source comparison next. For Track B find whether a second added boundary triple can be resolved without losing both anchor jets.",
+  "next_step": "Return to the native physically normalized source: test whether a comparable dressing pays its true window-dependent physical prefactor and rare-source contributions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-TWO-PAIR-FIVE-TRIPLE-NODE-JETS-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-exact-two-pair-five-triple-node-jets.mjs"
+    "continuation/2026-12-06-wilson-compact-adjacent-action.md",
+    "continuation/verify-wilson-compact-adjacent-action.mjs"
   ]
 }
