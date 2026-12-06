@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T16:44:31.546Z",
-  "finished_utc": "2026-12-06T16:46:56.849Z",
-  "base_commit": "601e0d007dae17c9303106ded8eba20e0cc17dc1",
+  "started_utc": "2026-12-06T17:00:35.692Z",
+  "finished_utc": "2026-12-06T17:02:40.291Z",
+  "base_commit": "7d402cd7d34713af216d667b180522bd3f9de657",
   "disposition": "advance",
-  "priority": "Track A / D1 actual two-vertex exterior and open boundary spin",
-  "summary": "On an isotropic shared-link dimer, the sharp open right-boundary charged deficit is Θ(β⁻¹) and the charged source weight costs at most Cβ^{3/2}(1−c/β)^{N−2}. Both original Gauss twists are retained through an arbitrary edge/face-disjoint two-vertex exterior.",
-  "verification": "Separate internal referee on exact kernel, both sides of the charged estimate, weighted trace and two Gauss projectors; 120,064 finite diagnostics.",
+  "priority": "Track B / exact finite mixed-cut relation locality",
+  "summary": "At n=8, K=2, 40 of 60 mixed pair/triple dimensions have triangle generators, and four-edge stars add five. Verified 15-dimensional residual [3,1,1,1] plus [2,2,2]; no physical or priority claim.",
+  "verification": "Characteristic-zero ranks across nine graph orbits; alternate 83 general-spinor panels modulo 1009; exact leaf-generator and character checks.",
   "blockers": [
-    "Cross-interface magnetic plaquettes or shared exterior links break regional factorization.",
-    "The complete native normalized stress trace and untruncated inverse moment remain open."
+    "The two residual types have no generators supported on at most four pairs. Growing-degree rank and originality remain unresolved.",
+    "Actual complete physical normalized stress-trace inverse moment remains open."
   ],
-  "next_step": "Test the weakest genuine nonfactorizing crossing-face or shared-link coupling against the established two-boundary charge budget, including neutral transmission.",
+  "next_step": "Next primary cycle: test an actual crossing magnetic interaction; next Track B: separate the two residual types by minimal support.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-dimer-two-boundary-charge.md",
-    "continuation/verify-isotropic-dimer-two-boundary.mjs"
+    "continuation/manuscript-partial-color/FOUR-EDGE-MIXED-SUPPORT-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-four-edge-mixed-support.mjs",
+    "continuation/manuscript-partial-color/verify-four-edge-mixed-characters.mjs"
   ]
 }

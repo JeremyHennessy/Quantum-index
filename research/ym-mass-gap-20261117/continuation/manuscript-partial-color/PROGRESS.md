@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Four-edge localization, Dec 6:** [Exact finite certificate](FOUR-EDGE-MIXED-SUPPORT-2026-12-06.md). At highest weight n=8 and cutoff K=2, the 60-dimensional mixed intersection is generated through four edges only in a 45-dimensional subspace: 40 triangle directions and five from the star orbit. The residual has types [3,1,1,1] and [2,2,2]. Growing degree and originality remain unresolved.
+
 **Three-edge localization, Dec 6:** [Exact mixed triangle certificate](THREE-PAIR-MIXED-TRIANGLE-SUPPORT-2026-12-06.md). At n=8, a triangle is the unique three-edge pair support with a mixed image among the ten triple cuts. Its two directions transform by triangle sign and complementary standard symmetry. Growing-degree rank, priority and readiness are unchanged.
 
 **Global support, Dec 6:** [alternating exclusion](TWO-PAIR-GLOBAL-ALTERNATING-EXCLUSION-2026-12-06.md) eliminates the known complete-family mixed line from any pair support inside one triple split. At n=24 this gives exact two-pair/all-triple ranks 1536 disjoint and 1580 overlapping using the existing complete-family certificate. No growing-cutoff or originality claim.
