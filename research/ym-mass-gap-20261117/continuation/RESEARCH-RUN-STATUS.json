@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T07:44:57.924669Z",
-  "finished_utc": "2026-12-06T07:46:49.409Z",
-  "base_commit": "22b305cc2a40fb230237bc7334cb4dda9b739298",
+  "started_utc": "2026-12-06T07:59:26.017Z",
+  "finished_utc": "2026-12-06T08:02:30.038Z",
+  "base_commit": "b6c702596253f347cd91524104005f4a69dc005b",
   "disposition": "advance",
-  "priority": "C/D1 / actual temporal and spatial source balance",
-  "summary": "The actual fully isotropic unit-cube corner log-coupling mark has positive selected T-to-O compact detuning weight q^N/(16 Z_G,N) at fixed even period. Its temporal non-diagonal source tensor cannot be canceled by reweighting spatial faces; exact corner symmetry still forbids T-to-D.",
-  "verification": "Separate internal mathematical review of rooted-Gaussian edge rows, signs, oscillator number compression, C3 and thermal step factors; 5,333 exact checks.",
+  "priority": "Track B / growing SU(2) triple-cut rank",
+  "summary": "All ten complementary triple ranges form an exact direct sum of rank 10 binom(k+3,3) whenever 3 floor((n-k)/4)>2k, including every parity-adjusted quarter-cutoff grade n>=25. The proof uses binary Hermite jets on a 3×3 tangent-quadric ruling grid and then ordinary grid vanishing on the projected smooth quadric.",
+  "verification": "Separate internal referee checked the geometric grid, projective order comparison and characteristic-zero interpolation. Exact fixture passed 21,868 checks. Frozen manuscript and priority status unchanged.",
   "blockers": [
-    "Fixed lattice geometry, bounded bare source and a compact first cluster; no full native trace or physical-scale spectral estimate."
+    "Ranks involving the fifteen pair ranges remain open; the exact triple-only result is not a physical-energy estimate or an originality certification."
   ],
-  "next_step": "Pivot from fixed-cube marks to a physical-scale normalized exterior-response or source-local common-energy mechanism, preserving the full mixed temporal tensor.",
+  "next_step": "Return to primary Track A: seek a normalized source-weighted estimate for the ambient soft neutral sector on increasing geometries. For the next Track B batch, analyze the actual node-jet image of the pair cuts before estimating mixed relations.",
   "evidence_paths": [
-    "continuation/2026-12-06-isotropic-cube-corner-temporal-nonretuning.md",
-    "continuation/verify-isotropic-cube-corner-temporal-nonretuning.mjs"
+    "continuation/manuscript-partial-color/ALL-TEN-TRIPLE-NODE-JET-DIRECTNESS-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-all-ten-triple-node-jet-directness.mjs"
   ]
 }
