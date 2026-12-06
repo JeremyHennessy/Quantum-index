@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T09:45:48.475Z",
-  "finished_utc": "2026-12-06T09:48:14.159Z",
-  "base_commit": "d6cd9a1087800526ccdb35e707d83c3e3cf5659c",
+  "started_utc": "2026-12-06T10:00:36.770Z",
+  "finished_utc": "2026-12-06T10:03:11.925Z",
+  "base_commit": "1ad312d08fa228e3eeae5ef80622bdc1c8f55a70",
   "disposition": "advance",
-  "priority": "Track A C/D1 / signed quadratic action benchmark with retained exterior means",
-  "summary": "For the singlet-projected adjacent Wilson oscillator benchmark, the true signed Gaussian action score has a positive order L^-4 connected coefficient at separated reflected faces at sufficiently small fixed T=period/length. After multiplying by T^2, its opposite-sign conditional coefficient tends to 21/2−π²; the reflected retained-mean term is nonnegative.",
-  "verification": "Separate internal referee checked the temporal-contact convention, complete frequency sum, reflected overlap, and the opposite-sign limit. Fifty-one numerical and exact-formula agreement checks passed.",
+  "priority": "Track B / exact seven-cut mixed rank and proof audit",
+  "summary": "Two disjoint pair cuts and five declared triple cuts have exact rank 2R₂−J₂+5R₃ throughout the proved regime, including common quarter cutoffs for n≥16. At each anchor an exact ruling divisor removes a contaminated column in every homogeneous degree, allowing asymmetric jet inequalities.",
+  "verification": "Separate internal referee checked the divisor quotient, incidence and crossing-range step. Actual bracket fixtures gave rank 438 from 862 witnesses at n=16 and checked 1009 cutoff margins.",
   "blockers": [
-    "The signed Gaussian action insertion is not the differentiated compact transfer; the full native four-dimensional normalized stress moment remains unpaid."
+    "Not a full 25-cut rank theorem. Classical inputs are credited; scientific originality and readiness B remain unresolved."
   ],
-  "next_step": "Pivot to the compact/native trace comparison; seek a fixed-physical-scale source-weighted bound rather than another isolated oscillator scaling result.",
+  "next_step": "Return to Track A physical signed-source comparison next. For Track B find whether a second added boundary triple can be resolved without losing both anchor jets.",
   "evidence_paths": [
-    "continuation/2026-12-06-wilson-adjacent-signed-action.md",
-    "continuation/verify-wilson-adjacent-signed-action.mjs"
+    "continuation/manuscript-partial-color/EXACT-TWO-PAIR-FIVE-TRIPLE-NODE-JETS-2026-12-06.md",
+    "continuation/manuscript-partial-color/verify-exact-two-pair-five-triple-node-jets.mjs"
   ]
 }

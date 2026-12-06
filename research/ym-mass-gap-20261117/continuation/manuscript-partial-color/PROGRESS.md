@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Mixed advance, Dec 6:** [two opposite pair collisions and five triple cuts](EXACT-TWO-PAIR-FIVE-TRIPLE-NODE-JETS-2026-12-06.md) have exact rank 2R₂−J₂+5R₃ at the common quarter cutoff for n≥16. Exact local plane divisibility, not a tangent-only shortcut, isolates additional jets. Full 25-cut rank and originality are open; frozen manuscript unchanged.
+
 **Mixed advance, Dec 6:** [two pair collisions and four transverse triple cuts](EXACT-TWO-PAIR-FOUR-TRIPLE-NODE-JET-RANK-2026-12-06.md) have exact rank 2R₂−J₂+4R₃ on the declared finite regime including the growing quarter cutoff. It preserves, rather than ignores, the pair intersection. Other mixed relations and priority remain open.
 
 **Current milestone, Dec 6:** [all ten triple cuts are independent through growing quarter cutoff](ALL-TEN-TRIPLE-NODE-JET-DIRECTNESS-2026-12-06.md). The exact rank is 10 binom(k+3,3) under 3⌊b/2⌋>2k, proved by two-ruling grid jets and separately checked. This supersedes the earlier triple-only open statuses below, retained as historical findings. Mixed pair/triple relations, physical obligations and readiness B remain open; frozen paper unchanged.
