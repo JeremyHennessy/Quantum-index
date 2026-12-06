@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-0330.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Prior table, exact archive](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-06-EHRHART-COUNT.md). December 3 physical spectral-weight and manuscript mandate controls. Frozen historical reference `080c4fb5837b92d7e6e387a591c4e051943ede23`. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
@@ -177,5 +177,7 @@
 **Uneven original-period noncommuting deletion (Track B, internally checked):** [Coherent thermal disk](manuscript-partial-color/ORIGINAL-PERIOD-PROJECTION-DISK-2026-12-05.md) controls any genuine ordered set of projection cuts by `2S/(1+S)` using the sum S of original Gibbs losses. A single bounded mark costs at most its norm times √(2S); an exact separated two-mark control defeats the same unweighted estimate. Source-weighted Wilson costs still needed for the stress pair. Classical sequential-measurement ingredients attributed; originality unresolved and readiness B unchanged.
 
 **Noncentral marked deletion priority (Track B, internally checked):** [Primary-source audit](manuscript-partial-color/NONCENTRAL-MARKED-DELETION-PRIOR-ART-2026-12-05.md) matches the classic transported plaquette observable exactly in SU(2), distinguishes the nonreducing finite-period cutoff estimate, and proves that fixed representation bandwidth alone does not bound kinetic dressing. Frozen manuscript readiness B unchanged.
+
+**All-grade single-bracket leading-opening count (Track B, independent review pending):** [Greedy matching and Ehrhart certificate](manuscript-partial-color/MIXED-LEADING-EXACT-EHRHART-COUNT-2026-12-06.md) gives exact C(k)=54k³+106k²+50k−2 at n=8k, k≥1, and survivor upper 202k³−10k²−34k+3. Two-color forward greedy is exact by uncrossing; exact affine branch and intersection-vertex enumeration yields period dividing six, 26 planes and 183 candidates with denominators 1,2,3. Four counts per residue determine the cubic; 30 full grades through n=240, 16,303 exhaustive small multigraphs, 5,750 greedy minimum checks and 266,475 halfspace checks executed. Independently corroborates existing 101/128 asymptotic ceiling, not a stronger asymptotic result or full cut rank. No originality, manuscript readiness or physical-energy upgrade. Existing single-vacuum obstruction and scheduled receipt preserved.
 
 **Falsification controls:** transverse Maxwell, logarithmically soft spectra, hidden states, neutral transmission, coherent non-Abelian curvature, normalization/perimeter/rare relative effects, and magnetic sign cycles. Detailed derivations are dated; internal checks are not peer review.
