@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T06:59:42.935Z",
-  "finished_utc": "2026-12-06T07:05:15.585Z",
-  "base_commit": "8119b0689bf0cf7c22847b407e6cd7b4a800fbb8",
+  "started_utc": "2026-12-06T07:15:32.902Z",
+  "finished_utc": "2026-12-06T07:17:36.733Z",
+  "base_commit": "3a38ceb5651b78d365baef99814d1c2098baeea5",
   "disposition": "advance",
-  "priority": "Track B / exact full-family fixed-sector cut rank",
-  "summary": "Exact characteristic-zero mixed ranks 80,96,152 at n=48,56,64 in the S6-invariant sector. A noncrossing graph witness closes the grade-64 sampling shortfall; matching ceilings are reached, not assumed. No leading-rank or mass-gap claim.",
-  "verification": "Separate internal review of the graph-lift certificate and ceiling, degree-4 transvectant checks over 65519 for grades 48/56, and deterministic 152-column graph witness re-evaluation over 65519 at grade 64.",
+  "priority": "C/D1 / surviving compact isotropic neutral clusters",
+  "summary": "In the fully activated shared-edge two-square transfer, a logarithmically growing set of low Gaussian bidegree clusters is separated at a beta-power window. True odd face contrast has identically zero intra-cluster positive Bohr weight; a single face has O(beta^-1/3) low weight plus the original-period high tail.",
+  "verification": "Separate internal review of kinetic convention, algebraic separation, marked disk perturbation, parity, and balanced trace; 162,377 exact arithmetic checks.",
   "blockers": [
-    "Finite ranks do not prove uniform matching-relation exhaustion, the asymptotic survivor fraction, or physical energies."
+    "The adjacent actual two-cube limit already has repeated spatial frequencies and a non-scalar local number block. No full signed physical stress, growing-volume uniformity or inverse moment."
   ],
-  "next_step": "Resume Track A with actual connected isotropic neutral clusters; next Track B batch target a characteristic-zero estimate of the unmatched-kernel growth rather than more finite grades.",
+  "next_step": "Test whether the actual first neutral splitting commutes with the non-scalar local number operator in the first two-cube repeated-frequency band; use the complete compact correction rather than a bare Hessian.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TRIVIAL-MIXED-CUT-RANK-N48-N56-N64-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n48-n56.mjs",
-    "continuation/manuscript-partial-color/verify-trivial-mixed-cut-rank-n64-bracket-evaluation.mjs"
+    "continuation/2026-12-06-isotropic-two-square-soft-cluster-parity.md",
+    "continuation/verify-isotropic-two-square-soft-cluster-parity.mjs"
   ]
 }
