@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T00:59:38.286Z",
-  "finished_utc": "2026-12-06T01:00:51.994Z",
-  "base_commit": "641356bbc6e4077e80450469ad071be371e9d4cd",
+  "started_utc": "2026-12-06T01:15:45.928Z",
+  "finished_utc": "2026-12-06T01:17:11.410Z",
+  "base_commit": "b75ecbdb14b53e4fb7dbe880e263f7cfca819e9b",
   "disposition": "advance",
-  "priority": "Track B / exact full-family mixed rank",
-  "summary": "Improved the full 25-cut asymptotic survivor upper bound from 311/384 to 6561/8192 (80.0903%) with 3568 disjoint rational leading-opening cubes outside the cyclic union.",
-  "verification": "Independent enumeration reproduced 3568 eligible cubes. Exact vertex checks across all 64³ cubes and 3568 explicit midpoint graph checks; affine proof holds for all dilations and rank stability transfers to all grades.",
+  "priority": "C/D1",
+  "summary": "Proved an exact Gauss-projected girth-power gap bound and ambient covariance suppression between dense Wilson slabs at the original period, with just two physically shrinking clear gaps. One restored midpoint plaquette can already change its local marginal by TV tending to one.",
+  "verification": "Separate internal adversarial review checked graph support, cyclic sharpness, gauge projection and slab normalization; 8388 exact graph-subset checks in 108 comparator instances.",
   "blockers": [
-    "Exact limiting full-family rank remains open.",
-    "Frozen manuscript unchanged, readiness B; originality unresolved.",
-    "No implication for physical energies or Yang–Mills mass gap."
+    "Two fully kinetic gaps remain required; no restoration estimate for complete normalized stress source.",
+    "Inverse-5/2 moment and physical spectral threshold remain open."
   ],
-  "next_step": "Return to Track A actual dense magnetic dynamics at normalized source scale; future counting batch should seek an exact rank mechanism rather than infer equality from leading terms.",
+  "next_step": "Test signed source-specific response to restoring magnetic factors inside a clear cut; do not infer closeness from small deleted fraction.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/MIXED-LEADING-RATIONAL-CUBES-2026-12-06.md",
-    "continuation/manuscript-partial-color/verify-mixed-leading-rational-cubes.mjs"
+    "continuation/2026-12-06-wilson-periodic-gauss-girth-quiet-gaps.md",
+    "continuation/verify-wilson-periodic-gauss-girth-quiet-gaps.mjs"
   ]
 }
