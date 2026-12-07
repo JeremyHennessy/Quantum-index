@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T17:00:15.753Z",
-  "finished_utc": "2026-12-07T17:01:44.214Z",
-  "base_commit": "34062b1553d95cbd9135f0b68fa51d08b5b6a286",
+  "started_utc": "2026-12-07T17:15:01.503Z",
+  "finished_utc": "2026-12-07T17:16:15.808Z",
+  "base_commit": "850949b007de1f39d363534172cef44545c84ecb",
   "disposition": "advance",
-  "priority": "Track A C/D1: signed bridge balance in the coupled local model",
-  "summary": "A local balance and an explicit multiplication defect replace the spectator-dependent balance equation. The defect's same-period squared weight is quadratic in the controlled coupling cost, and a coupled two-spin comparator forces a linear defect amplitude.",
-  "verification": "Analytic oscillation contraction, exact split and first variation; 89,744 exact rational checks.",
+  "priority": "Track A C/D1: magnetic multiplication endpoint",
+  "summary": "The reversible product rule pays two increments and gives quadratic same-period low-common-energy weight for the literal compact Wilson endpoint plaquette, subject to the declared reference and coupling correction.",
+  "verification": "Analytic product rule and character calculation; 87,550 exact finite checks including a sharp unequal-energy comparator.",
   "blockers": [
-    "Native isotropic coupling, the exact physical stress normalization, high common energies and local endpoint propagation remain uncontrolled."
+    "Actual native stress normalization and a genuinely source-local coboundary remain unproved; detuning at high common energy is still open."
   ],
-  "next_step": "Pivot from buffer-constant refinements to a signed endpoint or contact cancellation estimate at low physical energies.",
+  "next_step": "Test a native signed combination for a local source-weighted coboundary without presupposing a spectral gap.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-local-balance-without-spectator-poisson.md",
-    "continuation/verify-wilson-local-balance-without-spectator-poisson.mjs"
+    "continuation/2026-12-07-wilson-magnetic-endpoint-coboundary-gain.md",
+    "continuation/verify-wilson-magnetic-endpoint-coboundary-gain.mjs"
   ]
 }
