@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T05:14:24Z",
-  "finished_utc": "2026-12-07T05:15:26Z",
-  "base_commit": "9ee89a06381eeca4d6aa7fad399b7a351d673020",
+  "started_utc": "2026-12-07T05:30:00Z",
+  "finished_utc": "2026-12-07T05:30:37Z",
+  "base_commit": "5795d57dae8393649761c97cf72833424f2fd5b3",
   "disposition": "advance",
-  "priority": "Track B / complete referee bound for full orbit separator",
-  "summary": "The generic characteristic-zero evaluation ranks at degrees 18 and 19 are exactly 719 and 720. The full S6 single-orbit separator degree 19 is optimal.",
-  "verification": "HMSV primary geometry, independent graded ordered-root module argument and alternation, and 259565 exact arithmetic checks.",
+  "priority": "Track A D1 / signed local source versus spatial average",
+  "summary": "Signed spatial averaging improves the ordered Wilson cube Gaussian positive shell by four powers; the matched local mark has nonvanishing soft-pair weight and lacks this cancellation.",
+  "verification": "Hermite all-occupation calculation, independent vacuum ground-transform check, common-energy positive sum, explicit singlet lower bound, 53736 exact and numerical fixture checks.",
   "blockers": [
-    "No leading invariant-sector rank constant or originality certification.",
-    "The full stress-trace moment and physical gap remain open."
+    "No source-weighted comparison at genuine joint compact refinement.",
+    "No native stress-trace moment, near-zero compact band control or physical gap."
   ],
-  "next_step": "Do not optimize full orbit separators further; attack the leading trivial-isotype rank, and keep Track A focused on Wilson-specific source-weighted propagation.",
+  "next_step": "Test source-weighted compact comparison for local off-diagonal magnetic transitions; do not infer local suppression from spatial averaging.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/OPTIMAL-SEGRE-ORBIT-SEPARATOR-DEGREE-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-optimal-segre-orbit-separator.mjs"
+    "continuation/2026-12-07-wilson-cube-global-local-signed-cancellation.md",
+    "continuation/verify-wilson-cube-global-local-signed-cancellation.mjs"
   ]
 }
