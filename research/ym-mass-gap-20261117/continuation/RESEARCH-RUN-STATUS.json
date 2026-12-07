@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T23:00:45.697Z",
-  "finished_utc": "2026-12-07T23:02:33.117Z",
-  "base_commit": "b88eddd69c88c716bd32d758e759e6949d7e933c",
+  "started_utc": "2026-12-07T23:15:17.543Z",
+  "finished_utc": "2026-12-07T23:16:36.037Z",
+  "base_commit": "730f8406552131eb34d4d9146a8febb9f7898f7b",
   "disposition": "falsified",
-  "priority": "Track A C/D1: ordinary integrated Wilson exterior association test",
-  "summary": "Exact one-link integration gives opposite pair-amplitude odds signs under orthogonal and aligned choices at the same Wilson coupling. Three orthogonal pairs have negative sign product, ruling out every independent binary order relabeling. The full local star thermal score has the corresponding nonzero leading responses.",
-  "verification": "Exact compact quartet-density identity and two analytic coefficient checks; 43005 integer geometry and monotonicity identities. No ambient decay estimate or external review.",
+  "priority": "Track A C/D1: sign-free packed conditional pair approximation",
+  "summary": "For the actual Wilson exterior a fixed thermal cell has Hellinger-squared loss at least c/β² against every slope-matched pair law with arbitrary separate retuning. The retained conditional joint law separates in variation when K/β² grows, including on fixed physical regions at logarithmic refinement.",
+  "verification": "Exact compact decimation, analytic thermal stencil and original-law packing argument, plus 19200 exact integer identities; no external review.",
   "blockers": [
-    "The ordinary retained exterior has both signs; no source-weighted ambient control of the complete physically normalized stress-trace response."
+    "Global unweighted closeness fails for this surrogate. No upper bound on original-period physically normalized stress-trace weight or actual exterior-mean propagation."
   ],
-  "next_step": "Find a source-weighted estimate for the actual separated partner under the retained exterior law without assuming association.",
+  "next_step": "Pivot from global approximations to an original-law signed source-weighted block comparison with separate covariance of retained means.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-integrated-star-mixed-signs.md",
-    "continuation/verify-wilson-integrated-star-mixed-signs.mjs"
+    "continuation/2026-12-07-wilson-packed-star-pair-separation.md",
+    "continuation/verify-wilson-packed-star-pair-separation.mjs"
   ]
 }
