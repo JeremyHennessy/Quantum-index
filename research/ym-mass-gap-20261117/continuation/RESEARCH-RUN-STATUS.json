@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T18:45:30.632Z",
-  "finished_utc": "2026-12-07T18:46:44.089Z",
-  "base_commit": "7bd4eb00874ada7f6d05d6151c5c760b208f9c1b",
+  "started_utc": "2026-12-07T18:59:25.985Z",
+  "finished_utc": "2026-12-07T19:00:34.101Z",
+  "base_commit": "06b6c5bc149dfd5fcaa7549a6b6a582eca803074",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual paired exterior source reduction",
-  "summary": "Exact compact conditioning and marked-action moments yield a volume-uniform second-order thermal expansion of the retained commutator mean. A two-link exact factorization keeps both correlated exterior fields.",
-  "verification": "Analytic second-moment tensor, good/bad original-law estimate and conditional factorization; 34,879 exact quaternion and reciprocal coefficient assertions.",
+  "priority": "Track A C/D1: signed actual compact source cancellation",
+  "summary": "The leading quadratic exterior of a six-staple compact commutator star is removable with linear plaquettes exactly for additive pair coefficients; a symmetric corrected diagnostic leaves an exact leading exterior quartic.",
+  "verification": "Analytic compact quaternion identities, true-law moments and graph Laplacian criterion; 11,206 exact arithmetic assertions.",
   "blockers": [
-    "No spatial decay bound on the joint retained exterior terms and no identification with the full normalized native trace."
+    "No native-source star decomposition or physical connected bound. The quartic can retain free Gaussian signals."
   ],
-  "next_step": "Test the mixed retained quadratic and quartic response against the actual signed native stencil at fixed separation, without converting a thermal error into physical accuracy.",
+  "next_step": "Screen an actual signed native star decomposition with the four-point obstruction or obtain a genuinely separated exterior estimate for a corrected source.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-paired-retained-commutator-expansion.md",
-    "continuation/verify-wilson-paired-retained-commutator-expansion.mjs"
+    "continuation/2026-12-07-wilson-signed-star-quadratic-cancellation.md",
+    "continuation/verify-wilson-signed-star-quadratic-cancellation.mjs"
   ]
 }
