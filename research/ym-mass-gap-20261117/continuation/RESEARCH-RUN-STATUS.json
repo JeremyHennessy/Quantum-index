@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T04:45:34Z",
-  "finished_utc": "2026-12-07T04:46:29Z",
-  "base_commit": "13ffad07f33cc5d6f5bd3e2a44f64733f4fbd388",
-  "disposition": "advance",
-  "priority": "C/D1 / bare signed 3+1-dimensional source shell",
-  "summary": "Actual signed spatial and temporal Wilson step insertion satisfies an ordered compact open-cube thermal shell bound O(h^-8) at resolution 1/h; proper curl and Gauss constraints are kept.",
-  "verification": "Exact transverse mode and gradient split, marked compact weak limit, positive period kernel, and 317823 finite checks; no external review.",
+  "started_utc": "2026-12-07T05:00:25Z",
+  "finished_utc": "2026-12-07T05:01:43Z",
+  "base_commit": "cbdf320b3b6559e6d4fb3a474873e5e52be96d45",
+  "disposition": "falsified",
+  "priority": "C/D1 / unweighted compact comparison shortcut",
+  "summary": "Even isospectral positive transfers with a common vacuum and uniformly small vacuum response can create Θ(h²δ²) weight on an interior original-period shell for the same scalar mark.",
+  "verification": "Exact positive matrix and two-state rotation calculation, plus 931 finite diagnostics.",
   "blockers": [
-    "Maxwell mechanism is compatible with the bound.",
-    "Native normalization, correlated retained means, joint compact logarithmic coupling and arbitrarily small thermal gaps remain unpaid."
+    "Comparator is not compact Wilson; no conclusion about the actual compact perturbation rate.",
+    "No normalized excited-band source overlap bound or native stress result."
   ],
-  "next_step": "Check whether any controlled source-weighted comparison through compact refinement retains the h^-8 scale, or establish a quantitative obstruction.",
+  "next_step": "Target a Wilson-specific, centered two-mark comparison; retain original-period excited-band information instead of only spectrum, vacuum or unweighted operator accuracy.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-open-cube-signed-action-soft-shell.md",
-    "continuation/verify-wilson-open-cube-signed-action-soft-shell.mjs"
+    "continuation/2026-12-07-isospectral-positive-transfer-thermal-shell-instability.md",
+    "continuation/verify-isospectral-positive-transfer-thermal-shell-instability.mjs"
   ]
 }
