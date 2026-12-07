@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T18:29:23.097Z",
-  "finished_utc": "2026-12-07T18:31:17.754Z",
-  "base_commit": "1d50bee6b5759eaa4d03c1fa0c587fd69b48238b",
+  "started_utc": "2026-12-07T18:45:30.632Z",
+  "finished_utc": "2026-12-07T18:46:44.089Z",
+  "base_commit": "7bd4eb00874ada7f6d05d6151c5c760b208f9c1b",
   "disposition": "advance",
-  "priority": "Track B: coupled-cut certificate and filtration",
-  "summary": "Independent mathematical review supports the stronger bound. Row-wise Newton interpolation gives a new cumulative rank envelope and bounds selected-order jet uncertainty by s².",
-  "verification": "Reconstructed characteristic-zero sumset argument with prior cut checks and progression transfer; 136,990 exact arithmetic assertions.",
+  "priority": "Track A C/D1: actual paired exterior source reduction",
+  "summary": "Exact compact conditioning and marked-action moments yield a volume-uniform second-order thermal expansion of the retained commutator mean. A two-link exact factorization keeps both correlated exterior fields.",
+  "verification": "Analytic second-moment tensor, good/bad original-law estimate and conditional factorization; 34,879 exact quaternion and reciprocal coefficient assertions.",
   "blockers": [
-    "Exact growing filtration and the overlap of distinct coupled families remain open; readiness B unchanged."
+    "No spatial decay bound on the joint retained exterior terms and no identification with the full normalized native trace."
   ],
-  "next_step": "Return to the actual signed Wilson exterior propagation. On Track B, test saturation of the row-wise envelope in the actual geometry.",
+  "next_step": "Test the mixed retained quadratic and quartic response against the actual signed native stencil at fixed separation, without converting a thermal error into physical accuracy.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COUPLED-JET-SUMSET-REFEREE-AND-ENVELOPE-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-coupled-jet-filtration-envelope.mjs"
+    "continuation/2026-12-07-wilson-paired-retained-commutator-expansion.md",
+    "continuation/verify-wilson-paired-retained-commutator-expansion.mjs"
   ]
 }
