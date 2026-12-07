@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T07:45:16.146Z",
-  "finished_utc": "2026-12-07T07:46:50.801Z",
-  "base_commit": "1e2fcb4ae73fbab077c6b16b5bdc7f91b2a543d5",
+  "started_utc": "2026-12-07T07:59:41.137Z",
+  "finished_utc": "2026-12-07T08:01:06.591Z",
+  "base_commit": "30a3811ed145a6075029e5257a75786f8c79c57f",
   "disposition": "advance",
-  "priority": "Track A C/D1 / source-scale local seam comparison",
-  "summary": "Paid full-temporal-plane softening at the original local signed covariance scale in the ordered filled cube; a pure curl control attains the relative 1/h effect.",
-  "verification": "Exact resolvent and direct rational comparison (9600 identities); analytical marked-leg mode sums and reflected Parseval lower bound.",
+  "priority": "Track A C/D1 / cumulative coherent time-plane loss",
+  "summary": "Joint source-local upper S/h for all softened steps and a matching pure-curl lower: positive-density changes can retain a leading-order effect.",
+  "verification": "21720 exact rational chain equations, Wronskians and derivative signs plus analytic uniform low-mode slope and multi-plane resolvent proof.",
   "blockers": [
-    "Connected non-Gaussian response estimates at logarithmic physical refinement are not established.",
-    "No native periodic stress or invariant spectral moment conclusion."
+    "Original physical signed stress might cancel; the native compact connected response at logarithmic coupling is not paid.",
+    "No physical inverse moment or mass gap."
   ],
-  "next_step": "Investigate actual compact connected source-to-seam response and pivot away from Gaussian mode estimates if physical normalization cannot be retained.",
+  "next_step": "Change mechanism from Gaussian replacement: test genuinely compact connected response or a different interacting compression estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-local-source-soft-plane-comparison.md",
-    "continuation/verify-cube-local-source-soft-plane-comparison.mjs"
+    "continuation/2026-12-07-cube-dense-soft-planes-local-source.md",
+    "continuation/verify-cube-dense-soft-planes-local-source.mjs"
   ]
 }
