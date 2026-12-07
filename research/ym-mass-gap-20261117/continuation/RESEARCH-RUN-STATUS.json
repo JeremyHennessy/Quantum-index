@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T20:30:28.156Z",
-  "finished_utc": "2026-12-07T20:31:44.087Z",
-  "base_commit": "63ed7fa7ca722b392eaa21d91f9dacac09a0f778",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: matched spatial/temporal derivative",
-  "summary": "Separated the native Wilson-vs-power derivative error with a uniform all-label weight; explicit strictly positive stochastic comparator defeats generic cancellation even of the combined spatial and temporal derivative.",
-  "verification": "Source form comparison, exterior-power convexity and exact rational plus numerical checks (8196).",
+  "started_utc": "2026-12-07T20:44:41.255Z",
+  "finished_utc": "2026-12-07T20:46:16.667Z",
+  "base_commit": "2b684eb756d2b7ae804c1ceeac442cdc7e01fae8",
+  "disposition": "advanced",
+  "priority": "Track B: shifted coupled-family overlap",
+  "summary": "Independently confirmed the new separated-family counting certificate. A common rational chart proves fixed-residual directness even for adjacent shifts and exact rank of all rational prefactors.",
+  "verification": "Characteristic-zero factorization and exact degree proof plus 2966 modular checks.",
   "blockers": [
-    "Wilson-specific magnetic/exterior mechanism and full signed physical source remain open."
+    "The rational-prefactor syzygies may not preserve the actual exponent supports and high-jet order. Whole mixed rank and scientific originality remain open."
   ],
-  "next_step": "Pivot from unnormalized vacuum-offset manipulations. Advance the manuscript cross-family rank check next; in Track A return to an actual source-specific magnetic/exterior identity.",
+  "next_step": "Impose the explicit opposing-triangle ideal on cross-family syzygies to determine which lift without changing support. Return the next primary cycle to actual four-dimensional neutral response.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-matched-power-noncommuting-defect.md",
-    "continuation/verify-wilson-matched-power-noncommuting-defect.mjs"
+    "continuation/manuscript-partial-color/COUPLED-FAMILY-RATIONAL-OVERLAP-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-coupled-family-rational-overlap.mjs"
   ]
 }
