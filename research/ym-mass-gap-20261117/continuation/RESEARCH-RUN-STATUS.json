@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T00:29:58.128325+00:00",
-  "finished_utc": "2026-12-07T00:31:22.214Z",
-  "base_commit": "0a0ac22aded85ef595760eaa1d67080a37eb472e",
+  "started_utc": "2026-12-07T00:44:37.886339+00:00",
+  "finished_utc": "2026-12-07T00:45:38.298Z",
+  "base_commit": "97c8b9225fe88a8932c724644f9882f7d4c25eb6",
   "disposition": "advance",
-  "priority": "C/D1 / actual even spatial and temporal score balance",
-  "summary": "The spatial score has a divergent first even soft-line lattice inverse-fifth cost; subtracting the kinetic score suppresses the same cost to order √λ in the same actual compact regime.",
-  "verification": "Independent direct-kernel and squeezed-vacuum derivations, 12,720 exact rational cases, joint compact chart and separated-cluster comparison.",
+  "priority": "C/D1 / leading even compact split-doublet parameter restriction",
+  "summary": "The global spatial-minus-temporal source has twice the leading spatial split-doublet coefficient; cancellation of the soft vacuum line does not independently cancel this compact response.",
+  "verification": "Exact physical transfer reparameterization and independent common-score identity; 32,400 arithmetic checks, 6,016 nonzero controls.",
   "blockers": [
-    "Same-cluster compact even lines and high common energies not paid.",
-    "No justified native stress balance or physical separation control."
+    "Whether the uniform spatial direction is transverse at the actual fixed positive shape is unresolved.",
+    "No native scalar source identification, general same-cluster/high-energy bound, or physical-scale control."
   ],
-  "next_step": "Test the even split-cluster response or identify the native temporal/spatial combination before transporting the estimate.",
+  "next_step": "Compute the first nontrivial uniform spatial transverse coefficient or pivot to the independently prescribed native source.",
   "evidence_paths": [
-    "continuation/2026-12-07-compact-crossing-even-balanced-line.md",
-    "continuation/verify-compact-crossing-even-balanced-line.mjs"
+    "continuation/2026-12-07-compact-crossing-even-doublet-balance.md",
+    "continuation/verify-compact-crossing-even-doublet-balance.mjs"
   ]
 }
