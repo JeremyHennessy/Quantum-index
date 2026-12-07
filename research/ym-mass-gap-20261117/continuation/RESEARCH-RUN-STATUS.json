@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T09:00:41.157Z",
-  "finished_utc": "2026-12-07T09:02:45.667Z",
-  "base_commit": "742e36c7191330cfab7d4f514edcd9474b22e5ff",
+  "started_utc": "2026-12-07T09:15:24.424Z",
+  "finished_utc": "2026-12-07T09:17:17.553Z",
+  "base_commit": "34bea90ce38f55028538506273655d5d345d9a32",
   "disposition": "advance",
-  "priority": "Track A C/D1 / exact buffered magnetic action response",
-  "summary": "The exact connected native end action response of a compact Wilson tube survives arbitrarily many full-strength interior magnetic pulses separated by deep kinetic buffers; the leading term is multiplied by the exact tilted variance at each pulse, with a logarithmic relative error O(sum q_i).",
-  "verification": "Exact additive compound, Gram determinant and positive summable path bounds; 17,556 exact and 12,780 numerical independent checks.",
+  "priority": "Track A C/D1 / contiguous near-isotropic magnetic product",
+  "summary": "Relative normalized action-covariance estimate with all interior magnetic plaquettes present in one-square compact Wilson blocks, permitting noncommuting time-inhomogeneous steps and charging second-order drift after exact projected one-step factors.",
+  "verification": "Uniform compact one-step kernel argument, two independent product estimates for ordinary and paired channels, exact centering; 944 fixture checks.",
   "blockers": [
-    "Contiguous dense magnetic blocks do not satisfy the buffer hypothesis.",
-    "The full native signed stress trace and physical inverse moment remain unproved."
+    "The known reference separation is only for a single spatial square.",
+    "Genuine growing transverse geometry, periodic common-energy source and physical inverse moment remain unpaid."
   ],
-  "next_step": "Seek a source-relative bound in a contiguous magnetic block, without inserting artificial internal buffers.",
+  "next_step": "Test adjacent coupled spatial plaquettes or pivot to a genuine growing collective geometry; do not optimize the fixed-square exponent.",
   "evidence_paths": [
-    "continuation/2026-12-07-native-wilson-buffered-magnetic-pulses.md",
-    "continuation/verify-native-wilson-buffered-magnetic-pulses.mjs"
+    "continuation/2026-12-07-native-wilson-contiguous-magnetic-block.md",
+    "continuation/verify-native-wilson-contiguous-magnetic-block.mjs"
   ]
 }
