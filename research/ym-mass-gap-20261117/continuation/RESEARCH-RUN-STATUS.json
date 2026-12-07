@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T06:15:06Z",
-  "finished_utc": "2026-12-07T06:20:19Z",
-  "base_commit": "ec4587d66f97ad0ab311a1e6a9d026b652926e92",
+  "started_utc": "2026-12-07T06:31:48.194Z",
+  "finished_utc": "2026-12-07T06:33:19.041Z",
+  "base_commit": "ad706b5000423f93ccbbcb5696479898056de811",
   "disposition": "advance",
-  "priority": "Track B / actual mixed leading-opening cancellation",
-  "summary": "Exact leading jet span for a single Plücker exchange. Opposing tails need m≥n−2K and cannot cover a previously uncertified pure exchange at the quarter cutoff.",
-  "verification": "Vandermonde and signature proofs, 3872 exact checks, and a scalable example that adds no global opening.",
+  "priority": "Track A C/D1 / retained coherent endpoint means",
+  "summary": "Exact conditional and mixed vacuum-relative boundary response; one prescribed soft-mode pin mixture has a sharp fourth-moment contribution on the marked source scale.",
+  "verification": "Independent regression/recurrence and two Wick computations, 74074 exact rational checks, and analytic mode and sign lower bounds.",
   "blockers": [
-    "No new global leading opening or leading rank constant.",
-    "Readiness B and no change to the physical mass-gap obligations."
+    "No bound on this weighted fourth moment under the natural interacting Wilson exterior.",
+    "Only the fixed-geometry compact then growing Gaussian order is controlled; no native stress trace or gap."
   ],
-  "next_step": "Search partial tails or multi-exchange minors escaping the existing opening region; return Track A to an interacting normalized boundary estimate.",
+  "next_step": "Test a Wilson-specific weighted exterior estimate or a conditioned decomposition that charges coherent mean covariance at fixed physical separation; do not repeat flat pin comparisons.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-TAIL-PLUCKER-EXCHANGE-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-two-tail-plucker-exchange.mjs"
+    "continuation/2026-12-07-cube-coherent-endpoint-vacuum-error.md",
+    "continuation/verify-cube-coherent-endpoint-vacuum-error.mjs"
   ]
 }
