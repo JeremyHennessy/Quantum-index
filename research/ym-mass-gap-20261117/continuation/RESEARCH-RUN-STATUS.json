@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T11:14:37.361Z",
-  "finished_utc": "2026-12-07T11:17:11.367Z",
-  "base_commit": "09776dad45487650ac36f3a7161515b172d16b9d",
+  "started_utc": "2026-12-07T11:29:45.991Z",
+  "finished_utc": "2026-12-07T11:31:09.888Z",
+  "base_commit": "da9ae1e29c8199cd5d053227f8990d49a55cf8b7",
   "disposition": "advance",
-  "priority": "Track B: manuscript single-exchange counting",
-  "summary": "Reduced the certified-pure opposing family to the last jet, with a simple all-grade exterior-pair certificate subregion and no failing last jet in seven tested grades.",
-  "verification": "Exact residual degree and monotone forward-reservation proof plus 359,760 endpoint, 849,000 earlier and 210,600 outsider checks.",
+  "priority": "C/D1: physical-source comparison in a soft thermal strip",
+  "summary": "Proved the original-period inverse-fifth acoustic logarithm survives the infimum over all scalar native spatial/temporal balances; gave an ordered compact lower bound uniform in the choice of scalar.",
+  "verification": "Exact Gauss-twist weighted variance, compact cutoff Schur-complement continuity, and 41,607 independent quadrature and tuning checks.",
   "blockers": [
-    "Need all-grade endpoint certificate outside the sufficient exterior-pair inequality",
-    "Different-family cancellations and originality remain open"
+    "No compact estimate uniform in width and original period",
+    "No bound on four-dimensional physical stress trace or invariant mass"
   ],
-  "next_step": "Return to primary physical estimates; next manuscript batch prove or falsify remaining endpoint feasibility without just increasing grades.",
+  "next_step": "Pivot from scalar tunings toward a source-relative seam or genuine joint physical geometry; retain this as a negative control.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PURE-CERTIFIED-LAST-JET-REDUCTION-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-pure-certified-last-jet.mjs"
+    "continuation/2026-12-07-acoustic-wilson-optimal-thermal-balance.md",
+    "continuation/verify-acoustic-wilson-optimal-thermal-balance.mjs"
   ]
 }
