@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T06:44:26.570Z",
-  "finished_utc": "2026-12-07T06:45:52.263Z",
-  "base_commit": "395e18d448aefe728227c4b33273cb0abe65d0aa",
+  "started_utc": "2026-12-07T07:00:12.164Z",
+  "finished_utc": "2026-12-07T07:01:38.669Z",
+  "base_commit": "074f37085f105d64a6e1d27eb920576b8f4fd411",
   "disposition": "advance",
-  "priority": "Track A C/D1 / natural Wilson endpoint means",
-  "summary": "The actual Haar-integrated open compact transfer yields a correlated endpoint Gaussian law in the ordered filled-cube limit. Derived the weighted fourth moment and paid both covariance terms on the local vacuum scale.",
-  "verification": "226226 exact rational identities and independent Schur/precision derivations; analysis provides the uniform Gaussian width and buffer estimate.",
+  "priority": "Track A C/D1 / joint compact relative remainder",
+  "summary": "Actual open Wilson local signed covariance is jointly compared at its own scale when β≥R^40; the proof does not reach physical logarithmic refinement.",
+  "verification": "Exact ordered path swaps and independent chain check (390623 assertions); analytical compact tail, local Gaussian moments and normalized comparison.",
   "blockers": [
-    "Only ordered compact then growing Gaussian limit; no uniform compact relative bound.",
-    "Open preparation is not the periodic exterior or complete normalized stress source."
+    "Global Taylor comparison cannot pay source-scale errors at physical logarithmic coupling.",
+    "Free-time open state and bare anisotropy mark do not identify the periodic normalized physical stress."
   ],
-  "next_step": "Require a quantitative source-scale compact remainder under a joint refinement before further boundary work, or pivot independently of free-mode covariance.",
+  "next_step": "Pivot from global Taylor replacement to a localized interacting relative estimate after the next substantive manuscript batch.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-free-wilson-endpoint-moments.md",
-    "continuation/verify-cube-free-wilson-endpoint-moments.mjs"
+    "continuation/2026-12-07-cube-joint-compact-local-source-bound.md",
+    "continuation/verify-cube-joint-compact-local-source-bound.mjs"
   ]
 }
