@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Exact single-family jet filtration, Dec 7:** [Opposing triangles](EXACT-OPPOSING-TRIANGLE-JET-RANKS-2026-12-07.md) proves the entire degree-filtered rank, removes the former s² uncertainty, and gives a slightly sharper additive ceiling. Whole mixed rank and originality remain open; frozen paper and readiness B unchanged.
+
 **Coupled-jet internal referee, Dec 7:** [Referee and envelope](COUPLED-JET-SUMSET-REFEREE-AND-ENVELOPE-2026-12-07.md) supports the stronger numerical decrement and provides a cumulative Newton interpolation bound with at most s² uncertainty at the selected order. No full leading-rank result, scientific priority, or readiness change.
 
 **Fixed relations and all-grade rank transfer, Dec 7:** [Dilation audit](MOVING-COX-POWERS-DILATION-AUDIT-2026-12-07.md) explains why Dinh–Hà's polynomial comparison does not compute the Cox quotient and proves bounded-gap grade transfer for the actual rank without moving individual witnesses. Recovers the existing all-grade strict ceiling; no limit, independent originality, or readiness change.

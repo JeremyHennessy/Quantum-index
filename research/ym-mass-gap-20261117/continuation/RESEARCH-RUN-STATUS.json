@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T19:15:47.237Z",
-  "finished_utc": "2026-12-07T19:16:54.095Z",
-  "base_commit": "9973cef42110a0345223cc920c7ffdd4c164cf6d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: spectral falsification of the corrected-star mechanism",
-  "summary": "The smooth symbol of the quadratic-cancelled star cannot cancel between different axes except by using the local opposite-face odd directions. Every nonzero even symbol has strictly positive free transverse soft four-photon weight.",
-  "verification": "Exact sign and axis algebra, transverse spanning proof and soft scaling; 1,046 arithmetic assertions.",
+  "started_utc": "2026-12-07T19:30:00Z",
+  "finished_utc": "2026-12-07T19:31:41.837Z",
+  "base_commit": "399d59bf142fe0c17b142ff07a55bdf07fa17832",
+  "disposition": "advanced",
+  "priority": "Track B: exact opposing-triangle filtration",
+  "summary": "Proved the entire degree-filtered evaluation rank for the two exponent triangles. Explicit coprime leading forms attain the previously unproved Newton envelope; not a complete mixed-cut rank.",
+  "verification": "Characteristic-zero finite-difference and coprimeness proof; 3490 exact and modular-rank assertions. Separate mathematical referee pending.",
   "blockers": [
-    "No representation of the actual complete normalized trace in these stars, and no interacting separated exterior bound."
+    "Cross-family overlap and complete leading mixed rank remain open.",
+    "Scientific originality remains unresolved; no progress claimed on physical trace weight."
   ],
-  "next_step": "Pivot from optimizing corrected-star cancellations to an interacting joint-exterior mechanism or primary-source identity; continue manuscript rank saturation in its designated batch.",
+  "next_step": "Analyze the overlap of different coupled families using their explicit vanishing ideals; do not further tune the small decrement. Return the primary batch to the unpaid interacting exterior/source estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-maxwell-corrected-star-soft-four-particle.md",
-    "continuation/verify-maxwell-corrected-star-soft-four-particle.mjs"
+    "continuation/manuscript-partial-color/EXACT-OPPOSING-TRIANGLE-JET-RANKS-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-opposing-triangle-jet-ranks.mjs"
   ]
 }
