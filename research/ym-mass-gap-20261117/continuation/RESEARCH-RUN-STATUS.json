@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T08:14:35.072Z",
-  "finished_utc": "2026-12-07T08:18:59.513Z",
-  "base_commit": "d26a4a9a341f5213cda69dfdd499578abda0f55c",
-  "disposition": "advance",
-  "priority": "Track B / global pair transport beyond the base pairing",
-  "summary": "Exhibited linearly many single-exchange jets missed by both base pairs but certified by another pair, and proved an all-grade outer-pair subcase.",
-  "verification": "Exact scaled witness and prefix proofs; 878670 enumerated finite jets with global pair certificates, plus 18672 independent scalable arithmetic checks.",
+  "started_utc": "2026-12-07T08:30:00Z",
+  "finished_utc": "2026-12-07T08:33:27.012Z",
+  "base_commit": "b1794f2bb270673498469e48cc19820d90d6db15",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / connected Wilson price response",
+  "summary": "Exact compact Wilson tube with the same fixed end-plaquette mark has nonmonotone connected covariance under stronger temporal prices. The sign is exact for a single temporal price at zero interior magnetic price; finite relative nonmonotonicity survives long tubes with uniformly bounded positive interior magnetic price.",
+  "verification": "Exact character and covariance proof, rational enclosures, independent series and character quadrature, 134 checks.",
   "blockers": [
-    "Remaining pair configurations not proved universally; no new global rank.",
-    "Manuscript originality and readiness unchanged."
+    "Anisotropic open tube and end-weight deletion mark are not the native stress trace.",
+    "No physical inverse-moment or retained exterior-mean bound."
   ],
-  "next_step": "Return Track A to genuinely compact connected response. For Track B solve remaining inner-pair transport or pivot to multi-exchange.",
+  "next_step": "Test a genuine signed local action insertion and seek a quantitative centered response rather than transfer positivity.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/BASE-PAIR-TRANSPORT-SHORTCUT-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-base-pair-transport-shortcut.mjs"
+    "continuation/2026-12-07-compact-wilson-connected-price-reversal.md",
+    "continuation/verify-compact-wilson-connected-price-reversal.mjs"
   ]
 }
