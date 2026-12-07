@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T02:00:04.190413+00:00",
-  "finished_utc": "2026-12-07T02:01:44.758Z",
-  "base_commit": "9cd51d66c5ab99df03181379fd385f0f83fe4231",
-  "disposition": "advance",
-  "priority": "Track B / exact site-singlet seam attribution and whole-band separation",
-  "summary": "The closest precedent measures chosen site singlets, not merely the total Gauss projector. Its seam algebra and cut-adapted probabilities are credited; identical loss at every period and identical simple spectrum were shown insufficient for whole-band control.",
-  "verification": "Primary sections re-read; exact crossing-cut and positive Gram-block countercontrols; 42010 arithmetic checks.",
+  "started_utc": "2026-12-07T02:14:37.644766+00:00",
+  "finished_utc": "2026-12-07T02:16:16.886Z",
+  "base_commit": "84e157f08fa964314a4cc265412cdf1b88564f1a",
+  "disposition": "falsified",
+  "priority": "C/D1 / fully magnetized isotropic local seam comparison",
+  "summary": "A local original-period lag difference retains a positive width⁻² thermal-vacuum correction on fully magnetized compact isotropic SU(2) strips; plateau subtraction cannot make the anisotropic exponential comparison uniform over this geometry.",
+  "verification": "Twisted image sum, monotonic Haar average, Wick and marked compact chart; 135 numerical diagnostics.",
   "blockers": [
-    "Exhaustive priority for the actual Wilson whole-band angle and signed-window estimate remains unresolved.",
-    "The mathematical note does not imply an interacting physical mass gap."
+    "No joint compact logarithmic-coupling limit or fully four-dimensional, physically-normalized scalar estimate.",
+    "A polynomial lag-error route to spectral resolution needs a more stable filter or additional interacting input."
   ],
-  "next_step": "Audit the Wilson-specific marked midpoint proof against its closest heat-trace and chessboard precedents; keep the frozen wording unchanged pending the complete review.",
+  "next_step": "Test whether a localized spectral comparison has manageable amplification for polynomial thermal seam errors, without borrowing a vacuum gap.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/SITE-SINGLET-SEAM-DOES-NOT-IMPLY-DELETION-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-site-singlet-seam-does-not-imply-deletion.mjs"
+    "continuation/2026-12-07-isotropic-local-thermal-seam-lag-obstruction.md",
+    "continuation/verify-isotropic-local-thermal-seam-lag-obstruction.mjs"
   ]
 }
