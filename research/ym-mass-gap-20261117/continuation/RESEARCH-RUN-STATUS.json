@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T13:45:06.054Z",
-  "finished_utc": "2026-12-07T13:46:30.224Z",
-  "base_commit": "c37dbc204ff8d8a7ccbc6721ea4f596ccd27d897",
+  "started_utc": "2026-12-07T14:00:03.976Z",
+  "finished_utc": "2026-12-07T14:01:39.257Z",
+  "base_commit": "112eb3fa4ece74c2b39e14175c1dddbbf65495db",
   "disposition": "advance",
-  "priority": "C/D1: dense intervening Wilson block",
-  "summary": "Sharp h^-4 covariance for bounded even separated singleton marks survives any even convex action on the full ordered intervening block, by dimension-free projected moment control.",
-  "verification": "Prékopa marginal theorem and Gaussian regression/Hermite proof; 154 independent numerical consistency checks.",
+  "priority": "C/D1: source-precise joint compact comparison",
+  "summary": "Conservative joint compact Wilson vacuum limit recovers h^-4 covariance for actual bounded spatial marks with an explicit beta error smaller than the covariance.",
+  "verification": "Deterministic cutoff, kernel telescope and vacuum comparison; 386 numerical scale checks. Formal internal referee beyond this derivation pending.",
   "blockers": [
-    "Actual native nonconvex exterior not compared to the class",
-    "No simultaneous compact refinement or full normalized stress inverse moment"
+    "Window remains physically shrinking at logarithmic coupling",
+    "Full native stress normalization, physical timing and actual inverse moment remain open"
   ],
-  "next_step": "Pivot to an interacting source-specific comparison or physical transfer estimate rather than further ordered Gaussian rank expansion.",
+  "next_step": "Find a source-local comparison removing the volume cost, or pivot to interacting physical transfer rather than edit the microscopic cutoff exponent.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-dense-convex-exterior.md",
-    "continuation/verify-acoustic-wilson-dense-convex-exterior.mjs"
+    "continuation/2026-12-07-acoustic-wilson-joint-compact-vacuum-window.md",
+    "continuation/verify-acoustic-wilson-joint-compact-vacuum-window.mjs"
   ]
 }
