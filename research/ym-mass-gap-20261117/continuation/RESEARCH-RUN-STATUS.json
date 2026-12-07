@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T03:15:56.053Z",
-  "finished_utc": "2026-12-07T03:16:35.140Z",
-  "base_commit": "bb167e08a8d7525c6cdfe6ab85a911c7ddf01453",
-  "disposition": "advance",
-  "priority": "C/D1 / unmodified local strip with logarithmically longer period",
-  "summary": "The actual common singlet projection cancels first thermal order; the unmodified local mark has a sharp h⁻⁴ exp(−2Nε₁) long-lag seam error, paying the fifth-inverse shell above the stated logarithmic-period threshold in the ordered strip limit.",
-  "verification": "Second-order exact Haar expansion, dominated winding estimates, marked compact diagonal transfer and 54 diagnostics.",
+  "started_utc": "2026-12-07T03:30:12.590Z",
+  "finished_utc": "2026-12-07T03:30:45.847Z",
+  "base_commit": "b99892f5201fc669cf273eaccbad320220919dae",
+  "disposition": "falsified",
+  "priority": "C/D1 / uniform singlet cancellation with shared-root spectators",
+  "summary": "Many unmeasured actual Wilson strips sharing one Gauss projection tilt the angle law and restore the first thermal power at an unchanged local source after plateau subtraction.",
+  "verification": "Exact one-vertex factorization, uniform tilted-Haar convergence and Wick expansion; 18 diagnostics.",
   "blockers": [
-    "No uniform joint compact coupling, volume, and period estimate.",
-    "Seam accuracy is not a native stress spectral bound."
+    "Growing root degree is not a hypercubic embedding.",
+    "Need physically normalized, source-resolved control of collective spectators at bounded degree."
   ],
-  "next_step": "Test whether leading projected thermal order stays source-controlled in a broader interacting geometry, without importing the strip clock.",
+  "next_step": "Address shared low-mode transmission at fixed degree rather than assume uniform first-order Haar cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-07-isotropic-logarithmic-period-seam-threshold.md",
-    "continuation/verify-isotropic-logarithmic-period-seam-threshold.mjs"
+    "continuation/2026-12-07-isotropic-rooted-strips-spectator-thermal-order.md",
+    "continuation/verify-isotropic-rooted-strips-spectator-thermal-order.mjs"
   ]
 }
