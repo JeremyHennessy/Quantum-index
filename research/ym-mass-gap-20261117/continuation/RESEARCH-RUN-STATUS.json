@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T03:45:41.703Z",
-  "finished_utc": "2026-12-07T03:46:22.219Z",
-  "base_commit": "70a4f7bcee3f1bdae2afb870c1191503b07fc689",
+  "started_utc": "2026-12-07T04:00:00Z",
+  "finished_utc": "2026-12-07T04:00:43Z",
+  "base_commit": "97c3fa0417b87a9e85ebaeca16e3c64d4533c43e",
   "disposition": "falsified",
-  "priority": "C/D1 / bounded-degree gauge spectator control",
-  "summary": "Actual compact Wilson degree-four graphs transmit the collective thermal bias through free bridges; large root valence is not necessary in the ordered regime.",
-  "verification": "Exact finite-coupling character-kernel factorization, Markov synchronization, projected one-mode winding and 49 diagnostics.",
+  "priority": "Track B / midpoint versus site-measurement prior art",
+  "summary": "Identical complete site laws and positive reflection-compatible transfers fail to identify even scalar midpoint rarity; original Wilson split still required.",
+  "verification": "Primary theorem-locator comparison, analytic two-factor and spectral proofs, 1386 exact integer checks with explicit path enumeration.",
   "blockers": [
-    "Blank bridges are not dense magnetic corridors.",
-    "Fixed petal clock and ordered limit do not identify native four-dimensional low-weight behavior."
+    "The comparator is not a Wilson model and cannot replace bounds at the genuine Wilson midpoint.",
+    "Originality is unconfirmed; normalized physical stress response remains open."
   ],
-  "next_step": "Test a genuinely magnetized bridge before attributing this effect to any physical four-dimensional exterior.",
+  "next_step": "Return to Track A; test whether the bounded-degree spectator mechanism survives with no magnetically blank connecting links.",
   "evidence_paths": [
-    "continuation/2026-12-07-bounded-degree-wilson-bridge-tree-spectator.md",
-    "continuation/verify-bounded-degree-wilson-bridge-tree-spectator.mjs"
+    "continuation/manuscript-partial-color/SITE-CHESSBOARD-VS-MIDPOINT-RARITY-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-site-chessboard-vs-midpoint-rarity.mjs"
   ]
 }
