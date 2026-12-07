@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T23:45:09.176915+00:00",
-  "finished_utc": "2026-12-06T23:46:37.379Z",
-  "base_commit": "affce5fe5365727d177ad7eef97838d71ea2f6d4",
+  "started_utc": "2026-12-06T23:59:27.851744+00:00",
+  "finished_utc": "2026-12-07T00:01:59.591Z",
+  "base_commit": "69ffafe874418316d5e3d0f579fac6c0b6988bae",
   "disposition": "advance",
-  "priority": "Track A / C,D1 actual central temporal Wilson source overlap on the widened odd band",
-  "summary": "The central temporal top-minus-bottom Wilson derivative has a nonzero joint-regime vacuum matrix element of order β⁻½λ^¼. Its selected inverse-fifth cost tends to zero despite a determinant proxy with much greater weight.",
-  "verification": "Exact conditional-mean differentiation, nonzero Schur-root entry by positive resolvent, independent determinant fixture with seven finite-λ comparisons, whole-operator magnetic chart bounds.",
+  "priority": "Track B / growing filtered corner-jet defect for two disjoint pairs and all ten triples",
+  "summary": "An exact graded corner quotient adds 29/24576 n³+O(n²) constraints; the selected twelve-cut survivor envelope narrows to 685/768–457/512.",
+  "verification": "Filtered asymmetric bootstrap, exact ruling tensor quotient and triangular combinatorics; 4,293 eligible cases and 74,085 graded arithmetic checks.",
   "blockers": [
-    "This pays one vacuum line only, not all common energies or detunings.",
-    "No identification with the complete native stress or physical-scale mass gap."
+    "Residual jet lift and full 25-cut rank unresolved.",
+    "No authenticity/priority upgrade, native physical source bound, or mass-gap claim."
   ],
-  "next_step": "Pay the non-vacuum same-period band for an actual source, or pivot to surviving even stress geometry.",
+  "next_step": "Resolve residual corner lifting or show how to defer more pair terms at suitable anchors.",
   "evidence_paths": [
-    "continuation/2026-12-06-compact-crossing-central-temporal-odd-line.md",
-    "continuation/verify-compact-crossing-central-link-odd-line.mjs"
+    "continuation/manuscript-partial-color/FILTERED-CORNER-JET-DEFECT-2026-12-07.md",
+    "continuation/verify-filtered-corner-jet-defect.mjs"
   ]
 }
