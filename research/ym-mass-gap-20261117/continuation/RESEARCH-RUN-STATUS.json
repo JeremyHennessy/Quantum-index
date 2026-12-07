@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T16:00:18.835Z",
-  "finished_utc": "2026-12-07T16:01:46.148Z",
-  "base_commit": "cd05f1941e0a77689035f4d5680b74f027d89811",
+  "started_utc": "2026-12-07T16:15:48.666Z",
+  "finished_utc": "2026-12-07T16:18:00.249Z",
+  "base_commit": "d562910ff7cba35399a89cc5145b6ece8b25e87a",
   "disposition": "advance",
-  "priority": "Track B: all-grade strict survivor ceiling",
-  "summary": "Independent method reconstruction and a bounded-residue witness transfer extend the cubic nondirect count to every sufficiently large grade. The limsup survivor ceiling is at most 101/128 minus 1/131072000000.",
-  "verification": "Alternate Euler slice proof, explicit all-cut residue margins, existing rank-stability cross-check and 2496009 exact finite assertions. External review and theorem-level originality pending.",
+  "priority": "Track A C/D1: actual endpoint-balanced Wilson source with finite moments",
+  "summary": "The original-period low-common-energy bound no longer needs a source supremum if the balanced residual has two specified finite loop/hybrid moments. At p=4 the gain is linear in physical block times energy.",
+  "verification": "Exact clipped Dirichlet splitting, same-period loop tail identity and thermal marginal Jensen; 36154 finite comparison checks. Independent mathematical review pending.",
   "blockers": [
-    "Exact all-cut asymptotic rank and originality remain open",
-    "No energies or physical gap follow from the rank result"
+    "Uniform physical source moments in the original and hybrid laws are unproved",
+    "Endpoint part and high common-energy near-degeneracies remain open"
   ],
-  "next_step": "Return to Track A native signed source. Next Track B cycle should assess the coupled theorem against prior art and the genuine remaining global rank, not optimize its small coefficient.",
+  "next_step": "Identify an actual Wilson bridge moment comparison between the original loop and thermal-to-vacuum hybrid law, or exhibit an obstruction at physical normalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COUPLED-QUARTETS-ALL-GRADE-RANK-GAIN-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-coupled-quartets-all-grade-rank-gain.mjs"
+    "continuation/2026-12-07-wilson-balanced-bridge-finite-moment-gain.md",
+    "continuation/verify-wilson-balanced-bridge-finite-moment-gain.mjs"
   ]
 }
