@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T02:45:21.625Z",
-  "finished_utc": "2026-12-07T02:46:30.156Z",
-  "base_commit": "a680995682626cdd90b8e36512e3fc6d2d4fd7c4",
-  "disposition": "falsified",
-  "priority": "C/D1 / source-preserving signed seam cancellation",
-  "summary": "An actual adjacent-face dipole gains two width powers in the thermal seam but loses exactly two in its lowest vacuum singlet weight; source rescaling undoes the gain.",
-  "verification": "Uniform differentiated winding sums, exact double finite difference, positive small-lag coefficient and vacuum two-quantum line; 108 numerical diagnostics.",
+  "started_utc": "2026-12-07T03:00:28.871Z",
+  "finished_utc": "2026-12-07T03:01:10.207Z",
+  "base_commit": "62c902ead8786823f79c015c2ac43b8021e66de7",
+  "disposition": "advance",
+  "priority": "Track B / theorem-level distinction from upper local-label truncation",
+  "summary": "Exact physical spin-network witnesses separate upper individual-link tails from low partial-cut deletions; if both estimates are later available on the same band their squared costs compose by orthogonal projection.",
+  "verification": "Tong et al. Theorem 12 / Eq. (24) checked against the primary text; 3920 diagnostics and exact Clebsch-Gordan witnesses. Internal, not peer review.",
   "blockers": [
-    "No source-preserving cancellation from simple local spatial differencing.",
-    "Native stress trace and joint logarithmic-coupling four-dimensional limit remain uncontrolled."
+    "No implication from the cited isolated Hamiltonian tail to the whole isotropic Wilson midpoint band.",
+    "Originality unresolved against other actual Wilson methods; manuscript readiness B."
   ],
-  "next_step": "Leave local differencing and target independent control of thermal populations or the native signed source.",
+  "next_step": "Compare actual midpoint concentration hypotheses directly against constructive Wilson reflection and spatial action results instead of enlarging the manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-07-isotropic-spatial-dipole-seam-normalization.md",
-    "continuation/verify-isotropic-spatial-dipole-seam-normalization.mjs"
+    "continuation/manuscript-partial-color/HARD-LINK-TAIL-VS-PROPER-COLOR-DELETION-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-hard-link-vs-proper-color.mjs"
   ]
 }
