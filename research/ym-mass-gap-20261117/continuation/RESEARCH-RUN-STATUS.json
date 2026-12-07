@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T02:14:37.644766+00:00",
-  "finished_utc": "2026-12-07T02:16:16.886Z",
-  "base_commit": "84e157f08fa964314a4cc265412cdf1b88564f1a",
+  "started_utc": "2026-12-07T02:29:32.251115+00:00",
+  "finished_utc": "2026-12-07T02:30:45.714Z",
+  "base_commit": "ad94823d1e1651376187f5fb5194e9f810d27129",
   "disposition": "falsified",
-  "priority": "C/D1 / fully magnetized isotropic local seam comparison",
-  "summary": "A local original-period lag difference retains a positive width⁻² thermal-vacuum correction on fully magnetized compact isotropic SU(2) strips; plateau subtraction cannot make the anisotropic exponential comparison uniform over this geometry.",
-  "verification": "Twisted image sum, monotonic Haar average, Wick and marked compact chart; 135 numerical diagnostics.",
+  "priority": "C/D1 / proportional long-lag isotropic local seam",
+  "summary": "A local fully magnetized compact SU(2) strip has a positive h⁻⁴ original-period thermal–vacuum lag deficit at t≈fh after exact plateau cancellation. Direct absolute comparison cannot pay a fifth-inverse frequency shell with N≈Th in this family.",
+  "verification": "Positive lag-kernel factorization; dominated twisted winding, Wick and compact marked-HS limits; 93 finite-mode numerical diagnostics.",
   "blockers": [
-    "No joint compact logarithmic-coupling limit or fully four-dimensional, physically-normalized scalar estimate.",
-    "A polynomial lag-error route to spectral resolution needs a more stable filter or additional interacting input."
+    "No joint compact logarithmic-coupling limit or native signed four-dimensional trace estimate.",
+    "Positive shell majorant cannot by itself overcome the proportional-period absolute seam error."
   ],
-  "next_step": "Test whether a localized spectral comparison has manageable amplification for polynomial thermal seam errors, without borrowing a vacuum gap.",
+  "next_step": "Pivot from merely varying lag at fixed period/width to source-specific cancellation or quantitatively longer periods with independent interacting uniform control.",
   "evidence_paths": [
-    "continuation/2026-12-07-isotropic-local-thermal-seam-lag-obstruction.md",
-    "continuation/verify-isotropic-local-thermal-seam-lag-obstruction.mjs"
+    "continuation/2026-12-07-isotropic-long-lag-shell-seam-obstruction.md",
+    "continuation/verify-isotropic-long-lag-shell-seam-obstruction.mjs"
   ]
 }
