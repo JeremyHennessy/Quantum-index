@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T14:15:26.787Z",
-  "finished_utc": "2026-12-07T14:16:36.604Z",
-  "base_commit": "89521bd3b51dfdcfd4207067a6f759fe862b921a",
+  "started_utc": "2026-12-07T14:30:42.255Z",
+  "finished_utc": "2026-12-07T14:32:35.571Z",
+  "base_commit": "a191f65b6086ab3b7ea86eb9443af1eb1ecbfb8d",
   "disposition": "advance",
-  "priority": "C/D1: soft compact spectral weight in a joint window",
-  "summary": "Actual vacuum bounded-action measure under the joint compact comparison converges after acoustic clock and source scaling to a discrete positive packet with explicit first atom.",
-  "verification": "Normalized transfer power comparison, Gaussian spectral/positive measure calculation, 288 numerical consistency checks.",
+  "priority": "Track B: coupled mixed-cut cancellation",
+  "summary": "Explicit two-quartet cancellation creates a genuine nondirect opening at grade four, where 25 of 55 removed pivots are nondirect; finite defect counts obtained at five grades.",
+  "verification": "Characteristic-zero bracket calculation; exact 60-graph fiber; exact opening DP; independent 85-column grade-four rank modulo 65521 matched prior rational ceiling.",
   "blockers": [
-    "Acoustic graph clock not the prescribed physical clock",
-    "Finite thermal comparison and complete normalized trace inverse moment not established"
+    "No positive limiting volume of such openings under the growing quarter cutoff",
+    "Originality and full mixed rank unresolved; no physical-energy statement"
   ],
-  "next_step": "Move to source-specific fixed-geometry interacting evidence or the coupled mixed-rank manuscript problem; do not repeat joint microscopic vacuum variations.",
+  "next_step": "Seek a grade-uniform coupled construction; do not extrapolate finite-rank growth.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-joint-vacuum-soft-packet.md",
-    "continuation/verify-acoustic-wilson-joint-vacuum-soft-packet.mjs"
+    "continuation/manuscript-partial-color/COUPLED-QUARTETS-NEW-OPENING-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-coupled-quartets-new-opening.mjs"
   ]
 }
