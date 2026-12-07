@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**All-grade strict survivor ceiling, Dec 7:** [Coupled rank gain](COUPLED-QUARTETS-ALL-GRADE-RANK-GAIN-2026-12-07.md) extends the positive-order surplus to every sufficiently large integer grade via exact residue shifts, with an independent method reconstruction. Limsup at most 101/128 minus 1/131072000000; the explicit numerical gain is tiny. Exact leading rank and priority unresolved; frozen paper and readiness B unchanged.
+
 **Growing coupled-cut advance, Dec 7:** [Two-variable opposing tails](COUPLED-QUARTETS-POSITIVE-VOLUME-2026-12-07.md) produce at least q³/1000 nondirect leading directions at n=640q, q divisible by ten. The earlier boundary correction is now cubic along this subsequence, outside all 25 direct regions. Independent referee and originality audit pending; frozen paper and readiness B unchanged.
 
 **Second exact support threshold, Dec 6:** [Exact n=12 support threshold](N12-MIXED-SUPPORT-FOURTEEN-CUTS-2026-12-06.md) proves the five-dimensional sign-twisted standard mixed intersection has zero support on ≤13 pair edges; every 14-edge subset contributes one line. This falsifies extrapolating the n=8 support pattern even at identical admitted highest weights. Exact ranks and stabilizer obstruction; no growing theorem or priority certification.
