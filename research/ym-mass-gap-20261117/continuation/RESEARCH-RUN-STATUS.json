@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T02:29:32.251115+00:00",
-  "finished_utc": "2026-12-07T02:30:45.714Z",
-  "base_commit": "ad94823d1e1651376187f5fb5194e9f810d27129",
+  "started_utc": "2026-12-07T02:45:21.625Z",
+  "finished_utc": "2026-12-07T02:46:30.156Z",
+  "base_commit": "a680995682626cdd90b8e36512e3fc6d2d4fd7c4",
   "disposition": "falsified",
-  "priority": "C/D1 / proportional long-lag isotropic local seam",
-  "summary": "A local fully magnetized compact SU(2) strip has a positive h⁻⁴ original-period thermal–vacuum lag deficit at t≈fh after exact plateau cancellation. Direct absolute comparison cannot pay a fifth-inverse frequency shell with N≈Th in this family.",
-  "verification": "Positive lag-kernel factorization; dominated twisted winding, Wick and compact marked-HS limits; 93 finite-mode numerical diagnostics.",
+  "priority": "C/D1 / source-preserving signed seam cancellation",
+  "summary": "An actual adjacent-face dipole gains two width powers in the thermal seam but loses exactly two in its lowest vacuum singlet weight; source rescaling undoes the gain.",
+  "verification": "Uniform differentiated winding sums, exact double finite difference, positive small-lag coefficient and vacuum two-quantum line; 108 numerical diagnostics.",
   "blockers": [
-    "No joint compact logarithmic-coupling limit or native signed four-dimensional trace estimate.",
-    "Positive shell majorant cannot by itself overcome the proportional-period absolute seam error."
+    "No source-preserving cancellation from simple local spatial differencing.",
+    "Native stress trace and joint logarithmic-coupling four-dimensional limit remain uncontrolled."
   ],
-  "next_step": "Pivot from merely varying lag at fixed period/width to source-specific cancellation or quantitatively longer periods with independent interacting uniform control.",
+  "next_step": "Leave local differencing and target independent control of thermal populations or the native signed source.",
   "evidence_paths": [
-    "continuation/2026-12-07-isotropic-long-lag-shell-seam-obstruction.md",
-    "continuation/verify-isotropic-long-lag-shell-seam-obstruction.mjs"
+    "continuation/2026-12-07-isotropic-spatial-dipole-seam-normalization.md",
+    "continuation/verify-isotropic-spatial-dipole-seam-normalization.mjs"
   ]
 }
