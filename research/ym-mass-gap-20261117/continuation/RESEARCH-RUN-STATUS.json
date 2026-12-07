@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T14:00:03.976Z",
-  "finished_utc": "2026-12-07T14:01:39.257Z",
-  "base_commit": "112eb3fa4ece74c2b39e14175c1dddbbf65495db",
+  "started_utc": "2026-12-07T14:15:26.787Z",
+  "finished_utc": "2026-12-07T14:16:36.604Z",
+  "base_commit": "89521bd3b51dfdcfd4207067a6f759fe862b921a",
   "disposition": "advance",
-  "priority": "C/D1: source-precise joint compact comparison",
-  "summary": "Conservative joint compact Wilson vacuum limit recovers h^-4 covariance for actual bounded spatial marks with an explicit beta error smaller than the covariance.",
-  "verification": "Deterministic cutoff, kernel telescope and vacuum comparison; 386 numerical scale checks. Formal internal referee beyond this derivation pending.",
+  "priority": "C/D1: soft compact spectral weight in a joint window",
+  "summary": "Actual vacuum bounded-action measure under the joint compact comparison converges after acoustic clock and source scaling to a discrete positive packet with explicit first atom.",
+  "verification": "Normalized transfer power comparison, Gaussian spectral/positive measure calculation, 288 numerical consistency checks.",
   "blockers": [
-    "Window remains physically shrinking at logarithmic coupling",
-    "Full native stress normalization, physical timing and actual inverse moment remain open"
+    "Acoustic graph clock not the prescribed physical clock",
+    "Finite thermal comparison and complete normalized trace inverse moment not established"
   ],
-  "next_step": "Find a source-local comparison removing the volume cost, or pivot to interacting physical transfer rather than edit the microscopic cutoff exponent.",
+  "next_step": "Move to source-specific fixed-geometry interacting evidence or the coupled mixed-rank manuscript problem; do not repeat joint microscopic vacuum variations.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-joint-compact-vacuum-window.md",
-    "continuation/verify-acoustic-wilson-joint-compact-vacuum-window.mjs"
+    "continuation/2026-12-07-acoustic-wilson-joint-vacuum-soft-packet.md",
+    "continuation/verify-acoustic-wilson-joint-vacuum-soft-packet.mjs"
   ]
 }
