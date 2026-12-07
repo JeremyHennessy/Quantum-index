@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T07:30:04.939Z",
-  "finished_utc": "2026-12-07T07:32:35.925Z",
-  "base_commit": "59159f9aa21e3274d1f0521246ad1baf92840a08",
+  "started_utc": "2026-12-07T07:45:16.146Z",
+  "finished_utc": "2026-12-07T07:46:50.801Z",
+  "base_commit": "1e2fcb4ae73fbab077c6b16b5bdc7f91b2a543d5",
   "disposition": "advance",
-  "priority": "Track A C/D1 / compact local source-relative seam",
-  "summary": "Exact compact connected covariance formula for weakening selected seam coefficients; sufficient source-relative Casimir budget and actual compact negative control for the unmarked budget alone.",
-  "verification": "Riccati barriers with every representation retained; exact Gram and projection derivations; 2048 rational checks, 10000 bounded Bessel diagnostics.",
+  "priority": "Track A C/D1 / source-scale local seam comparison",
+  "summary": "Paid full-temporal-plane softening at the original local signed covariance scale in the ordered filled cube; a pure curl control attains the relative 1/h effect.",
+  "verification": "Exact resolvent and direct rational comparison (9600 identities); analytical marked-leg mode sums and reflected Parseval lower bound.",
   "blockers": [
-    "Actual propagated centered stress amplitude has no paid source-relative charge bound across the physical limit.",
-    "Reflected open seam only; does not establish the physical invariant inverse moment."
+    "Connected non-Gaussian response estimates at logarithmic physical refinement are not established.",
+    "No native periodic stress or invariant spectral moment conclusion."
   ],
-  "next_step": "Try to pay the localized comparison charge for the actual normalized centered source without inferring a gap from electric labels.",
+  "next_step": "Investigate actual compact connected source-to-seam response and pivot away from Gaussian mode estimates if physical normalization cannot be retained.",
   "evidence_paths": [
-    "continuation/2026-12-07-local-reflected-wilson-kinetic-relative-loss.md",
-    "continuation/verify-local-reflected-wilson-kinetic-relative-loss.mjs"
+    "continuation/2026-12-07-cube-local-source-soft-plane-comparison.md",
+    "continuation/verify-cube-local-source-soft-plane-comparison.mjs"
   ]
 }
