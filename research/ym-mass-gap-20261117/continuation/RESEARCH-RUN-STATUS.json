@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T10:15:44.776Z",
-  "finished_utc": "2026-12-07T10:16:59.706Z",
-  "base_commit": "81e06fe3b2dfe6b2b0e78f21c9f1ed6a5cb2c7cc",
+  "started_utc": "2026-12-07T10:30:45.308Z",
+  "finished_utc": "2026-12-07T10:32:05.359Z",
+  "base_commit": "3e4bbdc25f84678648637722265df90dbb9310db",
   "disposition": "advance",
-  "priority": "C/D1: endogenous exterior means",
-  "summary": "Computed the retained-sign and conditional covariance budgets under the actual homogeneous compact Wilson law on a stationary two-square strip, with uniform relative errors and weak-coupling fractions.",
-  "verification": "Exact reversible transfer and parity calculation, independently tested by joint-mass enumeration and radial quadrature, 7,722 checks.",
+  "priority": "C/D1: endogenous composite neutral dynamics",
+  "summary": "Proved that adjacent-time endogenous sign agreement and its covariance with the literal spatial action sum detect the slower even singlet in the actual homogeneous compact Wilson two-square strip.",
+  "verification": "Exact reversible compact reduction and strictly monotone Gaussian chart overlap; 2,413 independent angular, radial and resolution checks.",
   "blockers": [
-    "Fixed strip and selected odd observable only",
-    "Full physical stress trace and ambient spatial exterior under refinement still unpaid"
+    "No growing spatial separator or fixed physical distance",
+    "Literal spatial sum does not establish the full normalized stress-trace overlap"
   ],
-  "next_step": "Test whether an actual spatial separator with a dynamically generated even mode defeats the favorable odd temporal projection.",
+  "next_step": "Test a wider genuine spatial separator or a verified cancellation for the native signed action, rather than another fixed-strip sign threshold.",
   "evidence_paths": [
-    "continuation/2026-12-07-native-two-square-exterior-sign-budget.md",
-    "continuation/verify-native-two-square-exterior-sign-budget.mjs"
+    "continuation/2026-12-07-native-two-square-sign-agreement-even-mode.md",
+    "continuation/verify-native-two-square-sign-agreement-even-mode.mjs"
   ]
 }
