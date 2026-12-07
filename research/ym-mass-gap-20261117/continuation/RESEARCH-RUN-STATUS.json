@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T00:44:37.886339+00:00",
-  "finished_utc": "2026-12-07T00:45:38.298Z",
-  "base_commit": "97c8b9225fe88a8932c724644f9882f7d4c25eb6",
+  "started_utc": "2026-12-07T01:00:16.213013+00:00",
+  "finished_utc": "2026-12-07T01:01:56.453Z",
+  "base_commit": "301555be6df86a50cfbaabf232d839f2d9fcbc30",
   "disposition": "advance",
-  "priority": "C/D1 / leading even compact split-doublet parameter restriction",
-  "summary": "The global spatial-minus-temporal source has twice the leading spatial split-doublet coefficient; cancellation of the soft vacuum line does not independently cancel this compact response.",
-  "verification": "Exact physical transfer reparameterization and independent common-score identity; 32,400 arithmetic checks, 6,016 nonzero controls.",
+  "priority": "Track B / mixed-cut rank via rim-divisibility corner filtration",
+  "summary": "Retaining the four rim divisors reduces the growing twelve-cut survivor uncertainty from 8/12288 to 7/12288.",
+  "verification": "Characteristic-zero tensor quotient and triangular basis argument; 90 direct binary tensor eliminations, 943 grade checks, and independent lattice-integral check.",
   "blockers": [
-    "Whether the uniform spatial direction is transverse at the actual fixed positive shape is unresolved.",
-    "No native scalar source identification, general same-cluster/high-energy bound, or physical-scale control."
+    "No proof the residual jets lift; other thirteen pair planes are not deferred at these anchors.",
+    "No exact all-cut limiting rank or proof of originality."
   ],
-  "next_step": "Compute the first nontrivial uniform spatial transverse coefficient or pivot to the independently prescribed native source.",
+  "next_step": "Attack global residual compatibility or switch to a full-family rank or attribution question rather than more finite counting.",
   "evidence_paths": [
-    "continuation/2026-12-07-compact-crossing-even-doublet-balance.md",
-    "continuation/verify-compact-crossing-even-doublet-balance.mjs"
+    "continuation/manuscript-partial-color/RIM-DIVISIBILITY-CORNER-DEFECT-2026-12-07.md",
+    "continuation/verify-rim-divisibility-corner-defect.mjs"
   ]
 }
