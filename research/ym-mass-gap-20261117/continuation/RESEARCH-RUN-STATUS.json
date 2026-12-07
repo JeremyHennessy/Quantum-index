@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T18:14:39.504Z",
-  "finished_utc": "2026-12-07T18:15:56.811Z",
-  "base_commit": "17c0027cebdfd4ca06e76a05b2f3778f27d9e260",
+  "started_utc": "2026-12-07T18:29:23.097Z",
+  "finished_utc": "2026-12-07T18:31:17.754Z",
+  "base_commit": "1d50bee6b5759eaa4d03c1fa0c587fd69b48238b",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual compact retained exterior",
-  "summary": "Realizable exterior staple deformations change the conditional commutator at fixed heat-bath axis. No fixed linear recombination of all six incident plaquette marks cancels it on the family. A weak-field example quantifies the normalized response, not physical spectral weight.",
-  "verification": "Exact compact conditional derivation, independent beta integral and analytic obstruction, with 1,688 arithmetic fixtures.",
+  "priority": "Track B: coupled-cut certificate and filtration",
+  "summary": "Independent mathematical review supports the stronger bound. Row-wise Newton interpolation gives a new cumulative rank envelope and bounds selected-order jet uncertainty by s².",
+  "verification": "Reconstructed characteristic-zero sumset argument with prior cut checks and progression transfer; 136,990 exact arithmetic assertions.",
   "blockers": [
-    "The complete signed physical trace and its actual joint exterior-law pairing at separated positions remain unbounded."
+    "Exact growing filtration and the overlap of distinct coupled families remain open; readiness B unchanged."
   ],
-  "next_step": "Test a genuinely separated partner of the original exterior response, with essential probability and all signed source terms charged; also continue the manuscript rank investigation in its next allocated batch.",
+  "next_step": "Return to the actual signed Wilson exterior propagation. On Track B, test saturation of the row-wise envelope in the actual geometry.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-unmarked-staple-commutator-response.md",
-    "continuation/verify-wilson-unmarked-staple-commutator-response.mjs"
+    "continuation/manuscript-partial-color/COUPLED-JET-SUMSET-REFEREE-AND-ENVELOPE-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-coupled-jet-filtration-envelope.mjs"
   ]
 }
