@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T07:15:15.267Z",
-  "finished_utc": "2026-12-07T07:17:28.083Z",
-  "base_commit": "0e550eebe09f0a4fe86c88a785c65e3ea880f7fe",
+  "started_utc": "2026-12-07T07:30:04.939Z",
+  "finished_utc": "2026-12-07T07:32:35.925Z",
+  "base_commit": "59159f9aa21e3274d1f0521246ad1baf92840a08",
   "disposition": "advance",
-  "priority": "Track B / all-grade opposing Plücker tail restrictions",
-  "summary": "At quarter cutoff only two overlapping pair cuts can witness opposing literal tails in a single fixed-residual Plücker family. Triples are excluded by residual degrees.",
-  "verification": "Independent membership-signature and edge-degree proofs; 389543 exact integer assertions across all 15 quartets.",
+  "priority": "Track A C/D1 / compact local source-relative seam",
+  "summary": "Exact compact connected covariance formula for weakening selected seam coefficients; sufficient source-relative Casimir budget and actual compact negative control for the unmarked budget alone.",
+  "verification": "Riccati barriers with every representation retained; exact Gram and projection derivations; 2048 rational checks, 10000 bounded Bessel diagnostics.",
   "blockers": [
-    "Overlapping pair witness remainder and multiexchange leading openings are open.",
-    "No new rank constant, originality determination or physical result."
+    "Actual propagated centered stress amplitude has no paid source-relative charge bound across the physical limit.",
+    "Reflected open seam only; does not establish the physical invariant inverse moment."
   ],
-  "next_step": "Return Track A to a local interacting comparison; next manuscript test is a pair-only transport certificate or a counterexample.",
+  "next_step": "Try to pay the localized comparison charge for the actual normalized centered source without inferring a gap from electric labels.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAIR-ONLY-OPPOSING-PLUCKER-TAILS-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-pair-only-opposing-plucker-tails.mjs"
+    "continuation/2026-12-07-local-reflected-wilson-kinetic-relative-loss.md",
+    "continuation/verify-local-reflected-wilson-kinetic-relative-loss.mjs"
   ]
 }
