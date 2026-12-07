@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T22:00:24.106Z",
-  "finished_utc": "2026-12-07T22:01:34.512Z",
-  "base_commit": "dae797ebb23fd5c717be695535db7970c8b4de3f",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test vacuum fiber control at fixed original period",
-  "summary": "Identical compact Wilson circles give a genuinely centered linking mark with nonvanishing thermal weight at positive detuning of order beta^-2, despite a positive physical vacuum threshold.",
-  "verification": "Exact character transfer, fixed-label Bessel expansion, untruncated partition bound and 5574 exact algebra and Haar assertions.",
+  "started_utc": "2026-12-07T22:15:42.615Z",
+  "finished_utc": "2026-12-07T22:16:42.894Z",
+  "base_commit": "3ffc8fb0fc9ba1a18bedb721c9175eb4b7bb964a",
+  "disposition": "advanced",
+  "priority": "Track A C/D1: actual uniform action score at a cubic Wilson dispersion resonance",
+  "summary": "A genuine higher-color Gauss-singlet pair in the complete coupled Wilson band gives nonzero rescaled weight for uniform action derivatives except at one matched rate, on which the leading commutator cancels throughout the full band.",
+  "verification": "Exact invariant projections and cubic Bessel coefficient, bounded-gap transfer transport and original-period trace control; 16973 exact spinor and rate checks.",
   "blockers": [
-    "No estimate for the full native interacting normalized stress mark in common-energy excited bands."
+    "The complete normalized four-dimensional stress source and an interacting spectral weight upper bound remain unresolved."
   ],
-  "next_step": "Seek a source-specific Wilson stress selection rule or weight estimate at common energy rather than transfer via vacuum contraction.",
+  "next_step": "Determine if native source projection satisfies a genuinely matched rate or needs a different mechanism to pay common-energy weight.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-resonant-fiber-finite-period.md",
-    "continuation/verify-wilson-resonant-fiber-finite-period.mjs"
+    "continuation/2026-12-07-wilson-cubic-uniform-score-resonance.md",
+    "continuation/verify-wilson-cubic-uniform-score-resonance.mjs"
   ]
 }
