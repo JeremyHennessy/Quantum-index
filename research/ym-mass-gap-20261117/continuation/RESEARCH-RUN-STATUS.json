@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T21:30:35.776Z",
-  "finished_utc": "2026-12-07T21:31:47.510Z",
-  "base_commit": "805512a6df7a8dd0eea8656b4b2762a57dd2b374",
+  "started_utc": "2026-12-07T21:44:57.971Z",
+  "finished_utc": "2026-12-07T21:45:52.784Z",
+  "base_commit": "c14067710d67ef29d377fe30ba3b77dbe8c66f13",
   "disposition": "advanced",
-  "priority": "Track A C/D1: physical vacuum transfer bound for a conditional innovation",
-  "summary": "A one-link minorization in the actual Wilson two-slice law yields one inverse lattice-energy moment for the true vacuum conditional innovation, uniformly in spatial volume and coupling.",
-  "verification": "Direct positive transfer and conditioning proof plus 8432 exact rational inequalities and spectator certificates.",
+  "priority": "Track B: genuine consecutive-shift overlap under support and jet constraints",
+  "summary": "Computed exact top-coefficient nullity for fixed t and two consecutive j layers, with all actual shifted-triangle supports and jets.",
+  "verification": "Characteristic-zero divisibility and row-support proof, plus an independent raw-constraint fixture covering 68 systems and 9840 columns.",
   "blockers": [
-    "No bound on the complete retained exterior source, physically normalized variance, native finite-period Bohr weight or required inverse-five-halves moment."
+    "Full lower-coefficient rank, more residual layers and theorem-level originality remain unresolved."
   ],
-  "next_step": "Seek a source-specific bound on the retained component or a first valid vacuum-to-periodic transfer for the complete mark.",
+  "next_step": "Extend the support-preserving coefficient recursion to j≥2 or determine which exact top relations lift through lower coefficients.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-vacuum-fiber-innovation.md",
-    "continuation/verify-wilson-vacuum-fiber-innovation.mjs"
+    "continuation/manuscript-partial-color/TWO-LAYER-SUPPORTED-OVERLAP-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-two-layer-supported-overlap.mjs"
   ]
 }

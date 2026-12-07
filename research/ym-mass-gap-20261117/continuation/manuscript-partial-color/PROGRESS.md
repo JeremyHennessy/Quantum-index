@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Exact two-layer overlap, Dec 7:** [Support-constrained rank](TWO-LAYER-SUPPORTED-OVERLAP-2026-12-07.md) resolves all top-coefficient relations for fixed t, two j levels and any consecutive shifts in the actual triangles. Lower coefficients, additional layers and originality remain open.
+
 **Exact shifted-family rational overlap, Dec 7:** [Common quartet chart](COUPLED-FAMILY-RATIONAL-OVERLAP-2026-12-07.md) reviews the separated-block proof, proves fixed-residual directness at all shifts, and computes exact rational-prefactor rank with both residual translations. Actual support-constrained overlap, whole mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.
 
 **Exact single-family jet filtration, Dec 7:** [Opposing triangles](EXACT-OPPOSING-TRIANGLE-JET-RANKS-2026-12-07.md) proves the entire degree-filtered rank, removes the former s² uncertainty, and gives a slightly sharper additive ceiling. Whole mixed rank and originality remain open; frozen paper and readiness B unchanged.
