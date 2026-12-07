@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T12:15:19.401Z",
-  "finished_utc": "2026-12-07T12:16:49.157Z",
-  "base_commit": "3baefc28660f312a9906e1e44ed9c5b76f51d9f7",
+  "started_utc": "2026-12-07T12:30:46.487Z",
+  "finished_utc": "2026-12-07T12:31:58.207Z",
+  "base_commit": "1e16aa0c0f50cc630b280711145408f447a76135",
   "disposition": "advance",
-  "priority": "C/D1: natural spatial exterior and normalized local source",
-  "summary": "Derived a sharp leading cancellation between the average conditional and exterior-mean terms under a natural Wilson spatial exterior in the ordered adjacent-path chart.",
-  "verification": "Exact Gaussian precision conditioning, discrete Fourier alias and harmonic asymptotics, fixed-width conditional compact transfer, 240 direct matrix-sum checks.",
+  "priority": "C/D1: source-relative precision under exterior conditioning",
+  "summary": "Proved a signed combined covariance and sharp local variance-anchor tolerance for a bounded nonlinear Wilson source with its quadratic response removed in the ordered chart.",
+  "verification": "Exact determinant and conditional-replica calculation, prior precision asymptotics and 1,024 independent checks.",
   "blockers": [
-    "Joint compact refinement and full physically normalized stress trace remain unpaid",
-    "Absolute separate bounds may be much too large"
+    "Nonlinear compact dynamics uniform in width/refinement remain unpaid",
+    "Full normalized stress trace still uncontrolled"
   ],
-  "next_step": "Seek a signed source-relative combined estimate that preserves the leading cancellation for an interacting source.",
+  "next_step": "Control a signed source-relative exterior combination without Gaussian conditional independence assumptions.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-spatial-exterior-covariance-cancellation.md",
-    "continuation/verify-acoustic-spatial-exterior-covariance-cancellation.mjs"
+    "continuation/2026-12-07-bounded-wilson-quartic-anchor-exterior.md",
+    "continuation/verify-bounded-wilson-quartic-anchor-exterior.mjs"
   ]
 }
