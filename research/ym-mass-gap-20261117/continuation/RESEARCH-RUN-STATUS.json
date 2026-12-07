@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T07:59:41.137Z",
-  "finished_utc": "2026-12-07T08:01:06.591Z",
-  "base_commit": "30a3811ed145a6075029e5257a75786f8c79c57f",
+  "started_utc": "2026-12-07T08:14:35.072Z",
+  "finished_utc": "2026-12-07T08:18:59.513Z",
+  "base_commit": "d26a4a9a341f5213cda69dfdd499578abda0f55c",
   "disposition": "advance",
-  "priority": "Track A C/D1 / cumulative coherent time-plane loss",
-  "summary": "Joint source-local upper S/h for all softened steps and a matching pure-curl lower: positive-density changes can retain a leading-order effect.",
-  "verification": "21720 exact rational chain equations, Wronskians and derivative signs plus analytic uniform low-mode slope and multi-plane resolvent proof.",
+  "priority": "Track B / global pair transport beyond the base pairing",
+  "summary": "Exhibited linearly many single-exchange jets missed by both base pairs but certified by another pair, and proved an all-grade outer-pair subcase.",
+  "verification": "Exact scaled witness and prefix proofs; 878670 enumerated finite jets with global pair certificates, plus 18672 independent scalable arithmetic checks.",
   "blockers": [
-    "Original physical signed stress might cancel; the native compact connected response at logarithmic coupling is not paid.",
-    "No physical inverse moment or mass gap."
+    "Remaining pair configurations not proved universally; no new global rank.",
+    "Manuscript originality and readiness unchanged."
   ],
-  "next_step": "Change mechanism from Gaussian replacement: test genuinely compact connected response or a different interacting compression estimate.",
+  "next_step": "Return Track A to genuinely compact connected response. For Track B solve remaining inner-pair transport or pivot to multi-exchange.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-dense-soft-planes-local-source.md",
-    "continuation/verify-cube-dense-soft-planes-local-source.mjs"
+    "continuation/manuscript-partial-color/BASE-PAIR-TRANSPORT-SHORTCUT-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-base-pair-transport-shortcut.mjs"
   ]
 }
