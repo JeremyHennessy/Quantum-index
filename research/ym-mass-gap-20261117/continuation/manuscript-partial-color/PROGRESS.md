@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Fixed relations and all-grade rank transfer, Dec 7:** [Dilation audit](MOVING-COX-POWERS-DILATION-AUDIT-2026-12-07.md) explains why Dinh–Hà's polynomial comparison does not compute the Cox quotient and proves bounded-gap grade transfer for the actual rank without moving individual witnesses. Recovers the existing all-grade strict ceiling; no limit, independent originality, or readiness change.
+
 **All-grade strict survivor ceiling, Dec 7:** [Coupled rank gain](COUPLED-QUARTETS-ALL-GRADE-RANK-GAIN-2026-12-07.md) extends the positive-order surplus to every sufficiently large integer grade via exact residue shifts, with an independent method reconstruction. Limsup at most 101/128 minus 1/131072000000; the explicit numerical gain is tiny. Exact leading rank and priority unresolved; frozen paper and readiness B unchanged.
 
 **Growing coupled-cut advance, Dec 7:** [Two-variable opposing tails](COUPLED-QUARTETS-POSITIVE-VOLUME-2026-12-07.md) produce at least q³/1000 nondirect leading directions at n=640q, q divisible by ten. The earlier boundary correction is now cubic along this subsequence, outside all 25 direct regions. Independent referee and originality audit pending; frozen paper and readiness B unchanged.

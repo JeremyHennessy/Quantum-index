@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T17:15:01.503Z",
-  "finished_utc": "2026-12-07T17:16:15.808Z",
-  "base_commit": "850949b007de1f39d363534172cef44545c84ecb",
+  "started_utc": "2026-12-07T17:29:39.880Z",
+  "finished_utc": "2026-12-07T17:31:36.885Z",
+  "base_commit": "1a3b1c9a5f3e01d7677e0ef777b894205528911c",
   "disposition": "advance",
-  "priority": "Track A C/D1: magnetic multiplication endpoint",
-  "summary": "The reversible product rule pays two increments and gives quadratic same-period low-common-energy weight for the literal compact Wilson endpoint plaquette, subject to the declared reference and coupling correction.",
-  "verification": "Analytic product rule and character calculation; 87,550 exact finite checks including a sharp unequal-energy comparator.",
+  "priority": "Track B: actual moving mixed-cut rank and exact priority scope",
+  "summary": "Published Frobenius dilation does not directly evaluate the fixed-relations Cox quotient; a Segre example loses a full dimension order. A two-sided rank estimate transfers full-span bounds over bounded grade gaps and establishes cutoff robustness.",
+  "verification": "Primary theorem-level comparison, exact section-space argument, 79,029 independent counting checks.",
   "blockers": [
-    "Actual native stress normalization and a genuinely source-local coboundary remain unproved; detuning at high common energy is still open."
+    "Exact limiting full mixed rank and priority remain unestablished; arbitrary sparse grade sequences are not covered."
   ],
-  "next_step": "Test a native signed combination for a local source-weighted coboundary without presupposing a spectral gap.",
+  "next_step": "Seek an actual fixed-relations graded module bound, not a finer strict-ceiling coefficient.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-magnetic-endpoint-coboundary-gain.md",
-    "continuation/verify-wilson-magnetic-endpoint-coboundary-gain.mjs"
+    "continuation/manuscript-partial-color/MOVING-COX-POWERS-DILATION-AUDIT-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-moving-cox-powers-dilation-audit.mjs"
   ]
 }
