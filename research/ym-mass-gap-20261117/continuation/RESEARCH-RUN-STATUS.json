@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T11:29:45.991Z",
-  "finished_utc": "2026-12-07T11:31:09.888Z",
-  "base_commit": "da9ae1e29c8199cd5d053227f8990d49a55cf8b7",
+  "started_utc": "2026-12-07T11:45:04.557Z",
+  "finished_utc": "2026-12-07T11:46:43.349Z",
+  "base_commit": "5faa9ee6303bf279f5192d6b273ef5d1d786c43d",
   "disposition": "advance",
-  "priority": "C/D1: physical-source comparison in a soft thermal strip",
-  "summary": "Proved the original-period inverse-fifth acoustic logarithm survives the infimum over all scalar native spatial/temporal balances; gave an ordered compact lower bound uniform in the choice of scalar.",
-  "verification": "Exact Gauss-twist weighted variance, compact cutoff Schur-complement continuity, and 41,607 independent quadrature and tuning checks.",
+  "priority": "C/D1: actual inhomogeneous soft Wilson interaction",
+  "summary": "Established stability of the optimized acoustic thermal logarithm under a bounded number of actual Wilson path price defects, uniformly in their location and elliptic factors in the ordered limit.",
+  "verification": "Min–max rank interlacing, exact Gauss twist, compact cutoff source comparison and 23,538 independent Sturm/quadrature checks.",
   "blockers": [
-    "No compact estimate uniform in width and original period",
-    "No bound on four-dimensional physical stress trace or invariant mass"
+    "Dense coherent deviations are not fixed rank",
+    "No jointly uniform compact bound or native physical trace"
   ],
-  "next_step": "Pivot from scalar tunings toward a source-relative seam or genuine joint physical geometry; retain this as a negative control.",
+  "next_step": "Move beyond fixed-rank deformations to a genuinely spatially extended source or physical-scale retained-mode estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-optimal-thermal-balance.md",
-    "continuation/verify-acoustic-wilson-optimal-thermal-balance.mjs"
+    "continuation/2026-12-07-acoustic-wilson-bounded-path-defects.md",
+    "continuation/verify-acoustic-wilson-bounded-path-defects.mjs"
   ]
 }
