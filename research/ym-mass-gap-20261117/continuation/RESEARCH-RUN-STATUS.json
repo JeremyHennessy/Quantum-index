@@ -1,19 +1,16 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T09:45:41.117Z",
-  "finished_utc": "2026-12-07T09:48:48.319Z",
-  "base_commit": "d8eb48a42ee165e3db95b79cca972e7f0ccd5c04",
+  "started_utc": "2026-12-07T09:59:47.483Z",
+  "finished_utc": "2026-12-07T10:01:50.647Z",
+  "base_commit": "fa30d7278c8f158a3e4d70fe2165c5b4806410d5",
   "disposition": "advance",
-  "priority": "Track B / all-grade closure of uncertified pure single exchange",
-  "summary": "At quarter cutoff every opposing-tail leading jet of a single fixed-residual Plücker exchange with uncertified pure exchange already has a direct pair opening certificate. Covers both B pair placements and both reversals.",
-  "verification": "Exact six geometric cases, independent forward reservation fixture, 800,580 jets plus reversed reservations (1,601,160 checks).",
-  "blockers": [
-    "Does not settle intermediate jets when the pure exchange is already certified.",
-    "Multi-family cancellation, true rank and originality remain open; readiness B."
-  ],
-  "next_step": "Check already-certified pure-C intermediates or pivot to multi-family cancellations rather than more finite tests of the solved case.",
+  "priority": "C/D1: retained means and physical neutral propagation",
+  "summary": "Proved a one-versus-two interior seam selection rule and relative compact response; prescribed reflection-symmetric Wilson mixture retains a nonzero exterior-mean plateau.",
+  "verification": "Exact compact determinant/parity and spectral dominance with fixed-chart control; independent Gaussian precision and Wick fixture, 7,328 checks.",
+  "blockers": "Endogenous homogeneous Wilson exterior, full normalized stress trace, growing physical scale, inverse moment and common gap remain open.",
+  "next_step": "Test a truly endogenous exterior or derive source-relative exclusion; no more isolated prescribed seam variants.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNCERTIFIED-PURE-EXCHANGE-TRANSPORT-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-uncertified-pure-exchange-transport.mjs"
+    "continuation/2026-12-07-two-square-interior-seam-parity.md",
+    "continuation/verify-two-square-interior-seam-parity.mjs"
   ]
 }
