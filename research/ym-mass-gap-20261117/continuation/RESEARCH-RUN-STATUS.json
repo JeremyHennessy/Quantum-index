@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T16:15:48.666Z",
-  "finished_utc": "2026-12-07T16:18:00.249Z",
-  "base_commit": "d562910ff7cba35399a89cc5145b6ece8b25e87a",
+  "started_utc": "2026-12-07T16:30:00Z",
+  "finished_utc": "2026-12-07T16:31:37.091Z",
+  "base_commit": "7709a6f0b62d6347b0491e7a363fce89e77d10fb",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual endpoint-balanced Wilson source with finite moments",
-  "summary": "The original-period low-common-energy bound no longer needs a source supremum if the balanced residual has two specified finite loop/hybrid moments. At p=4 the gain is linear in physical block times energy.",
-  "verification": "Exact clipped Dirichlet splitting, same-period loop tail identity and thermal marginal Jensen; 36154 finite comparison checks. Independent mathematical review pending.",
+  "priority": "Track A C/D1: original-period source-weighted bridge",
+  "summary": "An exact compact Wilson kinetic return comparison pays the hybrid moment locally, independent of spectators. A five-state gapped balanced comparator rules out the generic original-loop-to-hybrid inference and makes the clipping multiplier itself large.",
+  "verification": "Analytic derivation plus 3,712 exact arithmetic fixture assertions. Interacting/native extension not verified.",
   "blockers": [
-    "Uniform physical source moments in the original and hybrid laws are unproved",
-    "Endpoint part and high common-energy near-degeneracies remain open"
+    "No source-weighted return comparison for the coupled Wilson stress at fixed physical buffer; normalized original-loop moment, endpoint contribution and high common energies remain open."
   ],
-  "next_step": "Identify an actual Wilson bridge moment comparison between the original loop and thermal-to-vacuum hybrid law, or exhibit an obstruction at physical normalization.",
+  "next_step": "Seek a fully original-loop bound or a genuinely interacting conditional return ratio that retains the signed native source.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-balanced-bridge-finite-moment-gain.md",
-    "continuation/verify-wilson-balanced-bridge-finite-moment-gain.mjs"
+    "continuation/2026-12-07-wilson-bridge-local-return-and-rare-state.md",
+    "continuation/verify-wilson-bridge-local-return-and-rare-state.mjs"
   ]
 }
