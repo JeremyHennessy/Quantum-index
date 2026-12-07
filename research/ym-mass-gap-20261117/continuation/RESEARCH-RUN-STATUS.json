@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T11:59:55.439Z",
-  "finished_utc": "2026-12-07T12:01:11.600Z",
-  "base_commit": "46888e4320904f61a3f7e24052b78fe86e69aeb9",
+  "started_utc": "2026-12-07T12:15:19.401Z",
+  "finished_utc": "2026-12-07T12:16:49.157Z",
+  "base_commit": "3baefc28660f312a9906e1e44ed9c5b76f51d9f7",
   "disposition": "advance",
-  "priority": "C/D1: dense interacting Wilson soft modes",
-  "summary": "Computed the persistent optimized thermal logarithm for dense periodic path price changes, including the effective conductance and leading coefficient.",
-  "verification": "Exact discriminant derivative, Dirichlet-to-ring counting, Gauss-twist source budget, and 1,072 independent checks.",
+  "priority": "C/D1: natural spatial exterior and normalized local source",
+  "summary": "Derived a sharp leading cancellation between the average conditional and exterior-mean terms under a natural Wilson spatial exterior in the ordered adjacent-path chart.",
+  "verification": "Exact Gaussian precision conditioning, discrete Fourier alias and harmonic asymptotics, fixed-width conditional compact transfer, 240 direct matrix-sum checks.",
   "blockers": [
-    "Only fixed periodic price patterns and an ordered compact limit",
-    "No nonperiodic ambient exterior, native normalized stress trace, or physical gap"
+    "Joint compact refinement and full physically normalized stress trace remain unpaid",
+    "Absolute separate bounds may be much too large"
   ],
-  "next_step": "Switch from energy-density comparisons to a source-local propagation estimate with actual conditional boundary data.",
+  "next_step": "Seek a signed source-relative combined estimate that preserves the leading cancellation for an interacting source.",
   "evidence_paths": [
-    "continuation/2026-12-07-positively-dense-periodic-wilson-acoustic-law.md",
-    "continuation/verify-positively-dense-periodic-wilson-acoustic-law.mjs"
+    "continuation/2026-12-07-acoustic-spatial-exterior-covariance-cancellation.md",
+    "continuation/verify-acoustic-spatial-exterior-covariance-cancellation.mjs"
   ]
 }
