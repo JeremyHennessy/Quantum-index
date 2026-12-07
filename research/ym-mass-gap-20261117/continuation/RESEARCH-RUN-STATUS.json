@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T12:45:52.980Z",
-  "finished_utc": "2026-12-07T12:47:27.274Z",
-  "base_commit": "6a8fffb9f82dedea79949c17df583b2891071048",
+  "started_utc": "2026-12-07T13:00:18.688Z",
+  "finished_utc": "2026-12-07T13:01:38.868Z",
+  "base_commit": "62db9bb8a7fa884bdc063869bde8cabf2f815779",
   "disposition": "advance",
-  "priority": "C/D1: signed covariance under actual nonlinear endpoint changes",
-  "summary": "Proved a source-relative combined bound after a gauge-invariant nonlinear action tilt and a sharp restoration of the leading overlap in previously compensated readouts.",
-  "verification": "Weighted Hermite remainder, normalized connected determinant, Gamma tilt derivative, and 444 independent radial/angular checks.",
+  "priority": "C/D1: growing external blocks and source-relative canonical contraction",
+  "summary": "Proved dimension-uniform whitening at growing supports, a sharp collective singlet witness and an exact connected bound for individually nonlinear block weights in the ordered Wilson chart.",
+  "verification": "Short-support spectral uncertainty, direct collective lower bound, Hermite SVD and normalized determinant; 144 independent direct matrix checks.",
   "blockers": [
-    "Only local quartic changes of two marked faces in an ordered strip",
-    "No typical full nonlinear exterior or normalized stress-trace estimate"
+    "Joint compact typical nonlinear exterior still open",
+    "Separate relative moments may fail for coherent dense weights; full physical stress still unpaid"
   ],
-  "next_step": "Test source-local propagation through a spatially extended interacting exterior rather than re-tuning endpoint measurements.",
+  "next_step": "Test whether canonical/source-relative control persists with a jointly selected exterior or genuine compact refinement.",
   "evidence_paths": [
-    "continuation/2026-12-07-nonlinear-compact-endpoint-tilt-source.md",
-    "continuation/verify-nonlinear-compact-endpoint-tilt-source.mjs"
+    "continuation/2026-12-07-acoustic-wilson-growing-block-canonical-bound.md",
+    "continuation/verify-acoustic-wilson-growing-block-canonical-bound.mjs"
   ]
 }
