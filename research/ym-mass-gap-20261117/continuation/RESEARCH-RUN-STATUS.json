@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T17:44:45.312Z",
-  "finished_utc": "2026-12-07T17:46:06.145Z",
-  "base_commit": "0dd5ac3bea48bebac3b0dc726e41c21d021c7529",
+  "started_utc": "2026-12-07T18:00:05.862Z",
+  "finished_utc": "2026-12-07T18:01:25.193Z",
+  "base_commit": "ecad30060a5b49924187706d2e5039a979f04484",
   "disposition": "falsified",
-  "priority": "Track A C/D1: local physical-time endpoint primitive",
-  "summary": "Actual transverse Maxwell soft weight excludes a regular local time-difference primitive for nonzero compactly smeared electric/magnetic quadratic endpoints. The unique finite-norm inverse is strictly softer and the local ansatz leaves the full leading residual.",
-  "verification": "Analytic two-photon norm and exact radial integrals, with 54,003 rational checks of signed polarization sums and coefficients.",
+  "priority": "Track A C/D1: covariance-blind neutral source subtraction",
+  "summary": "A fixed quadratic subtraction cannot remove the second Gaussian chaos of a nonzero adjoint-color invariant quartic uniformly over an open covariance family. An exact kernel condition characterizes restricted families. This does not bound native Wilson soft weight.",
+  "verification": "Analytic Wick-pairing and independent Gaussian score derivative proofs; 171,675 exact arithmetic checks.",
   "blockers": [
-    "No source-specific non-Abelian suppression of the neutral soft form factor or usable source-weighted charge for a nonlocal primitive."
+    "The covariance image and source overlap of the true retained Wilson exterior are uncontrolled; local Gaussian chaos is not a physical spectral band."
   ],
-  "next_step": "Test whether a genuinely non-Abelian interaction suppresses the soft form factor of the actual signed endpoint, without replacing it by the Maxwell diagnostic.",
+  "next_step": "Move from free-field subtraction to exact compact-law source contractions; test whether the actual retained exterior covariance directions have nonzero coupling to the relevant trace coefficients.",
   "evidence_paths": [
-    "continuation/2026-12-07-maxwell-endpoint-poisson-locality-obstruction.md",
-    "continuation/verify-maxwell-endpoint-poisson-locality-obstruction.mjs"
+    "continuation/2026-12-07-color-quartic-covariance-blind-subtraction-obstruction.md",
+    "continuation/verify-color-quartic-covariance-blind-subtraction.mjs"
   ]
 }
