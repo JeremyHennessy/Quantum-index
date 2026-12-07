@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T20:15:39.066Z",
-  "finished_utc": "2026-12-07T20:17:07.572Z",
-  "base_commit": "ae6bdaf17249235aaed41a96e7856d7723d971cd",
-  "disposition": "advanced",
-  "priority": "Track A C/D1: actual four-dimensional temporal derivative and vacuum normalization",
-  "summary": "Proved a new all-label form bound for the actual temporal coupling derivative by the complete interacting transfer logarithmic cost. Exact stochastic comparator rules out generic reduction to a vacuum-relative cost.",
-  "verification": "Bessel Riccati plus operator Jensen, isolated-band comparator, 8245 continued-fraction and matrix checks.",
+  "started_utc": "2026-12-07T20:30:28.156Z",
+  "finished_utc": "2026-12-07T20:31:44.087Z",
+  "base_commit": "63ed7fa7ca722b392eaa21d91f9dacac09a0f778",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: matched spatial/temporal derivative",
+  "summary": "Separated the native Wilson-vs-power derivative error with a uniform all-label weight; explicit strictly positive stochastic comparator defeats generic cancellation even of the combined spatial and temporal derivative.",
+  "verification": "Source form comparison, exterior-power convexity and exact rational plus numerical checks (8196).",
   "blockers": [
-    "Vacuum offset and complete signed spatial/temporal stress response not controlled."
+    "Wilson-specific magnetic/exterior mechanism and full signed physical source remain open."
   ],
-  "next_step": "Test the matched full signed space/time score for mechanism-specific cancellation of the vacuum-relative kinetic/magnetic split.",
+  "next_step": "Pivot from unnormalized vacuum-offset manipulations. Advance the manuscript cross-family rank check next; in Track A return to an actual source-specific magnetic/exterior identity.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-kinetic-log-vacuum-floor.md",
-    "continuation/verify-wilson-kinetic-log-vacuum-floor.mjs"
+    "continuation/2026-12-07-wilson-matched-power-noncommuting-defect.md",
+    "continuation/verify-wilson-matched-power-noncommuting-defect.mjs"
   ]
 }
