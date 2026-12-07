@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T20:59:57.177Z",
-  "finished_utc": "2026-12-07T21:01:32.385Z",
-  "base_commit": "3e954d0540c7046c775f3e5e7c4f2690234bb42a",
-  "disposition": "advanced",
-  "priority": "Track A C/D1: actual signed local versus second exterior response",
-  "summary": "Exact joint reconditioning of six independent conditional outside links gives the second exterior mean and a uniform signed Gram floor. Local innovation is orthogonal to distant partners; correlated bath axes remain.",
-  "verification": "Original-law tail and conditional moment proof with 17140 exact geometry, Gram and independent tensor checks.",
+  "started_utc": "2026-12-07T21:14:47.304Z",
+  "finished_utc": "2026-12-07T21:15:52.789Z",
+  "base_commit": "35ae2a06dac8d9fc8cf79a6dc5bb283762a249a2",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: separated joint retained-axis falsifier",
+  "summary": "The Maxwell linearization of the second retained axis shows an explicit positive R^-8 connected covariance for every nonzero net plane profile at axial separation. Canceling total weight does not remove it.",
+  "verification": "Direct gauge-invariant symbols, off-diagonal lattice Fourier bound, Wick evaluation and 16144 exact assertions.",
   "blockers": [
-    "Actual joint covariance of remote conditioned axes with full physical source weights remains unbounded."
+    "Whether the complete native signed stress stencil cancels plane by plane and whether genuinely interacting estimates suppress the remaining neutral channel both remain open."
   ],
-  "next_step": "Move to a joint separated-axis test or a distinct transfer argument, not further local variance certificates.",
+  "next_step": "Pivot from local-axis moment refinements to an actual interacting long-distance method or a physically normalized source comparison.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-signed-six-link-reconditioning.md",
-    "continuation/verify-wilson-signed-six-link-reconditioning.mjs"
+    "continuation/2026-12-07-maxwell-joint-axis-separated-signed-channel.md",
+    "continuation/verify-maxwell-joint-axis-separated-signed-channel.mjs"
   ]
 }
