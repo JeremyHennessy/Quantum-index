@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Full polynomial lift and all j layers, Dec 7:** [Exact full lift](ALL-J-LAYERS-EXACT-FULL-LIFT-2026-12-07.md) proves all top-coefficient relations lift exactly for the entire shifted family and gives the full rank at fixed t with every j layer. Counting all t,j layers jointly and relating outside spans remain open. Readiness B unchanged.
+
 **Exact two-layer overlap, Dec 7:** [Support-constrained rank](TWO-LAYER-SUPPORTED-OVERLAP-2026-12-07.md) resolves all top-coefficient relations for fixed t, two j levels and any consecutive shifts in the actual triangles. Lower coefficients, additional layers and originality remain open.
 
 **Exact shifted-family rational overlap, Dec 7:** [Common quartet chart](COUPLED-FAMILY-RATIONAL-OVERLAP-2026-12-07.md) reviews the separated-block proof, proves fixed-residual directness at all shifts, and computes exact rational-prefactor rank with both residual translations. Actual support-constrained overlap, whole mixed rank and originality remain open. Readiness B and frozen manuscript unchanged.
