@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T01:14:36.292000+00:00",
-  "finished_utc": "2026-12-07T01:15:59.549Z",
-  "base_commit": "b814ca67cf3452a29564e89eeb148e1a382ab8a6",
-  "disposition": "advance",
-  "priority": "C/D1 / balanced Wilson score with original-period occupied acoustic modes",
-  "summary": "The common Gauss twist leaves a local occupation factor that restores a logarithmic inverse-fifth cost per face at short original periods; proportional periods have a different, vanishing Gaussian budget.",
-  "verification": "Exact twisted factorial insertion, small-angle variance bound, harmonic sum, and independent angle-integration diagnostics through width 4096; ordered compact read-through only.",
+  "started_utc": "2026-12-07T01:29:29.901464+00:00",
+  "finished_utc": "2026-12-07T01:30:45.202Z",
+  "base_commit": "b8670bac889a8bbceab2b53b75a688a63e12e706",
+  "disposition": "falsified",
+  "priority": "C/D1 / scalar source normalization and finite-period exchange",
+  "summary": "At nonzero physical momentum the Maxwell scalar action density and a massive comparator retain regular, strictly positive finite-period scattering at zero frequency, ruling out an unregularized finite-period inverse bound as a necessary vacuum-gap mechanism.",
+  "verification": "Analytic polarization/coarea and Bose identities, independent 150 numerical checks, massive negative control.",
   "blockers": [
-    "No joint logarithmic-coupling compact bound or control of compact internal level splittings.",
-    "No complete native scalar stress normalization or fixed physical separation."
+    "No separation of thermal exchange for the actual normalized interacting source.",
+    "No physical-scale bound on exterior means or vacuum scalar stress inverse moment."
   ],
-  "next_step": "Test a physically normalized interacting source or a mechanism addressing common energy and original period simultaneously.",
+  "next_step": "Seek an interacting, original-period local seam bound at fixed positive spectral resolution with scale-dependent control sufficient for the subsequent vacuum limit.",
   "evidence_paths": [
-    "continuation/2026-12-07-balanced-score-thermal-width-log.md",
-    "continuation/verify-balanced-score-thermal-width-log.mjs"
+    "continuation/2026-12-07-scalar-thermal-scattering-gapped-control.md",
+    "continuation/verify-scalar-thermal-scattering-gapped-control.mjs"
   ]
 }

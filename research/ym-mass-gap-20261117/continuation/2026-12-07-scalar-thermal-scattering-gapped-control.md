@@ -1,0 +1,28 @@
+# A scalar action mark retains finite-period scattering even when the balanced vacuum line cancels
+
+December 7, 2026 UTC · Track A C/D1 · base `b8670bac889a8bbceab2b53b75a688a63e12e706`.
+
+The [strip balance calculation](2026-12-07-balanced-score-thermal-width-log.md) does not transfer to the rotational scalar action source. The existing [vacuum Maxwell polarization control](2026-12-05-maxwell-polarized-local-matched-source-obstruction.md) already proves the distinction on pair creation. This note pays the other kinematics: at every finite original period and every fixed nonzero spatial momentum, the rotation-scalar Maxwell **action mark** has a strictly positive continuous transfer-difference density at zero frequency, even after removing the exact plateau. Its density is quadratically suppressed at small momentum, whereas the balanced energy-density mark has an inverse-momentum singularity. Neither is the interacting native trace. Free Maxwell's literal stress trace vanishes; its action mark is only a source comparator. Leading-order thermal energy-momentum calculations at finite momentum are standard (see [Meyer, arXiv:0806.3914](https://arxiv.org/abs/0806.3914)); no novelty claim is made here.
+
+## Original-period positive spectrum
+
+Use physical continuum lengths, one canonical Maxwell field, infinite spatial volume, finite Euclidean period B>0, and notation of the vacuum control:
+`Q±=:(E_E² ± B_magnetic²):/2`, with the anti-self-adjoint Euclidean electric field E_E=[H,A]. Keep a bounded frequency window with positive-time regularization if needed. The positive-frequency Wightman convention is initial Boltzmann weight; the midpoint convention multiplies by exp(−Bω/2) and leaves the endpoint below unchanged. Denote n(x)=(exp(Bx)−1)⁻¹ and q=|P|>0. In 0<ω<q only one-annihilation/one-creation terms contribute. Let k=|kvec| be incoming and l=|kvec+P|=k+ω outgoing. Put d=q²−ω² and z=1−d/(2kl). In the common-normal transverse bases the complex conjugated magnetic derivative reverses the vacuum sign, as does the single electric annihilation derivative. The resulting matrices are minus diag(1∓z,z∓1); their Frobenius squares are 2(1∓z)² and their inner product vanishes mode by mode. The two orderings combine before squaring, giving kl(1∓z)²/2. The positive thermal factor is n(k)(1+n(l)). Rotating P to the polar axis, |∂(l−k)/∂cosθ|=kq/l and the triangle inequalities give k≥u=(q−ω)/2. Relative to dω d³P/(2π)³ this yields
+```
+h±(ω,q) = (8π²q)⁻¹ ∫_u^∞ [k(k+ω)]²(1∓z)² n(k)[1+n(k+ω)] dk.
+h+(ω,q) = d²/(32π²q) · log[(1−exp(−B(u+ω)))/(1−exp(−Bu))]
+                           / [B(1−exp(−Bω))].
+```
+The last line uses n(k)[1+n(k+ω)]=(n(k)−n(k+ω))/(1−exp(−Bω)). Swapping incoming/outgoing reproduces detailed balance. In particular, at fixed q and B,
+```
+h+(0+,q) = q³ n(q/2)/(32π²B) > 0,
+h+(0+,q) ~ q²/(16π² B²)                      as q↓0,
+h−(0+,q) ~ 12 ζ(4)/(π² B⁵q)                  as q↓0.
+```
+For the last limit multiply by q and dominate using (2k²−q²/2)²≤4k⁴ for k≥q/2, and ∫₀∞ k⁴ n(k)(1+n(k)) dk = 24ζ(4)/B⁵. The cross entry stays zero. Scalar spatial smearing whose squared Fourier transform is nonzero on a finite positive annulus also retains a positive zero-frequency density by restriction to that annulus. At exact q=0 the scattering lives on the plateau rather than this continuum. Pair creation is absent in the spacelike interval. In particular plateau subtraction leaves divergent unresolved inverse-frequency moments of order ≥1 at fixed B,q; at every fixed q>0 the density at zero vanishes as B→∞. These are different orders of limits, and this is **not** an identification of finite-period ω with the invariant-mass variable s of the vacuum stress target.
+
+## Gapped falsification control and decision
+
+The same failure occurs in a genuinely gapped model without any gauge ambiguity. For one free massive scalar m>0 and W=:`φ²`:/2, the scattering amplitude is 1/(2√kl) where k,l now denote the two massive energies. At ω=0 the transferred spatial momentum forces the incoming longitudinal momentum to be −q/2; the energy starts at E₀=√(m²+q²/4). The same polar Jacobian (with radial change p dp=k dk) gives `h_W(0+,q)=n(E₀)/(16π²qB)>0`. The regular plane and dominated integral imply continuity in ω at each q>0. For completeness at small nonzero ω, write Δ=q²−ω², the lower energy is (q√(1+4m²/Δ)−ω)/2 by the cosine condition. Thus this comparator has vacuum particle mass m and a W vacuum threshold ≥2m, but its fixed-period nonzero-momentum inverse-frequency moment still diverges. This explicitly breaks the proposed proof route that would pay the **entire unregularized** inverse low-frequency budget on each original finite physical period uniformly in spatial volume. Even an exponentially small finite-period prefactor at fixed q cannot by itself pay that integral.
+
+The correct surviving route must distinguish finite-period population exchange from the vacuum spectral target: e.g. recover a frequency-resolved, uniformly normalized local estimate before removing a positive frequency cutoff, with explicit error as period increases; in the interacting model neither that estimate nor the exchange decomposition is established. Do not simply exchange limits, subtract positive signal by contact or apply the balanced cancellation to the isotropic scalar. This is independent of the earlier Maxwell rectangle scattering check (different operator; this note computes both physical orientation channels and includes a strictly gapped comparator). No physical gap, interacting stress bound or progress on exterior means follows. The separate script checks the Bose integral against quadrature, the polarization contraction, detailed balance, and massive endpoint.
