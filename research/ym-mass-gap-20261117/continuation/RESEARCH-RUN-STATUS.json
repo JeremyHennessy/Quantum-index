@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T18:59:25.985Z",
-  "finished_utc": "2026-12-07T19:00:34.101Z",
-  "base_commit": "06b6c5bc149dfd5fcaa7549a6b6a582eca803074",
-  "disposition": "advance",
-  "priority": "Track A C/D1: signed actual compact source cancellation",
-  "summary": "The leading quadratic exterior of a six-staple compact commutator star is removable with linear plaquettes exactly for additive pair coefficients; a symmetric corrected diagnostic leaves an exact leading exterior quartic.",
-  "verification": "Analytic compact quaternion identities, true-law moments and graph Laplacian criterion; 11,206 exact arithmetic assertions.",
+  "started_utc": "2026-12-07T19:15:47.237Z",
+  "finished_utc": "2026-12-07T19:16:54.095Z",
+  "base_commit": "9973cef42110a0345223cc920c7ffdd4c164cf6d",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: spectral falsification of the corrected-star mechanism",
+  "summary": "The smooth symbol of the quadratic-cancelled star cannot cancel between different axes except by using the local opposite-face odd directions. Every nonzero even symbol has strictly positive free transverse soft four-photon weight.",
+  "verification": "Exact sign and axis algebra, transverse spanning proof and soft scaling; 1,046 arithmetic assertions.",
   "blockers": [
-    "No native-source star decomposition or physical connected bound. The quartic can retain free Gaussian signals."
+    "No representation of the actual complete normalized trace in these stars, and no interacting separated exterior bound."
   ],
-  "next_step": "Screen an actual signed native star decomposition with the four-point obstruction or obtain a genuinely separated exterior estimate for a corrected source.",
+  "next_step": "Pivot from optimizing corrected-star cancellations to an interacting joint-exterior mechanism or primary-source identity; continue manuscript rank saturation in its designated batch.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-signed-star-quadratic-cancellation.md",
-    "continuation/verify-wilson-signed-star-quadratic-cancellation.mjs"
+    "continuation/2026-12-07-maxwell-corrected-star-soft-four-particle.md",
+    "continuation/verify-maxwell-corrected-star-soft-four-particle.mjs"
   ]
 }
