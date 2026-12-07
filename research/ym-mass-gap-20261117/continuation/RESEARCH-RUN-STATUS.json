@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T21:44:57.971Z",
-  "finished_utc": "2026-12-07T21:45:52.784Z",
-  "base_commit": "c14067710d67ef29d377fe30ba3b77dbe8c66f13",
-  "disposition": "advanced",
-  "priority": "Track B: genuine consecutive-shift overlap under support and jet constraints",
-  "summary": "Computed exact top-coefficient nullity for fixed t and two consecutive j layers, with all actual shifted-triangle supports and jets.",
-  "verification": "Characteristic-zero divisibility and row-support proof, plus an independent raw-constraint fixture covering 68 systems and 9840 columns.",
+  "started_utc": "2026-12-07T22:00:24.106Z",
+  "finished_utc": "2026-12-07T22:01:34.512Z",
+  "base_commit": "dae797ebb23fd5c717be695535db7970c8b4de3f",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test vacuum fiber control at fixed original period",
+  "summary": "Identical compact Wilson circles give a genuinely centered linking mark with nonvanishing thermal weight at positive detuning of order beta^-2, despite a positive physical vacuum threshold.",
+  "verification": "Exact character transfer, fixed-label Bessel expansion, untruncated partition bound and 5574 exact algebra and Haar assertions.",
   "blockers": [
-    "Full lower-coefficient rank, more residual layers and theorem-level originality remain unresolved."
+    "No estimate for the full native interacting normalized stress mark in common-energy excited bands."
   ],
-  "next_step": "Extend the support-preserving coefficient recursion to j≥2 or determine which exact top relations lift through lower coefficients.",
+  "next_step": "Seek a source-specific Wilson stress selection rule or weight estimate at common energy rather than transfer via vacuum contraction.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-LAYER-SUPPORTED-OVERLAP-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-two-layer-supported-overlap.mjs"
+    "continuation/2026-12-07-wilson-resonant-fiber-finite-period.md",
+    "continuation/verify-wilson-resonant-fiber-finite-period.mjs"
   ]
 }
