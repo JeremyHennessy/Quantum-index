@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T08:30:00Z",
-  "finished_utc": "2026-12-07T08:33:27.012Z",
-  "base_commit": "b1794f2bb270673498469e48cc19820d90d6db15",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / connected Wilson price response",
-  "summary": "Exact compact Wilson tube with the same fixed end-plaquette mark has nonmonotone connected covariance under stronger temporal prices. The sign is exact for a single temporal price at zero interior magnetic price; finite relative nonmonotonicity survives long tubes with uniformly bounded positive interior magnetic price.",
-  "verification": "Exact character and covariance proof, rational enclosures, independent series and character quadrature, 134 checks.",
+  "started_utc": "2026-12-07T08:45:06.291Z",
+  "finished_utc": "2026-12-07T08:47:29.014Z",
+  "base_commit": "4e771eb9bd4599f90b8d2dadb8f8dd0034239840",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / actual spatial Wilson insertion at controlled depth",
+  "summary": "The compact open tube with actual endpoint spatial Wilson deficit insertions has sharp normalized connected scale q/(t²u²) and positive connected response to any single temporal-price increase when q≤1/16.",
+  "verification": "Exact positive-pair, Riccati-ratio and derivative proof; 15,101 exact algebra assertions and 1,578 independent numerical checks.",
   "blockers": [
-    "Anisotropic open tube and end-weight deletion mark are not the native stress trace.",
-    "No physical inverse-moment or retained exterior-mean bound."
+    "Zero interior magnetic price is required by the current diagonal argument.",
+    "The native signed stress trace, interacting exterior means, and physical inverse moment are not established."
   ],
-  "next_step": "Test a genuine signed local action insertion and seek a quantitative centered response rather than transfer positivity.",
+  "next_step": "Use an actual interior spatial plaquette and test source-relative stability without commuting away magnetic label mixing.",
   "evidence_paths": [
-    "continuation/2026-12-07-compact-wilson-connected-price-reversal.md",
-    "continuation/verify-compact-wilson-connected-price-reversal.mjs"
+    "continuation/2026-12-07-native-wilson-action-deep-tube.md",
+    "continuation/verify-native-wilson-action-deep-tube.mjs"
   ]
 }
