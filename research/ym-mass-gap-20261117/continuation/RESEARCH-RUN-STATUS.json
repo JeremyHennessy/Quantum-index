@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T16:30:00Z",
-  "finished_utc": "2026-12-07T16:31:37.091Z",
-  "base_commit": "7709a6f0b62d6347b0491e7a363fce89e77d10fb",
+  "started_utc": "2026-12-07T16:44:39.621Z",
+  "finished_utc": "2026-12-07T16:46:37.530Z",
+  "base_commit": "2d54309dfd4940d8cc44208db1b64d175e023ab1",
   "disposition": "advance",
-  "priority": "Track A C/D1: original-period source-weighted bridge",
-  "summary": "An exact compact Wilson kinetic return comparison pays the hybrid moment locally, independent of spectators. A five-state gapped balanced comparator rules out the generic original-loop-to-hybrid inference and makes the clipping multiplier itself large.",
-  "verification": "Analytic derivation plus 3,712 exact arithmetic fixture assertions. Interacting/native extension not verified.",
+  "priority": "Track A C/D1: same-period local return through magnetic coupling",
+  "summary": "Two active buffers extend the original-to-hybrid moment estimate to genuine bounded magnetic coupling with arbitrarily interacting spectators. It controls the original local Wilson kinetic mark on its declared compact benchmark; the native balanced source is not identified.",
+  "verification": "Analytic two-buffer proof and 172,800 exact rational inequalities; no gauge-projected isotropic or continuum verification.",
   "blockers": [
-    "No source-weighted return comparison for the coupled Wilson stress at fixed physical buffer; normalized original-loop moment, endpoint contribution and high common energies remain open."
+    "The native source balancing correction may depend on spectators; the isotropic interacting buffer cost is uncontrolled."
   ],
-  "next_step": "Seek a fully original-loop bound or a genuinely interacting conditional return ratio that retains the signed native source.",
+  "next_step": "Determine whether the signed balancing correction has source-local spectator dependence with a term one can pay; otherwise use an original-loop comparison not requiring this split.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-bridge-local-return-and-rare-state.md",
-    "continuation/verify-wilson-bridge-local-return-and-rare-state.mjs"
+    "continuation/2026-12-07-wilson-source-locality-through-bounded-magnetic-coupling.md",
+    "continuation/verify-wilson-source-locality-through-bounded-magnetic-coupling.mjs"
   ]
 }
