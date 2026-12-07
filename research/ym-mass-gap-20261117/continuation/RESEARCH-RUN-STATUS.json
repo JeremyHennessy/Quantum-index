@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T13:29:46.977Z",
-  "finished_utc": "2026-12-07T13:31:27.005Z",
-  "base_commit": "19134273fc52a507561a48e5a748bbf16658a0ee",
+  "started_utc": "2026-12-07T13:45:06.054Z",
+  "finished_utc": "2026-12-07T13:46:30.224Z",
+  "base_commit": "c37dbc204ff8d8a7ccbc6721ea4f596ccd27d897",
   "disposition": "advance",
-  "priority": "C/D1: retained middle mode under a correlated Wilson block tilt",
-  "summary": "In the ordered compact benchmark, bounded fourth moment of a selected middle collective field pays both pieces of separated covariance at h^-4; a coherent variance h² yields order-one response.",
-  "verification": "Gaussian shift/Hermite proof, adverse bounded compact approximation and 390 numerical consistency checks via sine sums, rotation/determinant and independent mixture moments.",
+  "priority": "C/D1: dense intervening Wilson block",
+  "summary": "Sharp h^-4 covariance for bounded even separated singleton marks survives any even convex action on the full ordered intervening block, by dimension-free projected moment control.",
+  "verification": "Prékopa marginal theorem and Gaussian regression/Hermite proof; 154 independent numerical consistency checks.",
   "blockers": [
-    "No joint compact control of the native typical exterior",
-    "Complete physically normalized stress and first missing inverse moment open"
+    "Actual native nonconvex exterior not compared to the class",
+    "No simultaneous compact refinement or full normalized stress inverse moment"
   ],
-  "next_step": "Test an actual interacting bound on the joint source-weighted retained exterior, beyond a single Gaussian middle mode.",
+  "next_step": "Pivot to an interacting source-specific comparison or physical transfer estimate rather than further ordered Gaussian rank expansion.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-middle-collective-tilt.md",
-    "continuation/verify-acoustic-wilson-middle-collective-tilt.mjs"
+    "continuation/2026-12-07-acoustic-wilson-dense-convex-exterior.md",
+    "continuation/verify-acoustic-wilson-dense-convex-exterior.mjs"
   ]
 }
