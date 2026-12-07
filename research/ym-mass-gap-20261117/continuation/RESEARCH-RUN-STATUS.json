@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T14:30:42.255Z",
-  "finished_utc": "2026-12-07T14:32:35.571Z",
-  "base_commit": "a191f65b6086ab3b7ea86eb9443af1eb1ecbfb8d",
+  "started_utc": "2026-12-07T14:45:49.810Z",
+  "finished_utc": "2026-12-07T14:47:47.600Z",
+  "base_commit": "be697b28551ebc08fb6b58989659813b38f8e7e5",
   "disposition": "advance",
-  "priority": "Track B: coupled mixed-cut cancellation",
-  "summary": "Explicit two-quartet cancellation creates a genuine nondirect opening at grade four, where 25 of 55 removed pivots are nondirect; finite defect counts obtained at five grades.",
-  "verification": "Characteristic-zero bracket calculation; exact 60-graph fiber; exact opening DP; independent 85-column grade-four rank modulo 65521 matched prior rational ceiling.",
+  "priority": "Track B: grade-uniform coupled rank construction",
+  "summary": "A two-parameter exact family proves quadratic growth of extra leading openings at every grade divisible by 32; no leading volume improvement.",
+  "verification": "Explicit characteristic-zero cancellation and pair/triple impossibility; 14638 exact checks including an independent crossing-inventory DP in finite controls.",
   "blockers": [
-    "No positive limiting volume of such openings under the growing quarter cutoff",
-    "Originality and full mixed rank unresolved; no physical-energy statement"
+    "Additional openings occupy only a boundary layer",
+    "Full leading mixed rank and originality open"
   ],
-  "next_step": "Seek a grade-uniform coupled construction; do not extrapolate finite-rank growth.",
+  "next_step": "Return to primary physical estimate; next manuscript cycle requires macroscopic thickness via higher coupled jets or a genuinely different rank argument.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COUPLED-QUARTETS-NEW-OPENING-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-coupled-quartets-new-opening.mjs"
+    "continuation/manuscript-partial-color/COUPLED-QUARTETS-QUADRATIC-FAMILY-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-coupled-quartets-quadratic-family.mjs"
   ]
 }
