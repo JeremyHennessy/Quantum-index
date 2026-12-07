@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T11:00:25.069Z",
-  "finished_utc": "2026-12-07T11:02:02.363Z",
-  "base_commit": "eea229124ebe6c27de9579c9014d13f29a82ef0d",
+  "started_utc": "2026-12-07T11:14:37.361Z",
+  "finished_utc": "2026-12-07T11:17:11.367Z",
+  "base_commit": "09776dad45487650ac36f3a7161515b172d16b9d",
   "disposition": "advance",
-  "priority": "C/D1: wider interacting Wilson source and band-edge cancellation",
-  "summary": "Derived full ordered planar strip covariance and its sharp lag-dependent optimal scalar cancellation lower bound, with explicit surviving band-edge power and coefficient.",
-  "verification": "Gauge tree chart, Mehler ground decomposition, weighted Laplace variance proof and 116,801 independent stencil and quadrature checks.",
+  "priority": "Track B: manuscript single-exchange counting",
+  "summary": "Reduced the certified-pure opposing family to the last jet, with a simple all-grade exterior-pair certificate subregion and no failing last jet in seven tested grades.",
+  "verification": "Exact residual degree and monotone forward-reservation proof plus 359,760 endpoint, 849,000 earlier and 210,600 outsider checks.",
   "blockers": [
-    "Fixed-width compact limit followed by widening",
-    "No physical stress trace, gap, or joint compact physical scale estimate"
+    "Need all-grade endpoint certificate outside the sufficient exterior-pair inequality",
+    "Different-family cancellations and originality remain open"
   ],
-  "next_step": "Test a joint compact source-relative width limit or an intrinsically soft geometry rather than fitting more fixed strip coefficients.",
+  "next_step": "Return to primary physical estimates; next manuscript batch prove or falsify remaining endpoint feasibility without just increasing grades.",
   "evidence_paths": [
-    "continuation/2026-12-07-planar-wilson-strip-optimized-balance-edge.md",
-    "continuation/verify-planar-wilson-strip-optimized-balance-edge.mjs"
+    "continuation/manuscript-partial-color/PURE-CERTIFIED-LAST-JET-REDUCTION-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-pure-certified-last-jet.mjs"
   ]
 }
