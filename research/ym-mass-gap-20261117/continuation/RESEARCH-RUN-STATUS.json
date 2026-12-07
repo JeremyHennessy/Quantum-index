@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T05:00:25Z",
-  "finished_utc": "2026-12-07T05:01:43Z",
-  "base_commit": "cbdf320b3b6559e6d4fb3a474873e5e52be96d45",
-  "disposition": "falsified",
-  "priority": "C/D1 / unweighted compact comparison shortcut",
-  "summary": "Even isospectral positive transfers with a common vacuum and uniformly small vacuum response can create Θ(h²δ²) weight on an interior original-period shell for the same scalar mark.",
-  "verification": "Exact positive matrix and two-state rotation calculation, plus 931 finite diagnostics.",
+  "started_utc": "2026-12-07T05:14:24Z",
+  "finished_utc": "2026-12-07T05:15:26Z",
+  "base_commit": "9ee89a06381eeca4d6aa7fad399b7a351d673020",
+  "disposition": "advance",
+  "priority": "Track B / complete referee bound for full orbit separator",
+  "summary": "The generic characteristic-zero evaluation ranks at degrees 18 and 19 are exactly 719 and 720. The full S6 single-orbit separator degree 19 is optimal.",
+  "verification": "HMSV primary geometry, independent graded ordered-root module argument and alternation, and 259565 exact arithmetic checks.",
   "blockers": [
-    "Comparator is not compact Wilson; no conclusion about the actual compact perturbation rate.",
-    "No normalized excited-band source overlap bound or native stress result."
+    "No leading invariant-sector rank constant or originality certification.",
+    "The full stress-trace moment and physical gap remain open."
   ],
-  "next_step": "Target a Wilson-specific, centered two-mark comparison; retain original-period excited-band information instead of only spectrum, vacuum or unweighted operator accuracy.",
+  "next_step": "Do not optimize full orbit separators further; attack the leading trivial-isotype rank, and keep Track A focused on Wilson-specific source-weighted propagation.",
   "evidence_paths": [
-    "continuation/2026-12-07-isospectral-positive-transfer-thermal-shell-instability.md",
-    "continuation/verify-isospectral-positive-transfer-thermal-shell-instability.mjs"
+    "continuation/manuscript-partial-color/OPTIMAL-SEGRE-ORBIT-SEPARATOR-DEGREE-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-optimal-segre-orbit-separator.mjs"
   ]
 }
