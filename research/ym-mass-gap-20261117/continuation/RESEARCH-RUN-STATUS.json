@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T22:15:42.615Z",
-  "finished_utc": "2026-12-07T22:16:42.894Z",
-  "base_commit": "3ffc8fb0fc9ba1a18bedb721c9175eb4b7bb964a",
-  "disposition": "advanced",
-  "priority": "Track A C/D1: actual uniform action score at a cubic Wilson dispersion resonance",
-  "summary": "A genuine higher-color Gauss-singlet pair in the complete coupled Wilson band gives nonzero rescaled weight for uniform action derivatives except at one matched rate, on which the leading commutator cancels throughout the full band.",
-  "verification": "Exact invariant projections and cubic Bessel coefficient, bounded-gap transfer transport and original-period trace control; 16973 exact spinor and rate checks.",
+  "started_utc": "2026-12-07T22:29:38.760Z",
+  "finished_utc": "2026-12-07T22:30:33.820Z",
+  "base_commit": "9a5ca891d9d97d6ee615716a14356ec2f6cf35dc",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: two-band obstruction to a common higher-order matched action rate",
+  "summary": "Derived the exact infinitesimal normalized coupling-score match between two kinetic transfer groups; two valid compact Wilson bands disagree in the beta^-2 correction.",
+  "verification": "Analytic first derivative of complete spectral blocks and fifth-order fixed-label Bessel terms; 2926 exact coefficient and intertwiner-label checks.",
   "blockers": [
-    "The complete normalized four-dimensional stress source and an interacting spectral weight upper bound remain unresolved."
+    "Simultaneous finite magnetic corrections and the complete physically normalized four-dimensional stress-source weight remain uncontrolled."
   ],
-  "next_step": "Determine if native source projection satisfies a genuinely matched rate or needs a different mechanism to pay common-energy weight.",
+  "next_step": "Pivot from compact scalar tuning to an interacting native-source identity that controls finite-period band weights directly.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-cubic-uniform-score-resonance.md",
-    "continuation/verify-wilson-cubic-uniform-score-resonance.mjs"
+    "continuation/2026-12-07-wilson-two-band-matching-obstruction.md",
+    "continuation/verify-wilson-two-band-matching-obstruction.mjs"
   ]
 }
