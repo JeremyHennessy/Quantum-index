@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**Growing coupled-cut advance, Dec 7:** [Two-variable opposing tails](COUPLED-QUARTETS-POSITIVE-VOLUME-2026-12-07.md) produce at least q³/1000 nondirect leading directions at n=640q, q divisible by ten. The earlier boundary correction is now cubic along this subsequence, outside all 25 direct regions. Independent referee and originality audit pending; frozen paper and readiness B unchanged.
+
 **Second exact support threshold, Dec 6:** [Exact n=12 support threshold](N12-MIXED-SUPPORT-FOURTEEN-CUTS-2026-12-06.md) proves the five-dimensional sign-twisted standard mixed intersection has zero support on ≤13 pair edges; every 14-edge subset contributes one line. This falsifies extrapolating the n=8 support pattern even at identical admitted highest weights. Exact ranks and stabilizer obstruction; no growing theorem or priority certification.
 
 **Exact finite support filtration, Dec 6:** [Complete finite support filtration](EXACT-MIXED-SUPPORT-FILTRATION-2026-12-06.md) resolves all 60 mixed dimensions at n=8, K=2: triangles give 40, four-stars 45, K4 orbits 55, and K3,3 orbits 60. There is no gain at five, seven, or eight edges. Exact rank census, explicit sign witnesses, and classical branching agree; this is not a growing-label or priority result. The frozen manuscript and readiness B are unchanged. Next: determine if the mechanism persists in another certified degree before extending the paper.
