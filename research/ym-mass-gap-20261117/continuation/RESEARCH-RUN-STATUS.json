@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T17:29:39.880Z",
-  "finished_utc": "2026-12-07T17:31:36.885Z",
-  "base_commit": "1a3b1c9a5f3e01d7677e0ef777b894205528911c",
-  "disposition": "advance",
-  "priority": "Track B: actual moving mixed-cut rank and exact priority scope",
-  "summary": "Published Frobenius dilation does not directly evaluate the fixed-relations Cox quotient; a Segre example loses a full dimension order. A two-sided rank estimate transfers full-span bounds over bounded grade gaps and establishes cutoff robustness.",
-  "verification": "Primary theorem-level comparison, exact section-space argument, 79,029 independent counting checks.",
+  "started_utc": "2026-12-07T17:44:45.312Z",
+  "finished_utc": "2026-12-07T17:46:06.145Z",
+  "base_commit": "0dd5ac3bea48bebac3b0dc726e41c21d021c7529",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: local physical-time endpoint primitive",
+  "summary": "Actual transverse Maxwell soft weight excludes a regular local time-difference primitive for nonzero compactly smeared electric/magnetic quadratic endpoints. The unique finite-norm inverse is strictly softer and the local ansatz leaves the full leading residual.",
+  "verification": "Analytic two-photon norm and exact radial integrals, with 54,003 rational checks of signed polarization sums and coefficients.",
   "blockers": [
-    "Exact limiting full mixed rank and priority remain unestablished; arbitrary sparse grade sequences are not covered."
+    "No source-specific non-Abelian suppression of the neutral soft form factor or usable source-weighted charge for a nonlocal primitive."
   ],
-  "next_step": "Seek an actual fixed-relations graded module bound, not a finer strict-ceiling coefficient.",
+  "next_step": "Test whether a genuinely non-Abelian interaction suppresses the soft form factor of the actual signed endpoint, without replacing it by the Maxwell diagnostic.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/MOVING-COX-POWERS-DILATION-AUDIT-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-moving-cox-powers-dilation-audit.mjs"
+    "continuation/2026-12-07-maxwell-endpoint-poisson-locality-obstruction.md",
+    "continuation/verify-maxwell-endpoint-poisson-locality-obstruction.mjs"
   ]
 }
