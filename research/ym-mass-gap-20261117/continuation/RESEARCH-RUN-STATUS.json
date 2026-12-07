@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T23:29:43.425Z",
-  "finished_utc": "2026-12-07T23:31:29.000Z",
-  "base_commit": "4307d74db9d374d07cf1f2c795aafaf58c110c4f",
+  "started_utc": "2026-12-07T23:44:49.676Z",
+  "finished_utc": "2026-12-07T23:47:43.864Z",
+  "base_commit": "b7aea486e7e86d97b2db03d28b27a3ab37e1ea67",
   "disposition": "advance",
-  "priority": "Track A C/D1: source-weighted second star decimation",
-  "summary": "Computed the first nonconstant exterior log-weight counterterm after the next genuine Wilson integrations, with actual-law Lp error O(β^-2). The same error bound pays a separated signed pairing against the full physically normalized trace test for weighted local inserts of bounded total weight.",
-  "verification": "Exact compact conditioning, uniform local Gaussian expansion and original-law tail charge, separated reflection estimate, 5790 exact rational checks. No external review.",
+  "priority": "Track B: joint t,j supported rank at one actual shift",
+  "summary": "A single primitive polynomial generates every joint two-pole relation at fixed shift. Degree-gap erosion gives unequal opposing triangles, whose complete intersection yields the exact covered rank (T+1)(J+1)h minus T max(J−1,0) binom(q−s,2).",
+  "verification": "Characteristic-zero divisor, support and Hilbert proof; 187 raw rank systems with 26334 columns and 297 unequal-triangle rank comparisons.",
   "blockers": [
-    "No bound on propagation of the retained quartic or the full normalized stress trace at increasing physical distance; missing inverse moment and gap remain open."
+    "Several simultaneous shift families, overlap with outside direct cuts, and theorem-level originality remain open. Manuscript readiness B unchanged."
   ],
-  "next_step": "Test cancellation or connected decay for the retained polynomial under the actual ambient Wilson exterior; do not assume close global replacement.",
+  "next_step": "Apply the independent W-elimination constraint to two adjacent shifts or test one genuine outside direct-cut intersection.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-second-star-source-counterterm.md",
-    "continuation/verify-wilson-second-star-source-counterterm.mjs"
+    "continuation/manuscript-partial-color/JOINT-SINGLE-SHIFT-TWO-POLE-RANK-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-joint-single-shift-two-pole-rank.mjs"
   ]
 }
