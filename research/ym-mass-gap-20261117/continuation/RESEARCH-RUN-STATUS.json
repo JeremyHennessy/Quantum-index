@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T14:45:49.810Z",
-  "finished_utc": "2026-12-07T14:47:47.600Z",
-  "base_commit": "be697b28551ebc08fb6b58989659813b38f8e7e5",
-  "disposition": "advance",
-  "priority": "Track B: grade-uniform coupled rank construction",
-  "summary": "A two-parameter exact family proves quadratic growth of extra leading openings at every grade divisible by 32; no leading volume improvement.",
-  "verification": "Explicit characteristic-zero cancellation and pair/triple impossibility; 14638 exact checks including an independent crossing-inventory DP in finite controls.",
+  "started_utc": "2026-12-07T14:59:56.781Z",
+  "finished_utc": "2026-12-07T15:01:58.585Z",
+  "base_commit": "d18cd45757e2c9cfe2ced41e41050d3e4a0a4491",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: finite-period weight invisible to the vacuum",
+  "summary": "An actual compact strip single-face source has an ordered finite-period positive detuning packet at h^-2 of mass at least proportional to h^-2; its inverse-fifth cost is at least proportional to h^8. The vacuum lacks this mechanism.",
+  "verification": "Two physical singlets, exact spectator Haar trace bound and fixed-width compact spectral comparison; 6409 separately computed finite numerical checks. Independent mathematical referee pending.",
   "blockers": [
-    "Additional openings occupy only a boundary layer",
-    "Full leading mixed rank and originality open"
+    "The benchmark is ordered and on an auxiliary strip clock",
+    "Full signed physically normalized trace and uniform low-frequency estimate remain open"
   ],
-  "next_step": "Return to primary physical estimate; next manuscript cycle requires macroscopic thickness via higher coupled jets or a genuinely different rank argument.",
+  "next_step": "Test whether the actual native signed score annihilates or quantitatively suppresses the surviving hopping blocks at their excited endpoints.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COUPLED-QUARTETS-QUADRATIC-FAMILY-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-coupled-quartets-quadratic-family.mjs"
+    "continuation/2026-12-07-acoustic-wilson-thermal-edge-collision.md",
+    "continuation/verify-acoustic-wilson-thermal-edge-collision.mjs"
   ]
 }
