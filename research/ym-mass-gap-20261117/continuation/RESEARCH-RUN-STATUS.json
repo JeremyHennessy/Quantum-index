@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T03:30:12.590Z",
-  "finished_utc": "2026-12-07T03:30:45.847Z",
-  "base_commit": "b99892f5201fc669cf273eaccbad320220919dae",
+  "started_utc": "2026-12-07T03:45:41.703Z",
+  "finished_utc": "2026-12-07T03:46:22.219Z",
+  "base_commit": "70a4f7bcee3f1bdae2afb870c1191503b07fc689",
   "disposition": "falsified",
-  "priority": "C/D1 / uniform singlet cancellation with shared-root spectators",
-  "summary": "Many unmeasured actual Wilson strips sharing one Gauss projection tilt the angle law and restore the first thermal power at an unchanged local source after plateau subtraction.",
-  "verification": "Exact one-vertex factorization, uniform tilted-Haar convergence and Wick expansion; 18 diagnostics.",
+  "priority": "C/D1 / bounded-degree gauge spectator control",
+  "summary": "Actual compact Wilson degree-four graphs transmit the collective thermal bias through free bridges; large root valence is not necessary in the ordered regime.",
+  "verification": "Exact finite-coupling character-kernel factorization, Markov synchronization, projected one-mode winding and 49 diagnostics.",
   "blockers": [
-    "Growing root degree is not a hypercubic embedding.",
-    "Need physically normalized, source-resolved control of collective spectators at bounded degree."
+    "Blank bridges are not dense magnetic corridors.",
+    "Fixed petal clock and ordered limit do not identify native four-dimensional low-weight behavior."
   ],
-  "next_step": "Address shared low-mode transmission at fixed degree rather than assume uniform first-order Haar cancellation.",
+  "next_step": "Test a genuinely magnetized bridge before attributing this effect to any physical four-dimensional exterior.",
   "evidence_paths": [
-    "continuation/2026-12-07-isotropic-rooted-strips-spectator-thermal-order.md",
-    "continuation/verify-isotropic-rooted-strips-spectator-thermal-order.mjs"
+    "continuation/2026-12-07-bounded-degree-wilson-bridge-tree-spectator.md",
+    "continuation/verify-bounded-degree-wilson-bridge-tree-spectator.mjs"
   ]
 }
