@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T01:29:29.901464+00:00",
-  "finished_utc": "2026-12-07T01:30:45.202Z",
-  "base_commit": "b8670bac889a8bbceab2b53b75a688a63e12e706",
-  "disposition": "falsified",
-  "priority": "C/D1 / scalar source normalization and finite-period exchange",
-  "summary": "At nonzero physical momentum the Maxwell scalar action density and a massive comparator retain regular, strictly positive finite-period scattering at zero frequency, ruling out an unregularized finite-period inverse bound as a necessary vacuum-gap mechanism.",
-  "verification": "Analytic polarization/coarea and Bose identities, independent 150 numerical checks, massive negative control.",
+  "started_utc": "2026-12-07T01:45:24.747658+00:00",
+  "finished_utc": "2026-12-07T01:46:56.195Z",
+  "base_commit": "3283e0451685578626ee0ad3244f4fb512533e02",
+  "disposition": "advance",
+  "priority": "C/D1 / volume-uniform local seam transfer at positive spectral resolution",
+  "summary": "The actual original-period anisotropic Wilson local seam comparison transfers smooth positive-frequency cutoffs to vacuum without a full heat trace or a uniform uncut inverse-frequency budget.",
+  "verification": "Analytic positive-measure and Bernstein proof; 5548 numerical tests on polynomial extrapolation, signed coefficients and wrapped identity.",
   "blockers": [
-    "No separation of thermal exchange for the actual normalized interacting source.",
-    "No physical-scale bound on exterior means or vacuum scalar stress inverse moment."
+    "No near-isotropic seam comparison for the complete physically normalized scalar source.",
+    "No upper bound on the transferred cutoff vacuum stress weights."
   ],
-  "next_step": "Seek an interacting, original-period local seam bound at fixed positive spectral resolution with scale-dependent control sufficient for the subsequent vacuum limit.",
+  "next_step": "Determine whether any actual fully magnetized local seam obeys the necessary normalized Euclidean comparison.",
   "evidence_paths": [
-    "continuation/2026-12-07-scalar-thermal-scattering-gapped-control.md",
-    "continuation/verify-scalar-thermal-scattering-gapped-control.mjs"
+    "continuation/2026-12-07-positive-resolution-wilson-seam-comparison.md",
+    "continuation/verify-positive-resolution-wilson-seam-comparison.mjs"
   ]
 }
