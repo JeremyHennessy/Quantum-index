@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T19:44:43.144Z",
-  "finished_utc": "2026-12-07T19:46:10.027Z",
-  "base_commit": "f42c5e16a8f1873e06c73b576ea09fc33ad12ab4",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: actual interacting control of collective neutral transmission",
-  "summary": "In closed two-dimensional compact Wilson SU(2), exact representation weights give a rank-one disjoint covariance and a strictly positive area-normalized fixed-area lower bound. Local suppression alone does not control the collective term.",
-  "verification": "Positive character-pair identity, uniform Bessel normalization bound and 5672 numerical/algebraic checks; not a four-dimensional or mass-gap result.",
+  "started_utc": "2026-12-07T19:59:49.527Z",
+  "finished_utc": "2026-12-07T20:01:04.616Z",
+  "base_commit": "48623e04115e7d09cf6ca73ff63c08c231adf6ed",
+  "disposition": "advanced",
+  "priority": "Track A C/D1: normalized-source tail in an interacting calibration",
+  "summary": "Paid the entire representation derivative tail of compact Wilson SU(2) on closed surfaces via an all-label moment identity. The exact normalized continuum covariance has O(beta^-1) mesh error and decays at large total area after refinement.",
+  "verification": "Analytic moment integration, positive label estimates and 3318 numerical checks; no four-dimensional estimate.",
   "blockers": [
-    "Actual four-dimensional normalized trace coupling to the ambient neutral sector and fixed-scale upper bound remain open."
+    "Native four-dimensional magnetic transitions and the source-weighted separated neutral covariance remain open."
   ],
-  "next_step": "Test a source-weighted projection of the actual four-dimensional joint exterior law for a collective neutral component; keep the full physical source and do not infer it from the two-dimensional solvable case.",
+  "next_step": "Pivot to the native four-dimensional physical transfer or joint exterior; test whether a positive sector envelope pays the normalized derivative without erasing light modes.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-sphere-neutral-physical-source.md",
-    "continuation/verify-wilson-sphere-neutral-physical-source.mjs"
+    "continuation/2026-12-07-wilson-surface-full-area-source-tail.md",
+    "continuation/verify-wilson-surface-full-area-source-tail.mjs"
   ]
 }
