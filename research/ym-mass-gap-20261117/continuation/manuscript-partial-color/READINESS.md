@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 7 counting checkpoint
+
+[Exact all-grade last-jet closure](ALL-GRADE-LAST-JET-CERTIFICATE-2026-12-07.md) closes the remaining already-certified-pure opposing-tail case for one fixed-residual Plücker exchange. The standalone integer checker validates all 120 root cases and 917 contradiction leaves; there is no upper cutoff on the permitted grade. Together with the earlier single-family reductions this rules out extra leading openings from that one-family construction, not from combinations across distinct residual families. The separate checker is not an external referee. [The independent analytical orbit-degree report](OPTIMAL-SEGRE-ORBIT-SEPARATOR-DEGREE-2026-12-07.md) also establishes degree 19 as optimal within that separator method. Keep the certified survey bounds 229/384–101/128, frozen manuscript, readiness B and originality gate unchanged. Focus on coupled exchanges and structural invariant-sector rank relations.
+
 ## December 6 symmetry and counting checkpoint
 
 The [matching-relation referee](FULL-MATCHING-RELATION-REFEREE-2026-12-03.md) and [exact leading-opening ceiling](MIXED-LEADING-EXACT-VOLUME-2026-12-06.md) give the latest additive survey bounds: liminf at least 229/384 (59.6354%) and limsup at most 101/128 (78.90625%). The frozen manuscript retains its original interval. These are dimension bounds, not measured physical populations, a convergent fraction, or a mass-gap result.
