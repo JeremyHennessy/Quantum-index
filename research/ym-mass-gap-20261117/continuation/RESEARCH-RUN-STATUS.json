@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T19:30:00Z",
-  "finished_utc": "2026-12-07T19:31:41.837Z",
-  "base_commit": "399d59bf142fe0c17b142ff07a55bdf07fa17832",
-  "disposition": "advanced",
-  "priority": "Track B: exact opposing-triangle filtration",
-  "summary": "Proved the entire degree-filtered evaluation rank for the two exponent triangles. Explicit coprime leading forms attain the previously unproved Newton envelope; not a complete mixed-cut rank.",
-  "verification": "Characteristic-zero finite-difference and coprimeness proof; 3490 exact and modular-rank assertions. Separate mathematical referee pending.",
+  "started_utc": "2026-12-07T19:44:43.144Z",
+  "finished_utc": "2026-12-07T19:46:10.027Z",
+  "base_commit": "f42c5e16a8f1873e06c73b576ea09fc33ad12ab4",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: actual interacting control of collective neutral transmission",
+  "summary": "In closed two-dimensional compact Wilson SU(2), exact representation weights give a rank-one disjoint covariance and a strictly positive area-normalized fixed-area lower bound. Local suppression alone does not control the collective term.",
+  "verification": "Positive character-pair identity, uniform Bessel normalization bound and 5672 numerical/algebraic checks; not a four-dimensional or mass-gap result.",
   "blockers": [
-    "Cross-family overlap and complete leading mixed rank remain open.",
-    "Scientific originality remains unresolved; no progress claimed on physical trace weight."
+    "Actual four-dimensional normalized trace coupling to the ambient neutral sector and fixed-scale upper bound remain open."
   ],
-  "next_step": "Analyze the overlap of different coupled families using their explicit vanishing ideals; do not further tune the small decrement. Return the primary batch to the unpaid interacting exterior/source estimate.",
+  "next_step": "Test a source-weighted projection of the actual four-dimensional joint exterior law for a collective neutral component; keep the full physical source and do not infer it from the two-dimensional solvable case.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXACT-OPPOSING-TRIANGLE-JET-RANKS-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-opposing-triangle-jet-ranks.mjs"
+    "continuation/2026-12-07-wilson-sphere-neutral-physical-source.md",
+    "continuation/verify-wilson-sphere-neutral-physical-source.mjs"
   ]
 }
