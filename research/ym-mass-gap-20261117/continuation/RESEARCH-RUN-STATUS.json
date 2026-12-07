@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T15:14:41.668Z",
-  "finished_utc": "2026-12-07T15:15:58.146Z",
-  "base_commit": "6a734157b269c9398c14bc447523d023fb966d5f",
+  "started_utc": "2026-12-07T15:30:02.961Z",
+  "finished_utc": "2026-12-07T15:31:57.239Z",
+  "base_commit": "9b742819ab3d851365998010ff8eb6cba036f4ac",
   "disposition": "falsified",
-  "priority": "Track A C/D1: local matched Wilson transfer and thermal edge collisions",
-  "summary": "The matched local derivative reduces the magnitude of selected edge hop amplitudes from order h^-1 to h^-3 but leaves inverse-fifth cost at least order h^4 across two bands even with arbitrary scalar tuning. This is ordered and restricted to the strip.",
-  "verification": "Signed oscillator operator calculation and positive spectator bound; 984 independent finite matrix-sequence and coefficient checks. Independent mathematical referee pending.",
+  "priority": "Track A C/D1: single-phase stress normalization controls",
+  "summary": "Pure single-vacuum phases retain a family-uniform Ward resolution obstruction. Making the earlier countercontrol into one vacuum by stacking canonical light species breaks a fixed charge-normalized spin-two stress norm, with lower bound proportional to species count.",
+  "verification": "Direct positive four-node estimate, rest-frame shell spin decomposition, exact charges, and 18592 angular and positive numerical checks. Independent mathematical referee pending.",
   "blockers": [
-    "Complete native physical stress trace is not represented by this local matched score",
-    "No simultaneous fixed physical limit or positive mass threshold"
+    "No fixed-phase counterexample from this species ansatz",
+    "No uniform Wilson-specific normalized stress estimate"
   ],
-  "next_step": "Pivot from acoustic strip scalar tuning to the native stress-source normalization or interacting operator identities with a contact-safe estimate.",
+  "next_step": "Test a phase-internal Wilson estimate for the untouched signed native source which cannot merely invoke purity or scalar improvement.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-local-matched-thermal-residual.md",
-    "continuation/verify-acoustic-wilson-local-matched-thermal-residual.mjs"
+    "continuation/2026-12-07-factorial-stress-normalization-species-obstruction.md",
+    "continuation/verify-factorial-stress-normalization-species-obstruction.mjs"
   ]
 }
