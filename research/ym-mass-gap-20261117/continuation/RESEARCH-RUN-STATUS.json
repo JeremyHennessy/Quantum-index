@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T23:15:17.543Z",
-  "finished_utc": "2026-12-07T23:16:36.037Z",
-  "base_commit": "730f8406552131eb34d4d9146a8febb9f7898f7b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: sign-free packed conditional pair approximation",
-  "summary": "For the actual Wilson exterior a fixed thermal cell has Hellinger-squared loss at least c/β² against every slope-matched pair law with arbitrary separate retuning. The retained conditional joint law separates in variation when K/β² grows, including on fixed physical regions at logarithmic refinement.",
-  "verification": "Exact compact decimation, analytic thermal stencil and original-law packing argument, plus 19200 exact integer identities; no external review.",
+  "started_utc": "2026-12-07T23:29:43.425Z",
+  "finished_utc": "2026-12-07T23:31:29.000Z",
+  "base_commit": "4307d74db9d374d07cf1f2c795aafaf58c110c4f",
+  "disposition": "advance",
+  "priority": "Track A C/D1: source-weighted second star decimation",
+  "summary": "Computed the first nonconstant exterior log-weight counterterm after the next genuine Wilson integrations, with actual-law Lp error O(β^-2). The same error bound pays a separated signed pairing against the full physically normalized trace test for weighted local inserts of bounded total weight.",
+  "verification": "Exact compact conditioning, uniform local Gaussian expansion and original-law tail charge, separated reflection estimate, 5790 exact rational checks. No external review.",
   "blockers": [
-    "Global unweighted closeness fails for this surrogate. No upper bound on original-period physically normalized stress-trace weight or actual exterior-mean propagation."
+    "No bound on propagation of the retained quartic or the full normalized stress trace at increasing physical distance; missing inverse moment and gap remain open."
   ],
-  "next_step": "Pivot from global approximations to an original-law signed source-weighted block comparison with separate covariance of retained means.",
+  "next_step": "Test cancellation or connected decay for the retained polynomial under the actual ambient Wilson exterior; do not assume close global replacement.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-packed-star-pair-separation.md",
-    "continuation/verify-wilson-packed-star-pair-separation.mjs"
+    "continuation/2026-12-07-wilson-second-star-source-counterterm.md",
+    "continuation/verify-wilson-second-star-source-counterterm.mjs"
   ]
 }
