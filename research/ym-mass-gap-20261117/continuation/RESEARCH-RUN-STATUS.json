@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T06:31:48.194Z",
-  "finished_utc": "2026-12-07T06:33:19.041Z",
-  "base_commit": "ad706b5000423f93ccbbcb5696479898056de811",
+  "started_utc": "2026-12-07T06:44:26.570Z",
+  "finished_utc": "2026-12-07T06:45:52.263Z",
+  "base_commit": "395e18d448aefe728227c4b33273cb0abe65d0aa",
   "disposition": "advance",
-  "priority": "Track A C/D1 / retained coherent endpoint means",
-  "summary": "Exact conditional and mixed vacuum-relative boundary response; one prescribed soft-mode pin mixture has a sharp fourth-moment contribution on the marked source scale.",
-  "verification": "Independent regression/recurrence and two Wick computations, 74074 exact rational checks, and analytic mode and sign lower bounds.",
+  "priority": "Track A C/D1 / natural Wilson endpoint means",
+  "summary": "The actual Haar-integrated open compact transfer yields a correlated endpoint Gaussian law in the ordered filled-cube limit. Derived the weighted fourth moment and paid both covariance terms on the local vacuum scale.",
+  "verification": "226226 exact rational identities and independent Schur/precision derivations; analysis provides the uniform Gaussian width and buffer estimate.",
   "blockers": [
-    "No bound on this weighted fourth moment under the natural interacting Wilson exterior.",
-    "Only the fixed-geometry compact then growing Gaussian order is controlled; no native stress trace or gap."
+    "Only ordered compact then growing Gaussian limit; no uniform compact relative bound.",
+    "Open preparation is not the periodic exterior or complete normalized stress source."
   ],
-  "next_step": "Test a Wilson-specific weighted exterior estimate or a conditioned decomposition that charges coherent mean covariance at fixed physical separation; do not repeat flat pin comparisons.",
+  "next_step": "Require a quantitative source-scale compact remainder under a joint refinement before further boundary work, or pivot independently of free-mode covariance.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-coherent-endpoint-vacuum-error.md",
-    "continuation/verify-cube-coherent-endpoint-vacuum-error.mjs"
+    "continuation/2026-12-07-cube-free-wilson-endpoint-moments.md",
+    "continuation/verify-cube-free-wilson-endpoint-moments.mjs"
   ]
 }
