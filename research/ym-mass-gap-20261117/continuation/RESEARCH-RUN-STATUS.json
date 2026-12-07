@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-06T23:59:27.851744+00:00",
-  "finished_utc": "2026-12-07T00:01:59.591Z",
-  "base_commit": "69ffafe874418316d5e3d0f579fac6c0b6988bae",
+  "started_utc": "2026-12-07T00:15:19.022596+00:00",
+  "finished_utc": "2026-12-07T00:16:43.245Z",
+  "base_commit": "edf4de2158adea1b6fb1561a303afc4fd51a4a7b",
   "disposition": "advance",
-  "priority": "Track B / growing filtered corner-jet defect for two disjoint pairs and all ten triples",
-  "summary": "An exact graded corner quotient adds 29/24576 n³+O(n²) constraints; the selected twelve-cut survivor envelope narrows to 685/768–457/512.",
-  "verification": "Filtered asymmetric bootstrap, exact ruling tensor quotient and triangular combinatorics; 4,293 eligible cases and 74,085 graded arithmetic checks.",
+  "priority": "C/D1 / excited compact odd soft-band and original-period inverse budget",
+  "summary": "For the central temporal Wilson score, all compact pairs in any fixed soft-energy window E≤L√λ have total fifth inverse-frequency cost O(β⁻¹λ⁻²) on the original thermal period.",
+  "verification": "Signed ladder-label selection; exact rational frequency independence and fixed-cluster compact comparison; 216 triples, 720 color cases and 50,653 relation fixtures.",
   "blockers": [
-    "Residual jet lift and full 25-cut rank unresolved.",
-    "No authenticity/priority upgrade, native physical source bound, or mass-gap claim."
+    "No compact estimate for arbitrary growing/common energies and very small difference frequencies outside the fixed window.",
+    "Even/native stress normalization, exterior means and four-dimensional physical limits remain open."
   ],
-  "next_step": "Resolve residual corner lifting or show how to defer more pair terms at suitable anchors.",
+  "next_step": "Pivot from fixed cuts to an even native response or a source-weighted high-common-energy mechanism.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FILTERED-CORNER-JET-DEFECT-2026-12-07.md",
-    "continuation/verify-filtered-corner-jet-defect.mjs"
+    "continuation/2026-12-07-compact-crossing-odd-soft-band.md",
+    "continuation/verify-compact-crossing-odd-soft-band.mjs"
   ]
 }
