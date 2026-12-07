@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T07:00:12.164Z",
-  "finished_utc": "2026-12-07T07:01:38.669Z",
-  "base_commit": "074f37085f105d64a6e1d27eb920576b8f4fd411",
+  "started_utc": "2026-12-07T07:15:15.267Z",
+  "finished_utc": "2026-12-07T07:17:28.083Z",
+  "base_commit": "0e550eebe09f0a4fe86c88a785c65e3ea880f7fe",
   "disposition": "advance",
-  "priority": "Track A C/D1 / joint compact relative remainder",
-  "summary": "Actual open Wilson local signed covariance is jointly compared at its own scale when β≥R^40; the proof does not reach physical logarithmic refinement.",
-  "verification": "Exact ordered path swaps and independent chain check (390623 assertions); analytical compact tail, local Gaussian moments and normalized comparison.",
+  "priority": "Track B / all-grade opposing Plücker tail restrictions",
+  "summary": "At quarter cutoff only two overlapping pair cuts can witness opposing literal tails in a single fixed-residual Plücker family. Triples are excluded by residual degrees.",
+  "verification": "Independent membership-signature and edge-degree proofs; 389543 exact integer assertions across all 15 quartets.",
   "blockers": [
-    "Global Taylor comparison cannot pay source-scale errors at physical logarithmic coupling.",
-    "Free-time open state and bare anisotropy mark do not identify the periodic normalized physical stress."
+    "Overlapping pair witness remainder and multiexchange leading openings are open.",
+    "No new rank constant, originality determination or physical result."
   ],
-  "next_step": "Pivot from global Taylor replacement to a localized interacting relative estimate after the next substantive manuscript batch.",
+  "next_step": "Return Track A to a local interacting comparison; next manuscript test is a pair-only transport certificate or a counterexample.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-joint-compact-local-source-bound.md",
-    "continuation/verify-cube-joint-compact-local-source-bound.mjs"
+    "continuation/manuscript-partial-color/PAIR-ONLY-OPPOSING-PLUCKER-TAILS-2026-12-07.md",
+    "continuation/manuscript-partial-color/verify-pair-only-opposing-plucker-tails.mjs"
   ]
 }
