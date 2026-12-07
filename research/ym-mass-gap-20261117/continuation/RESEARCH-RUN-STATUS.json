@@ -1,16 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T09:59:47.483Z",
-  "finished_utc": "2026-12-07T10:01:50.647Z",
-  "base_commit": "fa30d7278c8f158a3e4d70fe2165c5b4806410d5",
+  "started_utc": "2026-12-07T10:15:44.776Z",
+  "finished_utc": "2026-12-07T10:16:59.706Z",
+  "base_commit": "81e06fe3b2dfe6b2b0e78f21c9f1ed6a5cb2c7cc",
   "disposition": "advance",
-  "priority": "C/D1: retained means and physical neutral propagation",
-  "summary": "Proved a one-versus-two interior seam selection rule and relative compact response; prescribed reflection-symmetric Wilson mixture retains a nonzero exterior-mean plateau.",
-  "verification": "Exact compact determinant/parity and spectral dominance with fixed-chart control; independent Gaussian precision and Wick fixture, 7,328 checks.",
-  "blockers": "Endogenous homogeneous Wilson exterior, full normalized stress trace, growing physical scale, inverse moment and common gap remain open.",
-  "next_step": "Test a truly endogenous exterior or derive source-relative exclusion; no more isolated prescribed seam variants.",
+  "priority": "C/D1: endogenous exterior means",
+  "summary": "Computed the retained-sign and conditional covariance budgets under the actual homogeneous compact Wilson law on a stationary two-square strip, with uniform relative errors and weak-coupling fractions.",
+  "verification": "Exact reversible transfer and parity calculation, independently tested by joint-mass enumeration and radial quadrature, 7,722 checks.",
+  "blockers": [
+    "Fixed strip and selected odd observable only",
+    "Full physical stress trace and ambient spatial exterior under refinement still unpaid"
+  ],
+  "next_step": "Test whether an actual spatial separator with a dynamically generated even mode defeats the favorable odd temporal projection.",
   "evidence_paths": [
-    "continuation/2026-12-07-two-square-interior-seam-parity.md",
-    "continuation/verify-two-square-interior-seam-parity.mjs"
+    "continuation/2026-12-07-native-two-square-exterior-sign-budget.md",
+    "continuation/verify-native-two-square-exterior-sign-budget.mjs"
   ]
 }
