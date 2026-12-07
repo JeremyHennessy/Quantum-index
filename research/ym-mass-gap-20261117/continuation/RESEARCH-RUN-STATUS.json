@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T13:14:47.162Z",
-  "finished_utc": "2026-12-07T13:16:27.940Z",
-  "base_commit": "90e218b07a1694c1c2c7207fcd965bbbf0d137c6",
+  "started_utc": "2026-12-07T13:29:46.977Z",
+  "finished_utc": "2026-12-07T13:31:27.005Z",
+  "base_commit": "19134273fc52a507561a48e5a748bbf16658a0ee",
   "disposition": "advance",
-  "priority": "Track B: independent all-grade last-jet referee",
-  "summary": "Independently verified the exact certificate and its mathematical scope; no individual fixed-residual family in the tested mechanism enlarges the leading-opening set.",
-  "verification": "Independent BigInt implementation, 120 exhaustive roots, 479 complete splits, 917 exact contradictions, maximum depth 7 and three corruption controls.",
+  "priority": "C/D1: retained middle mode under a correlated Wilson block tilt",
+  "summary": "In the ordered compact benchmark, bounded fourth moment of a selected middle collective field pays both pieces of separated covariance at h^-4; a coherent variance h² yields order-one response.",
+  "verification": "Gaussian shift/Hermite proof, adverse bounded compact approximation and 390 numerical consistency checks via sine sums, rotation/determinant and independent mixture moments.",
   "blockers": [
-    "Cooperative cancellation between different families remains open",
-    "No new full rank interval or originality certification"
+    "No joint compact control of the native typical exterior",
+    "Complete physically normalized stress and first missing inverse moment open"
   ],
-  "next_step": "Return to the primary physical problem; next manuscript cycle tests cooperative families or structural rank without more single-family grades.",
+  "next_step": "Test an actual interacting bound on the joint source-weighted retained exterior, beyond a single Gaussian middle mode.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ALL-GRADE-LAST-JET-INDEPENDENT-REFEREE-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-last-jet-independent.mjs"
+    "continuation/2026-12-07-acoustic-wilson-middle-collective-tilt.md",
+    "continuation/verify-acoustic-wilson-middle-collective-tilt.mjs"
   ]
 }
