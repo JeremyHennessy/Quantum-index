@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T00:15:19.022596+00:00",
-  "finished_utc": "2026-12-07T00:16:43.245Z",
-  "base_commit": "edf4de2158adea1b6fb1561a303afc4fd51a4a7b",
+  "started_utc": "2026-12-07T00:29:58.128325+00:00",
+  "finished_utc": "2026-12-07T00:31:22.214Z",
+  "base_commit": "0a0ac22aded85ef595760eaa1d67080a37eb472e",
   "disposition": "advance",
-  "priority": "C/D1 / excited compact odd soft-band and original-period inverse budget",
-  "summary": "For the central temporal Wilson score, all compact pairs in any fixed soft-energy window E≤L√λ have total fifth inverse-frequency cost O(β⁻¹λ⁻²) on the original thermal period.",
-  "verification": "Signed ladder-label selection; exact rational frequency independence and fixed-cluster compact comparison; 216 triples, 720 color cases and 50,653 relation fixtures.",
+  "priority": "C/D1 / actual even spatial and temporal score balance",
+  "summary": "The spatial score has a divergent first even soft-line lattice inverse-fifth cost; subtracting the kinetic score suppresses the same cost to order √λ in the same actual compact regime.",
+  "verification": "Independent direct-kernel and squeezed-vacuum derivations, 12,720 exact rational cases, joint compact chart and separated-cluster comparison.",
   "blockers": [
-    "No compact estimate for arbitrary growing/common energies and very small difference frequencies outside the fixed window.",
-    "Even/native stress normalization, exterior means and four-dimensional physical limits remain open."
+    "Same-cluster compact even lines and high common energies not paid.",
+    "No justified native stress balance or physical separation control."
   ],
-  "next_step": "Pivot from fixed cuts to an even native response or a source-weighted high-common-energy mechanism.",
+  "next_step": "Test the even split-cluster response or identify the native temporal/spatial combination before transporting the estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-compact-crossing-odd-soft-band.md",
-    "continuation/verify-compact-crossing-odd-soft-band.mjs"
+    "continuation/2026-12-07-compact-crossing-even-balanced-line.md",
+    "continuation/verify-compact-crossing-even-balanced-line.mjs"
   ]
 }
