@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T14:59:56.781Z",
-  "finished_utc": "2026-12-07T15:01:58.585Z",
-  "base_commit": "d18cd45757e2c9cfe2ced41e41050d3e4a0a4491",
+  "started_utc": "2026-12-07T15:14:41.668Z",
+  "finished_utc": "2026-12-07T15:15:58.146Z",
+  "base_commit": "6a734157b269c9398c14bc447523d023fb966d5f",
   "disposition": "falsified",
-  "priority": "Track A C/D1: finite-period weight invisible to the vacuum",
-  "summary": "An actual compact strip single-face source has an ordered finite-period positive detuning packet at h^-2 of mass at least proportional to h^-2; its inverse-fifth cost is at least proportional to h^8. The vacuum lacks this mechanism.",
-  "verification": "Two physical singlets, exact spectator Haar trace bound and fixed-width compact spectral comparison; 6409 separately computed finite numerical checks. Independent mathematical referee pending.",
+  "priority": "Track A C/D1: local matched Wilson transfer and thermal edge collisions",
+  "summary": "The matched local derivative reduces the magnitude of selected edge hop amplitudes from order h^-1 to h^-3 but leaves inverse-fifth cost at least order h^4 across two bands even with arbitrary scalar tuning. This is ordered and restricted to the strip.",
+  "verification": "Signed oscillator operator calculation and positive spectator bound; 984 independent finite matrix-sequence and coefficient checks. Independent mathematical referee pending.",
   "blockers": [
-    "The benchmark is ordered and on an auxiliary strip clock",
-    "Full signed physically normalized trace and uniform low-frequency estimate remain open"
+    "Complete native physical stress trace is not represented by this local matched score",
+    "No simultaneous fixed physical limit or positive mass threshold"
   ],
-  "next_step": "Test whether the actual native signed score annihilates or quantitatively suppresses the surviving hopping blocks at their excited endpoints.",
+  "next_step": "Pivot from acoustic strip scalar tuning to the native stress-source normalization or interacting operator identities with a contact-safe estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-acoustic-wilson-thermal-edge-collision.md",
-    "continuation/verify-acoustic-wilson-thermal-edge-collision.mjs"
+    "continuation/2026-12-07-acoustic-wilson-local-matched-thermal-residual.md",
+    "continuation/verify-acoustic-wilson-local-matched-thermal-residual.mjs"
   ]
 }
