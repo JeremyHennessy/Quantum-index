@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T05:30:00Z",
-  "finished_utc": "2026-12-07T05:30:37Z",
-  "base_commit": "5795d57dae8393649761c97cf72833424f2fd5b3",
-  "disposition": "advance",
-  "priority": "Track A D1 / signed local source versus spatial average",
-  "summary": "Signed spatial averaging improves the ordered Wilson cube Gaussian positive shell by four powers; the matched local mark has nonvanishing soft-pair weight and lacks this cancellation.",
-  "verification": "Hermite all-occupation calculation, independent vacuum ground-transform check, common-energy positive sum, explicit singlet lower bound, 53736 exact and numerical fixture checks.",
+  "started_utc": "2026-12-07T05:44:59Z",
+  "finished_utc": "2026-12-07T05:46:10Z",
+  "base_commit": "efcbc4ccbdda55480f03236cea04ea816267e20a",
+  "disposition": "falsified",
+  "priority": "Track A D1 / unresolved sub-band at original period",
+  "summary": "Explicit singlet pair in the ordered compact Wilson cube has positive gap Θ(h⁻³) and signed local weight Θ(h⁻⁸), producing Θ(h⁷) single-pair thermal inverse-fifth cost. The earlier scale-1/h shell estimate cannot bound the whole thermal moment.",
+  "verification": "Analytic dispersion expansion, exact four-path signed source and singlet normalization, 147622 exact arithmetic and 22 numerical checks.",
   "blockers": [
-    "No source-weighted comparison at genuine joint compact refinement.",
-    "No native stress-trace moment, near-zero compact band control or physical gap."
+    "No logarithmic-coupling compact control, native trace normalization or transfer from lattice differences to invariant spectral measure.",
+    "Excited-to-excited near degeneracies remain at the original period; this is not a vacuum counterexample."
   ],
-  "next_step": "Test source-weighted compact comparison for local off-diagonal magnetic transitions; do not infer local suppression from spatial averaging.",
+  "next_step": "Pivot to a quantitative state/period reduction for the invariant target, or an interacting source-specific bound on original-period excited-to-excited weight.",
   "evidence_paths": [
-    "continuation/2026-12-07-wilson-cube-global-local-signed-cancellation.md",
-    "continuation/verify-wilson-cube-global-local-signed-cancellation.mjs"
+    "continuation/2026-12-07-cube-local-thermal-near-resonance.md",
+    "continuation/verify-cube-local-thermal-near-resonance.mjs"
   ]
 }
