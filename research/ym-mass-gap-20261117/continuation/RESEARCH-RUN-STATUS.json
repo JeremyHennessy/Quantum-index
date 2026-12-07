@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T20:44:41.255Z",
-  "finished_utc": "2026-12-07T20:46:16.667Z",
-  "base_commit": "2b684eb756d2b7ae804c1ceeac442cdc7e01fae8",
+  "started_utc": "2026-12-07T20:59:57.177Z",
+  "finished_utc": "2026-12-07T21:01:32.385Z",
+  "base_commit": "3e954d0540c7046c775f3e5e7c4f2690234bb42a",
   "disposition": "advanced",
-  "priority": "Track B: shifted coupled-family overlap",
-  "summary": "Independently confirmed the new separated-family counting certificate. A common rational chart proves fixed-residual directness even for adjacent shifts and exact rank of all rational prefactors.",
-  "verification": "Characteristic-zero factorization and exact degree proof plus 2966 modular checks.",
+  "priority": "Track A C/D1: actual signed local versus second exterior response",
+  "summary": "Exact joint reconditioning of six independent conditional outside links gives the second exterior mean and a uniform signed Gram floor. Local innovation is orthogonal to distant partners; correlated bath axes remain.",
+  "verification": "Original-law tail and conditional moment proof with 17140 exact geometry, Gram and independent tensor checks.",
   "blockers": [
-    "The rational-prefactor syzygies may not preserve the actual exponent supports and high-jet order. Whole mixed rank and scientific originality remain open."
+    "Actual joint covariance of remote conditioned axes with full physical source weights remains unbounded."
   ],
-  "next_step": "Impose the explicit opposing-triangle ideal on cross-family syzygies to determine which lift without changing support. Return the next primary cycle to actual four-dimensional neutral response.",
+  "next_step": "Move to a joint separated-axis test or a distinct transfer argument, not further local variance certificates.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COUPLED-FAMILY-RATIONAL-OVERLAP-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-coupled-family-rational-overlap.mjs"
+    "continuation/2026-12-07-wilson-signed-six-link-reconditioning.md",
+    "continuation/verify-wilson-signed-six-link-reconditioning.mjs"
   ]
 }
