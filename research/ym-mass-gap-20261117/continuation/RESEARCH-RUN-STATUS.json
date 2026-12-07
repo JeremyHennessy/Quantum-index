@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T10:30:45.308Z",
-  "finished_utc": "2026-12-07T10:32:05.359Z",
-  "base_commit": "3e4bbdc25f84678648637722265df90dbb9310db",
+  "started_utc": "2026-12-07T10:45:24.269Z",
+  "finished_utc": "2026-12-07T10:46:50.245Z",
+  "base_commit": "59f6b4432f4d50c1976b82b146fbd8196228c757",
   "disposition": "advance",
-  "priority": "C/D1: endogenous composite neutral dynamics",
-  "summary": "Proved that adjacent-time endogenous sign agreement and its covariance with the literal spatial action sum detect the slower even singlet in the actual homogeneous compact Wilson two-square strip.",
-  "verification": "Exact reversible compact reduction and strictly monotone Gaussian chart overlap; 2,413 independent angular, radial and resolution checks.",
+  "priority": "C/D1: actual spatial–temporal source cancellation",
+  "summary": "Derived distinct compact weak-coupling temporal/spatial ratios at two even poles; the uniform subtraction retains the first, and exact first-mode tuning leaves the second.",
+  "verification": "Conditioned seven-link Gaussian chart, exact Wick and parity/spectral calculations; 3,403 independent precision-tilt and rational checks.",
   "blockers": [
-    "No growing spatial separator or fixed physical distance",
-    "Literal spatial sum does not establish the full normalized stress-trace overlap"
+    "No growing geometry or fixed-physical-distance bound",
+    "Complete renormalized stress trace and inverse moment remain open"
   ],
-  "next_step": "Test a wider genuine spatial separator or a verified cancellation for the native signed action, rather than another fixed-strip sign threshold.",
+  "next_step": "Pivot from fixed-width coefficient tests to a genuine wider spatial separator or a distinct physical-scale estimate.",
   "evidence_paths": [
-    "continuation/2026-12-07-native-two-square-sign-agreement-even-mode.md",
-    "continuation/verify-native-two-square-sign-agreement-even-mode.mjs"
+    "continuation/2026-12-07-two-square-spatial-temporal-two-pole-balance.md",
+    "continuation/verify-two-square-spatial-temporal-two-pole-balance.mjs"
   ]
 }
