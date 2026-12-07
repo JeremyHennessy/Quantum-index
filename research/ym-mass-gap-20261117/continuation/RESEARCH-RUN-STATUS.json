@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T01:00:16.213013+00:00",
-  "finished_utc": "2026-12-07T01:01:56.453Z",
-  "base_commit": "301555be6df86a50cfbaabf232d839f2d9fcbc30",
+  "started_utc": "2026-12-07T01:14:36.292000+00:00",
+  "finished_utc": "2026-12-07T01:15:59.549Z",
+  "base_commit": "b814ca67cf3452a29564e89eeb148e1a382ab8a6",
   "disposition": "advance",
-  "priority": "Track B / mixed-cut rank via rim-divisibility corner filtration",
-  "summary": "Retaining the four rim divisors reduces the growing twelve-cut survivor uncertainty from 8/12288 to 7/12288.",
-  "verification": "Characteristic-zero tensor quotient and triangular basis argument; 90 direct binary tensor eliminations, 943 grade checks, and independent lattice-integral check.",
+  "priority": "C/D1 / balanced Wilson score with original-period occupied acoustic modes",
+  "summary": "The common Gauss twist leaves a local occupation factor that restores a logarithmic inverse-fifth cost per face at short original periods; proportional periods have a different, vanishing Gaussian budget.",
+  "verification": "Exact twisted factorial insertion, small-angle variance bound, harmonic sum, and independent angle-integration diagnostics through width 4096; ordered compact read-through only.",
   "blockers": [
-    "No proof the residual jets lift; other thirteen pair planes are not deferred at these anchors.",
-    "No exact all-cut limiting rank or proof of originality."
+    "No joint logarithmic-coupling compact bound or control of compact internal level splittings.",
+    "No complete native scalar stress normalization or fixed physical separation."
   ],
-  "next_step": "Attack global residual compatibility or switch to a full-family rank or attribution question rather than more finite counting.",
+  "next_step": "Test a physically normalized interacting source or a mechanism addressing common energy and original period simultaneously.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/RIM-DIVISIBILITY-CORNER-DEFECT-2026-12-07.md",
-    "continuation/verify-rim-divisibility-corner-defect.mjs"
+    "continuation/2026-12-07-balanced-score-thermal-width-log.md",
+    "continuation/verify-balanced-score-thermal-width-log.mjs"
   ]
 }
