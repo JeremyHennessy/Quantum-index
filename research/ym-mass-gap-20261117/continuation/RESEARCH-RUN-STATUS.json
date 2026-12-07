@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T09:15:24.424Z",
-  "finished_utc": "2026-12-07T09:17:17.553Z",
-  "base_commit": "34bea90ce38f55028538506273655d5d345d9a32",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / contiguous near-isotropic magnetic product",
-  "summary": "Relative normalized action-covariance estimate with all interior magnetic plaquettes present in one-square compact Wilson blocks, permitting noncommuting time-inhomogeneous steps and charging second-order drift after exact projected one-step factors.",
-  "verification": "Uniform compact one-step kernel argument, two independent product estimates for ordinary and paired channels, exact centering; 944 fixture checks.",
+  "started_utc": "2026-12-07T09:29:57.771Z",
+  "finished_utc": "2026-12-07T09:31:54.901Z",
+  "base_commit": "1b44c5752439ec1e1b45e8214f7f0b590562b313",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / fixed-geometry parity protection under actual end asymmetry",
+  "summary": "On two genuinely coupled compact Wilson squares, changing only the end plaquette prices by ±epsilon restores a slower even channel at squared source order epsilon². Opposite end preparations yield an eventual negative connected response, with an explicit logarithmic crossover.",
+  "verification": "Exact compact swap symmetry and relative spectral proof using weighted chart convergence; 5,985 independent Gaussian precision and Wick checks.",
   "blockers": [
-    "The known reference separation is only for a single spatial square.",
-    "Genuine growing transverse geometry, periodic common-energy source and physical inverse moment remain unpaid."
+    "Prescribed end asymmetry is not the typical retained exterior distribution.",
+    "Fixed geometry only; full stress trace, common-energy tails and physical inverse moment are unresolved."
   ],
-  "next_step": "Test adjacent coupled spatial plaquettes or pivot to a genuine growing collective geometry; do not optimize the fixed-square exponent.",
+  "next_step": "Reassess how the original exterior law weights reflection-asymmetric preparations, or return to the manuscript rank at the next Track B batch.",
   "evidence_paths": [
-    "continuation/2026-12-07-native-wilson-contiguous-magnetic-block.md",
-    "continuation/verify-native-wilson-contiguous-magnetic-block.mjs"
+    "continuation/2026-12-07-two-square-boundary-parity-leak.md",
+    "continuation/verify-two-square-boundary-parity-leak.mjs"
   ]
 }
