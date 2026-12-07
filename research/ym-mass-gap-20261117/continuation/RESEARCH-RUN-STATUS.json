@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T21:14:47.304Z",
-  "finished_utc": "2026-12-07T21:15:52.789Z",
-  "base_commit": "35ae2a06dac8d9fc8cf79a6dc5bb283762a249a2",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: separated joint retained-axis falsifier",
-  "summary": "The Maxwell linearization of the second retained axis shows an explicit positive R^-8 connected covariance for every nonzero net plane profile at axial separation. Canceling total weight does not remove it.",
-  "verification": "Direct gauge-invariant symbols, off-diagonal lattice Fourier bound, Wick evaluation and 16144 exact assertions.",
+  "started_utc": "2026-12-07T21:30:35.776Z",
+  "finished_utc": "2026-12-07T21:31:47.510Z",
+  "base_commit": "805512a6df7a8dd0eea8656b4b2762a57dd2b374",
+  "disposition": "advanced",
+  "priority": "Track A C/D1: physical vacuum transfer bound for a conditional innovation",
+  "summary": "A one-link minorization in the actual Wilson two-slice law yields one inverse lattice-energy moment for the true vacuum conditional innovation, uniformly in spatial volume and coupling.",
+  "verification": "Direct positive transfer and conditioning proof plus 8432 exact rational inequalities and spectator certificates.",
   "blockers": [
-    "Whether the complete native signed stress stencil cancels plane by plane and whether genuinely interacting estimates suppress the remaining neutral channel both remain open."
+    "No bound on the complete retained exterior source, physically normalized variance, native finite-period Bohr weight or required inverse-five-halves moment."
   ],
-  "next_step": "Pivot from local-axis moment refinements to an actual interacting long-distance method or a physically normalized source comparison.",
+  "next_step": "Seek a source-specific bound on the retained component or a first valid vacuum-to-periodic transfer for the complete mark.",
   "evidence_paths": [
-    "continuation/2026-12-07-maxwell-joint-axis-separated-signed-channel.md",
-    "continuation/verify-maxwell-joint-axis-separated-signed-channel.mjs"
+    "continuation/2026-12-07-wilson-vacuum-fiber-innovation.md",
+    "continuation/verify-wilson-vacuum-fiber-innovation.mjs"
   ]
 }
