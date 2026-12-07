@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T05:44:59Z",
-  "finished_utc": "2026-12-07T05:46:10Z",
-  "base_commit": "efcbc4ccbdda55480f03236cea04ea816267e20a",
-  "disposition": "falsified",
-  "priority": "Track A D1 / unresolved sub-band at original period",
-  "summary": "Explicit singlet pair in the ordered compact Wilson cube has positive gap Θ(h⁻³) and signed local weight Θ(h⁻⁸), producing Θ(h⁷) single-pair thermal inverse-fifth cost. The earlier scale-1/h shell estimate cannot bound the whole thermal moment.",
-  "verification": "Analytic dispersion expansion, exact four-path signed source and singlet normalization, 147622 exact arithmetic and 22 numerical checks.",
+  "started_utc": "2026-12-07T06:00:15Z",
+  "finished_utc": "2026-12-07T06:01:38Z",
+  "base_commit": "485af10f288540d0a1c44827fae22f0ea6c329d5",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / normalized open-boundary vacuum preparation",
+  "summary": "Changing from a periodic trace to flat-end buffers gives an O(h⁻⁸ exp(−c b/h)) local signed covariance error, relative O(exp(−c b/h)), in the ordered Wilson cube benchmark.",
+  "verification": "Conditional Gaussian covariance and independent inverse, 81510 exact rational checks and 24 differentiated diagnostics. Uses existing positive local vacuum line.",
   "blockers": [
-    "No logarithmic-coupling compact control, native trace normalization or transfer from lattice differences to invariant spectral measure.",
-    "Excited-to-excited near degeneracies remain at the original period; this is not a vacuum counterexample."
+    "No uniform nonflat compact boundary estimate, no native trace normalization, and no physical spectral moment.",
+    "The original periodic near-resonance is not suppressed by this separate open-boundary result."
   ],
-  "next_step": "Pivot to a quantitative state/period reduction for the invariant target, or an interacting source-specific bound on original-period excited-to-excited weight.",
+  "next_step": "Test a Wilson-specific normalized boundary response estimate that survives genuine joint refinement without a presumed gap; allocate a substantive next batch to the leading manuscript rank.",
   "evidence_paths": [
-    "continuation/2026-12-07-cube-local-thermal-near-resonance.md",
-    "continuation/verify-cube-local-thermal-near-resonance.mjs"
+    "continuation/2026-12-07-cube-open-buffer-local-vacuum-comparison.md",
+    "continuation/verify-cube-open-buffer-local-vacuum-comparison.mjs"
   ]
 }
