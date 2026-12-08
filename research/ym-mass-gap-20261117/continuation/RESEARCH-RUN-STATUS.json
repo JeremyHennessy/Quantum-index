@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T04:00:28.511Z",
-  "finished_utc": "2026-12-08T04:01:52.174Z",
-  "base_commit": "a46f4da22d1523e5135cf1fe67632f10755dc0f6",
-  "disposition": "falsified",
+  "started_utc": "2026-12-08T04:15:16.781Z",
+  "finished_utc": "2026-12-08T04:16:20.430Z",
+  "base_commit": "7bfb87c79d712195583c71893b95ca34cbf9163d",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The actual compact Wilson ordinary mean-zero slice can have a growing negative band over nonflat constant backgrounds. Uniform positive hard Gaussian removal with bounded retained rank fails on these neighborhoods, without a statement about their probability or the physical gap.",
-  "verification": "Exact quaternion plaquette Hessian and Fourier dimension bound; 6,069 exact integer jet checks and 278,488 numerical band checks",
+  "summary": "Actual periodic Wilson plaquette angles have a uniform conditional density envelope. Unfitted common-angle tubes around nonflat constant tuples are exponentially small, even for arbitrary axes and after polynomial source normalization; thermally rough collective fields are not controlled.",
+  "verification": "Exact SU(2) spherical integral and product conditioning; 4,284 incidence checks and 133,128 numerical radial envelope checks.",
   "blockers": [
-    "Original-law source-weighted control of unstable regions and retained exterior means; inverse-5/2 trace moment remains open."
+    "Control of the interacting collective component amid thermal roughness, the retained exterior covariance and inverse-5/2 trace moment."
   ],
-  "next_step": "Weight the unstable region by the actual Wilson law and the separated signed source factors.",
+  "next_step": "Test the actual source-weighted Hessian defect with ordinary thermal rough fluctuations retained.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-nonflat-negative-band.md",
-    "continuation/verify-compact-wilson-nonflat-negative-band.mjs"
+    "continuation/2026-12-08-wilson-unfitted-common-curvature-angle.md",
+    "continuation/verify-wilson-unfitted-common-curvature-angle.mjs"
   ]
 }
