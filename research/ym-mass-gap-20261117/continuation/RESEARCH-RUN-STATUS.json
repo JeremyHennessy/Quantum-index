@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T21:59:17.783341+00:00",
-  "finished_utc": "2026-12-08T22:02:29.212Z",
-  "base_commit": "33089889c74bdce72523b821f6bd6bb72e5bde28",
+  "started_utc": "2026-12-08T22:15:45.887140+00:00",
+  "finished_utc": "2026-12-08T22:18:34.443Z",
+  "base_commit": "5096bad7c6e84c2617d46f2b93bf02aeebeb5358",
   "disposition": "advance",
-  "priority": "Track A C/D1 — local overlapping rare-event edit of complete native source",
-  "summary": "Two reflected connected witnesses bound logarithmic-cluster edits overlapping each actual microscopic native stencil. The original normalized half-window error retains the rare exponent and avoids a union over every stencil, allowing polynomially resolved filters. No typical decay or uncut inverse moment.",
-  "verification": "Actual-law moment/gluing derivation plus 10,500 incidence, 9,600 graph equivalence, 7,000 reflection-clearance, 40 exact signed Gram, 40 pair and 4,455 filter checks. Separate referee pending.",
+  "priority": "Track A C/D1 — actual typical path roughness after rare-action cleanup",
+  "summary": "A uniform actual compact Wilson conditional annulus bound and conflict-free packing exclude every unusually steady long rooted thermal-price path with exponentially small probability, even for paths chosen after inspection. Splicing the per-stencil quiet edit into the full signed source preserves resolved-window control. This does not determine coherent orientation or physical decay.",
+  "verification": "Analytic conditional cap and full-law packing proof; 132,000 face, 4,000 link degree, 15,750 conflict, 412,536 packing, 10,000 cap and 95 counting checks. Separate referee pending.",
   "blockers": [
-    "The retained source's collective neutral propagation, ordinary nonflat fluctuations, small cluster effects and uncut weighted stress spectral moment remain unresolved."
+    "Collective orientation and retained native exterior propagation are not controlled by thermal price roughness. Missing weighted stress-trace moment and physical threshold remain unresolved."
   ],
-  "next_step": "Seek a Wilson-specific inequality for the complete retained local source on typical nonflat fields; do not optimize the already-paid rare exponent instead.",
+  "next_step": "Keep the complete native mark and investigate a covariant connected propagation inequality; do not optimize microscopic price path constants.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-overlapping-log-stencil-guard.md",
-    "continuation/verify-native-overlapping-log-stencil-guard.mjs"
+    "continuation/2026-12-08-wilson-typical-price-path-roughness.md",
+    "continuation/verify-wilson-typical-price-path-roughness.mjs"
   ]
 }
