@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T10:29:37.457126+00:00",
-  "finished_utc": "2026-12-08T10:31:57.703Z",
-  "base_commit": "bec8f063fabdc291b3cca67d18a5a925f2c3aebd",
+  "started_utc": "2026-12-08T10:45:02.619677+00:00",
+  "finished_utc": "2026-12-08T10:48:07.465Z",
+  "base_commit": "66f15641cf857b4da1ef6cf7b5a1c10f40b5a65b",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The actual signed Wilson corner cubic factors through an exterior hexagon to quartic error. Joint removal of all three active edges preserves a nonzero thermal conditional mean and variance on a coherent admissible exterior.",
-  "verification": "Exact compact path and finite-dimensional original-law Laplace proof; 2,048 corner path/hexagon tests, 4,374 Gaussian cubature nodes, five coherent tests. Separate mathematical review pending.",
+  "summary": "The literal spatial Wilson cubic has exact vacuum grade-six weight 9/64 at the compact kinetic endpoint, while elementary-face parity excludes first-order leakage to the lower four-link band under full homogeneous spatial activation.",
+  "verification": "Exact Haar projection, color-singlet and parity proof with full kinetic Riesz projections; 24,320 Haar nodes, 380 conditional residues and 375 face checks. Separate referee pending.",
   "blockers": [
-    "Ambient covariance of retained exterior loops and their coupling to the complete physically normalized native stress source; first inverse moment and common mass gap."
+    "Fixed anisotropic small spatial coupling only; full native stress and time-dependent thermal spectral weights not bounded; isotropic weak-coupling propagation and inverse moment open."
   ],
-  "next_step": "Pivot away from finite-corner averaging alone; pursue the actual exterior-loop propagation or literal physical-source cancellation at fixed separation.",
+  "next_step": "Test if source-specific cancellation survives beyond the first kinetic perturbation, or return to a literal physical-scale signed source estimate.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-cubic-exterior-hexagon.md",
-    "continuation/verify-compact-wilson-cubic-exterior-hexagon.mjs"
+    "continuation/2026-12-08-wilson-exterior-hexagon-kinetic-transfer.md",
+    "continuation/verify-wilson-exterior-hexagon-kinetic-transfer.mjs"
   ]
 }
