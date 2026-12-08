@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T21:44:44.921364+00:00",
-  "finished_utc": "2026-12-08T21:47:09.930Z",
-  "base_commit": "816308b8797bc72c126ded41d3eea0ae2e05380e",
+  "started_utc": "2026-12-08T21:59:17.783341+00:00",
+  "finished_utc": "2026-12-08T22:02:29.212Z",
+  "base_commit": "33089889c74bdce72523b821f6bd6bb72e5bde28",
   "disposition": "advance",
-  "priority": "Track B — all six internal pair cuts in one mixed quotient",
-  "summary": "A joint 23/45 Taylor rectangle proves the complete shifted image remains injective modulo eleven actual ranges, including newly added 01 and 45. Exact six-pair upper-band rank is k(k+1)(14k+13). No full-cut, physical or priority claim.",
-  "verification": "Characteristic-zero proof, 312 modular ranks, 10,950 rows, 1,716 exact affine inversions, 23,778 cap checks, 3,024 direct spin counts, 1,092 truncated unit divisions and six incidence tests. Separate referee pending.",
+  "priority": "Track A C/D1 — local overlapping rare-event edit of complete native source",
+  "summary": "Two reflected connected witnesses bound logarithmic-cluster edits overlapping each actual microscopic native stencil. The original normalized half-window error retains the rare exponent and avoids a union over every stencil, allowing polynomially resolved filters. No typical decay or uncut inverse moment.",
+  "verification": "Actual-law moment/gluing derivation plus 10,500 incidence, 9,600 graph equivalence, 7,000 reflection-clearance, 40 exact signed Gram, 40 pair and 4,455 filter checks. Separate referee pending.",
   "blockers": [
-    "Fourteen other soft cuts and lower-band constrained overlaps remain open. Distinctness from mathematical and physics precedents is not fully certified."
+    "The retained source's collective neutral propagation, ordinary nonflat fluctuations, small cluster effects and uncut weighted stress spectral moment remain unresolved."
   ],
-  "next_step": "Test a pair crossing I and J under the actual high projection and retain its effective-spinor factor or determine the genuine overlap.",
+  "next_step": "Seek a Wilson-specific inequality for the complete retained local source on typical nonflat fields; do not optimize the already-paid rare exponent instead.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ELEVEN-CUT-TWO-DIAGONAL-QUOTIENT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-eleven-cut-two-diagonal-quotient.mjs"
+    "continuation/2026-12-08-native-overlapping-log-stencil-guard.md",
+    "continuation/verify-native-overlapping-log-stencil-guard.mjs"
   ]
 }
