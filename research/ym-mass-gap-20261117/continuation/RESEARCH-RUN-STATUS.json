@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T22:59:46.654901+00:00",
-  "finished_utc": "2026-12-08T23:00:10.897Z",
-  "base_commit": "75454d59d0daeaa68288a5c16944ffca22c6bf16",
+  "started_utc": "2026-12-08T23:14:34.343286+00:00",
+  "finished_utc": "2026-12-08T23:14:58.984Z",
+  "base_commit": "2927bd8832a7bd7c9488808c0c111e5fd8b4d335",
   "disposition": "advance",
-  "priority": "Track A C/D1 — signed balance and retained scalar variance",
-  "summary": "On the actual guarded Wilson bundle, any real zero-sum weight direction admits a zero-free conditional tilt budget based on its squared-weight sum; equal opposite weights produce a sharp inverse-square-root per-channel scale. The reference fourth cumulant (k−4)/(48k) is stable under the original law, identifying a real surviving scalar variance contribution. The unmodified native stress and physical spectrum are not determined.",
-  "verification": "Exact sphere and beta moment calculations, analytic uniform signed tilt comparison and simple-zero limit; 2,166 quaternion, 151 beta, 11,552 product, 500 finite sign and 151 ODE checks. Independent referee pending.",
+  "priority": "Track B — simultaneous mixed pair/cut ranks",
+  "summary": "A single fused high-band quotient separates the full shifted family from thirteen actual soft ranges, including both crossing pairs 02 and 03 and all eleven previously combined. It gives a positive cubic lower bound on the incremental rank from adding pair 12 to that specific span; no full mixed rank, priority or physical claim.",
+  "verification": "Characteristic-zero transvectant, dual jets, symmetric polarization, and fat diagonal proof; checked 1,200 growing degree margins, 1,638 nonzero transvectants, 4,284 low coefficients, 20,328 polarization terms, 6,370 jets and 7,259 total-degree boundary cases. Separate referee pending.",
   "blockers": [
-    "The native source's actual exterior conditional variance is unresolved. No bound on the inverse-5/2 stress moment or common physical threshold."
+    "The remaining twelve-range interaction and complete rank limit remain open. The 02+12 span already contains the shifted image. No certified priority or physical stress-trace progress from this result."
   ],
-  "next_step": "Change mechanism to test real source-specific cancellation or control of the conditional variance, rather than adding more parallel channels or imposing first-order balance.",
+  "next_step": "Return to actual Wilson native source normalization and conditional variance; separately challenge the thirteen-range proof and check its nearest algebraic prior art.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-signed-neutral-bundle-variance.md",
-    "continuation/verify-wilson-signed-neutral-bundle-variance.mjs"
+    "continuation/manuscript-partial-color/THIRTEEN-CUT-FUSED-CROSS-PAIRS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-thirteen-cut-fused-cross-pairs.mjs"
   ]
 }

@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 8 evening: thirteen-cut fused crossing quotient
+
+The [fused crossing proof](THIRTEEN-CUT-FUSED-CROSS-PAIRS-2026-12-08.md) combines 02 and 03 with all eleven prior ranges in one characteristic-zero quotient. Because the actual 02+12 sum contains the shifted family, adding 12 to this particular span provably increases rank by a positive cubic lower bound. This is not the 25-cut rank, an originality determination, or a physical-energy estimate. Separate referee pending; the frozen manuscript and B rating are unchanged.
+
 ## December 8 evening: first cross-pair quotient
 
 The [triple-diagonal calculation](CROSS-PAIR-TRIPLE-DIAGONAL-QUOTIENT-2026-12-08.md) separates the full image from pair 02 jointly with the high-23 kernel and soft 45, hence from seven actual ranges. It does not add 02 to the previous eleven-range result. Preserving the original tail-jet constraint is essential, and both cross pairs 02 and 12 cannot be removed together. Originality, separate referee and full mixed rank remain unresolved.
