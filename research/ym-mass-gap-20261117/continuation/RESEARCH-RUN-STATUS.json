@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T10:15:08.794741+00:00",
-  "finished_utc": "2026-12-08T10:17:28.118Z",
-  "base_commit": "9be0b33239ccd37c9bb6f3b158781298946f115f",
+  "started_utc": "2026-12-08T10:29:37.457126+00:00",
+  "finished_utc": "2026-12-08T10:31:57.703Z",
+  "base_commit": "bec8f063fabdc291b3cca67d18a5a925f2c3aebd",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "An exact actual-law one-link identity reduces the ordered cubic corner to a signed exterior loop difference and a nonremovable staple-axis determinant; a compact coherent exterior preserves the leading thermal contribution.",
-  "verification": "Exact quaternion, Haar rotation and original-law moment proof; 2,048 contractions, 1,541 path checks, 48 quadratures and five coherent-scale tests. Separate referee pending.",
+  "summary": "The actual signed Wilson corner cubic factors through an exterior hexagon to quartic error. Joint removal of all three active edges preserves a nonzero thermal conditional mean and variance on a coherent admissible exterior.",
+  "verification": "Exact compact path and finite-dimensional original-law Laplace proof; 2,048 corner path/hexagon tests, 4,374 Gaussian cubature nodes, five coherent tests. Separate mathematical review pending.",
   "blockers": [
-    "No signed cancellation or propagation bound for the remaining source-weighted interacting exterior determinant at physical scale; native source and inverse moment remain open."
+    "Ambient covariance of retained exterior loops and their coupling to the complete physically normalized native stress source; first inverse moment and common mass gap."
   ],
-  "next_step": "Test simultaneous link cancellation or a distinct resummation for the remaining staple-axis term, preserving the complete signed physical source.",
+  "next_step": "Pivot away from finite-corner averaging alone; pursue the actual exterior-loop propagation or literal physical-source cancellation at fixed separation.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-cubic-one-link-staple-axis.md",
-    "continuation/verify-compact-wilson-cubic-one-link-staple-axis.mjs"
+    "continuation/2026-12-08-compact-wilson-cubic-exterior-hexagon.md",
+    "continuation/verify-compact-wilson-cubic-exterior-hexagon.mjs"
   ]
 }
