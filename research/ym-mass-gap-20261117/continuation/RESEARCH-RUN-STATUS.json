@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T05:00:20.349981+00:00",
-  "finished_utc": "2026-12-08T05:01:19.835Z",
-  "base_commit": "18d67d6277cd03c842992be35220da79ee7e5123",
-  "disposition": "falsified",
+  "started_utc": "2026-12-08T05:14:51.681298+00:00",
+  "finished_utc": "2026-12-08T05:15:43.193Z",
+  "base_commit": "90646c6bd6afeca841f6d1af862f2519e8bc8b94",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "An exact compact calculation shows the maximal first-wave coherent drop is quadratic in the detuning. An exact paired bound removes the search penalty, but the calibrated exponent still vanishes or stays bounded when βd_N² does; action-drop estimates alone do not control this weak range.",
-  "verification": "Exact discrete compact prices and Fourier moments, 400 direct finite-drop evaluations, 4,096 paired arithmetic checks.",
+  "summary": "For the same near-onset compact wave, the fixed native signed trace harmonic scales linearly in detuning after the exact multiplier is factored out, despite the quadratic total-action drop. The C² stencil comparison is uniform even for detuning smaller than the mesh.",
+  "verification": "Analytic parameter-dependent local transport and exact Fourier identities; 8,827 independent compact plaquette site checks, not a numerical evaluation of Ψ.",
   "blockers": [
-    "Signed native source near-critical overlap and retained rough exterior covariance; inverse-5/2 moment open."
+    "Original-law separated pairing of the signed harmonic including rough exterior means and the inverse-5/2 stress moment."
   ],
-  "next_step": "Pivot from action-drop searches to source-conditioned near-critical propagation on the actual Wilson law.",
+  "next_step": "Test two separated source insertions in the actual conditional compact law while retaining the collective exterior mean.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-paired-onset-action-drop.md",
-    "continuation/verify-wilson-paired-onset-action-drop.mjs"
+    "continuation/2026-12-08-native-signed-trace-first-wave-harmonic.md",
+    "continuation/verify-native-signed-trace-first-wave-harmonic.mjs"
   ]
 }
