@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T07:15:32.794380+00:00",
-  "finished_utc": "2026-12-08T07:16:51.327Z",
-  "base_commit": "1429777a31f511527a8c578bddbf6644b77d69aa",
+  "started_utc": "2026-12-08T07:30:05.229755+00:00",
+  "finished_utc": "2026-12-08T07:31:38.259Z",
+  "base_commit": "8ea697cad205617ddb8e36e493966eaa46aa4da4",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The original-law eliminated Wilson star has a positive even, recentered conditional transmission channel, with radial correlation tending to 1/1225; naive independent retained replacement fails.",
-  "verification": "Exact star precision, analytic squared-norm comparison using inherited compact tails, and 3,645 exact cubature points across five cases. Independent review pending.",
+  "priority": "Track B: two-shift mixed-cut rank",
+  "summary": "The full structural correction bound is attained for all admissible two-shift parameters at s=0; both first wider-gap corners occur in characteristic zero.",
+  "verification": "All-parameter Taylor jet and codimension-one lift proof; 50 exact narrow-window cases and 64 multi-slot rational lift checks. Separate mathematical review pending.",
   "blockers": [
-    "Native signed source overlap and correlated exterior means; no physical-scale bound."
+    "Higher Taylor orders, full mixed rank and originality remain open; no physical inference."
   ],
-  "next_step": "Test native overlap and whether the shared exterior closes propagation without multiplying isolated conditional coefficients.",
+  "next_step": "Derive additional Taylor-order obstructions or a direct outside-cut overlap from the exact minimal-jet image.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-eliminated-star-centered-neutral-transmission.md",
-    "continuation/verify-wilson-eliminated-star-neutral-transmission.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-UNEXTRA-JET-FORMULA-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-exact-unextra-jet.mjs"
   ]
 }
