@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T00:29:57.608Z",
-  "finished_utc": "2026-12-08T00:30:43.286Z",
-  "base_commit": "6c19aa7f2a109c07257f38351bd81eed87d35d41",
+  "started_utc": "2026-12-08T00:45:40.629Z",
+  "finished_utc": "2026-12-08T00:47:04.576Z",
+  "base_commit": "7bbf6408e282d46cc0ea72220263cc3ae0e1ea58",
   "disposition": "advance",
-  "priority": "C/D1: finite source-weighted interacting exterior tilt",
-  "summary": "A fixed small positive tilt by a weighted average of βJ can be compared with its explicit polynomial using the true Wilson exterior and no cell independence. The normalized signed pair error is O(αβ⁻¹√M4).",
-  "verification": "Direct compact two-link Haar and conditional likelihood proof, original-law reflection, 2305 exact finite-atom closure checks. Internal only.",
+  "priority": "Track B: actual rank across shifts and all t layers",
+  "summary": "A primitive exact divisor and sheared support bounds count the full fixed-j rectangular t,k span. Two adjacent shifts are direct, while from three shifts the exact loss is T(d−1) binom(q−s,2).",
+  "verification": "Characteristic-zero primitive-divisor and degree argument with prior unequal-triangle Hilbert theorem; 220 independently constructed raw modular systems, 29700 coefficient columns.",
   "blockers": [
-    "The retained P pairing, dense unweighted changes, separation-uniform fourth moments, and the physical inverse-5/2 moment are not paid."
+    "Simultaneous variation of both pole layers and shifts, outside direct cuts, complete 25-cut rank, and originality remain open. Readiness B."
   ],
-  "next_step": "Control a signed pairing of the surviving retained polynomial with the full normalized trace at physical separation; the finite tilt comparison now charges the explicit correction without assuming cancellation.",
+  "next_step": "Prove a simultaneous support-preserving division including the B relation, or find an obstruction preventing the three solved faces from determining joint t,j,k rank.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-second-star-finite-tilt.md",
-    "continuation/verify-wilson-second-star-finite-tilt.mjs"
+    "continuation/manuscript-partial-color/ALL-T-LAYERS-CONSECUTIVE-SHIFT-RANK-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-all-t-layers-consecutive-shift-rank.mjs"
   ]
 }
