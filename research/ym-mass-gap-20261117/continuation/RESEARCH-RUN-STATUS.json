@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T05:29:39.890466+00:00",
-  "finished_utc": "2026-12-08T05:30:38.884Z",
-  "base_commit": "9f87c8e0f0762dcd72849fc8f8b59e47f1d3ab1b",
+  "started_utc": "2026-12-08T05:44:42.924952+00:00",
+  "finished_utc": "2026-12-08T05:45:43.290Z",
+  "base_commit": "bfe3f0f29c5c182eff19b9ababc4bb0888b37294",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "An actual Wilson conditional measure on a prescribed two-phase coherent fiber has the quartic critical amplitude limit and positive β-rescaled covariance between separated native signed marks, with the exact source multiplier displayed. The fiber is time-static and not representative of the ambient rough law.",
-  "verification": "Exact Haar disintegration and critical domination, 56,800 discrete moment checks and independent polar quadrature.",
+  "summary": "Uniform high-order Taylor remainders are paid through the exact two-phase Wilson disintegration for arbitrary rough transverse configurations; a finite list of exact low action and native source jets remains. An exact center-sign example rules out all-fiber quartic coercivity.",
+  "verification": "Analytic compact derivative, quartic envelope and native stencil bounds; 8,192 rough quaternion Taylor checks and 15,600 exact periodic incidence checks.",
   "blockers": [
-    "No control of rough transverse fiber weights, their exterior covariance or the first missing spectral moment."
+    "Prevalence and source-weighted control of scaled low jets on actual rough fibers; exterior means and inverse-5/2 moment still open."
   ],
-  "next_step": "Test how exterior-dependent rough transverse fields perturb the conditional two-phase law and the signed source.",
+  "next_step": "Estimate the β^(3/4) linear phase tilt or justify conditional centering in the true source-weighted Wilson law.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-trace-two-slab-collective-fiber.md",
-    "continuation/verify-native-trace-two-slab-collective-fiber.mjs"
+    "continuation/2026-12-08-wilson-rough-fiber-quartic-jet-criterion.md",
+    "continuation/verify-wilson-rough-fiber-quartic-jet-criterion.mjs"
   ]
 }
