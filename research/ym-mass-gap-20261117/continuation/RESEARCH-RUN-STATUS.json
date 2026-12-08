@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T06:15:00.653079+00:00",
-  "finished_utc": "2026-12-08T06:16:23.400Z",
-  "base_commit": "2561fcbbc9d62cb3afbad5aa9cb5a4d0599aa113",
+  "started_utc": "2026-12-08T06:30:16.192Z",
+  "finished_utc": "2026-12-08T06:31:28.362Z",
+  "base_commit": "465f06b35b69d8a7ed71eb4b2ce20fb3a4721d6e",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "A genuinely exterior-defined covariant frame can be supported on a connected scaffold without losing the reference critical quartic law: the transverse log-capacity correction costs only O(1/log N). No typical rough alignment or stress covariance is inferred.",
-  "verification": "Exact conditional frame covariance, disk-annulus energy and Fourier cross-term proof, 349,184 lattice-site fixtures and 20 form tests.",
+  "priority": "Track B: two-shift mixed-cut rank",
+  "summary": "Actual membership of the supported lift forces X−Y to divide the residual polynomial, proving exact baseline rank for m≥q and a sharper bound on every remaining interior correction.",
+  "verification": "Characteristic-zero coprime syzygy and support proof; 8,080 exact support corners, 14,950 slots and 94,325 integer lift checks; previous exact nonzero corner saturates the bound. Separate review pending.",
   "blockers": [
-    "Quantitative frame alignment and near-central defects in the actual source-weighted rough exterior; native stress moment remains unpaid."
+    "Actual existence of wider-gap lifts, full joint mixed-cut rank and literature originality; no physical statement."
   ],
-  "next_step": "Test a source-weighted bound for covariant frame alignment, or identify how near-central anchor and long-path defects prevent it.",
+  "next_step": "Resolve a first still-eligible wider-gap class using actual Taylor and support membership.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-covariant-scaffold-capacity.md",
-    "continuation/verify-wilson-covariant-scaffold-capacity.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-DIAGONAL-LIFT-OBSTRUCTION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-diagonal-lift.mjs"
   ]
 }
