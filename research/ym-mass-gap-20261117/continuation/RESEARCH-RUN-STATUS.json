@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T15:15:43.342902+00:00",
-  "finished_utc": "2026-12-08T15:21:39.610Z",
-  "base_commit": "a89ff7c821d00ff866ace105d2ee4c57331eecb4",
+  "started_utc": "2026-12-08T15:29:38.650905+00:00",
+  "finished_utc": "2026-12-08T15:36:52.832Z",
+  "base_commit": "796ab3513f2f51b9e5473ed0ed7909263dabcda5",
   "disposition": "advance",
-  "priority": "Track B — exact all-shift, all-width, all-jet internal rank",
-  "summary": "Generalized the full supported joint family to any admissible number of positions. Proved the gap-free rank and neighbor generation at all widths, and realized every scalar gap via cap-aware polarization with each actual source's own Taylor conditions.",
-  "verification": "Characteristic-zero envelope and full polynomial lift. 32 exact parameter witnesses through nine positions, 67,309 actual slots and 15,664 distinct Taylor checks; 12 independent raw rank matrices with 6,375 columns. Separate referee pending.",
+  "priority": "Track A — actual radial subcomponent of full Wilson cut refresh",
+  "summary": "Established a uniform logit-coordinate Poincare bound for the exact conditional radial law, representing the full-size packed radial refresh by a true reversible auxiliary diffusion. Separated a radial-only action loss and source-sensitive one-mode and derivative tests.",
+  "verification": "Analytic original conditional law and direct one-dimensional inequality; 483 exact angular cross-term cancellations, 1,932 exact conditional projection checks, 4,508 numerical tail inequalities and additional diagnostics. Separate referee pending.",
   "blockers": [
-    "Outside direct-cut quotient, genuinely multiway structure in narrow-margin cases, full invariant-sector rank and literature priority remain unresolved. No implication for physical mass gap."
+    "Actual normalized stress radial control, remaining exterior/angle covariance and the missing inverse-five-halves trace moment remain unpaid. The auxiliary radial gap is not physical."
   ],
-  "next_step": "Do not repeat the now closed internal rank. Check outside direct-cut independence or the small-margin all-pair quotient; continue primary stress/refresh research separately.",
+  "next_step": "Establish a source-normalized estimate for the sum of logit directional derivatives or certified radial overlaps at fixed physical clearance, separately bounding the unfiltered exterior remainder.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-ALL-CONSECUTIVE-SHIFTS-ALL-JETS-AND-WIDTHS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-all-consecutive-shifts.mjs"
+    "continuation/2026-12-08-actual-packed-radial-refresh-logit-gap.md",
+    "continuation/verify-actual-packed-radial-refresh-logit-gap.mjs"
   ]
 }
