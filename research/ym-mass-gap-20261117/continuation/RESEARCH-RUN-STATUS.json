@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T12:00:40.921376+00:00",
-  "finished_utc": "2026-12-08T12:11:55.328Z",
-  "base_commit": "4f077b1de74f4ad5cf7df750d3c4e380cf0c6c13",
-  "disposition": "advance",
-  "priority": "Track B — exact single extra Taylor order at every gap",
-  "summary": "The supported two-shift rank correction at the first positive extra Taylor order is now exact for every admissible gap and window. An adjacent-cap recurrence gives the full characteristic-zero syzygy multiplier and both c duals, yielding actual supported lifts.",
-  "verification": "Analytic all-gap proof; 354,993 exact characteristic-zero identities, 126 independent supported modular lifts with 66,486 checked split coefficient slots, and 5,700 further modular recurrence, formula and boundary checks. Separate review pending.",
+  "started_utc": "2026-12-08T12:15:37.199678+00:00",
+  "finished_utc": "2026-12-08T12:20:12.503Z",
+  "base_commit": "9867c16e1d83e0e75011900d5d690d4870bf20eb",
+  "disposition": "falsified",
+  "priority": "Track A D1 — exact native-section contact obstruction",
+  "summary": "An entire class of admissible local-section ambiguities cannot be dismissed as exact Wilson contacts: a transverse term has actual nonzero vacuum and original-period positive-frequency weight at generic isotropic coupling on each fixed lattice, including after a zero-total time contrast.",
+  "verification": "Exact two-step Haar kernel and analytic positive Wilson transfer argument; 960 conditional cases, 420,480 exact angular nodes, 2,046 endpoint multiplicities, and 576 adjoint orthogonality checks. Separate review pending.",
   "blockers": [
-    "Higher intermediate orders, actual outside-cut overlaps, leading full rank and theorem priority remain open. No physical mass-gap implication."
+    "The actual selected section and its normalized soft spectral weight are not determined by this control. No fixed-physical-scale uniformity or missing inverse moment."
   ],
-  "next_step": "Test higher-order Taylor cokernels using the adjacent-cap operator ladder or determine outside-cut relevance. Resume primary work on the native neutral source, keeping the two overlap obstructions.",
+  "next_step": "Find a source-specific physically normalized cancellation or retained covariance estimate beyond the local contracts; do not repeat contact or homogeneous-symbol shortcuts.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ONE-EXTRA-JET-ALL-GAPS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-exact-one-extra-jet-all-gaps.mjs"
+    "continuation/2026-12-08-wilson-transverse-native-ambiguity-noncontact.md",
+    "continuation/verify-wilson-transverse-native-ambiguity-noncontact.mjs"
   ]
 }
