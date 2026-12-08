@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T19:30:30.042269+00:00",
-  "finished_utc": "2026-12-08T19:34:27.575Z",
-  "base_commit": "937339ffc44f4e5d4eb8bcd9c30834f944715ce1",
+  "started_utc": "2026-12-08T19:44:41.570268+00:00",
+  "finished_utc": "2026-12-08T19:47:54.708Z",
+  "base_commit": "2e6356e5bd570d11e97d3c0e1c8b9f9f1a71d550",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact retained bare Wilson score noncontact",
-  "summary": "The actual exterior-projected signed spatial-plaquette family has strictly positive definite time curvature after exact equal-energy plateau removal at every positive finite Wilson coupling.",
-  "verification": "True two-endpoint conditional factorization and positive Wilson transfer; exact polarized trace fixture with 600 identities, 4860 exterior histories and 43740 periodic weights. Separate internal referee pending.",
+  "priority": "Track B — mixed crossing residue directness",
+  "summary": "A different nested pairing proves a simultaneous quotient for crossing pairs 04 and 15 plus 23 and the same four triples. The entire coupled image is kept by an exact W-adic split at a coordinate pole.",
+  "verification": "Characteristic-zero independent leading residues, disjoint W-adic coefficient ranges and exact weight caps; 5184 chart checks, 3456 residue checks, 25920 bracket orders and 1752000 support inequalities. Separate mathematical referee pending.",
   "blockers": [
-    "No source-complete identification or physical bound on low-frequency weight, inverse moment or gap."
+    "Opposite matching singlets at valuation 64m prevent taking the union of existing filtration bounds. The full 25-cut rank and originality remain unresolved. No physical gap implication."
   ],
-  "next_step": "Seek a source-specific upper bound that weights, rather than suppresses, the lowest original physical frequencies; preserve exact exterior correlations.",
+  "next_step": "Track A remains primary: constrain the lowest source-visible original physical frequencies without downweighting or editing the source. Track B: compare the actual overlapping two-matching leading residue spaces.",
   "evidence_paths": [
-    "continuation/2026-12-08-retained-wilson-time-curvature.md",
-    "continuation/verify-retained-wilson-time-curvature.mjs"
+    "continuation/manuscript-partial-color/ALTERNATE-NESTED-PAIR-QUOTIENT-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-alternate-nested-pair-quotient.mjs"
   ]
 }
