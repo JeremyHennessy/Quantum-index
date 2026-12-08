@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T16:14:33.393954+00:00",
-  "finished_utc": "2026-12-08T16:17:34.704Z",
-  "base_commit": "05f4040705e1f95f864906cce9eca86919b354f0",
-  "disposition": "advance",
-  "priority": "Track B — structural support obstruction for mixed-cut relations",
-  "summary": "Proved an exact minimum generator support size at the first A-degree allowing an extra relation, with a sparse interval criterion and a higher-diagonal-jet obstruction.",
-  "verification": "Characteristic-zero graph restriction and support-wise lift; 20 exact lifts, 12,474 separate jets, 7,135 matched gap coefficients, 16,328 subset checks. Separate referee pending.",
+  "started_utc": "2026-12-08T16:29:40.174487+00:00",
+  "finished_utc": "2026-12-08T16:33:28.802Z",
+  "base_commit": "666107c76528b2b4f295e96d546583a60157e444",
+  "disposition": "falsified",
+  "priority": "Track A — all-rung exterior debit versus retained neutral spectrum",
+  "summary": "An exact finite-period positive-transfer comparator with bounded even marks has small complete exterior refresh on every rung and divergent positive inverse-five-halves weight. The loss is quadratic in soft physical energy at fixed period.",
+  "verification": "Exact spin-ring conditional predictors, analytic physical-energy and thermal normalization, 14,976 exact conditional entries, 54 full loss checks and 128 paired spectral tests. Separate referee pending.",
   "blockers": [
-    "Outside direct-cut independence, full mixed-cut rank, scientific priority, and physical spectral control remain open."
+    "No bound on the true interacting retained exterior stress mean, the physical inverse moment or dense physical mass threshold."
   ],
-  "next_step": "Return to the full normalized stress retained mean in Track A. For Track B test whether outside direct-cut sources survive the leading diagonal projection.",
+  "next_step": "Abandon generic upper bounds on refresh debit as an infrared mechanism; seek a genuinely interacting bound on the magnetic low neutral sector or the actual retained mean.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-MINIMAL-SHIFT-SUPPORT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-minimal-shift-support.mjs"
+    "continuation/2026-12-08-finite-period-collar-soft-neutral-obstruction.md",
+    "continuation/verify-finite-period-collar-soft-neutral-obstruction.mjs"
   ]
 }

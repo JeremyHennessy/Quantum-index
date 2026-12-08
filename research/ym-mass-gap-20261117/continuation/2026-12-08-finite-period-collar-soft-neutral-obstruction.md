@@ -1,0 +1,39 @@
+# All-rung exterior refresh control misses fixed-period soft neutral weight
+
+December 8 UTC · Track A C/D1 · falsification of a proposed inference. The [whole-cut outward collar theorem](2026-12-08-native-outward-collar-full-cut-refresh-budget.md) pays a mean squared refresh debit. Test whether uniformly small **complete** refresh at every rung, including the full unmarked-side outer observation, can itself certify suppression of the retained neutral part. It cannot. The obstruction is quantitative: for true soft physical transition energies, the total finite-period collar debit is second **positive** order in energy, whereas the needed inverse moment can diverge. This is an exact positive finite-volume transfer comparator, not an isotropic Wilson counterexample or a redefinition of its stress spectral measure.
+
+## 1. Exact all-rung loss under a genuine periodic law
+
+Use a two-state transfer with entries `A_a(x,y)=(1+xy exp(-a E))/2`, x,y ∈ {−1,1}, E>0, a>0. It is strictly positive, symmetric and positive semidefinite; true energies are 0,E. Put it on an original period P=Na, hold P fixed and take N a multiple of four. The normalized cyclic measure is the ordinary product of these transition weights (normalizer `tr A_a^N=1+e^(-PE)`). The one-spin mark is x at site zero. This is the standard periodic two-state transfer (compare [Antal et al., Eq. (7)](https://www.maths.ed.ac.uk/~antal/Mypapers/ising04.pdf#page=3)); no auxiliary field or Markov-time eigenvalue is equated to a physical energy.
+
+Choose the symmetric cuts at ±r, with r an integer multiple of a, starting at r=P/4 and moving outward with r<P/2. Conditional on both endpoint spins x,y and every actual exterior spin, the conditional law of the source uses only the two interior arcs. Their elementary product gives the exact signed predictor
+```
+h_r(x,y) = e^(-Er) (x+y)/(1+e^(-2Er)).
+```
+Indeed when x=y, the conditional denominator is 1+e^(-2Er); when x≠y, the numerator vanishes. The genuine original-period endpoint correlation at distance 2r is `(e^(-2Er)+e^(-E(P-2r)))/(1+e^(-PE))`, so
+```
+B_r(E) = ||h_r||_2² = 1 - tanh(Er) tanh(PE/2).
+```
+Here the full strict exterior of the old cuts is exactly the observed complement after one lattice spin step, including the next two cut sites. Therefore the actual two-endpoint heat-bath loss through this exterior is the full difference `B_r(E)-B_(r+a)(E)`, not just its radial or single-variable part. Both exterior and center use the same original law. No residual of the earlier martingale split has been dropped. Uniformly over all compatible r,
+```
+0 <= -dB_r(E)/dr = E sech²(Er) tanh(PE/2) <= (P/2) E² .
+```
+Even the **entire** deficit through a fixed physical increment W is at most (P W/2) E². At fixed E, first taking P to infinity would remove the tanh(PE/2) factor before the soft limit. Retain the stated order; the extra suppression of the debit at soft energy is a finite-period effect.
+
+## 2. A bounded neutral source with no zero Bohr atom
+
+Take independent pairs of the exact same positive transfer, with pair energies `E_(j,+)=3 omega_j/4`, `E_(j,-)=omega_j/4`, `omega_j=2^(-j)`, j>=1. Keep the two transfers unequal so a mixed transition does not create a zero-frequency atom. The one-pair mark `Y_j = X_(j,+)(0) X_(j,-)(0)` is unchanged by simultaneous spin reversal of the two variables; this is neutrality under a literal symmetry, not SU(2) Gauss invariance. The full original periodic product law is unmodified. Use `F=sum_j c_j Y_j` with `c_j²=omega_j^5/j`. Every finite truncation is centered and bounded uniformly by `sum |c_j|<infinity`; this bound holds without changing the source at each regulator. At finite period the limiting cylinder probabilities and uniform source sum give a well-defined comparison; no claim of a finite infinite-volume trace is needed.
+
+For each pair the exact projected mark is the product of the two single-spin predictors. Across separate pairs all predictors have mean zero and are independent. Thus for the unchanged full signed source the exact retained norm is `sum c_j² B_r(E_(j,+)) B_r(E_(j,-))`. At **every** rung the original complete refresh loss is the corresponding adjacent difference. Its entire deficit through physical W is <= `(5 P W/16) sum c_j² omega_j²` by the derivative bounds and `0<=B<=1`. In particular a normalized tail supported on omega_j<=epsilon has retained norm >= `1-5P² epsilon²/32` at every admissible cut, and at most `5P W epsilon²/16` true total collar loss. This is relative to the tail's squared unprojected norm, and the same order applies relative to its nonzero starting reflected norm as epsilon decreases.
+
+In the physical energy eigenbasis each spin mark swaps its two levels, so Y_j flips both. The two positive original-period Bohr frequencies are `omega_j` and `omega_j/2`. Their weights are `c_j²/Z_j` and `c_j² exp(-P E_(j,-))/Z_j` respectively, with `Z_j=(1+e^(-P E_(j,+)))(1+e^(-P E_(j,-)))` in [1,4]. Spectator factors cancel; different marks have disjoint transitions. No plateau atom or unproved frequency assignment is needed. Under the comparator's mass-squared tagging `s=omega²`, the inverse-second moment is finite because it is at most a fixed multiple of `sum 2^(-j)/j`. The inverse-five-halves moment diverges already from the first branch, at least `(1/4) sum 1/j`, for every infinite tail and at every original finite P. This tags true energy differences in this comparator only, not the Lorentz-invariant spectral measure of the Wilson stress.
+
+Add a fixed positive-gap visible pair if desired. The soft tail can then be made as small as desired in the bounded initial norm, in the entire retained norm curve, and in the entire finite-period refresh-loss measure, by starting at large j. Removing that tail gives a gapped control, while retaining it never makes the inverse moment finite. Appending arbitrary independent gapped spectators need not keep the total heat trace bounded, and does not affect either source-local comparison. This excludes relying on global heat trace tightness to misclassify the local signal in the gapped control. The construction does not need rare large marks, nonphysical negative weights or a normalization that changes with the cutoff.
+
+## 3. Scope and pivot
+
+The earlier [anisotropic compact Wilson seam obstruction](2026-12-06-wilson-periodic-seam-inverse-moment-obstruction.md) defeats exponential *vacuum agreement* using tuned near-degenerate excited levels; the present comparator instead pays all moving-exterior conditional refresh losses exactly, while having fixed soft neutral frequencies and a bounded unchanged source. Neither proves failure of the interacting isotropic Wilson law. Together with the exact whole-cut estimate this rules out trying to gain an inverse moment solely by estimating the smallness of more of these exterior refresh debits. Small debits mean that the retained exterior predicts the source almost as well, not that the source has been eliminated.
+
+Next work must attack an actual constraint on the retained mean in the Wilson law, such as magnetic matrix elements in the surviving neutral sector or a source-specific fixed-physical contraction. Retain Maxwell, logarithmic softness, hidden low-band weights, coherent curvature and finite-temperature order-of-limits as controls. No bound on the requested Wilson stress moment or mass gap.
+
+[Reproduction](verify-finite-period-collar-soft-neutral-obstruction.mjs) uses exact cyclic enumeration, not independent endpoints: 14,976 exact conditional entries, 54 norm/refresh comparisons, 36 periodic correlations, 45 two-factor scope checks, and 128 dyadic spectral checks in each of two groups. The period/soft-energy derivatives and infinite conclusions use the explicit formulas, not fit data. No separate referee or external review yet.
