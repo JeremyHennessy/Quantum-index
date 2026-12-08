@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T18:00:15.716231+00:00",
-  "finished_utc": "2026-12-08T18:03:53.302Z",
-  "base_commit": "f73049dcaf8d2f1ae09ba8cfa6eb8906641810a5",
+  "started_utc": "2026-12-08T18:15:42.728142+00:00",
+  "finished_utc": "2026-12-08T18:18:47.269Z",
+  "base_commit": "2e9cc47ab5f9c020e1114fafdb8b092a1f5ebe55",
   "disposition": "advance",
-  "priority": "Track B — compatible new crossing-cut quotient",
-  "summary": "Proved full coupled-image directness in one simultaneous seven-space quotient for 015/234, including four pairs crossing the earlier split. Shift-coupled degree bound gives collision order at most 26m against the genuine 28m cut floor.",
-  "verification": "Characteristic-zero generic-residue proof; 2,000 bracket identities, 4,000 leading checks, 800 unit checks, 1,387,608 support/degree corners, 36 grades, six margins and 24 exact crossing witnesses. Separate referee pending.",
+  "priority": "Track A C/D1 — actual original-period conditional neutral cycles",
+  "summary": "Proved sharp degree-independent suppression for centered simple cycles of washed Wilson corridor overlaps, with a source-weighted original-period bound. Exact surviving triangle terms show why pairwise independence fails as a criterion.",
+  "verification": "Analytic conditional Haar graph law, characteristic convolution and exact reflection norm; 70 Haar moments, 2,304 convolution checks, 110,592 triangles, eight patterns and 18 cycle traces. Separate referee pending.",
   "blockers": [
-    "The two quotients cannot be added by these tests. Explicit perfect-matching singlets in the previously paid crossing spaces survive the new valuation; full rank and originality remain open. Physical obligations unchanged."
+    "The full unchanged native trace has no expansion proved to avoid short cycles and correlated exterior means. The missing inverse-spectral moment and mass gap are open."
   ],
-  "next_step": "Test the residue of the old four crossing-pair spans against the new coefficient filtration or pivot to a structural leading-rank argument; Track A returns to the actual evaluator-level or fixed-physical estimate.",
+  "next_step": "Identify a genuine source-local relation on the surviving short-cycle sector or bound it directly, without assuming that long-corridor washout destroys shared modes.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CROSSING-TWO-CLUSTER-QUOTIENT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-crossing-two-cluster-quotient.mjs"
+    "continuation/2026-12-08-wilson-washed-corridor-cycle-law.md",
+    "continuation/verify-wilson-washed-corridor-cycle-law.mjs"
   ]
 }
