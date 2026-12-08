@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T11:44:58.860166+00:00",
-  "finished_utc": "2026-12-08T11:48:28.120Z",
-  "base_commit": "186ac9e2316aacb74882a7b58d69f915fb6f9a44",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — signed shared-corridor contraction",
-  "summary": "In actual compact Wilson two-corridor geometries, independent Haar limits for both holonomies and exact zero odd means do not erase the overlapping signed response. The explicit tagged construction retains the actual normalized exterior-source pairing; no such decomposition was shown for the undressed native stress trace.",
-  "verification": "Analytical quaternion, odd Legendre evaluation, and Haar-square density proofs; 2,697 exact moment, signed-polynomial and group-word checks. Separate review pending.",
+  "started_utc": "2026-12-08T12:00:40.921376+00:00",
+  "finished_utc": "2026-12-08T12:11:55.328Z",
+  "base_commit": "4f077b1de74f4ad5cf7df750d3c4e380cf0c6c13",
+  "disposition": "advance",
+  "priority": "Track B — exact single extra Taylor order at every gap",
+  "summary": "The supported two-shift rank correction at the first positive extra Taylor order is now exact for every admissible gap and window. An adjacent-cap recurrence gives the full characteristic-zero syzygy multiplier and both c duals, yielding actual supported lifts.",
+  "verification": "Analytic all-gap proof; 354,993 exact characteristic-zero identities, 126 independent supported modular lifts with 66,486 checked split coefficient slots, and 5,700 further modular recurrence, formula and boundary checks. Separate review pending.",
   "blockers": [
-    "Provenance of the retained contraction in the undressed native source and the summed original-law neutral Gram remain unpaid. No physical inverse-moment or threshold estimate."
+    "Higher intermediate orders, actual outside-cut overlaps, leading full rank and theorem priority remain open. No physical mass-gap implication."
   ],
-  "next_step": "Pivot from color and mean-only screening. Test cancellation or comparison for the complete overlap Gram in a qualified native representation; next substantive manuscript batch should attack the intermediate Taylor rank or theorem-level priority.",
+  "next_step": "Test higher-order Taylor cokernels using the adjacent-cap operator ladder or determine outside-cut relevance. Resume primary work on the native neutral source, keeping the two overlap obstructions.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-two-corridor-signed-commutator-gram.md",
-    "continuation/verify-wilson-two-corridor-signed-commutator-gram.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ONE-EXTRA-JET-ALL-GAPS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-exact-one-extra-jet-all-gaps.mjs"
   ]
 }
