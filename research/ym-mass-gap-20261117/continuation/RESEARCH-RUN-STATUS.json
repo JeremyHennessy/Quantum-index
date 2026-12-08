@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T17:31:20Z",
-  "finished_utc": "2026-12-08T17:34:20.224Z",
-  "base_commit": "2e0db80e3575c453a2dc54f6cd6b5be41b9d8a1e",
+  "started_utc": "2026-12-08T17:44:42.768038+00:00",
+  "finished_utc": "2026-12-08T17:47:39.181Z",
+  "base_commit": "802333d28e52391d79f5a4be4626868ce8ebc3b6",
   "disposition": "falsified",
-  "priority": "Track A C/D1 — scalar force in physical Bohr sectors",
-  "summary": "On the full compact anisotropic 7³ Wilson torus, the complete scalar force has a nonvanishing relative off-diagonal matrix element between zero-momentum cubic-scalar physical clusters whose positive Bohr frequency is s/(4a)+O(s²/a). Skew drift detuning does not transfer to the force.",
-  "verification": "Analytic compact-transfer spectral proof; 2,058 toggle, 4,116 cubic parity, 70 Haar moment and 13,824 exact holonomy checks. Separate referee pending.",
+  "priority": "Track A C/D1 — identifiability of the complete native-source soft block",
+  "summary": "An allowed local transverse curvature term changes the same collapsing physical two-cluster Bohr block. Its complete temporal-plane and spatial-across-time contributions partly cancel (+3/2−1/2=1), so signed scalar symmetry and smooth calibration alone do not fix the cancellation.",
+  "verification": "Analytic full two-step compact transfer calculation; 98,784 signed geometry cases, 13,824 exact quaternion holonomy triples and 1,728 root contractions. Separate referee pending.",
   "blockers": [
-    "Fixed anisotropic strong-coupling control only. The complete native signed trace, typical exterior means, isotropic physical limits and weighted moment remain open."
+    "Actual selected globally matched native evaluator and physical-scale normalized covariance inequality still missing. No isotropic weak-coupling limit, inverse moment or mass gap established."
   ],
-  "next_step": "Project the complete native spatial/temporal/calibrated scalar source onto both physical clusters, or identify the precise calibration preventing that comparison.",
+  "next_step": "Pivot to a genuine evaluator-level finite-cutoff identity or directly bound the complete original-period reflected source at fixed physical scale.",
   "evidence_paths": [
-    "continuation/2026-12-08-full-wilson-force-collapsing-bohr-band.md",
-    "continuation/verify-full-lattice-force-soft-bohr.mjs"
+    "continuation/2026-12-08-native-transverse-collapsing-band.md",
+    "continuation/verify-native-transverse-collapsing-band.mjs"
   ]
 }
