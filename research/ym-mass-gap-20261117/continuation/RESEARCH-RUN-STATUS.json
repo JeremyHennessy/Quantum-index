@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T09:59:58.627620+00:00",
-  "finished_utc": "2026-12-08T10:02:39.046Z",
-  "base_commit": "453e34a9a2dfbc22beff50593c88daba9ca6f6a2",
+  "started_utc": "2026-12-08T10:15:08.794741+00:00",
+  "finished_utc": "2026-12-08T10:17:28.118Z",
+  "base_commit": "9be0b33239ccd37c9bb6f3b158781298946f115f",
   "disposition": "advance",
-  "priority": "Track B — actual mixed-cut rank",
-  "summary": "Independent Taylor duals and exact stripping of both parameter boundaries give an all-window cap A₀B₀(q−m−s)₊; exact two-shift baseline now holds for every admissible T,J when s≥q−m.",
-  "verification": "Characteristic-zero proof by finite differences, nonnegative binomial minors and quotient saturation. Verified 185,354 low/high/boundary values, 1,105 modular pivots, 1,400 rectangle checks. Separate referee pending.",
+  "priority": "C/D1",
+  "summary": "An exact actual-law one-link identity reduces the ordered cubic corner to a signed exterior loop difference and a nonremovable staple-axis determinant; a compact coherent exterior preserves the leading thermal contribution.",
+  "verification": "Exact quaternion, Haar rotation and original-law moment proof; 2,048 contractions, 1,541 path checks, 48 quadratures and five coherent-scale tests. Separate referee pending.",
   "blockers": [
-    "Actual attainment at intermediate positive order, outside-cut rank and manuscript originality remain unresolved. No physical implication."
+    "No signed cancellation or propagation bound for the remaining source-weighted interacting exterior determinant at physical scale; native source and inverse moment remain open."
   ],
-  "next_step": "Test which residual-kernel boundary data lift at intermediate s; return primary effort to a physically amplified Wilson covariance estimate.",
+  "next_step": "Test simultaneous link cancellation or a distinct resummation for the remaining staple-axis term, preserving the complete signed physical source.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-POSITIVE-JET-BOUNDARY-STRIPPING-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-positive-jet-boundary-stripping.mjs"
+    "continuation/2026-12-08-compact-wilson-cubic-one-link-staple-axis.md",
+    "continuation/verify-compact-wilson-cubic-one-link-staple-axis.mjs"
   ]
 }
