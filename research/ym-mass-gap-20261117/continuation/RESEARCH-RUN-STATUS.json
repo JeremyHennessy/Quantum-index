@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T03:00:41.954Z",
-  "finished_utc": "2026-12-08T03:03:08.792Z",
-  "base_commit": "71eb7a2ee6d2491eea8e908b3e2693477a23dcca",
+  "started_utc": "2026-12-08T03:14:32.145Z",
+  "finished_utc": "2026-12-08T03:15:37.171Z",
+  "base_commit": "1c996180d5002df41f00502d5e9727dafe06521b",
   "disposition": "advance",
-  "priority": "Track B: first exact interior correction to jointly varying bracket-family rank",
-  "summary": "The common-coefficient rank extends through J=4 and for T≤1; J=5 adds an exact intersection term, with a nonzero characteristic-zero example and a zero control.",
-  "verification": "Analytic support and quotient classification; 120 raw modular systems with 20736 columns and exact characteristic-zero fraction-free ranks in 112- and 143-column intersection systems.",
+  "priority": "C/D1: exact nonlinear magnetic coupling of retained charged branches",
+  "summary": "A periodic helical SU(2) family has exact nonseparable magnetic action in two charged polarizations; the term survives normalized physical scaling and a restricted ordered Gibbs limit.",
+  "verification": "Analytic compact conjugation and two-angle Gibbs limit, plus 5550 rational quaternion checks across 150 configurations.",
   "blockers": [
-    "Global 25-cut rank, the formula for general interior overlap and external originality remain open."
+    "The restricted measure does not control ambient probabilities, hard-field reweighting, native stress trace or its inverse moment."
   ],
-  "next_step": "Identify a support-geometric formula for the interior intersection or map a verified representative to the outside-cut span.",
+  "next_step": "Seek a source-weighted bound or cancellation for the coupling in the actual effective law; pivot away from deterministic sectors if it cannot be transferred.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-FIRST-INTERIOR-CORRECTION-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-first-interior-correction.mjs"
+    "continuation/2026-12-08-compact-wilson-helical-resonance.md",
+    "continuation/verify-compact-wilson-helical-resonance.mjs"
   ]
 }
