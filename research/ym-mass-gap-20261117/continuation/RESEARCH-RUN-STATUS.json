@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T13:44:42.024991+00:00",
-  "finished_utc": "2026-12-08T13:51:11.624Z",
-  "base_commit": "0c20ab379db013a6d9ffa476dd97c601ab2e2956",
+  "started_utc": "2026-12-08T13:59:36.195070+00:00",
+  "finished_utc": "2026-12-08T14:04:08.833Z",
+  "base_commit": "adad5d929639cfe96a482d6ae73d98fb798c561d",
   "disposition": "advance",
-  "priority": "Track B — all-width three-shift rank and exact test for irreducible overlap",
-  "summary": "Proved the complete gap-free three-shift rank at every Taylor order, and the full zero-extra-jet rank at all widths. At positive width all s=0 relations lift through pairs. Fixed-pole width zero has genuine three-position relations and no pair intersection.",
-  "verification": "Characteristic-zero support and exterior-degree proof; 16 literal modular rank comparisons (5,148 input columns), one zero-width three-pair test, and 52 integer outer-only witnesses checking 38,532 slots. Separate referee review pending; manuscript unchanged.",
+  "priority": "Track A — source-weighted ordinary and reversible boundary-cut stability (B/C/D1)",
+  "summary": "Proved sub-Gaussian raw half scores and an uncompensated centered square budget for the actual normalized native conditional trace. A reversible correction now telescopes sequences under the fixed original Wilson cut law without a count loss beyond the summed squared costs.",
+  "verification": "Exact original half-density shift, log-ratio and signed-source bounds; 72,877 exact edge/Jensen fixtures and 1,125 numerical comparison checks. Separate mathematical referee review pending.",
   "blockers": [
-    "Additional Taylor jets when a gap is possible, wider four-plus-shift supports, outside cuts, complete rank and priority unresolved. No mass-gap implication."
+    "Actual dense nonlinear fixed-output refinement and exterior-decay estimate remain unproved. No missing inverse-5/2 moment, physical threshold or gap follows."
   ],
-  "next_step": "For Track B test which extra-jet cancellations can still be supplied by the outer pair. For Track A return to source-specific scalar covariance without adjacent-sheet rewiring.",
+  "next_step": "Test whether a genuinely acting fixed-output nonlinear coupling is representable by these reversible moves within the paid squared budget, or bound its retained neutral exterior directly.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-THREE-SHIFT-ALL-WIDTHS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-three-shift-all-widths.mjs"
+    "continuation/2026-12-08-native-reversible-cut-square-budget.md",
+    "continuation/verify-native-reversible-cut-square-budget.mjs"
   ]
 }
