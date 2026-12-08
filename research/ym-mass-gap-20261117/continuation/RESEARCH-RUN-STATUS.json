@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T11:30:40.602469+00:00",
-  "finished_utc": "2026-12-08T11:35:06.927Z",
-  "base_commit": "0a0b97a4e3c4e2dd11c000f8f982124eeb51d7de",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — physical-scale corridor and neutral Gram",
-  "summary": "Original compact SU(2) Wilson conditional corridor law is uniformly Haar to superpolynomial relative precision on a fixed physical corridor. The actual thermally normalized signed transported curvature retains a uniformly positive adjoint singlet variance, which the colored estimate cannot discard.",
-  "verification": "Analytic all-irrep conditional density and end-plaquette moment bounds; 22,677 exact fixture checks and 384 numerical Bessel/quadrature checks. Separate review pending.",
+  "started_utc": "2026-12-08T11:44:58.860166+00:00",
+  "finished_utc": "2026-12-08T11:48:28.120Z",
+  "base_commit": "186ac9e2316aacb74882a7b58d69f915fb6f9a44",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — signed shared-corridor contraction",
+  "summary": "In actual compact Wilson two-corridor geometries, independent Haar limits for both holonomies and exact zero odd means do not erase the overlapping signed response. The explicit tagged construction retains the actual normalized exterior-source pairing; no such decomposition was shown for the undressed native stress trace.",
+  "verification": "Analytical quaternion, odd Legendre evaluation, and Haar-square density proofs; 2,697 exact moment, signed-polynomial and group-word checks. Separate review pending.",
   "blockers": [
-    "A single shared holonomy is not the full stress packet; correlated exterior Gram, coupled paths and original spectral measure remain unpaid."
+    "Provenance of the retained contraction in the undressed native source and the summed original-law neutral Gram remain unpaid. No physical inverse-moment or threshold estimate."
   ],
-  "next_step": "Test cancellation or bound of the retained Gram in the complete native source, not a further improvement to the colored corridor rate.",
+  "next_step": "Pivot from color and mean-only screening. Test cancellation or comparison for the complete overlap Gram in a qualified native representation; next substantive manuscript batch should attack the intermediate Taylor rank or theorem-level priority.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-macroscopic-corridor-singlet-replacement.md",
-    "continuation/verify-wilson-macroscopic-corridor-singlet-replacement.mjs"
+    "continuation/2026-12-08-wilson-two-corridor-signed-commutator-gram.md",
+    "continuation/verify-wilson-two-corridor-signed-commutator-gram.mjs"
   ]
 }
