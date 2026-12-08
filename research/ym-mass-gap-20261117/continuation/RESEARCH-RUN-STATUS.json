@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T19:15:17.835892+00:00",
-  "finished_utc": "2026-12-08T19:18:15.019Z",
-  "base_commit": "44b7f44b0be871a71119327f6c51fd3a81cee28e",
+  "started_utc": "2026-12-08T19:30:30.042269+00:00",
+  "finished_utc": "2026-12-08T19:34:27.575Z",
+  "base_commit": "937339ffc44f4e5d4eb8bcd9c30834f944715ce1",
   "disposition": "advance",
-  "priority": "Track A C/D1 — finite interacting guard tilt with exact retained likelihood",
-  "summary": "Controlled the original normalized forward-window error under finite signed, growing-total Wilson guard tilts. Constant Haar reference leaves exactly the same unconditioned finite-tilt response.",
-  "verification": "Original marked moment, true tilted staple vMF, reflection and exact exterior likelihood; 81 noncommuting arithmetic controls with 995,328 full tuples. Removing the exterior tilt changed the response in 72 comparisons. Separate referee pending.",
+  "priority": "Track A C/D1 — exact retained bare Wilson score noncontact",
+  "summary": "The actual exterior-projected signed spatial-plaquette family has strictly positive definite time curvature after exact equal-energy plateau removal at every positive finite Wilson coupling.",
+  "verification": "True two-endpoint conditional factorization and positive Wilson transfer; exact polarized trace fixture with 600 identities, 4860 exterior histories and 43740 periodic weights. Separate internal referee pending.",
   "blockers": [
-    "No native exterior covariance bound, first inverse-5/2 moment, or physical mass gap."
+    "No source-complete identification or physical bound on low-frequency weight, inverse moment or gap."
   ],
-  "next_step": "Attack the original native scalar response itself through actual separated magnetic or source-specific estimates, not another reference guard.",
+  "next_step": "Seek a source-specific upper bound that weights, rather than suppresses, the lowest original physical frequencies; preserve exact exterior correlations.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-finite-signed-guard-tilts.md",
-    "continuation/verify-wilson-finite-signed-guard-tilts.mjs"
+    "continuation/2026-12-08-retained-wilson-time-curvature.md",
+    "continuation/verify-retained-wilson-time-curvature.mjs"
   ]
 }
