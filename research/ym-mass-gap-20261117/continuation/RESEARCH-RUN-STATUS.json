@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T03:29:59.356Z",
-  "finished_utc": "2026-12-08T03:31:38.574Z",
-  "base_commit": "4efa979c484523db490142dca6502dafe2e44e14",
+  "started_utc": "2026-12-08T03:45:05.363Z",
+  "finished_utc": "2026-12-08T03:46:14.050Z",
+  "base_commit": "6966257d4d6524486e7463c22db57f142b27cab2",
   "disposition": "advance",
-  "priority": "C/D1: actual periodic Wilson integration at fixed N",
-  "summary": "The full periodic SU(2) partition integral at fixed N has a leading logarithmic central factor, and the collective and hard chart energies have independent ordered Gamma limits. This is the full field at fixed lattice volume, not a uniform continuum result.",
-  "verification": "Analytic full orbit/normal chart analysis and compact rank-one integral; 163624 incidence and rank checks over eight finite-field complexes.",
+  "priority": "C/D1: uniform flat leading hard normalization with the actual gauge Jacobian",
+  "summary": "The Wilson Haar Jacobian exactly cancels the hard-slice angle in the flat Laplace coefficient; the resulting charged log-weight variation is uniformly bounded in box size.",
+  "verification": "Exact Hermitian compression and volume computation, 1400 integer Gram checks and 25456 shifted momentum cross-checks.",
   "blockers": [
-    "Hessian scales and source-bearing constants are not uniform through fixed-physical-scale refinement; the complete normalized stress trace and its inverse moment are not paid."
+    "Nonflat integration errors, physical source covariance and the normalized stress inverse moment remain unbounded."
   ],
-  "next_step": "Quantify which hard-mode integration errors remain after source weighting as N grows; do not treat fixed-N stationary phase as a uniform physical bound.",
+  "next_step": "Find a source-bearing nonlinear correction measured after angle cancellation or pivot to a source-specific comparison.",
   "evidence_paths": [
-    "continuation/2026-12-08-full-periodic-wilson-central-logarithm.md",
-    "continuation/verify-full-periodic-wilson-central-logarithm.mjs"
+    "continuation/2026-12-08-wilson-hard-slice-gauge-angle-cancellation.md",
+    "continuation/verify-wilson-hard-slice-gauge-angle-cancellation.mjs"
   ]
 }
