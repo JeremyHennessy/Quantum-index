@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T21:00:42.013216+00:00",
-  "finished_utc": "2026-12-08T21:04:15.145Z",
-  "base_commit": "1ecfbe4d68104cced49130ed1535212dcf271feb",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — hybrid-free low-common-energy interpolation",
-  "summary": "At equal arcs, a pointwise density identity transfers an original-law p-moment into a low-common-energy bound without any hybrid source moment. The extra input is an actual physical wavefunction overlap or oscillation budget, and the trace/rank factor remains explicit.",
-  "verification": "Actual finite compact transfer proof; 864 law/factorization, 73,008 bilinear/Hölder, 324 product-spectator, 42 rare-scaling and 676 exact centered pair checks. Separate mathematical referee pending.",
+  "started_utc": "2026-12-08T21:14:22.300361+00:00",
+  "finished_utc": "2026-12-08T21:17:16.372Z",
+  "base_commit": "0716d1d08ffdb2035a85de24126106a036debdf3",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — original-law clipping and overlap",
+  "summary": "A positive three-state semigroup with a balanced rank-one mark has all original endpoint-conditional exponential moments bounded but strictly positive low-band weight tending to 1/15 at physical detuning tending to zero. No bounded balanced approximation in the original norm is possible uniformly in refinement.",
+  "verification": "Exact proof plus 783 matrix, 290 positivity/trace, 348 balance, 647 moment, 110 row and 133 spectral checks. Abstract comparator, not Wilson; separate referee pending.",
   "blockers": [
-    "No uniform bound for interacting low-wavefunction overlap or the physical original-law moment; endpoint part, high-common-energy detuning and the inverse-5/2 moment are unpaid."
+    "Original moments and generic clipping cannot control the native low band; the Wilson source structure, retained exterior, high-common-energy and inverse-5/2 bounds remain unpaid."
   ],
-  "next_step": "Seek a genuine Wilson low-band wavefunction overlap or finite physical-time smoothing bound, rather than infer it from generic positivity.",
+  "next_step": "Try a Wilson-specific cancellation of the complete native signed source, keeping the endpoint mark and balanced residual together rather than imposing stronger generic moment budgets.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-hybrid-free-equal-arc-interpolation.md",
-    "continuation/verify-wilson-hybrid-free-equal-arc-interpolation.mjs"
+    "continuation/2026-12-08-balanced-original-moments-obstruction.md",
+    "continuation/verify-balanced-original-moments-obstruction.mjs"
   ]
 }
