@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T12:44:48.643022+00:00",
-  "finished_utc": "2026-12-08T12:54:23.231Z",
-  "base_commit": "b20362def9aec6709eba76506656fba4123c2e5c",
+  "started_utc": "2026-12-08T13:00:45.707369+00:00",
+  "finished_utc": "2026-12-08T13:07:39.704Z",
+  "base_commit": "f34b74d2e7a4cff3d36216e0212484ad2e8c1e96",
   "disposition": "advance",
-  "priority": "Track B — all Taylor vanishing orders in the supported two-shift rank",
-  "summary": "Proved exact attainment of the full supported two-shift rank correction for every admissible Taylor order, gap and window. Polynomial interpolation constructs the high support, including orders exceeding the gap, and characterizes the exact residual by beta moments.",
-  "verification": "All-order characteristic-zero proof; 48,399 direct scalar identities; 88 actual supported splits (32 with s>M), 56,259 checked coefficient slots, and 53,098 checked Taylor coefficients. Independent finite-field support ranks matched in all 33 tested cap classes. Separate mathematical referee review pending.",
+  "priority": "Track A C/D1 — actual mixed-slice transferred neutral kernel",
+  "summary": "For two distinct slices in actual compact Wilson, one sheet's conditional pivots pin the entire mixed adjoint tensor, including the would-be same-sheet singlet. The unregularized inverse decays across physical distance with rare fields paid and controls a specified actual signed-source guard, not the undressed trace.",
+  "verification": "Original-law conditional bath, adapted ellipsoid small-ball and anchored covariant resolvent proofs; 2,568 exact finite geometry and weighting checks plus exact two-loop rank and same-field null fixtures. Separate mathematical review pending.",
   "blockers": [
-    "Three or more shifts, outside direct-cut overlap, full mixed-cut rank and scientific originality remain open. No physical gap inference."
+    "No proof that the complete native stress packet factors through this mixed-slice kernel. Shared-field neutral scalar and normalizing exterior covariance still open."
   ],
-  "next_step": "Obtain adversarial internal review; investigate whether the exact two-shift residual moment conditions constrain genuinely coupled higher-shift/outside-cut families or sharpen theorem-level attribution. Return primary work to the typical normalized neutral response.",
+  "next_step": "Try an exact source-weighted mixed-slice contraction for the complete normalized trace, preserving the same-word neutral remainder instead of identifying the auxiliary operator with physical energy.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ALL-JET-ORDERS-TWO-SHIFTS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-exact-all-jet-orders-two-shifts.mjs"
+    "continuation/2026-12-08-actual-wilson-two-sheet-biadjoint-screening.md",
+    "continuation/verify-wilson-two-sheet-biadjoint-screening.mjs"
   ]
 }
