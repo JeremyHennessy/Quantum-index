@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T02:14:52.851Z",
-  "finished_utc": "2026-12-08T02:15:54.969Z",
-  "base_commit": "900b6b856644ef2d62be1fb4044c22487e561895",
+  "started_utc": "2026-12-08T02:29:26.547Z",
+  "finished_utc": "2026-12-08T02:30:37.297Z",
+  "base_commit": "5d4753908e8a08bb9b3ff404402a2425b7bdef1d",
   "disposition": "advance",
-  "priority": "C/D1: nonlinear curl-null constant-mode control in a restricted compact model",
-  "summary": "The exact four-Haar constant-link Wilson integral has a logarithmic rank-one valley and Gamma(3,1) scaled action, giving a 3/N⁸ coherent density covariance even at separated sites. Not the ambient periodic law.",
-  "verification": "Exact quaternion reduction, uniform angular tube and radial asymptotics, 13200 BigInt identities for the commutator and normal slice.",
+  "priority": "C/D1: flat nonconstant-mode Gaussian weight",
+  "summary": "The charged flat-background Gaussian determinant after omitting the actual lowest twisted momentum has a volume-uniform log ratio bound O(|θ|²). A fixed coordinate-zero split instead misses exact charged resonances.",
+  "verification": "Analytic annular quadrature and integrated Hessian cancellation; 35 floating-point cross-checks over five torus sizes.",
   "blockers": [
-    "The full Wilson measure reweights constant fields through coupled nonconstant modes; the native stress trace and its inverse moment remain uncontrolled."
+    "Uniform nonlinear overlap between moving soft sectors and the native stress source remains uncontrolled, including nonflat magnetic interactions."
   ],
-  "next_step": "Test the nonconstant-mode correction to the central rank-one valley under source weighting, keeping fixed physical separation and singular holonomies explicit.",
+  "next_step": "Test transport of the retained charged modes across flat-holonomy chart ties and what the first nonlinear coupling does to that moving soft sector.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-constant-mode-plateau.md",
-    "continuation/verify-compact-wilson-constant-mode-plateau.mjs"
+    "continuation/2026-12-08-flat-wilson-moving-soft-determinant.md",
+    "continuation/verify-flat-wilson-moving-soft-determinant.mjs"
   ]
 }
