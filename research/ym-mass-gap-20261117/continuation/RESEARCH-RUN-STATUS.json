@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T07:00:06.969048+00:00",
-  "finished_utc": "2026-12-08T07:01:30.029Z",
-  "base_commit": "4fe22de8f1487b0cf0fb1eed49c18f730ae35cdf",
+  "started_utc": "2026-12-08T07:15:32.794380+00:00",
+  "finished_utc": "2026-12-08T07:16:51.327Z",
+  "base_commit": "1429777a31f511527a8c578bddbf6644b77d69aa",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Logarithmic-degree positive conditional elimination preserves the signed connected source to arbitrary mesh-polynomial accuracy in original centered norms, retaining the exact original exterior marginal without frame assumptions.",
-  "verification": "Analytic Poisson tail, likelihood and covariance proof; 14,641 sphere, 140 tail and 4,851 centered-pair fixture checks. Separate review pending.",
+  "summary": "The original-law eliminated Wilson star has a positive even, recentered conditional transmission channel, with radial correlation tending to 1/1225; naive independent retained replacement fails.",
+  "verification": "Exact star precision, analytic squared-norm comparison using inherited compact tails, and 3,645 exact cubature points across five cases. Independent review pending.",
   "blockers": [
-    "Normalized signed exterior means still have uncontrolled collective covariance; no physical low-frequency or inverse-moment bound."
+    "Native signed source overlap and correlated exterior means; no physical-scale bound."
   ],
-  "next_step": "Test whether the normalized eliminated source admits cancellation of the first connected interaction across retained link groups.",
+  "next_step": "Test native overlap and whether the shared exterior closes propagation without multiplying isolated conditional coefficients.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-positive-finite-degree-source-elimination.md",
-    "continuation/verify-wilson-positive-finite-degree-elimination.mjs"
+    "continuation/2026-12-08-wilson-eliminated-star-centered-neutral-transmission.md",
+    "continuation/verify-wilson-eliminated-star-neutral-transmission.mjs"
   ]
 }
