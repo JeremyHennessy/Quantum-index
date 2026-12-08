@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T12:15:37.199678+00:00",
-  "finished_utc": "2026-12-08T12:20:12.503Z",
-  "base_commit": "9867c16e1d83e0e75011900d5d690d4870bf20eb",
-  "disposition": "falsified",
-  "priority": "Track A D1 — exact native-section contact obstruction",
-  "summary": "An entire class of admissible local-section ambiguities cannot be dismissed as exact Wilson contacts: a transverse term has actual nonzero vacuum and original-period positive-frequency weight at generic isotropic coupling on each fixed lattice, including after a zero-total time contrast.",
-  "verification": "Exact two-step Haar kernel and analytic positive Wilson transfer argument; 960 conditional cases, 420,480 exact angular nodes, 2,046 endpoint multiplicities, and 576 adjoint orthogonality checks. Separate review pending.",
+  "started_utc": "2026-12-08T12:29:35.137877+00:00",
+  "finished_utc": "2026-12-08T12:40:39.273Z",
+  "base_commit": "6b0ecf919ce9483c4d2f490c6284867c94a42acc",
+  "disposition": "advance",
+  "priority": "Track A D1 — original normalized forward window rare-event bound",
+  "summary": "The full normalized signed native packet admits a forward-Bohr error bound for antipodal off-cut exceptional guards, at the same spatial location if needed. Same-period positive repacking charges only fixed separated four-source norms; the full rare exponent and all common thermal energies are retained.",
+  "verification": "Analytic two site reflections, positive cluster repacking and weighted spectral triangle inequality; exact signed path and trace checks, 180 repack comparisons and 360 asymmetric padded spectral bands. Separate review pending.",
   "blockers": [
-    "The actual selected section and its normalized soft spectral weight are not determined by this control. No fixed-physical-scale uniformity or missing inverse moment."
+    "Typical surviving neutral exterior covariance and the complete unedited soft weight remain unpaid; no uncut inverse-moment or mass-gap bound."
   ],
-  "next_step": "Find a source-specific physically normalized cancellation or retained covariance estimate beyond the local contracts; do not repeat contact or homogeneous-symbol shortcuts.",
+  "next_step": "Use the guard estimate where a verified exceptional class occurs, then attack the actual typical retained neutral response without replacing it by the low-action probability.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-transverse-native-ambiguity-noncontact.md",
-    "continuation/verify-wilson-transverse-native-ambiguity-noncontact.mjs"
+    "continuation/2026-12-08-native-antipodal-guard-forward-bohr-bound.md",
+    "continuation/verify-native-antipodal-guard-forward-bohr-bound.mjs"
   ]
 }
