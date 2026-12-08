@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T00:14:34.590Z",
-  "finished_utc": "2026-12-08T00:15:11.316Z",
-  "base_commit": "c56947fc3e3cbcbef70667476984233db095cc1e",
-  "disposition": "falsified",
-  "priority": "C/D1: rotational scalar projection of the retained Wilson correction",
-  "summary": "Full rotation averaging of the exact commuting coherent symbol retains −(Q²−Pf²)/3 and removes only a trace-free fourth-order frame part. A local isotropic Gaussian control retains conditional variance Q⁴/2304 even after optimal subtraction by a function of Q.",
-  "verification": "Analytic Haar fourth moment, skew normal form and Hodge-split beta moments; independent exact cubature passed 62759 assertions. Internal verification only.",
+  "started_utc": "2026-12-08T00:29:57.608Z",
+  "finished_utc": "2026-12-08T00:30:43.286Z",
+  "base_commit": "6c19aa7f2a109c07257f38351bd81eed87d35d41",
+  "disposition": "advance",
+  "priority": "C/D1: finite source-weighted interacting exterior tilt",
+  "summary": "A fixed small positive tilt by a weighted average of βJ can be compared with its explicit polynomial using the true Wilson exterior and no cell independence. The normalized signed pair error is O(αβ⁻¹√M4).",
+  "verification": "Direct compact two-link Haar and conditional likelihood proof, original-law reflection, 2305 exact finite-atom closure checks. Internal only.",
   "blockers": [
-    "The full native source's signed Wilson covariance at fixed physical separation and the inverse-5/2 moment remain unpaid."
+    "The retained P pairing, dense unweighted changes, separation-uniform fourth moments, and the physical inverse-5/2 moment are not paid."
   ],
-  "next_step": "Pivot from further angular averaging: derive an original-law separated pairing or a native signed-source mixing identity for the surviving even terms.",
+  "next_step": "Control a signed pairing of the surviving retained polynomial with the full normalized trace at physical separation; the finite tilt comparison now charges the explicit correction without assuming cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-second-star-rotational-split.md",
-    "continuation/verify-wilson-second-star-rotational-split.mjs"
+    "continuation/2026-12-08-wilson-second-star-finite-tilt.md",
+    "continuation/verify-wilson-second-star-finite-tilt.mjs"
   ]
 }
