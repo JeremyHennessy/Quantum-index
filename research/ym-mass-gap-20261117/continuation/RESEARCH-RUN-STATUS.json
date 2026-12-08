@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T11:15:25.791370+00:00",
-  "finished_utc": "2026-12-08T11:19:01.457Z",
-  "base_commit": "64640177cfab478ed3d0859f0433e7c14b5676a7",
+  "started_utc": "2026-12-08T11:30:40.602469+00:00",
+  "finished_utc": "2026-12-08T11:35:06.927Z",
+  "base_commit": "0a0b97a4e3c4e2dd11c000f8f982124eeb51d7de",
   "disposition": "advance",
-  "priority": "Track B — actual mixed-cut rank",
-  "summary": "For minimal gap m=1 and one extra Taylor order s=1, the previous correction cap is attained at all admissible parameter window sizes, by constructing both compensated lifts.",
-  "verification": "Full dual cokernel and rational lift proof; 3,240 dual evaluations, 140 independent supported finite-field lifts, and 17,360 split coefficient slots. Separate referee pending.",
+  "priority": "Track A C/D1 — physical-scale corridor and neutral Gram",
+  "summary": "Original compact SU(2) Wilson conditional corridor law is uniformly Haar to superpolynomial relative precision on a fixed physical corridor. The actual thermally normalized signed transported curvature retains a uniformly positive adjoint singlet variance, which the colored estimate cannot discard.",
+  "verification": "Analytic all-irrep conditional density and end-plaquette moment bounds; 22,677 exact fixture checks and 384 numerical Bessel/quadrature checks. Separate review pending.",
   "blockers": [
-    "Remaining intermediate orders and larger gaps, outside-cut rank and full manuscript priority. No physical gap implication."
+    "A single shared holonomy is not the full stress packet; correlated exterior Gram, coupled paths and original spectral measure remain unpaid."
   ],
-  "next_step": "Test whether the common residual functional survives for m>1, while returning primary work to a physical-source bound.",
+  "next_step": "Test cancellation or bound of the retained Gram in the complete native source, not a further improvement to the colored corridor rate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ONE-EXTRA-JET-MINIMAL-GAP-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-exact-one-extra-jet-minimal-gap.mjs"
+    "continuation/2026-12-08-wilson-macroscopic-corridor-singlet-replacement.md",
+    "continuation/verify-wilson-macroscopic-corridor-singlet-replacement.mjs"
   ]
 }
