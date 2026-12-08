@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T04:30:47.903Z",
-  "finished_utc": "2026-12-08T04:34:13.926Z",
-  "base_commit": "a107b9efcd244ea53985bece589a127d1d28c87f",
+  "started_utc": "2026-12-08T04:45:27.282Z",
+  "finished_utc": "2026-12-08T04:46:56.627Z",
+  "base_commit": "53c5b2be1bd47c127d0e8662d43e5c6de8ceeaa3",
   "disposition": "advance",
-  "priority": "Track B: two-shift mixed rank",
-  "summary": "Exact support-gap theorem for the two-shift coefficient family: no interior correction if T≤m, J≤2m+2, or m>q. The J=5 correction is confined to the minimal corner, not extrapolated to the full cut system.",
-  "verification": "Polynomial divisibility and sharp coordinate caps; 2,800 support corners, 19,825 monomial slots, 45,360 integer recurrence checks, and the earlier nonzero exact corner control.",
+  "priority": "C/D1",
+  "summary": "In the original compact Wilson law with fully rough remaining fields, an adaptive finite action drop drawn from an exterior-fixed finite-dimensional family pays an explicit search penalty. Exterior source weights retain the same relative bound; general source factors cost their L4 norms.",
+  "verification": "Conditional Haar identity and nonlinear product Hessian proof; 6,144 direct compact second differences and 512 entropy-price checks.",
   "blockers": [
-    "First eligible wider-gap correction, full mixed-cut rank and theorem-level originality. Track A inverse-5/2 trace moment remains open."
+    "No lower bound on the actual drop from coherent low physical modes; growing rank, unknown rough adaptive frames and native small-frequency stress weight remain unpaid."
   ],
-  "next_step": "Test the first eligible wider-gap lift against support and Taylor-order constraints; retain original-law source-weighted dynamics as Track A priority.",
+  "next_step": "Check whether an exterior-transported family can beat the entropy cost at physical amplitude, or pivot to native conditional source dynamics.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-SUPPORT-GAP-THRESHOLD-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-support-gap-threshold.mjs"
+    "continuation/2026-12-08-wilson-rough-collective-descent-budget.md",
+    "continuation/verify-wilson-rough-collective-descent-budget.mjs"
   ]
 }
