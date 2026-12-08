@@ -4,6 +4,12 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 8 morning: all-order supported two-shift rank
+
+The [all-order two-shift report](JOINT-RANK-EXACT-ALL-JET-ORDERS-TWO-SHIFTS-2026-12-08.md) gives a characteristic-zero rank formula for every admissible Taylor order, gap and parameter window in the specified two-consecutive-shift family. In its notation the rank is 2(T+1)(J+1)h − J(2T+1)h' − (T−m)_+(J−2m−2)_+(d−s)_+. The proof constructs the upper-support compensators even when the Taylor order exceeds the gap, eliminates all nominal negative powers and identifies the residual space by exact moment conditions. The December 8 12:54 UTC cycle records 48,399 scalar identities, 88 supported splits, 56,259 coefficient slots, 53,098 Taylor coefficients and agreement in all 33 finite-field cap classes. These are reported research-worker checks; separate mathematical referee review of the new proof is pending.
+
+This supersedes the earlier d=1 arbitrary-J extension as an open target within the new report's stated domain. Three or more jointly varying shifts, independence modulo outside direct cuts, the entire 25-cut rank and scientific originality remain unresolved. No change to the previously reviewed survivor bounds or frozen manuscript, readiness B, or physical proof obligations. Prioritize adversarial review and structural higher-shift/outside-span implications; Track A remains primary.
+
 ## December 7 evening (December 8 UTC): exact overlapping-family ranks
 
 [Calvin's independent rational-overlap review](COUPLED-FAMILY-RATIONAL-OVERLAP-2026-12-07.md) passed the shifted 200-block leading-opening certificate within the stated bounds. The additive survivor limsup ceiling 101/128 − 16200/131072000000 now has that internal review; no external peer review or priority certification follows. This supersedes the pending-review status in the historical entry below.
