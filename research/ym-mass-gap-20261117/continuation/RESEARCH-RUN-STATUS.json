@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T23:14:34.343286+00:00",
-  "finished_utc": "2026-12-08T23:14:58.984Z",
-  "base_commit": "2927bd8832a7bd7c9488808c0c111e5fd8b4d335",
+  "started_utc": "2026-12-08T23:30:24.197333+00:00",
+  "finished_utc": "2026-12-08T23:30:49.197Z",
+  "base_commit": "124ada746f3ebe79cdc28aa0e1144a8294561161",
   "disposition": "advance",
-  "priority": "Track B — simultaneous mixed pair/cut ranks",
-  "summary": "A single fused high-band quotient separates the full shifted family from thirteen actual soft ranges, including both crossing pairs 02 and 03 and all eleven previously combined. It gives a positive cubic lower bound on the incremental rank from adding pair 12 to that specific span; no full mixed rank, priority or physical claim.",
-  "verification": "Characteristic-zero transvectant, dual jets, symmetric polarization, and fat diagonal proof; checked 1,200 growing degree margins, 1,638 nonzero transvectants, 4,284 low coefficients, 20,328 polarization terms, 6,370 jets and 7,259 total-degree boundary cases. Separate referee pending.",
+  "priority": "Track A C/D1 — bounded value versus fourth-moment derivative",
+  "summary": "A specific invariant Gram projection removes common-endpoint dependence in the reference law and up to the exact original Wilson conditional density error. Its actual private-link derivative has no fourth moment. Any smooth approximation on these same variables with L4 value error η costs cη^(-1/3) derivative norm; the displayed regularization attains that exponent. This does not identify or replace the original native trace.",
+  "verification": "Original-law transfer, exact sphere projection, analytic gradient and spherical shell lower bound; 12,943 rational projection identities, 81 polar moments, 142 limit tests, 710 angular identities and 213 scale comparisons. Separate referee pending.",
   "blockers": [
-    "The remaining twelve-range interaction and complete rank limit remain open. The 02+12 span already contains the shifted image. No certified priority or physical stress-trace progress from this result."
+    "The selected native stress observable has not been represented by a sufficiently regular neutral probe. Weighted stress-trace inverse moment and physical threshold unresolved."
   ],
-  "next_step": "Return to actual Wilson native source normalization and conditional variance; separately challenge the thirteen-range proof and check its nearest algebraic prior art.",
+  "next_step": "Test a smooth many-anchor normalized covariance with a real source-weighted value/variance comparison, without treating it as the original trace.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/THIRTEEN-CUT-FUSED-CROSS-PAIRS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-thirteen-cut-fused-cross-pairs.mjs"
+    "continuation/2026-12-08-wilson-neutral-gram-derivative.md",
+    "continuation/verify-wilson-neutral-gram-derivative.mjs"
   ]
 }
