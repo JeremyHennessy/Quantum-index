@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T05:14:51.681298+00:00",
-  "finished_utc": "2026-12-08T05:15:43.193Z",
-  "base_commit": "90646c6bd6afeca841f6d1af862f2519e8bc8b94",
+  "started_utc": "2026-12-08T05:29:39.890466+00:00",
+  "finished_utc": "2026-12-08T05:30:38.884Z",
+  "base_commit": "9f87c8e0f0762dcd72849fc8f8b59e47f1d3ab1b",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "For the same near-onset compact wave, the fixed native signed trace harmonic scales linearly in detuning after the exact multiplier is factored out, despite the quadratic total-action drop. The C² stencil comparison is uniform even for detuning smaller than the mesh.",
-  "verification": "Analytic parameter-dependent local transport and exact Fourier identities; 8,827 independent compact plaquette site checks, not a numerical evaluation of Ψ.",
+  "summary": "An actual Wilson conditional measure on a prescribed two-phase coherent fiber has the quartic critical amplitude limit and positive β-rescaled covariance between separated native signed marks, with the exact source multiplier displayed. The fiber is time-static and not representative of the ambient rough law.",
+  "verification": "Exact Haar disintegration and critical domination, 56,800 discrete moment checks and independent polar quadrature.",
   "blockers": [
-    "Original-law separated pairing of the signed harmonic including rough exterior means and the inverse-5/2 stress moment."
+    "No control of rough transverse fiber weights, their exterior covariance or the first missing spectral moment."
   ],
-  "next_step": "Test two separated source insertions in the actual conditional compact law while retaining the collective exterior mean.",
+  "next_step": "Test how exterior-dependent rough transverse fields perturb the conditional two-phase law and the signed source.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-signed-trace-first-wave-harmonic.md",
-    "continuation/verify-native-signed-trace-first-wave-harmonic.mjs"
+    "continuation/2026-12-08-native-trace-two-slab-collective-fiber.md",
+    "continuation/verify-native-trace-two-slab-collective-fiber.mjs"
   ]
 }
