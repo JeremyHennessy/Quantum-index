@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T08:45:06.802366+00:00",
-  "finished_utc": "2026-12-08T08:46:41.022Z",
-  "base_commit": "b9f9f33b353837a65ad99cc5b9096d19b274d11e",
+  "started_utc": "2026-12-08T08:59:29.520485+00:00",
+  "finished_utc": "2026-12-08T09:01:29.972Z",
+  "base_commit": "bb4cea4235aca6dd0388cc2e017caa613ecec47c",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The exact harmonic isotropic Wilson symbol excludes a soft staggered vacuum branch and suppresses the original-period folded hard low-Bohr weight; hard zero Bohr differences still exist.",
-  "verification": "Explicit isotropic Green recurrence and termwise Wick/period bound; 123,763 hard labels and 2,475,260 numerical lag checks. Separate review pending.",
+  "summary": "Exact compact cube and covariant shift identities give a no-contact Wilson force replacement for the full derivative-square channel, with explicit cubic, quartic and test-gradient costs on the actual law.",
+  "verification": "Exact algebra and one-link integration by parts; 864 numerical quaternion cubes, 32 adjoint identities and 96 force derivatives. Separate review pending.",
   "blockers": [
-    "Nonlinear compact analogue with actual normalized signed trace and retained exterior dynamics remains missing."
+    "Native selected-direction defect, normalized cubic remainder and ambient low-frequency exterior covariance remain open."
   ],
-  "next_step": "Seek an original-law local source comparison to exclude or bound microscopic contributions to low physical energy without assuming constituent dispersion.",
+  "next_step": "Isolate which symmetry-resolved derivative components can use the full-square contact identity and what compact nonlinear source projection remains.",
   "evidence_paths": [
-    "continuation/2026-12-08-linearized-wilson-hard-folded-thermal-window.md",
-    "continuation/verify-linearized-wilson-hard-folded-window.mjs"
+    "continuation/2026-12-08-compact-wilson-covariant-gradient-contact-reduction.md",
+    "continuation/verify-compact-wilson-covariant-gradient-contact.mjs"
   ]
 }
