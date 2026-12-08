@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T05:59:58.497903+00:00",
-  "finished_utc": "2026-12-08T06:01:17.081Z",
-  "base_commit": "322c650f26dfc021c6fa7976cdd16b5ed94bf746",
-  "disposition": "falsified",
+  "started_utc": "2026-12-08T06:15:00.653079+00:00",
+  "finished_utc": "2026-12-08T06:16:23.400Z",
+  "base_commit": "2561fcbbc9d62cb3afbad5aa9cb5a4d0599aa113",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Typical anchor-conditioned raw Wilson phase fibers have N²-scale action curvature across the whole tested disk. Their conditional variance shrinks on the critical scale even after recentering, explaining why the smooth special fiber is not representative of this gauge-dependent coordinate.",
-  "verification": "Exact anchor independence, orbit Hessian and finite-range variance; 2,304 adjoint checks and 252 Fourier norm checks.",
+  "summary": "A genuinely exterior-defined covariant frame can be supported on a connected scaffold without losing the reference critical quartic law: the transverse log-capacity correction costs only O(1/log N). No typical rough alignment or stress covariance is inferred.",
+  "verification": "Exact conditional frame covariance, disk-annulus energy and Fourier cross-term proof, 349,184 lattice-site fixtures and 20 form tests.",
   "blockers": [
-    "A covariant collective variable and source-weighted ambient rough covariance are still needed."
+    "Quantitative frame alignment and near-central defects in the actual source-weighted rough exterior; native stress moment remains unpaid."
   ],
-  "next_step": "Test a truly exterior-defined covariant frame or a directly gauge-invariant variable before assigning physical meaning to the centered phase law.",
+  "next_step": "Test a source-weighted bound for covariant frame alignment, or identify how near-central anchor and long-path defects prevent it.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-raw-phase-fiber-gauge-stiffness.md",
-    "continuation/verify-wilson-raw-phase-fiber-gauge-stiffness.mjs"
+    "continuation/2026-12-08-wilson-covariant-scaffold-capacity.md",
+    "continuation/verify-wilson-covariant-scaffold-capacity.mjs"
   ]
 }
