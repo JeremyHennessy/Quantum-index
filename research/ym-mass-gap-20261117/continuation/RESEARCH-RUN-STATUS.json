@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T14:14:55.451481+00:00",
-  "finished_utc": "2026-12-08T14:21:18.825Z",
-  "base_commit": "0a9afcfcb708120a74331c5c4b1dadaa5d8ca79d",
+  "started_utc": "2026-12-08T14:29:41.471121+00:00",
+  "finished_utc": "2026-12-08T14:34:27.287Z",
+  "base_commit": "1cd89493318e3b49518e4a3074e84a8235af61e3",
   "disposition": "advance",
-  "priority": "Track B — exact extra-jet obstruction of the three-shift primitive scalar gap",
-  "summary": "Proved a characteristic-zero necessary and sufficient derivative range for the scalar quotient at every Taylor order and pole width. This eliminates all actual extra gaps when q<m+s and gives a sharp scalar upper on any remaining rank correction.",
-  "verification": "Beta-binomial leading minor and exact supported polynomial compensation. 546 exact rich-rank checks, 18,424 factorial and 2,548 falling-moment identities, 168 characteristic-zero scalar lifts. Eight additional modular full-image comparisons support but do not prove the stronger actual lift. Independent referee pending.",
+  "priority": "Track A — actual random cut amplitude and source-weighted exceptional fields (B/C/D1)",
+  "summary": "Replaced maximum velocity by a fourth moment of the actual squared inactive-field motion under the original law. A separate reflection controls the full signed native source and its derivative insertions; the exact reversible operator pays large moves without a global clipping assumption. Constructed a dense genuine Wilson adaptive example.",
+  "verification": "Original conditional Haar normalization, signed reflection and weighted reversible comparison; 233,472 exact finite path cases, 57 reflected bounds and separate detailed balance/locality/rare checks. Independent referee pending.",
   "blockers": [
-    "Separate high-order supported p_k lifts remain open where scalar seeds survive; full mixed rank and priority unresolved. No mass-gap implication."
+    "Active-field or across-cut dependent changes, joint original nonlinear refinement and long-range neutral covariance remain unproved. No inverse-five-halves moment or physical gap."
   ],
-  "next_step": "Seek an outer-pair construction that pays each separate q+1…q+s Taylor jet, or an exact obstruction comparing it to the scalar dimension. Keep the primary physical neutral covariance work active.",
+  "next_step": "Investigate an actual active-dependent refinement discrepancy for which the far-cut source geometry and independent velocity condition can be verified or replaced by a legitimate counterpart.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-THREE-SHIFT-EXACT-SCALAR-JET-OBSTRUCTION-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-three-shift-scalar-jet-obstruction.mjs"
+    "continuation/2026-12-08-native-inactive-field-reversible-fourth-budget.md",
+    "continuation/verify-native-inactive-field-reversible-fourth-budget.mjs"
   ]
 }
