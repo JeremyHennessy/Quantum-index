@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T13:00:45.707369+00:00",
-  "finished_utc": "2026-12-08T13:07:39.704Z",
-  "base_commit": "f34b74d2e7a4cff3d36216e0212484ad2e8c1e96",
+  "started_utc": "2026-12-08T13:15:43.906388+00:00",
+  "finished_utc": "2026-12-08T13:26:13.808Z",
+  "base_commit": "f37d6e1c069699431259c488264f5cb22dcb6b84",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual mixed-slice transferred neutral kernel",
-  "summary": "For two distinct slices in actual compact Wilson, one sheet's conditional pivots pin the entire mixed adjoint tensor, including the would-be same-sheet singlet. The unregularized inverse decays across physical distance with rare fields paid and controls a specified actual signed-source guard, not the undressed trace.",
-  "verification": "Original-law conditional bath, adapted ellipsoid small-ball and anchored covariant resolvent proofs; 2,568 exact finite geometry and weighting checks plus exact two-loop rank and same-field null fixtures. Separate mathematical review pending.",
+  "priority": "Track B — all shifts in two narrow widths and actual outer-shift gap",
+  "summary": "Proved exact ranks and neighbor-generated relations for all admissible consecutive shifts at J=1 and J=2. With three positions and minimal Taylor order the first homogeneous-gap quotient is exact at J=2m+2; it escapes neighboring pairs but can be realized entirely in the outer pair.",
+  "verification": "Characteristic-zero primitive, support and Taylor analysis; 26 independent raw rank comparisons with 2,540 columns, 36 literal integer gap witnesses including 18 outer-only, and 31,220 coefficient checks. Separate review pending.",
   "blockers": [
-    "No proof that the complete native stress packet factors through this mixed-slice kernel. Shared-field neutral scalar and normalizing exterior covariance still open."
+    "Wider gap-free multi-shift kernel, quotient by all pair spans, outside direct cuts, full mixed rank and scientific originality unresolved. No physical mass-gap implication."
   ],
-  "next_step": "Try an exact source-weighted mixed-slice contraction for the complete normalized trace, preserving the same-word neutral remainder instead of identifying the auxiliary operator with physical energy.",
+  "next_step": "Investigate the genuine three-way quotient modulo all pairs or obtain adversarial referee and theorem-level priority checks. Resume primary work on the normalized neutral stress response in the next substantive cycle.",
   "evidence_paths": [
-    "continuation/2026-12-08-actual-wilson-two-sheet-biadjoint-screening.md",
-    "continuation/verify-wilson-two-sheet-biadjoint-screening.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-NARROW-ROWS-ALL-SHIFTS-AND-OUTER-GAP-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-narrow-rows-all-shifts-and-outer-gap.mjs"
   ]
 }
