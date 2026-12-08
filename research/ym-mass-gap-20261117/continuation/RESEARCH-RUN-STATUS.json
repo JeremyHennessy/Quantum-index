@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T08:15:21.660154+00:00",
-  "finished_utc": "2026-12-08T08:17:23.173Z",
-  "base_commit": "6eb37176993e31f90812103eeca6d4bf474f8cdd",
-  "disposition": "advance",
-  "priority": "Track B: two-shift mixed-cut rank",
-  "summary": "One extra Taylor order forces the scalar projection of the interior correction polynomial to vanish on two parameter boundaries. This excludes the first maximal-gap window at every grade.",
-  "verification": "Backward-difference dual proof; 102,816 exact exponent points and 2,380 nonzero residual pairings. Separate review pending.",
+  "started_utc": "2026-12-08T08:30:38.781670+00:00",
+  "finished_utc": "2026-12-08T08:32:35.846Z",
+  "base_commit": "b982ec8487aba863765a6443031de1bfb1ae4df3",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "A soft spatially staggered Gaussian branch defeats section-independent high-pass suppression based only on local smooth cancellation, small bare moments and positive time transfer. It is not a Wilson or Ward counterexample.",
+  "verification": "Local oscillator and Parseval proof, fixed-physical-time limit and exact large-time coefficient; 186,624 finite mode checks. Separate review pending.",
   "blockers": [
-    "Full positive-jet rank, exterior to the two-shift family, and originality remain open."
+    "A genuinely Wilson-specific low-energy bound on normalized microscopic curvature-difference source projections is missing."
   ],
-  "next_step": "Find independent higher jet restrictions on the remaining residual kernel.",
+  "next_step": "Inspect the actual positive Wilson transfer and test exclusion or source suppression at microscopic spatial momentum, including two-particle neutral folding into zero total momentum.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-POSITIVE-JET-DUAL-OBSTRUCTION-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-positive-jet-dual.mjs"
+    "continuation/2026-12-08-staggered-soft-band-high-pass-physical-falsifier.md",
+    "continuation/verify-staggered-soft-band-high-pass-falsifier.mjs"
   ]
 }
