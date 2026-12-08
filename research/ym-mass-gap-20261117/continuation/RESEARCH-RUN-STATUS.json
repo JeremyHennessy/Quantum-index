@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T06:30:16.192Z",
-  "finished_utc": "2026-12-08T06:31:28.362Z",
-  "base_commit": "465f06b35b69d8a7ed71eb4b2ce20fb3a4721d6e",
-  "disposition": "advance",
-  "priority": "Track B: two-shift mixed-cut rank",
-  "summary": "Actual membership of the supported lift forces X−Y to divide the residual polynomial, proving exact baseline rank for m≥q and a sharper bound on every remaining interior correction.",
-  "verification": "Characteristic-zero coprime syzygy and support proof; 8,080 exact support corners, 14,950 slots and 94,325 integer lift checks; previous exact nonzero corner saturates the bound. Separate review pending.",
+  "started_utc": "2026-12-08T06:45:18.316979+00:00",
+  "finished_utc": "2026-12-08T06:46:17.080Z",
+  "base_commit": "63372a4f088040d98ffa39e6e5dab562ec8f0b9a",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "The actual thermal Wilson exterior forbids small unsigned flat transport discrepancy for two orthogonal axes simultaneously, even for globally optimized frames.",
+  "verification": "SO(3) transport and original-law conditional cap proof; 12,000 transport cases and 36,384 packing sites tested. No claim about signed dynamics.",
   "blockers": [
-    "Actual existence of wider-gap lifts, full joint mixed-cut rank and literature originality; no physical statement."
+    "Actual gauge-invariant centered signed source estimates and ambient low spectral weight remain unpaid."
   ],
-  "next_step": "Resolve a first still-eligible wider-gap class using actual Taylor and support membership.",
+  "next_step": "Pivot from frame closeness to cancellation-aware actual source comparison; preserve both exterior contributions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-DIAGONAL-LIFT-OBSTRUCTION-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-diagonal-lift.mjs"
+    "continuation/2026-12-08-wilson-scaffold-thermal-frame-obstruction.md",
+    "continuation/verify-wilson-scaffold-thermal-frame-obstruction.mjs"
   ]
 }
