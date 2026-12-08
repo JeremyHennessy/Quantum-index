@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T17:44:42.768038+00:00",
-  "finished_utc": "2026-12-08T17:47:39.181Z",
-  "base_commit": "802333d28e52391d79f5a4be4626868ce8ebc3b6",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — identifiability of the complete native-source soft block",
-  "summary": "An allowed local transverse curvature term changes the same collapsing physical two-cluster Bohr block. Its complete temporal-plane and spatial-across-time contributions partly cancel (+3/2−1/2=1), so signed scalar symmetry and smooth calibration alone do not fix the cancellation.",
-  "verification": "Analytic full two-step compact transfer calculation; 98,784 signed geometry cases, 13,824 exact quaternion holonomy triples and 1,728 root contractions. Separate referee pending.",
+  "started_utc": "2026-12-08T18:00:15.716231+00:00",
+  "finished_utc": "2026-12-08T18:03:53.302Z",
+  "base_commit": "f73049dcaf8d2f1ae09ba8cfa6eb8906641810a5",
+  "disposition": "advance",
+  "priority": "Track B — compatible new crossing-cut quotient",
+  "summary": "Proved full coupled-image directness in one simultaneous seven-space quotient for 015/234, including four pairs crossing the earlier split. Shift-coupled degree bound gives collision order at most 26m against the genuine 28m cut floor.",
+  "verification": "Characteristic-zero generic-residue proof; 2,000 bracket identities, 4,000 leading checks, 800 unit checks, 1,387,608 support/degree corners, 36 grades, six margins and 24 exact crossing witnesses. Separate referee pending.",
   "blockers": [
-    "Actual selected globally matched native evaluator and physical-scale normalized covariance inequality still missing. No isotropic weak-coupling limit, inverse moment or mass gap established."
+    "The two quotients cannot be added by these tests. Explicit perfect-matching singlets in the previously paid crossing spaces survive the new valuation; full rank and originality remain open. Physical obligations unchanged."
   ],
-  "next_step": "Pivot to a genuine evaluator-level finite-cutoff identity or directly bound the complete original-period reflected source at fixed physical scale.",
+  "next_step": "Test the residue of the old four crossing-pair spans against the new coefficient filtration or pivot to a structural leading-rank argument; Track A returns to the actual evaluator-level or fixed-physical estimate.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-transverse-collapsing-band.md",
-    "continuation/verify-native-transverse-collapsing-band.mjs"
+    "continuation/manuscript-partial-color/CROSSING-TWO-CLUSTER-QUOTIENT-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-crossing-two-cluster-quotient.mjs"
   ]
 }
