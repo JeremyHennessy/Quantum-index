@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T17:14:20.678752+00:00",
-  "finished_utc": "2026-12-08T17:15:38.715Z",
-  "base_commit": "2e4888b091c3c5d9caa67b8166a043e56ccf5afd",
-  "disposition": "advance",
-  "priority": "Track B — simultaneous two-cluster seven-cut quotient",
-  "summary": "Proved the complete shifted two-tail coupled image is independent modulo the single sum of six outside pair cuts and one triple cut, using two compatible spatially disjoint carrier collisions and an all-cancellation Vandermonde cap.",
-  "verification": "Characteristic-zero weight/valuation proof; 1440 exact leading identities, 1920 unit checks and 489744 support corners. Separate referee pending.",
+  "started_utc": "2026-12-08T17:31:20Z",
+  "finished_utc": "2026-12-08T17:34:20.224Z",
+  "base_commit": "2e0db80e3575c453a2dc54f6cd6b5be41b9d8a1e",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — scalar force in physical Bohr sectors",
+  "summary": "On the full compact anisotropic 7³ Wilson torus, the complete scalar force has a nonvanishing relative off-diagonal matrix element between zero-momentum cubic-scalar physical clusters whose positive Bohr frequency is s/(4a)+O(s²/a). Skew drift detuning does not transfer to the force.",
+  "verification": "Analytic compact-transfer spectral proof; 2,058 toggle, 4,116 cubic parity, 70 Haar moment and 13,824 exact holonomy checks. Separate referee pending.",
   "blockers": [
-    "Remaining crossing cuts and all 25-cut rank unresolved; frozen manuscript/readiness B and mass-gap objectives unchanged."
+    "Fixed anisotropic strong-coupling control only. The complete native signed trace, typical exterior means, isotropic physical limits and weighted moment remain open."
   ],
-  "next_step": "Return to Wilson undifferenced connected force/source projection; in Track B seek one compatible extension for crossing cuts, not union of earlier quotients.",
+  "next_step": "Project the complete native spatial/temporal/calibrated scalar source onto both physical clusters, or identify the precise calibration preventing that comparison.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CLUSTER-SEVEN-CUT-DIRECTNESS-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-two-cluster-seven-cut-directness.mjs"
+    "continuation/2026-12-08-full-wilson-force-collapsing-bohr-band.md",
+    "continuation/verify-full-lattice-force-soft-bohr.mjs"
   ]
 }
