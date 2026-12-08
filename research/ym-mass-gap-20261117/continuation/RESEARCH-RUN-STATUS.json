@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T11:00:29.410943+00:00",
-  "finished_utc": "2026-12-08T11:02:16.061Z",
-  "base_commit": "738b92d23131a0a43cdd5d1ee105dcc8dd4a8be5",
+  "started_utc": "2026-12-08T11:15:25.791370+00:00",
+  "finished_utc": "2026-12-08T11:19:01.457Z",
+  "base_commit": "64640177cfab478ed3d0859f0433e7c14b5676a7",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The actual compact Wilson spatial corner's first-order exclusion is sharp: the opposite-face 3/128 magnetic coefficient transfers to nonzero second-order vacuum amplitude in the four-edge kinetic band at small temporal coupling.",
-  "verification": "Exact complementary Haar contraction and uniform analytic post-vacuum Riesz comparison; 30,720 conditional nodes, 120 exterior checks, 64 same-side nodes and cube filling enumeration. Separate referee pending.",
+  "priority": "Track B — actual mixed-cut rank",
+  "summary": "For minimal gap m=1 and one extra Taylor order s=1, the previous correction cap is attained at all admissible parameter window sizes, by constructing both compensated lifts.",
+  "verification": "Full dual cokernel and rational lift proof; 3,240 dual evaluations, 140 independent supported finite-field lifts, and 17,360 split coefficient slots. Separate referee pending.",
   "blockers": [
-    "Fixed anisotropic strong lattice coupling benchmark. Ambient physical-scale scalar source weight, excited near-degenerate thermal pairs and inverse moment remain open."
+    "Remaining intermediate orders and larger gaps, outside-cut rank and full manuscript priority. No physical gap implication."
   ],
-  "next_step": "Pivot from the fixed kinetic selection mechanism back to a genuinely physical-source bound; keep the established noncancellation as a control.",
+  "next_step": "Test whether the common residual functional survives for m>1, while returning primary work to a physical-source bound.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-exterior-hexagon-second-order-leakage.md",
-    "continuation/verify-wilson-exterior-hexagon-second-order-leakage.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ONE-EXTRA-JET-MINIMAL-GAP-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-exact-one-extra-jet-minimal-gap.mjs"
   ]
 }
