@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T02:45:34.248Z",
-  "finished_utc": "2026-12-08T02:46:35.186Z",
-  "base_commit": "bffcc1b628f80ff204951fd33defe1d10021719c",
+  "started_utc": "2026-12-08T03:00:41.954Z",
+  "finished_utc": "2026-12-08T03:03:08.792Z",
+  "base_commit": "71eb7a2ee6d2491eea8e908b3e2693477a23dcca",
   "disposition": "advance",
-  "priority": "C/D1: chart-overlap obstruction and smooth flat Gaussian normalization",
-  "summary": "A continuous exact translation-equivariant low-rank projector cannot follow all charged twist relabelings. A smooth positive cutoff handles ties with O(1) retained momenta and a uniformly smooth determinant comparator.",
-  "verification": "Analytic rank-orbit obstruction and dyadic derivative quadrature; finite-grid covariance and relabeling checks plus 5456 exact binary-mask cases.",
+  "priority": "Track B: first exact interior correction to jointly varying bracket-family rank",
+  "summary": "The common-coefficient rank extends through J=4 and for T≤1; J=5 adds an exact intersection term, with a nonzero characteristic-zero example and a zero control.",
+  "verification": "Analytic support and quotient classification; 120 raw modular systems with 20736 columns and exact characteristic-zero fraction-free ranks in 112- and 143-column intersection systems.",
   "blockers": [
-    "The smooth flat split only controls a Gaussian comparison; actual nonflat compact dynamics and the native normalized source are not bounded."
+    "Global 25-cut rank, the formula for general interior overlap and external originality remain open."
   ],
-  "next_step": "Test a nonlinear source-weighted coupling in the retained sector or pivot away from flat quadratic refinements.",
+  "next_step": "Identify a support-geometric formula for the interior intersection or map a verified representative to the outside-cut span.",
   "evidence_paths": [
-    "continuation/2026-12-08-flat-wilson-smooth-soft-split.md",
-    "continuation/verify-flat-wilson-smooth-soft-split.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-FIRST-INTERIOR-CORRECTION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-first-interior-correction.mjs"
   ]
 }
