@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T09:15:38.627797+00:00",
-  "finished_utc": "2026-12-08T09:17:09.918Z",
-  "base_commit": "e47901d547b4513557daa2e8b9e4dec82ee9492c",
+  "started_utc": "2026-12-08T09:30:23.470336+00:00",
+  "finished_utc": "2026-12-08T09:32:28.334Z",
+  "base_commit": "84894ec8b12f5d0ef8057877ab5f384bc026fbba",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The full gradient contact reduction leaves exactly one anisotropic closed-symbol channel in the tested sector; an exact compact coherent family saturates the cubic error by a nonzero t^6 term.",
-  "verification": "Signed-character and Hodge symbol proof, actual compact expansion, 2,500 integer plane-wave fixtures and five quaternion amplitudes. Separate review pending.",
+  "summary": "The original Wilson fixed-cavity expectation of the thermal cubic commutator equals a specified determinant of exterior harmonic means up to O(β^-1/2) in ambient Lp. Local fluctuation contractions cancel, but the coherent boundary determinant need not.",
+  "verification": "Exact quaternion identity, conditional moment comparison and Wick contraction; 3,840 path/sign, 3,840 remainder and 3,840 gauge checks, 61,440 integer nodes. Separate mathematical review pending.",
   "blockers": [
-    "Literal native coefficients, allowance for cubic and directional contributions at physical normalization, and ambient long-distance covariance remain unpaid."
+    "Ambient covariance of retained exterior determinants, directional gradient component and full normalized trace are unpaid."
   ],
-  "next_step": "Test source-specific compact covariance for the directional remainder, or obtain a literal source identity that removes it.",
+  "next_step": "Attack a cancellation or quantitative spatial bound for the determinant of actual exterior harmonic means, retaining the physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-directional-gradient-split.md",
-    "continuation/verify-compact-wilson-directional-gradient-split.mjs"
+    "continuation/2026-12-08-compact-wilson-cubic-harmonic-projection.md",
+    "continuation/verify-compact-wilson-cubic-harmonic-projection.mjs"
   ]
 }
