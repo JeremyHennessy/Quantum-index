@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T16:29:40.174487+00:00",
-  "finished_utc": "2026-12-08T16:33:28.802Z",
-  "base_commit": "666107c76528b2b4f295e96d546583a60157e444",
-  "disposition": "falsified",
-  "priority": "Track A — all-rung exterior debit versus retained neutral spectrum",
-  "summary": "An exact finite-period positive-transfer comparator with bounded even marks has small complete exterior refresh on every rung and divergent positive inverse-five-halves weight. The loss is quadratic in soft physical energy at fixed period.",
-  "verification": "Exact spin-ring conditional predictors, analytic physical-energy and thermal normalization, 14,976 exact conditional entries, 54 full loss checks and 128 paired spectral tests. Separate referee pending.",
+  "started_utc": "2026-12-08T16:45:48.725508+00:00",
+  "finished_utc": "2026-12-08T16:48:27.820Z",
+  "base_commit": "68b4c51113d2da88da371232ffbfd7bd9b18d6a9",
+  "disposition": "advance",
+  "priority": "Track B — exact independence modulo four outside soft cut spaces",
+  "summary": "Established a genuine trivial intersection between the full shifted coupled image and the sum of three outside soft pair spaces plus one triple, using generic collision order rather than leading-graph counting.",
+  "verification": "Analytic full polynomial bracket valuation and representation-weight lemma, with 600 exact chart and 400 collision checks plus 31,212 support shifts. Separate referee pending.",
   "blockers": [
-    "No bound on the true interacting retained exterior stress mean, the physical inverse moment or dense physical mass threshold."
+    "Remaining outside direct-cut sum, full 25-cut rank and scientific priority unresolved; physical mass-gap obligations unchanged."
   ],
-  "next_step": "Abandon generic upper bounds on refresh debit as an infrared mechanism; seek a genuinely interacting bound on the magnetic low neutral sector or the actual retained mean.",
+  "next_step": "Return to Wilson-specific magnetic dynamics in Track A. In Track B control additional outside cuts through a compatible joint quotient, not by summing separate trivial intersections.",
   "evidence_paths": [
-    "continuation/2026-12-08-finite-period-collar-soft-neutral-obstruction.md",
-    "continuation/verify-finite-period-collar-soft-neutral-obstruction.mjs"
+    "continuation/manuscript-partial-color/OUTSIDE-FOUR-CUT-COALESCENCE-SEPARATION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-outside-four-cut-coalescence-separation.mjs"
   ]
 }
