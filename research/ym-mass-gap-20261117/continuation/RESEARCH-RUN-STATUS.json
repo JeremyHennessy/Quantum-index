@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T19:44:41.570268+00:00",
-  "finished_utc": "2026-12-08T19:47:54.708Z",
-  "base_commit": "2e6356e5bd570d11e97d3c0e1c8b9f9f1a71d550",
+  "started_utc": "2026-12-08T20:00:52.308033+00:00",
+  "finished_utc": "2026-12-08T20:04:08.490Z",
+  "base_commit": "d66a949ccc17b89e3c7039e7d7b317e3024307c9",
   "disposition": "advance",
-  "priority": "Track B — mixed crossing residue directness",
-  "summary": "A different nested pairing proves a simultaneous quotient for crossing pairs 04 and 15 plus 23 and the same four triples. The entire coupled image is kept by an exact W-adic split at a coordinate pole.",
-  "verification": "Characteristic-zero independent leading residues, disjoint W-adic coefficient ranges and exact weight caps; 5184 chart checks, 3456 residue checks, 25920 bracket orders and 1752000 support inequalities. Separate mathematical referee pending.",
+  "priority": "Track A C/D1 — source-local equal-arc balance",
+  "summary": "At equal arcs of the same Wilson period, the balanced residual's extra hybrid moment is bounded by a higher original-law moment and a projected likelihood. Independent spectator factors cancel exactly from that local likelihood, unlike the global heat cost.",
+  "verification": "Exact equal-arc and row-bound proof; 9,898 law/projection checks, 4,200 Hölder checks, 160 independent-spectator controls, 275 finite balanced/Bohr checks. Separate mathematical referee pending.",
   "blockers": [
-    "Opposite matching singlets at valuation 64m prevent taking the union of existing filtration bounds. The full 25-cut rank and originality remain unresolved. No physical gap implication."
+    "No uniform bound for the normalized interacting residual or its retained endpoint component; neither near-degenerate high common-energy transitions nor the inverse-5/2 moment is paid."
   ],
-  "next_step": "Track A remains primary: constrain the lowest source-visible original physical frequencies without downweighting or editing the source. Track B: compare the actual overlapping two-matching leading residue spaces.",
+  "next_step": "Test whether the actual normalized balanced mark admits an interacting locality bound for its projected return likelihood, retaining any collective neutral contribution.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ALTERNATE-NESTED-PAIR-QUOTIENT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-alternate-nested-pair-quotient.mjs"
+    "continuation/2026-12-08-wilson-equal-arc-source-local-likelihood.md",
+    "continuation/verify-wilson-equal-arc-source-local-likelihood.mjs"
   ]
 }
