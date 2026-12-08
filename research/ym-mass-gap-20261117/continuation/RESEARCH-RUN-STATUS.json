@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T07:30:05.229755+00:00",
-  "finished_utc": "2026-12-08T07:31:38.259Z",
-  "base_commit": "8ea697cad205617ddb8e36e493966eaa46aa4da4",
-  "disposition": "advance",
-  "priority": "Track B: two-shift mixed-cut rank",
-  "summary": "The full structural correction bound is attained for all admissible two-shift parameters at s=0; both first wider-gap corners occur in characteristic zero.",
-  "verification": "All-parameter Taylor jet and codimension-one lift proof; 50 exact narrow-window cases and 64 multi-slot rational lift checks. Separate mathematical review pending.",
+  "started_utc": "2026-12-08T07:45:40.893516+00:00",
+  "finished_utc": "2026-12-08T07:46:45.931Z",
+  "base_commit": "d68f5b2945005bf6428d60fe7d7e81503e42f397",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "Scalar coherent calibration and symmetry do not determine the local neutral overlap: an exact invariant high-pass modification has positive radial pairing on typical Wilson exteriors.",
+  "verification": "Actual compact local Gaussian comparison with exact inverse and two marked Wick contractions; 4,913 integer controls. Separate review pending.",
   "blockers": [
-    "Higher Taylor orders, full mixed rank and originality remain open; no physical inference."
+    "Literal pinned native finite stencil, physical smearing and exterior covariance not paid."
   ],
-  "next_step": "Derive additional Taylor-order obstructions or a direct outside-cut overlap from the exact minimal-jet image.",
+  "next_step": "Identify the exact fixed native quadratic stencil from the pinned evaluator or specify the missing concrete section data before reusing coherent calibration.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-UNEXTRA-JET-FORMULA-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-exact-unextra-jet.mjs"
+    "continuation/2026-12-08-native-star-overlap-not-fixed-by-coherent-symbol.md",
+    "continuation/verify-native-star-overlap-high-pass-obstruction.mjs"
   ]
 }
