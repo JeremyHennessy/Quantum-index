@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T20:14:23.590752+00:00",
-  "finished_utc": "2026-12-08T20:17:15.936Z",
-  "base_commit": "7a5c386b998d3167ec62c1f5cfc363a79766310c",
+  "started_utc": "2026-12-08T20:30:10.577871+00:00",
+  "finished_utc": "2026-12-08T20:34:02.936Z",
+  "base_commit": "780213760cadc643afedc571255fe2c70b9a19af",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original Wilson thermal-core comparison",
-  "summary": "Actual correlated Wilson exterior mixing supplies a cutoff- and separation-uniform original-versus-hybrid likelihood bound on the thermal core of a fixed selected plaquette packet. Clipped packet moments can be transferred at the same order.",
-  "verification": "Proof from matched scaled-price tails, exact conditional six-staple densities and the finite-regulator open Wilson limit; 106,113 exact quaternion/staple, 8,390 numerical geometry/normalizer, and 76 rare-cell checks. Separate mathematical referee pending.",
+  "priority": "Track B — single simultaneous nine-cut quotient",
+  "summary": "A high pair-23 representation projection keeps the entire shifted image injectively. Its retained 45 bracket power separates it jointly from both opposite pair matchings; four triples and pair 23 vanish in that same band. This joins the two seven-range arguments without adding duplicate directions.",
+  "verification": "Characteristic-zero proof via exact divisor valuation, a fifth apolar jet, and finite Clebsch–Gordan arithmetic; 326 modular ranks, 15,458 row inputs, 1,975 spin checks, 18,635 support checks, 272 coordinate inversions. Separate mathematical referee pending.",
   "blockers": [
-    "Hybrid second-cut rare tails and localization of the complete normalized balanced residual and endpoint signal are unpaid; no detuning or mass-gap implication."
+    "The complete 25-cut rank, constrained low-band overlap, and scientific priority remain open. This algebraic statement has no mass-gap implication."
   ],
-  "next_step": "Test a physical-source localization/error decomposition or a genuine hybrid second-cut thermal tail rather than increasing the microscopic cap.",
+  "next_step": "Track A next: test actual hybrid tail or complete physical-source localization. Track B: determine which additional cut ranges survive this same high-band projection.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-thermal-core-bridge-likelihood.md",
-    "continuation/verify-wilson-thermal-core-bridge-likelihood.mjs"
+    "continuation/manuscript-partial-color/JOINT-NESTED-HIGH-PAIR-QUOTIENT-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-nested-high-pair-quotient.mjs"
   ]
 }
