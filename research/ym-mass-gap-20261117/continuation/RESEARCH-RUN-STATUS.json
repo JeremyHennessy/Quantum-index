@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T18:15:42.728142+00:00",
-  "finished_utc": "2026-12-08T18:18:47.269Z",
-  "base_commit": "2e9cc47ab5f9c020e1114fafdb8b092a1f5ebe55",
+  "started_utc": "2026-12-08T18:29:20.600684+00:00",
+  "finished_utc": "2026-12-08T18:31:02.763Z",
+  "base_commit": "9c6cc9b46d3a7d37a9bccf3a17733c6f43cfdb8d",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual original-period conditional neutral cycles",
-  "summary": "Proved sharp degree-independent suppression for centered simple cycles of washed Wilson corridor overlaps, with a source-weighted original-period bound. Exact surviving triangle terms show why pairwise independence fails as a criterion.",
-  "verification": "Analytic conditional Haar graph law, characteristic convolution and exact reflection norm; 70 Haar moments, 2,304 convolution checks, 110,592 triangles, eight patterns and 18 cycle traces. Separate referee pending.",
+  "priority": "Track A C/D1 — shared-endpoint neutral corridors",
+  "summary": "Proved an all-degree source-weighted original-period bound for guarded parallel corridor bundles. Short parallel arms attain polynomial, not exponential, suppression, including center-even marks; extra edges per arm give an additional exponential term.",
+  "verification": "Exact endpoint integration and uniform character envelope; 50 Catalan comparisons, 9,324 direct integrals versus fusion, 655,700 rational envelope checks. Separate internal referee pending.",
   "blockers": [
-    "The full unchanged native trace has no expansion proved to avoid short cycles and correlated exterior means. The missing inverse-spectral moment and mass gap are open."
+    "The native unedited trace has no proved control of common-endpoint overlap or correlated exterior means. The inverse moment and physical mass gap remain open."
   ],
-  "next_step": "Identify a genuine source-local relation on the surviving short-cycle sector or bound it directly, without assuming that long-corridor washout destroys shared modes.",
+  "next_step": "Derive a native source identity or a Wilson-specific estimate for shared endpoint overlap rather than multiplying more short guarded channels.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-washed-corridor-cycle-law.md",
-    "continuation/verify-wilson-washed-corridor-cycle-law.mjs"
+    "continuation/2026-12-08-wilson-parallel-neutral-bundles.md",
+    "continuation/verify-wilson-parallel-neutral-bundles.mjs"
   ]
 }
