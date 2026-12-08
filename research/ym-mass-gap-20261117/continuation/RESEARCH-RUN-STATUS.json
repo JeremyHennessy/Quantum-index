@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T15:45:03.430388+00:00",
-  "finished_utc": "2026-12-08T15:49:09.364Z",
-  "base_commit": "71e82792dc8422778088b72bbf69d62d2fdbf85d",
+  "started_utc": "2026-12-08T15:59:40.697162+00:00",
+  "finished_utc": "2026-12-08T16:04:37.899Z",
+  "base_commit": "95f7337c60c40faf232f0a8cdc88c80ca7180c68",
   "disposition": "advance",
-  "priority": "Track B — obstruction to pair-generated mixed-cut relations",
-  "summary": "In the first uncovered positive-width family, the one-dimensional extra relation needs three positions and cannot be obtained from sums of pair-supported relations.",
-  "verification": "Characteristically zero rank 296 of 324 endpoint columns: prime-field lower bound plus 28 independently lifted integer null vectors, 32,508 exact checked rows; explicit three-position relation has gap readout 131072. Separate referee review remains pending.",
+  "priority": "Track A — original whole-cut refresh in a physically wide exterior collar",
+  "summary": "Paid the complete two-sheet strict-exterior refresh of the unchanged normalized Wilson source in collar average, at O(a/W) times its original reflected norm. The asymmetric wrong-half control forbids moving the estimate to the fixed source-side update by tower alone.",
+  "verification": "Exact original-law factorization and Hilbert tower; 45 shell and remote identities each, 36 full-loss splits, 27 collar inequalities, six signed Gram tests, and an exact finite forced-edge opposite-half obstruction. Separate referee pending.",
   "blockers": [
-    "Full mixed-cut rank, external priority, and normalized physical stress infrared control remain open."
+    "Typical retained normalized exterior mean, fixed/source-side comparison and the physical inverse-five-halves stress moment remain open."
   ],
-  "next_step": "Return to actual normalized radial/exterior stress estimates in Track A. For Track B, seek a structural endpoint obstruction instead of counting more isolated cases.",
+  "next_step": "Test the retained mean of the complete source through a fixed physical collar using an actual signed magnetic or exterior conditional bound, rather than another local refresh upper bound.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-GENUINE-THREE-POSITION-GAP-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-genuine-three-position-gap.mjs"
+    "continuation/2026-12-08-native-outward-collar-full-cut-refresh-budget.md",
+    "continuation/verify-native-outward-collar-full-cut-refresh-budget.mjs"
   ]
 }
