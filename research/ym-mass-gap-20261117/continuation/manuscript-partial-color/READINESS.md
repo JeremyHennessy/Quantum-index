@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 8 evening: first cross-pair quotient
+
+The [triple-diagonal calculation](CROSS-PAIR-TRIPLE-DIAGONAL-QUOTIENT-2026-12-08.md) separates the full image from pair 02 jointly with the high-23 kernel and soft 45, hence from seven actual ranges. It does not add 02 to the previous eleven-range result. Preserving the original tail-jet constraint is essential, and both cross pairs 02 and 12 cannot be removed together. Originality, separate referee and full mixed rank remain unresolved.
+
 ## December 8 evening: eleven-cut quotient
 
 The [two-diagonal result](ELEVEN-CUT-TWO-DIAGONAL-QUOTIENT-2026-12-08.md) adds cuts 01 and 45 to the earlier [joint nine-cut quotient](JOINT-NESTED-HIGH-PAIR-QUOTIENT-2026-12-08.md), giving one characteristic-zero separation of the complete shifted image against eleven actual ranges. The rectangle retains both disjoint diagonal coordinates; it cannot be deduced by adding separate order bounds. The exact six-pair upper-band rank and independent arithmetic fixtures are recorded in the report. Standard inverse systems and star configurations are attributed. Remaining fourteen cuts, lower-band overlaps, a separate referee and originality are open. No new full survivor bound or physical result; frozen manuscript and readiness B unchanged.
