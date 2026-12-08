@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T14:59:20.605827+00:00",
-  "finished_utc": "2026-12-08T15:03:02.889Z",
-  "base_commit": "ee0de6c6d77f448585bf2cf718e8807bab5e7c8c",
+  "started_utc": "2026-12-08T15:15:43.342902+00:00",
+  "finished_utc": "2026-12-08T15:21:39.610Z",
+  "base_commit": "a89ff7c821d00ff866ace105d2ee4c57331eecb4",
   "disposition": "advance",
-  "priority": "Track A — active-coordinate radial stability and full-refresh displacement obstruction",
-  "summary": "Proved a beta-free ordinary reversible square for the action-changing compact radial flow. A separate energy estimate shows small lazy radial sweeps in the vanishing source budget cannot reproduce the actual refresh action-displacement second moment.",
-  "verification": "True Wilson radial half-Jacobian and separated signed derivative argument; exact rational radial/flux fixtures, 600 exact noncommuting path comparisons and 6,200 numerical thermal Taylor checks. Separate referee pending.",
+  "priority": "Track B — exact all-shift, all-width, all-jet internal rank",
+  "summary": "Generalized the full supported joint family to any admissible number of positions. Proved the gap-free rank and neighbor generation at all widths, and realized every scalar gap via cap-aware polarization with each actual source's own Taylor conditions.",
+  "verification": "Characteristic-zero envelope and full polynomial lift. 32 exact parameter witnesses through nine positions, 67,309 actual slots and 15,664 distinct Taylor checks; 12 independent raw rank matrices with 6,375 columns. Separate referee pending.",
   "blockers": [
-    "Actual full refresh has larger displacement. Its source-specific neutral overlap, the complete nonlinear fixed-output coupling and inverse spectral moment remain unpaid. No physical gap."
+    "Outside direct-cut quotient, genuinely multiway structure in narrow-margin cases, full invariant-sector rank and literature priority remain unresolved. No implication for physical mass gap."
   ],
-  "next_step": "Pivot from shallow boundary-motion representations to a bound of the actual refresh loss on the normalized source, especially the surviving radial/exterior overlap.",
+  "next_step": "Do not repeat the now closed internal rank. Check outside direct-cut independence or the small-margin all-pair quotient; continue primary stress/refresh research separately.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-reversible-radial-cut-and-refresh-obstruction.md",
-    "continuation/verify-native-reversible-radial-cut-and-refresh-obstruction.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-ALL-CONSECUTIVE-SHIFTS-ALL-JETS-AND-WIDTHS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-all-consecutive-shifts.mjs"
   ]
 }
