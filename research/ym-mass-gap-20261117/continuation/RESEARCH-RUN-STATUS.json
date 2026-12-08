@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T00:59:55.796Z",
-  "finished_utc": "2026-12-08T01:00:49.109Z",
-  "base_commit": "3a7869001144cb97fabcb9bb5cafa7d3d0aa3093",
+  "started_utc": "2026-12-08T01:16:01.161Z",
+  "finished_utc": "2026-12-08T01:20:06.827Z",
+  "base_commit": "17a9188252fcab73cc2497b25ea82cbbc1e8e1c4",
   "disposition": "advance",
-  "priority": "C/D1: actual exterior projection of the retained Wilson insertion",
-  "summary": "Releasing one further adjacent outer link removes its innovation exactly in the separated signed pairing, but not the coherent quartic. The true marginal Gaussian Schur variance is 204/1189, and the explicit projected polynomial has actual-law O(β⁻¹) norm error.",
-  "verification": "Exact compact four-link geometry, joint conditional expansion with original-law tails, and 6260 exact Gaussian/geometry arithmetic assertions; internal only.",
+  "priority": "Track B: first exact supported joint three-parameter rank",
+  "summary": "For two j layers and two shifts, the whole supported rank is 4(T+1)h−(2T+1)h′ for every admissible t depth. Mixed relations invisible on each solved face contribute Th′.",
+  "verification": "Primitive ideal elimination, exact endpoint recovery and support intersection, characteristic-zero proof; 88 raw modular matrix checks across 15840 columns.",
   "blockers": [
-    "No physical-distance suppression of the correlated exterior means, no full D1 moment, no gap."
+    "More than two j layers or shifts jointly, overlaps with outside direct cuts, full 25-cut rank and scientific originality remain unresolved. Readiness B."
   ],
-  "next_step": "Control the interacting joint outer means at physical separation rather than iterating fixed-link projections; the latest projection rules out local smoothing alone.",
+  "next_step": "Extend to two shifts and arbitrary j depth by proving support control on the interior coefficients of the cleared quotient.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-second-star-exterior-link-projection.md",
-    "continuation/verify-wilson-second-star-exterior-link-projection.mjs"
+    "continuation/manuscript-partial-color/FIRST-JOINT-THREE-PARAMETER-RANK-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-first-joint-three-parameter-rank.mjs"
   ]
 }
