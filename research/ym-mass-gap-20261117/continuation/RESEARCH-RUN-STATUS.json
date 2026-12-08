@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T04:45:27.282Z",
-  "finished_utc": "2026-12-08T04:46:56.627Z",
-  "base_commit": "53c5b2be1bd47c127d0e8662d43e5c6de8ceeaa3",
-  "disposition": "advance",
+  "started_utc": "2026-12-08T05:00:20.349981+00:00",
+  "finished_utc": "2026-12-08T05:01:19.835Z",
+  "base_commit": "18d67d6277cd03c842992be35220da79ee7e5123",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "In the original compact Wilson law with fully rough remaining fields, an adaptive finite action drop drawn from an exterior-fixed finite-dimensional family pays an explicit search penalty. Exterior source weights retain the same relative bound; general source factors cost their L4 norms.",
-  "verification": "Conditional Haar identity and nonlinear product Hessian proof; 6,144 direct compact second differences and 512 entropy-price checks.",
+  "summary": "An exact compact calculation shows the maximal first-wave coherent drop is quadratic in the detuning. An exact paired bound removes the search penalty, but the calibrated exponent still vanishes or stays bounded when βd_N² does; action-drop estimates alone do not control this weak range.",
+  "verification": "Exact discrete compact prices and Fourier moments, 400 direct finite-drop evaluations, 4,096 paired arithmetic checks.",
   "blockers": [
-    "No lower bound on the actual drop from coherent low physical modes; growing rank, unknown rough adaptive frames and native small-frequency stress weight remain unpaid."
+    "Signed native source near-critical overlap and retained rough exterior covariance; inverse-5/2 moment open."
   ],
-  "next_step": "Check whether an exterior-transported family can beat the entropy cost at physical amplitude, or pivot to native conditional source dynamics.",
+  "next_step": "Pivot from action-drop searches to source-conditioned near-critical propagation on the actual Wilson law.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-rough-collective-descent-budget.md",
-    "continuation/verify-wilson-rough-collective-descent-budget.mjs"
+    "continuation/2026-12-08-wilson-paired-onset-action-drop.md",
+    "continuation/verify-wilson-paired-onset-action-drop.mjs"
   ]
 }
