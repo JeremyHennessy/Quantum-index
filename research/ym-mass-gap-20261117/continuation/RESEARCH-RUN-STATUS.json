@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T15:29:38.650905+00:00",
-  "finished_utc": "2026-12-08T15:36:52.832Z",
-  "base_commit": "796ab3513f2f51b9e5473ed0ed7909263dabcda5",
+  "started_utc": "2026-12-08T15:45:03.430388+00:00",
+  "finished_utc": "2026-12-08T15:49:09.364Z",
+  "base_commit": "71e82792dc8422778088b72bbf69d62d2fdbf85d",
   "disposition": "advance",
-  "priority": "Track A — actual radial subcomponent of full Wilson cut refresh",
-  "summary": "Established a uniform logit-coordinate Poincare bound for the exact conditional radial law, representing the full-size packed radial refresh by a true reversible auxiliary diffusion. Separated a radial-only action loss and source-sensitive one-mode and derivative tests.",
-  "verification": "Analytic original conditional law and direct one-dimensional inequality; 483 exact angular cross-term cancellations, 1,932 exact conditional projection checks, 4,508 numerical tail inequalities and additional diagnostics. Separate referee pending.",
+  "priority": "Track B — obstruction to pair-generated mixed-cut relations",
+  "summary": "In the first uncovered positive-width family, the one-dimensional extra relation needs three positions and cannot be obtained from sums of pair-supported relations.",
+  "verification": "Characteristically zero rank 296 of 324 endpoint columns: prime-field lower bound plus 28 independently lifted integer null vectors, 32,508 exact checked rows; explicit three-position relation has gap readout 131072. Separate referee review remains pending.",
   "blockers": [
-    "Actual normalized stress radial control, remaining exterior/angle covariance and the missing inverse-five-halves trace moment remain unpaid. The auxiliary radial gap is not physical."
+    "Full mixed-cut rank, external priority, and normalized physical stress infrared control remain open."
   ],
-  "next_step": "Establish a source-normalized estimate for the sum of logit directional derivatives or certified radial overlaps at fixed physical clearance, separately bounding the unfiltered exterior remainder.",
+  "next_step": "Return to actual normalized radial/exterior stress estimates in Track A. For Track B, seek a structural endpoint obstruction instead of counting more isolated cases.",
   "evidence_paths": [
-    "continuation/2026-12-08-actual-packed-radial-refresh-logit-gap.md",
-    "continuation/verify-actual-packed-radial-refresh-logit-gap.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-GENUINE-THREE-POSITION-GAP-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-genuine-three-position-gap.mjs"
   ]
 }
