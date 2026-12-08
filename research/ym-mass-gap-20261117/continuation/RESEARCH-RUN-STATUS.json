@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T21:14:22.300361+00:00",
-  "finished_utc": "2026-12-08T21:17:16.372Z",
-  "base_commit": "0716d1d08ffdb2035a85de24126106a036debdf3",
+  "started_utc": "2026-12-08T21:29:58.962087+00:00",
+  "finished_utc": "2026-12-08T21:33:04.624Z",
+  "base_commit": "5b24365942d9010b823c25d607e7ac2a2cf398b5",
   "disposition": "falsified",
-  "priority": "Track A C/D1 — original-law clipping and overlap",
-  "summary": "A positive three-state semigroup with a balanced rank-one mark has all original endpoint-conditional exponential moments bounded but strictly positive low-band weight tending to 1/15 at physical detuning tending to zero. No bounded balanced approximation in the original norm is possible uniformly in refinement.",
-  "verification": "Exact proof plus 783 matrix, 290 positivity/trace, 348 balance, 647 moment, 110 row and 133 spectral checks. Abstract comparator, not Wilson; separate referee pending.",
+  "priority": "Track A C/D1 — true midpoint source balance and retained exterior",
+  "summary": "A genuinely gapped product transfer with a uniformly bounded actual midpoint mark and identical original/vacuum one-end marginals has balance-induced logarithmic growth of the endpoint and residual original conditional rows. It cancels only before the mark is split. A fixed microscopic support avoids independent spectator dependence in this comparator.",
+  "verification": "Analytic proof; 466 exact tensor, 504 Walsh, 6090 original-row, 3422 shell, 812 envelope and 360 midpoint bridge checks, plus 140 exact-to-numeric and eight larger numerical checks. Separate referee pending.",
   "blockers": [
-    "Original moments and generic clipping cannot control the native low band; the Wilson source structure, retained exterior, high-common-energy and inverse-5/2 bounds remain unpaid."
+    "The constructed midpoint mark is not native Wilson; the complete normalized connected source, physical refinement and inverse-5/2 moment remain unresolved."
   ],
-  "next_step": "Try a Wilson-specific cancellation of the complete native signed source, keeping the endpoint mark and balanced residual together rather than imposing stronger generic moment budgets.",
+  "next_step": "Use an actual Wilson connected local-stencil or signed response estimate before endpoint balancing, retaining all terms and the physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-08-balanced-original-moments-obstruction.md",
-    "continuation/verify-balanced-original-moments-obstruction.mjs"
+    "continuation/2026-12-08-midpoint-rare-endpoint-balance.md",
+    "continuation/verify-midpoint-rare-endpoint-balance.mjs"
   ]
 }
