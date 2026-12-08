@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T07:59:44.401917+00:00",
-  "finished_utc": "2026-12-08T08:00:56.858Z",
-  "base_commit": "338fcd3b51587d7d19bc97326c3c65cb0d88170e",
+  "started_utc": "2026-12-08T08:15:21.660154+00:00",
+  "finished_utc": "2026-12-08T08:17:23.173Z",
+  "base_commit": "6eb37176993e31f90812103eeca6d4bf474f8cdd",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Derived three precise native evaluator rays answering both local one-marker overlaps and the neutral mixed response, and verified the exact pinned interface does not supply their coefficients.",
-  "verification": "Pinned source inspection, Gaussian covariance/cumulant proof and 1,331 exact Wick and polarization cases. Separate review pending.",
+  "priority": "Track B: two-shift mixed-cut rank",
+  "summary": "One extra Taylor order forces the scalar projection of the interior correction polynomial to vanish on two parameter boundaries. This excludes the first maximal-gap window at every grade.",
+  "verification": "Backward-difference dual proof; 102,816 exact exponent points and 2,380 nonzero residual pairings. Separate review pending.",
   "blockers": [
-    "Missing native selected evaluator ray identity; physical normalization and correlated exterior dynamics remain uncontrolled."
+    "Full positive-jet rank, exterior to the two-shift family, and originality remain open."
   ],
-  "next_step": "Seek section-independent separated high-pass control, or an actual native evaluator identity rather than a proxy.",
+  "next_step": "Find independent higher jet restrictions on the remaining residual kernel.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-three-ray-star-certificate.md",
-    "continuation/verify-native-three-ray-star-certificate.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-POSITIVE-JET-DUAL-OBSTRUCTION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-positive-jet-dual.mjs"
   ]
 }
