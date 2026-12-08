@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 8 evening: eleven-cut quotient
+
+The [two-diagonal result](ELEVEN-CUT-TWO-DIAGONAL-QUOTIENT-2026-12-08.md) adds cuts 01 and 45 to the earlier [joint nine-cut quotient](JOINT-NESTED-HIGH-PAIR-QUOTIENT-2026-12-08.md), giving one characteristic-zero separation of the complete shifted image against eleven actual ranges. The rectangle retains both disjoint diagonal coordinates; it cannot be deduced by adding separate order bounds. The exact six-pair upper-band rank and independent arithmetic fixtures are recorded in the report. Standard inverse systems and star configurations are attributed. Remaining fourteen cuts, lower-band overlaps, a separate referee and originality are open. No new full survivor bound or physical result; frozen manuscript and readiness B unchanged.
+
 ## December 8 afternoon: general consecutive-shift rank and seven outside cuts
 
 The [all-consecutive-shift theorem](JOINT-RANK-ALL-CONSECUTIVE-SHIFTS-ALL-JETS-AND-WIDTHS-2026-12-08.md) extends the two- and three-position calculations to every admissible number of consecutive shifts and every permitted Taylor order at positive parameter width. It states the exact characteristic-zero internal rank, including the extra homogeneous-gap correction. The report records 32 integer constructions spanning up to nine shifts, 67,309 source slots, 15,664 separate Taylor checks, 54,324 primitive-division steps, 10,554 matched gap coefficients and 12 raw prime-field rank comparisons over 6,375 columns. Separate mathematical review remains pending. The necessity of intermediate positions outside the endpoint-covered regime is not proved.

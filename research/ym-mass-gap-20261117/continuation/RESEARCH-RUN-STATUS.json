@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T21:29:58.962087+00:00",
-  "finished_utc": "2026-12-08T21:33:04.624Z",
-  "base_commit": "5b24365942d9010b823c25d607e7ac2a2cf398b5",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — true midpoint source balance and retained exterior",
-  "summary": "A genuinely gapped product transfer with a uniformly bounded actual midpoint mark and identical original/vacuum one-end marginals has balance-induced logarithmic growth of the endpoint and residual original conditional rows. It cancels only before the mark is split. A fixed microscopic support avoids independent spectator dependence in this comparator.",
-  "verification": "Analytic proof; 466 exact tensor, 504 Walsh, 6090 original-row, 3422 shell, 812 envelope and 360 midpoint bridge checks, plus 140 exact-to-numeric and eight larger numerical checks. Separate referee pending.",
+  "started_utc": "2026-12-08T21:44:44.921364+00:00",
+  "finished_utc": "2026-12-08T21:47:09.930Z",
+  "base_commit": "816308b8797bc72c126ded41d3eea0ae2e05380e",
+  "disposition": "advance",
+  "priority": "Track B — all six internal pair cuts in one mixed quotient",
+  "summary": "A joint 23/45 Taylor rectangle proves the complete shifted image remains injective modulo eleven actual ranges, including newly added 01 and 45. Exact six-pair upper-band rank is k(k+1)(14k+13). No full-cut, physical or priority claim.",
+  "verification": "Characteristic-zero proof, 312 modular ranks, 10,950 rows, 1,716 exact affine inversions, 23,778 cap checks, 3,024 direct spin counts, 1,092 truncated unit divisions and six incidence tests. Separate referee pending.",
   "blockers": [
-    "The constructed midpoint mark is not native Wilson; the complete normalized connected source, physical refinement and inverse-5/2 moment remain unresolved."
+    "Fourteen other soft cuts and lower-band constrained overlaps remain open. Distinctness from mathematical and physics precedents is not fully certified."
   ],
-  "next_step": "Use an actual Wilson connected local-stencil or signed response estimate before endpoint balancing, retaining all terms and the physical normalization.",
+  "next_step": "Test a pair crossing I and J under the actual high projection and retain its effective-spinor factor or determine the genuine overlap.",
   "evidence_paths": [
-    "continuation/2026-12-08-midpoint-rare-endpoint-balance.md",
-    "continuation/verify-midpoint-rare-endpoint-balance.mjs"
+    "continuation/manuscript-partial-color/ELEVEN-CUT-TWO-DIAGONAL-QUOTIENT-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-eleven-cut-two-diagonal-quotient.mjs"
   ]
 }
