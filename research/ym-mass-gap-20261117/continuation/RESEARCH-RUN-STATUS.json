@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T14:29:41.471121+00:00",
-  "finished_utc": "2026-12-08T14:34:27.287Z",
-  "base_commit": "1cd89493318e3b49518e4a3074e84a8235af61e3",
+  "started_utc": "2026-12-08T14:44:47.290182+00:00",
+  "finished_utc": "2026-12-08T14:48:26.132Z",
+  "base_commit": "8ec25237688913191bce435e77f4aca4dbe272c2",
   "disposition": "advance",
-  "priority": "Track A — actual random cut amplitude and source-weighted exceptional fields (B/C/D1)",
-  "summary": "Replaced maximum velocity by a fourth moment of the actual squared inactive-field motion under the original law. A separate reflection controls the full signed native source and its derivative insertions; the exact reversible operator pays large moves without a global clipping assumption. Constructed a dense genuine Wilson adaptive example.",
-  "verification": "Original conditional Haar normalization, signed reflection and weighted reversible comparison; 233,472 exact finite path cases, 57 reflected bounds and separate detailed balance/locality/rare checks. Independent referee pending.",
+  "priority": "Track B — exact supported three-shift rank and all-pair classification",
+  "summary": "Constructed literal outer-pair realizations of every allowed scalar gap seed, at every extra Taylor order and positive width. Exact three-shift rank and pair generation now follow in the full supported bracket family.",
+  "verification": "Characteristic-zero parameter polarization and primitive division; 40 exact polynomial witnesses, 100,244 actual source slots, 20,022 separate Taylor tests and 63,360 integer division steps. Separate referee review pending.",
   "blockers": [
-    "Active-field or across-cut dependent changes, joint original nonlinear refinement and long-range neutral covariance remain unproved. No inverse-five-halves moment or physical gap."
+    "Four-plus shifted positions at broad widths, independence modulo outside direct cuts, complete invariant rank and scientific priority remain open. No mass-gap implication."
   ],
-  "next_step": "Investigate an actual active-dependent refinement discrepancy for which the far-cut source geometry and independent velocity condition can be verified or replaced by a legitimate counterpart.",
+  "next_step": "Carry the explicit polarization into a genuinely four-shift setting or test outside direct-cut independence; separately continue primary physical neutral-sector work.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-inactive-field-reversible-fourth-budget.md",
-    "continuation/verify-native-inactive-field-reversible-fourth-budget.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-THREE-SHIFT-EXACT-ALL-JETS-AND-WIDTHS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-three-shift-exact-all-jets-outer-lift.mjs"
   ]
 }
