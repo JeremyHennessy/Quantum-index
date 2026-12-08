@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T02:29:26.547Z",
-  "finished_utc": "2026-12-08T02:30:37.297Z",
-  "base_commit": "5d4753908e8a08bb9b3ff404402a2425b7bdef1d",
+  "started_utc": "2026-12-08T02:45:34.248Z",
+  "finished_utc": "2026-12-08T02:46:35.186Z",
+  "base_commit": "bffcc1b628f80ff204951fd33defe1d10021719c",
   "disposition": "advance",
-  "priority": "C/D1: flat nonconstant-mode Gaussian weight",
-  "summary": "The charged flat-background Gaussian determinant after omitting the actual lowest twisted momentum has a volume-uniform log ratio bound O(|θ|²). A fixed coordinate-zero split instead misses exact charged resonances.",
-  "verification": "Analytic annular quadrature and integrated Hessian cancellation; 35 floating-point cross-checks over five torus sizes.",
+  "priority": "C/D1: chart-overlap obstruction and smooth flat Gaussian normalization",
+  "summary": "A continuous exact translation-equivariant low-rank projector cannot follow all charged twist relabelings. A smooth positive cutoff handles ties with O(1) retained momenta and a uniformly smooth determinant comparator.",
+  "verification": "Analytic rank-orbit obstruction and dyadic derivative quadrature; finite-grid covariance and relabeling checks plus 5456 exact binary-mask cases.",
   "blockers": [
-    "Uniform nonlinear overlap between moving soft sectors and the native stress source remains uncontrolled, including nonflat magnetic interactions."
+    "The smooth flat split only controls a Gaussian comparison; actual nonflat compact dynamics and the native normalized source are not bounded."
   ],
-  "next_step": "Test transport of the retained charged modes across flat-holonomy chart ties and what the first nonlinear coupling does to that moving soft sector.",
+  "next_step": "Test a nonlinear source-weighted coupling in the retained sector or pivot away from flat quadratic refinements.",
   "evidence_paths": [
-    "continuation/2026-12-08-flat-wilson-moving-soft-determinant.md",
-    "continuation/verify-flat-wilson-moving-soft-determinant.mjs"
+    "continuation/2026-12-08-flat-wilson-smooth-soft-split.md",
+    "continuation/verify-flat-wilson-smooth-soft-split.mjs"
   ]
 }
