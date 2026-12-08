@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T20:45:25.657425+00:00",
-  "finished_utc": "2026-12-08T20:48:00.712Z",
-  "base_commit": "840c791a8f6d3caaa38a8679717198dbe104f029",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — gapped rare hybrid endpoint",
-  "summary": "A three-state positive reversible transfer with a uniform physical gap, bounded heat trace, and actual vacuum and periodic local exponential moments still has a divergent hybrid likelihood moment. The missing return leg is quantitatively decisive at equal arcs.",
-  "verification": "Exact rate balance, spectral norm, periodic return and directed-path bounds; 594 chain, 500 outward-rounded 300-bit orbit, and 100 rare-event checks. Separate mathematical referee pending.",
+  "started_utc": "2026-12-08T21:00:42.013216+00:00",
+  "finished_utc": "2026-12-08T21:04:15.145Z",
+  "base_commit": "1ecfbe4d68104cced49130ed1535212dcf271feb",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — hybrid-free low-common-energy interpolation",
+  "summary": "At equal arcs, a pointwise density identity transfers an original-law p-moment into a low-common-energy bound without any hybrid source moment. The extra input is an actual physical wavefunction overlap or oscillation budget, and the trace/rank factor remains explicit.",
+  "verification": "Actual finite compact transfer proof; 864 law/factorization, 73,008 bilinear/Hölder, 324 product-spectator, 42 rare-scaling and 676 exact centered pair checks. Separate mathematical referee pending.",
   "blockers": [
-    "Actual Wilson hybrid tails, full native source localization and the inverse-5/2 moment remain open; the finite-state comparator rules out only an inference from marginal tails plus generic transfer properties."
+    "No uniform bound for interacting low-wavefunction overlap or the physical original-law moment; endpoint part, high-common-energy detuning and the inverse-5/2 moment are unpaid."
   ],
-  "next_step": "Seek an exact source-local conditional bound using the actual Wilson field, or avoid this hybrid by using only the unmodified original-period normalized source.",
+  "next_step": "Seek a genuine Wilson low-band wavefunction overlap or finite physical-time smoothing bound, rather than infer it from generic positivity.",
   "evidence_paths": [
-    "continuation/2026-12-08-hybrid-rare-endpoint-gapped-obstruction.md",
-    "continuation/verify-hybrid-rare-endpoint-gapped-obstruction.mjs"
+    "continuation/2026-12-08-wilson-hybrid-free-equal-arc-interpolation.md",
+    "continuation/verify-wilson-hybrid-free-equal-arc-interpolation.mjs"
   ]
 }
