@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T05:44:42.924952+00:00",
-  "finished_utc": "2026-12-08T05:45:43.290Z",
-  "base_commit": "bfe3f0f29c5c182eff19b9ababc4bb0888b37294",
-  "disposition": "advance",
+  "started_utc": "2026-12-08T05:59:58.497903+00:00",
+  "finished_utc": "2026-12-08T06:01:17.081Z",
+  "base_commit": "322c650f26dfc021c6fa7976cdd16b5ed94bf746",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Uniform high-order Taylor remainders are paid through the exact two-phase Wilson disintegration for arbitrary rough transverse configurations; a finite list of exact low action and native source jets remains. An exact center-sign example rules out all-fiber quartic coercivity.",
-  "verification": "Analytic compact derivative, quartic envelope and native stencil bounds; 8,192 rough quaternion Taylor checks and 15,600 exact periodic incidence checks.",
+  "summary": "Typical anchor-conditioned raw Wilson phase fibers have N²-scale action curvature across the whole tested disk. Their conditional variance shrinks on the critical scale even after recentering, explaining why the smooth special fiber is not representative of this gauge-dependent coordinate.",
+  "verification": "Exact anchor independence, orbit Hessian and finite-range variance; 2,304 adjoint checks and 252 Fourier norm checks.",
   "blockers": [
-    "Prevalence and source-weighted control of scaled low jets on actual rough fibers; exterior means and inverse-5/2 moment still open."
+    "A covariant collective variable and source-weighted ambient rough covariance are still needed."
   ],
-  "next_step": "Estimate the β^(3/4) linear phase tilt or justify conditional centering in the true source-weighted Wilson law.",
+  "next_step": "Test a truly exterior-defined covariant frame or a directly gauge-invariant variable before assigning physical meaning to the centered phase law.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-rough-fiber-quartic-jet-criterion.md",
-    "continuation/verify-wilson-rough-fiber-quartic-jet-criterion.mjs"
+    "continuation/2026-12-08-wilson-raw-phase-fiber-gauge-stiffness.md",
+    "continuation/verify-wilson-raw-phase-fiber-gauge-stiffness.mjs"
   ]
 }
