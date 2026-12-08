@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T03:45:05.363Z",
-  "finished_utc": "2026-12-08T03:46:14.050Z",
-  "base_commit": "6966257d4d6524486e7463c22db57f142b27cab2",
-  "disposition": "advance",
-  "priority": "C/D1: uniform flat leading hard normalization with the actual gauge Jacobian",
-  "summary": "The Wilson Haar Jacobian exactly cancels the hard-slice angle in the flat Laplace coefficient; the resulting charged log-weight variation is uniformly bounded in box size.",
-  "verification": "Exact Hermitian compression and volume computation, 1400 integer Gram checks and 25456 shifted momentum cross-checks.",
+  "started_utc": "2026-12-08T04:00:28.511Z",
+  "finished_utc": "2026-12-08T04:01:52.174Z",
+  "base_commit": "a46f4da22d1523e5135cf1fe67632f10755dc0f6",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "The actual compact Wilson ordinary mean-zero slice can have a growing negative band over nonflat constant backgrounds. Uniform positive hard Gaussian removal with bounded retained rank fails on these neighborhoods, without a statement about their probability or the physical gap.",
+  "verification": "Exact quaternion plaquette Hessian and Fourier dimension bound; 6,069 exact integer jet checks and 278,488 numerical band checks",
   "blockers": [
-    "Nonflat integration errors, physical source covariance and the normalized stress inverse moment remain unbounded."
+    "Original-law source-weighted control of unstable regions and retained exterior means; inverse-5/2 trace moment remains open."
   ],
-  "next_step": "Find a source-bearing nonlinear correction measured after angle cancellation or pivot to a source-specific comparison.",
+  "next_step": "Weight the unstable region by the actual Wilson law and the separated signed source factors.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-hard-slice-gauge-angle-cancellation.md",
-    "continuation/verify-wilson-hard-slice-gauge-angle-cancellation.mjs"
+    "continuation/2026-12-08-compact-wilson-nonflat-negative-band.md",
+    "continuation/verify-compact-wilson-nonflat-negative-band.mjs"
   ]
 }
