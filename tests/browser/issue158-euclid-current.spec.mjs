@@ -19,6 +19,18 @@ test('Current-source Euclid status is accurate in unchanged Observatory visual p
   await shot('euclid-390-confirmed-release');
   await page.setViewportSize({width:1280,height:800});
   await shot('euclid-1280-confirmed-release');
+  // Preserve the original overview captures; add actual selected release-card evidence.
+  for(const [width,height] of [[1280,800],[390,844]]){
+    await page.setViewportSize({width,height});
+    await foundation.scrollIntoViewIfNeeded();
+    await expect(foundation).toBeInViewport();
+    await shot('euclid-'+width+'-selected-release-viewport');
+    const name='euclid-'+width+'-selected-release-card';
+    const path=info.outputPath(name+'.png');
+    await foundation.screenshot({path,animations:'disabled',scale:'css'});
+    await info.attach(name,{path,contentType:'image/png'});
+  }
+  await page.setViewportSize({width:1280,height:800});
   const json=await page.request.get('/docs/observatory-registry-current-2026-12-06.json');
   expect(json.status()).toBe(200);
   const data=await json.json();
