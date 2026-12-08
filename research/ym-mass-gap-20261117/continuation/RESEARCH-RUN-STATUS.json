@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T04:15:16.781Z",
-  "finished_utc": "2026-12-08T04:16:20.430Z",
-  "base_commit": "7bfb87c79d712195583c71893b95ca34cbf9163d",
+  "started_utc": "2026-12-08T04:30:47.903Z",
+  "finished_utc": "2026-12-08T04:34:13.926Z",
+  "base_commit": "a107b9efcd244ea53985bece589a127d1d28c87f",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Actual periodic Wilson plaquette angles have a uniform conditional density envelope. Unfitted common-angle tubes around nonflat constant tuples are exponentially small, even for arbitrary axes and after polynomial source normalization; thermally rough collective fields are not controlled.",
-  "verification": "Exact SU(2) spherical integral and product conditioning; 4,284 incidence checks and 133,128 numerical radial envelope checks.",
+  "priority": "Track B: two-shift mixed rank",
+  "summary": "Exact support-gap theorem for the two-shift coefficient family: no interior correction if T≤m, J≤2m+2, or m>q. The J=5 correction is confined to the minimal corner, not extrapolated to the full cut system.",
+  "verification": "Polynomial divisibility and sharp coordinate caps; 2,800 support corners, 19,825 monomial slots, 45,360 integer recurrence checks, and the earlier nonzero exact corner control.",
   "blockers": [
-    "Control of the interacting collective component amid thermal roughness, the retained exterior covariance and inverse-5/2 trace moment."
+    "First eligible wider-gap correction, full mixed-cut rank and theorem-level originality. Track A inverse-5/2 trace moment remains open."
   ],
-  "next_step": "Test the actual source-weighted Hessian defect with ordinary thermal rough fluctuations retained.",
+  "next_step": "Test the first eligible wider-gap lift against support and Taylor-order constraints; retain original-law source-weighted dynamics as Track A priority.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-unfitted-common-curvature-angle.md",
-    "continuation/verify-wilson-unfitted-common-curvature-angle.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-SUPPORT-GAP-THRESHOLD-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-support-gap-threshold.mjs"
   ]
 }
