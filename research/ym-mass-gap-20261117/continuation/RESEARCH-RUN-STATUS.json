@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T15:59:40.697162+00:00",
-  "finished_utc": "2026-12-08T16:04:37.899Z",
-  "base_commit": "95f7337c60c40faf232f0a8cdc88c80ca7180c68",
+  "started_utc": "2026-12-08T16:14:33.393954+00:00",
+  "finished_utc": "2026-12-08T16:17:34.704Z",
+  "base_commit": "05f4040705e1f95f864906cce9eca86919b354f0",
   "disposition": "advance",
-  "priority": "Track A — original whole-cut refresh in a physically wide exterior collar",
-  "summary": "Paid the complete two-sheet strict-exterior refresh of the unchanged normalized Wilson source in collar average, at O(a/W) times its original reflected norm. The asymmetric wrong-half control forbids moving the estimate to the fixed source-side update by tower alone.",
-  "verification": "Exact original-law factorization and Hilbert tower; 45 shell and remote identities each, 36 full-loss splits, 27 collar inequalities, six signed Gram tests, and an exact finite forced-edge opposite-half obstruction. Separate referee pending.",
+  "priority": "Track B — structural support obstruction for mixed-cut relations",
+  "summary": "Proved an exact minimum generator support size at the first A-degree allowing an extra relation, with a sparse interval criterion and a higher-diagonal-jet obstruction.",
+  "verification": "Characteristic-zero graph restriction and support-wise lift; 20 exact lifts, 12,474 separate jets, 7,135 matched gap coefficients, 16,328 subset checks. Separate referee pending.",
   "blockers": [
-    "Typical retained normalized exterior mean, fixed/source-side comparison and the physical inverse-five-halves stress moment remain open."
+    "Outside direct-cut independence, full mixed-cut rank, scientific priority, and physical spectral control remain open."
   ],
-  "next_step": "Test the retained mean of the complete source through a fixed physical collar using an actual signed magnetic or exterior conditional bound, rather than another local refresh upper bound.",
+  "next_step": "Return to the full normalized stress retained mean in Track A. For Track B test whether outside direct-cut sources survive the leading diagonal projection.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-outward-collar-full-cut-refresh-budget.md",
-    "continuation/verify-native-outward-collar-full-cut-refresh-budget.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-MINIMAL-SHIFT-SUPPORT-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-minimal-shift-support.mjs"
   ]
 }
