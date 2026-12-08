@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T03:14:32.145Z",
-  "finished_utc": "2026-12-08T03:15:37.171Z",
-  "base_commit": "1c996180d5002df41f00502d5e9727dafe06521b",
+  "started_utc": "2026-12-08T03:29:59.356Z",
+  "finished_utc": "2026-12-08T03:31:38.574Z",
+  "base_commit": "4efa979c484523db490142dca6502dafe2e44e14",
   "disposition": "advance",
-  "priority": "C/D1: exact nonlinear magnetic coupling of retained charged branches",
-  "summary": "A periodic helical SU(2) family has exact nonseparable magnetic action in two charged polarizations; the term survives normalized physical scaling and a restricted ordered Gibbs limit.",
-  "verification": "Analytic compact conjugation and two-angle Gibbs limit, plus 5550 rational quaternion checks across 150 configurations.",
+  "priority": "C/D1: actual periodic Wilson integration at fixed N",
+  "summary": "The full periodic SU(2) partition integral at fixed N has a leading logarithmic central factor, and the collective and hard chart energies have independent ordered Gamma limits. This is the full field at fixed lattice volume, not a uniform continuum result.",
+  "verification": "Analytic full orbit/normal chart analysis and compact rank-one integral; 163624 incidence and rank checks over eight finite-field complexes.",
   "blockers": [
-    "The restricted measure does not control ambient probabilities, hard-field reweighting, native stress trace or its inverse moment."
+    "Hessian scales and source-bearing constants are not uniform through fixed-physical-scale refinement; the complete normalized stress trace and its inverse moment are not paid."
   ],
-  "next_step": "Seek a source-weighted bound or cancellation for the coupling in the actual effective law; pivot away from deterministic sectors if it cannot be transferred.",
+  "next_step": "Quantify which hard-mode integration errors remain after source weighting as N grows; do not treat fixed-N stationary phase as a uniform physical bound.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-helical-resonance.md",
-    "continuation/verify-compact-wilson-helical-resonance.mjs"
+    "continuation/2026-12-08-full-periodic-wilson-central-logarithm.md",
+    "continuation/verify-full-periodic-wilson-central-logarithm.mjs"
   ]
 }
