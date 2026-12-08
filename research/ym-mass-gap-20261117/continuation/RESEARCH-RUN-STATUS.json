@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T20:00:52.308033+00:00",
-  "finished_utc": "2026-12-08T20:04:08.490Z",
-  "base_commit": "d66a949ccc17b89e3c7039e7d7b317e3024307c9",
+  "started_utc": "2026-12-08T20:14:23.590752+00:00",
+  "finished_utc": "2026-12-08T20:17:15.936Z",
+  "base_commit": "7a5c386b998d3167ec62c1f5cfc363a79766310c",
   "disposition": "advance",
-  "priority": "Track A C/D1 — source-local equal-arc balance",
-  "summary": "At equal arcs of the same Wilson period, the balanced residual's extra hybrid moment is bounded by a higher original-law moment and a projected likelihood. Independent spectator factors cancel exactly from that local likelihood, unlike the global heat cost.",
-  "verification": "Exact equal-arc and row-bound proof; 9,898 law/projection checks, 4,200 Hölder checks, 160 independent-spectator controls, 275 finite balanced/Bohr checks. Separate mathematical referee pending.",
+  "priority": "Track A C/D1 — original Wilson thermal-core comparison",
+  "summary": "Actual correlated Wilson exterior mixing supplies a cutoff- and separation-uniform original-versus-hybrid likelihood bound on the thermal core of a fixed selected plaquette packet. Clipped packet moments can be transferred at the same order.",
+  "verification": "Proof from matched scaled-price tails, exact conditional six-staple densities and the finite-regulator open Wilson limit; 106,113 exact quaternion/staple, 8,390 numerical geometry/normalizer, and 76 rare-cell checks. Separate mathematical referee pending.",
   "blockers": [
-    "No uniform bound for the normalized interacting residual or its retained endpoint component; neither near-degenerate high common-energy transitions nor the inverse-5/2 moment is paid."
+    "Hybrid second-cut rare tails and localization of the complete normalized balanced residual and endpoint signal are unpaid; no detuning or mass-gap implication."
   ],
-  "next_step": "Test whether the actual normalized balanced mark admits an interacting locality bound for its projected return likelihood, retaining any collective neutral contribution.",
+  "next_step": "Test a physical-source localization/error decomposition or a genuine hybrid second-cut thermal tail rather than increasing the microscopic cap.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-equal-arc-source-local-likelihood.md",
-    "continuation/verify-wilson-equal-arc-source-local-likelihood.mjs"
+    "continuation/2026-12-08-wilson-thermal-core-bridge-likelihood.md",
+    "continuation/verify-wilson-thermal-core-bridge-likelihood.mjs"
   ]
 }
