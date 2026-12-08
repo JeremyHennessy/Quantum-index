@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T01:45:38.211Z",
-  "finished_utc": "2026-12-08T01:46:36.709Z",
-  "base_commit": "17f2479a84da70fa3abec68c1e1b51f61dc48e9e",
+  "started_utc": "2026-12-08T01:59:35.179Z",
+  "finished_utc": "2026-12-08T02:00:46.003Z",
+  "base_commit": "28e905885107a981efe737f9e8de74285f305f14",
   "disposition": "advance",
-  "priority": "C/D1: compact Wilson realization of a separated two-marker diagnostic",
-  "summary": "An actual fixed-boundary compact Wilson diagnostic has strictly negative two-marker response for any sufficiently large fixed triangle in sufficiently large boxes and then sufficiently large β. The ordered limit coefficient is −792/(π⁸|z−x|⁸|z−y|⁸).",
-  "verification": "Analytic compact finite-dimensional Laplace, monotone curl range projection, first-symbol error and Wick argument; 26252 exact affine/stencil checks. Internal only.",
+  "priority": "C/D1: uniform periodic flat-holonomy test of the diagnostic source",
+  "summary": "Curvature covariance of quadratic periodic Wilson charts differs from the infinite-lattice covariance by O(N⁻⁴) uniformly in flat twists. This preserves the leading negative two-marker coefficient in arbitrary mixtures for R=o(N), with common Wick subtraction.",
+  "verification": "Analytic dyadic Fourier alias bound, sharp projection trace check, Wick and cumulant comparison; 200 scalar checks over 25 finite grids and twists.",
   "blockers": [
-    "Ordered limits and a diagnostic source do not establish native original-period physical separation bounds, the inverse moment or mass gap."
+    "The flat tangent model does not control nonlinear near-flat fields, the native normalized stress trace or the inverse spectral moment."
   ],
-  "next_step": "Return to the original periodic source and derive interacting control uniform in physical separation and refinement; the ordered open-box compact diagnostic is only calibration.",
+  "next_step": "Test the first commutator curvature of the curl-invisible modes at central flat holonomies; account for the actual compact weighting before a periodic-law comparison.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-second-star-two-marker-ordered.md",
-    "continuation/verify-compact-wilson-second-star-two-marker-ordered.mjs"
+    "continuation/2026-12-08-periodic-flat-twist-two-marker.md",
+    "continuation/verify-periodic-flat-twist-two-marker.mjs"
   ]
 }
