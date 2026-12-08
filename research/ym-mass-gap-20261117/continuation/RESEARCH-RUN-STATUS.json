@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T13:59:36.195070+00:00",
-  "finished_utc": "2026-12-08T14:04:08.833Z",
-  "base_commit": "adad5d929639cfe96a482d6ae73d98fb798c561d",
+  "started_utc": "2026-12-08T14:14:55.451481+00:00",
+  "finished_utc": "2026-12-08T14:21:18.825Z",
+  "base_commit": "0a9afcfcb708120a74331c5c4b1dadaa5d8ca79d",
   "disposition": "advance",
-  "priority": "Track A — source-weighted ordinary and reversible boundary-cut stability (B/C/D1)",
-  "summary": "Proved sub-Gaussian raw half scores and an uncompensated centered square budget for the actual normalized native conditional trace. A reversible correction now telescopes sequences under the fixed original Wilson cut law without a count loss beyond the summed squared costs.",
-  "verification": "Exact original half-density shift, log-ratio and signed-source bounds; 72,877 exact edge/Jensen fixtures and 1,125 numerical comparison checks. Separate mathematical referee review pending.",
+  "priority": "Track B — exact extra-jet obstruction of the three-shift primitive scalar gap",
+  "summary": "Proved a characteristic-zero necessary and sufficient derivative range for the scalar quotient at every Taylor order and pole width. This eliminates all actual extra gaps when q<m+s and gives a sharp scalar upper on any remaining rank correction.",
+  "verification": "Beta-binomial leading minor and exact supported polynomial compensation. 546 exact rich-rank checks, 18,424 factorial and 2,548 falling-moment identities, 168 characteristic-zero scalar lifts. Eight additional modular full-image comparisons support but do not prove the stronger actual lift. Independent referee pending.",
   "blockers": [
-    "Actual dense nonlinear fixed-output refinement and exterior-decay estimate remain unproved. No missing inverse-5/2 moment, physical threshold or gap follows."
+    "Separate high-order supported p_k lifts remain open where scalar seeds survive; full mixed rank and priority unresolved. No mass-gap implication."
   ],
-  "next_step": "Test whether a genuinely acting fixed-output nonlinear coupling is representable by these reversible moves within the paid squared budget, or bound its retained neutral exterior directly.",
+  "next_step": "Seek an outer-pair construction that pays each separate q+1…q+s Taylor jet, or an exact obstruction comparing it to the scalar dimension. Keep the primary physical neutral covariance work active.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-reversible-cut-square-budget.md",
-    "continuation/verify-native-reversible-cut-square-budget.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-THREE-SHIFT-EXACT-SCALAR-JET-OBSTRUCTION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-three-shift-scalar-jet-obstruction.mjs"
   ]
 }
