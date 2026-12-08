@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T13:29:31.906883+00:00",
-  "finished_utc": "2026-12-08T13:33:49.754Z",
-  "base_commit": "1eafd6bf3dda51c6aada87a1db854fd14f29f75f",
-  "disposition": "falsified",
-  "priority": "Track A — source-preserving test of mixed-sheet rewiring (C/D1)",
-  "summary": "In the actual Wilson law, proved a signed conditional-trace formula for adjacent thin strips at fixed physical length and transferred it to the genuine original-period normalized native forward norm. An exact same-word identity keeps the anchored signal while rewiring one occurrence across a single mesh step loses all of it in the ordered limit.",
-  "verification": "Conditional diagonal/exclusive-pivot argument, all-degree Haar density and true signed operator comparison; 21 signed matrix fixtures with 290,304 exact finite evaluations, 9,450 strip rows (454,104 face incidences), and 44 exact product checks. Separate referee review pending.",
+  "started_utc": "2026-12-08T13:44:42.024991+00:00",
+  "finished_utc": "2026-12-08T13:51:11.624Z",
+  "base_commit": "0c20ab379db013a6d9ffa476dd97c601ab2e2956",
+  "disposition": "advance",
+  "priority": "Track B — all-width three-shift rank and exact test for irreducible overlap",
+  "summary": "Proved the complete gap-free three-shift rank at every Taylor order, and the full zero-extra-jet rank at all widths. At positive width all s=0 relations lift through pairs. Fixed-pole width zero has genuine three-position relations and no pair intersection.",
+  "verification": "Characteristic-zero support and exterior-degree proof; 16 literal modular rank comparisons (5,148 input columns), one zero-width three-pair test, and 52 integer outer-only witnesses checking 38,532 slots. Separate referee review pending; manuscript unchanged.",
   "blockers": [
-    "The conditional scalar trace and ambient exterior means remain unpaid for the actual undressed source. No inverse-5/2 moment, physical threshold or gap follows."
+    "Additional Taylor jets when a gap is possible, wider four-plus-shift supports, outside cuts, complete rank and priority unresolved. No mass-gap implication."
   ],
-  "next_step": "Pivot from shared-word rewiring to a source-specific bound on the exact retained scalar covariance or a rigorously controlled physical contact subtraction; continue substantive manuscript priority work on its existing track.",
+  "next_step": "For Track B test which extra-jet cancellations can still be supplied by the outer pair. For Track A return to source-specific scalar covariance without adjacent-sheet rewiring.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-adjacent-sheet-rewiring-obstruction.md",
-    "continuation/verify-native-adjacent-sheet-rewiring-obstruction.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-THREE-SHIFT-ALL-WIDTHS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-three-shift-all-widths.mjs"
   ]
 }
