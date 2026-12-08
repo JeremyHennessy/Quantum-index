@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T01:16:01.161Z",
-  "finished_utc": "2026-12-08T01:20:06.827Z",
-  "base_commit": "17a9188252fcab73cc2497b25ea82cbbc1e8e1c4",
-  "disposition": "advance",
-  "priority": "Track B: first exact supported joint three-parameter rank",
-  "summary": "For two j layers and two shifts, the whole supported rank is 4(T+1)h−(2T+1)h′ for every admissible t depth. Mixed relations invisible on each solved face contribute Th′.",
-  "verification": "Primitive ideal elimination, exact endpoint recovery and support intersection, characteristic-zero proof; 88 raw modular matrix checks across 15840 columns.",
+  "started_utc": "2026-12-08T01:30:05.140Z",
+  "finished_utc": "2026-12-08T01:30:43.665Z",
+  "base_commit": "171afc6aea05fe15764e189e9c2d1091c21b4dde",
+  "disposition": "falsified",
+  "priority": "C/D1: paired-source visibility of the surviving quartic",
+  "summary": "In the infinite-volume vacuum Maxwell comparator, both the full Wilson-star homogeneous quartic and its rotational scalar projection have exact nonzero Wick-subtracted pairing with two normalized scalar action marks at any separated triangle. The frame difference and the one-marker pairing vanish.",
+  "verification": "Analytic curvature contraction and six-component Laplacian; 288 direct integer Wick-pairing checks at rational directions. Internal only.",
   "blockers": [
-    "More than two j layers or shifts jointly, overlaps with outside direct cuts, full 25-cut rank and scientific originality remain unresolved. Readiness B."
+    "The complete interacting Wilson trace/source and original thermal-period pairing were not proved; no inverse-moment or spectral-gap conclusion."
   ],
-  "next_step": "Extend to two shifts and arbitrary j depth by proving support control on the interior coefficients of the cleared quotient.",
+  "next_step": "Control the interacting joint outer means against both complete signed partners at fixed physical separation; the Maxwell comparator rules out one-marker orthogonality as sufficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FIRST-JOINT-THREE-PARAMETER-RANK-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-first-joint-three-parameter-rank.mjs"
+    "continuation/2026-12-08-maxwell-second-wilson-star-two-marker-response.md",
+    "continuation/verify-maxwell-second-wilson-star-two-marker-response.mjs"
   ]
 }
