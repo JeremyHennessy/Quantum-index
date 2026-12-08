@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T09:45:31.226691+00:00",
-  "finished_utc": "2026-12-08T09:47:21.831Z",
-  "base_commit": "000cc835ed49572311bff6828a49f3a503aa2410",
+  "started_utc": "2026-12-08T09:59:58.627620+00:00",
+  "finished_utc": "2026-12-08T10:02:39.046Z",
+  "base_commit": "453e34a9a2dfbc22beff50593c88daba9ca6f6a2",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "On growing microscopic Wilson cavities the transported curvature cubic has a vanishing thermal retained-mean covariance controlled by O(τ log²(e/τ)), plus explicit original-law conditional fluctuation terms; it is not a physical-distance bound.",
-  "verification": "Uniform signed chart moment comparison, exact independent-color cross contraction, 3,298 diagram and rare-scale checks. Separate mathematical review pending.",
+  "priority": "Track B — actual mixed-cut rank",
+  "summary": "Independent Taylor duals and exact stripping of both parameter boundaries give an all-window cap A₀B₀(q−m−s)₊; exact two-shift baseline now holds for every admissible T,J when s≥q−m.",
+  "verification": "Characteristic-zero proof by finite differences, nonnegative binomial minors and quotient saturation. Verified 185,354 low/high/boundary values, 1,105 modular pivots, 1,400 rectangle checks. Separate referee pending.",
   "blockers": [
-    "Decay of the retained determinant covariance at physical coupling and separation; full native trace normalization and direction term; first inverse moment."
+    "Actual attainment at intermediate positive order, outside-cut rank and manuscript originality remain unresolved. No physical implication."
   ],
-  "next_step": "Seek a Wilson-specific separated covariance identity at physical amplification rather than another microscopic exponent.",
+  "next_step": "Test which residual-kernel boundary data lift at intermediate s; return primary effort to a physically amplified Wilson covariance estimate.",
   "evidence_paths": [
-    "continuation/2026-12-08-growing-wilson-cavity-cubic-ambient-covariance.md",
-    "continuation/verify-growing-wilson-cavity-cubic-ambient-covariance.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-POSITIVE-JET-BOUNDARY-STRIPPING-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-positive-jet-boundary-stripping.mjs"
   ]
 }
