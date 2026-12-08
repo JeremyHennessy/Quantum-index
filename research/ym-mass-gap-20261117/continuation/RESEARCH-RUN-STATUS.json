@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T12:29:35.137877+00:00",
-  "finished_utc": "2026-12-08T12:40:39.273Z",
-  "base_commit": "6b0ecf919ce9483c4d2f490c6284867c94a42acc",
+  "started_utc": "2026-12-08T12:44:48.643022+00:00",
+  "finished_utc": "2026-12-08T12:54:23.231Z",
+  "base_commit": "b20362def9aec6709eba76506656fba4123c2e5c",
   "disposition": "advance",
-  "priority": "Track A D1 — original normalized forward window rare-event bound",
-  "summary": "The full normalized signed native packet admits a forward-Bohr error bound for antipodal off-cut exceptional guards, at the same spatial location if needed. Same-period positive repacking charges only fixed separated four-source norms; the full rare exponent and all common thermal energies are retained.",
-  "verification": "Analytic two site reflections, positive cluster repacking and weighted spectral triangle inequality; exact signed path and trace checks, 180 repack comparisons and 360 asymmetric padded spectral bands. Separate review pending.",
+  "priority": "Track B — all Taylor vanishing orders in the supported two-shift rank",
+  "summary": "Proved exact attainment of the full supported two-shift rank correction for every admissible Taylor order, gap and window. Polynomial interpolation constructs the high support, including orders exceeding the gap, and characterizes the exact residual by beta moments.",
+  "verification": "All-order characteristic-zero proof; 48,399 direct scalar identities; 88 actual supported splits (32 with s>M), 56,259 checked coefficient slots, and 53,098 checked Taylor coefficients. Independent finite-field support ranks matched in all 33 tested cap classes. Separate mathematical referee review pending.",
   "blockers": [
-    "Typical surviving neutral exterior covariance and the complete unedited soft weight remain unpaid; no uncut inverse-moment or mass-gap bound."
+    "Three or more shifts, outside direct-cut overlap, full mixed-cut rank and scientific originality remain open. No physical gap inference."
   ],
-  "next_step": "Use the guard estimate where a verified exceptional class occurs, then attack the actual typical retained neutral response without replacing it by the low-action probability.",
+  "next_step": "Obtain adversarial internal review; investigate whether the exact two-shift residual moment conditions constrain genuinely coupled higher-shift/outside-cut families or sharpen theorem-level attribution. Return primary work to the typical normalized neutral response.",
   "evidence_paths": [
-    "continuation/2026-12-08-native-antipodal-guard-forward-bohr-bound.md",
-    "continuation/verify-native-antipodal-guard-forward-bohr-bound.mjs"
+    "continuation/manuscript-partial-color/JOINT-RANK-EXACT-ALL-JET-ORDERS-TWO-SHIFTS-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-joint-rank-exact-all-jet-orders-two-shifts.mjs"
   ]
 }
