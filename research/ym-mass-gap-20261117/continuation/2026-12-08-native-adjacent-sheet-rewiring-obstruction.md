@@ -1,0 +1,59 @@
+# Adjacent-sheet rewiring can erase the complete native positive-frequency signal
+
+December 8, 2026 UTC · Track A C/D1. [Mixed two-sheet screening](2026-12-08-actual-wilson-two-sheet-biadjoint-screening.md) pays a genuinely mixed carrier. Can the same-word contraction be split into two carriers on adjacent lattice slices, as one might on a smooth connection, without changing the full native stress signal? For a class of exact shared-word identities the answer is **no**, in the original compact isotropic Wilson law and for the full signed, physically normalized source. We give a quantitative map from a signed family of such contractions to its retained conditional trace. This is a falsification of the proposed replacement; it is not an upper bound on the untouched trace or an identification of its particular hidden stencil coefficients.
+
+## 1. Growing family of actual neighboring thin strips
+
+Use the original periodic page, product probability Haar, and the genuine [positive physical Wilson transfer](https://bib-pubdb1.desy.de/record/396349). Select a straight spatial segment of fixed physical length, with n lattice edges along axis 1 and no wrap or stencil alias. In the open antipodal guard quadrant of the [signed source norm bound](2026-12-08-native-antipodal-guard-forward-bohr-bound.md), give it a common bottom time t0 and m tops t0+j, 1≤j≤m. Each G_j is the full spatial-temporal rectangular Wilson word with common bottom, two true temporal end connectors and the top segment; choose a common basepoint and consistent orientation. All loops and one-layer incident-face clearances fit the quadrant. In each top row mark its interior top edges at spatial parity j mod 2. No face contains two marked edges: the only candidate involving two rows is a temporal face with the same spatial edge at adjacent times, and its parities differ. Two distinct chosen collinear edges in the same row are never both in one face. Bottom and connector edges are unmarked. At each top there are k_j≥floor((n−2)/2) marked edges. In a nonaliasing quadrant this is possible for m of order 1/a, or for just the first two adjacent tops. Comparable fixed physical separations and beta=O(log(1/a)) are used only for the rate.
+
+Condition on all actual original links H not marked. The conditional Wilson law of the pivots is the product of the original single-link von Mises–Fisher laws, with arbitrary conditioned staples and concentrations at most 6 beta. Each word G_j traverses precisely its private marked set once (inversion is allowed) and all its other factors are now fixed. Thus the words are conditionally independent **given H**, although they use the same bottom and shared temporal connectors and the slices are not independent. Apply the [all-degree relative corridor theorem](2026-12-08-wilson-macroscopic-corridor-singlet-replacement.md#1-actual-conditional-holonomy-law) to each conditional word. Its density relative to Haar differs from one by at most delta=C exp[−c min_j k_j/(1+beta)] once min_j k_j/(1+beta)≥1. The conditional joint density relative to m independent Haar words differs from one by at most
+```
+eps = (1+delta)^m−1.
+```
+For delta≤1 this also controls the lower bound via 1−(1−delta)^m≤eps. Conditioning and the coefficient bounds are uniform in *all* exterior fields, not estimates on smooth or otherwise favored configurations. With m=O(a^(−1)) and beta=O(log(1/a)), eps tends to zero faster than any power of a. The conditional densities can be computed using the fixed loops and their one-layer staple halo, wholly inside the guard. The exterior marginal remains the actual Wilson marginal.
+
+## 2. Exact signed trace and off-diagonal budget
+
+For a finite highest-weight family n'≥1 define the real symmetric overlap
+```
+K_(n',ij)=chi_(n')(G_i^(-1)G_j)/(n'+1),
+K_(n',ii)=1.
+```
+These are gauge invariant at the common basepoint, not separate class averages along the loop. With the adjoint carrier n'=2, K is the exact Frobenius pairing of Ad(G_i)/sqrt(3) and Ad(G_j)/sqrt(3). Before any replacement the same-word contraction is 1 **pointwise** for every compact field. This is an allowed exact identity inserted into any native source, including the complete `Theta=alpha+a^(-4)b Psi` of the [pinned scalar family](2026-12-02-native-trace-single-scalar-section-and-coherent-calibration.md), without changing the source.
+
+Fix any real symmetric matrices C_(n')(H) measurable in the retained part of the guard, and put Q=sum_(n',ij) C_(n',ij) K_(n',ij). Both the number of rows and the finite set of highest weights may grow at the cutoff. Set
+```
+tau(H)=sum_(n') tr C_(n'),
+V(H)=2 sum_(n') sum_(i != j) |C_(n',ij)|²/(n'+1)² .
+```
+In the reference independent Haar law, E_g Q=tau and E_g Q²=tau²+V. The off-diagonal terms have zero mean. Products for two different unordered pairs vanish even if they share one word: integrate an exclusive Haar word first. For the same pair the relative word is Haar and character orthogonality gives delta_(n',n'') before dividing by the dimensions. Both orientations of an edge are equal, giving the factor two in the ordered sum. This proves the formula even for indefinite signed matrices and coherent exterior-dependent choices. It does not average out tau or decorrelate the exterior. Unlike an entry-by-entry method the error involves the off-diagonal square sum, not the sum of absolute coefficients. For the original conditional mean qbar=E_W[Q|H], the density estimate and Cauchy–Schwarz give
+```
+|qbar−tau| ≤ eps sqrt(tau²+V).
+```
+
+## 3. Same-period signed estimate on the actual native insertion
+
+Let F be the complete actual normalized fixed signed source packet in the first quarter, disjoint from the active pivots and with the original pads, and let H_K denote the full theta-half insertion of a mark K on that same page. Conditional integration of the internal pivots gives the **exact operator identity** H_(FQ)=H_(F qbar): test the kernel against arbitrary left and right functions on the unaltered cuts. F and the cut variables are H-measurable. The original Wilson interactions involving the active pivots are wholly inside that half, so its conditional density agrees with the one already derived from the original period. Equivalently use the exact conditional equality against the two boundary functions in the original reflection construction. The difference H_(FQ)−H_(F tau) thus equals the insertion of F times the real guard error qbar−tau, whose entire support fits the guard quadrant.
+
+Write W_f for the positive forward Bohr-window squared norm on half insertions from the antipodal-guard result, for a bounded nonnegative f supported in 0<omega≤Omega, actual short pad a h and original partition, with no common energy cut. That result, four-factor Hölder for the real signed guard error, and the above pointwise estimate imply
+```
+sqrt(W_f(H_(FQ)−H_(F tau)))
+ <= ||f||_inf^(1/2) exp(a h Omega/2) M4^(1/4)
+      eps ||sqrt(tau²+V)||_(L^4(original exterior)).
+```
+M4 is the **same repacked four-source norm of F** on ordered tails; the guard coefficients do not enter it. No replacement of a signed source by its absolute value or change of Gibbs period occurs. No estimate of a conditional exterior mean is inferred from a product of independent exteriors. Unbounded coefficients with the indicated L^4 envelope can be truncated at each fixed page and compared in this same norm. A polynomial envelope suffices for superpolynomial error at bounded frequency and polynomially weighted windows; any faster growth must pay the displayed prefactor. The reverse triangle inequality applies to the corresponding square-root window weights. In particular the exact conditional trace, not the rank of the coefficient matrix or the number of sheets, determines the leading replacement.
+
+## 4. A concrete failure of rewiring the complete normalized source
+
+Start with the exact (undressed) F, written F K_(2,11)=F. Rewire one occurrence of the word to the neighboring top, producing F K_(2,12). With a symmetric half coefficient on either orientation this has tau=0, V=1/9. Its square-root selected forward weight on the actual original page is at most the prefactor in section 3 times eps/3. This is legal even though the full thickness between the tops is **one time-lattice step**, and despite their shared base and common retained links. On prescribed smooth fields the closing rectangle for either of the first two tops is I+O(a): each constituent compact face is I+O(a²) and the thin strip has O(a^(-1)) faces, by telescoping its conjugated plaquettes. Thus the adjoint overlap of the two words tends to the same classical value one as the exact diagonal contraction. That classical comparison is not a valid replacement of the squared native signal in the actual Wilson law.
+
+Choose an undressed admitted native packet with a nonzero ordered positive-frequency anchor and any fixed bounded continuous f supported away from zero detecting its mass. Such a choice uses the [full ordered native Bohr comparison](2026-12-04-native-ordered-bohr-limit-fixed-frequency-certificate.md) and the previously assessed nonzero separated trace anchor, not an assumption of a physical gap. The source block may include its stated fixed guards; on a sufficiently large original period the additional physical h pad and antipodal quadrant still fit. The undressed square-root test then stays bounded below on the corresponding ordered tails, while the rewired one tends to zero. The replacement error relative to the undressed amplitude tends to **one**, by both triangle inequalities. In the multirow case the averages
+```
+Q_diag = (1/m) sum_i K_(2,ii) = 1,
+Q_cross = [m(m−1)]^(-1) sum_(i != j) K_(2,ij)
+```
+similarly retain all versus none of this anchored weight; the latter has tau=0 and V=2/[9m(m−1)]. No amount of extra independent sheets estimates the omitted scalar trace. Reflections retain the actual shared field inside each marked half, rather than silently assigning independent copies to repeated occurrences.
+
+The construction exposes a representation-level obstruction, not an assertion that the locally selected evaluator naturally uses these nonlocal words or that every proposed mixed factorization discards the same contribution. The leading term F tau is precisely the unpaid scalar; the argument supplies no ambient decay or moment for it. The smooth coherent comparison fails at bare physical normalization, and no raw perimeter amplitude is divided out. Haar orthogonality is kinematic and gives no distinction between gapped and gapless neutral sectors; Maxwell uses a different spectrum of the covariant transports, and hidden or log-soft neutral weights are not excluded. Renormalized loops are not covered by the same pointwise unit identity without an independent normalization budget. The first inverse-5/2 scalar moment and a common gap remain open. **Decision:** do not pursue more same-word→independent-sheet replacements as a route to D1 without paying the scalar trace. Pivot to an exact source-specific estimate on the retained scalar covariance or a controlled Ward/contact subtraction at physical scale, not a second auxiliary color bound.
+
+[Exact fixtures](verify-native-adjacent-sheet-rewiring-obstruction.mjs) check the conditional trace and Gram on 21 signed coefficient matrices over 290,304 proper signed-permutation samples (90 direct adjoint entry moment checks), 9,450 finite strip rows with 454,104 plaquette incidences and 8,775 adjacent pairs, and 44 exact product-difference comparisons. The finite rotation group reproduces the adjoint first and second entry moments used in this check; it is not a Wilson sampler or verification of every continuum irrep. Proof uses the analytic all-degree corridor input, Haar character orthogonality and the genuine signed half-operator comparison. Separate mathematical referee review pending.

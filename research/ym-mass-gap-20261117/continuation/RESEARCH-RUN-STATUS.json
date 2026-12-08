@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T13:15:43.906388+00:00",
-  "finished_utc": "2026-12-08T13:26:13.808Z",
-  "base_commit": "f37d6e1c069699431259c488264f5cb22dcb6b84",
-  "disposition": "advance",
-  "priority": "Track B — all shifts in two narrow widths and actual outer-shift gap",
-  "summary": "Proved exact ranks and neighbor-generated relations for all admissible consecutive shifts at J=1 and J=2. With three positions and minimal Taylor order the first homogeneous-gap quotient is exact at J=2m+2; it escapes neighboring pairs but can be realized entirely in the outer pair.",
-  "verification": "Characteristic-zero primitive, support and Taylor analysis; 26 independent raw rank comparisons with 2,540 columns, 36 literal integer gap witnesses including 18 outer-only, and 31,220 coefficient checks. Separate review pending.",
+  "started_utc": "2026-12-08T13:29:31.906883+00:00",
+  "finished_utc": "2026-12-08T13:33:49.754Z",
+  "base_commit": "1eafd6bf3dda51c6aada87a1db854fd14f29f75f",
+  "disposition": "falsified",
+  "priority": "Track A — source-preserving test of mixed-sheet rewiring (C/D1)",
+  "summary": "In the actual Wilson law, proved a signed conditional-trace formula for adjacent thin strips at fixed physical length and transferred it to the genuine original-period normalized native forward norm. An exact same-word identity keeps the anchored signal while rewiring one occurrence across a single mesh step loses all of it in the ordered limit.",
+  "verification": "Conditional diagonal/exclusive-pivot argument, all-degree Haar density and true signed operator comparison; 21 signed matrix fixtures with 290,304 exact finite evaluations, 9,450 strip rows (454,104 face incidences), and 44 exact product checks. Separate referee review pending.",
   "blockers": [
-    "Wider gap-free multi-shift kernel, quotient by all pair spans, outside direct cuts, full mixed rank and scientific originality unresolved. No physical mass-gap implication."
+    "The conditional scalar trace and ambient exterior means remain unpaid for the actual undressed source. No inverse-5/2 moment, physical threshold or gap follows."
   ],
-  "next_step": "Investigate the genuine three-way quotient modulo all pairs or obtain adversarial referee and theorem-level priority checks. Resume primary work on the normalized neutral stress response in the next substantive cycle.",
+  "next_step": "Pivot from shared-word rewiring to a source-specific bound on the exact retained scalar covariance or a rigorously controlled physical contact subtraction; continue substantive manuscript priority work on its existing track.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-RANK-NARROW-ROWS-ALL-SHIFTS-AND-OUTER-GAP-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-rank-narrow-rows-all-shifts-and-outer-gap.mjs"
+    "continuation/2026-12-08-native-adjacent-sheet-rewiring-obstruction.md",
+    "continuation/verify-native-adjacent-sheet-rewiring-obstruction.mjs"
   ]
 }
