@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T20:30:10.577871+00:00",
-  "finished_utc": "2026-12-08T20:34:02.936Z",
-  "base_commit": "780213760cadc643afedc571255fe2c70b9a19af",
-  "disposition": "advance",
-  "priority": "Track B — single simultaneous nine-cut quotient",
-  "summary": "A high pair-23 representation projection keeps the entire shifted image injectively. Its retained 45 bracket power separates it jointly from both opposite pair matchings; four triples and pair 23 vanish in that same band. This joins the two seven-range arguments without adding duplicate directions.",
-  "verification": "Characteristic-zero proof via exact divisor valuation, a fifth apolar jet, and finite Clebsch–Gordan arithmetic; 326 modular ranks, 15,458 row inputs, 1,975 spin checks, 18,635 support checks, 272 coordinate inversions. Separate mathematical referee pending.",
+  "started_utc": "2026-12-08T20:45:25.657425+00:00",
+  "finished_utc": "2026-12-08T20:48:00.712Z",
+  "base_commit": "840c791a8f6d3caaa38a8679717198dbe104f029",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — gapped rare hybrid endpoint",
+  "summary": "A three-state positive reversible transfer with a uniform physical gap, bounded heat trace, and actual vacuum and periodic local exponential moments still has a divergent hybrid likelihood moment. The missing return leg is quantitatively decisive at equal arcs.",
+  "verification": "Exact rate balance, spectral norm, periodic return and directed-path bounds; 594 chain, 500 outward-rounded 300-bit orbit, and 100 rare-event checks. Separate mathematical referee pending.",
   "blockers": [
-    "The complete 25-cut rank, constrained low-band overlap, and scientific priority remain open. This algebraic statement has no mass-gap implication."
+    "Actual Wilson hybrid tails, full native source localization and the inverse-5/2 moment remain open; the finite-state comparator rules out only an inference from marginal tails plus generic transfer properties."
   ],
-  "next_step": "Track A next: test actual hybrid tail or complete physical-source localization. Track B: determine which additional cut ranges survive this same high-band projection.",
+  "next_step": "Seek an exact source-local conditional bound using the actual Wilson field, or avoid this hybrid by using only the unmodified original-period normalized source.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-NESTED-HIGH-PAIR-QUOTIENT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-joint-nested-high-pair-quotient.mjs"
+    "continuation/2026-12-08-hybrid-rare-endpoint-gapped-obstruction.md",
+    "continuation/verify-hybrid-rare-endpoint-gapped-obstruction.mjs"
   ]
 }
