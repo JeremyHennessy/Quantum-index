@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T01:30:05.140Z",
-  "finished_utc": "2026-12-08T01:30:43.665Z",
-  "base_commit": "171afc6aea05fe15764e189e9c2d1091c21b4dde",
-  "disposition": "falsified",
-  "priority": "C/D1: paired-source visibility of the surviving quartic",
-  "summary": "In the infinite-volume vacuum Maxwell comparator, both the full Wilson-star homogeneous quartic and its rotational scalar projection have exact nonzero Wick-subtracted pairing with two normalized scalar action marks at any separated triangle. The frame difference and the one-marker pairing vanish.",
-  "verification": "Analytic curvature contraction and six-component Laplacian; 288 direct integer Wick-pairing checks at rational directions. Internal only.",
+  "started_utc": "2026-12-08T01:45:38.211Z",
+  "finished_utc": "2026-12-08T01:46:36.709Z",
+  "base_commit": "17f2479a84da70fa3abec68c1e1b51f61dc48e9e",
+  "disposition": "advance",
+  "priority": "C/D1: compact Wilson realization of a separated two-marker diagnostic",
+  "summary": "An actual fixed-boundary compact Wilson diagnostic has strictly negative two-marker response for any sufficiently large fixed triangle in sufficiently large boxes and then sufficiently large β. The ordered limit coefficient is −792/(π⁸|z−x|⁸|z−y|⁸).",
+  "verification": "Analytic compact finite-dimensional Laplace, monotone curl range projection, first-symbol error and Wick argument; 26252 exact affine/stencil checks. Internal only.",
   "blockers": [
-    "The complete interacting Wilson trace/source and original thermal-period pairing were not proved; no inverse-moment or spectral-gap conclusion."
+    "Ordered limits and a diagnostic source do not establish native original-period physical separation bounds, the inverse moment or mass gap."
   ],
-  "next_step": "Control the interacting joint outer means against both complete signed partners at fixed physical separation; the Maxwell comparator rules out one-marker orthogonality as sufficient.",
+  "next_step": "Return to the original periodic source and derive interacting control uniform in physical separation and refinement; the ordered open-box compact diagnostic is only calibration.",
   "evidence_paths": [
-    "continuation/2026-12-08-maxwell-second-wilson-star-two-marker-response.md",
-    "continuation/verify-maxwell-second-wilson-star-two-marker-response.mjs"
+    "continuation/2026-12-08-compact-wilson-second-star-two-marker-ordered.md",
+    "continuation/verify-compact-wilson-second-star-two-marker-ordered.mjs"
   ]
 }
