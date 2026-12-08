@@ -1,0 +1,27 @@
+# A relative logarithmic-degree elimination of unaligned Wilson links
+
+December 8 UTC · C/D1. The [frame obstruction](2026-12-08-wilson-scaffold-thermal-frame-obstruction.md) excludes direct unsigned transport to a flat connection. This note instead gives an exterior-uniform reduction of **complete signed source pairings** to finite local quaternion contractions in the original retained marginal, with error small enough for any prescribed polynomial physical multiplier at logarithmic coupling. This does not estimate the retained long-distance covariance.
+
+## Exact conditional replacement with controlled likelihood
+
+Take M active links in the original periodic compact SU(2) Wilson law, no plaquette incident to two active links. Let E retain every other link. Conditional on E the active links are independent and their densities with respect to probability Haar are proportional to exp(βS_e·q_e), with S_e the sum of six unit oriented staples and q_e a unit quaternion. No assumption on angles, common directions or regularity is needed; in particular S_e=0 is allowed. Put x_e=β(6+S_e·q_e)∈[0,12β]. Use the positive kernel P_K(x)=Σ_(k=0)^K x^k/k! and divide it by its exact conditional Haar integral. This changes only the active conditional law, not the actual marginal law of E.
+
+When K+1≥24eβ (e here is Euler's number),
+```
+1−2^(-K−1) ≤ exp(−x)P_K(x) ≤ 1  (0≤x≤12β).
+```
+Indeed the omitted relative tail is a Poisson upper tail, at most (ex/(K+1))^(K+1) by the exponential moment. With ε=2^(-K−1), the normalized one-link likelihood ratio lies in [1−ε,(1−ε)^(-1)]. Multiplication yields the total law ratio on the complete configuration in [(1−ε)^M,(1−ε)^(-M)]. Thus its deviation from one is at most δ=(1−ε)^(-M)−1≤4Mε for Mε≤1/4. This is a pointwise likelihood comparison in both directions on the exact original retained marginal. No bad-field exception or division by a staple length occurs.
+
+For F,G real, let c=F−EF,d=G−EG in the original law. Subtract the true covariance from the approximate covariance after centering at these *same* means. The difference is E[(R−1)cd]−E[(R−1)c]E[(R−1)d], where R is the normalized total likelihood ratio. Its absolute value is bounded by (δ+δ²)||c||₂||d||₂ in the original law. This also applies after multiplying F and G by their actual deterministic physical normalizations; there is no assumption that their coincident variances are regulator-uniform. In particular M≤4N⁴ and K=O(β+log N) suffice for any prefixed N^(-p) coefficient on these centered norms, even choosing p to pay a known polynomial sup bound for the full product. An arbitrary superpolynomial normalization is not paid by a fixed choice of the coefficient of log N.
+
+## What the algebraic representation includes
+
+If both full source stencils are disjoint on the active links, conditionally on E they are independent in both the actual law and its approximation. Their connected pairing is exactly that of their respective conditional means in the original marginal (the polynomial approximation affects the means, not this marginal). Each approximate mean of any finite polynomial stencil in those links is an explicit ratio of polynomial Haar contractions, including temporal terms and cross-products, not an unsigned sum of separate face prices. For a monomial the integrations separate, even moments on S³ are the sum of all index pairings divided by 4·6···(2k+2) at degree 2k, and odd moments vanish. This follows from the ordinary radial Gaussian representation and cancels no source term. Every denominator is at least one because P_K≥1 at its argument. The scalar kernel is gauge invariant; the integrated representatives preserve the gauge invariance and signs of the complete original stencil, regardless of frame choices.
+
+This is a different estimate from [fixed-depth interior staple moment elimination](2026-12-03-wilson-interior-staple-moment-elimination.md): that yields inverse-β linked moment expansions for special linear star marks; this pays mesh-polynomial absolute precision at logarithmic coupling, for arbitrary finite polynomial marks on conditionally independent selected links, without sign expansion. The exponential-series and sphere moment tools themselves are elementary; see [Abdelghani and Nissim](https://arxiv.org/abs/2309.07399) for classical lattice loop-equation context, not a priority claim.
+
+## Limits and decisive next test
+
+The finite-degree representative still has environment-dependent normalization, overlapping staple paths, and correlated exterior means. The bound is a controlled approximation, not a decay statement for those means or a uniform physical Bohr-window comparison. It cannot imply a gap, since the same truncation strategy applies to finite-dimensional massless compact comparators; it neither rules out Maxwell nor pays the log-soft or hidden-weight tests. Unlike an unscaled absolute thermal error, its precision can be chosen before a mesh limit with the multiplier visible. Next test a cancellation-aware connected expansion **after** normalized elimination: the first decisive hurdle is showing whether signed pair cancellations leave a summable interaction when local degrees grow as log N. Do not assume that positive conditional polynomials imply positive connected covariances.
+
+Verification: analytic Poisson and two-sided likelihood bound; separate fixtures check 14,641 sphere identities, 140 scaled Poisson tails and 4,851 centered covariance comparisons. Fixtures are not simulations of Wilson decay.

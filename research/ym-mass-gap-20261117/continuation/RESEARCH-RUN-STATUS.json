@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T06:45:18.316979+00:00",
-  "finished_utc": "2026-12-08T06:46:17.080Z",
-  "base_commit": "63372a4f088040d98ffa39e6e5dab562ec8f0b9a",
-  "disposition": "falsified",
+  "started_utc": "2026-12-08T07:00:06.969048+00:00",
+  "finished_utc": "2026-12-08T07:01:30.029Z",
+  "base_commit": "4fe22de8f1487b0cf0fb1eed49c18f730ae35cdf",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The actual thermal Wilson exterior forbids small unsigned flat transport discrepancy for two orthogonal axes simultaneously, even for globally optimized frames.",
-  "verification": "SO(3) transport and original-law conditional cap proof; 12,000 transport cases and 36,384 packing sites tested. No claim about signed dynamics.",
+  "summary": "Logarithmic-degree positive conditional elimination preserves the signed connected source to arbitrary mesh-polynomial accuracy in original centered norms, retaining the exact original exterior marginal without frame assumptions.",
+  "verification": "Analytic Poisson tail, likelihood and covariance proof; 14,641 sphere, 140 tail and 4,851 centered-pair fixture checks. Separate review pending.",
   "blockers": [
-    "Actual gauge-invariant centered signed source estimates and ambient low spectral weight remain unpaid."
+    "Normalized signed exterior means still have uncontrolled collective covariance; no physical low-frequency or inverse-moment bound."
   ],
-  "next_step": "Pivot from frame closeness to cancellation-aware actual source comparison; preserve both exterior contributions.",
+  "next_step": "Test whether the normalized eliminated source admits cancellation of the first connected interaction across retained link groups.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-scaffold-thermal-frame-obstruction.md",
-    "continuation/verify-wilson-scaffold-thermal-frame-obstruction.mjs"
+    "continuation/2026-12-08-wilson-positive-finite-degree-source-elimination.md",
+    "continuation/verify-wilson-positive-finite-degree-elimination.mjs"
   ]
 }
