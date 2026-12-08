@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-07T23:44:49.676Z",
-  "finished_utc": "2026-12-07T23:47:43.864Z",
-  "base_commit": "b7aea486e7e86d97b2db03d28b27a3ab37e1ea67",
-  "disposition": "advance",
-  "priority": "Track B: joint t,j supported rank at one actual shift",
-  "summary": "A single primitive polynomial generates every joint two-pole relation at fixed shift. Degree-gap erosion gives unequal opposing triangles, whose complete intersection yields the exact covered rank (T+1)(J+1)h minus T max(J−1,0) binom(q−s,2).",
-  "verification": "Characteristic-zero divisor, support and Hilbert proof; 187 raw rank systems with 26334 columns and 297 unequal-triangle rank comparisons.",
+  "started_utc": "2026-12-07T23:59:35.240Z",
+  "finished_utc": "2026-12-08T00:00:30.491Z",
+  "base_commit": "eda16c9a0cbb607dc007cd0631d2d6c07d9a1d67",
+  "disposition": "falsified",
+  "priority": "C/D1: second Wilson exterior counterterm on coherent curvature",
+  "summary": "Actual compact rooted target paths give an explicit leading coherent symbol. Uniform positive star averaging fails to remove its quartic, which is not a scalar function of total action density; the entire quadratic/quartic null space on this chart is the three-dimensional oriented cycle space.",
+  "verification": "Exact integer fixture passed 46055 assertions; distinct-plane monomials and the connected K4 incidence map prove the kernel. Internal checks only.",
   "blockers": [
-    "Several simultaneous shift families, overlap with outside direct cuts, and theorem-level originality remain open. Manuscript readiness B unchanged."
+    "Native signed physical trace overlap and actual interacting separated covariance of the exterior term remain unbounded."
   ],
-  "next_step": "Apply the independent W-elimination constraint to two adjacent shifts or test one genuine outside direct-cut intersection.",
+  "next_step": "Test whether a native Ward-consistent combination cancels the explicit non-scalar coherent star term at fixed separation, rather than dropping it from the complete source.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/JOINT-SINGLE-SHIFT-TWO-POLE-RANK-2026-12-07.md",
-    "continuation/manuscript-partial-color/verify-joint-single-shift-two-pole-rank.mjs"
+    "continuation/2026-12-08-wilson-second-star-coherent-symbol.md",
+    "continuation/verify-wilson-second-star-coherent-symbol.mjs"
   ]
 }
