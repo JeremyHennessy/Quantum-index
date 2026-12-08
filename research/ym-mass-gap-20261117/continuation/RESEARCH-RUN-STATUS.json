@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T09:30:23.470336+00:00",
-  "finished_utc": "2026-12-08T09:32:28.334Z",
-  "base_commit": "84894ec8b12f5d0ef8057877ab5f384bc026fbba",
+  "started_utc": "2026-12-08T09:45:31.226691+00:00",
+  "finished_utc": "2026-12-08T09:47:21.831Z",
+  "base_commit": "000cc835ed49572311bff6828a49f3a503aa2410",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "The original Wilson fixed-cavity expectation of the thermal cubic commutator equals a specified determinant of exterior harmonic means up to O(β^-1/2) in ambient Lp. Local fluctuation contractions cancel, but the coherent boundary determinant need not.",
-  "verification": "Exact quaternion identity, conditional moment comparison and Wick contraction; 3,840 path/sign, 3,840 remainder and 3,840 gauge checks, 61,440 integer nodes. Separate mathematical review pending.",
+  "summary": "On growing microscopic Wilson cavities the transported curvature cubic has a vanishing thermal retained-mean covariance controlled by O(τ log²(e/τ)), plus explicit original-law conditional fluctuation terms; it is not a physical-distance bound.",
+  "verification": "Uniform signed chart moment comparison, exact independent-color cross contraction, 3,298 diagram and rare-scale checks. Separate mathematical review pending.",
   "blockers": [
-    "Ambient covariance of retained exterior determinants, directional gradient component and full normalized trace are unpaid."
+    "Decay of the retained determinant covariance at physical coupling and separation; full native trace normalization and direction term; first inverse moment."
   ],
-  "next_step": "Attack a cancellation or quantitative spatial bound for the determinant of actual exterior harmonic means, retaining the physical normalization.",
+  "next_step": "Seek a Wilson-specific separated covariance identity at physical amplification rather than another microscopic exponent.",
   "evidence_paths": [
-    "continuation/2026-12-08-compact-wilson-cubic-harmonic-projection.md",
-    "continuation/verify-compact-wilson-cubic-harmonic-projection.mjs"
+    "continuation/2026-12-08-growing-wilson-cavity-cubic-ambient-covariance.md",
+    "continuation/verify-growing-wilson-cavity-cubic-ambient-covariance.mjs"
   ]
 }
