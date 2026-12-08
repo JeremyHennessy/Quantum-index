@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T18:44:58.069628+00:00",
-  "finished_utc": "2026-12-08T18:47:02.018Z",
-  "base_commit": "d35b1c82579b79e1a236aaaf6c529b8e0b736d1c",
+  "started_utc": "2026-12-08T18:59:38.656995+00:00",
+  "finished_utc": "2026-12-08T19:03:07.770Z",
+  "base_commit": "8166a3e7325edf51f603b43ac601a218c382040e",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual marked-pivot and retained exterior score",
-  "summary": "Proved superpolynomial fixed-physical conditional linear and mixed Wilson score responses for guarded packets. The original-period signed comparison retains the exact exterior term, equal to the unchanged guard insertion times the deterministic reference coefficient in that case.",
-  "verification": "Actual Wilson conditional normalization, noncommuting signed convolution with nominal central clean factors; 36 configurations, 111,456 exact enumerations, 744 word inequalities and independent derivative agreement. Separate internal referee pending.",
+  "priority": "Track B — characteristic-zero mixed-cut overlap",
+  "summary": "A single nested four-plus-two collision preserves the full shifted coupled bracket image modulo the joint sum of four triple and three pair soft ranges, including both previously separate triples. The full union is not paid.",
+  "verification": "Characteristic-zero independent residues, exact diagonal weight bounds and support degree caps; 3,000 leading-value/order checks, 2,000 identities, 15,000 bracket orders and 4,359,663 support checks. Separate internal mathematical referee pending.",
   "blockers": [
-    "The unchanged native stress and retained exterior-mean covariance are not bounded. The first inverse spectral moment and physical mass gap remain open."
+    "An explicit omitted pair singlet has order 64m; full outside-span rank and originality are unresolved. The physical trace target and mass gap are unchanged."
   ],
-  "next_step": "Use a genuinely source-specific magnetic or noncontact inequality on the retained score paired with the unchanged second source, not more guard variation.",
+  "next_step": "Primary Track A: a source-specific physical-scale covariance or noncontact bound. Track B: compare actual crossing leading-residue subspaces, not simple addition of moduli.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-guard-pivot-mixed-response.md",
-    "continuation/verify-wilson-guard-pivot-mixed-response.mjs"
+    "continuation/manuscript-partial-color/NESTED-FOUR-PLUS-TWO-COLLISION-2026-12-08.md",
+    "continuation/manuscript-partial-color/verify-nested-four-plus-two-collision.mjs"
   ]
 }
