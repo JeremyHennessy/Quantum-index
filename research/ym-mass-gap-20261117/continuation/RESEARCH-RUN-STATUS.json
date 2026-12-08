@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T22:30:39.127170+00:00",
-  "finished_utc": "2026-12-08T22:31:04.107Z",
-  "base_commit": "ae7750af64c1d0b59ffa2c60bd5f1395439e180f",
-  "disposition": "advance",
-  "priority": "Track B — actual mixed-cut rank across one I–J pair",
-  "summary": "The complete shifted image is injective modulo the high-23 kernel and the joint soft pairs 45 and 02. This pays seven actual ranges together, including the four I-triples, but does not add a twelfth to the earlier separate eleven-cut quotient.",
-  "verification": "Characteristic-zero local triple/double-diagonal proof with 100 exact scaling margins, 6,000 corner checks, 2,015 chart identities, 2,160 monic truncations and 1,920 negative controls. Separate internal mathematical referee and originality determination pending.",
+  "started_utc": "2026-12-08T22:44:54.505023+00:00",
+  "finished_utc": "2026-12-08T22:45:21.287Z",
+  "base_commit": "95e7dbf115216fae777bcc0b0493b29f36c16172",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — connected common-endpoint covariance under the actual Wilson law",
+  "summary": "Connected subtraction does not erase the tested common endpoint sector: genuine Wilson conditional tilt zeros approach a fixed imaginary Bessel zero after scaling by channel count, with explicit 1/(2k) relative shift. Higher connected coefficients survive with relative control in a specified resolved signed-source regime. This is not a statement about bare physical energies or about the untouched stress source.",
+  "verification": "Exact conditional quaternion and cumulant reduction, uniform complex remainder and Rouche proof; 322 moment, 90 independent cumulant, 90 lower, 179 ODE, 1,350 finite-product and 1,160 shift checks. Primary Bessel formula verified. Separate referee pending.",
   "blockers": [
-    "The cross-cut quotient is not yet combined with the other I-pair ranges. Both 02 and 12 together already contain the shifted family. Track A normalized stress-trace weighted sum and physical propagation remain open."
+    "The actual source coefficients or native scalar/exterior covariance are still unknown. Auxiliary tilted partition zeros are not physical spectral singularities and do not imply a gap."
   ],
-  "next_step": "Return to Wilson-specific neutral propagation on Track A; on Track B find an exact compatible joint quotient or necessary intersection, without adding separate ranks.",
+  "next_step": "Seek a native mechanism controlling the scalar connected remainder that persists after real shared endpoints, rather than screening independent sheets or adding more parallel corridors.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CROSS-PAIR-TRIPLE-DIAGONAL-QUOTIENT-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-cross-pair-triple-diagonal-quotient.mjs"
+    "continuation/2026-12-08-wilson-neutral-bundle-connected-zeros.md",
+    "continuation/verify-wilson-neutral-bundle-connected-zeros.mjs"
   ]
 }
