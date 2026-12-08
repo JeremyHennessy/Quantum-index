@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T23:30:24.197333+00:00",
-  "finished_utc": "2026-12-08T23:30:49.197Z",
-  "base_commit": "124ada746f3ebe79cdc28aa0e1144a8294561161",
+  "started_utc": "2026-12-08T23:45:47.068726+00:00",
+  "finished_utc": "2026-12-08T23:46:14.412Z",
+  "base_commit": "f571c52e2d5b97c3aa5aacfef672c8c28c26bb26",
   "disposition": "advance",
-  "priority": "Track A C/D1 — bounded value versus fourth-moment derivative",
-  "summary": "A specific invariant Gram projection removes common-endpoint dependence in the reference law and up to the exact original Wilson conditional density error. Its actual private-link derivative has no fourth moment. Any smooth approximation on these same variables with L4 value error η costs cη^(-1/3) derivative norm; the displayed regularization attains that exponent. This does not identify or replace the original native trace.",
-  "verification": "Original-law transfer, exact sphere projection, analytic gradient and spherical shell lower bound; 12,943 rational projection identities, 81 polar moments, 142 limit tests, 710 angular identities and 213 scale comparisons. Separate referee pending.",
+  "priority": "Track A C/D1 — regular many-anchor scalar variance",
+  "summary": "A smooth ratio-of-sums Wilson diagnostic removes the former fourth-norm derivative obstruction and controls the collective derivative. Conditional angular cancellation gives a sharp O(1/k) quadratic residual and a signed-source bound for an explicit guarded dressing, with original exteriors, denominator and common energies preserved. The complete unmodified native trace is not identified by this comparison.",
+  "verification": "Exact quaternion radial and conditional angular law, uniform negative moments, genuine link differentiation and original norm comparison. 81 radial, 4,497 tensor, 2,998 angular, 15,749 private derivative and 1,499 collective checks. Separate referee pending.",
   "blockers": [
-    "The selected native stress observable has not been represented by a sufficiently regular neutral probe. Weighted stress-trace inverse moment and physical threshold unresolved."
+    "Neither the selected native trace nor its missing inverse-5/2 moment is bounded. The algebraic rate cannot absorb an unspecified physical source coefficient, and the guard does not by itself prove a gap."
   ],
-  "next_step": "Test a smooth many-anchor normalized covariance with a real source-weighted value/variance comparison, without treating it as the original trace.",
+  "next_step": "Seek a genuine native low-energy source term with compatible conditional angular structure or a rigorous obstruction to that representation; continue independent manuscript review.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-neutral-gram-derivative.md",
-    "continuation/verify-wilson-neutral-gram-derivative.mjs"
+    "continuation/2026-12-08-wilson-many-anchor-neutral-variance.md",
+    "continuation/verify-wilson-many-anchor-neutral-variance.mjs"
   ]
 }
