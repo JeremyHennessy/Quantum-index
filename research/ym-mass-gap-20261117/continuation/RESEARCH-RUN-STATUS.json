@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T00:45:40.629Z",
-  "finished_utc": "2026-12-08T00:47:04.576Z",
-  "base_commit": "7bbf6408e282d46cc0ea72220263cc3ae0e1ea58",
+  "started_utc": "2026-12-08T00:59:55.796Z",
+  "finished_utc": "2026-12-08T01:00:49.109Z",
+  "base_commit": "3a7869001144cb97fabcb9bb5cafa7d3d0aa3093",
   "disposition": "advance",
-  "priority": "Track B: actual rank across shifts and all t layers",
-  "summary": "A primitive exact divisor and sheared support bounds count the full fixed-j rectangular t,k span. Two adjacent shifts are direct, while from three shifts the exact loss is T(d−1) binom(q−s,2).",
-  "verification": "Characteristic-zero primitive-divisor and degree argument with prior unequal-triangle Hilbert theorem; 220 independently constructed raw modular systems, 29700 coefficient columns.",
+  "priority": "C/D1: actual exterior projection of the retained Wilson insertion",
+  "summary": "Releasing one further adjacent outer link removes its innovation exactly in the separated signed pairing, but not the coherent quartic. The true marginal Gaussian Schur variance is 204/1189, and the explicit projected polynomial has actual-law O(β⁻¹) norm error.",
+  "verification": "Exact compact four-link geometry, joint conditional expansion with original-law tails, and 6260 exact Gaussian/geometry arithmetic assertions; internal only.",
   "blockers": [
-    "Simultaneous variation of both pole layers and shifts, outside direct cuts, complete 25-cut rank, and originality remain open. Readiness B."
+    "No physical-distance suppression of the correlated exterior means, no full D1 moment, no gap."
   ],
-  "next_step": "Prove a simultaneous support-preserving division including the B relation, or find an obstruction preventing the three solved faces from determining joint t,j,k rank.",
+  "next_step": "Control the interacting joint outer means at physical separation rather than iterating fixed-link projections; the latest projection rules out local smoothing alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ALL-T-LAYERS-CONSECUTIVE-SHIFT-RANK-2026-12-08.md",
-    "continuation/manuscript-partial-color/verify-all-t-layers-consecutive-shift-rank.mjs"
+    "continuation/2026-12-08-wilson-second-star-exterior-link-projection.md",
+    "continuation/verify-wilson-second-star-exterior-link-projection.mjs"
   ]
 }
