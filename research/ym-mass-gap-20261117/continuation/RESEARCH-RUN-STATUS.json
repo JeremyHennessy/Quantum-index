@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T08:00:07.436100+00:00",
-  "finished_utc": "2026-12-09T08:05:03.194Z",
-  "base_commit": "278297b7097120cda09c36ba85871fef91af67cb",
+  "started_utc": "2026-12-09T08:15:29.106931+00:00",
+  "finished_utc": "2026-12-09T08:19:13.569Z",
+  "base_commit": "89e8897f1403a9fe3aebbea1378d8d02b495190f",
   "disposition": "advance",
-  "priority": "Track A C/D1 — signed nonflat Wilson layer and partial exterior-mean control",
-  "summary": "Derived the exact signed transported-wire conditional connected response with both adjacent Wilson transports and the original normalizer. In the genuinely nonflat sector beta·sum squared transported log norms <=1, showed order-B stability of the actual thermal plaquette packet means and connected covariances. A flat toron forces B to grow as beta·N at fixed physical side and already produces a nonzero exact leading signed connected coefficient at fixed finite N.",
-  "verification": "Internal analytic checks plus 336 exact component-versus-wire coefficients, 1008 derivative checks, 336 gauge checks, 2304 symmetry conjugations, 1020 scaling checks and 4 leading-cycle checks. Compared primary untwisted wire construction. Independent referee pending.",
+  "priority": "Track B — crossing partial-color rank: classical geometry priority and exact nonimplication",
+  "summary": "Separated prior bending and Toeplitz geometry from exact rank. Proved zero shared-spinor intersection at finite quarter cutoff, but positive phase-space overlap and a cubic family of near-common directions (eigenvalues near one, never one) on explicitly regular near-equilateral sequences. A single-cut classical/quantum volume match does not rescue the crossing case.",
+  "verification": "Reconstructed precise primary smoothness/parity, Casimir and symbol-trace assumptions. 2144 exact closing-normalization integrations, 8512 wall checks, 61180 exact degree checks, 228 lattice cable fixtures and three-resolution quadrature. Independent mathematical referee pending.",
   "blockers": [
-    "No actual typical-exterior control of the full-frame norm or its weighted exceptional complement; microscopic flatness is insufficient.",
-    "No bound on native stress-trace normalized two-marker propagation, physical inverse-5/2 moment, or common threshold."
+    "Full saturated simultaneous rank and exact equal-side sharp-limit spectral law not established; original theorem priority and readiness B unchanged.",
+    "Track A's physical stress moment and ambient neutral propagation remain open."
   ],
-  "next_step": "Use the exact signed normalized marker expression to attack genuine winding/curvature transport beyond the small global twist sector; retain normalization, single marks, correlated exterior and conditional connected arms.",
+  "next_step": "Return primary Track A to normalized signed two-marker control beyond small global twists; for the next manuscript batch use exact joint cap/rank algebra, not classical volumes or a uniform angle.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-transported-wire-response.md",
-    "continuation/verify-wilson-transported-wire-response.mjs"
+    "continuation/manuscript-partial-color/CROSSING-POLYGON-OVERLAP-PRIORITY-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-crossing-polygon-overlap.mjs"
   ]
 }
