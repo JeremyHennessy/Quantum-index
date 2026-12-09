@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Exact unequal nine cuts:** [Mixed suffix rank](UNEQUAL-NINE-CUT-SUFFIX-RANK-2026-12-09.md) uses the prior arbitrary four-label three-point saturation to prove simultaneous additivity in the three true private suffixes. All six carriers may differ; the sufficient global margin is 2 min(n)−max(n)−3K≥4. Equal labels now reach cutoff ratio 1/3 along admissible sequences, where the inherited cubic twelve-cut result gives survivor upper bound 433/648. Frozen manuscript/readiness B and full-family exact rank unchanged.
+
 - **Repeated midpoint priority and scope:** [Primary-source audit and weighted extension](REPEATED-MIDPOINT-DISSEMINATION-PRIORITY-2026-12-09.md) cover varying face masks and overlap at the actual kinetic cut. The exact positive model separates single-mark laws (identical on every period) from repeated costs, even with identical unmarked dynamics and a bounded partition. No dense low-color deletion, typical neutral decay, separate referee or readiness upgrade.
 
 ## Current research checkpoint — December 9 afternoon

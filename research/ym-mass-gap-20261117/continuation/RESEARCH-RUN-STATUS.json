@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T23:00:15.893Z",
-  "finished_utc": "2026-12-09T23:02:55.906Z",
-  "base_commit": "59ca279076d889358c601d23d18eeb98b0422ec7",
+  "started_utc": "2026-12-09T23:15:51.951Z",
+  "finished_utc": "2026-12-09T23:18:22.661Z",
+  "base_commit": "ed84bd1fcc258f529b2399a84612749646de9dea",
   "disposition": "advance",
-  "priority": "Track A C/D1: test the typical retained low-curvature neutral channel in an actual interacting compact Wilson comparator",
-  "summary": "An increasing physical magnetic tilt in the Wilson square drives the raw curvature to zero. The normalized magnetic score has a uniform fourth Gibbs moment after the mesh limit, yet carries nonzero soft weight even restricted to a fixed cap of scaled curvature. The Dirichlet oscillator gives explicit limiting all-energy lower weight 1/(8 L^2).",
-  "verification": "Analytic zero-extension min-max and heat-tail proof, full actual normalized fourth-moment integration by parts, exact Hermite sum; 224 rational sums, 400 ladder checks, twelve finite pinning and twelve actual Wilson mesh diagnostics. Independent referee pending.",
+  "priority": "Track B B1/B2: remove equal-label symmetry from the actual mixed nine-cut rank theorem",
+  "summary": "The exact binary three-point saturation yields a mixed rank on high suffix rows without a swap of unequal carriers. Actual three-group private row supports yield exact selected nine-cut rank for six generally unequal labels under 2m\u2212M\u22123K\u22654. Equal labels reach ratio 1/3 within the margin; the inherited cubic twelve-cut upper bound lowers the all-cut survivor ceiling there to 433/648.",
+  "verification": "Internally reconstructed three-range quotient, CG stride/parity, simultaneous private support and inherited cross geometry; 2049 exact binary ranks (1516 oversubscribed), 15012 actual suffix blocks and 210 triple sums. Separate theorem referee needed.",
   "blockers": [
-    "Anisotropic fixed square and magnetic derivative, not the actual full four-dimensional stress source under the isotropic refining law. No physical coverage of residual interacting exterior means.",
-    "No inverse-5/2 moment, existence theorem or common mass gap. Frozen manuscript/readiness unchanged."
+    "All-split triple and other crossed pair contributions remain unpaid; no full-family exact rank or priority certification.",
+    "No physical energy consequence or change to the native stress moment, frozen manuscript, readiness B, or mass-gap claim."
   ],
-  "next_step": "Pivot from general small-curvature/rare-cut mechanisms to a property of the complete selected signed Wilson stress; take a distinct core manuscript review batch before another related comparator.",
+  "next_step": "Referee the unequal suffix extension separately and test whether an all-split triple can add an independent rank in compatible private supports; Track A next still needs complete source-specific retained dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-pinned-typical-neutral-oscillator.md",
-    "continuation/verify-wilson-pinned-typical-neutral-oscillator.py"
+    "continuation/manuscript-partial-color/UNEQUAL-NINE-CUT-SUFFIX-RANK-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-unequal-nine-cut-suffix-rank.py"
   ]
 }
