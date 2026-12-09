@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T23:56:29Z",
-  "finished_utc": "2026-12-09T00:00:38.196Z",
-  "base_commit": "8c43cbb3cd9feca830ae0e6c58447eb439d0c00a",
+  "started_utc": "2026-12-09T00:00:47.800129+00:00",
+  "finished_utc": "2026-12-09T00:01:50.329Z",
+  "base_commit": "4fd086c83dfbaf16b26e021d04f99be429101ac7",
   "disposition": "advance",
-  "priority": "Track B — simultaneous mixed-cut rank",
-  "summary": "The existing two dual line factors pay all six crossings from 2/3 to 0/4/5 along with the prior local cuts, giving one characteristic-zero exclusion against 17 actual ranges. Adding 12 to that span has a positive cubic rank increment, but it cannot join the zero-intersection statement. No physical mass threshold or originality claim.",
-  "verification": "Derived all three high-band directional powers, checked the exact five dual incidences, unit inversion and prior quotient dependencies. Executed Node: 5250 translated point jets, 6144 dual comparisons, 15466 inverse-jet coefficients and 1400 margins. Separate referee pending.",
+  "priority": "Track B — exact cap-envelope audit of the 17-cut proof",
+  "summary": "The simultaneous 17-cut argument survives an independent exact coefficient count. The high-band enlarged quotient codimension is binom(p−L0+1,2) per layer. Inserting the endpoint-1 cap removes a cubic number of the test directions on the growing progression, explaining why the 17-cut argument cannot just be extended by one more dual factor. This is not the rank of an actual unresolved cut.",
+  "verification": "Checked all previous new blobs and frozen manuscript. Differential adjunction and unique factorization give exact enlarged annihilators. 432 small counts, 82215 coefficient positions and 2080700 layer terms over 100 growing grades independently match the closed formula. Separate mathematical referee pending.",
   "blockers": [
-    "Six mixed triples and two 1-endpoint pairs are still outside the proved zero-intersection quotient; full rank and originality remain open.",
-    "The complete normalized native source and its missing inverse 5/2 moment are still unbounded."
+    "The remaining actual high-band interactions of six mixed triples and two endpoint-1 pairs require a different quotient; full rank and originality remain unresolved.",
+    "The complete physical trace has no proved inverse-5/2 moment or mass threshold."
   ],
-  "next_step": "Return to Track A and look for an actual Wilson identity binding the retained native low-energy trace to the controlled angular structure; for Track B the remaining mixed cuts require an independent quotient.",
+  "next_step": "Return to Track A: seek a specific nonflat Wilson identity for the actual retained normalized source, not another generic guarded observable.",
   "evidence_paths": [
     "continuation/manuscript-partial-color/SEVENTEEN-CUT-DUAL-JET-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-seventeen-cut-dual-jet.mjs"
+    "continuation/manuscript-partial-color/HIGH-BAND-ENDPOINT-CAP-BUDGET-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-high-band-endpoint-cap-budget.mjs"
   ]
 }
