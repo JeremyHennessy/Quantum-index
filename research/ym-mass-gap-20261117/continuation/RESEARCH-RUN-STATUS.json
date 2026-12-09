@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T01:59:23.729687+00:00",
-  "finished_utc": "2026-12-09T02:01:45.369Z",
-  "base_commit": "1f0af0484f9f2300462acaa137d71518a41ee899",
+  "started_utc": "2026-12-09T02:14:34.645194+00:00",
+  "finished_utc": "2026-12-09T02:16:59.839Z",
+  "base_commit": "214aed9e95b41773c7c9f9fc6e3f8bf3ca02f165",
   "disposition": "advance",
-  "priority": "Track A B/C/D1 — actual blocking, normalized signed source and connected neutral predictors",
-  "summary": "Exact terminal and vacuum push imply the original normalized source is a posterior conditional mean. The actual final SU(2) penalty-noise filter is injective on the signed predicted law and multiplies disjoint neutral spin-network connected covariance by explicit positive factors, tending to one in bounded link-Casimir sectors at strong penalty. This locates any suppression before the final independent noise.",
-  "verification": "Pinned exact history/step/price equations, Schur/Peter–Weyl and Gamma-weight comparison proofs. Independent series versus quadrature: 384 comparisons and 9,216 product checks; max 1.12e-14. No independent referee or Lean replay.",
+  "priority": "Track B — separate simultaneous true mixed matchings in the high opening quotient",
+  "summary": "A two-center jet determinant factors exactly as the center difference to the (D+1)^2 power times a positive binomial path minor. The two enlarged actual mixed-triple matching images therefore inject jointly modulo the high 45 opening alone across the narrowed growing 23 band. Does not absorb the other retained cuts or alter the frozen manuscript.",
+  "verification": "Characteristic-zero Möbius triangularity, sign-canceling nonintersecting paths, exact spinor linkage; 1,771 exact factorizations, 66 low-degree controls and 565,700 growing margins executed. Separate mathematical referee and originality review pending.",
   "blockers": [
-    "The correlated latent predictions and tag cancellation have not been bounded at fixed physical distance or arbitrary terminal refinement.",
-    "Link Fourier labels do not identify physical transfer energies. The inverse-5/2 moment and common mass gap remain open."
+    "Cancellations with the other retained cut ranges are not controlled; no 21- or 25-cut rank claimed.",
+    "This representation result does not constrain normalized physical stress or the mass gap."
   ],
-  "next_step": "Find an interacting bound for the actual correlated Q law with shared site tags and connector response; test whether a lower or upper neutral estimate survives patch growth without putting a product law on Q.",
+  "next_step": "Determine whether the two-center jet injection survives quotienting by the actual retained crossing pair ranges; otherwise pivot the manuscript geometry instead of spending more degree on dual products.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-block-penalty-noise-injective.md",
-    "continuation/verify-wilson-block-penalty-noise-injective.mjs"
+    "continuation/manuscript-partial-color/TWO-MATCHING-MIXED-TRIPLE-JETS-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-two-matching-mixed-triple-jets.mjs"
   ]
 }
