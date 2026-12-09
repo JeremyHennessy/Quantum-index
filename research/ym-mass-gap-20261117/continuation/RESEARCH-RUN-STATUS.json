@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T18:06:29.994Z",
-  "finished_utc": "2026-12-09T18:20:58.014Z",
-  "base_commit": "4dc83d944af037a8d087a699259ebafcd03cbae8",
+  "started_utc": "2026-12-09T19:00:14.977Z",
+  "finished_utc": "2026-12-09T19:03:50.553Z",
+  "base_commit": "c64b0096e5f1da79d9c2b2d53eb9290461e5da7a",
   "disposition": "advance",
-  "priority": "Track A D1/C — close lag-tuning route for magnetic high-intermediate weight",
-  "summary": "Sharp original-period increment growth and a two-level optimum show no hard-edge improvement from longer lag using only a one-step budget. Actual SU(2) geometry supplies a local second-action-moment bound.",
-  "verification": "Analytic hyperbolic convexity/concavity, original spectral positivity, SU(2) quaternion trace identity and 18,845 diagnostics. Independent referee pending.",
+  "priority": "Track A D1/C — pay the entire convergent odd magnetic remainder through a local original-period comparison",
+  "summary": "A positive single-step frequency filter and reciprocal-log symmetry give a quadratic mesh detuning gain for every odd banded coefficient. All removed interactions, including interior excursions, are bounded by the original Wilson increment with explicit period and amplitude dependence.",
+  "verification": "Analytic bounded relative log expansion, reciprocal identity, weighted Hilbert–Schmidt argument and 621 finite diagnostics; independent referee pending.",
   "blockers": [
-    "Original normalized stress bridge and hard-edge control beyond one-step thermal moments remain unpaid.",
-    "No inverse-5/2 moment, threshold or mass gap."
+    "Original source-normalized hard debit and the complete signed native midpoint plus retained bridge remain uncontrolled.",
+    "This estimate implies neither the inverse-5/2 moment, a common threshold, nor the mass gap."
   ],
-  "next_step": "Pivot from lag tuning to native source-specific spectral complement or complete stress cancellation.",
+  "next_step": "Find a genuine source-specific cancellation or a shell-weighted bound for the charged complement of the actual signed native bridge.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-time-increment-sharp.md",
-    "continuation/verify-wilson-time-increment-sharp.mjs"
+    "continuation/2026-12-09-wilson-magnetic-all-odd.md",
+    "continuation/verify-wilson-magnetic-all-odd.mjs"
   ]
 }
