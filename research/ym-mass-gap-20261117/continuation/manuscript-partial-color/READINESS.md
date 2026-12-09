@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 9 UTC: exact scope of prior site-seam measurements
+
+The [Draper–Gupta/Balaji/reflection-positivity comparison](SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md) identifies what is established or direct: single-insertion seamed readouts, including their recoupled-basis adaptation, and ordinary dissemination. On a genuine fixed-label gauge-invariant sector, two abstract positive transfers agree on every fixed-basis probability and spectrum at every period but give opposite cross-cut low-band overlap. A separate same-period example distinguishes a site seam from the kinetic midpoint. This supports a substantive distinction for the frozen Wilson band/signed estimates, not a priority certificate. Originality remains unresolved; readiness B and frozen manuscript unchanged.
+
 ## December 8 late evening (December 9 UTC): nineteen-cut restricted family and two-center jet determinant
 
 The [nineteen-cut theorem](NINETEEN-CUT-MIXED-TRIPLE-2026-12-09.md) gives trivial intersection of the narrowed shifted family F_- with one sum of 19 actual ranges, retaining shifts in [-m,-m/2] and a positive cubic dimension. The full original family remains qualified by the 17-cut theorem. The restricted 19-cut result includes pair 02; because F_- is contained in P02+P12, adding pair 12 increases the tested sum's rank by at least dim F_- but cannot preserve disjointness from a nonzero F_-. Do not interpret these counts as progress percentages or combine separate quotients. Pair 13 and the four remaining complementary triples still need genuine intersection/quotient control. Separate mathematical review pending.

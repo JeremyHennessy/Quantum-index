@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T02:45:25.017713+00:00",
-  "finished_utc": "2026-12-09T02:48:11.969Z",
-  "base_commit": "2a3c6e22c8814cd2053857c06e7224c620301e31",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — original interacting covariance after exact conditional cone separation",
-  "summary": "The full two-copy isotropic Wilson action admits exact affine parity-bridge weights for the remaining covariance of disjoint real insertions. Two near-flat periodic representatives give order-one conditional transfer for unaligned link swaps, while gauge-aligning the same pure-gauge replica makes the selected bridge vanish. One-copy small curvature therefore cannot supply uniform unaligned conditional suppression.",
-  "verification": "Current head, original charter, operating guide, live register, readiness and frozen bytes checked. Exact signed affine parity expansion, entire periodic Wilson coefficient calculation, and independent path lower bound; 4,704 exact Walsh sums, 344,432 affine checks, 524,286 private-spectator controls, 12 rational link checks, 13 path checks, 82,944 full periodic plaquette checks. Internal reconstruction, not separate peer or referee review.",
+  "started_utc": "2026-12-09T03:00:38.015752+00:00",
+  "finished_utc": "2026-12-09T03:03:40.747Z",
+  "base_commit": "7aabbfc63a65dac82c8e185c9f85256d5baccb57",
+  "disposition": "advance",
+  "priority": "Track B B2 — exact prior-art comparison for frozen Wilson proper-color deletion",
+  "summary": "Reconstructed primary site-seam and dissemination results. Identical full fixed-basis probabilities and uncompressed spectra at every period need not determine cross-cut deletion: an actual gauge-invariant fixed-label sector admits two abstract positive transfers with overlap zero versus one. Site and kinetic-midpoint seam expectations also differ even when the projector commutes with the kinetic operator.",
+  "verification": "Read exact HEAD, controlling guide, charter, live register, frozen proof, current readiness and prior referee. Audited Draper–Gupta equations 38–54, Balaji et al. §2.2 and Biskup–Chayes–Starr Theorem 2.4. Derived band nonimplication and four-carrier reduced marginal independently; exact fixtures covered 64 carrier dimensions, 1,431,040 marginal entries, 28 identities, 126 band-period and 320 site/midpoint checks. No separate referee or externally certified originality.",
   "blockers": [
-    "The example is conditional; no claimed positive original-law probability uniform in refinement or ambient covariance bound.",
-    "Actual physically normalized stress source, high common physical energies, inverse-5/2 and dense-family gap remain unpaid."
+    "Fixed-basis counterexample is not an actual Wilson transfer; marked Wilson dynamical bounds remain essential. Readiness B and the frozen manuscript are unchanged.",
+    "Common-kernel and moved-cut rank priority still require their separate exact-invariant literature comparison. Track A stress moment and mass gap remain open."
   ],
-  "next_step": "Abandon unaligned uniform contraction. In the next primary pass use a gauge-invariant original-period signed transfer or quantify actual source-weighted gauge alignment; continue the separate manuscript referee/priority queue.",
+  "next_step": "Return to primary interacting gauge-invariant stress propagation; in the next manuscript batch compare the retained common-kernel/rank theorem against powered invariant ideals and the competing cuts in one quotient.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-replica-parity-bridge.md",
-    "continuation/verify-wilson-replica-parity-bridge.mjs"
+    "continuation/manuscript-partial-color/SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-site-seam-vs-midpoint.mjs"
   ]
 }

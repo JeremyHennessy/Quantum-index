@@ -1,5 +1,7 @@
 # Theorem-level literature audit, initial verified comparison
 
+December 9 UTC addendum: the [exact site-seam and kinetic-midpoint comparison](SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md) now proves an information nonimplication, even with all fixed-basis probabilities and original-period spectra. The prior seamed projector readout in a cut-adapted basis is directly available; the manuscript's candidate contribution is the quantitative isotropic Wilson midpoint, whole low-band, and signed-period bound. This distinction is not certified priority.
+
 | Candidate | Primary precedent, exact locator | Overlap and classification |
 |---|---|---|
 | Six-carrier dimension | Howard–Millson–Snowden–Vakil, [arXiv:0909.3230](https://arxiv.org/pdf/0909.3230#page=3), Theorem 1.2 p. 3, Eq. (1.2), principal Segre cubic ideal for six equal weights | Same invariant ring. Degree-one dimension is 5, so its Hilbert function is binom(n+4,4)−binom(n+1,4), exactly D_n. Previously established/direct consequence. Elementary CG proof is included for reproducibility. |
