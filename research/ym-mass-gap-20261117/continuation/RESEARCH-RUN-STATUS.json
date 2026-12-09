@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T08:29:37.358193+00:00",
-  "finished_utc": "2026-12-09T08:34:05.319Z",
-  "base_commit": "ee0329c3660ab2faf0bfa58152f12d29af95da0a",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — actual Wilson exterior integrated for positive bare temporal two-marker frame",
-  "summary": "Derived the original compact Wilson transfer’s loop-product rank-one frame and exact positive ambient wire law at one and two antipodal temporal seams. Original-period connected bare temporal plaquette marks are exact after normal ordering. The two wires share center charges exactly, and auxiliary count noise is asymptotically independent even when the physical-scale covariance remains order one.",
-  "verification": "Analytic pairing, trace-class, spectral and normalized mark checks; 475 exact one-seam normalizations, 4275 marginals, 2850 connected-mark calculations, 19000 cross-sector zeros, 192 winding supports, 3104 contacts, one exact unequal-arc negative coefficient. Separate referee pending.",
+  "started_utc": "2026-12-09T08:44:51.535581+00:00",
+  "finished_utc": "2026-12-09T08:48:11.295Z",
+  "base_commit": "3026117db75b5dfed1a92f3d08be27b2c224796a",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — exact short gauge-trivial wire deletion in actual ambient law",
+  "summary": "Derived exact labeled insertion formulas for gauge-trivial circuits with the same Wilson exterior and partition. Immediate backtracks have all fixed moments bounded; stripping all freely trivial circuits through small logarithmic length changes the centered count by o(sqrt(beta)) and cannot remove its leading auxiliary variance.",
+  "verification": "Exact bijection and actual one-mark Chernoff bound; 45 insertion checks over 32342 labeled pairings, 39 nonzero coefficient checks and 250 constants. Internal evidence; separate referee pending.",
   "blockers": [
-    "The positive wire law is scoped to one and two antipodal temporal seams; unequal time arcs do not inherit nonnegativity by transfer positivity alone.",
-    "No bound yet on the normally ordered connected pair, actual class-dependent mean differences, complete physically normalized native source or its inverse moment."
+    "Leading counting noise cannot be removed by bounded/logarithmic free-trivial circuit deletion. Nontrivial circuit insertion changes the exterior weight.",
+    "Complete normalized source and the connected normally ordered physical pair remain unbounded at long range."
   ],
-  "next_step": "Find a source-local signed estimate for the normally ordered two-marker wire response, separated into fixed center sectors and actual sector-mean differences; do not use count-scale independence.",
+  "next_step": "Pivot to an original-transfer paired signed estimate with contact subtraction before taking norms; keep nontrivial holonomy and center-sector means.",
   "evidence_paths": [
-    "continuation/2026-12-09-positive-ambient-wilson-wires.md",
-    "continuation/verify-positive-ambient-wilson-wires.mjs"
+    "continuation/2026-12-09-wilson-short-trivial-wires.md",
+    "continuation/verify-wilson-short-trivial-wires.mjs"
   ]
 }
