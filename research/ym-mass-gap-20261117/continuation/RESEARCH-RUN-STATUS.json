@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T10:59:56.290421+00:00",
-  "finished_utc": "2026-12-09T11:06:40.651Z",
-  "base_commit": "be9bfc19b07e0c3715f0d74c1e52a02247d17412",
+  "started_utc": "2026-12-09T11:14:53.014316+00:00",
+  "finished_utc": "2026-12-09T11:17:33.856Z",
+  "base_commit": "00b89d082539e2a8e2728c975594154a6c5674d5",
   "disposition": "advance",
-  "priority": "Track B — actual SU(2) closed triple cutoff and exact mixed-jet refinement",
-  "summary": "All ten genuine triple-only ranges are independent for floor(9n/29) at every n≥29. A matching-plane proof closes the exact ambient line boundary, classifies the four adverse rounding offsets, and pays the last via a full-column-rank integer block valid for every exponent.",
-  "verification": "Exact analytic normal-jet identities, ranks 10/10/50/60/105 at first normal stage, two modulo-prime full 300-column pencil blocks, 720 term checks, 420 arc checks, and 210 independent exact Segre evaluation points.",
+  "priority": "Track A D1 — test exact contact subtraction against the actual even magnetic midpoint defect",
+  "summary": "The true compact cubic-scalar even midpoint defect survives equal-frequency subtraction. Its normalized signed coefficient is twice the original bare site's sequential limiting coefficient on the collapsing anisotropic bands; the midpoint can reverse the sign there.",
+  "verification": "26,820 exact seam coefficients, 26,820 reciprocal checks, 966 return reductions, 22,350 original clock allocations and 160 numerical Bessel/small-coupling diagnostics. Uses the previous exact finite Wilson recoupling, not external referee.",
   "blockers": [
-    "Only triple-only independence is established. Rank in the actual joint quotient by the crossing pair ranges remains unresolved.",
-    "The bounded literature comparison does not establish originality; frozen manuscript/readiness B unchanged. No physical gap conclusion."
+    "Anisotropic finite family does not determine the chosen native stress or the isotropic physical limit.",
+    "The undifferenced normalized retained two-marker weight, correlated exterior means and inverse-5/2 moment remain unproved."
   ],
-  "next_step": "Return to Track A normalized even magnetic-midpoint defect; in Track B test how the actual crossed pair ranges enter the proved matching-plane normal jets.",
+  "next_step": "Pivot from bare seam substitutions to an actual native source and retained/exterior joint-weight bound.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CLOSED-TRIPLE-CUT-THRESHOLD-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-closed-triple-cut-threshold.mjs"
+    "continuation/2026-12-09-wilson-even-midpoint-detuning.md",
+    "continuation/verify-wilson-even-midpoint-detuning.mjs"
   ]
 }
