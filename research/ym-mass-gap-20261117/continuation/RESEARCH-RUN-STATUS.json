@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T12:59:49.443980+00:00",
-  "finished_utc": "2026-12-09T13:02:49.729Z",
-  "base_commit": "47722b726bad2794fe09ab0cfbbe739540689854",
+  "started_utc": "2026-12-09T13:15:26.366473+00:00",
+  "finished_utc": "2026-12-09T13:18:30.150Z",
+  "base_commit": "9d89d7a90f992e61e6fd4785d958e10096f938c4",
   "disposition": "advance",
-  "priority": "Track A C/D1 — characterize the actual diagonal temporal-wire source range",
-  "summary": "All diagonal signed-wire marks close to the common-sign, swap and independent conjugation invariant subspace at one exact Wilson seam. The original weighted projection gives an exact residual; a bare spatial magnetic mark has a strictly positive finite-regulator residual. Off-diagonal signed source terms cannot generically be dropped.",
-  "verification": "Compact character/orbit reconstruction with prior orthogonal trace invariant attribution; exact Wilson two-slice flip cost. Checked 100 quaternion traces, 1,600 orbit controls, 2,940 actual face counts and 2,500 weighted variance identities. Separate mathematical referee pending.",
+  "priority": "Track A C/D1 — finite signed wire representation for the exact native block",
+  "summary": "Three consecutive marked Wilson factors span same-sector endpoint matrix units. The exact selected section's curvature-slot valuation proves native spatial center invariance after unchanged terminal scaling. Thus its guarded block insertion has a trace-norm signed wire representation at fixed regulator and period.",
+  "verification": "Exact frame and compact-sector proof; dependency audit of selected valuation, transported slot, Family.O and terminal scaling. Verified 108 matrix words, 704 coefficient-obstruction cases and 19,944 periodic slot metamorphisms. Separate referee pending.",
   "blockers": [
-    "No uniform physical bound on the residual or quantitative retained neutral propagation.",
-    "No representation of the complete chosen normalized multiclock scalar source, stress inverse-5/2 moment, or mass gap."
+    "No uniform coefficient budget or original-law decay of slow neutral states, nor control of the covariance of flux-sector means.",
+    "The inverse-5/2 stress moment and physical mass gap remain unproved."
   ],
-  "next_step": "Take the actual selected block insertion through the weighted decomposition and bound the signed/off-diagonal part rather than identifying it with a diagonal temporal marker.",
+  "next_step": "Test a source-specific, weighted original-law coefficient estimate or bound the corresponding signed transfer term without re-solving finite algebraic span.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-wire-source-range.md",
-    "continuation/verify-wilson-wire-source-range.mjs"
+    "continuation/2026-12-09-wilson-three-step-wire-insertions.md",
+    "continuation/verify-wilson-three-step-wire-insertions.mjs"
   ]
 }
