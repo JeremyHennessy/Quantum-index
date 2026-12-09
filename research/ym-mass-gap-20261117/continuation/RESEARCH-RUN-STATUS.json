@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T00:30:41.687157+00:00",
-  "finished_utc": "2026-12-09T00:33:20.496Z",
-  "base_commit": "d42ee6f5e37141b55167f5cce009d1908da82e20",
-  "disposition": "falsified",
-  "priority": "C/D1 — path from exact local elimination to long-distance native scalar suppression",
-  "summary": "A genuine open compact SU(2) Wilson diagonal retains a positive T^-8 covariance for exact exterior conditional means of the entire literal scalar stencil, with all six signed Maxwell tensor components accounted for. This falsifies suppression solely from local integration/conditional innovation cancellation. It does not apply to the physical logarithmic trajectory or settle the mass gap.",
-  "verification": "Exact conditional factorization; fixed-box compact Laplace proof; variational open-box to infinite Gaussian comparison; full signed Fourier/Wick calculation. Independent exact script: 6669 Green recurrences, 7410 contact identities, 9216 compression entries, 256 Wick cases and one nonscalar negative test; separate quadrature convergence; separate mathematical referee pending.",
+  "started_utc": "2026-12-09T00:44:30.071754+00:00",
+  "finished_utc": "2026-12-09T00:47:01.976Z",
+  "base_commit": "005a4ecc4e3cbc28c64e51e3d9d62bc371985782",
+  "disposition": "advance",
+  "priority": "C/D1 — interacting bare magnetic virtual return on complete collapsing physical transfer sectors",
+  "summary": "On a fixed actual compact SU(2) anisotropic Wilson torus, the bare magnetic action has a nonzero linear detuning coefficient (-1/16+O(b^2)) between the two complete first-order split sectors on the localized strip test, unlike the unshifted force. An exact virtual return operator outside the kinetic cluster controls the slope. The result does not identify the native stress or extend to physical logarithmic coupling.",
+  "verification": "Analytic Kato compression and genuine compact strip character contractions; exact fixture 333396 face incidences, 648 assertions in 162 strip placements, 11155 virtual identities and 256 compact quaternion moments. Separate mathematical referee pending.",
   "blockers": [
-    "No bound on original ambient exterior-mean covariance at physical logarithmic coupling and prescribed period.",
-    "The compact diagonal provides no bound on the inverse-5/2 invariant stress moment."
+    "No uniform isotropic source-specific estimate, no all-common-energy physical tail bound, and no zero-momentum claim from these localized representatives.",
+    "The normalized native trace inverse-5/2 moment and common physical threshold remain open."
   ],
-  "next_step": "Pivot away from local or near-flat averaging. Test an actual interacting nonlinear magnetic response on the retained native neutral source in the calibrated physical forward band, charging both common thermal legs.",
+  "next_step": "Test whether a Wilson-specific return estimate for the actual native signed magnetic/electric combination holds in a prescribed-period window, keeping absolute physical normalization and no spectral-gap premise.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-wilson-weak-coupling-diagonal.md",
-    "continuation/verify-native-wilson-weak-coupling-diagonal.mjs"
+    "continuation/2026-12-09-wilson-magnetic-virtual-detuning.md",
+    "continuation/verify-wilson-magnetic-virtual-detuning.mjs"
   ]
 }
