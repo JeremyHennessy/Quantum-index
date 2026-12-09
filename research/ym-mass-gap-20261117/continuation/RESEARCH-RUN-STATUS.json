@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T01:45:49.287548+00:00",
-  "finished_utc": "2026-12-09T01:49:13.403Z",
-  "base_commit": "98499eb904de73c2c0777a8eb3e2bc486cd57fba",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact native selection and local section-credit insufficiency",
-  "summary": "Traced the pinned localSection to its selected existence witness. A true quartic of its transported SU(2) curvature slots preserves Sound, the pop degree floor and existence of finite Credit constants yet changes a genuine scalar near-degenerate Wilson entry by −5/16. No fixed tariff, altered calibrated family, or physical limit is inferred.",
-  "verification": "Read exact pinned primary Lean dependencies without claiming a Lean replay. Analytic symbol and complete Wilson interband comparison; 49 exact Haar families, 9,216 signed corner checks and 256 formal jet-order checks executed separately. Separate mathematical referee pending.",
+  "started_utc": "2026-12-09T01:59:23.729687+00:00",
+  "finished_utc": "2026-12-09T02:01:45.369Z",
+  "base_commit": "1f0af0484f9f2300462acaa137d71518a41ee899",
+  "disposition": "advance",
+  "priority": "Track A B/C/D1 — actual blocking, normalized signed source and connected neutral predictors",
+  "summary": "Exact terminal and vacuum push imply the original normalized source is a posterior conditional mean. The actual final SU(2) penalty-noise filter is injective on the signed predicted law and multiplies disjoint neutral spin-network connected covariance by explicit positive factors, tending to one in bounded link-Casimir sectors at strong penalty. This locates any suppression before the final independent noise.",
+  "verification": "Pinned exact history/step/price equations, Schur/Peter–Weyl and Gamma-weight comparison proofs. Independent series versus quadrature: 384 comparisons and 9,216 product checks; max 1.12e-14. No independent referee or Lean replay.",
   "blockers": [
-    "Need a dynamical inequality exploiting the exact transfer calibration or uniform over the actual full physically normalized source class. The chosen slot coefficients were not computed.",
-    "Anisotropic finite Wilson control only; physical inverse-5/2 and mass gap remain open."
+    "The correlated latent predictions and tag cancellation have not been bounded at fixed physical distance or arbitrary terminal refinement.",
+    "Link Fourier labels do not identify physical transfer energies. The inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Pivot to a source-weighted consequence of exact TransferData.Based.unnormalized, tracking full terminal factor and exterior covariance, rather than further smooth jet substitutes.",
+  "next_step": "Find an interacting bound for the actual correlated Q law with shared site tags and connector response; test whether a lower or upper neutral estimate survives patch growth without putting a product law on Q.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-choice-slot-credit-bohr.md",
-    "continuation/verify-native-choice-slot-credit-bohr.mjs"
+    "continuation/2026-12-09-wilson-block-penalty-noise-injective.md",
+    "continuation/verify-wilson-block-penalty-noise-injective.mjs"
   ]
 }
