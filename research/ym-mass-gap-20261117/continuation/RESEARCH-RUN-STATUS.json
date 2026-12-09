@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T08:59:40.099609+00:00",
-  "finished_utc": "2026-12-09T09:02:34.413Z",
-  "base_commit": "495170d43563f1b9c9979559364fe5889770def2",
+  "started_utc": "2026-12-09T09:14:49.140235+00:00",
+  "finished_utc": "2026-12-09T09:18:05.862Z",
+  "base_commit": "7c375d004f7cc72ae2ad1d1470af9b374b752b7e",
   "disposition": "advance",
-  "priority": "Track A C/D1 — noisy counts bypassed in an original-period physical-frequency comparison",
-  "summary": "Constructed positive real-time Wilson wire couplings with exact constant marginals on the two antipodal temporal seams. Compact frequency averaging minus exact full equal-energy plateau isolates the surviving positive physical Bohr window, cancels matched center constants, and has a physical-moment finite-time error bound rather than raw count noise.",
-  "verification": "Exact frame/spectral/trace checks plus 144 laws, 2736 marginals, 26080 exact amplitude squares, 192 filtered coefficient comparisons, signed/degenerate/near-zero controls. Independent referee pending.",
+  "priority": "Track B — priority and exact rank boundary for separable partial-color cuts",
+  "summary": "Derived exact selected six-pair and seventh-triple rank with unequal labels, and the broad-cutoff cubic saturation correction for equal labels. The single-triangle inverse-system ingredient and the tensor assembly are attributable/direct; genuine mixed-cut rank and priority remain open.",
+  "verification": "Separate original-coordinate nullspaces, Clebsch–Gordan loops and product-space column checks: 12,288 local cases, 534 six-carrier blocks, 3,522 saturation controls, six integral sanity checks. External or separate referee review not claimed.",
   "blockers": [
-    "No uniform upper yet on small positive physical frequency mass, and the exact plateau cannot be reliably estimated by finite times without that control.",
-    "Source remains bare opposite-seam temporal plaquettes, not the complete native renormalized stress; no inverse moment or threshold."
+    "Cross-partition pair and outside triple ranges do not stay in the two independent multiplicity factors; exact full mixed quotient remains open.",
+    "No new interacting stress-trace bound from this finite intertwiner result."
   ],
-  "next_step": "Seek an original-law small-window upper for the positive-minus-plateau wire form, or an explicit physical example exposing why the remaining marker matching fails.",
+  "next_step": "Return to Track A: prove a small positive physical window upper for the actual Wilson source, keeping exact plateau and common energies.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-real-time-wire-windows.md",
-    "continuation/verify-wilson-real-time-wire-windows.mjs"
+    "continuation/manuscript-partial-color/TWO-TRIANGLE-SOFT-RANK-PRIORITY-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-two-triangle-soft-rank.mjs"
   ]
 }
