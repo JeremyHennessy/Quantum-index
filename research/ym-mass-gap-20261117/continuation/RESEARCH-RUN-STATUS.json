@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T16:45:34.193Z",
-  "finished_utc": "2026-12-09T16:47:22.351Z",
-  "base_commit": "3018173fe6b3717f207c1df3b223391c51c35adc",
-  "disposition": "advance",
-  "priority": "Track B B1 — growing cross-spin prefix in the actual nine-cut quotient",
-  "summary": "A fixed spectator grade and a range of genuine cross spins give a Vandermonde rank in hard matched rows. Three spectators combine in the same quotient, improving the linear increment to a quadratic lower bound.",
-  "verification": "Proof by left Casimir recurrence and joint hard-row separation; separate exact modular transvectant, 28166 entries, 298 ranks and 298 duplicate controls, 3993 row and 8859 grade-count checks. Independent referee pending.",
+  "started_utc": "2026-12-09T17:00:11.167Z",
+  "finished_utc": "2026-12-09T17:03:18.162Z",
+  "base_commit": "bea085924d5b2da557c8ee018bd136f566a5401a",
+  "disposition": "falsified",
+  "priority": "Track A D1/C — actual original-period Wilson neutral rotor thermal-band obstruction",
+  "summary": "A genuine anisotropic Wilson plaquette carries uniformly positive nonvacuum same-period weight in a shrinking physical frequency band, uniformly under an explicitly bounded nonzero spatial interaction. This falsifies arbitrary bounded-local-source suppression, not the native Ward target.",
+  "verification": "Analytic Bessel global partition and Wilson positive min–max and stability; 61743 ratio, 120 frequency and 24 each partition, band and vacuum diagnostics. Independent referee pending.",
   "blockers": [
-    "No full cross-pair rank, cubic leading term or all-split triple bound.",
-    "No physical low-energy or mass-gap conclusion; manuscript readiness B."
+    "Comparator is fixed spatial square and anisotropic, not the full physically normalized native stress.",
+    "No inverse-5/2 stress moment, dense threshold or mass gap."
   ],
-  "next_step": "Test non-stretched companion spins in genuinely wider nonspectator row blocks; preserve the complete native stress remainder as highest-priority Track A.",
+  "next_step": "Seek a native source condition that quantitatively rules out populated near-degenerate thermal bands, retaining exact common-energy and period/vacuum accounting.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CROSS-SPIN-QUADRATIC-NINE-CUT-INCREMENT-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-cross-spin-quadratic-increment.mjs"
+    "continuation/2026-12-09-wilson-thermal-rotor-collapsing-band.md",
+    "continuation/verify-wilson-thermal-rotor-collapsing-band.mjs"
   ]
 }
