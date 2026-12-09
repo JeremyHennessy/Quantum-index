@@ -1,5 +1,15 @@
 # Track B progress (core freeze)
 
+## Current research checkpoint — December 9 morning
+
+- **Triple-only theorem:** [closed 9/29 cutoff](CLOSED-TRIPLE-CUT-THRESHOLD-2026-12-09.md) derives exact directness of all ten complementary triple ranges for n≥29 at K=floor(9n/29), rank 10 binom(k+3,3) with parity-adjusted k. Separate referee pending.
+- **Mixed rank:** [matching plus six triples](CLOSED-CUTOFF-MATCHING-SIX-TRIPLE-INCREMENT-2026-12-09.md) gives a leading increment of at least three triple dimensions; [Racah projection](EXACT-RACAH-MATCHED-ROW-PROJECTION-2026-12-09.md) attains its low-row rank cap, not the actual intersection. Next analyze common hard rows. The [17-cut full-family](SEVENTEEN-CUT-DUAL-JET-2026-12-09.md) and [19-cut restricted-family](NINETEEN-CUT-MIXED-TRIPLE-2026-12-09.md) results are separate quotient statements; do not add incompatible increments.
+- **Exact supported algebra:** [all consecutive shifts](JOINT-RANK-ALL-CONSECUTIVE-SHIFTS-ALL-JETS-AND-WIDTHS-2026-12-08.md), [proper intervals](PROPER-INTERVAL-GAP-QUOTIENT-2026-12-09.md) and [capped scalar endpoint obstruction](CAPPED-SCALAR-OUTER-GAP-2026-12-09.md) now identify exact ranks and genuinely multiway relations in their specified charts. Review the full lift and admissibility before claiming a wider graph realization.
+- **Priority:** [site seam vs kinetic midpoint](SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md), [local vs graded cuts](SEGRE-NODE-LOCAL-VS-GRADED-CUTS-2026-12-09.md), [crossing polygons](CROSSING-POLYGON-OVERLAP-PRIORITY-2026-12-09.md), and [two-triangle comparison](TWO-TRIANGLE-SOFT-RANK-PRIORITY-2026-12-09.md) separate prior constructions from the candidate quantitative extensions. Scientific originality and independent review remain unresolved.
+
+See [current readiness](READINESS.md) and the [controlling operating plan](../UNIFIED-RESEARCH-OPERATING-PLAN.md). Frozen manuscript and readiness B unchanged. No new complete survivor bound, full 25-cut rank or physical mass-gap result. Earlier entries below are historical.
+
+
 **Full polynomial lift and all j layers, Dec 7:** [Exact full lift](ALL-J-LAYERS-EXACT-FULL-LIFT-2026-12-07.md) proves all top-coefficient relations lift exactly for the entire shifted family and gives the full rank at fixed t with every j layer. Counting all t,j layers jointly and relating outside spans remain open. Readiness B unchanged.
 
 **Exact two-layer overlap, Dec 7:** [Support-constrained rank](TWO-LAYER-SUPPORTED-OVERLAP-2026-12-07.md) resolves all top-coefficient relations for fixed t, two j levels and any consecutive shifts in the actual triangles. Lower coefficients, additional layers and originality remain open.
