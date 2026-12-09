@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T06:14:21.796864+00:00",
-  "finished_utc": "2026-12-09T06:16:45.826Z",
-  "base_commit": "2bbd7ef6fca859851467affafe994125a81bcd51",
+  "started_utc": "2026-12-09T06:30:37.520513+00:00",
+  "finished_utc": "2026-12-09T06:33:40.035Z",
+  "base_commit": "b100cf4ef9cc335c6b036dfa5292947c36fb8034",
   "disposition": "advance",
-  "priority": "Track B — exact original parameter caps at the first uncovered outer shift and all scalar-gap widths",
-  "summary": "Proved the exact original-capped outer image for q=w and zero extra Taylor order: D^ell times the residual polynomial rectangle with losses ell and 2ell, ell=(d-q-1)+ until the genuine field obstruction. This gives an exact pair-generation defect; at the first uncovered width the field admits a direction that the minimal original caps forbid.",
-  "verification": "Independently reconstructed homogeneous reduction before localization, cancellation along both parameter prime factors, and exact supported reverse lift. Executed 896 literal lifts, 30,184 support/cap checks, 22,848 exact graph/Taylor coefficients, 249 forbidden coefficients and 7,722 cap comparisons. Separate referee pending.",
+  "priority": "Track A C/B/D1 — exact source-weighted retained-read estimate through actual Wilson prediction",
+  "summary": "Derived a posterior-replica variance bound for the exact full normalized native source after subtracting its explicit exterior mean. The budget couples true Wilson terminal replicas with common actual tag/noise seeds, and weights their source difference by the exact SU(2) last-noise affinity. It applies without a small-ancestral-noise assumption and has no charge for identical predicted links.",
+  "verification": "Read pinned source push, terminal orientation and actual block kernel; derived reciprocal marginal identity, exact normalized quaternion affinity and weighted chord bound. Executed 11,788 posterior Cauchy checks, 622 variance decompositions, 126 independent spherical quadratures, 126 envelopes, 630 product and 13 rare controls. Separate referee pending.",
   "blockers": [
-    "Nonconstant/Taylor seed images and the joint outside-cut rank in certified large-margin graph families remain open.",
-    "Manuscript originality unconfirmed; no physical stress moment or mass-gap result."
+    "Need actual source-weighted predictor closeness across typical nonflat pairs and the separate retained exterior mean covariance.",
+    "Conditional read is not the full signed two-source observable; mass gap and inverse-5/2 moment remain open."
   ],
-  "next_step": "Return to the actual physical stress trace or retained neutral dynamics; reserve later manuscript time for independent verification and theorem-level originality.",
+  "next_step": "Apply the budget to one actual compact Wilson fine-resampling construction at fixed physical output, recording both the weighted exceptional and residual exterior terms.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CAPPED-SCALAR-OUTER-GAP-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-capped-scalar-outer-gap.mjs"
+    "continuation/2026-12-09-native-predictor-affinity.md",
+    "continuation/verify-native-predictor-affinity.mjs"
   ]
 }
