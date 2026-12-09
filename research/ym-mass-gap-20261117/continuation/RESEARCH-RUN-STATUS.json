@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T17:00:11.167Z",
-  "finished_utc": "2026-12-09T17:03:18.162Z",
-  "base_commit": "bea085924d5b2da557c8ee018bd136f566a5401a",
-  "disposition": "falsified",
-  "priority": "Track A D1/C — actual original-period Wilson neutral rotor thermal-band obstruction",
-  "summary": "A genuine anisotropic Wilson plaquette carries uniformly positive nonvacuum same-period weight in a shrinking physical frequency band, uniformly under an explicitly bounded nonzero spatial interaction. This falsifies arbitrary bounded-local-source suppression, not the native Ward target.",
-  "verification": "Analytic Bessel global partition and Wilson positive min–max and stability; 61743 ratio, 120 frequency and 24 each partition, band and vacuum diagnostics. Independent referee pending.",
+  "started_utc": "2026-12-09T17:15:28.380Z",
+  "finished_utc": "2026-12-09T17:17:50.940Z",
+  "base_commit": "c727076bb831085bff1e5909be86c251fc59b2ef",
+  "disposition": "advance",
+  "priority": "Track B B1 — cubic actual cross-pair increment and stronger survivor upper bound",
+  "summary": "A two-direction actual matched rectangle is injective on a whole low cross-spin sector. Three genuine cross pairs combine after the same nine cuts, improving the full-family quarter-cutoff asymptotic upper survival bound from 53/64 to 1249/1536.",
+  "verification": "Characteristic-zero proof, exact rank and Riemann sum; independent arithmetic construction of 72 polarized highest-weight matrices, 276 spectator counts, 96993 row/support and 8853 cutoff checks. Separate referee pending.",
   "blockers": [
-    "Comparator is fixed spatial square and anisotropic, not the full physically normalized native stress.",
-    "No inverse-5/2 stress moment, dense threshold or mass gap."
+    "Full 25-cut rank, improved lower survival bound, and novelty/referee assessment remain open.",
+    "No physical energy or mass-gap claim."
   ],
-  "next_step": "Seek a native source condition that quantitatively rules out populated near-degenerate thermal bands, retaining exact common-energy and period/vacuum accounting.",
+  "next_step": "Independently referee the rectangular injection and constants, then seek contributions outside saturated rectangles; keep the native low-frequency stress bound the primary mass-gap target.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-thermal-rotor-collapsing-band.md",
-    "continuation/verify-wilson-thermal-rotor-collapsing-band.mjs"
+    "continuation/manuscript-partial-color/CUBIC-CROSS-SPIN-RECTANGLE-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-cubic-cross-spin-rectangle.mjs"
   ]
 }
