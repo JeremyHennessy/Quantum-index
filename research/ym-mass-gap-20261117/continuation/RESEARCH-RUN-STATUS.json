@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T11:30:00.370160+00:00",
-  "finished_utc": "2026-12-09T11:34:55.792Z",
-  "base_commit": "ea830da19fbb5799a34a6d2e7bb347f4f78def2a",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact conditional test for physically normalized contractible transported curvature",
-  "summary": "A contractible, center-even, spatial-cubic and time-reflection invariant two-slot cylinder in the original isotropic Wilson law has exact cross-side tensor covariance. Both order-one signs survive fixed physical separation after curvature-square scaling on retained exteriors with bounded discrete curvature. The uniform conditional gradient-screen shortcut fails for this class, not necessarily for the chosen native packet.",
-  "verification": "Exact two-sided rotation averages and compact clover/trace derivation; internal 1,764 rotation moments, 343 quaternion traces, 36 tensor norms, 456 clover exponents and 172,790 numerical Fourier terms. Published finite-volume rotor infrared theorem applied to the original conditional layer. No external referee.",
+  "started_utc": "2026-12-09T11:44:32.185079+00:00",
+  "finished_utc": "2026-12-09T11:48:05.243Z",
+  "base_commit": "668d7e2f4e4db3add7cdd9ab1c1a8af4ec7eb027",
+  "disposition": "advance",
+  "priority": "Track B — genuine mixed rank after a complete matching at the closed 9/29 cutoff",
+  "summary": "Six actual one-split triple ranges supply a rigorously bounded increment after all three disjoint matched pair cuts. The increment is at least three triple dimensions to leading order and at least 495 additional dimensions at n=32,K=9. A per-block low-output cap is evaluated exactly with parity corrections.",
+  "verification": "Closed triple independence plus exact SU(2) simultaneous matched-slot decomposition; independent internal enumeration of 15 matchings, 123,075 joint spin blocks and 931 finite exact rank-cap/parity comparisons. No independence of unrelated cut quotients assumed; no external referee.",
   "blockers": [
-    "The source-weighted probability/law of correlated exterior fields and the complete chosen normalized native stress remain uncontrolled.",
-    "No bound on the inverse-5/2 moment or common physical threshold."
+    "Actual hard-band cancellations, four all-split triples and the twelve other pair ranges are not paid.",
+    "No conclusion about the 25-cut rank, scientific priority, or the Yang–Mills mass gap."
   ],
-  "next_step": "Test the actual chosen source cross-side tensor or pursue a Wilson-specific bound on its typical exterior measure; stop repeating pointwise conditional screens.",
+  "next_step": "Preserve this quotient bound. Next Track A returns to native stress; Track B tests source-independent hard matching-band rank or completes a theorem-level originality comparison.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-contractible-transport-rotor.md",
-    "continuation/verify-wilson-contractible-transport-rotor.mjs"
+    "continuation/manuscript-partial-color/CLOSED-CUTOFF-MATCHING-SIX-TRIPLE-INCREMENT-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-closed-cutoff-matching-six-triple-increment.mjs"
   ]
 }
