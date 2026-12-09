@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T01:29:59.180013+00:00",
-  "finished_utc": "2026-12-09T01:32:28.329Z",
-  "base_commit": "b427f70db3276ec9d42ddaa5b4de20a618e13a71",
+  "started_utc": "2026-12-09T01:45:49.287548+00:00",
+  "finished_utc": "2026-12-09T01:49:13.403Z",
+  "base_commit": "98499eb904de73c2c0777a8eb3e2bc486cd57fba",
   "disposition": "falsified",
-  "priority": "Track A C/D1 — smooth-action comparison versus the literal stress response",
-  "summary": "In complete compact Wilson bands the full orientation-symmetric scalar mark has leading zero-momentum amplitude equal to its adjoint Haar coefficient. Powers of the plaquette price can leave any finite smooth jet unchanged while producing order-one positive-frequency weight at fixed b, geometry and original period. A site-centered two-step insertion has the same leading result. Smooth matching alone cannot transport suppression from bare scores to the literal stress.",
-  "verification": "Analytic central-kernel scalar block and complete moving spectral subbands. Executed 4,235,364 support checks across both 2,058-member orbits and 65 exact Haar orders using separate moment identities. No external or separate mathematical referee.",
+  "priority": "Track A C/D1 — exact native selection and local section-credit insufficiency",
+  "summary": "Traced the pinned localSection to its selected existence witness. A true quartic of its transported SU(2) curvature slots preserves Sound, the pop degree floor and existence of finite Credit constants yet changes a genuine scalar near-degenerate Wilson entry by −5/16. No fixed tariff, altered calibrated family, or physical limit is inferred.",
+  "verification": "Read exact pinned primary Lean dependencies without claiming a Lean replay. Analytic symbol and complete Wilson interband comparison; 49 exact Haar families, 9,216 signed corner checks and 256 formal jet-order checks executed separately. Separate mathematical referee pending.",
   "blockers": [
-    "Fixed anisotropic Wilson test, not the isotropic logarithmic-running limit.",
-    "The actual fixed section polynomial and its normalized mixed response have not been evaluated by this calculation. The inverse-5/2 moment and common mass gap remain open."
+    "Need a dynamical inequality exploiting the exact transfer calibration or uniform over the actual full physically normalized source class. The chosen slot coefficients were not computed.",
+    "Anisotropic finite Wilson control only; physical inverse-5/2 and mass gap remain open."
   ],
-  "next_step": "Locate the exact constructive section behind evalC and bound or evaluate its complete finite-lattice dynamic defect. If only abstract Sound fields are supplied, identify the extra source-specific estimate instead of invoking classical jets again.",
+  "next_step": "Pivot to a source-weighted consequence of exact TransferData.Based.unnormalized, tracking full terminal factor and exterior covariance, rather than further smooth jet substitutes.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-source-symbol-bohr-obstruction.md",
-    "continuation/verify-wilson-source-symbol-bohr-obstruction.mjs"
+    "continuation/2026-12-09-native-choice-slot-credit-bohr.md",
+    "continuation/verify-native-choice-slot-credit-bohr.mjs"
   ]
 }
