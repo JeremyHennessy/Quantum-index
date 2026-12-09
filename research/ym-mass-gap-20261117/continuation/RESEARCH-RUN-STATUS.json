@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T04:59:32.236175+00:00",
-  "finished_utc": "2026-12-09T05:01:35.064Z",
-  "base_commit": "bcc13a16db7bb8377e5b50ec3e80f2d366640afa",
+  "started_utc": "2026-12-09T05:14:50.498334+00:00",
+  "finished_utc": "2026-12-09T05:17:11.420Z",
+  "base_commit": "d43977e4c4753ae0b786b7f012c37af6434034a5",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual geometric Wilson hard-Bohr deletion at both endpoints",
-  "summary": "Applied the existing qualified Wilson geometric half-step charge to both ends of the complete signed hard frequency band, including the higher source-excited endpoint. Preserved original period and all high common energies; exact two-/four-source trace costs use real guarded shifts, with the fourth norm only at power 1/N.",
-  "verification": "Exact HEAD, charter, guide, status and immutable manuscript/readiness checked. Derived exact padded endpoint factorization, original four-clock identity, masked Schatten interpolation and HS orthogonal cut comparison. Fixtures: 27,332 integer clock allocations, 112,590 endpoint coefficient checks, 9,720 traces, 4,860 quantitative cuts, 2,430 conservation checks, ten rarity countercontrols. Separate mathematical referee pending.",
+  "priority": "Track A C/D1 — exact right-hand physical mesh clock and original-period source norm",
+  "summary": "Under the pinned all-separated-test convergence premise, proved that the actual one-step shifted native source has the same physical two-source limit and a finite resolved first variation. The adjacent-pair fourth source factor has 1/N root mesh-limsup at most one, including odd periods by an exact original-integer clock upper.",
+  "verification": "Reviewed exact live checkpoint and pinned PublicWilson/HierarchyBridge upstream definitions. Derived fixed-compact equicontinuity, signed shift, positive Bohr convexity and odd-clock trace comparison. Executed 17,640 integer clock checks, 4,576 odd-clock inequalities, 151,110 exact spectral convexity checks, 7,110 positive totals, 54 smooth first variations and 49 ordering controls. No separate referee or unconditional convergence claim.",
   "blockers": [
-    "Actual qualified half-step charges, shifted two-source bound and sufficiently slow fourth-norm growth need verification along the prescribed physical sequence.",
-    "Retained neutral and exterior signal, inverse-5/2 stress moment and dense-family mass gap remain unproved."
+    "Need genuinely small Wilson half-step charges on a physically meaningful cutoff and an interacting bound on retained neutral/exterior source.",
+    "No inverse-5/2 physical moment or common mass-gap proof."
   ],
-  "next_step": "Investigate quantitative physical stability of the genuine right-hand shifted two-source test and the retained magnetic/neutral source rather than infer further results from unmarked occupancy.",
+  "next_step": "Test which actual geometric cut families yield small original-period charges at physical scale while leaving the neutral low-energy question intact; do not repeat moved-source norm qualification.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-bohr-both-endpoints.md",
-    "continuation/verify-native-bohr-both-endpoints.mjs"
+    "continuation/2026-12-09-native-shifted-source-clock.md",
+    "continuation/verify-native-shifted-source-clock.mjs"
   ]
 }
