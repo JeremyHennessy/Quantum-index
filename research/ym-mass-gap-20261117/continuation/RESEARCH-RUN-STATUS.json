@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T17:15:28.380Z",
-  "finished_utc": "2026-12-09T17:17:50.940Z",
-  "base_commit": "c727076bb831085bff1e5909be86c251fc59b2ef",
+  "started_utc": "2026-12-09T17:30:41.934Z",
+  "finished_utc": "2026-12-09T17:33:12.497Z",
+  "base_commit": "09d5c74283479553010286699033abcb1eccccc7",
   "disposition": "advance",
-  "priority": "Track B B1 — cubic actual cross-pair increment and stronger survivor upper bound",
-  "summary": "A two-direction actual matched rectangle is injective on a whole low cross-spin sector. Three genuine cross pairs combine after the same nine cuts, improving the full-family quarter-cutoff asymptotic upper survival bound from 53/64 to 1249/1536.",
-  "verification": "Characteristic-zero proof, exact rank and Riemann sum; independent arithmetic construction of 72 polarized highest-weight matrices, 276 spectator counts, 96993 row/support and 8853 cutoff checks. Separate referee pending.",
+  "priority": "Track A D1/C — original-period magnetic logarithm contrast and high-intermediate remainder",
+  "summary": "An actual centered Wilson magnetic polar contrast has uniform amplitude-squared remainder and quadratic low-frequency gain on its linear site-subtracted part. A high-intermediate comparator shows why the remainder needs its own native bound.",
+  "verification": "Analytic relative resolvent integral without lower transfer cutoff; exact thermal seminorm; 2505 filter, 315 centered and five cubic high-intermediate diagnostics. Independent referee pending.",
   "blockers": [
-    "Full 25-cut rank, improved lower survival bound, and novelty/referee assessment remain open.",
-    "No physical energy or mass-gap claim."
+    "No native stress identification with the tested polar contrast or bound on its high-intermediate returns.",
+    "No inverse-5/2 stress moment, threshold or mass gap."
   ],
-  "next_step": "Independently referee the rectangular injection and constants, then seek contributions outside saturated rectangles; keep the native low-frequency stress bound the primary mass-gap target.",
+  "next_step": "Test actual spatial Wilson locality against the measured high-intermediate loops and preserve the complete native stress normalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CUBIC-CROSS-SPIN-RECTANGLE-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-cubic-cross-spin-rectangle.mjs"
+    "continuation/2026-12-09-wilson-centered-log-magnetic-detuning.md",
+    "continuation/verify-wilson-centered-log-magnetic-detuning.mjs"
   ]
 }
