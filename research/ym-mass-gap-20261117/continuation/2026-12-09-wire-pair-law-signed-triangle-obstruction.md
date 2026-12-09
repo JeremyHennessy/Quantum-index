@@ -1,0 +1,42 @@
+# Complete two-seam wire probabilities do not determine a signed low-frequency source
+
+December 9 UTC · Track A C/D1 · negative control for the proposed quantitative **pair-law-only** approach. The [actual Wilson two-seam laws](2026-12-09-positive-ambient-wilson-wires.md) and their [physical real-time phases](2026-12-09-wilson-real-time-wire-windows.md) are exact. The [three-step native representation](2026-12-09-wilson-three-step-wire-insertions.md), however, uses products of **signed** overlaps. Below, all labeled positive one- and two-seam probabilities agree at **all** original periods and Euclidean clocks (including all real-time phases at the antipodes). The same bounded signed three-step word still has zero low-band weight in one control and positive nonvanishing weight in the other, entirely among typical tags. This is a positive-transfer frame counterexample, **not** a second Wilson action or a claim about the actual selected trace.
+
+## 1. Same complete pair laws, different signed triangles
+
+Use classical [Paley quadratic-character conference geometry](https://doi.org/10.1002/sapm1933121311) on six tags \(\{\infty,0,1,2,3,4\}\). Let \(C_{ii}=0,\ C_{\infty x}=C_{x\infty}=1,\ C_{xy}=\chi(x-y)\) for distinct finite tags, with \(\chi=1\) on the nonzero squares modulo 5 and \(-1\) on the nonsquares. It is real symmetric and \(C^2=5I\): each finite row has four opposite-balanced finite signs and one initial 1; for distinct finite rows the finite dot product is \(-1\) (directly check the four differences), canceled by the first coordinate. Let \(C'\) be its conjugate by the permutation exchanging 1 and 2, leaving all other labels fixed. Put \(U=(I+C/\sqrt5)/2\) and \(U'\) analogously. Both are rank-three projections; their complementary projections are \(V=I-U,V'=I-U'\). Diagonal entries are \(1/2\), all off-diagonal magnitudes \(1/(2\sqrt5)\).
+
+Let \(X=U+\frac12 V\), \(X'=U'+\frac12 V'\), and in each representation use actual weighted frame vectors \(v_i=X^{1/2}e_i\) or \(v'_i=(X')^{1/2}e_i\), so \(B_i=|v_i\rangle\langle v_i|\) and \(\sum_i B_i=X\). All analytic heat factors are ordinary complex powers of positive finite matrices. At any complex clock \(z\),
+\[
+\langle v_i,X^zv_j\rangle=(X^{z+1})_{ij}=U_{ij}+2^{-(z+1)}V_{ij}.
+\]
+For \(i=j\) this is identical in the two controls. For \(i\ne j\) the factor \(U_{ij}\) may differ by a fixed sign independent of \(z\), while \(V_{ij}=-U_{ij}\). Thus every product of two such overlaps at any two clocks agrees, as does every individual modulus square; the heat traces agree. In particular the true one-seam marginals and the actual two-seam probability arrays \(Z^{-1}\langle v_i,X^p v_j\rangle\langle v_j,X^q v_i\rangle\), \(p+q=N-2\), agree with the labels held fixed. They are positive for nonnegative clocks by the fixed sign. At equal Euclidean clocks with opposite arbitrary real-time phases the joint squared moduli agree as well. Nothing is inferred from matching marginals alone. Within the six-tag family every unmarked overlap at nonnegative clocks is nonzero, so an extra exact communicating class is not the source of the ambiguity.
+
+The signed triangle \((\infty,1,0)\) changes sign, while \((\infty,4,0)\) does not. Define the same self-adjoint three-step packet in each model
+\[
+ S_X=(B_\infty B_1 B_0+B_0 B_1 B_\infty)
+       -(B_\infty B_4 B_0+B_0 B_4 B_\infty).
+\]
+Let \(b=1/(4\sqrt5)\). Each of the two symmetrized words is its signed coefficient times \( |v_\infty\rangle\langle v_0|+|v_0\rangle\langle v_\infty|\); both coefficients are \(+b^2\) for \(X\), while they are \(-b^2,+b^2\) for \(X'\). Consequently \(S_X=0\) exactly and \(S_{X'}\ne0\). More precisely,
+\[
+ \|U'S_{X'}U'\|_2^2=4b^4\,\left(\frac12+\frac1{10}\right)=\frac3{8000}.
+\]
+Indeed the two projected endpoint vectors have squared norms \(1/2\) and mutual inner product \(1/(2\sqrt5)\). Keeping source coefficients fixed at \(+1,-1\) excludes fitting or rescaling the packet using the gap.
+
+## 2. Put that ambiguity into a genuine small positive physical gap
+
+Tensor both frames with the same two-dimensional transfer \(Y=J+r(I-J)\), \(r=e^{-a\delta}\), where \(J\) projects onto \((1,1)/\sqrt2\). Its weighted tags are \(Y^{1/2}e_0,Y^{1/2}e_1\). Use the same tag \(t=0\) in the Y-factor on all three source steps, so the signed packet is exactly \(S_X\otimes D_t^3\), \(D_t=|Y^{1/2}e_t\rangle\langle Y^{1/2}e_t|\). In the two energy eigenvectors \(|(D_t^3)_{+,-}|^2=d^4r/4\), where \(d=(1+r)/2\), because the two tag components are \(1/\sqrt2,\sqrt r/\sqrt2\). Positive probabilities factor under this tensor product, so the complete pair-law identity is unchanged.
+
+For the stricter check with a **uniformly gapped vacuum**, choose \(m>0\), multiply the active transfer by \(\theta=e^{-am}\) (weighted tag vectors gain \(\sqrt\theta\)), and add a separate one-dimensional vacuum of transfer 1 with its own tag. Take \(A=1\oplus\theta(X\otimes Y)\), or the primed version, with the signed packet zero on the vacuum. The active part has energies at least \(m\); the gap above the unique vacuum is \(m\) in both, and the vacuum contributes identically to all unmarked observations. Next place \(g\ge0\) genuine blank steps at either side. The source block occupies \(h=3+2g\) steps; use even \(N>4h\), physical period \(L=Na\), and the original \(Z=1+\theta^N3(1+2^{-N})(1+r^N)\).
+
+Select from the original hard positive-frequency band only transitions from the \(U'\otimes J\) lower-energy space to \(U'\otimes(I-J)\). Their physical difference is exactly \(\delta>0\), with common absolute energy \(m\) on the lower side. Orthogonality to other frequency entries lets us retain this term in the upper-direction example without any destructive interference. For the ordered physical weight of the [native hard-band convention](2026-12-09-native-hard-bohr-lower-cut.md), the retained contribution is precisely
+\[
+ \frac{\theta^N}{Z}\frac3{8000}\frac{d^4r}{4}\,r^{2g}.
+\]
+The source contributes \(\theta^h\), the lower leg contributes \(\theta^{N/2-h}\), and the right blank in the higher state contributes \(r^g\); this explains the original normalization and the distinct factor in the formula. No shorter-period trace or renormalized source is used. As \(a\to0\), \(Na=L>0\) fixed, \(ga\) bounded, and \(\delta\to0^+\), this tends to \(3e^{-Lm}/[32000(1+6e^{-Lm})]>0\); the unprimed weight is zero identically. Exactly zero-excitation-difference terms were not counted. With fixed \(L,m\), the one-tag marginal of each active label tends to \(e^{-Lm}/[2(1+6e^{-Lm})]\), strictly positive. Rare exclusions do not remove this witness. Both source and original separated two-/four-mark norms stay bounded by finite rank and bounded coefficients; no bound can be inferred from their finiteness alone.
+
+## 3. Consequence for the actual native Wilson investigation
+
+Even exact **full** positive two-tag laws, on all time arguments, and a fixed signed block formula do not give a generic neutral-band estimate if one passes only those arrays to the proof. The missing data are relative signs across shared connectors (or an effective estimate from the actual normalized multi-mark source). This strengthens the earlier one-seam indistinguishability and absolute-coefficient controls without asserting that the Wilson family realizes these signed triangles. The real positive temporal-wire kernel and Maxwell, logarithmically improved soft spectra, hidden states, collective transmission, coherent fields, and rare source amplification are not bypassed. The gapped version also sharply separates finite-temperature positive Bohr softness from a physical vacuum gap; taking \(L\to\infty\) first would suppress this example and is a different limit.
+
+Stop treating another statistic of the unmarked pair law alone as a sufficient next step. Use actual signed four-step/replica information or a direct source-specific transfer inequality, retaining typical tags, excited common energies and the original normalization. Nothing here proves a trace moment or a mass gap. The [fixture](verify-wire-pair-law-signed-triangle-obstruction.mjs) checks the exact integer conference square and triangle signs, 6,912 actual clock-product equalities, 2,160 complex-intensity equalities, 12 explicit hard-band norm identities and 36 positive thermal checks; numerical comparisons have explicit tolerance. Separate mathematical referee pending. No readiness, production or phase change.

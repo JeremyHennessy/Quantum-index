@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T13:45:10.353856+00:00",
-  "finished_utc": "2026-12-09T13:48:42.357Z",
-  "base_commit": "90f83708ee330ad355afb25ba9d0b7f2b16fdab8",
-  "disposition": "advance",
-  "priority": "Track B B1 — actual cross-pair rank after the exact nine-cut quotient",
-  "summary": "All twelve unmatched pairs contribute a simultaneous explicit linear lower bound by matched top rows, exact exchange parities, and a triangular spectator decomposition. At n=32,K=9, the rank lower bound rises from 3,095 for nine cuts to 3,307 for this 21-cut family.",
-  "verification": "2,924 exact jet values, 731 parity ranks, 230 cutoff checks, 141,040 joint row checks. Resonant loss and repeated parity controls. Classical transvectants credited; separate referee and priority comparison pending.",
+  "started_utc": "2026-12-09T14:14:59.659202+00:00",
+  "finished_utc": "2026-12-09T14:18:17.170Z",
+  "base_commit": "d74f217186beac26d41a6d601b85cf870a22d913",
+  "disposition": "pivot",
+  "priority": "Track A C/D1 — falsify positive pair-law sufficiency for typical signed neutral propagation",
+  "summary": "A positive frame control with a unique gapped vacuum has identical labeled one-/two-seam probabilities at every real/Euclidean clock in two models. A fixed bounded signed three-step word is zero in one and carries nonvanishing shrinking positive-frequency weight among typical tags in the other. The 14:00 cycle paused before completion for Ora.",
+  "verification": "Exact Paley matrix and signed triangles; 6,912 true Euclidean clock products, 2,160 complex intensity checks, 12 hard-band norm identities and 36 thermal checks. Direct analytic formulas, with numerical tolerance only in the fixture. Separate referee pending.",
   "blockers": [
-    "This is not the full 21-cut rank; no leading survivor fraction improvement, no all-split triple rank or manuscript readiness change.",
-    "No new bound on the complete physically normalized stress-trace moment or threshold."
+    "This is a frame obstruction, not an actual Wilson realization and not a bound on the selected native scalar source.",
+    "The retained typical Wilson block, interacting source charges, the inverse-5/2 moment and the physical mass gap remain open."
   ],
-  "next_step": "Return to Track A typical-retained physical source at original period. For B1, seek a growing cross-spin increment or resolve interference by the all-split channels without combining incompatible quotients.",
+  "next_step": "Pivot away from pair-law-only rate certificates. Try signed multi-step/replica connector inequalities or a source-specific physical transfer estimate covering the typical rectangle and original thermal normalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CROSS-PAIR-NINE-CUT-INCREMENT-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-cross-pair-nine-cut-increment.mjs"
+    "continuation/2026-12-09-wire-pair-law-signed-triangle-obstruction.md",
+    "continuation/verify-wire-pair-law-signed-triangle-obstruction.mjs"
   ]
 }
