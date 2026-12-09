@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T16:01:49.290159Z",
-  "finished_utc": "2026-12-09T16:04:44.278Z",
-  "base_commit": "d48c673883fb42310bc9785bbe6d8a634c2f5830",
+  "started_utc": "2026-12-09T16:21:16.120195Z",
+  "finished_utc": "2026-12-09T16:23:50.241Z",
+  "base_commit": "be4a29fa9f0fba9d83e2d4d83a9f96c13ae347ec",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-period midpoint for a multi-time Wilson block and actual low-order projection obstruction",
-  "summary": "A private interior holonomy pays the original-period forward Bohr window of a signed multi-time block with arbitrary exterior-dependent coefficients. Under the actual conditional product law, low active-link-order sources are almost orthogonal to those centered corridor arrays in path norm.",
-  "verification": "Analytic path sewing, phase weights and product ANOVA. 1815 periodic pages, 69139818 face checks, 2100 exact dyadic identities, 5250 spectral comparisons, 8100 low-order features, 100 hidden controls. Independent referee pending.",
+  "priority": "Track A C/D1 — actual periodic bridge quotient and time-odd detuning",
+  "summary": "Oriented two-boundary differences of a Wilson time block acquire an exact 2 sinh(L omega/2) physical amplitude factor at all common energies. A weighted triangle defect bounds the odd residual; an actual even midpoint Wilson plaquette has nonzero unequal-energy entries and escapes the gain.",
+  "verification": "Original transfer kernel proof, 19488 amplitude and 19488 cycle comparisons, 3654 forward windows and 672 even/672 null controls. Internal review only.",
   "blockers": [
-    "The complete globally matched physical stress source may have unpaid low-order, exterior-only and shared-holonomy components.",
-    "The inverse-5/2 moment, physical threshold and mass gap remain open."
+    "Full normalized even bridge and native shared neutral remainder not bounded.",
+    "No inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Calculate the low-order conditional projection of the complete matched midpoint stress block, and bound it by original-law magnetic or ambient analysis rather than approximating it by private holonomies.",
+  "next_step": "Compute the actual source-specific even bridge and pay it with genuine original-law magnetic/ambient dynamics; apply the triangle test only to a verified odd component.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-private-corridor-block-midpoint.md",
-    "continuation/verify-wilson-private-corridor-block-midpoint.mjs"
+    "continuation/2026-12-09-wilson-bridge-triangle-detuning.md",
+    "continuation/verify-wilson-bridge-triangle-detuning.mjs"
   ]
 }
