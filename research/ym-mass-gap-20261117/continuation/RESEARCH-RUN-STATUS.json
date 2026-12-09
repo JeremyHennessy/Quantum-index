@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T05:45:22.393521+00:00",
-  "finished_utc": "2026-12-09T05:48:07.280Z",
-  "base_commit": "f9e873a8e09fa0837394be14967280bd4c3d0bc1",
+  "started_utc": "2026-12-09T06:00:20.580702+00:00",
+  "finished_utc": "2026-12-09T06:03:09.940Z",
+  "base_commit": "b1ad81c4f6e69c0ebcf025ae4a687e9d6e417a9b",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-period native Bohr comparison under genuine kinetic compression",
-  "summary": "Proved smooth all-common-energy comparison with the actual joint Wilson finite-rank kinetic compression in two whole propagation arcs, retaining the complete normalized signed source, genuine hybrid denominator and compact four-copy norm. Works at odd periods with native-only fractional padding. At a fixed physical page the original Wilson Schatten price beats any preassigned mesh power including algebraically narrowing smooth windows.",
-  "verification": "Reconciled actual cutoff and older positive-grid audit. Derived matching original-clock algebra, complex-power Schatten estimate and normalized positive hybrid comparison. Executed 39,525 exact clocks (20,553 odd), 238 divided-difference checks, 288 noncommuting normalized traces and 26 hard-edge/null-leg controls. Separate referee pending.",
+  "priority": "Track A C/D1 — exact zero-momentum compact Wilson detuning obstruction",
+  "summary": "All added same-orbit virtual magnetic terms cancel by reciprocal kinetic factors after exact translation/cubic symmetrization. The true compact bare log-coupling source has order-s^4 positive band weight times k^N in the scalar sector. At a specified growing original period its inverse-four contribution vanishes while inverse-five diverges; an accurate actual finite-rank comparison preserves the soft band.",
+  "verification": "Reconstructed entire isolated cluster and prior localized magnetic/electric coefficients; rechecked Haar contractions and Bessel bound. Executed 4,233,306 exact periodic face-pair tests, 576 Haar checks, 1,116 reciprocal identities, 1,068 scale checks and 219 factorial-tail checks. Separate referee pending.",
   "blockers": [
-    "No upper bound on the surviving neutral low-frequency source/exterior mean at fixed physical scale.",
-    "Smooth absolute approximation is not uniform inverse-5/2 summability or proof of a physical gap."
+    "Anisotropic fixed-box bare mark is not the selected physically normalized native trace and does not imply anything about its isotropic continuum inverse moment.",
+    "The surviving interacting neutral/exterior weight remains unpaid."
   ],
-  "next_step": "Use the finite physical hybrid transfer to derive or falsify an actual interacting estimate for the retained broad neutral source weight.",
+  "next_step": "Use the native terminal calibration or actual retained low-sector dynamics; do not optimize the fixed-box benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-kinetic-hybrid-smooth-bohr.md",
-    "continuation/verify-native-kinetic-hybrid-smooth-bohr.mjs"
+    "continuation/2026-12-09-wilson-symmetric-bare-detuning.md",
+    "continuation/verify-wilson-symmetric-bare-detuning.mjs"
   ]
 }
