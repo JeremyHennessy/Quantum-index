@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T06:59:55.412620+00:00",
-  "finished_utc": "2026-12-09T07:03:00.758Z",
-  "base_commit": "38f6a7b9c2b01c2cdb6e0b9d057565218a22e681",
+  "started_utc": "2026-12-09T07:15:21.384186+00:00",
+  "finished_utc": "2026-12-09T07:17:43.727Z",
+  "base_commit": "9bf5d13e0ded9a80f2bfdd0a42f0c68177cc64a3",
   "disposition": "falsified",
-  "priority": "Track A C/D1 — actual Wilson exterior response after removing root gauge angles",
-  "summary": "A genuine rooted Wilson loop with common exterior reference witnesses an exact nonlinear conditional response for each of 18 oriented neighbors. The absolute single-link influence row is at least 3M(6 beta), tending to three; under grouped coherent staple perturbations the gain tends to one at thermal scale. This rejects uniform contraction in that anchored absolute-link budget, not decay under the actual source-weighted ambient law.",
-  "verification": "Independent enumeration of the original Wilson plaquette paths, gauge identity and direct compact spherical quadrature: 630 geometries, 630 ratios, 35 coherent cases, six thermal limits and one exact frame control. Separate mathematical referee pending.",
+  "priority": "Track B — exact prior-art nonimplication for the six-carrier capped survivor calculation",
+  "summary": "Identified all projectivized braid roots as the proper codimension s-2 coordinate star. Classical Emsalem-Iarrobino and Geramita-Harbourne-Migliore imply exact unrestricted degree/parity, and total collapse at every positive equal physical grade. The uncapped pair-only calculation therefore cannot reproduce the genuine six-carrier quarter-cutoff survivor, including with nearby unequal labels.",
+  "verification": "Read primary star Theorem 3.1 and Corollary 4.6, inverse-system theorem and bracket presentation; reconstructed parity and top dimension. Verified 12 independent modular ranks/14,770 columns, 630 explicit fat-point checks, 366 threshold checks and 40,400 degree comparisons. Separate referee and priority unresolved.",
   "blockers": [
-    "The conditional comparator is not the complete native normalized stress; its exterior probability and signed connected ambient weight are unknown.",
-    "Neither the inverse-5/2 moment nor the common physical threshold is established."
+    "Actual capped mixed-cut rank, independent referee and originality are not settled; the classical relaxed theorem is credited, not claimed.",
+    "Track A physical exterior covariance and inverse-5/2 stress-trace moment remain open."
   ],
-  "next_step": "Pivot from absolute conditional-link screening to a signed interacting exterior/source-weighted mechanism; keep Track B originality and mixed-rank work active.",
+  "next_step": "Return to the actual interacting source and later use only genuine fixed-degree comparisons for manuscript priority; do not apply the unrestricted affine root quotient.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-relative-loop-absolute-screen.md",
-    "continuation/verify-wilson-relative-loop-absolute-screen.mjs"
+    "continuation/manuscript-partial-color/AFFINE-ROOT-POWER-COLLAPSE-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-affine-root-power-collapse.mjs"
   ]
 }
