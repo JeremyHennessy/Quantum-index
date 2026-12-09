@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T03:00:38.015752+00:00",
-  "finished_utc": "2026-12-09T03:03:40.747Z",
-  "base_commit": "7aabbfc63a65dac82c8e185c9f85256d5baccb57",
-  "disposition": "advance",
-  "priority": "Track B B2 — exact prior-art comparison for frozen Wilson proper-color deletion",
-  "summary": "Reconstructed primary site-seam and dissemination results. Identical full fixed-basis probabilities and uncompressed spectra at every period need not determine cross-cut deletion: an actual gauge-invariant fixed-label sector admits two abstract positive transfers with overlap zero versus one. Site and kinetic-midpoint seam expectations also differ even when the projector commutes with the kinetic operator.",
-  "verification": "Read exact HEAD, controlling guide, charter, live register, frozen proof, current readiness and prior referee. Audited Draper–Gupta equations 38–54, Balaji et al. §2.2 and Biskup–Chayes–Starr Theorem 2.4. Derived band nonimplication and four-carrier reduced marginal independently; exact fixtures covered 64 carrier dimensions, 1,431,040 marginal entries, 28 identities, 126 band-period and 320 site/midpoint checks. No separate referee or externally certified originality.",
+  "started_utc": "2026-12-09T03:15:37.566840+00:00",
+  "finished_utc": "2026-12-09T03:18:04.996Z",
+  "base_commit": "bc168fafdd9aafe9d62d2da36b7e016508b10d5c",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — exact tree-gauged Wilson parity bridge at fixed physical separation",
+  "summary": "Independent fixed-tree gauge fixing preserves the actual Wilson pair law on co-tree Haar coordinates. An exactly gauge-fixed thermal-small periodic sheet induces a positively correlated transverse two-dimensional Ising law, keeping an order-one normalized plaquette-mark bridge across arbitrarily fine physical separation. This rules out the remaining uniform small-curvature plus ordinary tree-alignment contraction mechanism.",
+  "verification": "Reconciled exact head, charter, guide, register, frozen manuscript and readiness. Verified Haar tree disintegration, original compact Wilson face coefficients and a full-period dual-cut bound. Exact checks: 236,304 plaquettes, 24 thermal/coupling controls, 65,534 cuts, 159,696 dual cycles, 498 tail/monotonicity checks. Internal verification, no separate referee.",
   "blockers": [
-    "Fixed-basis counterexample is not an actual Wilson transfer; marked Wilson dynamical bounds remain essential. Readiness B and the frozen manuscript are unchanged.",
-    "Common-kernel and moved-cut rank priority still require their separate exact-invariant literature comparison. Track A stress moment and mass gap remain open."
+    "The example is conditional; no interacting original-law probability or complete native normalized trace estimate was established.",
+    "No inverse-5/2, common physical gap, continuum uniqueness or originality change."
   ],
-  "next_step": "Return to primary interacting gauge-invariant stress propagation; in the next manuscript batch compare the retained common-kernel/rank theorem against powered invariant ideals and the competing cuts in one quotient.",
+  "next_step": "Do not repeat uniform conditional alignment. Target original-law normalized rare/typical weighting through a gauge-invariant signed physical transfer or interacting magnetic cancellation, preserving both retained contributions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-site-seam-vs-midpoint.mjs"
+    "continuation/2026-12-09-tree-gauge-wilson-thermal-bridge.md",
+    "continuation/verify-tree-gauge-wilson-thermal-bridge.mjs"
   ]
 }
