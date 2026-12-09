@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T12:00:31.379938+00:00",
-  "finished_utc": "2026-12-09T12:03:31.941Z",
-  "base_commit": "a941c14c449795302562b52688f2e3fae8d02c5b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — test whether grade-four local section certificates fix the transported neutral coefficient",
-  "summary": "An exact degree-two transported-slot difference is fully signed-invariant, zero through the grade-four classical jet, and admissible under Sound, pop and finite Credit. On an actual compact Wilson conditional layer it shifts the cross-side rotor term at physical curvature-square normalization. Local certificates do not establish absence of this term in the frozen section.",
-  "verification": "Checked pinned slot/analytic-germ, lower-degree, finite Credit and global Based interfaces; executed 4,608 signed actions, 1,104 symbolic curl cancellations, 13,824 exact orientation and 13,824 mixed component checks, and 95 polarizations. No external referee or formal proof change.",
+  "started_utc": "2026-12-09T12:15:34.378373+00:00",
+  "finished_utc": "2026-12-09T12:18:39.002Z",
+  "base_commit": "688e409ee772a1c323a71722a39fc3cdf49640bc",
+  "disposition": "advance",
+  "priority": "Track B — exact selected Racah projection and theorem-level attribution",
+  "summary": "The two crossing triple arms attain their exact parity-resolved rank on any selected matched rows. Hence the three-pair low projection attains the existing cap; the actual intersection depends on simultaneous hard-band cancellations. Explicitly credited classical tridiagonal recoupling and Jacobi oscillation.",
+  "verification": "Matched primary Proposition 2.2 equations (27)–(28) and Theorem 1.11, reconstructed the prefix-minor proof, checked 9,144 modular ranks on 1,143 actual blocks and 47,103 compound moves. No independent external referee.",
   "blockers": [
-    "The globally matched chosen section and fixed terminal transfer are not interchangeable with perturbed local witnesses.",
-    "Typical correlated exterior means and full positive-frequency stress weight; inverse-5/2 moment open."
+    "Exact hard matching-band joint rank and remaining crossed cuts unresolved.",
+    "Selected rank formula does not establish originality of the overall manuscript or physical energies."
   ],
-  "next_step": "Pivot from identifying the section by local coefficients to quantitative information from the exact transfer or a true source-weighted original-law covariance inequality.",
+  "next_step": "Track A uses exact calibrated transfer or source-weighted exterior control; for this algebraic route audit simultaneous hard-component cancellation, not another estimate of the low projection.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-quadratic-section-rotor-falsification.md",
-    "continuation/verify-native-quadratic-section-rotor-falsification.mjs"
+    "continuation/manuscript-partial-color/EXACT-RACAH-MATCHED-ROW-PROJECTION-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-exact-racah-matched-row-projection.mjs"
   ]
 }
