@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-08T23:45:47.068726+00:00",
-  "finished_utc": "2026-12-08T23:46:14.412Z",
-  "base_commit": "f571c52e2d5b97c3aa5aacfef672c8c28c26bb26",
+  "started_utc": "2026-12-08T23:56:29Z",
+  "finished_utc": "2026-12-09T00:00:38.196Z",
+  "base_commit": "8c43cbb3cd9feca830ae0e6c58447eb439d0c00a",
   "disposition": "advance",
-  "priority": "Track A C/D1 — regular many-anchor scalar variance",
-  "summary": "A smooth ratio-of-sums Wilson diagnostic removes the former fourth-norm derivative obstruction and controls the collective derivative. Conditional angular cancellation gives a sharp O(1/k) quadratic residual and a signed-source bound for an explicit guarded dressing, with original exteriors, denominator and common energies preserved. The complete unmodified native trace is not identified by this comparison.",
-  "verification": "Exact quaternion radial and conditional angular law, uniform negative moments, genuine link differentiation and original norm comparison. 81 radial, 4,497 tensor, 2,998 angular, 15,749 private derivative and 1,499 collective checks. Separate referee pending.",
+  "priority": "Track B — simultaneous mixed-cut rank",
+  "summary": "The existing two dual line factors pay all six crossings from 2/3 to 0/4/5 along with the prior local cuts, giving one characteristic-zero exclusion against 17 actual ranges. Adding 12 to that span has a positive cubic rank increment, but it cannot join the zero-intersection statement. No physical mass threshold or originality claim.",
+  "verification": "Derived all three high-band directional powers, checked the exact five dual incidences, unit inversion and prior quotient dependencies. Executed Node: 5250 translated point jets, 6144 dual comparisons, 15466 inverse-jet coefficients and 1400 margins. Separate referee pending.",
   "blockers": [
-    "Neither the selected native trace nor its missing inverse-5/2 moment is bounded. The algebraic rate cannot absorb an unspecified physical source coefficient, and the guard does not by itself prove a gap."
+    "Six mixed triples and two 1-endpoint pairs are still outside the proved zero-intersection quotient; full rank and originality remain open.",
+    "The complete normalized native source and its missing inverse 5/2 moment are still unbounded."
   ],
-  "next_step": "Seek a genuine native low-energy source term with compatible conditional angular structure or a rigorous obstruction to that representation; continue independent manuscript review.",
+  "next_step": "Return to Track A and look for an actual Wilson identity binding the retained native low-energy trace to the controlled angular structure; for Track B the remaining mixed cuts require an independent quotient.",
   "evidence_paths": [
-    "continuation/2026-12-08-wilson-many-anchor-neutral-variance.md",
-    "continuation/verify-wilson-many-anchor-neutral-variance.mjs"
+    "continuation/manuscript-partial-color/SEVENTEEN-CUT-DUAL-JET-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-seventeen-cut-dual-jet.mjs"
   ]
 }

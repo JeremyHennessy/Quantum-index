@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 9 UTC: seventeen simultaneous cuts
+
+The [same dual jet](SEVENTEEN-CUT-DUAL-JET-2026-12-09.md) adds 24, 34, 25 and 35 to the thirteen-range quotient all at once. The two existing triangle line factors already remove the two additional high-band caps, with no additional degree cost. Exact arithmetic checks support the characteristic-zero derivation; a separate referee and specialized originality comparison remain open. This does not establish the remaining eight cuts, full rank, a physical-mass result or a readiness upgrade.
+
 ## December 8 evening: thirteen-cut fused crossing quotient
 
 The [fused crossing proof](THIRTEEN-CUT-FUSED-CROSS-PAIRS-2026-12-08.md) combines 02 and 03 with all eleven prior ranges in one characteristic-zero quotient. Because the actual 02+12 sum contains the shifted family, adding 12 to this particular span provably increases rank by a positive cubic lower bound. This is not the 25-cut rank, an originality determination, or a physical-energy estimate. Separate referee pending; the frozen manuscript and B rating are unchanged.
