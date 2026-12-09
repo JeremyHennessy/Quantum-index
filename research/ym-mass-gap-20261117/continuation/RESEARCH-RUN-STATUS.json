@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T05:29:39.105460+00:00",
-  "finished_utc": "2026-12-09T05:32:57.812Z",
-  "base_commit": "7abbb033f485758bfdcdda39b8a58c5c4c00f049",
+  "started_utc": "2026-12-09T05:45:22.393521+00:00",
+  "finished_utc": "2026-12-09T05:48:07.280Z",
+  "base_commit": "f9e873a8e09fa0837394be14967280bd4c3d0bc1",
   "disposition": "advance",
-  "priority": "Track B — genuine multi-position relation versus outer-pair generation",
-  "summary": "Derived exact degree-bounded Hermite–Bézout rank after restricting the two literal endpoint triangles. In the narrow supported regime d≥2q+(q−w)+2 the outer pair supplies zero homogeneous-gap weight. Together with the exact proper-interval image this proves a nonzero all-pairs generation defect, including a sharp three-position algebraic example.",
-  "verification": "Reconstructed graph restriction and rank by characteristic-zero degree and derivative identities. Independently executed 4,200 raw rank checks with 82,880 input columns over two fields, 378 BigInt inverse coefficients, 864 boundary checks, and 9,558 exact chart identities. Checked classical Bézout attribution. No external or separate referee review.",
+  "priority": "Track A C/D1 — original-period native Bohr comparison under genuine kinetic compression",
+  "summary": "Proved smooth all-common-energy comparison with the actual joint Wilson finite-rank kinetic compression in two whole propagation arcs, retaining the complete normalized signed source, genuine hybrid denominator and compact four-copy norm. Works at odd periods with native-only fractional padding. At a fixed physical page the original Wilson Schatten price beats any preassigned mesh power including algebraically narrowing smooth windows.",
+  "verification": "Reconciled actual cutoff and older positive-grid audit. Derived matching original-clock algebra, complex-power Schatten estimate and normalized positive hybrid comparison. Executed 39,525 exact clocks (20,553 odd), 238 divided-difference checks, 288 noncommuting normalized traces and 26 hard-edge/null-leg controls. Separate referee pending.",
   "blockers": [
-    "Exact original capped intermediate-width rank, the bridge to the certified large-margin family, and manuscript originality remain unresolved.",
-    "No source-weighted interacting physical stress-trace moment or mass gap."
+    "No upper bound on the surviving neutral low-frequency source/exterior mean at fixed physical scale.",
+    "Smooth absolute approximation is not uniform inverse-5/2 summability or proof of a physical gap."
   ],
-  "next_step": "Return to Track A and test an actual physical-scale Wilson half-step charge or the surviving exterior-neutral contribution.",
+  "next_step": "Use the finite physical hybrid transfer to derive or falsify an actual interacting estimate for the retained broad neutral source weight.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EXTREME-PAIR-GAP-OBSTRUCTION-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-extreme-pair-gap-obstruction.mjs"
+    "continuation/2026-12-09-native-kinetic-hybrid-smooth-bohr.md",
+    "continuation/verify-native-kinetic-hybrid-smooth-bohr.mjs"
   ]
 }
