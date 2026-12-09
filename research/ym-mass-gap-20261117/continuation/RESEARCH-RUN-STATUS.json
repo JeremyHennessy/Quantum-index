@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T14:30:33.640280+00:00",
-  "finished_utc": "2026-12-09T14:33:31.835Z",
-  "base_commit": "c941acf2d9751d68566005013e1f0ab9ce488386",
+  "started_utc": "2026-12-09T15:14:59.632626+00:00",
+  "finished_utc": "2026-12-09T15:18:06.573Z",
+  "base_commit": "6f6805575a8b58ee74f21f8fa114c2bf9f8ee41a",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual signed original-clock three-wire coefficient",
-  "summary": "The genuine compact isotropic Wilson transfer has a negative three-consecutive-seam coefficient at fixed corridor size and logarithmic coupling. An explicit same-period, weight-stripped baseline ratio tends to −1/512 uniformly in the remaining original period and eligible exterior filler.",
-  "verification": "Analytic relative corridor comparison with both actual endpoint exterior laws, exact Haar moments and cyclic sign; 48 discrete geometries, 204,282 face incidences, and 19,305 controlled density perturbations. Independent referee pending.",
+  "priority": "Track A C/D1 — actual physical low-band control of Haar-centered signed corridor endpoint family",
+  "summary": "For two actual Wilson transfer endpoints with staggered private long corridors, the signed Haar-centered packet pays the product of its two relative errors. The full fixed-filler class-function family, projected onto bounded physical energies, is close in operator norm to its rank-one Haar mean map.",
+  "verification": "Analytic conditional link independence with both endpoint weights and unchanged exterior, relative Haar comparison, spectral theorem and exact geometric/algebraic checks (30 pages, 341,910 faces, 21,168 signed pairs, 8,748 spectral inequalities). Independent referee pending.",
   "blockers": [
-    "This exact sign does not bound the absolute tag probability or full typically retained, physically normalized signed native packet.",
-    "The stress inverse-5/2 moment and mass gap remain open."
+    "The retained neutral filler, shared corridors and high common energies with small transition difference of the actual native source are not covered.",
+    "The stress inverse-5/2 moment, dense-family threshold and mass gap remain open."
   ],
-  "next_step": "Find a cancellation/relative source estimate on the complete retained signed packet instead of replacing multistep coefficients by a positive wire law.",
+  "next_step": "Test a complete selected native source decomposition with an explicit relative weight for the uncentered exterior/filler and shared-label terms; do not use only the centered endpoint bound.",
   "evidence_paths": [
-    "continuation/2026-12-09-actual-wilson-negative-wire-triangle.md",
-    "continuation/verify-actual-wilson-negative-wire-triangle.mjs"
+    "continuation/2026-12-09-wilson-staggered-endpoint-physical-band.md",
+    "continuation/verify-wilson-staggered-endpoint-physical-band.mjs"
   ]
 }
