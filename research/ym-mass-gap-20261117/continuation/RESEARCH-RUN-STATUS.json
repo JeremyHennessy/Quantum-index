@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T22:14:49.887Z",
-  "finished_utc": "2026-12-09T22:18:06.344Z",
-  "base_commit": "dbe17b7526f265bfaa57fc700b188ba422be1e4f",
+  "started_utc": "2026-12-09T22:30:28.458Z",
+  "finished_utc": "2026-12-09T22:33:26.820Z",
+  "base_commit": "fedffba5debe7e456f35c2f631abf067d2f04586",
   "disposition": "advance",
-  "priority": "Track A D1: quantify the local original-period exchange debt at moving physical resolution in a truly gapped trace comparator",
-  "summary": "The literal improved massive free-scalar trace has full smeared thermal density proportional to exp(-mB)/B\u00b2 times a Bessel profile at omega times B fixed. Shrinking spatial momenta supply the leading term. For resolved inverse-seven shells this gives the sharp leading logarithmic period and secondary endpoint in that gapped model.",
-  "verification": "Internal direct Wick, polar and dominated-limit derivation; six Bessel integral checks, 36 original-period density pages and 12 moving-shell diagnostics. Independent referee pending.",
+  "priority": "Track B: resolve overlap between original site dissemination and the Wilson repeated kinetic-midpoint rare input; Track A: precise actual rare-field scope",
+  "summary": "Endpoint-relative compact Wilson bridge gives a same-period joint exponential bound for arbitrary changing spatial midpoint masks with edge overlap. Primary sources price original site dissemination, not this bridge. An exact positive fixed-period control preserves unmarked transfer and all-period single-mark probabilities but separates fully repeated costs.",
+  "verification": "Internally reconstructed with exact primary locators, 57 mask ledgers, 1024 exact noncommuting chords, 70 rational transfer pages and 189 large-dimension thresholds. Separate referee pending.",
   "blockers": [
-    "This is a gapped fixed-coupling comparator, not a local source-weighted bound for native interacting Wilson.",
-    "No pointwise physical separation bound, inverse-5/2 moment or Yang\u2013Mills mass gap."
+    "Typical low-action coherent fields, exterior mean covariance and the normalized physical stress inverse moment are not controlled.",
+    "No dense noncommuting deletion or new scientific priority established. Frozen manuscript and readiness B unchanged."
   ],
-  "next_step": "Seek a native Wilson source-local resolved comparison at fixed coupling, retaining the full shrinking spatial-momentum region and the exterior neutral contribution.",
+  "next_step": "Return to the native Wilson full normalized typical-sector estimate; use the rare-mask result only to exclude actual exceptional fields, not to infer decay. Separately scrutinize the manuscript bridge and signed-order assumptions.",
   "evidence_paths": [
-    "continuation/2026-12-09-massive-stress-thermal-clock-threshold.md",
-    "continuation/verify-massive-stress-thermal-clock-threshold.py"
+    "continuation/manuscript-partial-color/REPEATED-MIDPOINT-DISSEMINATION-PRIORITY-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-repeated-midpoint-dissemination.py"
   ]
 }

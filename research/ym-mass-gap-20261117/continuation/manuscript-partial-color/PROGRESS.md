@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Repeated midpoint priority and scope:** [Primary-source audit and weighted extension](REPEATED-MIDPOINT-DISSEMINATION-PRIORITY-2026-12-09.md) cover varying face masks and overlap at the actual kinetic cut. The exact positive model separates single-mark laws (identical on every period) from repeated costs, even with identical unmarked dynamics and a bounded partition. No dense low-color deletion, typical neutral decay, separate referee or readiness upgrade.
+
 ## Current research checkpoint — December 9 afternoon
 
 - **Exact mixed rank:** [nine-cut theorem](EXACT-NINE-CUT-MATCHING-RANK-2026-12-09.md) gives the full six-triple increment over the actual matching sum through the closed 9/29 cutoff, resolving the morning's hard-row cancellation question for these six one-split triples. [Cubic cross-spin rectangle](CUBIC-CROSS-SPIN-RECTANGLE-2026-12-09.md) adds a joint three-cross-pair lower increment. [Internal referee PASS](CUBIC-CROSS-SPIN-INTERNAL-REFEREE-2026-12-09.md) covers the stated lower rank and equal-label limsup. Next investigate the four all-split triples and nine other crossing pairs in the same actual quotient.
