@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T21:29:38.114742Z",
-  "finished_utc": "2026-12-09T21:33:16.798Z",
-  "base_commit": "20a195208ac828485a64fb94c659e8a7b4fae234",
+  "started_utc": "2026-12-09T21:44:56.933Z",
+  "finished_utc": "2026-12-09T21:48:56.114Z",
+  "base_commit": "cfd78313b61f79ddadc50bc454779aa8c3fdf048",
   "disposition": "advance",
-  "priority": "Track A C/D1: test nonvanishing physical magnetic dynamics against the surviving neutral positive-frequency channel",
-  "summary": "On the full compact Wilson square, a fixed nonzero physical magnetic tilt and the original thermal partition leave nonvanishing weight in a shrinking strictly positive band for a neutral plaquette source. The proof removes the earlier vanishing-tilt assumption; it does not cover the normalized native trace.",
-  "verification": "Internal analytic review of ordered Wilson resolvent and trace limits, commutator domains and thermal bands. 24 Hamiltonian pages with cutoff and direct norm comparisons, plus nine discretized Wilson pages. Independent referee pending.",
+  "priority": "Track B B3: compare the frozen Wilson deletion to recent whole-window and variational gauge truncations",
+  "summary": "Whole-window high-flux truncation and real-time comparison are established prior art. An exact embedded gauge-singlet control preserves the full low band but loses a strictly positive-frequency signed response at the original period, with bounded partition. The Wilson-specific repeated midpoint rare input remains the candidate distinction.",
+  "verification": "Primary-source theorem/equation locators; analytic block comparison; 60 independent character multiplicity checks, 16 page tests and 857 exact trace/envelope checks. No independent referee or external review.",
   "blockers": [
-    "Anisotropic fixed-square negative control, not a fixed-physical-spatial-distance estimate.",
-    "Complete source, Ward-weighted inverse-5/2 moment and common positive threshold remain open."
+    "Scientific priority remains unresolved; manuscript readiness B unchanged.",
+    "The signed control is not actual isotropic Wilson and establishes no physical mass-gap bound."
   ],
-  "next_step": "Return to the genuinely native signed source or spatial collective stiffness at fixed physical separation; finite magnetic tilt alone cannot remove a soft neutral band.",
+  "next_step": "Return to Track A's native signed source and physical spatial stiffness. On Track B compare the repeated marked Wilson upper-tail input with original-period local block estimates and independently review its hypotheses.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-rotor-fixed-magnetic-tilt.md",
-    "continuation/verify-wilson-rotor-fixed-magnetic-tilt.py"
+    "continuation/manuscript-partial-color/WHOLE-WINDOW-SIGNED-PERIOD-PRIORITY-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-whole-band-vs-signed-period.py"
   ]
 }
