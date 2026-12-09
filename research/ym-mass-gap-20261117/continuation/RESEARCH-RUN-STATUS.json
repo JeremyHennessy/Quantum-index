@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T07:30:51.339600+00:00",
-  "finished_utc": "2026-12-09T07:35:19.174Z",
-  "base_commit": "05612f23f957e7e5e973cc1a6d52243b33e93fcb",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact signed center-even Wilson conditional response at physical separation",
-  "summary": "A genuine Wilson temporal layer is exactly a 3D O(4) rotor under specified exterior data. The center-even winding covariance factors into a uniform rotor amplitude 1-O(1/beta) and an exterior reference polynomial. Smooth retained fields with the same active Gibbs law yield positive, exactly zero or negative signed covariance at fixed physical separation. This excludes uniform sign or mixing shortcuts for this conditional family only.",
-  "verification": "Original Wilson plaquette incidence, fourth Haar moment and primary finite-period infrared bound checked. Executed 900 moment and 900 mixed-reference checks, nine periodic incidence and Fourier-grid checks, and 624 smooth price tests. Separate mathematical referee pending.",
+  "started_utc": "2026-12-09T07:45:02.288836+00:00",
+  "finished_utc": "2026-12-09T07:47:24.339Z",
+  "base_commit": "941a0931631eac841cd4652dba5c865122eb7b95",
+  "disposition": "advance",
+  "priority": "Track A B/C/D1 — finite original-Wilson layer source-weighted exceptional bound for real contractible plaquettes",
+  "summary": "Proved a rank-local determinant upper bound using the exact compact layer and finite-volume gradient domination. It pays the squared signed polynomial source against adaptive macroscopic paths with a fixed fraction of fixed-price rough plaquettes, uniformly in volume and under logarithmically growing coupling. An exact common-scale countermodel bars inference of connected squared-gradient decay from those envelopes.",
+  "verification": "Checked primary finite-volume FSS gradient inequality and exact plaquette identity, independent determinants/projectors (590/240/960), 38 mixed scale countercontrols, and primary Giuliani-Ott limit assumptions. Separate referee pending.",
   "blockers": [
-    "This is a winding control, not the complete contractible native stress-trace source; typical exterior distribution and signed ambient averaging remain unproved.",
-    "No inverse-5/2 physical moment or common threshold."
+    "Only the flat-adjacent-slice conditional law and exceptional fixed-price paths were paid; the true typical signed native source and ambient exterior remain open.",
+    "Neither a native physical inverse-5/2 moment nor a common threshold follows."
   ],
-  "next_step": "Seek a Wilson-specific source-weighted exterior average for the actual contractible native packets rather than uniform conditional sign or entrywise mixing.",
+  "next_step": "Pivot to an original-law signed collective estimate for centered quadratic neutral sources and/or their complete signed physical packet; do not repeat absolute domination.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-adjoint-winding-layer.md",
-    "continuation/verify-wilson-adjoint-winding-layer.mjs"
+    "continuation/2026-12-09-wilson-contractible-layer-exception.md",
+    "continuation/verify-wilson-contractible-layer-exception.mjs"
   ]
 }
