@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T21:59:49.007Z",
-  "finished_utc": "2026-12-09T22:02:49.273Z",
-  "base_commit": "93051b6c74cd10210abd6178bd927b807cd3dec9",
+  "started_utc": "2026-12-09T22:14:49.887Z",
+  "finished_utc": "2026-12-09T22:18:06.344Z",
+  "base_commit": "dbe17b7526f265bfaa57fc700b188ba422be1e4f",
   "disposition": "advance",
-  "priority": "Track A C/D1: pay both-excited transitions missed by a single magnetic cut, and test whether the cost can be uniform",
-  "summary": "Strict cuts at the ends of complete energy clusters pay every positive magnetic transition in the original normalized thermal period after a coupling average. The cost reduces to local rank only when there is a genuine reducing decomposition. An actual Wilson rotor with fixed magnetic interaction falsifies a uniform rank-free extrapolation.",
-  "verification": "Internal operator and proof review; 21,815 exact pair charges including ties, 15 integrated cutoff curvature checks on three Galerkin Wilson pages, 100 avoided-crossing and 10 extensive spectator checks. Independent referee pending.",
+  "priority": "Track A D1: quantify the local original-period exchange debt at moving physical resolution in a truly gapped trace comparator",
+  "summary": "The literal improved massive free-scalar trace has full smeared thermal density proportional to exp(-mB)/B\u00b2 times a Bessel profile at omega times B fixed. Shrinking spatial momenta supply the leading term. For resolved inverse-seven shells this gives the sharp leading logarithmic period and secondary endpoint in that gapped model.",
+  "verification": "Internal direct Wick, polar and dominated-limit derivation; six Bessel integral checks, 36 original-period density pages and 12 moving-shell diagnostics. Independent referee pending.",
   "blockers": [
-    "No pointwise bound at the native coupling or for the complete scalar stress.",
-    "No actual isotropic control at fixed physical separation, inverse-5/2 moment or mass gap."
+    "This is a gapped fixed-coupling comparator, not a local source-weighted bound for native interacting Wilson.",
+    "No pointwise physical separation bound, inverse-5/2 moment or Yang\u2013Mills mass gap."
   ],
-  "next_step": "Pivot from covering more rank cuts to a fixed-coupling, full-source bound or a genuinely local decomposition of correlated neutral transitions.",
+  "next_step": "Seek a native Wilson source-local resolved comparison at fixed coupling, retaining the full shrinking spatial-momentum region and the exterior neutral contribution.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-all-rank-magnetic-average.md",
-    "continuation/verify-wilson-all-rank-magnetic-average.py"
+    "continuation/2026-12-09-massive-stress-thermal-clock-threshold.md",
+    "continuation/verify-massive-stress-thermal-clock-threshold.py"
   ]
 }
