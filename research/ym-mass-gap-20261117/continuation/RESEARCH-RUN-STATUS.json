@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T16:21:16.120195Z",
-  "finished_utc": "2026-12-09T16:23:50.241Z",
-  "base_commit": "be4a29fa9f0fba9d83e2d4d83a9f96c13ae347ec",
+  "started_utc": "2026-12-09T16:31:30.507080Z",
+  "finished_utc": "2026-12-09T16:33:54.578Z",
+  "base_commit": "3c539fde239904a87fe55044fee689525cdbfb6e",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual periodic bridge quotient and time-odd detuning",
-  "summary": "Oriented two-boundary differences of a Wilson time block acquire an exact 2 sinh(L omega/2) physical amplitude factor at all common energies. A weighted triangle defect bounds the odd residual; an actual even midpoint Wilson plaquette has nonzero unequal-energy entries and escapes the gain.",
-  "verification": "Original transfer kernel proof, 19488 amplitude and 19488 cycle comparisons, 3654 forward windows and 672 even/672 null controls. Internal review only.",
+  "priority": "Track A D1/C — symmetric original-period mixed-endpoint test and genuine compact obstruction",
+  "summary": "An additive symmetric Wilson bridge differs from the true midpoint by an exact quadratic detuning factor. A mixed four-corner defect controls the remainder, and an actual interacting compact plaquette forces that mixed defect through three physical spin entries.",
+  "verification": "Analytic original Wilson and path weights, 414720 mixed values, 1620 Jensen checks, 25920 amplitude comparisons, 96 Bessel diagnostics, 3840 spin relation checks. Independent review pending.",
   "blockers": [
-    "Full normalized even bridge and native shared neutral remainder not bounded.",
-    "No inverse-5/2 moment or common mass gap."
+    "The exact native midpoint and mixed bridge are unpaid at physical scales.",
+    "No inverse-5/2 moment, physical threshold or mass gap."
   ],
-  "next_step": "Compute the actual source-specific even bridge and pay it with genuine original-law magnetic/ambient dynamics; apply the triangle test only to a verified odd component.",
+  "next_step": "Measure and bound the complete normalized native mixed bridge rather than assuming endpoint additivity; split next cycles with the unresolved manuscript mixed-cut theorem.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-bridge-triangle-detuning.md",
-    "continuation/verify-wilson-bridge-triangle-detuning.mjs"
+    "continuation/2026-12-09-wilson-symmetric-bridge-mixed-defect.md",
+    "continuation/verify-wilson-symmetric-bridge-mixed-defect.mjs"
   ]
 }
