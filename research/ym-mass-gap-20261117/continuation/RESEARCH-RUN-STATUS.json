@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T20:59:55.425Z",
-  "finished_utc": "2026-12-09T21:04:38.081Z",
-  "base_commit": "ab5d5d18ea7d0f924467ee694c289b175fd22b37",
+  "started_utc": "2026-12-09T21:15:21.232Z",
+  "finished_utc": "2026-12-09T21:17:26.598Z",
+  "base_commit": "244bcd1ade3fb013614fc9eff77fbfb98be7ed43",
   "disposition": "advance",
-  "priority": "Track A C/D1: separate the complete between-flux-class term while retaining all signed within-class correlations",
-  "summary": "An original-period Fourier/Hölder inequality bounds the exact static between-class covariance of the native packet by the product of signed twist contrast power and its separated four-charge, with sharp cube-root dependence and no minimum sector weight.",
-  "verification": "Internal trace and compact Wilson symmetry proof, primary literature attribution for the ordinary Fourier projection, 192 exact eight-class arithmetic fixtures and 1,728 period-gap decompositions. Independent proof review pending.",
+  "priority": "Track A C/D1: quantify the contribution of a whole rare flux sector to the signed original-period trace and retain its neutral complement",
+  "summary": "A whole physical flux sector can be deleted and the surviving thermal trace renormalized with explicit original-period error from the sector weight and its own separated four-charge. The bound covers both energy endpoints, all admissible temporal gaps, and every positive-frequency band. It does not apply to arbitrary wire-tag erasure.",
+  "verification": "Internal Schatten and finite spectral derivation, 192 exact sector partitions, 1,728 gap positions and 576 positive-window checks. Verified compact fixed-geometry bounded midpoint comparison by the established winding asymptotics and trace Hölder. Independent referee pending.",
   "blockers": [
-    "No estimate for the complete source's twisted marked contrast or four-charge in the physical limits.",
-    "No bound on within-class neutral soft bands; these can survive even when all measured twist contrasts vanish.",
-    "No inverse-5/2 moment or common mass gap."
+    "No physical-limit bound on the normalized native four-mark charge or flux weights.",
+    "No bound on the retained neutral within-sector correlation, inverse-5/2 moment, or common positive threshold."
   ],
-  "next_step": "Test source-specific, signed within-class correlators with the static flux term separated, at the same period and physical normalization.",
+  "next_step": "Seek actual within-neutral-sector source estimates that do not rely on its static sector mean or small excluded weight.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-twisted-flux-mean-bound.md",
-    "continuation/verify-native-twisted-flux-mean-bound.mjs"
+    "continuation/2026-12-09-native-rare-flux-trace-deletion.md",
+    "continuation/verify-native-rare-flux-trace-deletion.mjs"
   ]
 }
