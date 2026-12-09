@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T21:44:56.933Z",
-  "finished_utc": "2026-12-09T21:48:56.114Z",
-  "base_commit": "cfd78313b61f79ddadc50bc454779aa8c3fdf048",
+  "started_utc": "2026-12-09T21:59:49.007Z",
+  "finished_utc": "2026-12-09T22:02:49.273Z",
+  "base_commit": "93051b6c74cd10210abd6178bd927b807cd3dec9",
   "disposition": "advance",
-  "priority": "Track B B3: compare the frozen Wilson deletion to recent whole-window and variational gauge truncations",
-  "summary": "Whole-window high-flux truncation and real-time comparison are established prior art. An exact embedded gauge-singlet control preserves the full low band but loses a strictly positive-frequency signed response at the original period, with bounded partition. The Wilson-specific repeated midpoint rare input remains the candidate distinction.",
-  "verification": "Primary-source theorem/equation locators; analytic block comparison; 60 independent character multiplicity checks, 16 page tests and 857 exact trace/envelope checks. No independent referee or external review.",
+  "priority": "Track A C/D1: pay both-excited transitions missed by a single magnetic cut, and test whether the cost can be uniform",
+  "summary": "Strict cuts at the ends of complete energy clusters pay every positive magnetic transition in the original normalized thermal period after a coupling average. The cost reduces to local rank only when there is a genuine reducing decomposition. An actual Wilson rotor with fixed magnetic interaction falsifies a uniform rank-free extrapolation.",
+  "verification": "Internal operator and proof review; 21,815 exact pair charges including ties, 15 integrated cutoff curvature checks on three Galerkin Wilson pages, 100 avoided-crossing and 10 extensive spectator checks. Independent referee pending.",
   "blockers": [
-    "Scientific priority remains unresolved; manuscript readiness B unchanged.",
-    "The signed control is not actual isotropic Wilson and establishes no physical mass-gap bound."
+    "No pointwise bound at the native coupling or for the complete scalar stress.",
+    "No actual isotropic control at fixed physical separation, inverse-5/2 moment or mass gap."
   ],
-  "next_step": "Return to Track A's native signed source and physical spatial stiffness. On Track B compare the repeated marked Wilson upper-tail input with original-period local block estimates and independently review its hypotheses.",
+  "next_step": "Pivot from covering more rank cuts to a fixed-coupling, full-source bound or a genuinely local decomposition of correlated neutral transitions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/WHOLE-WINDOW-SIGNED-PERIOD-PRIORITY-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-whole-band-vs-signed-period.py"
+    "continuation/2026-12-09-wilson-all-rank-magnetic-average.md",
+    "continuation/verify-wilson-all-rank-magnetic-average.py"
   ]
 }
