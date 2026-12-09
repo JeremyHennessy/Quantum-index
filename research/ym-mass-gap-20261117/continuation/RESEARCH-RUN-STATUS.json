@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T22:45:37.086Z",
-  "finished_utc": "2026-12-09T22:48:57.381Z",
-  "base_commit": "0142d769e4d4e0614b6a5dc8f1cc45415b3929b0",
+  "started_utc": "2026-12-09T23:00:15.893Z",
+  "finished_utc": "2026-12-09T23:02:55.906Z",
+  "base_commit": "59ca279076d889358c601d23d18eeb98b0422ec7",
   "disposition": "advance",
-  "priority": "Track A D1/C: prove actual same-period control of geometric cut errors in the singular four-frequency native stress test",
-  "summary": "Uniform bounded variation of the normalized square root four-mode kernel yields a dimension-free Schatten multiplier. Both actual deleted endpoints cost at most L^7 times the qualified half-step rare charges times the original shifted source budgets. Logarithmically many allowed marks make the error summable over dyadic periods after the mesh-first limit, conditional on the assessed source premises.",
-  "verification": "Analytic sparse derivative, exact Schatten allocation, and sharp positive scaling profile; fixtures: 512 exact derivative checks, 780 nested Gram checks, 54 scaling diagnostics, 636 exact budgets. Separate referee remains pending.",
+  "priority": "Track A C/D1: test the typical retained low-curvature neutral channel in an actual interacting compact Wilson comparator",
+  "summary": "An increasing physical magnetic tilt in the Wilson square drives the raw curvature to zero. The normalized magnetic score has a uniform fourth Gibbs moment after the mesh limit, yet carries nonzero soft weight even restricted to a fixed cap of scaled curvature. The Dirichlet oscillator gives explicit limiting all-energy lower weight 1/(8 L^2).",
+  "verification": "Analytic zero-extension min-max and heat-tail proof, full actual normalized fourth-moment integration by parts, exact Hermite sum; 224 rational sums, 400 ladder checks, twelve finite pinning and twelve actual Wilson mesh diagnostics. Independent referee pending.",
   "blockers": [
-    "No estimate for the retained interacting neutral stress signal or correlated exterior means. The source limit premises and geometric compatibility remain explicit.",
-    "No change to the physical inverse moment, continuum existence, common mass gap, frozen manuscript or readiness."
+    "Anisotropic fixed square and magnetic derivative, not the actual full four-dimensional stress source under the isotropic refining law. No physical coverage of residual interacting exterior means.",
+    "No inverse-5/2 moment, existence theorem or common mass gap. Frozen manuscript/readiness unchanged."
   ],
-  "next_step": "Use an actual signed, source-specific estimate for the retained neutral four-mode quantity rather than further tuning rare-cut charges; a gapless or near-resonant comparator can still carry the complete retained weight.",
+  "next_step": "Pivot from general small-curvature/rare-cut mechanisms to a property of the complete selected signed Wilson stress; take a distinct core manuscript review batch before another related comparator.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-four-mode-weighted-geometric-cut.md",
-    "continuation/verify-native-four-mode-weighted-geometric-cut.py"
+    "continuation/2026-12-09-wilson-pinned-typical-neutral-oscillator.md",
+    "continuation/verify-wilson-pinned-typical-neutral-oscillator.py"
   ]
 }
