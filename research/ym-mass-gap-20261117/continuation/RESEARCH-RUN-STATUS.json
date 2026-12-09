@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T04:14:51.612391+00:00",
-  "finished_utc": "2026-12-09T04:18:10.724Z",
-  "base_commit": "37bd70ed3cfc6fd810aeef4a2046967bf1fee2ea",
+  "started_utc": "2026-12-09T04:29:32.925087+00:00",
+  "finished_utc": "2026-12-09T04:32:53.055Z",
+  "base_commit": "eb8ff614d34ddf23b8faf4d7e8fe2e39b6fc62f4",
   "disposition": "advance",
-  "priority": "Track A C/D1 — true normalized source charge for original-period ultra-soft Bohr deletion",
-  "summary": "Proved a same-period two-mark excluded-sector inequality for the exact signed native packet in the positive window up to delta. When L delta is bounded, it costs the square root of the original Gibbs deletion probability times the exact separated four-source norm, with no absolute common-energy cutoff and no small global heat-trace assumption.",
-  "verification": "Exact HEAD/guide/charter/register, frozen paper and readiness checked. Gaussian modular shift, same-period exponents, pinching and original unbalanced orientation proved. 6,400 exact probability controls, 103,243 exact exponent splits, 174,939 coefficient cases, 16,164 norm inequalities, 27,000 degenerate-plateau cases and 30 spectator comparisons executed. Separate mathematical referee pending.",
+  "priority": "Track B B1 — exact overlapping proper-interval gap images and sparse supported lifts",
+  "summary": "Computed the exact characteristic-zero rank of the sum of every strictly shorter interval in the supported consecutive-shift gap quotient. For positive reduced caps its codimension is 2(u+v+r), from an explicit two-interval overlap; every non-extreme pair lies in this paid image. Gave a guaranteed sparse lift bound, not a minimum actual support assertion.",
+  "verification": "Reconciled exact HEAD, charter, guide, frozen manuscript and readiness. Independently derived primitive parameter checks, whole-gap convolution, derivative injectivity and vector-valued intersection. New fixtures executed 153,765 exact coefficient identities, 68,340 exact primitive checks, 3,030 differentiated columns, 304 exact prime-field systems, 55,328 admissible assignments, and 38,874 cover masks. Inherits the all-consecutive-shift seed theorem; not a complete referee decision on that theorem.",
   "blockers": [
-    "The retained neutral/exterior response and its small-frequency rate are not bounded.",
-    "The estimate alone does not cover fixed positive resolution at increasing physical period or provide a uniform bound on the true separated four-source norm. The inverse-5/2 moment and common gap remain open."
+    "The extreme pair in the narrow regime may or may not generate the remaining quotient; no stronger full mixed 25-cut rank or priority conclusion.",
+    "No physical spectral or mass-gap consequence."
   ],
-  "next_step": "Analyze the surviving signed projection with genuine magnetic dynamics and test whether the separated four-source norm and cut debit are uniformly paid in the required physical limit. Preserve the fixed-resolution ordered limit.",
+  "next_step": "Test the exact extreme pair in the uncovered cap regime or pass to a genuine common outside-cut quotient; keep primary Wilson physical low-energy stress research active.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-soft-bohr-marked-cut.md",
-    "continuation/verify-native-soft-bohr-marked-cut.mjs"
+    "continuation/manuscript-partial-color/PROPER-INTERVAL-GAP-QUOTIENT-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-proper-interval-gap-quotient.mjs"
   ]
 }
