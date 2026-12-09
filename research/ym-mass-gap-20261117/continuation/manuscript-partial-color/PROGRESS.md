@@ -1,6 +1,15 @@
 # Track B progress (core freeze)
 
-## Current research checkpoint — December 9 morning
+## Current research checkpoint — December 9 afternoon
+
+- **Exact mixed rank:** [nine-cut theorem](EXACT-NINE-CUT-MATCHING-RANK-2026-12-09.md) gives the full six-triple increment over the actual matching sum through the closed 9/29 cutoff, resolving the morning's hard-row cancellation question for these six one-split triples. [Cubic cross-spin rectangle](CUBIC-CROSS-SPIN-RECTANGLE-2026-12-09.md) adds a joint three-cross-pair lower increment. [Internal referee PASS](CUBIC-CROSS-SPIN-INTERNAL-REFEREE-2026-12-09.md) covers the stated lower rank and equal-label limsup. Next investigate the four all-split triples and nine other crossing pairs in the same actual quotient.
+- **Scope of bounds:** the new general-cutoff ceiling 1−3 alpha²+alpha³/24 gives 1249/1536 at quarter cutoff, improving the frozen 53/64, not the earlier internally reviewed 101/128−16200/131072000000. Preserve all bounds with their domains; do not add gains from incompatible quotients or claim a full mixed rank.
+- **Independent finite review:** 1,334,547 private-row parity blocks passed and the three displayed nine-cut/cross increments were reproduced by direct integer enumeration. No new complete mathematical referee or novelty verdict.
+- **Publication work:** consolidate the exact mixed-rank and supported-family results with explicit dependencies and nearest prior theorem comparisons. Keep the original frozen Wilson manuscript and readiness B intact; no external release.
+
+See [readiness](READINESS.md) and the [controlling operating plan](../UNIFIED-RESEARCH-OPERATING-PLAN.md). Earlier entries are historical.
+
+## Historical research checkpoint — December 9 morning
 
 - **Triple-only theorem:** [closed 9/29 cutoff](CLOSED-TRIPLE-CUT-THRESHOLD-2026-12-09.md) derives exact directness of all ten complementary triple ranges for n≥29 at K=floor(9n/29), rank 10 binom(k+3,3) with parity-adjusted k. Separate referee pending.
 - **Mixed rank:** [matching plus six triples](CLOSED-CUTOFF-MATCHING-SIX-TRIPLE-INCREMENT-2026-12-09.md) gives a leading increment of at least three triple dimensions; [Racah projection](EXACT-RACAH-MATCHED-ROW-PROJECTION-2026-12-09.md) attains its low-row rank cap, not the actual intersection. Next analyze common hard rows. The [17-cut full-family](SEVENTEEN-CUT-DUAL-JET-2026-12-09.md) and [19-cut restricted-family](NINETEEN-CUT-MIXED-TRIPLE-2026-12-09.md) results are separate quotient statements; do not add incompatible increments.
