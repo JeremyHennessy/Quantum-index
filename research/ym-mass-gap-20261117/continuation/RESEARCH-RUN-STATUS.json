@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T04:45:45.088041+00:00",
-  "finished_utc": "2026-12-09T04:47:46.291Z",
-  "base_commit": "6745127507962ce70dde502bbea220dc70484472",
+  "started_utc": "2026-12-09T04:59:32.236175+00:00",
+  "finished_utc": "2026-12-09T05:01:35.064Z",
+  "base_commit": "bcc13a16db7bb8377e5b50ec3e80f2d366640afa",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact hard-Bohr lower-endpoint deletion uniform in original period",
-  "summary": "Bounded an excluded lower-endpoint component of the exact positive-frequency Wilson source band by 8 times the square root of its original Gibbs rarity and the actual adjacent-pair four-source trace. Neither a period-frequency restriction nor an absolute common-energy cutoff is needed. An exact higher-endpoint control falsifies that broader unmarked-rarity inference.",
-  "verification": "Exact HEAD, charter, guide and manuscript/readiness verified. Derived nested-mask Schatten bound, original packet allocation, infinite-corner approximation and strict degeneracy convention. Executed 1,470 integer triangle bounds, 24,990 exact Gram identities, 1,470 integer hard-band bounds, 7,350 degeneracy controls, 73,480 coefficient checks, 7,401 norm checks, 21 countercontrols and 60 spectator comparisons. Separate mathematical referee pending.",
+  "priority": "Track A C/D1 — actual geometric Wilson hard-Bohr deletion at both endpoints",
+  "summary": "Applied the existing qualified Wilson geometric half-step charge to both ends of the complete signed hard frequency band, including the higher source-excited endpoint. Preserved original period and all high common energies; exact two-/four-source trace costs use real guarded shifts, with the fourth norm only at power 1/N.",
+  "verification": "Exact HEAD, charter, guide, status and immutable manuscript/readiness checked. Derived exact padded endpoint factorization, original four-clock identity, masked Schatten interpolation and HS orthogonal cut comparison. Fixtures: 27,332 integer clock allocations, 112,590 endpoint coefficient checks, 9,720 traces, 4,860 quantitative cuts, 2,430 conservation checks, ten rarity countercontrols. Separate mathematical referee pending.",
   "blockers": [
-    "Higher source-excited endpoint and retained neutral/exterior term still unpaid; adjacent-pair original source moment lacks a uniform physical-limit estimate.",
-    "No measured improvement of the complete inverse-5/2 stress moment or common physical mass gap."
+    "Actual qualified half-step charges, shifted two-source bound and sufficiently slow fourth-norm growth need verification along the prescribed physical sequence.",
+    "Retained neutral and exterior signal, inverse-5/2 stress moment and dense-family mass gap remain unproved."
   ],
-  "next_step": "Derive a genuine source-weighted Wilson high-endpoint bound or quantify the true adjacent-pair norm without assuming phase purity, then address the retained neutral transfer.",
+  "next_step": "Investigate quantitative physical stability of the genuine right-hand shifted two-source test and the retained magnetic/neutral source rather than infer further results from unmarked occupancy.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-hard-bohr-lower-cut.md",
-    "continuation/verify-native-hard-bohr-lower-cut.mjs"
+    "continuation/2026-12-09-native-bohr-both-endpoints.md",
+    "continuation/verify-native-bohr-both-endpoints.mjs"
   ]
 }
