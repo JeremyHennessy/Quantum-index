@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T07:15:21.384186+00:00",
-  "finished_utc": "2026-12-09T07:17:43.727Z",
-  "base_commit": "9bf5d13e0ded9a80f2bfdd0a42f0c68177cc64a3",
+  "started_utc": "2026-12-09T07:30:51.339600+00:00",
+  "finished_utc": "2026-12-09T07:35:19.174Z",
+  "base_commit": "05612f23f957e7e5e973cc1a6d52243b33e93fcb",
   "disposition": "falsified",
-  "priority": "Track B — exact prior-art nonimplication for the six-carrier capped survivor calculation",
-  "summary": "Identified all projectivized braid roots as the proper codimension s-2 coordinate star. Classical Emsalem-Iarrobino and Geramita-Harbourne-Migliore imply exact unrestricted degree/parity, and total collapse at every positive equal physical grade. The uncapped pair-only calculation therefore cannot reproduce the genuine six-carrier quarter-cutoff survivor, including with nearby unequal labels.",
-  "verification": "Read primary star Theorem 3.1 and Corollary 4.6, inverse-system theorem and bracket presentation; reconstructed parity and top dimension. Verified 12 independent modular ranks/14,770 columns, 630 explicit fat-point checks, 366 threshold checks and 40,400 degree comparisons. Separate referee and priority unresolved.",
+  "priority": "Track A C/D1 — exact signed center-even Wilson conditional response at physical separation",
+  "summary": "A genuine Wilson temporal layer is exactly a 3D O(4) rotor under specified exterior data. The center-even winding covariance factors into a uniform rotor amplitude 1-O(1/beta) and an exterior reference polynomial. Smooth retained fields with the same active Gibbs law yield positive, exactly zero or negative signed covariance at fixed physical separation. This excludes uniform sign or mixing shortcuts for this conditional family only.",
+  "verification": "Original Wilson plaquette incidence, fourth Haar moment and primary finite-period infrared bound checked. Executed 900 moment and 900 mixed-reference checks, nine periodic incidence and Fourier-grid checks, and 624 smooth price tests. Separate mathematical referee pending.",
   "blockers": [
-    "Actual capped mixed-cut rank, independent referee and originality are not settled; the classical relaxed theorem is credited, not claimed.",
-    "Track A physical exterior covariance and inverse-5/2 stress-trace moment remain open."
+    "This is a winding control, not the complete contractible native stress-trace source; typical exterior distribution and signed ambient averaging remain unproved.",
+    "No inverse-5/2 physical moment or common threshold."
   ],
-  "next_step": "Return to the actual interacting source and later use only genuine fixed-degree comparisons for manuscript priority; do not apply the unrestricted affine root quotient.",
+  "next_step": "Seek a Wilson-specific source-weighted exterior average for the actual contractible native packets rather than uniform conditional sign or entrywise mixing.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/AFFINE-ROOT-POWER-COLLAPSE-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-affine-root-power-collapse.mjs"
+    "continuation/2026-12-09-wilson-adjoint-winding-layer.md",
+    "continuation/verify-wilson-adjoint-winding-layer.mjs"
   ]
 }
