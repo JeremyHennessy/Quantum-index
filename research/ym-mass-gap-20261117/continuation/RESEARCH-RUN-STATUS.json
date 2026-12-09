@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T11:44:32.185079+00:00",
-  "finished_utc": "2026-12-09T11:48:05.243Z",
-  "base_commit": "668d7e2f4e4db3add7cdd9ab1c1a8af4ec7eb027",
-  "disposition": "advance",
-  "priority": "Track B — genuine mixed rank after a complete matching at the closed 9/29 cutoff",
-  "summary": "Six actual one-split triple ranges supply a rigorously bounded increment after all three disjoint matched pair cuts. The increment is at least three triple dimensions to leading order and at least 495 additional dimensions at n=32,K=9. A per-block low-output cap is evaluated exactly with parity corrections.",
-  "verification": "Closed triple independence plus exact SU(2) simultaneous matched-slot decomposition; independent internal enumeration of 15 matchings, 123,075 joint spin blocks and 931 finite exact rank-cap/parity comparisons. No independence of unrelated cut quotients assumed; no external referee.",
+  "started_utc": "2026-12-09T12:00:31.379938+00:00",
+  "finished_utc": "2026-12-09T12:03:31.941Z",
+  "base_commit": "a941c14c449795302562b52688f2e3fae8d02c5b",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — test whether grade-four local section certificates fix the transported neutral coefficient",
+  "summary": "An exact degree-two transported-slot difference is fully signed-invariant, zero through the grade-four classical jet, and admissible under Sound, pop and finite Credit. On an actual compact Wilson conditional layer it shifts the cross-side rotor term at physical curvature-square normalization. Local certificates do not establish absence of this term in the frozen section.",
+  "verification": "Checked pinned slot/analytic-germ, lower-degree, finite Credit and global Based interfaces; executed 4,608 signed actions, 1,104 symbolic curl cancellations, 13,824 exact orientation and 13,824 mixed component checks, and 95 polarizations. No external referee or formal proof change.",
   "blockers": [
-    "Actual hard-band cancellations, four all-split triples and the twelve other pair ranges are not paid.",
-    "No conclusion about the 25-cut rank, scientific priority, or the Yang–Mills mass gap."
+    "The globally matched chosen section and fixed terminal transfer are not interchangeable with perturbed local witnesses.",
+    "Typical correlated exterior means and full positive-frequency stress weight; inverse-5/2 moment open."
   ],
-  "next_step": "Preserve this quotient bound. Next Track A returns to native stress; Track B tests source-independent hard matching-band rank or completes a theorem-level originality comparison.",
+  "next_step": "Pivot from identifying the section by local coefficients to quantitative information from the exact transfer or a true source-weighted original-law covariance inequality.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CLOSED-CUTOFF-MATCHING-SIX-TRIPLE-INCREMENT-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-closed-cutoff-matching-six-triple-increment.mjs"
+    "continuation/2026-12-09-native-quadratic-section-rotor-falsification.md",
+    "continuation/verify-native-quadratic-section-rotor-falsification.mjs"
   ]
 }
