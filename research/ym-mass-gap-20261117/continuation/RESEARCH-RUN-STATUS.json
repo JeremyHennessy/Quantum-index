@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T23:30:43.517Z",
-  "finished_utc": "2026-12-09T23:36:54.212Z",
-  "base_commit": "82c79250d704946e378d0a52dca86808119f0876",
+  "started_utc": "2026-12-09T23:44:35.997Z",
+  "finished_utc": "2026-12-09T23:47:31.887Z",
+  "base_commit": "51dd73e4858e39b800310e9ce87bef665402c65b",
   "disposition": "advance",
-  "priority": "Track A C/D1: source-weighted spatial locality for the actual interacting nonzero magnetic response",
-  "summary": "An exact positive real-time kernel controls the original four-mode Wilson magnetic response at fixed positive padded midpoint width, after temporal refinement on a fixed spatial graph. The spatial estimate uses only actual inter-block magnetic terms, preserves every positive Bohr pair and the complete original thermal normalization, and needs no global heat purity. A massless harmonic control retains the inverse-clock range.",
-  "verification": "Internal proof reconstruction; 1,016 exact kernel checks, 7,488 exact graph paths, 560 alias checks, 50 contact zeros, 54 SU(2) comparisons, 27 temporally refined Wilson Galerkin pages, 18 disjoint-mark compact U(1) comparisons and 189 clock controls. Separate theorem referee pending.",
+  "priority": "Track A C/D1: extend real-time locality to actual multi-time magnetic marks and test point-split products",
+  "summary": "Exact alias-root cancellation extends the fixed-width finite-period spatial bound to signed sums of time-shifted magnetic marks without bounding an imaginary-time conjugate operator. A symmetrized point split scaled by its actual one-step width converges to a local gradient-product multiplier on the fixed spatial graph; on a genuine compact Wilson square it has a nonzero physical transition even though its equal-time expression vanishes.",
+  "verification": "Internally checked the full original-period kernel and actual one-step graph-domain limit; 600 exact divided differences, 5320 complex kernel checks, 24 original-period pair integrations, 1080 Bessel checks, and 192 actual Wilson Galerkin point-split limits. Separate proof referee pending.",
   "blockers": [
-    "The selected time-spanning normalized scalar and correlated exterior means are not bounded by the local magnetic theorem.",
-    "Fixed-spatial-regulator temporal refinement only. The spatial exponent worsens with original thermal period; no inverse-5/2 moment or mass threshold."
+    "The full selected electric and non-additive source is not identified with the tested pulse or compositional difference.",
+    "No graph-uniform control of the normalized long-period physical response or inverse-5/2 moment."
   ],
-  "next_step": "Test whether the literal native source admits a same-period commutator comparison with a controlled cross-block/source cost when its electric and time-spanning parts remain present.",
+  "next_step": "Identify which real point-split/ordered terms survive the selected scalar's exact calibration and source subtraction; seek a source-weighted estimate on those terms without collapsing them to equal time.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-four-mode-real-time-locality.md",
-    "continuation/verify-wilson-four-mode-real-time-locality.py"
+    "continuation/2026-12-09-wilson-signed-time-pulses-and-point-split.md",
+    "continuation/verify-wilson-signed-time-pulses-and-point-split.py"
   ]
 }
