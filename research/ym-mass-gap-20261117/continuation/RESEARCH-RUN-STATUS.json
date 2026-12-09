@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T06:45:46.863771+00:00",
-  "finished_utc": "2026-12-09T06:48:35.384Z",
-  "base_commit": "93fbbbdf84448c13a395f936cbb26bd72648410d",
-  "disposition": "advance",
-  "priority": "Track A C/B/D1 — remove false gauge-rotation cost from the actual source-weighted predictor",
-  "summary": "Proved an exact orbit-aligned bound for the normalized native read at arbitrary terminal depth, with a localized rooted-forest cost. On the actual one-step conditioned Wilson law the earlier raw bound saturates at the full conditional source variance up to O(lambda^-3/2) solely from a free endpoint gauge symmetry. This is a budget obstruction, not a physical correlation bound.",
-  "verification": "Checked exact pinned Wilson frame, tag, predictor and noise equivariance; independently checked forward/reversed rooted transports, physical orbit affinity and posterior variance in 480 rooted, 1,920 orientation, 14,400 quotient, 600 posterior, 69 group and 11 radial controls. Separate referee pending.",
+  "started_utc": "2026-12-09T06:59:55.412620+00:00",
+  "finished_utc": "2026-12-09T07:03:00.758Z",
+  "base_commit": "38f6a7b9c2b01c2cdb6e0b9d057565218a22e681",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — actual Wilson exterior response after removing root gauge angles",
+  "summary": "A genuine rooted Wilson loop with common exterior reference witnesses an exact nonlinear conditional response for each of 18 oriented neighbors. The absolute single-link influence row is at least 3M(6 beta), tending to three; under grouped coherent staple perturbations the gain tends to one at thermal scale. This rejects uniform contraction in that anchored absolute-link budget, not decay under the actual source-weighted ambient law.",
+  "verification": "Independent enumeration of the original Wilson plaquette paths, gauge identity and direct compact spherical quadrature: 630 geometries, 630 ratios, 35 coherent cases, six thermal limits and one exact frame control. Separate mathematical referee pending.",
   "blockers": [
-    "The original Wilson source-weighted relative-holonomy discrepancy at fixed physical output and the correlated exterior means remain uncontrolled.",
-    "No control of the complete signed two-source measure, inverse-5/2 moment or physical threshold follows."
+    "The conditional comparator is not the complete native normalized stress; its exterior probability and signed connected ambient weight are unknown.",
+    "Neither the inverse-5/2 moment nor the common physical threshold is established."
   ],
-  "next_step": "Test a Wilson-specific estimate for rooted multi-holonomy discrepancies before trying another unaligned norm or replacing them by individual traces.",
+  "next_step": "Pivot from absolute conditional-link screening to a signed interacting exterior/source-weighted mechanism; keep Track B originality and mixed-rank work active.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-orbit-predictor.md",
-    "continuation/verify-native-orbit-predictor.mjs"
+    "continuation/2026-12-09-wilson-relative-loop-absolute-screen.md",
+    "continuation/verify-wilson-relative-loop-absolute-screen.mjs"
   ]
 }
