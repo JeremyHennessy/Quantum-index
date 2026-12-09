@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T10:44:44.154910+00:00",
-  "finished_utc": "2026-12-09T10:48:12.267Z",
-  "base_commit": "6af0a9a53a67fe1e6e5e88f1650c4b453a58599f",
+  "started_utc": "2026-12-09T10:59:56.290421+00:00",
+  "finished_utc": "2026-12-09T11:06:40.651Z",
+  "base_commit": "be9bfc19b07e0c3715f0d74c1e52a02247d17412",
   "disposition": "advance",
-  "priority": "Track A D1 — original-period undifferenced bare Wilson score",
-  "summary": "Exact physical Gauss-singlet witnesses exclude a bounded diagonal read of the bare spatial score in any positive transfer frame. A true midpoint substitute retains original-clock bare spectral bands with unscaled root-weight error C/beta, including temporal-spatial cross terms through a mixed frame.",
-  "verification": "6,384 exact Haar and fusion checks, 2,268 dressing forms, 18,144 same-period comparisons, 11,340 mixed-frame checks, 6,192 cost envelopes; analytic Wilson proof, not external review.",
+  "priority": "Track B — actual SU(2) closed triple cutoff and exact mixed-jet refinement",
+  "summary": "All ten genuine triple-only ranges are independent for floor(9n/29) at every n≥29. A matching-plane proof closes the exact ambient line boundary, classifies the four adverse rounding offsets, and pays the last via a full-column-rank integer block valid for every exponent.",
+  "verification": "Exact analytic normal-jet identities, ranks 10/10/50/60/105 at first normal stage, two modulo-prime full 300-column pencil blocks, 720 term checks, 420 arc checks, and 210 independent exact Segre evaluation points.",
   "blockers": [
-    "The thermally normalized bare mark already spends the C/beta bound. Full native normalization and even neutral retained term not paid.",
-    "No value for the inverse-5/2 stress moment or any physical gap is established."
+    "Only triple-only independence is established. Rank in the actual joint quotient by the crossing pair ranges remains unresolved.",
+    "The bounded literature comparison does not establish originality; frozen manuscript/readiness B unchanged. No physical gap conclusion."
   ],
-  "next_step": "Analyze the even midpoint defect after literal source normalization and exact contact cancellation; retain the full correlated neutral remainder.",
+  "next_step": "Return to Track A normalized even magnetic-midpoint defect; in Track B test how the actual crossed pair ranges enter the proved matching-plane normal jets.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-spatial-score-midpoint.md",
-    "continuation/verify-wilson-spatial-score-midpoint.mjs"
+    "continuation/manuscript-partial-color/CLOSED-TRIPLE-CUT-THRESHOLD-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-closed-triple-cut-threshold.mjs"
   ]
 }
