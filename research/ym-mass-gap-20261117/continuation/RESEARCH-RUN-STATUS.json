@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T10:29:29.264510+00:00",
-  "finished_utc": "2026-12-09T10:33:18.601Z",
-  "base_commit": "a12ea18c1f1cfe0ab425630c9085e3489ca105c1",
+  "started_utc": "2026-12-09T10:44:44.154910+00:00",
+  "finished_utc": "2026-12-09T10:48:12.267Z",
+  "base_commit": "6af0a9a53a67fe1e6e5e88f1650c4b453a58599f",
   "disposition": "advance",
-  "priority": "Track A C/D1 — interacting Wilson local magnetic dynamics",
-  "summary": "Full isotropic coupling: a genuine local plaquette's relative magnetic current costs at most C/beta in original-period squared norm, uniformly in volume and without any common energy cutoff. This controls the detuning-weighted bare mark, not the native soft source.",
-  "verification": "15,876 exact rational site/midpoint checks, 10,260 exact envelope checks, independent endpoint arithmetic, 1,299 scalar diagnostics, and an analytic compact Wilson thermal-tail proof; no external review.",
+  "priority": "Track A D1 — original-period undifferenced bare Wilson score",
+  "summary": "Exact physical Gauss-singlet witnesses exclude a bounded diagonal read of the bare spatial score in any positive transfer frame. A true midpoint substitute retains original-clock bare spectral bands with unscaled root-weight error C/beta, including temporal-spatial cross terms through a mixed frame.",
+  "verification": "6,384 exact Haar and fusion checks, 2,268 dressing forms, 18,144 same-period comparisons, 11,340 mixed-frame checks, 6,192 cost envelopes; analytic Wilson proof, not external review.",
   "blockers": [
-    "The weighting vanishes quadratically on near-equal physical energies, and its bound scales as C/(a^2 beta) in physical derivative units.",
-    "Complete undifferenced native stress and retained exterior correlation remain unknown; no inverse-5/2 moment or mass gap."
+    "The thermally normalized bare mark already spends the C/beta bound. Full native normalization and even neutral retained term not paid.",
+    "No value for the inverse-5/2 stress moment or any physical gap is established."
   ],
-  "next_step": "Seek a genuinely interacting estimate for the undifferenced complete native two-marker packet; do not conflate local transported kinetic support with independence.",
+  "next_step": "Analyze the even midpoint defect after literal source normalization and exact contact cancellation; retain the full correlated neutral remainder.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-full-coupling-local-current.md",
-    "continuation/verify-wilson-full-coupling-local-current.mjs"
+    "continuation/2026-12-09-wilson-spatial-score-midpoint.md",
+    "continuation/verify-wilson-spatial-score-midpoint.mjs"
   ]
 }
