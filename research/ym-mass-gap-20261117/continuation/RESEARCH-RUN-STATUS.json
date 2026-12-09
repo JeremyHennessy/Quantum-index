@@ -3,7 +3,7 @@
   "started_utc": "2026-12-09T14:14:59.659202+00:00",
   "finished_utc": "2026-12-09T14:18:17.170Z",
   "base_commit": "d74f217186beac26d41a6d601b85cf870a22d913",
-  "disposition": "pivot",
+  "disposition": "falsified",
   "priority": "Track A C/D1 — falsify positive pair-law sufficiency for typical signed neutral propagation",
   "summary": "A positive frame control with a unique gapped vacuum has identical labeled one-/two-seam probabilities at every real/Euclidean clock in two models. A fixed bounded signed three-step word is zero in one and carries nonvanishing shrinking positive-frequency weight among typical tags in the other. The 14:00 cycle paused before completion for Ora.",
   "verification": "Exact Paley matrix and signed triangles; 6,912 true Euclidean clock products, 2,160 complex intensity checks, 12 hard-band norm identities and 36 thermal checks. Direct analytic formulas, with numerical tolerance only in the fixture. Separate referee pending.",
