@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T04:00:46.802382+00:00",
-  "finished_utc": "2026-12-09T04:03:29.996Z",
-  "base_commit": "4fa204844871f73cb476f87e4d98a8bd9e53fe8d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — actual Wilson pathwise vector debit and surviving neutral bridge",
-  "summary": "Proved a full original-law exp(−c/a) exceptional debit for adaptive unordered coherent paths in the specified slab, with all path, label and center choices paid. Constructed an exact compact thermal bridge outside every such macroscopic vector tube and outside the earlier scalar caps and matching bands. The implication from a long conditional bridge to narrow transported curvature is false.",
-  "verification": "Reconciled exact HEAD, guide, charter, receipt, frozen manuscript and readiness. Analytic conditional-product, covering and Peierls checks supported by 75,168 exact periodic face laws, 12,000 compact matrix products, 261 label checks, 4,176 distance-two and 11,745 induced-color checks, 42,760 words, 486 vector/price comparisons and 1,999 entropy checks. Separate mathematical referee pending.",
+  "started_utc": "2026-12-09T04:14:51.612391+00:00",
+  "finished_utc": "2026-12-09T04:18:10.724Z",
+  "base_commit": "37bd70ed3cfc6fd810aeef4a2046967bf1fee2ea",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — true normalized source charge for original-period ultra-soft Bohr deletion",
+  "summary": "Proved a same-period two-mark excluded-sector inequality for the exact signed native packet in the positive window up to delta. When L delta is bounded, it costs the square root of the original Gibbs deletion probability times the exact separated four-source norm, with no absolute common-energy cutoff and no small global heat-trace assumption.",
+  "verification": "Exact HEAD/guide/charter/register, frozen paper and readiness checked. Gaussian modular shift, same-period exponents, pinching and original unbalanced orientation proved. 6,400 exact probability controls, 103,243 exact exponent splits, 174,939 coefficient cases, 16,164 norm inequalities, 27,000 degenerate-plateau cases and 30 spectator comparisons executed. Separate mathematical referee pending.",
   "blockers": [
-    "Typical/source-normalized surviving neutral-plane contribution, exterior means, high common thermal energies and the physical inverse-5/2 moment are not controlled.",
-    "Comparator is conditional; its original-law weight under refinement is unproved. No mass-gap or no-gap inference."
+    "The retained neutral/exterior response and its small-frequency rate are not bounded.",
+    "The estimate alone does not cover fixed positive resolution at increasing physical period or provide a uniform bound on the true separated four-source norm. The inverse-5/2 moment and common gap remain open."
   ],
-  "next_step": "Abandon conditional narrow-marker screening as a complete mechanism; derive a genuinely signed, original-period normalized transfer bound for the retained exterior and low Bohr differences, including high common endpoints.",
+  "next_step": "Analyze the surviving signed projection with genuine magnetic dynamics and test whether the separated four-source norm and cut debit are uniformly paid in the required physical limit. Preserve the fixed-resolution ordered limit.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-vector-tubes-palette.md",
-    "continuation/verify-wilson-vector-tubes-palette.mjs"
+    "continuation/2026-12-09-native-soft-bohr-marked-cut.md",
+    "continuation/verify-native-soft-bohr-marked-cut.mjs"
   ]
 }
