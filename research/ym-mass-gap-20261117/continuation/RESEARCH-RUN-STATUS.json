@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T13:15:26.366473+00:00",
-  "finished_utc": "2026-12-09T13:18:30.150Z",
-  "base_commit": "9d89d7a90f992e61e6fd4785d958e10096f938c4",
+  "started_utc": "2026-12-09T13:29:53.033864+00:00",
+  "finished_utc": "2026-12-09T13:33:30.328Z",
+  "base_commit": "e70426792a9327628e9f8a783654666c611b339c",
   "disposition": "advance",
-  "priority": "Track A C/D1 — finite signed wire representation for the exact native block",
-  "summary": "Three consecutive marked Wilson factors span same-sector endpoint matrix units. The exact selected section's curvature-slot valuation proves native spatial center invariance after unchanged terminal scaling. Thus its guarded block insertion has a trace-norm signed wire representation at fixed regulator and period.",
-  "verification": "Exact frame and compact-sector proof; dependency audit of selected valuation, transported slot, Family.O and terminal scaling. Verified 108 matrix words, 704 coefficient-obstruction cases and 19,944 periodic slot metamorphisms. Separate referee pending.",
+  "priority": "Track A C/D1 — original-law weighted rare wire tag exclusions",
+  "summary": "The actual wire-coordinate isometry preserves the full native positive hard-frequency weight. Both excluded tag rectangles are charged by true original one-seam probability, with the existing physical-duration guard paying the higher endpoint. A Poisson-envelope Chernoff bound supplies an explicit actual high-count tail.",
+  "verification": "Operator compression Jensen, original multi-source clock and prior hard-mask interpolation reconstructed. Checked 2,880 orientation cases, 20,160 cut inequalities, 960 Gibbs inequalities, 160 original clocks and 375 nonnegative-price controls. Independent referee pending.",
   "blockers": [
-    "No uniform coefficient budget or original-law decay of slow neutral states, nor control of the covariance of flux-sector means.",
-    "The inverse-5/2 stress moment and physical mass gap remain unproved."
+    "No uniform source-weighted bound on the typical retained signed rectangle, flux-sector means, or first stress inverse moment.",
+    "Higher endpoint tag exponent can weaken at large physical period; no physical gap or continuum claim."
   ],
-  "next_step": "Test a source-specific, weighted original-law coefficient estimate or bound the corresponding signed transfer term without re-solving finite algebraic span.",
+  "next_step": "Use the true original-law conditional or transfer estimate on the typical retained neutral source, not another extreme-tail refinement.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-three-step-wire-insertions.md",
-    "continuation/verify-wilson-three-step-wire-insertions.mjs"
+    "continuation/2026-12-09-native-wire-tag-guard-charge.md",
+    "continuation/verify-native-wire-tag-guard-charge.mjs"
   ]
 }
