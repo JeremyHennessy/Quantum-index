@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T09:45:24.544787+00:00",
-  "finished_utc": "2026-12-09T09:48:13.884Z",
-  "base_commit": "a8e814c46612306c8fc291c7d172aec9f86a0c9e",
+  "started_utc": "2026-12-09T09:59:31.604450+00:00",
+  "finished_utc": "2026-12-09T10:03:30.857Z",
+  "base_commit": "a30b1834ec12c5af54462b035a81b9761fea9704",
   "disposition": "advance",
-  "priority": "Track A C/D1 — interacting joint charge for the complete finite slab change",
-  "summary": "The exact single-changed-slab original-period partition debit bounds the whole finite signed Wilson insertion and its inverse-even nonlinear return. It is paid by joint antipodal affinity with a sharp update-frequency allocation and vanishes on simultaneous symmetries.",
-  "verification": "525 rational orthogonal blocks, 9450 scalar debit tests, 2100 original-period inequalities and six symmetry controls; exact argument on the original gauge-projected Wilson kernel.",
+  "priority": "Track A C/D1 — linked magnetic dynamics for the physical transfer logarithm",
+  "summary": "At every fixed regulated derivative order disjoint spatial Wilson face components cancel on arbitrary finite type endpoints. The common-kinetic-band log Hessian has an explicit odd bounded-at-resonance return kernel and a uniform bound by local marked-link cost alone.",
+  "verification": "3872 exact symbolic relations, 3861 faces and overlap degrees, 90829 exact disjoint controls, 1200 analytic and 608 kinetic ratio numerical sanity checks. Independently replayed fixed-slice algebra, not external referee review.",
   "blockers": [
-    "No selected-native identification and no physical scaling estimate on its low-positive frequency weight.",
-    "The nonlinear return remains capable of carrying small positive detuning; update-frequency cost is not a source-window support statement."
+    "Nonzero isotropic spatial interactions require a linked resummation; coefficient bounds carry an unpaid physical 1/a factor and are at the zero-spatial-coupling baseline.",
+    "No selected-native source bound, weighted inverse moment or physical threshold."
   ],
-  "next_step": "Pivot to actual magnetic or frozen two-marker dynamics, beyond another generic coordinate-conjugacy bound.",
+  "next_step": "Investigate the exact shared-link magnetic term beyond the zero-spatial-coupling logarithm and retain full source/period normalization.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-joint-endpoint-affinity.md",
-    "continuation/verify-wilson-joint-endpoint-affinity.mjs"
+    "continuation/2026-12-09-wilson-linked-magnetic-log.md",
+    "continuation/verify-wilson-linked-magnetic-log.mjs"
   ]
 }
