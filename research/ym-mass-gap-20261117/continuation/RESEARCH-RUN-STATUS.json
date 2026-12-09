@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T15:14:59.632626+00:00",
-  "finished_utc": "2026-12-09T15:18:06.573Z",
-  "base_commit": "6f6805575a8b58ee74f21f8fa114c2bf9f8ee41a",
+  "started_utc": "2026-12-09T15:29:48.358479+00:00",
+  "finished_utc": "2026-12-09T15:33:09.548Z",
+  "base_commit": "eb6dcce63fa5798dc0a20fe81aa74885cb4d127a",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual physical low-band control of Haar-centered signed corridor endpoint family",
-  "summary": "For two actual Wilson transfer endpoints with staggered private long corridors, the signed Haar-centered packet pays the product of its two relative errors. The full fixed-filler class-function family, projected onto bounded physical energies, is close in operator norm to its rank-one Haar mean map.",
-  "verification": "Analytic conditional link independence with both endpoint weights and unchanged exterior, relative Haar comparison, spectral theorem and exact geometric/algebraic checks (30 pages, 341,910 faces, 21,168 signed pairs, 8,748 spectral inequalities). Independent referee pending.",
+  "priority": "Track A C/D1 — genuine original-period staggered corridor bound on all common-energy forward transitions",
+  "summary": "The actual cyclic Wilson two-endpoint cancellation gives a dimension-free low-Bohr bound for any centered class-function slice multiplication in the fixed-filler staggered family, relative to its true thermal norm. Retains the full common-energy sum and the rank-one neutral filler.",
+  "verification": "Analytic original-thermal eigenbasis and two conditional exterior bounds, 39 periodic pages, 18 wrap/adjacency failures without staggering, 8,575 exact traces, 25,725 forward comparisons, 240 hidden-spectator controls. Independent referee pending.",
   "blockers": [
-    "The retained neutral filler, shared corridors and high common energies with small transition difference of the actual native source are not covered.",
-    "The stress inverse-5/2 moment, dense-family threshold and mass gap remain open."
+    "The complete normalized native multi-step stress source and retained neutral filler are not covered.",
+    "No uniform removal of the inverse-frequency cutoff, physical threshold, or mass gap."
   ],
-  "next_step": "Test a complete selected native source decomposition with an explicit relative weight for the uncentered exterior/filler and shared-label terms; do not use only the centered endpoint bound.",
+  "next_step": "Decompose the actual complete native source with its original period and normalization or prove why its shared labels defeat the private-corridor reduction; pay the neutral filler separately.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-staggered-endpoint-physical-band.md",
-    "continuation/verify-wilson-staggered-endpoint-physical-band.mjs"
+    "continuation/2026-12-09-wilson-staggered-original-period-bohr.md",
+    "continuation/verify-wilson-staggered-original-period-bohr.mjs"
   ]
 }
