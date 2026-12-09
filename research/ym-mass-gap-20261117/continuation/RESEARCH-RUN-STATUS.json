@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T09:29:44.498664+00:00",
-  "finished_utc": "2026-12-09T09:34:25.648Z",
-  "base_commit": "ebc79d3ebb1fadfd8eb2d71d4c6bba0e7903b99a",
+  "started_utc": "2026-12-09T09:45:24.544787+00:00",
+  "finished_utc": "2026-12-09T09:48:13.884Z",
+  "base_commit": "a8e814c46612306c8fc291c7d172aec9f86a0c9e",
   "disposition": "advance",
-  "priority": "Track A C/D1 — finite endpoint propagation and nonlinear neutral return",
-  "summary": "On the actual original-period compact Wilson transfer, split a fully nonlinear finite slab endpoint change into a frequency-screened commutator and a precise intermediate return. The latter is bounded all-frequency by the original antipodal second displacement but demonstrably lacks a small-detuning gain in an actual compact product control.",
-  "verification": "120 exact rational block splits, 600 inequalities, 1620 intermediate identities, 600 plateau cancellations and 30 integer character-generator checks; separate external/referee review not claimed.",
+  "priority": "Track A C/D1 — interacting joint charge for the complete finite slab change",
+  "summary": "The exact single-changed-slab original-period partition debit bounds the whole finite signed Wilson insertion and its inverse-even nonlinear return. It is paid by joint antipodal affinity with a sharp update-frequency allocation and vanishes on simultaneous symmetries.",
+  "verification": "525 rational orthogonal blocks, 9450 scalar debit tests, 2100 original-period inequalities and six symmetry controls; exact argument on the original gauge-projected Wilson kernel.",
   "blockers": [
-    "Second displacement need not order with physical detuning, even after exact plateau removal.",
-    "No identification with the complete selected native stress or fixed-scale normalized source bound; weighted inverse-5/2 moment remains open."
+    "No selected-native identification and no physical scaling estimate on its low-positive frequency weight.",
+    "The nonlinear return remains capable of carrying small positive detuning; update-frequency cost is not a source-window support statement."
   ],
-  "next_step": "Test whether the selected terminal calibration gives an actual cancellation or separate physical-frequency gain for the signed intermediate return.",
+  "next_step": "Pivot to actual magnetic or frozen two-marker dynamics, beyond another generic coordinate-conjugacy bound.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-finite-endpoint-drift.md",
-    "continuation/verify-wilson-finite-endpoint-drift.mjs"
+    "continuation/2026-12-09-wilson-joint-endpoint-affinity.md",
+    "continuation/verify-wilson-joint-endpoint-affinity.mjs"
   ]
 }
