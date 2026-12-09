@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T09:14:49.140235+00:00",
-  "finished_utc": "2026-12-09T09:18:05.862Z",
-  "base_commit": "7c375d004f7cc72ae2ad1d1470af9b374b752b7e",
+  "started_utc": "2026-12-09T09:29:44.498664+00:00",
+  "finished_utc": "2026-12-09T09:34:25.648Z",
+  "base_commit": "ebc79d3ebb1fadfd8eb2d71d4c6bba0e7903b99a",
   "disposition": "advance",
-  "priority": "Track B — priority and exact rank boundary for separable partial-color cuts",
-  "summary": "Derived exact selected six-pair and seventh-triple rank with unequal labels, and the broad-cutoff cubic saturation correction for equal labels. The single-triangle inverse-system ingredient and the tensor assembly are attributable/direct; genuine mixed-cut rank and priority remain open.",
-  "verification": "Separate original-coordinate nullspaces, Clebsch–Gordan loops and product-space column checks: 12,288 local cases, 534 six-carrier blocks, 3,522 saturation controls, six integral sanity checks. External or separate referee review not claimed.",
+  "priority": "Track A C/D1 — finite endpoint propagation and nonlinear neutral return",
+  "summary": "On the actual original-period compact Wilson transfer, split a fully nonlinear finite slab endpoint change into a frequency-screened commutator and a precise intermediate return. The latter is bounded all-frequency by the original antipodal second displacement but demonstrably lacks a small-detuning gain in an actual compact product control.",
+  "verification": "120 exact rational block splits, 600 inequalities, 1620 intermediate identities, 600 plateau cancellations and 30 integer character-generator checks; separate external/referee review not claimed.",
   "blockers": [
-    "Cross-partition pair and outside triple ranges do not stay in the two independent multiplicity factors; exact full mixed quotient remains open.",
-    "No new interacting stress-trace bound from this finite intertwiner result."
+    "Second displacement need not order with physical detuning, even after exact plateau removal.",
+    "No identification with the complete selected native stress or fixed-scale normalized source bound; weighted inverse-5/2 moment remains open."
   ],
-  "next_step": "Return to Track A: prove a small positive physical window upper for the actual Wilson source, keeping exact plateau and common energies.",
+  "next_step": "Test whether the selected terminal calibration gives an actual cancellation or separate physical-frequency gain for the signed intermediate return.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-TRIANGLE-SOFT-RANK-PRIORITY-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-two-triangle-soft-rank.mjs"
+    "continuation/2026-12-09-wilson-finite-endpoint-drift.md",
+    "continuation/verify-wilson-finite-endpoint-drift.mjs"
   ]
 }
