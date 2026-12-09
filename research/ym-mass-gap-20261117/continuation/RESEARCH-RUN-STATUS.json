@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T08:44:51.535581+00:00",
-  "finished_utc": "2026-12-09T08:48:11.295Z",
-  "base_commit": "3026117db75b5dfed1a92f3d08be27b2c224796a",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact short gauge-trivial wire deletion in actual ambient law",
-  "summary": "Derived exact labeled insertion formulas for gauge-trivial circuits with the same Wilson exterior and partition. Immediate backtracks have all fixed moments bounded; stripping all freely trivial circuits through small logarithmic length changes the centered count by o(sqrt(beta)) and cannot remove its leading auxiliary variance.",
-  "verification": "Exact bijection and actual one-mark Chernoff bound; 45 insertion checks over 32342 labeled pairings, 39 nonzero coefficient checks and 250 constants. Internal evidence; separate referee pending.",
+  "started_utc": "2026-12-09T08:59:40.099609+00:00",
+  "finished_utc": "2026-12-09T09:02:34.413Z",
+  "base_commit": "495170d43563f1b9c9979559364fe5889770def2",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — noisy counts bypassed in an original-period physical-frequency comparison",
+  "summary": "Constructed positive real-time Wilson wire couplings with exact constant marginals on the two antipodal temporal seams. Compact frequency averaging minus exact full equal-energy plateau isolates the surviving positive physical Bohr window, cancels matched center constants, and has a physical-moment finite-time error bound rather than raw count noise.",
+  "verification": "Exact frame/spectral/trace checks plus 144 laws, 2736 marginals, 26080 exact amplitude squares, 192 filtered coefficient comparisons, signed/degenerate/near-zero controls. Independent referee pending.",
   "blockers": [
-    "Leading counting noise cannot be removed by bounded/logarithmic free-trivial circuit deletion. Nontrivial circuit insertion changes the exterior weight.",
-    "Complete normalized source and the connected normally ordered physical pair remain unbounded at long range."
+    "No uniform upper yet on small positive physical frequency mass, and the exact plateau cannot be reliably estimated by finite times without that control.",
+    "Source remains bare opposite-seam temporal plaquettes, not the complete native renormalized stress; no inverse moment or threshold."
   ],
-  "next_step": "Pivot to an original-transfer paired signed estimate with contact subtraction before taking norms; keep nontrivial holonomy and center-sector means.",
+  "next_step": "Seek an original-law small-window upper for the positive-minus-plateau wire form, or an explicit physical example exposing why the remaining marker matching fails.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-short-trivial-wires.md",
-    "continuation/verify-wilson-short-trivial-wires.mjs"
+    "continuation/2026-12-09-wilson-real-time-wire-windows.md",
+    "continuation/verify-wilson-real-time-wire-windows.mjs"
   ]
 }
