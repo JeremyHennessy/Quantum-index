@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T07:45:02.288836+00:00",
-  "finished_utc": "2026-12-09T07:47:24.339Z",
-  "base_commit": "941a0931631eac841cd4652dba5c865122eb7b95",
+  "started_utc": "2026-12-09T08:00:07.436100+00:00",
+  "finished_utc": "2026-12-09T08:05:03.194Z",
+  "base_commit": "278297b7097120cda09c36ba85871fef91af67cb",
   "disposition": "advance",
-  "priority": "Track A B/C/D1 — finite original-Wilson layer source-weighted exceptional bound for real contractible plaquettes",
-  "summary": "Proved a rank-local determinant upper bound using the exact compact layer and finite-volume gradient domination. It pays the squared signed polynomial source against adaptive macroscopic paths with a fixed fraction of fixed-price rough plaquettes, uniformly in volume and under logarithmically growing coupling. An exact common-scale countermodel bars inference of connected squared-gradient decay from those envelopes.",
-  "verification": "Checked primary finite-volume FSS gradient inequality and exact plaquette identity, independent determinants/projectors (590/240/960), 38 mixed scale countercontrols, and primary Giuliani-Ott limit assumptions. Separate referee pending.",
+  "priority": "Track A C/D1 — signed nonflat Wilson layer and partial exterior-mean control",
+  "summary": "Derived the exact signed transported-wire conditional connected response with both adjacent Wilson transports and the original normalizer. In the genuinely nonflat sector beta·sum squared transported log norms <=1, showed order-B stability of the actual thermal plaquette packet means and connected covariances. A flat toron forces B to grow as beta·N at fixed physical side and already produces a nonzero exact leading signed connected coefficient at fixed finite N.",
+  "verification": "Internal analytic checks plus 336 exact component-versus-wire coefficients, 1008 derivative checks, 336 gauge checks, 2304 symmetry conjugations, 1020 scaling checks and 4 leading-cycle checks. Compared primary untwisted wire construction. Independent referee pending.",
   "blockers": [
-    "Only the flat-adjacent-slice conditional law and exceptional fixed-price paths were paid; the true typical signed native source and ambient exterior remain open.",
-    "Neither a native physical inverse-5/2 moment nor a common threshold follows."
+    "No actual typical-exterior control of the full-frame norm or its weighted exceptional complement; microscopic flatness is insufficient.",
+    "No bound on native stress-trace normalized two-marker propagation, physical inverse-5/2 moment, or common threshold."
   ],
-  "next_step": "Pivot to an original-law signed collective estimate for centered quadratic neutral sources and/or their complete signed physical packet; do not repeat absolute domination.",
+  "next_step": "Use the exact signed normalized marker expression to attack genuine winding/curvature transport beyond the small global twist sector; retain normalization, single marks, correlated exterior and conditional connected arms.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-contractible-layer-exception.md",
-    "continuation/verify-wilson-contractible-layer-exception.mjs"
+    "continuation/2026-12-09-wilson-transported-wire-response.md",
+    "continuation/verify-wilson-transported-wire-response.mjs"
   ]
 }
