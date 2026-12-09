@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T19:29:50.917Z",
-  "finished_utc": "2026-12-09T19:31:53.364Z",
-  "base_commit": "090d9e1ba1d5e30f96ddf8809cef0b9836553ed6",
+  "started_utc": "2026-12-09T19:44:55.464Z",
+  "finished_utc": "2026-12-09T19:47:21.172Z",
+  "base_commit": "b61345a29ecaa1b7ec3a445a7460ac2689445d99",
   "disposition": "advance",
-  "priority": "Track A C/D1 — estimate the true original-law even bridge rather than optimize another detuning filter",
-  "summary": "The product of the two actual Wilson transfer kernels makes the even endpoint conditioner a positive contraction. The exact optimal additive fit and a finite 1/3-contraction residual interval avoid independent reference endpoints and preserve persistent class means.",
-  "verification": "Analytic Gram product, actual-law conditional normal equation and spectral residual bound; 1,176 diagnostics. Independent referee pending.",
+  "priority": "Track A C/D1 — test the actual mixed residual through physical-time refinement",
+  "summary": "The exact antipodal norm and three Wilson matrix entries give a nonzero optimal mixed residual at fixed physical time under small nonzero accumulated spatial tilt.",
+  "verification": "Analytic compact character calculation, actual period and Gibbs stability; 14,400 finite diagnostics and six kinetic pages. Independent referee pending.",
   "blockers": [
-    "The matched selected native bridge mean and its original normalized mixed residual are still unevaluated.",
-    "A solver rate does not establish physical mixing, the inverse-5/2 moment, or the mass gap."
+    "Bare compact square, not the matched stress or growing spatial volume.",
+    "No inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Bound the actual mixed residual by a source-specific replica or retained-field calculation, including its physical normalization and any original midpoint term.",
+  "next_step": "Pivot to a specific exact selected-source or interacting spatial estimate rather than generic additive subtraction.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-endpoint-actual-law-projection.md",
-    "continuation/verify-wilson-endpoint-actual-law-projection.mjs"
+    "continuation/2026-12-09-wilson-antipodal-mixed-physical-time.md",
+    "continuation/verify-wilson-antipodal-mixed-physical-time.mjs"
   ]
 }
