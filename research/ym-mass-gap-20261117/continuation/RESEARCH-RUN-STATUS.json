@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T17:30:41.934Z",
-  "finished_utc": "2026-12-09T17:33:12.497Z",
-  "base_commit": "09d5c74283479553010286699033abcb1eccccc7",
+  "started_utc": "2026-12-09T17:44:47.042Z",
+  "finished_utc": "2026-12-09T17:46:38.941Z",
+  "base_commit": "8ac5a848b97c78898c264ba1da7856f592e11ed4",
   "disposition": "advance",
-  "priority": "Track A D1/C — original-period magnetic logarithm contrast and high-intermediate remainder",
-  "summary": "An actual centered Wilson magnetic polar contrast has uniform amplitude-squared remainder and quadratic low-frequency gain on its linear site-subtracted part. A high-intermediate comparator shows why the remainder needs its own native bound.",
-  "verification": "Analytic relative resolvent integral without lower transfer cutoff; exact thermal seminorm; 2505 filter, 315 centered and five cubic high-intermediate diagnostics. Independent referee pending.",
+  "priority": "Track A D1/C — source-weighted Wilson cubic high-intermediate return",
+  "summary": "Nearby cubic intermediate energies pay a quadratic detuning; the genuinely hard edge remainder is controlled by an actual original-period two-time plaquette-mark increment, with no common-energy ceiling.",
+  "verification": "Analytic low-intermediate derivative cancellation and hard-edge original Gibbs tail bound; 2,722 numerical checks. Independent referee pending.",
   "blockers": [
-    "No native stress identification with the tested polar contrast or bound on its high-intermediate returns.",
-    "No inverse-5/2 stress moment, threshold or mass gap."
+    "No uniform normalized Wilson-increment bound or identification with the full physical stress bridge.",
+    "Higher nonlinear orders, inverse-5/2 stress moment, and common mass gap remain open."
   ],
-  "next_step": "Test actual spatial Wilson locality against the measured high-intermediate loops and preserve the complete native stress normalization.",
+  "next_step": "Test original-law temporal increments at a scale chosen with physical source normalization before extending to higher nonlinear orders.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-centered-log-magnetic-detuning.md",
-    "continuation/verify-wilson-centered-log-magnetic-detuning.mjs"
+    "continuation/2026-12-09-wilson-magnetic-cubic-excursion.md",
+    "continuation/verify-wilson-magnetic-cubic-excursion.mjs"
   ]
 }
