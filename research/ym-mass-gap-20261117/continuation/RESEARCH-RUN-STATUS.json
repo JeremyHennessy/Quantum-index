@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T23:15:51.951Z",
-  "finished_utc": "2026-12-09T23:18:22.661Z",
-  "base_commit": "ed84bd1fcc258f529b2399a84612749646de9dea",
+  "started_utc": "2026-12-09T23:30:43.517Z",
+  "finished_utc": "2026-12-09T23:36:54.212Z",
+  "base_commit": "82c79250d704946e378d0a52dca86808119f0876",
   "disposition": "advance",
-  "priority": "Track B B1/B2: remove equal-label symmetry from the actual mixed nine-cut rank theorem",
-  "summary": "The exact binary three-point saturation yields a mixed rank on high suffix rows without a swap of unequal carriers. Actual three-group private row supports yield exact selected nine-cut rank for six generally unequal labels under 2m\u2212M\u22123K\u22654. Equal labels reach ratio 1/3 within the margin; the inherited cubic twelve-cut upper bound lowers the all-cut survivor ceiling there to 433/648.",
-  "verification": "Internally reconstructed three-range quotient, CG stride/parity, simultaneous private support and inherited cross geometry; 2049 exact binary ranks (1516 oversubscribed), 15012 actual suffix blocks and 210 triple sums. Separate theorem referee needed.",
+  "priority": "Track A C/D1: source-weighted spatial locality for the actual interacting nonzero magnetic response",
+  "summary": "An exact positive real-time kernel controls the original four-mode Wilson magnetic response at fixed positive padded midpoint width, after temporal refinement on a fixed spatial graph. The spatial estimate uses only actual inter-block magnetic terms, preserves every positive Bohr pair and the complete original thermal normalization, and needs no global heat purity. A massless harmonic control retains the inverse-clock range.",
+  "verification": "Internal proof reconstruction; 1,016 exact kernel checks, 7,488 exact graph paths, 560 alias checks, 50 contact zeros, 54 SU(2) comparisons, 27 temporally refined Wilson Galerkin pages, 18 disjoint-mark compact U(1) comparisons and 189 clock controls. Separate theorem referee pending.",
   "blockers": [
-    "All-split triple and other crossed pair contributions remain unpaid; no full-family exact rank or priority certification.",
-    "No physical energy consequence or change to the native stress moment, frozen manuscript, readiness B, or mass-gap claim."
+    "The selected time-spanning normalized scalar and correlated exterior means are not bounded by the local magnetic theorem.",
+    "Fixed-spatial-regulator temporal refinement only. The spatial exponent worsens with original thermal period; no inverse-5/2 moment or mass threshold."
   ],
-  "next_step": "Referee the unequal suffix extension separately and test whether an all-split triple can add an independent rank in compatible private supports; Track A next still needs complete source-specific retained dynamics.",
+  "next_step": "Test whether the literal native source admits a same-period commutator comparison with a controlled cross-block/source cost when its electric and time-spanning parts remain present.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNEQUAL-NINE-CUT-SUFFIX-RANK-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-unequal-nine-cut-suffix-rank.py"
+    "continuation/2026-12-09-wilson-four-mode-real-time-locality.md",
+    "continuation/verify-wilson-four-mode-real-time-locality.py"
   ]
 }
