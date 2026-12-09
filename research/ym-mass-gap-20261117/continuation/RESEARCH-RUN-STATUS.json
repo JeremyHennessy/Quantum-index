@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T00:44:30.071754+00:00",
-  "finished_utc": "2026-12-09T00:47:01.976Z",
-  "base_commit": "005a4ecc4e3cbc28c64e51e3d9d62bc371985782",
+  "started_utc": "2026-12-09T01:00:27.882297+00:00",
+  "finished_utc": "2026-12-09T01:02:27.385Z",
+  "base_commit": "d566e71a1517202c7fda7f5fc8c4e153e4637678",
   "disposition": "advance",
-  "priority": "C/D1 — interacting bare magnetic virtual return on complete collapsing physical transfer sectors",
-  "summary": "On a fixed actual compact SU(2) anisotropic Wilson torus, the bare magnetic action has a nonzero linear detuning coefficient (-1/16+O(b^2)) between the two complete first-order split sectors on the localized strip test, unlike the unshifted force. An exact virtual return operator outside the kinetic cluster controls the slope. The result does not identify the native stress or extend to physical logarithmic coupling.",
-  "verification": "Analytic Kato compression and genuine compact strip character contractions; exact fixture 333396 face incidences, 648 assertions in 162 strip placements, 11155 virtual identities and 256 compact quaternion moments. Separate mathematical referee pending.",
+  "priority": "C/D1 — exact electric response and virtual adjoint returns in the compact physical bands",
+  "summary": "The actual temporal Wilson derivative has quadratic detuning amplitude (bare transfer normalized by the kinetic cluster k: leading coefficient -85 b^3/41472) and quartic weight for the same two genuine finite-regulator bands. Fundamental virtual terms and the identical middle face cancel exactly in the sharp localized coefficient; adjoint paths remain. Bare log-coupling ± combinations also retain a nonzero quadratic term in this anisotropic test.",
+  "verification": "Analytic intertwiner geometry, complete Kato cluster and b-derivative argument, exhaustive 2058 wrapped placements and 4235364 incidence checks, 272 exact quaternion moments, 560 rational cancellation checks. Separate mathematical referee pending.",
   "blockers": [
-    "No uniform isotropic source-specific estimate, no all-common-energy physical tail bound, and no zero-momentum claim from these localized representatives.",
-    "The normalized native trace inverse-5/2 moment and common physical threshold remain open."
+    "The literal native stress mark, its normalization, and complete high-common-energy weight have no comparable isotropic result.",
+    "No proof of the inverse-5/2 moment, physical threshold, or common mass gap."
   ],
-  "next_step": "Test whether a Wilson-specific return estimate for the actual native signed magnetic/electric combination holds in a prescribed-period window, keeping absolute physical normalization and no spectral-gap premise.",
+  "next_step": "Audit the finite cutoff action-versus-terminal source relationship before reusing detuning. On next Track B pass independently test the unresolved mixed-cut quotient while keeping Track A primary.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-magnetic-virtual-detuning.md",
-    "continuation/verify-wilson-magnetic-virtual-detuning.mjs"
+    "continuation/2026-12-09-wilson-electric-adjoint-return.md",
+    "continuation/verify-wilson-electric-adjoint-return.mjs"
   ]
 }
