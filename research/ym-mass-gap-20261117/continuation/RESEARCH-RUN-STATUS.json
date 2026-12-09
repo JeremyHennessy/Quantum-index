@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T06:00:20.580702+00:00",
-  "finished_utc": "2026-12-09T06:03:09.940Z",
-  "base_commit": "b1ad81c4f6e69c0ebcf025ae4a687e9d6e417a9b",
+  "started_utc": "2026-12-09T06:14:21.796864+00:00",
+  "finished_utc": "2026-12-09T06:16:45.826Z",
+  "base_commit": "2bbd7ef6fca859851467affafe994125a81bcd51",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact zero-momentum compact Wilson detuning obstruction",
-  "summary": "All added same-orbit virtual magnetic terms cancel by reciprocal kinetic factors after exact translation/cubic symmetrization. The true compact bare log-coupling source has order-s^4 positive band weight times k^N in the scalar sector. At a specified growing original period its inverse-four contribution vanishes while inverse-five diverges; an accurate actual finite-rank comparison preserves the soft band.",
-  "verification": "Reconstructed entire isolated cluster and prior localized magnetic/electric coefficients; rechecked Haar contractions and Bessel bound. Executed 4,233,306 exact periodic face-pair tests, 576 Haar checks, 1,116 reciprocal identities, 1,068 scale checks and 219 factorial-tail checks. Separate referee pending.",
+  "priority": "Track B — exact original parameter caps at the first uncovered outer shift and all scalar-gap widths",
+  "summary": "Proved the exact original-capped outer image for q=w and zero extra Taylor order: D^ell times the residual polynomial rectangle with losses ell and 2ell, ell=(d-q-1)+ until the genuine field obstruction. This gives an exact pair-generation defect; at the first uncovered width the field admits a direction that the minimal original caps forbid.",
+  "verification": "Independently reconstructed homogeneous reduction before localization, cancellation along both parameter prime factors, and exact supported reverse lift. Executed 896 literal lifts, 30,184 support/cap checks, 22,848 exact graph/Taylor coefficients, 249 forbidden coefficients and 7,722 cap comparisons. Separate referee pending.",
   "blockers": [
-    "Anisotropic fixed-box bare mark is not the selected physically normalized native trace and does not imply anything about its isotropic continuum inverse moment.",
-    "The surviving interacting neutral/exterior weight remains unpaid."
+    "Nonconstant/Taylor seed images and the joint outside-cut rank in certified large-margin graph families remain open.",
+    "Manuscript originality unconfirmed; no physical stress moment or mass-gap result."
   ],
-  "next_step": "Use the native terminal calibration or actual retained low-sector dynamics; do not optimize the fixed-box benchmark.",
+  "next_step": "Return to the actual physical stress trace or retained neutral dynamics; reserve later manuscript time for independent verification and theorem-level originality.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-symmetric-bare-detuning.md",
-    "continuation/verify-wilson-symmetric-bare-detuning.mjs"
+    "continuation/manuscript-partial-color/CAPPED-SCALAR-OUTER-GAP-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-capped-scalar-outer-gap.mjs"
   ]
 }
