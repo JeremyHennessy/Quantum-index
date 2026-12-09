@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T02:29:34.486198+00:00",
-  "finished_utc": "2026-12-09T02:32:16.108Z",
-  "base_commit": "f86d7dd2d70f3b2179645110f2da888049c25820",
-  "disposition": "advance",
-  "priority": "Track A B/C/D1 — actual nonlinear blocking seed covariance at fixed physical separation",
-  "summary": "The actual positive Wilson step, including randomized frames and endpoint-dependent bond selectors, has finite local seed cones. The pinned calendar bounds their physical radius uniformly over terminal depth. Two separated local blocked tests have zero fresh conditional covariance given the full original fine field; the remaining connected response is exactly the covariance of the interacting forward means. Shared site tags only contribute on the non-minimizing shared branch for distinct bonds in one step.",
-  "verification": "Read current charter/guide/status and concurrent priorities/readiness commits. Exact route and seed dependencies, geometric schedule tail, and original bare overlap exception. 500 paired routes, 80,581 swaps, 2,100 rational calendar checks and 256 shared-tag controls. Separate mathematical referee and Lean replay not claimed.",
+  "started_utc": "2026-12-09T02:45:25.017713+00:00",
+  "finished_utc": "2026-12-09T02:48:11.969Z",
+  "base_commit": "2a3c6e22c8814cd2053857c06e7224c620301e31",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — original interacting covariance after exact conditional cone separation",
+  "summary": "The full two-copy isotropic Wilson action admits exact affine parity-bridge weights for the remaining covariance of disjoint real insertions. Two near-flat periodic representatives give order-one conditional transfer for unaligned link swaps, while gauge-aligning the same pure-gauge replica makes the selected bridge vanish. One-copy small curvature therefore cannot supply uniform unaligned conditional suppression.",
+  "verification": "Current head, original charter, operating guide, live register, readiness and frozen bytes checked. Exact signed affine parity expansion, entire periodic Wilson coefficient calculation, and independent path lower bound; 4,704 exact Walsh sums, 344,432 affine checks, 524,286 private-spectator controls, 12 rational link checks, 13 path checks, 82,944 full periodic plaquette checks. Internal reconstruction, not separate peer or referee review.",
   "blockers": [
-    "No estimate on the original interacting covariance of complete normalized forward means. The marked posterior is not assumed local.",
-    "Single-step rare control applies only at actual bare input with qualified period. The stress inverse-5/2 and common mass gap remain open."
+    "The example is conditional; no claimed positive original-law probability uniform in refinement or ambient covariance bound.",
+    "Actual physically normalized stress source, high common physical energies, inverse-5/2 and dense-family gap remain unpaid."
   ],
-  "next_step": "Bound exterior covariance of the exact forward means using the interacting law on their disjoint physical cones; keep the complete signed normalized source without equating it to a local blocked proxy.",
+  "next_step": "Abandon unaligned uniform contraction. In the next primary pass use a gauge-invariant original-period signed transfer or quantify actual source-weighted gauge alignment; continue the separate manuscript referee/priority queue.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-shared-tag-finite-condensation-cones.md",
-    "continuation/verify-wilson-shared-tag-finite-cones.mjs"
+    "continuation/2026-12-09-wilson-replica-parity-bridge.md",
+    "continuation/verify-wilson-replica-parity-bridge.mjs"
   ]
 }
