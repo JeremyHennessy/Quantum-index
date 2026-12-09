@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T13:29:53.033864+00:00",
-  "finished_utc": "2026-12-09T13:33:30.328Z",
-  "base_commit": "e70426792a9327628e9f8a783654666c611b339c",
+  "started_utc": "2026-12-09T13:45:10.353856+00:00",
+  "finished_utc": "2026-12-09T13:48:42.357Z",
+  "base_commit": "90f83708ee330ad355afb25ba9d0b7f2b16fdab8",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-law weighted rare wire tag exclusions",
-  "summary": "The actual wire-coordinate isometry preserves the full native positive hard-frequency weight. Both excluded tag rectangles are charged by true original one-seam probability, with the existing physical-duration guard paying the higher endpoint. A Poisson-envelope Chernoff bound supplies an explicit actual high-count tail.",
-  "verification": "Operator compression Jensen, original multi-source clock and prior hard-mask interpolation reconstructed. Checked 2,880 orientation cases, 20,160 cut inequalities, 960 Gibbs inequalities, 160 original clocks and 375 nonnegative-price controls. Independent referee pending.",
+  "priority": "Track B B1 — actual cross-pair rank after the exact nine-cut quotient",
+  "summary": "All twelve unmatched pairs contribute a simultaneous explicit linear lower bound by matched top rows, exact exchange parities, and a triangular spectator decomposition. At n=32,K=9, the rank lower bound rises from 3,095 for nine cuts to 3,307 for this 21-cut family.",
+  "verification": "2,924 exact jet values, 731 parity ranks, 230 cutoff checks, 141,040 joint row checks. Resonant loss and repeated parity controls. Classical transvectants credited; separate referee and priority comparison pending.",
   "blockers": [
-    "No uniform source-weighted bound on the typical retained signed rectangle, flux-sector means, or first stress inverse moment.",
-    "Higher endpoint tag exponent can weaken at large physical period; no physical gap or continuum claim."
+    "This is not the full 21-cut rank; no leading survivor fraction improvement, no all-split triple rank or manuscript readiness change.",
+    "No new bound on the complete physically normalized stress-trace moment or threshold."
   ],
-  "next_step": "Use the true original-law conditional or transfer estimate on the typical retained neutral source, not another extreme-tail refinement.",
+  "next_step": "Return to Track A typical-retained physical source at original period. For B1, seek a growing cross-spin increment or resolve interference by the all-split channels without combining incompatible quotients.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-wire-tag-guard-charge.md",
-    "continuation/verify-native-wire-tag-guard-charge.mjs"
+    "continuation/manuscript-partial-color/CROSS-PAIR-NINE-CUT-INCREMENT-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-cross-pair-nine-cut-increment.mjs"
   ]
 }
