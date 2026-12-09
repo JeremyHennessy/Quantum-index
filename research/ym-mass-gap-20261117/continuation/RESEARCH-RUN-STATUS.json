@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T19:44:55.464Z",
-  "finished_utc": "2026-12-09T19:47:21.172Z",
-  "base_commit": "b61345a29ecaa1b7ec3a445a7460ac2689445d99",
+  "started_utc": "2026-12-09T20:59:55.425Z",
+  "finished_utc": "2026-12-09T21:04:38.081Z",
+  "base_commit": "ab5d5d18ea7d0f924467ee694c289b175fd22b37",
   "disposition": "advance",
-  "priority": "Track A C/D1 — test the actual mixed residual through physical-time refinement",
-  "summary": "The exact antipodal norm and three Wilson matrix entries give a nonzero optimal mixed residual at fixed physical time under small nonzero accumulated spatial tilt.",
-  "verification": "Analytic compact character calculation, actual period and Gibbs stability; 14,400 finite diagnostics and six kinetic pages. Independent referee pending.",
+  "priority": "Track A C/D1: separate the complete between-flux-class term while retaining all signed within-class correlations",
+  "summary": "An original-period Fourier/Hölder inequality bounds the exact static between-class covariance of the native packet by the product of signed twist contrast power and its separated four-charge, with sharp cube-root dependence and no minimum sector weight.",
+  "verification": "Internal trace and compact Wilson symmetry proof, primary literature attribution for the ordinary Fourier projection, 192 exact eight-class arithmetic fixtures and 1,728 period-gap decompositions. Independent proof review pending.",
   "blockers": [
-    "Bare compact square, not the matched stress or growing spatial volume.",
+    "No estimate for the complete source's twisted marked contrast or four-charge in the physical limits.",
+    "No bound on within-class neutral soft bands; these can survive even when all measured twist contrasts vanish.",
     "No inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Pivot to a specific exact selected-source or interacting spatial estimate rather than generic additive subtraction.",
+  "next_step": "Test source-specific, signed within-class correlators with the static flux term separated, at the same period and physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-antipodal-mixed-physical-time.md",
-    "continuation/verify-wilson-antipodal-mixed-physical-time.mjs"
+    "continuation/2026-12-09-native-twisted-flux-mean-bound.md",
+    "continuation/verify-native-twisted-flux-mean-bound.mjs"
   ]
 }
