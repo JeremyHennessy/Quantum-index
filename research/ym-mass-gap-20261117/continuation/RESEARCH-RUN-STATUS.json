@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T11:14:53.014316+00:00",
-  "finished_utc": "2026-12-09T11:17:33.856Z",
-  "base_commit": "00b89d082539e2a8e2728c975594154a6c5674d5",
-  "disposition": "advance",
-  "priority": "Track A D1 — test exact contact subtraction against the actual even magnetic midpoint defect",
-  "summary": "The true compact cubic-scalar even midpoint defect survives equal-frequency subtraction. Its normalized signed coefficient is twice the original bare site's sequential limiting coefficient on the collapsing anisotropic bands; the midpoint can reverse the sign there.",
-  "verification": "26,820 exact seam coefficients, 26,820 reciprocal checks, 966 return reductions, 22,350 original clock allocations and 160 numerical Bessel/small-coupling diagnostics. Uses the previous exact finite Wilson recoupling, not external referee.",
+  "started_utc": "2026-12-09T11:30:00.370160+00:00",
+  "finished_utc": "2026-12-09T11:34:55.792Z",
+  "base_commit": "ea830da19fbb5799a34a6d2e7bb347f4f78def2a",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — exact conditional test for physically normalized contractible transported curvature",
+  "summary": "A contractible, center-even, spatial-cubic and time-reflection invariant two-slot cylinder in the original isotropic Wilson law has exact cross-side tensor covariance. Both order-one signs survive fixed physical separation after curvature-square scaling on retained exteriors with bounded discrete curvature. The uniform conditional gradient-screen shortcut fails for this class, not necessarily for the chosen native packet.",
+  "verification": "Exact two-sided rotation averages and compact clover/trace derivation; internal 1,764 rotation moments, 343 quaternion traces, 36 tensor norms, 456 clover exponents and 172,790 numerical Fourier terms. Published finite-volume rotor infrared theorem applied to the original conditional layer. No external referee.",
   "blockers": [
-    "Anisotropic finite family does not determine the chosen native stress or the isotropic physical limit.",
-    "The undifferenced normalized retained two-marker weight, correlated exterior means and inverse-5/2 moment remain unproved."
+    "The source-weighted probability/law of correlated exterior fields and the complete chosen normalized native stress remain uncontrolled.",
+    "No bound on the inverse-5/2 moment or common physical threshold."
   ],
-  "next_step": "Pivot from bare seam substitutions to an actual native source and retained/exterior joint-weight bound.",
+  "next_step": "Test the actual chosen source cross-side tensor or pursue a Wilson-specific bound on its typical exterior measure; stop repeating pointwise conditional screens.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-even-midpoint-detuning.md",
-    "continuation/verify-wilson-even-midpoint-detuning.mjs"
+    "continuation/2026-12-09-wilson-contractible-transport-rotor.md",
+    "continuation/verify-wilson-contractible-transport-rotor.mjs"
   ]
 }
