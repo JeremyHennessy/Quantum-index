@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T12:30:46.024563+00:00",
-  "finished_utc": "2026-12-09T12:36:49.863Z",
-  "base_commit": "9aedd7038c2c9b2f5439583176f8756a61eb7cbd",
+  "started_utc": "2026-12-09T12:45:07.607423+00:00",
+  "finished_utc": "2026-12-09T12:47:33.412Z",
+  "base_commit": "ac47865a1ff8044e9902186a4d7d810d078fcf20",
   "disposition": "advance",
-  "priority": "Track A C — exact ambient Wilson neutral fixed space",
-  "summary": "At each finite original antipodal Wilson page the positive bare-wire operator has exactly the eight winding classes, with no other exact neutral invariant. The proof connects wire patterns through actual magnetic weights and shows that the component partition is invariant under every transfer clock. No rate, stress moment or continuum gap is obtained.",
-  "verification": "Analytic proof on the positive transfer support; checked 3,840 winding controls, 144 character identities, 84 exact ambient marginals, 21 whole-graph clock controls and 11 slow-contraction controls. Internal work; separate referee pending.",
+  "priority": "Track B — exact selected matching/triple intersection",
+  "summary": "Three private hard-row blocks, each with both exchange parities, prove that all six one-split triple ranges add their full dimensions to the actual three-pair matching at the closed 9/29 cutoff. At n=32 the actual rank is 3,095, replacing the earlier lower bound of 2,600 for these cuts.",
+  "verification": "Characteristic-zero support proof with established Racah prefix minors, endpoint proved separately at n=29, and 63,828 modular minor checks on 15,957 physical blocks plus exact state counts. Separate independent mathematical referee and broader mixed-family literature review pending.",
   "blockers": [
-    "No uniform source-weighted within-class contraction or bound on the retained sector means.",
-    "No overlap bound with the complete normalized native stress or inverse-5/2 moment."
+    "Four all-split triples and other pair cuts can occupy these rows; the full mixed rank is not claimed.",
+    "Track A physical source propagation and mass-gap obligations remain separate."
   ],
-  "next_step": "Test a quantitative original-law conditional bound on the source-weighted slow neutral sector; do not infer a rate from finite connectivity.",
+  "next_step": "Project the four all-split triple spaces beyond the actual known nine-cut span, while Track A targets quantitative neutral propagation.",
   "evidence_paths": [
-    "continuation/2026-12-09-ambient-wire-fixed-classes.md",
-    "continuation/verify-ambient-wire-fixed-classes.mjs"
+    "continuation/manuscript-partial-color/EXACT-NINE-CUT-MATCHING-RANK-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-exact-nine-cut-matching-rank.mjs"
   ]
 }
