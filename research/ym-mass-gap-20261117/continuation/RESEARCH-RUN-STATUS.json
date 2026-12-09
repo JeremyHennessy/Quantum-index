@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T16:31:30.507080Z",
-  "finished_utc": "2026-12-09T16:33:54.578Z",
-  "base_commit": "3c539fde239904a87fe55044fee689525cdbfb6e",
+  "started_utc": "2026-12-09T16:45:34.193Z",
+  "finished_utc": "2026-12-09T16:47:22.351Z",
+  "base_commit": "3018173fe6b3717f207c1df3b223391c51c35adc",
   "disposition": "advance",
-  "priority": "Track A D1/C — symmetric original-period mixed-endpoint test and genuine compact obstruction",
-  "summary": "An additive symmetric Wilson bridge differs from the true midpoint by an exact quadratic detuning factor. A mixed four-corner defect controls the remainder, and an actual interacting compact plaquette forces that mixed defect through three physical spin entries.",
-  "verification": "Analytic original Wilson and path weights, 414720 mixed values, 1620 Jensen checks, 25920 amplitude comparisons, 96 Bessel diagnostics, 3840 spin relation checks. Independent review pending.",
+  "priority": "Track B B1 — growing cross-spin prefix in the actual nine-cut quotient",
+  "summary": "A fixed spectator grade and a range of genuine cross spins give a Vandermonde rank in hard matched rows. Three spectators combine in the same quotient, improving the linear increment to a quadratic lower bound.",
+  "verification": "Proof by left Casimir recurrence and joint hard-row separation; separate exact modular transvectant, 28166 entries, 298 ranks and 298 duplicate controls, 3993 row and 8859 grade-count checks. Independent referee pending.",
   "blockers": [
-    "The exact native midpoint and mixed bridge are unpaid at physical scales.",
-    "No inverse-5/2 moment, physical threshold or mass gap."
+    "No full cross-pair rank, cubic leading term or all-split triple bound.",
+    "No physical low-energy or mass-gap conclusion; manuscript readiness B."
   ],
-  "next_step": "Measure and bound the complete normalized native mixed bridge rather than assuming endpoint additivity; split next cycles with the unresolved manuscript mixed-cut theorem.",
+  "next_step": "Test non-stretched companion spins in genuinely wider nonspectator row blocks; preserve the complete native stress remainder as highest-priority Track A.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-symmetric-bridge-mixed-defect.md",
-    "continuation/verify-wilson-symmetric-bridge-mixed-defect.mjs"
+    "continuation/manuscript-partial-color/CROSS-SPIN-QUADRATIC-NINE-CUT-INCREMENT-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-cross-spin-quadratic-increment.mjs"
   ]
 }
