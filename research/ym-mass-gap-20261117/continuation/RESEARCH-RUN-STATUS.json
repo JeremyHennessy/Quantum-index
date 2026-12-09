@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T19:00:14.977Z",
-  "finished_utc": "2026-12-09T19:03:50.553Z",
-  "base_commit": "c64b0096e5f1da79d9c2b2d53eb9290461e5da7a",
+  "started_utc": "2026-12-09T19:15:56.843Z",
+  "finished_utc": "2026-12-09T19:18:10.076Z",
+  "base_commit": "f451ed0fd63e163e679ab1822541b90b29324a7d",
   "disposition": "advance",
-  "priority": "Track A D1/C — pay the entire convergent odd magnetic remainder through a local original-period comparison",
-  "summary": "A positive single-step frequency filter and reciprocal-log symmetry give a quadratic mesh detuning gain for every odd banded coefficient. All removed interactions, including interior excursions, are bounded by the original Wilson increment with explicit period and amplitude dependence.",
-  "verification": "Analytic bounded relative log expansion, reciprocal identity, weighted Hilbert–Schmidt argument and 621 finite diagnostics; independent referee pending.",
+  "priority": "Track A D1 — improve the original-period magnetic cutoff debit beyond lag tuning",
+  "summary": "A compact contractive cosine autocorrelation cutoff gives a quadratic small-gap deletion error paid by an exact nonnegative fourth difference of original Wilson correlations; on the kinetic square it improves the thermal debit from order m^-1 to m^-2.",
+  "verification": "Analytic commutator/trace identity, positive convolution and translation estimate, rigorous rotor order comparison, and 4,902 diagnostics; separate referee pending.",
   "blockers": [
-    "Original source-normalized hard debit and the complete signed native midpoint plus retained bridge remain uncontrolled.",
-    "This estimate implies neither the inverse-5/2 moment, a common threshold, nor the mass gap."
+    "The physically normalized quartic debit of the actual signed native source and the retained bridge are unpaid.",
+    "No interacting continuum stress bound, inverse-5/2 moment or mass gap follows."
   ],
-  "next_step": "Find a genuine source-specific cancellation or a shell-weighted bound for the charged complement of the actual signed native bridge.",
+  "next_step": "Stop optimizing the cutoff; test source-specific cancellation or derive an original-law bound for the signed fourth difference at the actual physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-magnetic-all-odd.md",
-    "continuation/verify-wilson-magnetic-all-odd.mjs"
+    "continuation/2026-12-09-wilson-magnetic-quartic-debit.md",
+    "continuation/verify-wilson-magnetic-quartic-debit.mjs"
   ]
 }
