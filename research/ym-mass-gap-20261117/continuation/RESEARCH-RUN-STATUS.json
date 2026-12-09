@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T15:29:48.358479+00:00",
-  "finished_utc": "2026-12-09T15:33:09.548Z",
-  "base_commit": "eb6dcce63fa5798dc0a20fe81aa74885cb4d127a",
+  "started_utc": "2026-12-09T16:01:49.290159Z",
+  "finished_utc": "2026-12-09T16:04:44.278Z",
+  "base_commit": "d48c673883fb42310bc9785bbe6d8a634c2f5830",
   "disposition": "advance",
-  "priority": "Track A C/D1 — genuine original-period staggered corridor bound on all common-energy forward transitions",
-  "summary": "The actual cyclic Wilson two-endpoint cancellation gives a dimension-free low-Bohr bound for any centered class-function slice multiplication in the fixed-filler staggered family, relative to its true thermal norm. Retains the full common-energy sum and the rank-one neutral filler.",
-  "verification": "Analytic original-thermal eigenbasis and two conditional exterior bounds, 39 periodic pages, 18 wrap/adjacency failures without staggering, 8,575 exact traces, 25,725 forward comparisons, 240 hidden-spectator controls. Independent referee pending.",
+  "priority": "Track A C/D1 — original-period midpoint for a multi-time Wilson block and actual low-order projection obstruction",
+  "summary": "A private interior holonomy pays the original-period forward Bohr window of a signed multi-time block with arbitrary exterior-dependent coefficients. Under the actual conditional product law, low active-link-order sources are almost orthogonal to those centered corridor arrays in path norm.",
+  "verification": "Analytic path sewing, phase weights and product ANOVA. 1815 periodic pages, 69139818 face checks, 2100 exact dyadic identities, 5250 spectral comparisons, 8100 low-order features, 100 hidden controls. Independent referee pending.",
   "blockers": [
-    "The complete normalized native multi-step stress source and retained neutral filler are not covered.",
-    "No uniform removal of the inverse-frequency cutoff, physical threshold, or mass gap."
+    "The complete globally matched physical stress source may have unpaid low-order, exterior-only and shared-holonomy components.",
+    "The inverse-5/2 moment, physical threshold and mass gap remain open."
   ],
-  "next_step": "Decompose the actual complete native source with its original period and normalization or prove why its shared labels defeat the private-corridor reduction; pay the neutral filler separately.",
+  "next_step": "Calculate the low-order conditional projection of the complete matched midpoint stress block, and bound it by original-law magnetic or ambient analysis rather than approximating it by private holonomies.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-staggered-original-period-bohr.md",
-    "continuation/verify-wilson-staggered-original-period-bohr.mjs"
+    "continuation/2026-12-09-wilson-private-corridor-block-midpoint.md",
+    "continuation/verify-wilson-private-corridor-block-midpoint.mjs"
   ]
 }
