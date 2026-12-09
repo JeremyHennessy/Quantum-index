@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T00:14:37.940826+00:00",
-  "finished_utc": "2026-12-09T00:17:47.138Z",
-  "base_commit": "45373633aaa0cec9f2d6491afee211ad21739ead",
-  "disposition": "advance",
-  "priority": "C/D1 — actual native scalar after joint compact elimination",
-  "summary": "Identified the literal native scalar's retained harmonic quadratic after exact joint integration of fixed admitted Wilson cells, even with adjacent free links. Original exterior L^p error is O(beta^-3/2); smooth coherent curvature remains at relative physical normalization with O(a+beta^-1) error. This rules out cancellation by fixed-cell averaging, not a positive physical threshold.",
-  "verification": "Analytic compact fixed-cell Laplace comparison with two exterior derivatives; exact fixture covers five cell geometries, a gauge zero-mode rejection, 14400 normal equations, 2400 gauge shifts, 34560 coherent face checks, 2400 retentions and 7200 energy budgets. Independent internal arithmetic and scope checks; separate mathematical referee pending.",
+  "started_utc": "2026-12-09T00:30:41.687157+00:00",
+  "finished_utc": "2026-12-09T00:33:20.496Z",
+  "base_commit": "d42ee6f5e37141b55167f5cce009d1908da82e20",
+  "disposition": "falsified",
+  "priority": "C/D1 — path from exact local elimination to long-distance native scalar suppression",
+  "summary": "A genuine open compact SU(2) Wilson diagonal retains a positive T^-8 covariance for exact exterior conditional means of the entire literal scalar stencil, with all six signed Maxwell tensor components accounted for. This falsifies suppression solely from local integration/conditional innovation cancellation. It does not apply to the physical logarithmic trajectory or settle the mass gap.",
+  "verification": "Exact conditional factorization; fixed-box compact Laplace proof; variational open-box to infinite Gaussian comparison; full signed Fourier/Wick calculation. Independent exact script: 6669 Green recurrences, 7410 contact identities, 9216 compression entries, 256 Wick cases and one nonscalar negative test; separate quadrature convergence; separate mathematical referee pending.",
   "blockers": [
-    "The original ambient covariance of the retained harmonic quadratics is unpaid. The absolute thermal approximation does not pay physical source normalization.",
-    "The full scalar inverse-5/2 moment and common gap remain open."
+    "No bound on original ambient exterior-mean covariance at physical logarithmic coupling and prescribed period.",
+    "The compact diagonal provides no bound on the inverse-5/2 invariant stress moment."
   ],
-  "next_step": "Test a genuinely interacting signed covariance estimate between the two actual retained harmonic exterior quadratics at fixed physical separation, with both common thermal energies and physical normalization retained.",
+  "next_step": "Pivot away from local or near-flat averaging. Test an actual interacting nonlinear magnetic response on the retained native neutral source in the calibrated physical forward band, charging both common thermal legs.",
   "evidence_paths": [
-    "continuation/2026-12-09-native-joint-elimination-harmonic.md",
-    "continuation/verify-native-joint-elimination-harmonic.mjs"
+    "continuation/2026-12-09-native-wilson-weak-coupling-diagonal.md",
+    "continuation/verify-native-wilson-weak-coupling-diagonal.mjs"
   ]
 }
