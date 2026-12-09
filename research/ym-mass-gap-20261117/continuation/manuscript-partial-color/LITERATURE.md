@@ -1,5 +1,7 @@
 # Theorem-level literature audit, initial verified comparison
 
+December 9 UTC addendum: the [Segre-node rank obstruction](SEGRE-NODE-LOCAL-VS-GRADED-CUTS-2026-12-09.md) combines the classical binary apolar formula, actual balanced node ring and nested SU(2) coupling. The three same-side pair sections already absorb the triple in the ideal sheaf, but the true fixed-degree triple adds its full cubic-size rank even against the six incident pair ranges. Star-configuration symbolic-power results and ordinary Cox presentation do not remove the moving multidegree; the mixed-cut priority remains unresolved.
+
 December 9 UTC addendum: the [exact site-seam and kinetic-midpoint comparison](SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md) now proves an information nonimplication, even with all fixed-basis probabilities and original-period spectra. The prior seamed projector readout in a cut-adapted basis is directly available; the manuscript's candidate contribution is the quantitative isotropic Wilson midpoint, whole low-band, and signed-period bound. This distinction is not certified priority.
 
 | Candidate | Primary precedent, exact locator | Overlap and classification |

@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 9 UTC: local boundary geometry does not determine mixed-cut ranks
+
+[The Segre-node audit](SEGRE-NODE-LOCAL-VS-GRADED-CUTS-2026-12-09.md) derives the precise local Hilbert functions of the two ruling ideals and proves that localizing the actual pair sections makes the triple order redundant. The true fixed-multidegree triple is nevertheless independent of all six incident pair ranges in the quarter regime, adding a fraction tending to 1/192 of the ambient rank. This eliminates the proposed inference from sheaf or symbolic-power formulas alone; prior-art ingredients are credited, no originality determination or global rank result follows.
+
 ## December 9 UTC: exact scope of prior site-seam measurements
 
 The [Draper–Gupta/Balaji/reflection-positivity comparison](SITE-SEAM-MIDPOINT-PRIORITY-2026-12-09.md) identifies what is established or direct: single-insertion seamed readouts, including their recoupled-basis adaptation, and ordinary dissemination. On a genuine fixed-label gauge-invariant sector, two abstract positive transfers agree on every fixed-basis probability and spectrum at every period but give opposite cross-cut low-band overlap. A separate same-period example distinguishes a site seam from the kinetic midpoint. This supports a substantive distinction for the frozen Wilson band/signed estimates, not a priority certificate. Originality remains unresolved; readiness B and frozen manuscript unchanged.

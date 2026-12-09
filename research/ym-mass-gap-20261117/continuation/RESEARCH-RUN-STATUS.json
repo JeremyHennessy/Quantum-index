@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T03:29:33.727783+00:00",
-  "finished_utc": "2026-12-09T03:31:45.540Z",
-  "base_commit": "606ea78d650500fe7132e98033cc5476b47a50f2",
+  "started_utc": "2026-12-09T03:44:48.267931+00:00",
+  "finished_utc": "2026-12-09T03:48:05.987Z",
+  "base_commit": "cd278186abdff4a7a80bc233022f6586ecc1573d",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual Wilson source-weighted cost of a fixed-physical coherent bridge tube",
-  "summary": "A scalar plaquette price has bounded density uniformly in every exterior for the compact isotropic Wilson law, with a stronger near-zero cap estimate. Disjoint pivots apply it directly to the unordered tree-gauged coherent-sheet neighborhood, bounding its probability by 8^(-L²/5). Actual marked covariance contribution is superpolynomially small under independently controlled polynomial L^p source norms.",
-  "verification": "Verified exact HEAD, charter, guide, live register, frozen paper and readiness. Derived S³ tilted-coordinate formula, all-direction density cap, per-face no-two-pivots property and every-labeling implication. Internal fixture: 162,108 density checks, 108 quadratures, 324 cap tests, 117 periodic packings, 2,332,824 incidence checks, four rigorous numerical constants. No separate referee.",
+  "priority": "Track B B2 — exact node-versus-fixed-grade obstruction for the simultaneous soft-cut manuscript",
+  "summary": "Derived exact Segre-node Hilbert functions for one and both three-pair rulings. The low triple is redundant in the ideal sheaf, yet adds its full cubic-size rank over all six incident pair ranges in the actual fixed multidegree at quarter cutoff. This proves a substantive nonimplication from local or star-configuration algebra to the graded mixed-cut theorem.",
+  "verification": "Reconciled exact HEAD, charter, guide, status, frozen manuscript and readiness. Reviewed Dolgachev §2, Bernal Guillén–Maclagan Theorem 1.1, Emsalem–Iarrobino (Harbourne–Schenck–Seceleanu §2), and Geramita–Harbourne–Migliore Definition 2.1/Theorem 3.1. Characteristic-zero balanced chart and actual fixed-grade stalk generators derived. Fixtures: 1,584 binary ranks, 463 tensor ranks, 500,500 parity inequalities, 500,000 nested-spin checks, 69,720 matching tests. No separate referee.",
   "blockers": [
-    "Only the declared exceptional tube is paid; it is unproved that typical long parity bridges require any such scalar matching.",
-    "Complete native source norm and typical interacting signed stress covariance remain unpaid; no physical inverse moment or gap."
+    "Does not control intersections with all other pair and triple ranges or certify scientific priority; readiness B unchanged.",
+    "No Track A physical gap or normalized moment conclusion."
   ],
-  "next_step": "Do not extend chosen-sheet rarity by assumption. Test if the surviving mixed magnetic contribution yields a genuinely gauge-invariant averaged bound, or explicitly exhibit the missing vector-transport information; preserve manuscript allocation.",
+  "next_step": "Return to the actual interacting normalized stress-source problem. Manuscript next decisive step is one genuine global mixed intersection/rank increment preserving the moving grade, not another local saturation table.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-plaquette-anticoncentration-coherent-tube.md",
-    "continuation/verify-wilson-plaquette-anticoncentration.mjs"
+    "continuation/manuscript-partial-color/SEGRE-NODE-LOCAL-VS-GRADED-CUTS-2026-12-09.md",
+    "continuation/manuscript-partial-color/verify-segre-node-graded-obstruction.mjs"
   ]
 }
