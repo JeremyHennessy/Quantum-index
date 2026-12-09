@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T03:15:37.566840+00:00",
-  "finished_utc": "2026-12-09T03:18:04.996Z",
-  "base_commit": "bc168fafdd9aafe9d62d2da36b7e016508b10d5c",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact tree-gauged Wilson parity bridge at fixed physical separation",
-  "summary": "Independent fixed-tree gauge fixing preserves the actual Wilson pair law on co-tree Haar coordinates. An exactly gauge-fixed thermal-small periodic sheet induces a positively correlated transverse two-dimensional Ising law, keeping an order-one normalized plaquette-mark bridge across arbitrarily fine physical separation. This rules out the remaining uniform small-curvature plus ordinary tree-alignment contraction mechanism.",
-  "verification": "Reconciled exact head, charter, guide, register, frozen manuscript and readiness. Verified Haar tree disintegration, original compact Wilson face coefficients and a full-period dual-cut bound. Exact checks: 236,304 plaquettes, 24 thermal/coupling controls, 65,534 cuts, 159,696 dual cycles, 498 tail/monotonicity checks. Internal verification, no separate referee.",
+  "started_utc": "2026-12-09T03:29:33.727783+00:00",
+  "finished_utc": "2026-12-09T03:31:45.540Z",
+  "base_commit": "606ea78d650500fe7132e98033cc5476b47a50f2",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — actual Wilson source-weighted cost of a fixed-physical coherent bridge tube",
+  "summary": "A scalar plaquette price has bounded density uniformly in every exterior for the compact isotropic Wilson law, with a stronger near-zero cap estimate. Disjoint pivots apply it directly to the unordered tree-gauged coherent-sheet neighborhood, bounding its probability by 8^(-L²/5). Actual marked covariance contribution is superpolynomially small under independently controlled polynomial L^p source norms.",
+  "verification": "Verified exact HEAD, charter, guide, live register, frozen paper and readiness. Derived S³ tilted-coordinate formula, all-direction density cap, per-face no-two-pivots property and every-labeling implication. Internal fixture: 162,108 density checks, 108 quadratures, 324 cap tests, 117 periodic packings, 2,332,824 incidence checks, four rigorous numerical constants. No separate referee.",
   "blockers": [
-    "The example is conditional; no interacting original-law probability or complete native normalized trace estimate was established.",
-    "No inverse-5/2, common physical gap, continuum uniqueness or originality change."
+    "Only the declared exceptional tube is paid; it is unproved that typical long parity bridges require any such scalar matching.",
+    "Complete native source norm and typical interacting signed stress covariance remain unpaid; no physical inverse moment or gap."
   ],
-  "next_step": "Do not repeat uniform conditional alignment. Target original-law normalized rare/typical weighting through a gauge-invariant signed physical transfer or interacting magnetic cancellation, preserving both retained contributions.",
+  "next_step": "Do not extend chosen-sheet rarity by assumption. Test if the surviving mixed magnetic contribution yields a genuinely gauge-invariant averaged bound, or explicitly exhibit the missing vector-transport information; preserve manuscript allocation.",
   "evidence_paths": [
-    "continuation/2026-12-09-tree-gauge-wilson-thermal-bridge.md",
-    "continuation/verify-tree-gauge-wilson-thermal-bridge.mjs"
+    "continuation/2026-12-09-wilson-plaquette-anticoncentration-coherent-tube.md",
+    "continuation/verify-wilson-plaquette-anticoncentration.mjs"
   ]
 }
