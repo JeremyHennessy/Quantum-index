@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T01:15:17.777088+00:00",
-  "finished_utc": "2026-12-09T01:17:43.418Z",
-  "base_commit": "218b860de7383f377c44ae9f9762c76dfd88f78a",
-  "disposition": "advance",
-  "priority": "Track B — simultaneous mixed triples and actual shifted-family rank",
-  "summary": "Two actual mixed triple cuts enter the same 19-cut characteristic-zero quotient on a narrowed shift window of positive cubic dimension. Nested spin recoupling yields both 04 and 15 bracket powers; their common dual line preserves the necessary jets. Adding pair 12 afterward has a cubic rank increment in this larger span. The unrestricted full image retains the earlier 17-cut result.",
-  "verification": "Analytic nested representation, dual differential and shortened nilpotent quotient proof. Exact fixture: 230299 triangle checks, 565800 margins, 6000 support corners, 1155 mixed derivatives, 14400 inverse jets and 100 shift counts. Separate mathematical referee and specialized novelty review pending.",
+  "started_utc": "2026-12-09T01:29:59.180013+00:00",
+  "finished_utc": "2026-12-09T01:32:28.329Z",
+  "base_commit": "b427f70db3276ec9d42ddaa5b4de20a618e13a71",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — smooth-action comparison versus the literal stress response",
+  "summary": "In complete compact Wilson bands the full orientation-symmetric scalar mark has leading zero-momentum amplitude equal to its adjoint Haar coefficient. Powers of the plaquette price can leave any finite smooth jet unchanged while producing order-one positive-frequency weight at fixed b, geometry and original period. A site-centered two-step insertion has the same leading result. Smooth matching alone cannot transport suppression from bare scores to the literal stress.",
+  "verification": "Analytic central-kernel scalar block and complete moving spectral subbands. Executed 4,235,364 support checks across both 2,058-member orbits and 65 exact Haar orders using separate moment identities. No external or separate mathematical referee.",
   "blockers": [
-    "Zero-intersection with the other remaining mixed triples jointly and the full 25-cut rank is not known.",
-    "These are representation counts, not physical source weight. Native stress inverse-5/2 and common mass gap remain open."
+    "Fixed anisotropic Wilson test, not the isotropic logarithmic-running limit.",
+    "The actual fixed section polynomial and its normalized mixed response have not been evaluated by this calculation. The inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Try a quotient that pays the two additional mixed matchings simultaneously; return to Track A's literal versus bare terminal-source comparison in the next primary pass.",
+  "next_step": "Locate the exact constructive section behind evalC and bound or evaluate its complete finite-lattice dynamic defect. If only abstract Sound fields are supplied, identify the extra source-specific estimate instead of invoking classical jets again.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/NINETEEN-CUT-MIXED-TRIPLE-2026-12-09.md",
-    "continuation/manuscript-partial-color/verify-nineteen-cut-mixed-triple.mjs"
+    "continuation/2026-12-09-wilson-source-symbol-bohr-obstruction.md",
+    "continuation/verify-wilson-source-symbol-bohr-obstruction.mjs"
   ]
 }
