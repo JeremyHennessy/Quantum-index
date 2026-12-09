@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T14:14:59.659202+00:00",
-  "finished_utc": "2026-12-09T14:18:17.170Z",
-  "base_commit": "d74f217186beac26d41a6d601b85cf870a22d913",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — falsify positive pair-law sufficiency for typical signed neutral propagation",
-  "summary": "A positive frame control with a unique gapped vacuum has identical labeled one-/two-seam probabilities at every real/Euclidean clock in two models. A fixed bounded signed three-step word is zero in one and carries nonvanishing shrinking positive-frequency weight among typical tags in the other. The 14:00 cycle paused before completion for Ora.",
-  "verification": "Exact Paley matrix and signed triangles; 6,912 true Euclidean clock products, 2,160 complex intensity checks, 12 hard-band norm identities and 36 thermal checks. Direct analytic formulas, with numerical tolerance only in the fixture. Separate referee pending.",
+  "started_utc": "2026-12-09T14:30:33.640280+00:00",
+  "finished_utc": "2026-12-09T14:33:31.835Z",
+  "base_commit": "c941acf2d9751d68566005013e1f0ab9ce488386",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — actual signed original-clock three-wire coefficient",
+  "summary": "The genuine compact isotropic Wilson transfer has a negative three-consecutive-seam coefficient at fixed corridor size and logarithmic coupling. An explicit same-period, weight-stripped baseline ratio tends to −1/512 uniformly in the remaining original period and eligible exterior filler.",
+  "verification": "Analytic relative corridor comparison with both actual endpoint exterior laws, exact Haar moments and cyclic sign; 48 discrete geometries, 204,282 face incidences, and 19,305 controlled density perturbations. Independent referee pending.",
   "blockers": [
-    "This is a frame obstruction, not an actual Wilson realization and not a bound on the selected native scalar source.",
-    "The retained typical Wilson block, interacting source charges, the inverse-5/2 moment and the physical mass gap remain open."
+    "This exact sign does not bound the absolute tag probability or full typically retained, physically normalized signed native packet.",
+    "The stress inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Pivot away from pair-law-only rate certificates. Try signed multi-step/replica connector inequalities or a source-specific physical transfer estimate covering the typical rectangle and original thermal normalization.",
+  "next_step": "Find a cancellation/relative source estimate on the complete retained signed packet instead of replacing multistep coefficients by a positive wire law.",
   "evidence_paths": [
-    "continuation/2026-12-09-wire-pair-law-signed-triangle-obstruction.md",
-    "continuation/verify-wire-pair-law-signed-triangle-obstruction.mjs"
+    "continuation/2026-12-09-actual-wilson-negative-wire-triangle.md",
+    "continuation/verify-actual-wilson-negative-wire-triangle.mjs"
   ]
 }
