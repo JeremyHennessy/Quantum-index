@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 10: full simultaneous hard projection, stronger survivor ceilings
+
+The [paired hard-projection theorem](OPPOSITE-CROSS-FULL-HARD-RANK-2026-12-10.md) proves exact rank for both full opposite soft cuts at each specified equal-label spectator grade. The same global isolation order gives a stronger simultaneous fourteen-cut lower certificate and all-cut survivor limsup bounds of 393/512 at quarter cutoff and 43/72 at one-third. The argument uses the actual projected 13 space rather than discarding all low-total coefficients. The frozen unequal-label-compatible manuscript is not revised. A proof referee and targeted priority comparison are still open; no claim of an exact all-cut rank, new physical threshold or readiness upgrade.
+
 ## December 10: staircase internal verification and exact detector limit
 
 The [independent reconstruction and exact detector rank](OPPOSITE-CROSS-EXACT-DETECTOR-2026-12-10.md) passes the equal-label fourteen-cut lower certificate and the scoped one-third ceiling (431/648). It proves the opposite-pair detector above total degree (d) is saturated by the chosen staircase and gives a closed finite gain. This is not the exact physical fourteen- or twenty-five-cut rank. The actual low-total quotient and four all-split triples remain open; the existing stronger quarter-only upper bound, frozen manuscript and readiness B are unchanged. Internal mathematical review does not establish publication priority or a physical energy statement.

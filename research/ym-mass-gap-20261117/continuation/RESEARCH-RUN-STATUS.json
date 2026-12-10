@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T02:14:54.217616Z",
-  "finished_utc": "2026-12-10T02:17:23.876Z",
-  "base_commit": "0166c069f307c0a3741be3d211a96bca8c4a4833",
+  "started_utc": "2026-12-10T02:30:14.222Z",
+  "finished_utc": "2026-12-10T02:34:03.505Z",
+  "base_commit": "4dd3060f1bfe2b01d7f53cae706c825c2afc9526",
   "disposition": "advance",
-  "priority": "Track A C/D1: full-strength shared magnetic junction at the original Wilson clock",
-  "summary": "Eliminated the exact Wilson arms and proved a joint rotation-norm cost for fully active shared crossings. An actual compact two-face example has a positive thermal-scale cost missed by all individual faces; a three-face control disproves adding the separate wall costs. Obtained coupling-uniform conditional upper bounds and a Jensen lower bound. No ambient signed source or stress moment claim.",
-  "verification": "Exact spherical minimization, compact Haar, trace Hölder and Jensen proofs; 6,000 each frame/adverse/geodesic checks, 3,000 joint checks, 150 each thermal and periodic frame tests, and two endpoint controls. Separate proof referee pending.",
+  "priority": "Track B: exact projected rank of both complete opposite soft cuts and actual simultaneous fourteen-cut lower bound",
+  "summary": "Proved the doubly truncated chart is faithful on the true hard matched rows and simultaneously diagonalized both full opposite soft ranges. The resulting exact fixed-grade rank strengthens the fourteen-cut certificate and gives equal-label all-cut survivor limsup ceilings 393/512 at quarter cutoff and 43/72 at one-third, without a physical energy or originality claim.",
+  "verification": "Characteristic-zero Clebsch–Gordan and binomial proof; 104 two-arm chart matrices, 40 each genuine independent polarized soft and hard matrices, 1,296 modular minors, 7,846 exact finite counts and 12,995,048 summands. Separate proof referee and broader priority remain pending.",
   "blockers": [
-    "The conditional comparison to aligned histories does not pay the ambient typical retained-path distribution or its denominator.",
-    "No bound yet for the signed, physically normalized surviving exterior means or low physical Bohr weights."
+    "The other mixed cuts and their overlap in the actual quotient remain open; this is not the exact all-cut rank.",
+    "Frozen manuscript/readiness B and the physical normalized stress-trace obstruction are unchanged."
   ],
-  "next_step": "Use the actual conditional mismatch law only with a source-weighted physical bound on typical histories, or pivot to direct normalized neutral covariance; do not add absolute microscopic junction bounds.",
+  "next_step": "Independently referee the exact joint projection and separate prior-art implications; identify the new rank of an actual all-split triple or a third opposite family only in a compatible global quotient. Track A returns to source-weighted typical neutral propagation.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-shared-crossing-junction.md",
-    "continuation/verify-wilson-shared-crossing-junction.mjs"
+    "continuation/manuscript-partial-color/OPPOSITE-CROSS-FULL-HARD-RANK-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-opposite-cross-full-hard-rank.mjs"
   ]
 }
