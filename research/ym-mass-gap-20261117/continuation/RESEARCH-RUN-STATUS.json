@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T15:45:30.256Z",
-  "finished_utc": "2026-12-10T15:50:28.413Z",
-  "base_commit": "599a93d6a5a1f7b2c31865ccd887e80ff47170a5",
+  "started_utc": "2026-12-10T16:00:15.752Z",
+  "finished_utc": "2026-12-10T16:04:41.481Z",
+  "base_commit": "1ab98334cac6dfe6e1404510495b92e74d0b8b39",
   "disposition": "advance",
-  "priority": "Track A A2: Price the weighted spacelike leakage of the accelerated mass-tube filter in a physical control",
-  "summary": "The canonical mixed stress of a single scalar exhibits a sharp quadratic-over-log period threshold in the massless case and a nonuniform massive linear threshold for the absolute spacelike endpoint envelope.",
-  "verification": "Full positive-frequency Gibbs mode sum, closed radial threshold calculation, two exterior-exponent saddle checks, and 59,405 exact plus 15,118 numerical assertions. Internal verification only.",
+  "priority": "Track A A2: Replace the amplified one-sided clock by a bounded original-period moving-momentum readout",
+  "summary": "A dilated clock and moving momentum annulus preserve the original signed stress, exclude amplified spacelike leakage and achieve polynomial time/space readback cost, with an exact two-power source-weight debit.",
+  "verification": "Exact majority and reciprocal controls, smooth coefficient norm with exact spatial periodization, low-momentum normalization, and 1,836 exact plus 26,445 numerical checks. Internal verification only.",
   "blockers": [
-    "No original Wilson bound on the normalized interacting incoming thermal weight or chosen filtered leakage.",
-    "No weighted trace moment, common gap, or claim against all polynomial readouts."
+    "Unpaid interacting timelike forward weight and motion-uniform native approximation at the new weaker source weight.",
+    "The Ward-only control still saturates; no inverse-5/2 moment or common gap."
   ],
-  "next_step": "Use a genuinely Wilson-specific incoming thermal bound or a bounded two-variable readout. Do not infer a useful accelerated clock from vanishing unweighted leakage and a linear period.",
+  "next_step": "Test the actual low-momentum normalized Wilson source against a shell-relative near-origin upper bound, not another clock optimization.",
   "evidence_paths": [
-    "continuation/2026-12-10-thermal-spacelike-endpoint-charge.md",
-    "continuation/verify-thermal-spacelike-endpoint-charge.js"
+    "continuation/2026-12-10-native-dilated-mass-tube.md",
+    "continuation/verify-native-dilated-mass-tube.js"
   ]
 }
