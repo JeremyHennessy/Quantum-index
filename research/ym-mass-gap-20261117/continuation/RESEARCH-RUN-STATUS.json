@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T15:15:13.770Z",
-  "finished_utc": "2026-12-10T15:21:16.831Z",
-  "base_commit": "b9ccf6c031f3f7b2b43f771e1290eb648b8af2d6",
+  "started_utc": "2026-12-10T15:30:24.358Z",
+  "finished_utc": "2026-12-10T15:35:42.520Z",
+  "base_commit": "20c371be72cf5f7fcacfa18aec271a499ca85ceb",
   "disposition": "advance",
-  "priority": "Track B: independently reconstruct the growing all-cut rank, sharpen its sufficient window and test its limits",
-  "summary": "The actual crossing-incidence Gram yields the same exact all-cut rank under a stronger square-root criterion; central compact Hankel angles rule out uniform pairwise transversality at linear cutoff.",
-  "verification": "Analytic complete small-window reconstruction and uniform compact operator limit; 6,929 rational, 201 exact incidence and 60 numeric checks. Related precedents credited; no separate referee.",
+  "priority": "Track A: test arbitrary gauge-aligned collar repair against the true original Wilson crossing increments",
+  "summary": "An arbitrary width-w collar graft pays at least c m/w in the original-relative thermal plaquette metric for m packed cap witnesses; off-pivot source reweighting preserves the exponential failure bound.",
+  "verification": "Exact transported compact-product inequality, original conditional Wilson bath argument, commuting and Gaussian controls, and 1,935,844 fixture checks. Internal verification only.",
   "blockers": [
-    "No exact mixed linear-cutoff rank or qualified independent originality assessment.",
-    "No physical-energy consequence; readiness B unchanged."
+    "No bound on normalized aligned-law overlap by signed cancellations, ambient exterior means or source spectrum.",
+    "The weighted stress inverse moment and common mass gap remain open."
   ],
-  "next_step": "Use genuine fourth-cross or all-split mixed quotient for large-cutoff rank; Track A prioritize source-weighted coercivity and the invariant-mass tube under the updated guide.",
+  "next_step": "Do not optimize small pathwise deformation. Test an actual signed/action cancellation or return to the A1 source-weighted coercivity and A2 invariant-mass tube estimates.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAIR-CUT-HANKEL-ANGLE-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-pair-cut-hankel-angle.mjs"
+    "continuation/2026-12-10-wilson-aligned-collar-graft-price.md",
+    "continuation/verify-wilson-aligned-collar-graft-price.mjs"
   ]
 }
