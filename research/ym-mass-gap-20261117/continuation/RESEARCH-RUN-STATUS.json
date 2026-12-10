@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T00:30:36Z",
-  "finished_utc": "2026-12-10T00:41:24.937Z",
-  "base_commit": "8494d976a93fe4a8fda53f31482c4332b1607cfa",
+  "started_utc": "2026-12-10T00:44:55.949Z",
+  "finished_utc": "2026-12-10T00:49:41.380Z",
+  "base_commit": "9752176db049ac6e8ed583aaed16bf91e333c041",
   "disposition": "advance",
-  "priority": "Track A C/D1: same-period thermal size for actual normalized angular, spatial and transported-color Wilson words",
-  "summary": "A single true temporal-coupling probe proves a uniform exponential moment of dressed electric labels. Angular Fourier recursion, nearby coupling domination, and a charged trace comparison price exact factorized words on adjacent seams and retain all common physical energies. The finite selected packet has a charged expansion, but its actual terminal coefficient budget and retained small-Bohr weight remain open.",
-  "verification": "Internal proof audit; 2 symbolic radial identities, 130 Bessel comparisons, 375 independent compact-group angular/radial quadratures, 336 padded interacting Wilson comparisons, 90 adjacent interacting word tests and 60 exact finite non-Abelian charged trace tests. Separate referee pending.",
+  "priority": "Track B: actual opposite-cross rank in the same nine-cut quotient",
+  "summary": "The original hard rectangle at each ordinary spectator grade is saturated by one crossed pair. Asymmetric genuine rectangles and explicit multihomogeneous staircases establish two further simultaneous crossing increments. This yields survivor upper bounds 1237/1536 at quarter cutoff in this family and 431/648 at ratio 1/3.",
+  "verification": "Characteristic-zero highest-weight and binomial proof; 72 exact polarized combined ranks, 72 old-rectangle saturation tests, 11810 binomial blocks, 131532 degree/visibility checks and 1610 exact integer count bounds. Separate proof referee pending.",
   "blockers": [
-    "No uniform physically normalized exact-selected terminal coefficient budget or signed-sum alternative.",
-    "No estimate of the retained small positive Bohr weight or of the typical exterior means at long physical periods."
+    "The complete 25-cut rank and all-split triple increment remain open.",
+    "No priority or readiness upgrade. Track A still lacks the full physically normalized stress-source bound and retained inverse moment."
   ],
-  "next_step": "Price the literal full section's terminal/physical normalization using charged word coefficients or a correlated signed comparison; separately control the resulting retained low-Bohr amplitude.",
+  "next_step": "Review the wider-row reconstruction independently and test how the all-split triple ranges project into the same actual quotient; return the primary batch to the exact normalized Wilson stress source.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-dressed-electric-seam.md",
-    "continuation/verify-wilson-dressed-electric-seam.py"
+    "continuation/manuscript-partial-color/OPPOSITE-CROSS-STAIRCASE-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-opposite-cross-staircase.py"
   ]
 }
