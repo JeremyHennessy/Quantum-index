@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T14:44:34.932Z",
-  "finished_utc": "2026-12-10T14:48:37.724Z",
-  "base_commit": "2b73c834b94e04b7c9f4f8a2817d480119ad7d33",
+  "started_utc": "2026-12-10T15:00:02.464Z",
+  "finished_utc": "2026-12-10T15:03:30.228Z",
+  "base_commit": "1e80e5882fe9d1b9387eeb6648d62e36368a1459",
   "disposition": "advance",
-  "priority": "Track A C/D1: genuine native scalar projection onto a conditional acoustic band",
-  "summary": "The complete scalar stencil, not a plaquette substitute, overlaps the slow coherent neutral branch of an exact compact parallel-sheet conditional. The sequential vacuum band weight has sharp power M^-4 L^-2 in bare beta-section units.",
-  "verification": "Analytic conditional transfer convergence, exact oscillator creation-leg calculation and calibrated curl symbol, 37,962 exact and 28 numeric checks. No separate referee.",
+  "priority": "Track A C/D1: source-relative gauge-quotient obstruction for unaligned physical slab swaps",
+  "summary": "Actual paired Wilson slab exchange remains distinguishable even on the full gauge quotient; compact forest resummation pays the interface rank times log coupling, with a stated source reweighting cost.",
+  "verification": "Exact gauge integral, original site moment and normalized interpolation; 112,245 exact fixture checks and fixed-graph sharpness. No separate referee.",
   "blockers": [
-    "Fixed-size-first weak coupling; no dominant actual ambient neutral distribution or common-high thermal bound.",
-    "Original cutoff multiplier and true joint physical stress moment remain unpaid."
+    "The raw unaligned swap is not an admissible closeness mechanism, including after gauge wash.",
+    "The source-preserving aligned comparison, unrestricted physical low stress weight and mass gap remain open."
   ],
-  "next_step": "Pivot from probe substitution and pinned-sheet improvements to actual source-weighted retained exterior influence or full physical spectral control.",
+  "next_step": "Use a real aligned source-preserving interface with interacting stability, or pursue a direct physical spectral estimate; no further unsigned connectivity comparisons.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-trace-parallel-sheet-soft-weight.md",
-    "continuation/verify-native-trace-parallel-sheet-soft-weight.mjs"
+    "continuation/2026-12-10-wilson-orbit-averaged-slab-swap-affinity.md",
+    "continuation/verify-wilson-orbit-averaged-slab-swap-affinity.mjs"
   ]
 }
