@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T11:59:28.560Z",
-  "finished_utc": "2026-12-10T12:03:09.803Z",
-  "base_commit": "8f7985517c9c624a5f082dc1e23ab4e4bd255d86",
-  "disposition": "falsified",
-  "priority": "Track A B/C/D1: test coarse replacement of actual dense compact Wilson innovations",
-  "summary": "The exact compact retained law fails any small fitted dictionary replacement for the discarded radii in joint total variation at fixed physical volume. Geometry, gauge covariance and an actual squared native-source weight are retained.",
-  "verification": "95,792 exact geometry/grid assertions and 260 numerical tilted-density and Hellinger checks. Analytic conditional anti-concentration and Wilson joint moments supply the proof. No separate referee.",
+  "started_utc": "2026-12-10T12:14:56.300Z",
+  "finished_utc": "2026-12-10T12:18:25.536Z",
+  "base_commit": "99bd63e80dd7ce67c70b3a863eda89017750c89b",
+  "disposition": "advance",
+  "priority": "Track A B/C: physically accurate retained-loop action and signed interaction obstruction",
+  "summary": "Retaining O(beta) exact Bessel factors gives logarithmic polynomial degree and arbitrary mesh-power full-volume likelihood and score control for the genuine once-decimated Wilson law. Positive mixtures of linear loop energies cannot match its thermal log curvature.",
+  "verification": "8,073 exact rational factor identities and 110 independent-input numerical root, derivative and concavity checks; no separate mathematical referee.",
   "blockers": [
-    "Does not bound the signed observable in the exact retained marginal or establish physical decay.",
-    "Source matching, interacting forward annulus, first missing inverse moment and common gap remain open."
+    "Connected covariance under the retained signed interactions is unpaid; density comparison alone cannot establish decay.",
+    "No proof of iterated elimination, native forward mixed-shell control, inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Use the exact retained loop action and a source-specific covariance estimate; do not repeat small-dictionary or uniform joint-closeness approximations.",
+  "next_step": "Derive a source-specific signed retained-loop covariance estimate rather than optimize the already sufficient one-step approximation.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-dense-radius-dictionary-obstruction.md",
-    "continuation/verify-wilson-dense-radius-dictionary-obstruction.mjs"
+    "continuation/2026-12-10-wilson-retained-bessel-hybrid.md",
+    "continuation/verify-wilson-retained-bessel-hybrid.mjs"
   ]
 }
