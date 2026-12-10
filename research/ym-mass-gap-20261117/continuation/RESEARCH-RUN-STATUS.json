@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T18:59:39.348Z",
-  "finished_utc": "2026-12-10T19:04:06.370Z",
-  "base_commit": "ddc4ce75f2e3388ec2b38aee381eda31f3954697",
-  "disposition": "advance",
-  "priority": "Track A: test whether the compact cut force cancellation survives a genuine shared-link Wilson junction and a signed source",
-  "summary": "An exact weak-flux construct for multiple Wilson faces sharing an integrated link removes the transverse force through a divergence-free orbit correction, without changing the literal signed retained source. The true force charge improves from order beta^-1 to beta^-3 for unequal signed marks in the connected benchmark, including the rare-field remainder.",
-  "verification": "Exact conditional Gibbs, radial correction and group-averaged weak divergence proof; 90,000 deterministic original-law draws at three junction sizes check the geometric cancellation and leading force constants. Separate referee open.",
+  "started_utc": "2026-12-10T19:15:27.355Z",
+  "finished_utc": "2026-12-10T19:18:16.279Z",
+  "base_commit": "30e17aa8a7a7c8c1df366e5f35b1509f805e7231",
+  "disposition": "falsified",
+  "priority": "Track A: test whether exact shared-link orbit cancellation extends across a genuinely coupled pair of integrated Wilson centers",
+  "summary": "One original connector plaquette retains a genuine relative angle. It imposes a matching order-beta^-1 conditional-force cost for every weak flux of a specified signed arm source, even with a small relative residual. A precise source balance removes the relative-angle overlap at leading order, not the actual four-dimensional stress.",
+  "verification": "Exact tree-gauge Gibbs law, uniform conditional covariance floor on the cutoff region, weak dual test and one-bath matching upper bound. 448 exact overlap checks and 300,000 deterministic original-law samples corroborate the analytic result; separate referee open.",
   "blockers": [
-    "A one-center open subcomplex has a common orbit not justified for two-center or full-period Wilson couplings.",
-    "No uniform physical-separation stress estimate, inverse-5/2 moment or mass gap."
+    "The signed complete Wilson stress has not been shown to cancel or suppress its relative-holonomy component.",
+    "Original-period low-frequency weight, fixed physical separation and the mass gap remain open."
   ],
-  "next_step": "Test the exact charge when two integrated centers share connector geometry but cannot be independently rotated; retain the actual normalized signed source and both exterior means.",
+  "next_step": "Test the literal stress's relative-holonomy balance or use a direct physically normalized spectral estimate; do not repeat generic common-orbit cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-shared-link-orbit-force.md",
-    "continuation/verify-wilson-shared-link-orbit-force.mjs"
+    "continuation/2026-12-10-wilson-two-center-relative-force.md",
+    "continuation/verify-wilson-two-center-relative-force.mjs"
   ]
 }
