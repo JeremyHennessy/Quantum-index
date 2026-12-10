@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T13:00:42.369Z",
-  "finished_utc": "2026-12-10T13:04:59.682Z",
-  "base_commit": "3e2b0a7b40072cfdfa09b17b04d4bc0f00c88311",
-  "disposition": "advance",
-  "priority": "Track A C/D1: compound-transfer bound for the actual nonflat pinned neutral Wilson line",
-  "summary": "Exact compact conditioned line admits arbitrarily many varying thermal-scale pinned exteriors and a uniform source-weighted exponential connected bound, with a smaller scalar rate at identity. It does not bound the correlated retained exterior.",
-  "verification": "2,774 exact incidence checks and 99 numerical assertions via independent tridiagonal precision solve and compact radial transfer quadrature. Analytic exterior-square bound; no separate referee.",
+  "started_utc": "2026-12-10T13:15:04.266Z",
+  "finished_utc": "2026-12-10T13:18:26.989Z",
+  "base_commit": "0c3fad77a01cffd201de1b54ea434048e0c107db",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: stress-test line contraction after actual transverse release",
+  "summary": "An exact partially decimated compact Wilson sheet recovers a slow neutral band visible to an original plaquette. At each fixed transverse width the nonzero Gaussian source weight persists at sufficiently large finite coupling. A uniform lattice-step covariance rate across widths is false.",
+  "verification": "8,757 exact mask and witness-incidence checks; 80,907 numerical checks of independent positive solve and finite Gaussian matrices; compact persistence by weighted transfer norm convergence, no separate referee.",
   "blockers": [
-    "Small pinned exterior chart only; actual law of exteriors and the covariance of exterior means are unpaid. The Maxwell control shares the pinned mechanism.",
-    "Both-leg native source normalization, low physical band, inverse-5/2 moment and common mass gap remain open."
+    "Fixed-width-first weak coupling and a specially conditioned exterior; no joint logarithmic refinement or original-law weight bound.",
+    "The marked plaquette is not the full physically normalized stress trace. The inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Seek a multi-line uncontrolled-exterior bound or pivot from pinned contraction to physical low-band source weighting; do not extend pinned length alone.",
+  "next_step": "Pivot away from extending the pinned-corridor rate. Test an actual-law bound on source-weighted low neutral transitions or ambient exterior means, with a discriminator absent from the widening Maxwell sheet.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-pinned-line-neutral-decay.md",
-    "continuation/verify-wilson-pinned-line-neutral-decay.mjs"
+    "continuation/2026-12-10-wilson-widened-sheet-slow-band.md",
+    "continuation/verify-wilson-widened-sheet-slow-band.mjs"
   ]
 }
