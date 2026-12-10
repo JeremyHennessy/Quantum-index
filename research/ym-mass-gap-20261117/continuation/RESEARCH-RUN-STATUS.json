@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T12:30:11.474Z",
-  "finished_utc": "2026-12-10T12:34:18.280Z",
-  "base_commit": "8dd4f9a515cd66be940875d9df726209d6f012e7",
+  "started_utc": "2026-12-10T12:45:38.285Z",
+  "finished_utc": "2026-12-10T12:49:30.191Z",
+  "base_commit": "fa65323cb2837c0a74bfbd46079ed1a674b09a4f",
   "disposition": "advance",
-  "priority": "Track B: complete even-label zero-cut pair/triple overlap and compare prior theorems",
-  "summary": "Two exact alternating isotypic overlaps reduce to one signed tetrahedral invariant, with the spin-3 exception and quantified asymptotic transversality. Together with the symmetric theorem this gives all equal even labels at zero cutoff.",
-  "verification": "969,755 exact assertions: complete independent-input bracket Gram projections at n=6 and 10; signed Racah arithmetic through n=22 in the alternating class. Standard prior theorems identified; no separate scientific referee.",
+  "priority": "Track A C/D1: actual retained Wilson junction and surviving neutral scalar signal",
+  "summary": "A second exact compact link integration gives a signed rank-one scalar connector surviving removal of all linear conditional fluctuations. The actual signed anisotropy mixed example has limiting covariance -13/360; both signs occur.",
+  "verification": "9,410 exact incidence and quadratic-coefficient checks; 6,156 numerical assertions including direct original compact conditional quadrature. No separate referee.",
   "blockers": [
-    "Positive linear cutoff angles/rank and scientific originality remain unestablished; frozen manuscript and readiness B unchanged.",
-    "No new interacting physical bound, inverse-5/2 stress moment, or Yang–Mills mass gap."
+    "Conditional thermal chart only: ambient weights and connected transmission across many junctions are unpaid.",
+    "The literal affine scores have not been matched on both legs to the complete physically normalized stress source; inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Resume Track A on the actual retained interacting-loop connected covariance. For Track B, test a genuinely mixed positive-cutoff mechanism or complete a directly overlapping prior-art comparison.",
+  "next_step": "Seek source-weighted propagation control of the even scalar channel across multiple actual junctions with correlated exteriors, beyond what massless Maxwell supports.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ALTERNATING-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-alternating-zero-cut-principal-angles.mjs"
+    "continuation/2026-12-10-wilson-second-link-neutral-connector.md",
+    "continuation/verify-wilson-second-link-neutral-connector.mjs"
   ]
 }
