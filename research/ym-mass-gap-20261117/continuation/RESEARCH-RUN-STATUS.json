@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T05:14:23.382810+00:00",
-  "finished_utc": "2026-12-10T05:16:19Z",
-  "base_commit": "38bf31241881abd9e28fae6ad49590e9f7c5211b",
+  "started_utc": "2026-12-10T05:30:14.710193+00:00",
+  "finished_utc": "2026-12-10T05:32:13Z",
+  "base_commit": "f0e9325d5783e9b17c2749aaf0c9bd14e84ce1f4",
   "disposition": "advance",
-  "priority": "Track B: adversarially review and determine the exact three-cross rank in the actual equal-label hard projection",
-  "summary": "The prior sixteen-cut certificate passes separate internal review. The third-cross increment is now proved exact for every admitted hard projection via total-degree deletion and saturated grade tails; quarter and one-third survivor ceilings remain 775/1024 and 43/72.",
-  "verification": "Separate analytic reconstruction including characteristic-zero minor proof and physical projection, plus 314 original-chart cases in each of two prime fields (3,996,258 matrix entries). Internal only.",
+  "priority": "Track A D1: determine whether the signed matched Wilson derivative cancels at the actual frequency scale, not just to leading order",
+  "summary": "The same true finite-volume anisotropic Wilson derivative is O(physical Bohr frequency) between all distinct-slope subbands of the complete eight-fundamental cluster. A single magnetic plaquette has no resonant complement from this cluster; the exact kinetic secant and derivative share one finite-beta slope. The original-period inverse-square cost is uniformly bounded on those subbands.",
+  "verification": "Analytic compact Wilson selection and two-scale resolvent check, exact signed derivative and original-period bounds; 81 elementary label transitions, 12 Haar moment pages and 84 derivative/finite-secant comparisons verified internally.",
   "blockers": [
-    "Unprojected full-family rank, unequal-label extension and scientific priority remain open.",
-    "Complete native stress estimate and common physical threshold remain open."
+    "No native full isotropic stress identification or source-weighted remainder.",
+    "Within-slope and ambient low-frequency bands, spatial refinement, stronger moments and common mass threshold remain open."
   ],
-  "next_step": "Track A retains priority. For the next Track B batch test one actual fourth cross or a distinct spectator degree in the same exact quotient.",
+  "next_step": "Use the exact complete native source definition to test a signed identity or find an actual bound not restricted to the compact named subbands; preserve the separate exact projected Track B result.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/THREE-CROSS-EXACT-HARD-RANK-INTERNAL-REVIEW-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-three-cross-exact-hard-rank.mjs"
+    "continuation/2026-12-10-wilson-matched-ray-bohr-payment.md",
+    "continuation/verify-wilson-matched-ray-bohr-payment.mjs"
   ]
 }
