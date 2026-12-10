@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T03:59:23.264Z",
-  "finished_utc": "2026-12-10T04:02:20.071Z",
-  "base_commit": "b783c176dcd8f1439aabb1fc65676ab326397a2c",
+  "started_utc": "2026-12-10T04:14:25.503Z",
+  "finished_utc": "2026-12-10T04:17:58.844Z",
+  "base_commit": "661a0cdd6cc78593176fca67c0de580e9c2c0a7e",
   "disposition": "falsified",
-  "priority": "Track A C/D1: test exact positive site-incidence connections before any slab wiring",
-  "summary": "Uniform local gauge-orbit nonvanishing plus a finite-range planar contour estimate make even the unwired color-incidence positive connection tend to one under actual quadratic gauge-invariant source weighting on comparable physical tori. This invalidates unsigned projected connectivity as a decay mechanism in unfixed gauges, without a lower bound on signed Wilson covariance.",
-  "verification": "Exact quaternion center-Fourier and compact analytic small-ball proof; actual finite positive graph lower coupling and dual cut estimate. Checked 300 exact quaternion inputs, 2,400 center assignments, 1,800 two-row coefficients, 416 face conflicts, 2,896 cuts and 5,398 dual trails. Separate referee pending.",
+  "priority": "Track A D1: test vacuum-gap and fixed-window inferences in a bounded physical-clock compact Wilson comparator",
+  "summary": "Resolved the true fundamental-eight kinetic cluster to third Bessel order in a time-refined anisotropic Wilson sequence. At fixed physical period a bounded scalar mark with physical blank guards carries nonvanishing positive thermal weight at frequency beta^-7/4, despite a uniformly positive physical vacuum gap. This does not apply to the native isotropic trace.",
+  "verification": "Exact Casimir and third-order Bessel separation, norm-reducing cluster perturbation, Gauss-restricted original partition squeeze and source-band lower bound. Independently checked 65 coefficients, 4 partitions, 2,058 orbit pairs, 4,235,364 face checks, the strip Haar coefficient and 12 numerical Bessel comparisons. Separate referee pending.",
   "blockers": [
-    "No signed source-weighted control of retained neutral exterior or complete low-frequency stress.",
-    "No inverse-5/2 stress moment or common gap."
+    "Surviving original normalized isotropic stress thermal bands and physical low-frequency weight not bounded.",
+    "No invariant inverse-5/2 moment, common gap, or continuum existence claim."
   ],
-  "next_step": "Change mechanism: derive a direct signed physical-frequency estimate or an actual signed cancellation that retains the exact private constraints. Preserve Track B and its verified manuscript rank.",
+  "next_step": "Derive or falsify a specific native-source cancellation across near-degenerate bands with both temporal and spatial pieces; do not infer it from a cold spectrum or fixed-window convergence. Keep Track B active.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-incidence-orbit-saturation.md",
-    "continuation/verify-wilson-incidence-orbit-saturation.mjs"
+    "continuation/2026-12-10-wilson-hamiltonian-clock-detuning.md",
+    "continuation/verify-wilson-hamiltonian-clock-detuning.mjs"
   ]
 }
