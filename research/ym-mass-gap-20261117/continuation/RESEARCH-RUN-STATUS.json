@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T07:45:42.792Z",
-  "finished_utc": "2026-12-10T07:48:22.201Z",
-  "base_commit": "aa075ca030d40ca69ed539e712c38d996bd901f3",
+  "started_utc": "2026-12-10T08:00:10.414Z",
+  "finished_utc": "2026-12-10T08:02:29.848Z",
+  "base_commit": "e2f16bf99f02aa0b9ba8bd78a0554f276ac1cbcf",
   "disposition": "advance",
-  "priority": "Track A C/D1: central source-facing cut-force bound in the intact original Wilson period",
-  "summary": "An exact normal four-window allocation controls the actual boundary force under the tangential stress footprint on both complete cuts. The near force budget is uniform through arbitrarily many distinct replicas using the bare joint energy moment, while the native source always uses only four separated copies. No magnetic action changed.",
-  "verification": "Analytic same-period trace Hölder, actual distinct-face exponential moment, and retained-mean split; 2268 exact geometry and signed BigInt checks over 118 finite transfer fixtures. No independent external referee.",
+  "priority": "Track A C/D1: exact centered source-side Wilson cut-force cancellation on an outward collar",
+  "summary": "Paid every moved cut's actual source-side score by the one-layer squared drop of the complete conditional mean plus an exponentially rare term. The fixed-width physical collar mean saves O(a/W) with the original separated anchor and no changed interaction. This controls the score, not the retained mean or a distance-decay rate.",
+  "verification": "Analytic Wilson Markov factorization, centered force identity and actual joint energy tail; 224640 exact rational entries and inequalities on 27 finite periodic transfers including 54 nonempty tails. No outside referee.",
   "blockers": [
-    "A physical-scale inverse cut metric and independent connected or large-distance decay estimate remain missing.",
-    "The normalized inverse-5/2 moment and the dense-family physical mass gap are not established."
+    "Independent physical-scale inverse metric or direct interacting connected source suppression remains unproved.",
+    "Inverse-5/2 moment and dense-family physical mass gap remain open."
   ],
-  "next_step": "Test whether the normal-window bound can be combined with a signed connected subtraction or a physical inverse-cut operator without recycling the original unknown cut norm.",
+  "next_step": "Test genuine collective transverse/neutral coercivity at the required dimensionless per-step scale or use direct signed physical spectral dynamics; do not repeat generic exterior martingale arguments.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-central-cut-force.md",
-    "continuation/verify-native-central-cut-force.mjs"
+    "continuation/2026-12-10-native-source-side-collar-score.md",
+    "continuation/verify-native-source-side-collar-score.mjs"
   ]
 }
