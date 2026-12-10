@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T10:30:58.032Z",
-  "finished_utc": "2026-12-10T10:33:57.408Z",
-  "base_commit": "ea2d09ee3fc0dd13fb63fc0b09b67a624a1f2a54",
+  "started_utc": "2026-12-10T10:45:23.955Z",
+  "finished_utc": "2026-12-10T10:48:24.020Z",
+  "base_commit": "861e918fa14732228ef5696976d1c06bb8d29472",
   "disposition": "advance",
-  "priority": "Track A D1/C: full original-period joint spectral readout under assessed convergence and fixed-energy invariant-mass tubes",
-  "summary": "Established bounded joint momentum-energy limits for the actual native mark under the existing fixed separated-test premises. A smooth outer pad preserves the null boundary and a fixed positive momentum annulus measures near-zero invariant mass without probing zero Bohr energy. Quantified surviving two-particle timelike and elastic spacelike contamination in the massive free control.",
-  "verification": "Exact thermal-frequency folding with momentum labels, superalgebraic spatial quadrature and alias bounds, and independent 2356 folded spatial checks, 198 alias tests, 998 boundary examples and 54 invariant-phase-space quadratures. No separate referee.",
+  "priority": "Track A D1/C: sharp full-stress spin disentanglement on the fixed positive energy annulus",
+  "summary": "Under the assessed reconstructed conservation and symmetry, proved exact opima for spin-two-free positive and signed probes. A mixed T00/trace readout improves visibility of low scalar mass by one power, optimally among bounded signed matrices; exact energy-density data alone can hide a failing trace moment.",
+  "verification": "Analytic boosted tensor projection and positive matrix control; 80 exact frames, 20480 full entries per kernel, 320 null and 640 conservation tests. Separate referee remains open.",
   "blockers": [
-    "Actual interacting native timelike tube mass, width-uniform control and the inverse-5/2 moment remain unpaid.",
-    "A bound for the selected scalar would not establish a common dense-family threshold."
+    "Need qualified normalized energy-density source and a native signed mixed timelike tube estimate stronger than the Ward budget.",
+    "The actual inverse-5/2 trace moment and common continuum threshold remain open."
   ],
-  "next_step": "Seek an independently derived native timelike tube upper estimate on the same normalized annulus, with the fixed padding and exact order retained.",
+  "next_step": "Trace the actual normalized T00 source and joint cross-mark comparison on the untouched original Wilson law; if unqualified, do not substitute a bare plaquette.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-joint-momentum-cone.md",
-    "continuation/verify-native-joint-momentum-cone.mjs"
+    "continuation/2026-12-10-annular-stress-spin-separation.md",
+    "continuation/verify-annular-stress-spin-separation.mjs"
   ]
 }
