@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T18:44:36.975Z",
-  "finished_utc": "2026-12-10T18:52:20.151Z",
-  "base_commit": "f0a9e5c5569069db20beb502521b1e8b1e251697",
+  "started_utc": "2026-12-10T18:59:39.348Z",
+  "finished_utc": "2026-12-10T19:04:06.370Z",
+  "base_commit": "ddc4ce75f2e3388ec2b38aee381eda31f3954697",
   "disposition": "advance",
-  "priority": "Track B: test the formerly missing equal-label parity using a single exact physical spectator layer",
-  "summary": "Two further actual all-split soft ranges improve the twenty-cut cube certificate by q plus one for odd q. In the previously exceptional odd-n/even-K case, all rows are now filled for odd q and at most one direction remains uncharged for even q. Asymptotic survivor ceilings are unchanged.",
-  "verification": "Characteristic-zero Cartan, exchange parity and path-quotient proof. Raw direct bracket expansion in two fields: 1,768 columns, 29,848 exact lower-layer cancellations, 26 cases. Separate referee and originality remain open.",
+  "priority": "Track A: test whether the compact cut force cancellation survives a genuine shared-link Wilson junction and a signed source",
+  "summary": "An exact weak-flux construct for multiple Wilson faces sharing an integrated link removes the transverse force through a divergence-free orbit correction, without changing the literal signed retained source. The true force charge improves from order beta^-1 to beta^-3 for unequal signed marks in the connected benchmark, including the rare-field remainder.",
+  "verification": "Exact conditional Gibbs, radial correction and group-averaged weak divergence proof; 90,000 deterministic original-law draws at three junction sizes check the geometric cancellation and leading force constants. Separate referee open.",
   "blockers": [
-    "Even-q exact corner and full unprojected mixed rank remain open; no unequal-label or physical energy conclusion.",
-    "No effect on the stress inverse moment or mass gap."
+    "A one-center open subcomplex has a common orbit not justified for two-center or full-period Wilson couplings.",
+    "No uniform physical-separation stress estimate, inverse-5/2 moment or mass gap."
   ],
-  "next_step": "Move to a genuinely new common projection outside the hard cube for asymptotic progress; keep primary Track A exact connected force and physical spectral tests active.",
+  "next_step": "Test the exact charge when two integrated centers share connector geometry but cannot be independently rotated; retain the actual normalized signed source and both exterior means.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ALL-SPLIT-SPECTATOR-PARITY-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-all-split-spectator-parity-2026-12-10.mjs"
+    "continuation/2026-12-10-wilson-shared-link-orbit-force.md",
+    "continuation/verify-wilson-shared-link-orbit-force.mjs"
   ]
 }
