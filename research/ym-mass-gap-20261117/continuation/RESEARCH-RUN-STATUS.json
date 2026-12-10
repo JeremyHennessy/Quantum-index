@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T21:30:51.184Z",
-  "finished_utc": "2026-12-10T21:33:19.357Z",
-  "base_commit": "465cffb76ba59bade774a82322006916b7cd8458",
+  "started_utc": "2026-12-10T21:45:36.136Z",
+  "finished_utc": "2026-12-10T21:48:16.908Z",
+  "base_commit": "eebba89171301d0ae2df651c973260e9b9427135",
   "disposition": "advance",
-  "priority": "Track B: separate relative ordered band and Gibbs consequences from the actual Wilson deletion input",
-  "summary": "Relative minimax tightens vacuum-relative ordered energy preservation, and the original Gibbs charge can be weighted by the actual deleted component of each low state. Stronger prior relative Ritz majorization and the project's prior full-trace Jensen are explicitly credited; novelty remains at the actual simultaneous Wilson estimate.",
-  "verification": "Direct compact factorization, minimax and Jensen; two same-angle exact limiting controls. 96 dense fixtures, 266 prefixes and energies each, 576 Gibbs checks, five sharpness ratios. No separate referee, novelty or native mass-gap claim.",
+  "priority": "Track A D1: pay the actual collapsing inter-slope band of the co-varied compact Wilson action derivative",
+  "summary": "A true one-face selection rule avoids the closest kinetic sectors and improves the exact cross-slope source to O(beta^-7) at frequency order beta^-7. At the original finite period the selected order-two inverse-frequency moment is bounded and an explicit signed two-face residual survives for testing.",
+  "verification": "Exact Casimir selection/support, controlled full cluster block equation, derivative difference and compact Haar moment asymptotics. 81 enumerated face channels and 32 independent scaled Schur fixtures. No separate referee; not native isotropic stress.",
   "blockers": [
-    "Scientific originality of the repeated actual compact Wilson midpoint and complete signed original-period bounds remains unresolved.",
-    "No low-energy source-weight upper bound, null exclusion or dense-family threshold on the physical continuum."
+    "No estimate for same-slope splits or arbitrary high common energies.",
+    "Neither the original normalized isotropic scalar annulus, inverse-5/2, null exclusion nor the common physical gap is established."
   ],
-  "next_step": "Return now to Track A and test a direct actual Wilson signed Gibbs or retained-exterior inequality; no further finite-order front certificates. Keep Track B theorem-level midpoint priority audit separate.",
+  "next_step": "Test whether the literal native Wilson scalar insertion admits an aligned physical-scale derivative decomposition with a controlled signed remainder, not the selected zero-momentum anisotropic comparator.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/RELATIVE-LOW-BAND-PRIORITY-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-relative-low-band-ritz.mjs"
+    "continuation/2026-12-10-wilson-aligned-ray-one-face-exit.md",
+    "continuation/verify-wilson-aligned-ray-one-face-exit.mjs"
   ]
 }
