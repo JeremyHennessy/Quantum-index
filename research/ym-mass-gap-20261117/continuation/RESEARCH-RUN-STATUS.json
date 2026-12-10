@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T16:30:58.316Z",
-  "finished_utc": "2026-12-10T16:35:00.864Z",
-  "base_commit": "f0b8c1faefa05c869753ad587907126b3bfe1a6c",
+  "started_utc": "2026-12-10T16:45:37.793Z",
+  "finished_utc": "2026-12-10T16:49:21.896Z",
+  "base_commit": "c8f6e625bb68e182a2ab1b98b73adb956e9bade9",
   "disposition": "advance",
-  "priority": "Track A C/D1: identify exactly which original Wilson source components survive repeated guarded conditioning",
-  "summary": "Reflected conditional innovations vanish in the supported original transfer. A finite guarded sweep leaves the complete source intact and bounds physical bands by a source-weighted auxiliary slow band and an explicit tail.",
-  "verification": "Original site reflection and compact product baths; finite transfer support identity and positive sweep spectral calculus; 327,336 exact and 304 numerical checks.",
+  "priority": "Track B: test the genuine fourth soft cross in the same actual mixed hard quotient",
+  "summary": "Exact reflected Laurent support yields the full four-cross projected rank in all admitted cases. A compatible eighteen-cut lower rank improves the quarter-cutoff equal-label survivor ceiling to 1147/1536.",
+  "verification": "Characteristic-zero opposite-front support and jet saturation, two-prime direct raw-chart checks (20,929,720 entries) and 571,591 finite grade checks. Separate theorem referee pending.",
   "blockers": [
-    "No dynamical estimate of the remaining normalized auxiliary slow-band source overlap or the positive scalar shell magnitude.",
-    "The auxiliary sweep spectrum is not physical energy; the inverse-5/2 moment and mass gap remain open."
+    "Exact unprojected full-family rank, unequal-label extension, and scientific priority remain open.",
+    "This is a finite representation calculation, with no conclusion on physical energy or the mass gap."
   ],
-  "next_step": "Test a source-weighted bound on the surviving slow band or attack the retained interacting neutral law directly; independent bath fluctuation removal alone is spent.",
+  "next_step": "Independently referee the full reflected Laurent support and test the next compatible all-split triple in the established capped quotient.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-wilson-bath-sweep-null.md",
-    "continuation/verify-native-wilson-bath-sweep-null.js"
+    "continuation/manuscript-partial-color/FOUR-CROSS-OPPOSED-STAIRCASES-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-four-cross-opposed-staircases.mjs"
   ]
 }
