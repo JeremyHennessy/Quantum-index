@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T16:14:46.117Z",
-  "finished_utc": "2026-12-10T16:17:35.162Z",
-  "base_commit": "528d0fc5651a4ff2e7ad14d7861e62f939a673f2",
+  "started_utc": "2026-12-10T16:30:58.316Z",
+  "finished_utc": "2026-12-10T16:35:00.864Z",
+  "base_commit": "f0b8c1faefa05c869753ad587907126b3bfe1a6c",
   "disposition": "advance",
-  "priority": "Track A A2: use a positive original-period scalar certificate and falsify mixed-sign positivity on a physical timelike control",
-  "summary": "A squared filter on the actual normalized scalar measures a positive forward shell with no additional moving-annulus power loss. An actual single massive scalar has mixed timelike thermal sign reversal and a quantitative crossing scale.",
-  "verification": "Original compact spectral identity, nonnegative forward/reverse filter, improved scalar pair coefficients, Gibbs angular sign and threshold asymptotic; 28,851 exact and 368 numerical checks.",
+  "priority": "Track A C/D1: identify exactly which original Wilson source components survive repeated guarded conditioning",
+  "summary": "Reflected conditional innovations vanish in the supported original transfer. A finite guarded sweep leaves the complete source intact and bounds physical bands by a source-weighted auxiliary slow band and an explicit tail.",
+  "verification": "Original site reflection and compact product baths; finite transfer support identity and positive sweep spectral calculus; 327,336 exact and 304 numerical checks.",
   "blockers": [
-    "No interacting upper bound on the measured native scalar readout or moving-regulator convergence rate.",
-    "No finite trace inverse-5/2 moment or common gap."
+    "No dynamical estimate of the remaining normalized auxiliary slow-band source overlap or the positive scalar shell magnitude.",
+    "The auxiliary sweep spectrum is not physical energy; the inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Attack the magnitude of the positive original-period scalar shell, retaining actual timelike thermal weight and comparing through the existing ordered limits.",
+  "next_step": "Test a source-weighted bound on the surviving slow band or attack the retained interacting neutral law directly; independent bath fluctuation removal alone is spent.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-positive-shell-and-thermal-sign.md",
-    "continuation/verify-native-positive-shell-and-thermal-sign.js"
+    "continuation/2026-12-10-native-wilson-bath-sweep-null.md",
+    "continuation/verify-native-wilson-bath-sweep-null.js"
   ]
 }
