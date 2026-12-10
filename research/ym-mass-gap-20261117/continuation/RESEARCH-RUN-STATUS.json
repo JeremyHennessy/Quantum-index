@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T02:45:44.765Z",
-  "finished_utc": "2026-12-10T02:48:06.519Z",
-  "base_commit": "4191334ec2c3d12feb52bff17d4b107f510d2482",
+  "started_utc": "2026-12-10T03:00:57.681Z",
+  "finished_utc": "2026-12-10T03:04:43.122Z",
+  "base_commit": "539b4630e949b0855cf729e2137229df912cfed0",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual thermal mismatch and marginal normalization at a full-strength shared Wilson junction",
-  "summary": "Proved a uniform one-link conditional thermal mismatch event on alternating genuine bonds, then an exponential clock-length suppression of the aligned-reference likelihood under the actual Wilson law and under the normalized cut-reference law. The exact marginal denominator is itself exponentially small, falsifying the order-one-denominator shortcut; no physical source decay is inferred.",
-  "verification": "Nonperturbative bounded-staple Haar cap argument, compact SU(2) relative angle and conditional moment iteration; 14,000 each relative frames, chord bounds, cap centers and cap points, 285 exact dependent-event recursions and 20 returned Gaussian controls. Separate formal referee pending.",
+  "priority": "Track A C/D1: same-normalization Wilson replica bridge for complete connected local-source covariance",
+  "summary": "Proved signed rank-weighted openings are dominated by a positively wired projected law without a frustration probability denominator. Slab parity turns that law into a normalized two-arc factor for the entire connected Wilson pairing, including exterior correlations and actual source weight. An exact compact two-link strip exhibits the strict gain over independent openings. No physical-scale estimate for actual wired strengths or complete signed stress is claimed.",
+  "verification": "Exact affine counts and finite monotone coupling, 3,033 signed hierarchy and direct Walsh checks, 166,947 completion-odds checks, 245 exact periodic arc checks, 80 compact Cartan calibrations and the signed-wiring counterexample. Separate proof referee pending.",
   "blockers": [
-    "The bound is on a relative local conditional partition with an equally vanishing reference normalization, not on complete normalized signed two-marker covariance.",
-    "Physical inverse-5/2 trace moment and dense-family threshold remain open."
+    "Wiring can sum extensive transverse strengths or forget private spectator constraints; the original source-weighted typical bounded-seam law is unproved.",
+    "The full signed stress insertion and its inverse-5/2 physical spectral moment are not controlled."
   ],
-  "next_step": "Use a same-normalization connected or centered conditional estimate retaining both true exterior means; do not attempt to turn raw aligned-reference suppression into physical decay.",
+  "next_step": "Find a justified thinner rank cut or joint gauge alignment that retains the actual native source support and pays the weighted rare/wide seams. Do not reintroduce an aligned partition denominator.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-typical-junction-mismatch.md",
-    "continuation/verify-wilson-typical-junction-mismatch.mjs"
+    "continuation/2026-12-10-wilson-wired-replica-bridge.md",
+    "continuation/verify-wilson-wired-replica-bridge.mjs"
   ]
 }
