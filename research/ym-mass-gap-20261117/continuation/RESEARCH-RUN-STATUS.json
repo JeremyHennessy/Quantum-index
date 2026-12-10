@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T17:29:39.487Z",
-  "finished_utc": "2026-12-10T17:33:27.575Z",
-  "base_commit": "8ed4cc7256b92795c1f23a2c95fd5ca08fdbd0f5",
-  "disposition": "falsified",
-  "priority": "Track A D1: test whether an actual positive vacuum gap and exact thermal plateau subtraction suffice for a physical low-window inverse moment",
-  "summary": "At a common bare Wilson coupling in a fixed two-circle product, proved two opposite actual thermal behaviors with the same positive vacuum gap: square-root-two geometry has exp(-c/Omega^2) weight, while an explicit second ratio diverges for all positive inverse moments at each finite period.",
-  "verification": "Exact character transfer, arithmetic and elementary Riemann-limit proof, 207,336 exact integer/coefficient checks and 2,205 numerical Bessel comparisons. No external review.",
+  "started_utc": "2026-12-10T17:45:25.193Z",
+  "finished_utc": "2026-12-10T17:50:31.416Z",
+  "base_commit": "7c79b7ee83c0eb74c886fce493728c93cb07d9bf",
+  "disposition": "advance",
+  "priority": "Track A C/D1: price rough source-weighted force directions under the complete actual Wilson cut without a derivative of the test field",
+  "summary": "A dimension-free conditional exponential determinant bounds the sum of both true slab force forms. Arbitrary measurable test fields supported in a frozen-frame preconditioner pay effective rank and conditional relative entropy. An actual compact bridge verifies sharp linear entropy necessity.",
+  "verification": "Exact Haar change, conditional independence, Gaussian integral solely as a test transform, entropy chain rule, and ambient compact rare-event asymptotics. 2,023 exact variance identities, 6,000 numerical entropy comparisons, and 45 compact integration checks. No external referee.",
   "blockers": [
-    "Genuine connected 4D, literal normalized stress, and physical invariant-mass measure not covered by this winding compact comparator.",
-    "Actual source-weighted thermal suppression or a controlled cooling/physical-limit bridge remains required; inverse-5/2 and mass gap open."
+    "A full physical-scale weak divergence field with jointly bounded effective rank and entropy is not established.",
+    "No control of the surviving covariance of exterior means or normalized 4D stress forward-shell size follows without that inequality."
   ],
-  "next_step": "Test an original-law estimate or anchored cooling debit for the actual mixed neutral physical window, charging its excited-to-excited overlaps rather than assuming a vacuum threshold.",
+  "next_step": "Build or falsify an actual frozen-frame low effective-rank weak divergence witness for the retained neutral source in original physical units.",
   "evidence_paths": [
-    "continuation/2026-12-10-compact-wilson-thermal-bohr-arithmetic.md",
-    "continuation/verify-compact-wilson-thermal-bohr-arithmetic.js"
+    "continuation/2026-12-10-native-cut-force-entropy-debit.md",
+    "continuation/verify-native-cut-force-entropy-debit.js"
   ]
 }
