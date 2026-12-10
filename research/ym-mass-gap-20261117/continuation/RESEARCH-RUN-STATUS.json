@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T08:15:02.213Z",
-  "finished_utc": "2026-12-10T08:18:30.364Z",
-  "base_commit": "946f2dfde4139fd8c13daa7fdcc433a0292f9959",
+  "started_utc": "2026-12-10T08:30:34.888Z",
+  "finished_utc": "2026-12-10T08:33:46.174Z",
+  "base_commit": "8c5ad1285d24cfe0c1d6c62524f9e16dc6ba5e01",
   "disposition": "advance",
-  "priority": "Track B: exact ambient symbolic-power threshold and critical rectangular-grid algebra",
-  "summary": "Classified minimal degree for all rectangular quadric grids, including a basis for every extremal grade on the 3×4 grid. This separates the actual 3×3 interpolation ingredient from the additional Segre matching-plane constraints needed for the SU(2) rank.",
-  "verification": "Independent exact integer Taylor jet construction modulo 1009: 152 matrix checks, 5299030 entries, 2036 tangent incidences; two sample grids per shape. Matched by constructive characteristic-zero proofs and three primary-source comparisons. No outside referee.",
+  "priority": "Track A C/D1: covariance-preconditioned actual Wilson collar and transverse Maxwell scaling test",
+  "summary": "Obtained a joint retained-drop estimate with the exact conditional force covariance inverse and without a many-link trace factor or exceptional term in that metric. A transverse Maxwell and massive Gaussian calculation rules out ordinary Poincaré on the previous averaged score; fixed-momentum gain in the new metric does not control soft neutral modes.",
+  "verification": "Exact compact conditional regression proof; independent checks of 35808 cyclic entries, 810 bridge and Poincaré identities, 33690 projection entries, and 216 singular covariance checks in a prime field; analytic continuum-scale limits. No outside referee.",
   "blockers": [
-    "The nine ambient projected-node orders alone cannot improve the 3×3 threshold; actual mixed-cut ranks need an independent relation on the genuine Segre quotient.",
-    "Priority, full mixed rank, stress inverse moment and mass gap remain open."
+    "A source-weighted physical-scale estimate in the actual compact covariance metric, or an independently controlled low neutral force direction, is still required.",
+    "Actual complete stress inverse-5/2 moment and dense-family mass gap remain open."
   ],
-  "next_step": "Return to the physical signed source; next manuscript proof must exploit genuine matching-plane constraints instead of re-running ambient grid vanishing.",
+  "next_step": "Obtain an interacting bound on the relevant conditional-force operator or a direct normalized signed spectral comparison; do not spend further batches on ordinary averaged-cut coercivity.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/RECTANGULAR-AMBIENT-FAT-GRID-THRESHOLD-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-rectangular-ambient-grid-jets.mjs"
+    "continuation/2026-12-10-native-cut-covariance-ellipsoid.md",
+    "continuation/verify-native-cut-covariance-ellipsoid.mjs"
   ]
 }
