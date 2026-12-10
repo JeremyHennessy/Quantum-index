@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T19:45:34.160Z",
-  "finished_utc": "2026-12-10T19:48:12.643Z",
-  "base_commit": "07631a7ce71bed26b87d9c0e94906d495fa2aa3e",
+  "started_utc": "2026-12-10T20:00:00.280Z",
+  "finished_utc": "2026-12-10T20:02:38.626Z",
+  "base_commit": "2fbf0d7f7311b2e1d0dd00a55be2c49dc4e04e5c",
   "disposition": "advance",
-  "priority": "Track B: resolve which parts of the compact-Wilson midpoint rarity mechanism follow from classical positive roots and maximal estimates",
-  "summary": "An original kinetic step pays a true within-bridge maximum at arbitrarily many finite subdivisions. The cost counts marked faces, not samples. At antipodal endpoints a conditioning-independent exponential bound is impossible. Prior-art components are classical; priority of the quantitative Wilson combination remains unresolved.",
-  "verification": "Positive central convolution powers, first-hit bound under original full-step density, endpoint-relative Hölder, explicit opposite-endpoint counterexample and original-period marked-face comparison. Passed 120 exact nonabelian increment checks and 80 numerical character checks; separate referee open.",
+  "priority": "Track A: pay smooth thermal noise of an actual physical mass-tube component without dropping finite-temperature normalization",
+  "summary": "Two spacelike sidebands preserve the positive vacuum shell and cancel the constant and linear thermal terms. The exact Gibbs two-to-two channel in the massive quartic control has a summable cubic filtered cost even at fixed temperature. Trace-class gapped positive thermal data can still entirely lack spacelike cancellation partners.",
+  "verification": "Exact moment subtraction, relativistic two-body phase-gap and high-incoming-energy estimates, and an explicit cold-dark thermal counterexample. Passed 3,888 exact moment identities, 36 quadratic/cusp controls and 81 phase quadratures. Separate referee open.",
   "blockers": [
-    "No certified originality or independent referee conclusion for the maximal interacting bridge extension.",
-    "No physical low-frequency suppression, fixed-output continuum bound or mass gap follows."
+    "No verified source-weighted two-sided regularity or net signed annular bound for the original normalized four-dimensional Wilson stress.",
+    "No quantitative regulator rate for the moving signed collar, null-sector exclusion, inverse-5/2 moment, or mass gap."
   ],
-  "next_step": "Return to Track A and seek an actual interacting Wilson bound for the literal native stress in the positive-energy invariant-mass tube; do not substitute rare-path control for typical correlated source weight.",
+  "next_step": "Test actual thermal/cut collar regularity for the literal stress or establish a direct interacting physical bound. Do not tune sidebands without paying the actual non-smooth residual.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/MAXIMAL-SUBDIVISION-BRIDGE-PRIORITY-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-maximal-subdivision-bridge.mjs"
+    "continuation/2026-12-10-annular-sideband-thermal-cancellation.md",
+    "continuation/verify-annular-sideband-thermal-cancellation.mjs"
   ]
 }
