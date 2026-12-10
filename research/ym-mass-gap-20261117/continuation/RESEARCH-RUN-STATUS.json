@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T08:00:10.414Z",
-  "finished_utc": "2026-12-10T08:02:29.848Z",
-  "base_commit": "e2f16bf99f02aa0b9ba8bd78a0554f276ac1cbcf",
+  "started_utc": "2026-12-10T08:15:02.213Z",
+  "finished_utc": "2026-12-10T08:18:30.364Z",
+  "base_commit": "946f2dfde4139fd8c13daa7fdcc433a0292f9959",
   "disposition": "advance",
-  "priority": "Track A C/D1: exact centered source-side Wilson cut-force cancellation on an outward collar",
-  "summary": "Paid every moved cut's actual source-side score by the one-layer squared drop of the complete conditional mean plus an exponentially rare term. The fixed-width physical collar mean saves O(a/W) with the original separated anchor and no changed interaction. This controls the score, not the retained mean or a distance-decay rate.",
-  "verification": "Analytic Wilson Markov factorization, centered force identity and actual joint energy tail; 224640 exact rational entries and inequalities on 27 finite periodic transfers including 54 nonempty tails. No outside referee.",
+  "priority": "Track B: exact ambient symbolic-power threshold and critical rectangular-grid algebra",
+  "summary": "Classified minimal degree for all rectangular quadric grids, including a basis for every extremal grade on the 3×4 grid. This separates the actual 3×3 interpolation ingredient from the additional Segre matching-plane constraints needed for the SU(2) rank.",
+  "verification": "Independent exact integer Taylor jet construction modulo 1009: 152 matrix checks, 5299030 entries, 2036 tangent incidences; two sample grids per shape. Matched by constructive characteristic-zero proofs and three primary-source comparisons. No outside referee.",
   "blockers": [
-    "Independent physical-scale inverse metric or direct interacting connected source suppression remains unproved.",
-    "Inverse-5/2 moment and dense-family physical mass gap remain open."
+    "The nine ambient projected-node orders alone cannot improve the 3×3 threshold; actual mixed-cut ranks need an independent relation on the genuine Segre quotient.",
+    "Priority, full mixed rank, stress inverse moment and mass gap remain open."
   ],
-  "next_step": "Test genuine collective transverse/neutral coercivity at the required dimensionless per-step scale or use direct signed physical spectral dynamics; do not repeat generic exterior martingale arguments.",
+  "next_step": "Return to the physical signed source; next manuscript proof must exploit genuine matching-plane constraints instead of re-running ambient grid vanishing.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-source-side-collar-score.md",
-    "continuation/verify-native-source-side-collar-score.mjs"
+    "continuation/manuscript-partial-color/RECTANGULAR-AMBIENT-FAT-GRID-THRESHOLD-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-rectangular-ambient-grid-jets.mjs"
   ]
 }
