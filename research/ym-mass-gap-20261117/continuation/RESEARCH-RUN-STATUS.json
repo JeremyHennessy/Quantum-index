@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T09:31:03Z",
-  "finished_utc": "2026-12-10T09:36:14.980Z",
-  "base_commit": "a2a68af174f2fd430db0df19af78de84a3ab1922",
+  "started_utc": "2026-12-10T09:45:36.290Z",
+  "finished_utc": "2026-12-10T09:49:32.980Z",
+  "base_commit": "cd444bffe17eaa2ada418a38e604945b2d0a2ecb",
   "disposition": "falsified",
-  "priority": "Track A B/C/D1: direct continuum continuation of exact compact twisted Wilson neutral binding; Track B theorem-scope comparison",
-  "summary": "In the exact fixed-twist Wilson reference, independently derived a dimension-uniform lower Gaussian covariance on an entire edge fiber. At logarithmic coupling the exact cutoff and Haar singleton costs have absolute sum approaching one regardless of cutoff, even with a fixed-order log-Haar subtraction. This falsifies direct absolute continuation of the cluster mechanism, not a mass gap.",
-  "verification": "Reviewed Misumi v1 Theorems 1–5, Proposition 1 and source equations. Verified 57,200 signed plaquette Hessians, 105 Schur pairs, 12 exact series terms and 23 scale checks. No external referee.",
+  "priority": "Track A C/D1: true original-period neutral source after exact scalar return subtraction",
+  "summary": "Proved a dimension-free lower and upper comparison: separated populated soft windows force order-epsilon-squared complementary first-return weight below C epsilon, even after exact complete-source scalar Schur subtraction. Two literal plaquette couplings realize both windows in the full original-period anisotropic Wilson control with positive vacuum gap.",
+  "verification": "Analytic unconditional weighted resolvent inequality; 4116 exact face toggles, 192 direct weighted rational resolvent checks, 1792 cross pairs and 32 closed two-atom checks. No separate referee.",
   "blockers": [
-    "Normalized interacting regrouping and the untwisted correlated neutral exterior mean are unpaid.",
-    "The literal signed original-period source inverse-5/2 moment and common continuum mass gap remain open."
+    "The scalar elimination is not physical channel-resolved irreducibility or a native stress bound.",
+    "The normalized inverse-5/2 moment and dense physical threshold remain open."
   ],
-  "next_step": "Test actual signed irreducible neutral response with original-period normalization, retaining common energies and exterior means; do not use whole-fiber absolute Haar coefficients as a continuum-small input.",
+  "next_step": "Pivot from scalar first-return subtraction to a channel-specific test or native fixed-physical bound. Retain actual source overlaps and common energies.",
   "evidence_paths": [
-    "continuation/2026-12-10-twisted-wilson-fiber-haar-obstruction.md",
-    "continuation/verify-twisted-wilson-fiber-haar-obstruction.py"
+    "continuation/2026-12-10-wilson-two-band-source-return.md",
+    "continuation/verify-wilson-two-band-source-return.mjs"
   ]
 }
