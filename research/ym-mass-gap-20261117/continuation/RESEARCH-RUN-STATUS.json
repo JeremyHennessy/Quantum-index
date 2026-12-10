@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T03:30:21.461Z",
-  "finished_utc": "2026-12-10T03:33:51.624Z",
-  "base_commit": "b0b44c1fcfd9f4b39ab92881d24d0779c1b558e8",
+  "started_utc": "2026-12-10T03:45:09.049Z",
+  "finished_utc": "2026-12-10T03:48:24.860Z",
+  "base_commit": "edcd11d1cfe62a293679f4d08d711857f06e26de",
   "disposition": "advance",
-  "priority": "Track A C/D1: retain exact Wilson bipartite site incidence instead of wiring whole sections",
-  "summary": "Proved a normalized full local-source replica bound using two actual site-incidence graphs. Arbitrary four-link Wilson rows carry no incidence; a genuine compact thermal-scale counterexample is exactly screened despite slab saturation. Exact forest gauge averaging makes uniform near-alignment/antialignment exponentially rare even with actual gauge-invariant quadratic source weight.",
-  "verification": "Analytic affine-row, Ising path and Haar forest proofs; checked 6,256 periodic faces, 75,072 local row projections, 131,072 span implications, 70 independently computed Ising examples, 256 Cartan cases, 1,296 S3 forest cases and 100 cap inequalities. Separate proof referee pending.",
+  "priority": "Track B: independent internal proof review and theorem-level priority comparison of the equal-label opposite-cross hard rank",
+  "summary": "The true two-cut projection and simultaneous fourteen-cut lower rank pass an independent internal proof. A multiplicity-of-root Vandermonde argument replaces the original binomial minor; direct recoupling checks reproduce the cutoff-dependent rank and the nonzero deficit. Equal-label ceilings remain 393/512 and 43/72. No exact all-cut rank, external priority or mass-gap claim.",
+  "verification": "Checked actual hard-projection faithfulness and common nine-cut isolation; 24 direct two-prime coupling matrices with 71,872 overlaps, 1,166 adjacent orthogonality checks, 9,369 finite cutoff pairs and 1,273,192 spectator grades. Checked theorem-level overlap with Fuchs–Jarvis–Rudolph–Schmidt, Howard–Millson–Snowden–Vakil and Gessel–Viennot. Internal review only.",
   "blockers": [
-    "No controlled source-weighted path budget for typical weak-coupling fields or the complete normalized stress trace.",
-    "No inverse-5/2 moment or positive common physical spectral threshold."
+    "Other actual soft cuts may contribute to the established hard deficit; joint full rank and unequal extension are unknown.",
+    "Scientific priority audit incomplete; readiness B.",
+    "The physical stress moment and common gap remain open."
   ],
-  "next_step": "Seek true signed cancellation for the exact retained exterior, rather than more whole-section welding or uniform replica alignment. Preserve Track B independent manuscript review.",
+  "next_step": "Track A remains primary: test actual sign cancellations at the surviving shared Wilson exterior. For Track B aim at the remaining hard deficit with one other genuine cut, preserving a single simultaneous quotient.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-replica-bipartite-incidence.md",
-    "continuation/verify-wilson-replica-bipartite-incidence.mjs"
+    "continuation/manuscript-partial-color/OPPOSITE-CROSS-FULL-HARD-RANK-INTERNAL-REVIEW-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-opposite-cross-direct-overlaps.mjs"
   ]
 }
