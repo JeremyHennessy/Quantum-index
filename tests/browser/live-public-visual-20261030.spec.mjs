@@ -90,27 +90,37 @@ for(const width of [1280,390]){
 }
 
  
-// 2026-12-09: read-only production baseline for #128/#158. No production writes.
-// Hash expectations are pinned to main bdc4dcb589a1a9bba1a9fab486a38bb50999c714.
+// 2026-12-10: read-only post-merge release verification for #158 and baseline for #128. No production writes.
+// Hash expectations are pinned to merged main 6b1120a122bda41e99b67e63368a949a40baa63b. Prior baseline remains in d263a24.
 import {createHash} from 'node:crypto';
 const livePins={
   '/docs/observatory-explorer.html':'254f8f27bd0f49379525466d2b50d7058954261b',
   '/docs/observatory-explorer.css':'d037f93c0a9063c5617e1e11870d4daf066313fb',
-  '/docs/observatory-explorer.js':'a20087a0b41ffc174e7740c59f2f23a61510bf2e',
+  '/docs/observatory-explorer.js':'6490ba45fe83fcb55898730c70683616e2e870a3',
+  '/docs/observatory-registry-current-2026-12-06.json':'524932c34125bf882b17a0741ffe716737792abf',
+  '/docs/observatory-registry.json':'f4f600632a852f21daea3cacb9e66e9c889ae9d2',
   '/docs/physics-explorer.html':'95e1f89bfdde39c658d61623b9c04d88c8b43116',
   '/docs/physics-explorer.css':'5fa91353bb1580779b682c6337e8d256b1f9fc76',
   '/docs/physics-explorer.js':'05b02787350058d7ff27a4c1908712443f5e5358',
   '/yang-mills/':'b21fa60f97f9b1810949cc4d88e4cb19799827cd'
 };
-test('December 9 pinned live bytes and selected Euclid scroll; companion source state',async({page},info)=>{
-  test.setTimeout(180000);
-  const report={main:'bdc4dcb589a1a9bba1a9fab486a38bb50999c714',assets:[],views:[],companion:null};
+test('December 10 post-merge pinned live bytes and selected Euclid scroll; companion source state',async({page},info)=>{
+  test.setTimeout(300000);
+  const report={main:'6b1120a122bda41e99b67e63368a949a40baa63b',assets:[],views:[],companion:null};
   const shot=async name=>{
     const path=info.outputPath(name+'.png');
     await page.screenshot({path,animations:'disabled',scale:'css',timeout:15000});
     await info.attach(name,{path,contentType:'image/png'});
   };
   try{
+    // Pages may be building when this diagnostic starts. Never accept the previous loader.
+    await expect.poll(async()=>{
+      try{
+        const res=await page.request.get(base+'/docs/observatory-explorer.js',{timeout:10000,headers:{'Cache-Control':'no-cache'}});
+        const bytes=await res.body();
+        return res.ok()?createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'):'HTTP '+res.status();
+      }catch(e){return String(e);}
+    },{timeout:120000,intervals:[3000,5000,10000]}).toBe(livePins['/docs/observatory-explorer.js']);
     for(const [path,expected] of Object.entries(livePins)){
       try{
         const res=await page.request.get(base+path,{timeout:15000,headers:{'Cache-Control':'no-cache'}});
@@ -134,6 +144,12 @@ test('December 9 pinned live bytes and selected Euclid scroll; companion source 
         await expect(card).toBeInViewport();
         await shot('live-euclid-'+width+'-selected-release');
         view.card=await card.innerText();
+        view.programme=await detail.innerText();
+        expect(view.card).toMatch(/Public observational products/i);
+        expect(view.card).toContain('2026-11-12');
+        expect(view.card).toContain('mid-2027');
+        expect(view.card).not.toMatch(/Planned \/ no public product/i);
+        expect(view.programme).toContain('DR1-Foundation actual public release');
         view.header=await page.locator('.site-header').evaluate(h=>({background:getComputedStyle(h).backgroundColor,backdrop:getComputedStyle(h).backdropFilter,scrollY:window.scrollY,rect:h.getBoundingClientRect().toJSON()}));
       }catch(e){view.error=String(e);}
     }
@@ -147,9 +163,9 @@ test('December 9 pinned live bytes and selected Euclid scroll; companion source 
       await shot('live-yang-mills-1280');
     }catch(e){report.companion={error:String(e)};}
   }finally{
-    const path=info.outputPath('live-dec09-pinned-baseline.json');
+    const path=info.outputPath('live-dec10-postmerge.json');
     writeFileSync(path,JSON.stringify(report,null,2));
-    await info.attach('live-dec09-pinned-baseline',{path,contentType:'application/json'});
+    await info.attach('live-dec10-postmerge',{path,contentType:'application/json'});
   }
   expect(report.assets.filter(a=>!a.match),'Live bytes differ or were unavailable').toEqual([]);
   expect(report.views.filter(v=>v.error||v.status!==200),'Selected Euclid could not be inspected').toEqual([]);
