@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T16:45:37.793Z",
-  "finished_utc": "2026-12-10T16:49:21.896Z",
-  "base_commit": "c8f6e625bb68e182a2ab1b98b73adb956e9bade9",
-  "disposition": "advance",
-  "priority": "Track B: test the genuine fourth soft cross in the same actual mixed hard quotient",
-  "summary": "Exact reflected Laurent support yields the full four-cross projected rank in all admitted cases. A compatible eighteen-cut lower rank improves the quarter-cutoff equal-label survivor ceiling to 1147/1536.",
-  "verification": "Characteristic-zero opposite-front support and jet saturation, two-prime direct raw-chart checks (20,929,720 entries) and 571,591 finite grade checks. Separate theorem referee pending.",
+  "started_utc": "2026-12-10T16:59:53.015Z",
+  "finished_utc": "2026-12-10T17:03:48.951Z",
+  "base_commit": "091cb225bce7bc24960e68b546ddec963f88ebab",
+  "disposition": "falsified",
+  "priority": "Track A D1/C: test whether the whole original-law auxiliary sweep band can pay the physical infrared source",
+  "summary": "The full compact two-dimensional Wilson comparator has an exact empty positive infrared window and no plateau, yet retains positive ambient source weight for every sweep cutoff gamma much larger than a squared. Pivot from whole-band suppression to a physical-frequency-conditioned estimate.",
+  "verification": "Analytic positive transfer, conditional variance and Bessel comparison; 1,666,570 exact combinatorial checks and 3,363 numerical checks including independent Haar quadrature. No separate theorem referee.",
   "blockers": [
-    "Exact unprojected full-family rank, unequal-label extension, and scientific priority remain open.",
-    "This is a finite representation calculation, with no conclusion on physical energy or the mass gap."
+    "The physical window of the literal normalized four-dimensional stress, ambient neutral covariance and first inverse-5/2 moment remain unpaid.",
+    "Finite physical gapped comparator is a spatial winding holonomy, not a four-dimensional local stress result."
   ],
-  "next_step": "Independently referee the full reflected Laurent support and test the next compatible all-split triple in the established capped quotient.",
+  "next_step": "Use the original Wilson law to price a specified physical low-frequency window or directly bound the connected retained neutral interaction, rather than reducing all slow modes.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FOUR-CROSS-OPPOSED-STAIRCASES-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-four-cross-opposed-staircases.mjs"
+    "continuation/2026-12-10-compact-wilson-slow-band-bohr-separation.md",
+    "continuation/verify-compact-wilson-slow-band-bohr-separation.js"
   ]
 }
