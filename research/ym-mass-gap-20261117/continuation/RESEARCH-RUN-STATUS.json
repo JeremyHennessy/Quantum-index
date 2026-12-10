@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T01:59:47Z",
-  "finished_utc": "2026-12-10T02:04:58.822Z",
-  "base_commit": "bfe12e54753b389965fac64b96394b8905862a22",
+  "started_utc": "2026-12-10T02:14:54.217616Z",
+  "finished_utc": "2026-12-10T02:17:23.876Z",
+  "base_commit": "0166c069f307c0a3741be3d211a96bca8c4a4833",
   "disposition": "advance",
-  "priority": "Track A C/D1: resummed full-time magnetic crossing with surviving conditional neutral interaction",
-  "summary": "On a single fully active Wilson crossing face, derived an exact transported-angle bond cost and an original-period product bound, including a thermal-scale version without a growing coupling prefactor. Alternating center histories attain the sharp conditional cost 3−sqrt(5), and the all-time conditional two-side factor remains nonseparable. This does not control typical ambient stress or the complete spatial interface.",
-  "verification": "Exact quaternion minimization, positive-kernel and Schatten proof; 4225 constructed minimizers, 14000 adverse quaternion comparisons, 14000 frame checks, 508 exact center-track closures and 7 conditional table fixtures. Separate proof referee pending.",
+  "priority": "Track A C/D1: full-strength shared magnetic junction at the original Wilson clock",
+  "summary": "Eliminated the exact Wilson arms and proved a joint rotation-norm cost for fully active shared crossings. An actual compact two-face example has a positive thermal-scale cost missed by all individual faces; a three-face control disproves adding the separate wall costs. Obtained coupling-uniform conditional upper bounds and a Jensen lower bound. No ambient signed source or stress moment claim.",
+  "verification": "Exact spherical minimization, compact Haar, trace Hölder and Jensen proofs; 6,000 each frame/adverse/geodesic checks, 3,000 joint checks, 150 each thermal and periodic frame tests, and two endpoint controls. Separate proof referee pending.",
   "blockers": [
-    "Conditional benchmark integrates one crossed face at identity wraps, not a shared dense interface or its normalized ambient law.",
-    "Near-matched noncentral paths and the complete physical stress-source weight remain unpaid."
+    "The conditional comparison to aligned histories does not pay the ambient typical retained-path distribution or its denominator.",
+    "No bound yet for the signed, physically normalized surviving exterior means or low physical Bohr weights."
   ],
-  "next_step": "Price genuinely typical near-aligned exterior histories in the actual full source norm, or extend the full-clock estimate to an exact shared-face junction while keeping relative normalization.",
+  "next_step": "Use the actual conditional mismatch law only with a source-weighted physical bound on typical histories, or pivot to direct normalized neutral covariance; do not add absolute microscopic junction bounds.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-full-clock-crossing-mismatch.md",
-    "continuation/verify-wilson-full-clock-crossing-mismatch.mjs"
+    "continuation/2026-12-10-wilson-shared-crossing-junction.md",
+    "continuation/verify-wilson-shared-crossing-junction.mjs"
   ]
 }
