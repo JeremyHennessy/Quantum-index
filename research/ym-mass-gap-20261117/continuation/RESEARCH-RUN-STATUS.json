@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T20:45:31.073Z",
-  "finished_utc": "2026-12-10T20:47:58.173Z",
-  "base_commit": "ae553091ba516938333d5d1a49869c8d760375f3",
+  "started_utc": "2026-12-10T21:00:00Z",
+  "finished_utc": "2026-12-10T21:02:49.686Z",
+  "base_commit": "5c7d652ef04343df79b7d4a6dfe29ef95bf16b71",
   "disposition": "advance",
-  "priority": "Track A: use the same-source real-time propagation cone to derive annular collar regularity",
-  "summary": "A strict inward commutator cone or a weighted outer-front bound suffices to suppress the actual annular thermal residual. A connected strong-coupling compact SU(2) Hamiltonian passes; an ordinary luminal causal cone does not. The fixed-spacing speed proof cannot be used at weak Wilson coupling.",
-  "verification": "Exact KMS commutator identity, annular nonstationary phase, explicit outer-cone derivative bound, interaction-picture compact gauge estimate and luminal control. 240 gradient and 140 path bounds plus three numerical phase comparisons; separate referee open.",
+  "priority": "Track A D1: localize the cost of the signed annular shell at the actual propagation front",
+  "summary": "Summing compensated kernels first pays the time-order 3/2 endpoint and localizes the cost near the light front. A true massive field defeats the raw absolute norm, although an exact same-annulus momentum filter preserves the measured signal and passes in that control.",
+  "verification": "Radial nonstationary phase and exact endpoint geometric sum; massive Pauli–Jordan shell and same-annulus reconstruction; log-soft KMS control. Reproduced 216 geometric estimates, 139 phase checks and five outgoing coefficient comparisons. Separate referee remains open.",
   "blockers": [
-    "No uniform source-weighted outer-front estimate for the original connected four-dimensional isotropic Wilson measure.",
-    "Regulator comparison, inverse-5/2 moment and dense state threshold remain open."
+    "No source-weighted estimate for the original normalized Wilson neutral front at fixed physical scale.",
+    "Original-period comparison or genuinely uniform vacuum transfer, regulators, inverse-5/2 on the native source, and dense threshold remain open."
   ],
-  "next_step": "Seek actual interacting source-specific front suppression or a direct Gibbs spectral measure bound. Do not infer one from generic Lieb–Robinson speed, ordinary causality or fixed-spacing magnetic strength.",
+  "next_step": "Check a signed or exact on-annulus filtered front inequality on the native neutral sector. If the genuine Wilson comparison cannot preserve the signed pairing, pivot to a direct Gibbs source-weight bound.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-commutator-cone.md",
-    "continuation/verify-annular-commutator-cone.mjs"
+    "continuation/2026-12-10-annular-dyadic-front.md",
+    "continuation/verify-annular-dyadic-front.mjs"
   ]
 }
