@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T19:15:27.355Z",
-  "finished_utc": "2026-12-10T19:18:16.279Z",
-  "base_commit": "30e17aa8a7a7c8c1df366e5f35b1509f805e7231",
-  "disposition": "falsified",
-  "priority": "Track A: test whether exact shared-link orbit cancellation extends across a genuinely coupled pair of integrated Wilson centers",
-  "summary": "One original connector plaquette retains a genuine relative angle. It imposes a matching order-beta^-1 conditional-force cost for every weak flux of a specified signed arm source, even with a small relative residual. A precise source balance removes the relative-angle overlap at leading order, not the actual four-dimensional stress.",
-  "verification": "Exact tree-gauge Gibbs law, uniform conditional covariance floor on the cutoff region, weak dual test and one-bath matching upper bound. 448 exact overlap checks and 300,000 deterministic original-law samples corroborate the analytic result; separate referee open.",
+  "started_utc": "2026-12-10T19:30:52.769Z",
+  "finished_utc": "2026-12-10T19:34:08.901Z",
+  "base_commit": "d7eb8e183a007cacf7327a7c28cb85422ec78dff",
+  "disposition": "advance",
+  "priority": "Track A: distinguish exact relative-angle cancellation from suppression of the complete signed Wilson source",
+  "summary": "The exchange-odd compact junction retains asymptotically half of the original variance in the two radii despite exact angle blindness. Its actual coupled force cost is of order beta^-3 at small fixed relative residual, below the unbalanced beta^-1 order. A within-pair difference also has an exact zero-price fiber flux.",
+  "verification": "Exact side exchange, round-sphere disintegration, coupled conditional moment bounds, all-flux dual certificate, and cutoff radial transport. 270,000 original-law draws, 4,096 fiber checks and 21 independent quadrature/finite-difference checks passed. Separate referee open.",
   "blockers": [
-    "The signed complete Wilson stress has not been shown to cancel or suppress its relative-holonomy component.",
-    "Original-period low-frequency weight, fixed physical separation and the mass gap remain open."
+    "The true four-dimensional normalized stress has no proved suppression of retained collective radii or angles at fixed physical separation.",
+    "The original-period physical spectral-window estimate, inverse-5/2 moment, and mass gap remain open."
   ],
-  "next_step": "Test the literal stress's relative-holonomy balance or use a direct physically normalized spectral estimate; do not repeat generic common-orbit cancellation.",
+  "next_step": "Pivot from microscopic junction powers to the literal stress in a physical doubly retained or mass-tube estimate; controlled angular projections cannot replace radial or exterior-mean bounds.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-two-center-relative-force.md",
-    "continuation/verify-wilson-two-center-relative-force.mjs"
+    "continuation/2026-12-10-wilson-balanced-radial-source.md",
+    "continuation/verify-wilson-balanced-radial-source.mjs"
   ]
 }
