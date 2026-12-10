@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T14:00:01.629Z",
-  "finished_utc": "2026-12-10T14:04:10.528Z",
-  "base_commit": "a6b52c27d5230bae775278049b0ce69f23dfd43b",
+  "started_utc": "2026-12-10T14:15:27.573Z",
+  "finished_utc": "2026-12-10T14:20:05.688Z",
+  "base_commit": "a73583d242eb0df85a0cedfd53d93c139ccfc43a",
   "disposition": "advance",
-  "priority": "Track A C/D1: original-law relative source debit for adaptively chosen coherent retained paths",
-  "summary": "Exact retained six-link markers yield a compact cap and path entropy bound for adaptive narrow fits. The exceptional-set estimate holds in the original separated source-weighted law without a source normalization loss.",
-  "verification": "8,473 exact mask, packing and entropy checks, 100 original compact cap quadratures. Analytic original-law conditioning and source-support argument; no separate referee.",
+  "priority": "Track A C/D1: signed trivalent neutral-network resummation under the original guard",
+  "summary": "A complete subdivided trivalent guard network is bounded jointly in the original forward source norm. A fixed-color K3,3 network cancels exactly in the Haar comparison; a doubled theta remains nonzero.",
+  "verification": "Analytic rank-one and induced-tree contraction plus 9,340 exact checks, including independent S³ polynomial quadrature for theta and K4. No separate referee.",
   "blockers": [
-    "Only specified cold or low-entropy fitted loop paths with actual source separation are excluded.",
-    "Typical broad neutral paths, full stress normalization under nonlocal conditional projections, weighted trace moment and common gap remain open."
+    "The actual unmodified stress has no such proven signed network representation with controlled coefficient envelope.",
+    "The weighted moment and common mass gap remain open."
   ],
-  "next_step": "Target typical signed neutral propagation or spectral source weight on the complement; no further refinement of narrow cap constants.",
+  "next_step": "Identify actual native signed terms with the enforced graph/representation structure and a quantified aggregate envelope, not more decorations.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-adaptive-coherent-path-source-debit.md",
-    "continuation/verify-wilson-adaptive-coherent-path-source-debit.mjs"
+    "continuation/2026-12-10-wilson-trivalent-guard-resummation.md",
+    "continuation/verify-wilson-trivalent-guard-resummation.mjs"
   ]
 }
