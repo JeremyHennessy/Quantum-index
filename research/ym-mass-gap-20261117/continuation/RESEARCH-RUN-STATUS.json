@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T16:59:53.015Z",
-  "finished_utc": "2026-12-10T17:03:48.951Z",
-  "base_commit": "091cb225bce7bc24960e68b546ddec963f88ebab",
-  "disposition": "falsified",
-  "priority": "Track A D1/C: test whether the whole original-law auxiliary sweep band can pay the physical infrared source",
-  "summary": "The full compact two-dimensional Wilson comparator has an exact empty positive infrared window and no plateau, yet retains positive ambient source weight for every sweep cutoff gamma much larger than a squared. Pivot from whole-band suppression to a physical-frequency-conditioned estimate.",
-  "verification": "Analytic positive transfer, conditional variance and Bessel comparison; 1,666,570 exact combinatorial checks and 3,363 numerical checks including independent Haar quadrature. No separate theorem referee.",
+  "started_utc": "2026-12-10T17:15:44.287Z",
+  "finished_utc": "2026-12-10T17:19:41.838Z",
+  "base_commit": "e4f8ffe45468bf48693094ccdc06f76bd0c36256",
+  "disposition": "advance",
+  "priority": "Track B: check the fourth cross and reach a genuinely uncharged all-split triple",
+  "summary": "Reconstructed the full four-cross jet reflection and exact capped rank, then separated an all-split soft triple in a common fully hard matched cube. Adds 181 directions at n=40,K=10 and lowers the equal-label survivor ceilings to 571/768 and 191/324.",
+  "verification": "Characteristic-zero filtration and parity proof; 4,906 finite counts, 3,670 Cartan pivots and 19,668 reflection evaluations in two fields. Separate external review and priority unresolved.",
   "blockers": [
-    "The physical window of the literal normalized four-dimensional stress, ambient neutral covariance and first inverse-5/2 moment remain unpaid.",
-    "Finite physical gapped comparator is a spatial winding holonomy, not a four-dimensional local stress result."
+    "No exact full unprojected rank, no unequal-label extension or execution/manuscript release.",
+    "No relation to a positive physical energy threshold; Track A original normalized stress bound remains open."
   ],
-  "next_step": "Use the original Wilson law to price a specified physical low-frequency window or directly bound the connected retained neutral interaction, rather than reducing all slow modes.",
+  "next_step": "Test genuinely new all-split directions beyond the present sum-deficit cutoff; resume Track A with a targeted physical-window estimate rather than whole-band auxiliary suppression.",
   "evidence_paths": [
-    "continuation/2026-12-10-compact-wilson-slow-band-bohr-separation.md",
-    "continuation/verify-compact-wilson-slow-band-bohr-separation.js"
+    "continuation/manuscript-partial-color/ALL-SPLIT-HARD-CUBE-CERTIFICATE-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-all-split-hard-cube-certificate.mjs"
   ]
 }
