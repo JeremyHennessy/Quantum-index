@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Exact Brauer attribution and cubic extension, December 10:** [Compact group and Jacobi test](COMPACT-GROUP-CUBIC-ZERO-CUT-PRIORITY-2026-12-10.md) identifies the zero-pair projector and its spectrum with established Brauer traceless projection. The source-specific cubic evaluation extends beyond SU(2); adjoint SU(3) gives zero hook overlap and 7/22 rectangle overlap. Closest audited theorem distinguished; separate referee, originality and positive cutoffs remain open. Frozen paper and readiness B unchanged.
+
 - **All equal even labels at zero cutoff, December 10:** [Alternating principal angles](ALTERNATING-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) resolves the two alternating types against the whole pair union. The previously known spin-3 intersection has squared angles 1 and 1/25; all larger alternating labels are transverse. Combined with the symmetric result, the cross-projection norm decays as 1/(n+1), with exact parity-resolved constants. Two full independent-input Gram solves match; separate referee and priority remain open, as do the positive linear cutoff and physical gaps. Frozen manuscript unchanged.
 
 - **Symmetric zero-cut angles, December 10:** [Exact principal angles](SYMMETRIC-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) computes both squared overlap values against the full pair union for positive equal n divisible by four. At n=4 they are 4/147 and 3/14. Prior rank credited; separate referee, novelty and positive-cutoff generalization unresolved.
