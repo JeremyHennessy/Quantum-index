@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T10:45:23.955Z",
-  "finished_utc": "2026-12-10T10:48:24.020Z",
-  "base_commit": "861e918fa14732228ef5696976d1c06bb8d29472",
+  "started_utc": "2026-12-10T11:00:06.000Z",
+  "finished_utc": "2026-12-10T11:04:16.345Z",
+  "base_commit": "8c20e28e3ea68247be7528a947288c215ef8fc5f",
   "disposition": "advance",
-  "priority": "Track A D1/C: sharp full-stress spin disentanglement on the fixed positive energy annulus",
-  "summary": "Under the assessed reconstructed conservation and symmetry, proved exact opima for spin-two-free positive and signed probes. A mixed T00/trace readout improves visibility of low scalar mass by one power, optimally among bounded signed matrices; exact energy-density data alone can hide a failing trace moment.",
-  "verification": "Analytic boosted tensor projection and positive matrix control; 80 exact frames, 20480 full entries per kernel, 320 null and 640 conservation tests. Separate referee remains open.",
+  "priority": "Track A D1/C: qualify native diagonal stress and pay the mixed annular period image",
+  "summary": "Qualified fixed native T00 and trace on the original clock. Constructed a signed two-source annular readout with exact equal-energy cancellation and exponentially small reverse-period leakage at degree O(delta^-1 log(1/error)).",
+  "verification": "Analytic source and reciprocal-period review; 39,847 exact cutoff, multiplicity and native trace-accounting fixture assertions; 5,546 numerical filter tests. Independent mathematical referee not yet performed.",
   "blockers": [
-    "Need qualified normalized energy-density source and a native signed mixed timelike tube estimate stronger than the Ward budget.",
-    "The actual inverse-5/2 trace moment and common continuum threshold remain open."
+    "Physical forward thermal and interacting mixed-tube weight remain unbounded beyond Ward.",
+    "Inverse-5/2 trace moment, unrestricted continuum and common gap remain open."
   ],
-  "next_step": "Trace the actual normalized T00 source and joint cross-mark comparison on the untouched original Wilson law; if unqualified, do not substitute a bare plaquette.",
+  "next_step": "Seek Wilson-specific signed source/contact or source-weighted suppression of the forward mixed shell, retaining common thermal energies and the physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-stress-spin-separation.md",
-    "continuation/verify-annular-stress-spin-separation.mjs"
+    "continuation/2026-12-10-native-mixed-annular-wrap.md",
+    "continuation/verify-native-mixed-annular-wrap.mjs"
   ]
 }
