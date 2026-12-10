@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T05:30:14.710193+00:00",
-  "finished_utc": "2026-12-10T05:32:13Z",
-  "base_commit": "f0e9325d5783e9b17c2749aaf0c9bd14e84ce1f4",
+  "started_utc": "2026-12-10T05:45:42Z",
+  "finished_utc": "2026-12-10T05:47:03.522Z",
+  "base_commit": "ea03467a9cd087c1b3ee2eee7ffd02767dc1633b",
   "disposition": "advance",
-  "priority": "Track A D1: determine whether the signed matched Wilson derivative cancels at the actual frequency scale, not just to leading order",
-  "summary": "The same true finite-volume anisotropic Wilson derivative is O(physical Bohr frequency) between all distinct-slope subbands of the complete eight-fundamental cluster. A single magnetic plaquette has no resonant complement from this cluster; the exact kinetic secant and derivative share one finite-beta slope. The original-period inverse-square cost is uniformly bounded on those subbands.",
-  "verification": "Analytic compact Wilson selection and two-scale resolvent check, exact signed derivative and original-period bounds; 81 elementary label transitions, 12 Haar moment pages and 84 derivative/finite-secant comparisons verified internally.",
+  "priority": "Track A D1: test how much low-frequency control exact Wilson direction matching can establish",
+  "summary": "Two actual Wilson coupling paths have exact common endpoint transfers and initial tangent, yet at least one retains a response of order Bohr frequency on the same soft thermal bands. This establishes the sharp inverse-square guarantee for the matched mechanism and the necessary tolerance for a stronger comparison.",
+  "verification": "Exact endpoint and signed derivative identity; inherited actual complete-cluster estimates; independent commutator quotient 9/580; 1,025 exact polynomial and 42 guarded norm/power fixture checks. No external or independent referee review.",
   "blockers": [
-    "No native full isotropic stress identification or source-weighted remainder.",
-    "Within-slope and ambient low-frequency bands, spatial refinement, stronger moments and common mass threshold remain open."
+    "The true native trace is not either anisotropic derivative.",
+    "No ambient or within-band estimate, native mass-squared moment, or common threshold."
   ],
-  "next_step": "Use the exact complete native source definition to test a signed identity or find an actual bound not restricted to the compact named subbands; preserve the separate exact projected Track B result.",
+  "next_step": "Pivot to a genuine weighted estimate on the actual spatially smeared signed native source; prioritize long-distance retained exterior means and source norm. Continue independent Track B literature checks.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-matched-ray-bohr-payment.md",
-    "continuation/verify-wilson-matched-ray-bohr-payment.mjs"
+    "continuation/2026-12-10-wilson-endpoint-matched-bohr-sharpness.md",
+    "continuation/verify-wilson-endpoint-matched-bohr-sharpness.mjs"
   ]
 }
