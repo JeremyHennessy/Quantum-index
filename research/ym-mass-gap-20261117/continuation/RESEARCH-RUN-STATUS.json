@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T20:30:04.075Z",
-  "finished_utc": "2026-12-10T20:32:27.606Z",
-  "base_commit": "c9275c3e33f05e093c4930913bfce66d30cc179a",
+  "started_utc": "2026-12-10T20:45:31.073Z",
+  "finished_utc": "2026-12-10T20:47:58.173Z",
+  "base_commit": "ae553091ba516938333d5d1a49869c8d760375f3",
   "disposition": "advance",
-  "priority": "Track A: establish an annular thermal regularity mechanism that does not presume a frequency density",
-  "summary": "Angular momentum averaging converts atomic thermal lines to a usable collar density if their spatial Fourier coefficient measures obey an order-alpha variation sum, alpha greater than one-half. A true compact Wilson cell array satisfies it with unchanged Gibbs weights; a positive long-distance family gives the sharp generic scaling.",
-  "verification": "Exact spherical Fourier integral, variation-norm Hölder and quadrature comparison, original compact transfer spectator cancellation, and positive phase-aligned sharpness control. 28 quadratures, 504 translation checks and four phase tests. Separate referee open.",
+  "priority": "Track A: use the same-source real-time propagation cone to derive annular collar regularity",
+  "summary": "A strict inward commutator cone or a weighted outer-front bound suffices to suppress the actual annular thermal residual. A connected strong-coupling compact SU(2) Hamiltonian passes; an ordinary luminal causal cone does not. The fixed-spacing speed proof cannot be used at weak Wilson coupling.",
+  "verification": "Exact KMS commutator identity, annular nonstationary phase, explicit outer-cone derivative bound, interaction-picture compact gauge estimate and luminal control. 240 gradient and 140 path bounds plus three numerical phase comparisons; separate referee open.",
   "blockers": [
-    "No established native frequency-restricted spatial coefficient variation bound for the connected four-dimensional Wilson stress.",
-    "The native inverse moment, null exclusion, finite-page precision and dense-family mass gap remain open."
+    "No uniform source-weighted outer-front estimate for the original connected four-dimensional isotropic Wilson measure.",
+    "Regulator comparison, inverse-5/2 moment and dense state threshold remain open."
   ],
-  "next_step": "Pay the actual signed/neutral spatial coefficient measure or use a genuinely interacting physical substitute; do not repeat disconnected examples or exchange a few time moments for this norm.",
+  "next_step": "Seek actual interacting source-specific front suppression or a direct Gibbs spectral measure bound. Do not infer one from generic Lieb–Robinson speed, ordinary causality or fixed-spacing magnetic strength.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-angular-thermal-smoothing.md",
-    "continuation/verify-annular-angular-thermal-smoothing.mjs"
+    "continuation/2026-12-10-annular-commutator-cone.md",
+    "continuation/verify-annular-commutator-cone.mjs"
   ]
 }
