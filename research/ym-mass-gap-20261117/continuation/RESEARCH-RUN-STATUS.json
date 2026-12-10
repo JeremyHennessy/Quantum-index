@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T16:00:15.752Z",
-  "finished_utc": "2026-12-10T16:04:41.481Z",
-  "base_commit": "1ab98334cac6dfe6e1404510495b92e74d0b8b39",
+  "started_utc": "2026-12-10T16:14:46.117Z",
+  "finished_utc": "2026-12-10T16:17:35.162Z",
+  "base_commit": "528d0fc5651a4ff2e7ad14d7861e62f939a673f2",
   "disposition": "advance",
-  "priority": "Track A A2: Replace the amplified one-sided clock by a bounded original-period moving-momentum readout",
-  "summary": "A dilated clock and moving momentum annulus preserve the original signed stress, exclude amplified spacelike leakage and achieve polynomial time/space readback cost, with an exact two-power source-weight debit.",
-  "verification": "Exact majority and reciprocal controls, smooth coefficient norm with exact spatial periodization, low-momentum normalization, and 1,836 exact plus 26,445 numerical checks. Internal verification only.",
+  "priority": "Track A A2: use a positive original-period scalar certificate and falsify mixed-sign positivity on a physical timelike control",
+  "summary": "A squared filter on the actual normalized scalar measures a positive forward shell with no additional moving-annulus power loss. An actual single massive scalar has mixed timelike thermal sign reversal and a quantitative crossing scale.",
+  "verification": "Original compact spectral identity, nonnegative forward/reverse filter, improved scalar pair coefficients, Gibbs angular sign and threshold asymptotic; 28,851 exact and 368 numerical checks.",
   "blockers": [
-    "Unpaid interacting timelike forward weight and motion-uniform native approximation at the new weaker source weight.",
-    "The Ward-only control still saturates; no inverse-5/2 moment or common gap."
+    "No interacting upper bound on the measured native scalar readout or moving-regulator convergence rate.",
+    "No finite trace inverse-5/2 moment or common gap."
   ],
-  "next_step": "Test the actual low-momentum normalized Wilson source against a shell-relative near-origin upper bound, not another clock optimization.",
+  "next_step": "Attack the magnitude of the positive original-period scalar shell, retaining actual timelike thermal weight and comparing through the existing ordered limits.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-dilated-mass-tube.md",
-    "continuation/verify-native-dilated-mass-tube.js"
+    "continuation/2026-12-10-native-positive-shell-and-thermal-sign.md",
+    "continuation/verify-native-positive-shell-and-thermal-sign.js"
   ]
 }
