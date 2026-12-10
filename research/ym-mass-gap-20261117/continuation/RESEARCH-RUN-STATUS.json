@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T11:30:28.414Z",
-  "finished_utc": "2026-12-10T11:35:04.554Z",
-  "base_commit": "fc42ebada91f3cacaeb25be5e99cc80f3edba0c3",
-  "disposition": "falsified",
-  "priority": "Track A D1: no precision-only inference for the actual forward annular stress test",
-  "summary": "Proved inverse-square-root cone-endpoint resolution and a quantitatively sharp positive shell ambiguity. Local charge-generating free-scalar controls retain all original-period occupations and hide order-delta forward weight from exact early and exponentially close remaining lags at a fixed physical momentum.",
-  "verification": "2,585 exact clock, positivity and higher-lag assertions plus 274 quantitative shell and original-period oscillator tests; no separate referee.",
+  "started_utc": "2026-12-10T11:44:59.422Z",
+  "finished_utc": "2026-12-10T11:49:40.814Z",
+  "base_commit": "c3d113ab52d6087e877bc65846f5519c607fc974",
+  "disposition": "advance",
+  "priority": "Track A C/D1: dense original Wilson anisotropy variation with a separated normalized source",
+  "summary": "A four-dimensional parity mask exactly partitions all plaquettes into independent conditional stars on even pages, yielding the full retained loop action. Exact SU(2) staple scores give an O(beta^-2) error against a separated native source for physically smeared thermal action coefficients, with both original mean terms retained.",
+  "verification": "56,262 exact incidence, seam and quaternion assertions, and 120 radial/conditional numerical checks; a separate mathematical referee remains open.",
   "blockers": [
-    "The reduced clock needs genuinely weighted native spacelike leakage control.",
-    "Forward interacting mixed tube beyond Ward, first missing inverse moment and common gap remain unproved."
+    "Retained loop correlations and coherent neutral exterior propagation remain unbounded.",
+    "The comparator is an affine action leg, not a proof of identification to the second normalized native stress endpoint.",
+    "Actual forward mixed spectral tube, inverse-5/2 moment and common gap remain open."
   ],
-  "next_step": "Pivot to a Wilson-specific signed anisotropy/contact or source-weighted inequality retaining actual forward weight and exterior means; do not optimize the inverse clock again.",
+  "next_step": "Bound the original retained loop covariance or identify the paid native component of this anisotropy score before attacking the physical forward shell.",
   "evidence_paths": [
-    "continuation/2026-12-10-cone-endpoint-clock-obstruction.md",
-    "continuation/verify-cone-endpoint-clock-obstruction.mjs"
+    "continuation/2026-12-10-wilson-dense-anisotropy-score.md",
+    "continuation/verify-wilson-dense-anisotropy-score.mjs"
   ]
 }
