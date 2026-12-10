@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T20:00:00.280Z",
-  "finished_utc": "2026-12-10T20:02:38.626Z",
-  "base_commit": "2fbf0d7f7311b2e1d0dd00a55be2c49dc4e04e5c",
+  "started_utc": "2026-12-10T20:15:33.809Z",
+  "finished_utc": "2026-12-10T20:17:25.894Z",
+  "base_commit": "0e5250ac8c76e83b702ec09213a1ea8194d15c19",
   "disposition": "advance",
-  "priority": "Track A: pay smooth thermal noise of an actual physical mass-tube component without dropping finite-temperature normalization",
-  "summary": "Two spacelike sidebands preserve the positive vacuum shell and cancel the constant and linear thermal terms. The exact Gibbs two-to-two channel in the massive quartic control has a summable cubic filtered cost even at fixed temperature. Trace-class gapped positive thermal data can still entirely lack spacelike cancellation partners.",
-  "verification": "Exact moment subtraction, relativistic two-body phase-gap and high-incoming-energy estimates, and an explicit cold-dark thermal counterexample. Passed 3,888 exact moment identities, 36 quadratic/cusp controls and 81 phase quadratures. Separate referee open.",
+  "priority": "Track A: pay all actual thermal transition channels in the fixed massive physical annular control",
+  "summary": "The full literal massive quartic Gibbs covariance has cubic filtered noise on the positive annulus at fixed period. A light-front change of variables fixes the one-to-three threshold; the reverse and lower elastic channels are exponentially flat. Cubic order is achieved in a fixed annulus at sufficiently low fixed temperature.",
+  "verification": "Exact thermal Wick split, invariant-mass threshold and phase-space changes, original Gibbs weights and dominated expansions; 630 root, 630 Jacobian, 270 high incoming energy, 7 reverse and 6 curvature checks. Separate referee open.",
   "blockers": [
-    "No verified source-weighted two-sided regularity or net signed annular bound for the original normalized four-dimensional Wilson stress.",
-    "No quantitative regulator rate for the moving signed collar, null-sector exclusion, inverse-5/2 moment, or mass gap."
+    "The interacting Wilson source has no corresponding proved source-weighted annular collar regularity or direct upper bound.",
+    "Finite-page precision, null-state exclusion, inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Test actual thermal/cut collar regularity for the literal stress or establish a direct interacting physical bound. Do not tune sidebands without paying the actual non-smooth residual.",
+  "next_step": "Leave the now-paid free comparator. Attack actual interacting Wilson source regularity or neutral propagation, charging genuine common thermal energies and the original source normalization.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-sideband-thermal-cancellation.md",
-    "continuation/verify-annular-sideband-thermal-cancellation.mjs"
+    "continuation/2026-12-10-complete-quartic-annular-sidebands.md",
+    "continuation/verify-complete-quartic-annular-sidebands.mjs"
   ]
 }
