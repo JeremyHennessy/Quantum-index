@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T03:15:16.401Z",
-  "finished_utc": "2026-12-10T03:17:53.607Z",
-  "base_commit": "e47bdd2b20689b1bc516b22b835bf2f72fefa483",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test the typical source-weighted strength of the whole-section normalized replica comparison",
-  "summary": "Proved a uniform compact two-link thermal lower event for a genuine crossing coefficient using the exact Wilson score budget, four-corner tangent argument and same conditional normalization. At true transverse sections the coefficients accumulate extensively with exponentially high probability, including under the actual quadratic local-source weighting. Thus the wired upper factor tends to one; the true covariance itself is not bounded below.",
-  "verification": "Actual bounded-staple density and exact Haar likelihood proof; 16,000 each finite four-corner checks, tangent comparisons, and legal row choices, 14 independent score quadratures, 12,042 periodic geometry cases and 16 deterministic saturation controls. Separate proof referee pending.",
+  "started_utc": "2026-12-10T03:30:21.461Z",
+  "finished_utc": "2026-12-10T03:33:51.624Z",
+  "base_commit": "b0b44c1fcfd9f4b39ab92881d24d0779c1b558e8",
+  "disposition": "advance",
+  "priority": "Track A C/D1: retain exact Wilson bipartite site incidence instead of wiring whole sections",
+  "summary": "Proved a normalized full local-source replica bound using two actual site-incidence graphs. Arbitrary four-link Wilson rows carry no incidence; a genuine compact thermal-scale counterexample is exactly screened despite slab saturation. Exact forest gauge averaging makes uniform near-alignment/antialignment exponentially rare even with actual gauge-invariant quadratic source weight.",
+  "verification": "Analytic affine-row, Ising path and Haar forest proofs; checked 6,256 periodic faces, 75,072 local row projections, 131,072 span implications, 70 independently computed Ising examples, 256 Cartan cases, 1,296 S3 forest cases and 100 cap inequalities. Separate proof referee pending.",
   "blockers": [
-    "Whole-section wiring forgets private ranks and is now proved to saturate on typical original Wilson fields.",
-    "No complete signed stress-tail bound or physical spectral threshold."
+    "No controlled source-weighted path budget for typical weak-coupling fields or the complete normalized stress trace.",
+    "No inverse-5/2 moment or positive common physical spectral threshold."
   ],
-  "next_step": "Change mechanism: keep original spectator constraints in any thin-cut parity estimate or derive a source-specific signed physical-frequency argument. Do not look for bounded whole-section strengths.",
+  "next_step": "Seek true signed cancellation for the exact retained exterior, rather than more whole-section welding or uniform replica alignment. Preserve Track B independent manuscript review.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-wired-section-saturation.md",
-    "continuation/verify-wilson-wired-section-saturation.mjs"
+    "continuation/2026-12-10-wilson-replica-bipartite-incidence.md",
+    "continuation/verify-wilson-replica-bipartite-incidence.mjs"
   ]
 }
