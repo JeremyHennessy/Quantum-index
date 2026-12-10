@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T21:00:00Z",
-  "finished_utc": "2026-12-10T21:02:49.686Z",
-  "base_commit": "5c7d652ef04343df79b7d4a6dfe29ef95bf16b71",
-  "disposition": "advance",
-  "priority": "Track A D1: localize the cost of the signed annular shell at the actual propagation front",
-  "summary": "Summing compensated kernels first pays the time-order 3/2 endpoint and localizes the cost near the light front. A true massive field defeats the raw absolute norm, although an exact same-annulus momentum filter preserves the measured signal and passes in that control.",
-  "verification": "Radial nonstationary phase and exact endpoint geometric sum; massive Pauli–Jordan shell and same-annulus reconstruction; log-soft KMS control. Reproduced 216 geometric estimates, 139 phase checks and five outgoing coefficient comparisons. Separate referee remains open.",
+  "started_utc": "2026-12-10T21:14:38.189Z",
+  "finished_utc": "2026-12-10T21:16:25.394Z",
+  "base_commit": "acb036b5513a92ee6a465a7a3d20717ac4337ae3",
+  "disposition": "falsified",
+  "priority": "Track A D1: can finite signed light-front cancellation establish the inverse moment?",
+  "summary": "A positive fixed-gap comparator and a gapless divergent-inverse-moment comparator match arbitrarily many exact signed light-front jets and remain exponentially close on growing proper-time and filtered lab-time windows. Both traces can come from conserved local tensors, not a translation-generating stress.",
+  "verification": "Exact Lagrange interpolation with positive weights, Pauli–Jordan series and time-spectral reconstruction. 252 exact moment and weight cases of each type and 80 tail bounds; no separate referee or native Wilson claim.",
   "blockers": [
-    "No source-weighted estimate for the original normalized Wilson neutral front at fixed physical scale.",
-    "Original-period comparison or genuinely uniform vacuum transfer, regulators, inverse-5/2 on the native source, and dense threshold remain open."
+    "The literal normalized Wilson stress still lacks a noncircular ambient spectral-weight upper bound.",
+    "Finite signed front matching, finite-window precision, ordinary conservation and locality do not close the inverse moment; null and dense threshold remain open."
   ],
-  "next_step": "Check a signed or exact on-annulus filtered front inequality on the native neutral sector. If the genuine Wilson comparison cannot preserve the signed pairing, pivot to a direct Gibbs source-weight bound.",
+  "next_step": "Move away from finite front jets; after the bounded manuscript batch, seek a direct Gibbs or retained-exterior source inequality preserving the full native sign and high common energies.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-dyadic-front.md",
-    "continuation/verify-annular-dyadic-front.mjs"
+    "continuation/2026-12-10-annular-matched-front-jets.md",
+    "continuation/verify-annular-matched-front-jets.mjs"
   ]
 }
