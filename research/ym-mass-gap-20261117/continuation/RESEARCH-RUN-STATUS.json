@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T00:59:46.633Z",
-  "finished_utc": "2026-12-10T01:07:16.609Z",
-  "base_commit": "f3a40e6b5e889ccec8bb79230b15f53e678b9e6d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: distinguish an unavoidable ultraviolet normalization cost from infrared source weight",
-  "summary": "For the literal normalized local trace, two disjoint actual Wilson cavities give a vanishing raw covariance bound at fixed physical separation and force a growing normalization. A true separated microscopic contrast then proves divergence of the original forward norm inside a bounded moving ultraviolet band; neither equal-energy plateaus nor low positive Bohr weight account for it. This falsifies uniform unguarded normalization, not the mass gap.",
-  "verification": "Original exterior-conditioned polynomial moments and positive transfer proof; 20 free-kernel contrast checks, 7452 exact rational plateau/forward comparisons, 1300 exact rational frequency-window checks and 81 conditional covariance fixtures. Separate proof referee pending.",
+  "started_utc": "2026-12-10T01:15:05Z",
+  "finished_utc": "2026-12-10T01:20:02.972Z",
+  "base_commit": "5632c98cafef160ca9ce38630890b69bcd93fe0e",
+  "disposition": "advance",
+  "priority": "Track A C/D1: ambient separator covariance and the complete signed low-Bohr weight",
+  "summary": "Proved a volume-independent bound for genuine compact Wilson plaquette-free interfaces, including multiple crossing routes: pointwise positivity of the unmarked twisted Gibbs kernel pays all charge patterns without a global heat-trace ratio. The result controls ambient covariance across the cut and variation of the separated positive Bohr measure, including arbitrarily high common energies. Magnetic crossings and the neutral spectrum remain open.",
+  "verification": "Proof with forward guard, absolute twisted-envelope and exact vacuum normalization; 3969 Haar/fusion, 324 multiport sector, 169 subdivision, 144 exact guard and 253 numerical Bessel comparisons. Separate proof referee pending.",
   "blockers": [
-    "Filter/smear the full physical source with a qualifying positive physical guard rather than an unweighted local bound.",
-    "No decay estimate for its retained low frequencies or physically normalized exterior means."
+    "Actual magnetic crossing plaquettes change the individually conserved charge patterns used here.",
+    "The retained all-trivial corridor sector can carry the whole neutral signal; no uniform absolute normalized envelope or inverse-5/2 moment bound."
   ],
-  "next_step": "Use a positive physically separated source norm on the original page to spend the high-frequency cost, then derive a source-specific bound for the remaining small positive Bohr response.",
+  "next_step": "Find a relative substitute for the exact port-charge weight under genuine magnetic sector changes, retaining neutral propagation and a strictly physical source guard.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-ultraviolet-forward-cost.md",
-    "continuation/verify-native-uv-forward-cost.py"
+    "continuation/2026-12-10-wilson-bare-interface-screen.md",
+    "continuation/verify-wilson-bare-interface-screen.mjs"
   ]
 }
