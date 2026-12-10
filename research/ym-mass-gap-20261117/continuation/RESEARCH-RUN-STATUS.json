@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T01:30:30Z",
-  "finished_utc": "2026-12-10T01:34:50.418Z",
-  "base_commit": "e14bf7fafa46336f39b513e7a671803e56c5a440",
+  "started_utc": "2026-12-10T01:44:23Z",
+  "finished_utc": "2026-12-10T01:47:14.211Z",
+  "base_commit": "1fd7391d6dfca4f61fc11e32319da8bd406e49f2",
   "disposition": "advance",
-  "priority": "Track A C/D1: active magnetic separator and surviving neutral return",
-  "summary": "Established relative original-period covariance and four-mode test control for genuine nonzero weak spatial crossings, at quadratic cost divided by one-step connector damping independent of the sizes and internal interactions of the sides. Two full-strength Wilson pulses give a nonseparable neutral conditional return at vanishing full-wrap charge. The homogeneous isotropic low-spectrum bound remains open.",
-  "verification": "Exact twisted Wilson integration, compact min-max and Schatten proof; 1788 exact rational block checks, 12960 exact Haar/character checks, 225 twisted finite-path checks, and 30 numerical contact cancellations. Separate proof referee pending.",
+  "priority": "Track B: independent manuscript counting and exact asymmetric opposite-cross detector",
+  "summary": "Independently re-derived the six-carrier dimension, one-cut ranks, elementary quarter survival bound and fourteen-cut lower certificate. An invertible truncated projective change gives the exact full high-total detector rank and a closed finite staircase sum; more columns cannot improve that detector. Actual low-total residual, all-cut rank and originality remain open.",
+  "verification": "Characteristic-zero block and determinant proof; 17874 exact finite sums, 3816 independent Toeplitz determinant checks, 144 actual and 144 block-separated modular ranks across two primes; internal only.",
   "blockers": [
-    "The weak continuous budget cannot be applied at isotropic Wilson crossing strength; short neutral returns must be controlled in the actual dense interface law.",
-    "The two-pulse nonseparability is pointwise conditional, not a typical-exterior bound or a mass-gap proof."
+    "Exactness is for the high-total detector, not the whole mixed physical quotient, and does not determine low energies.",
+    "Priority and external review remain unestablished."
   ],
-  "next_step": "Pursue a source-weighted bound or controlled resummation of typical multiple magnetic returns on a qualified physical-scale interface; keep the full normalized literal source and original thermal clock.",
+  "next_step": "Track A: resume typical neutral magnetic propagation; Track B: look for actual low-total residual rank against the projected 13 span or an all-split triple increment, not new columns in the saturated detector.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-magnetic-interface-return.md",
-    "continuation/verify-wilson-magnetic-interface-return.mjs"
+    "continuation/manuscript-partial-color/OPPOSITE-CROSS-EXACT-DETECTOR-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-opposite-cross-exact-detector.mjs"
   ]
 }

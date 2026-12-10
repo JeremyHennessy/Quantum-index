@@ -4,6 +4,10 @@ The first core manuscript candidate synchronizes the count, source scope and ope
 
 The literature comparison finds established ingredients and substantive differences from the closest checked finite truncations. That is not enough to certify scientific priority. Further targeted theorem-level comparison remains mandatory before claiming C or D. No external review, contact, submission, publication, or mass-gap claim.
 
+## December 10: staircase internal verification and exact detector limit
+
+The [independent reconstruction and exact detector rank](OPPOSITE-CROSS-EXACT-DETECTOR-2026-12-10.md) passes the equal-label fourteen-cut lower certificate and the scoped one-third ceiling (431/648). It proves the opposite-pair detector above total degree (d) is saturated by the chosen staircase and gives a closed finite gain. This is not the exact physical fourteen- or twenty-five-cut rank. The actual low-total quotient and four all-split triples remain open; the existing stronger quarter-only upper bound, frozen manuscript and readiness B are unchanged. Internal mathematical review does not establish publication priority or a physical energy statement.
+
 ## December 9 afternoon: exact nine-cut rank and reviewed cubic crossing increment
 
 The [exact nine-cut theorem](EXACT-NINE-CUT-MATCHING-RANK-2026-12-09.md) derives the full six-one-split-triple increment modulo the actual three matching pairs for equal labels n≥29 and 0≤K≤floor(9n/29). The rank is R_M+6 binom(k+3,3) with the stated parity-adjusted k and empty convention. Actual private hard rows separate each group from the others and from the matching; this supersedes the morning's three-triple-equivalent lower increment. The [cubic crossing rectangle](CUBIC-CROSS-SPIN-RECTANGLE-2026-12-09.md) adds a simultaneous lower increment for three selected crossing pairs in that same quotient. The [separate internal referee](CUBIC-CROSS-SPIN-INTERNAL-REFEREE-2026-12-09.md) passed the stated lower rank and equal-label limsup, reconstructing the nine-cut parity/minor proof. No external peer review follows.
