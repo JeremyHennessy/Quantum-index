@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T13:15:04.266Z",
-  "finished_utc": "2026-12-10T13:18:26.989Z",
-  "base_commit": "0c3fad77a01cffd201de1b54ea434048e0c107db",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: stress-test line contraction after actual transverse release",
-  "summary": "An exact partially decimated compact Wilson sheet recovers a slow neutral band visible to an original plaquette. At each fixed transverse width the nonzero Gaussian source weight persists at sufficiently large finite coupling. A uniform lattice-step covariance rate across widths is false.",
-  "verification": "8,757 exact mask and witness-incidence checks; 80,907 numerical checks of independent positive solve and finite Gaussian matrices; compact persistence by weighted transfer norm convergence, no separate referee.",
+  "started_utc": "2026-12-10T13:30:22.485Z",
+  "finished_utc": "2026-12-10T13:33:12.925Z",
+  "base_commit": "6f5439dff4f5e23cde8b11b71b33dcf2c5167149",
+  "disposition": "advance",
+  "priority": "Track A C/D1: quantify actual plaquette weight on the widened conditional neutral band",
+  "summary": "The exact period-two decimated sheet has acoustic dispersion 4|k|^2+O(|k|^4). The original boundary plaquette's lowest marked atom is asymptotically (216 pi^2/121) M^-4 L3^-2, and the full energy O(1/M) band has the same upper power under bounded aspect ratio.",
+  "verification": "32,221 exact raw-mask and coefficient checks; 8,740 numerical assertions applying independent real-space sine/Fourier coordinates and verifying the asymptotic coefficient. Analytic band proof in sequential weak coupling; no separate referee.",
   "blockers": [
-    "Fixed-width-first weak coupling and a specially conditioned exterior; no joint logarithmic refinement or original-law weight bound.",
-    "The marked plaquette is not the full physically normalized stress trace. The inverse-5/2 moment and mass gap remain open."
+    "A conditional Wilson sheet, not actual weighted exterior sampling; model still passes the massless Maxwell comparator.",
+    "No joint width/coupling convergence, complete physical stress normalization, weighted trace moment or mass-gap proof."
   ],
-  "next_step": "Pivot away from extending the pinned-corridor rate. Test an actual-law bound on source-weighted low neutral transitions or ambient exterior means, with a discriminator absent from the widening Maxwell sheet.",
+  "next_step": "Test genuinely ambient weighted suppression after a fixed physical source normalization; do not optimize conditional sheet constants further.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-widened-sheet-slow-band.md",
-    "continuation/verify-wilson-widened-sheet-slow-band.mjs"
+    "continuation/2026-12-10-wilson-widened-sheet-source-charge.md",
+    "continuation/verify-wilson-widened-sheet-source-charge.mjs"
   ]
 }
