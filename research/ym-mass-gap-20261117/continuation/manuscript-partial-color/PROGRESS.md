@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Internal reconstruction and larger certified finite scope, December 10:** [Unequal nine-cut referee note](UNEQUAL-NINE-CUT-INTERNAL-REFEREE-2026-12-10.md) independently reconstructs the rank proof by a sparse-monomial Vandermonde argument and exact SU(2) recoupling, verifies the 433/648 equal-label ceiling at ratio 1/3, and uses actual spectator grades to recover exact ranks outside the old uniform margin. The new extension still needs its own review, and no all-cut rank or readiness upgrade follows.
+
 - **Exact unequal nine cuts:** [Mixed suffix rank](UNEQUAL-NINE-CUT-SUFFIX-RANK-2026-12-09.md) uses the prior arbitrary four-label three-point saturation to prove simultaneous additivity in the three true private suffixes. All six carriers may differ; the sufficient global margin is 2 min(n)−max(n)−3K≥4. Equal labels now reach cutoff ratio 1/3 along admissible sequences, where the inherited cubic twelve-cut result gives survivor upper bound 433/648. Frozen manuscript/readiness B and full-family exact rank unchanged.
 
 - **Repeated midpoint priority and scope:** [Primary-source audit and weighted extension](REPEATED-MIDPOINT-DISSEMINATION-PRIORITY-2026-12-09.md) cover varying face masks and overlap at the actual kinetic cut. The exact positive model separates single-mark laws (identical on every period) from repeated costs, even with identical unmarked dynamics and a bounded partition. No dense low-color deletion, typical neutral decay, separate referee or readiness upgrade.

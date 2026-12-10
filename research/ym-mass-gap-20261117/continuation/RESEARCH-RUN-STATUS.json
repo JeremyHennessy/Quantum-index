@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-09T23:44:35.997Z",
-  "finished_utc": "2026-12-09T23:47:31.887Z",
-  "base_commit": "51dd73e4858e39b800310e9ce87bef665402c65b",
+  "started_utc": "2026-12-09T23:59:43.614Z",
+  "finished_utc": "2026-12-10T00:03:01.138Z",
+  "base_commit": "b84147cceeaa4e8afac054619a754b89a71f1b93",
   "disposition": "advance",
-  "priority": "Track A C/D1: extend real-time locality to actual multi-time magnetic marks and test point-split products",
-  "summary": "Exact alias-root cancellation extends the fixed-width finite-period spatial bound to signed sums of time-shifted magnetic marks without bounding an imaginary-time conjugate operator. A symmetrized point split scaled by its actual one-step width converges to a local gradient-product multiplier on the fixed spatial graph; on a genuine compact Wilson square it has a nonzero physical transition even though its equal-time expression vanishes.",
-  "verification": "Internally checked the full original-period kernel and actual one-step graph-domain limit; 600 exact divided differences, 5320 complex kernel checks, 24 original-period pair integrations, 1080 Bessel checks, and 192 actual Wilson Galerkin point-split limits. Separate proof referee pending.",
+  "priority": "Track B B1/B2: independently reconstruct the unequal nine-cut rank and audit the actual private suffixes",
+  "summary": "The unequal nine-cut theorem and the equal 433/648 survivor ceiling at limiting cutoff 1/3 pass a different internal proof and actual Racah recoupling checks. A grade-aware rival-support cap certifies exact ranks outside the prior uniform margin, including a six-unequal-carrier rank of 861 and a second case in which the old certificate missed 46 directions.",
+  "verification": "Independent internal Vandermonde reconstruction; 820 arbitrary mixed recoupling ranks, 1400 actual suffix ranks, 636 two-prime explicit-example validations, 70713 graded blocks and 406924 independent checks of rival invisibility. The added grade-aware certificate still needs separate manuscript review.",
   "blockers": [
-    "The full selected electric and non-additive source is not identified with the tested pulse or compositional difference.",
-    "No graph-uniform control of the normalized long-period physical response or inverse-5/2 moment."
+    "Full mixed rank including all-split triples and other crossed pairs remains open; no priority or external review.",
+    "No physical energy conclusion, mass gap, or frozen manuscript/readiness change."
   ],
-  "next_step": "Identify which real point-split/ordered terms survive the selected scalar's exact calibration and source subtraction; seek a source-weighted estimate on those terms without collapsing them to equal time.",
+  "next_step": "Use the exact grade-aware supports to test one compatible all-split triple increment. Track A next: identify surviving literal point-split terms in the full source.",
   "evidence_paths": [
-    "continuation/2026-12-09-wilson-signed-time-pulses-and-point-split.md",
-    "continuation/verify-wilson-signed-time-pulses-and-point-split.py"
+    "continuation/manuscript-partial-color/UNEQUAL-NINE-CUT-INTERNAL-REFEREE-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-unequal-nine-cut-independent-reconstruction.py"
   ]
 }

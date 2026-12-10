@@ -154,3 +154,8 @@ See [December 5 theorem-level comparison](NONCENTRAL-MARKED-DELETION-PRIOR-ART-2
 ## Complete-cut plane jets and node defect — December 5
 
 [Full-family support certificate](FULL-MIXED-PLANE-JETS-AND-NODE-DEFECT-2026-12-05.md). The Segre cubic, its matching-plane divisor, and its ordinary nodes are classical, with linked primary literature in the geometry notes. Pair determinant powers and the Vandermonde coefficient pairing are also classical tools. The additional upper pair-degree support separation and the resulting near-threshold node module constraint for the simultaneous mixed sum are internally checked; no priority claim or relationship to physical gap is established.
+
+
+## Unequal nine-cut referee and grade-aware scope — December 10
+
+[Internal reconstruction](UNEQUAL-NINE-CUT-INTERNAL-REFEREE-2026-12-10.md): credits the [HMSV bracket ring](https://arxiv.org/abs/0909.3230), [DLMF Racah formula 34.4.2](https://dlmf.nist.gov/34.4.E2) and [arbitrary-spin recoupling](https://arxiv.org/pdf/1905.06346#page=6). The degree-aware monomial-window rank follows from elementary falling-factorial Vandermonde algebra; the six-carrier simultaneous private suffix and improved actual spectator cap are the quantitative distinctions under study. This is not a verified novelty or priority conclusion; the frozen manuscript is unchanged.
