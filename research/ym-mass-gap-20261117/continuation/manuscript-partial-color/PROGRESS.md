@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Growing-cut geometry, December 10:** [Compact pair-cut Hankel limit and a stronger all-cut condition](PAIR-CUT-HANKEL-ANGLE-2026-12-10.md). Near-common pair directions persist without overlap of the exact subspaces at linear cutoff. Counting only actual crossing incidences strengthens the smaller-window all-cut theorem; frozen manuscript and readiness B unchanged.
+
 - **Exact Brauer attribution and cubic extension, December 10:** [Compact group and Jacobi test](COMPACT-GROUP-CUBIC-ZERO-CUT-PRIORITY-2026-12-10.md) identifies the zero-pair projector and its spectrum with established Brauer traceless projection. The source-specific cubic evaluation extends beyond SU(2); adjoint SU(3) gives zero hook overlap and 7/22 rectangle overlap. Closest audited theorem distinguished; separate referee, originality and positive cutoffs remain open. Frozen paper and readiness B unchanged.
 
 - **All equal even labels at zero cutoff, December 10:** [Alternating principal angles](ALTERNATING-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) resolves the two alternating types against the whole pair union. The previously known spin-3 intersection has squared angles 1 and 1/25; all larger alternating labels are transverse. Combined with the symmetric result, the cross-projection norm decays as 1/(n+1), with exact parity-resolved constants. Two full independent-input Gram solves match; separate referee and priority remain open, as do the positive linear cutoff and physical gaps. Frozen manuscript unchanged.
