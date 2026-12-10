@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T22:14:54.362Z",
-  "finished_utc": "2026-12-10T22:17:02.326Z",
-  "base_commit": "5ba12b8dd3d56c1e4b015ca66e06c0b71fa603ec",
+  "started_utc": "2026-12-10T22:30:01.487Z",
+  "finished_utc": "2026-12-10T22:32:49.929Z",
+  "base_commit": "2f27cc6aab50145f0415dcccd3ea16be4531d29a",
   "disposition": "falsified",
-  "priority": "Track A C/D1: can the unsubtracted retained exterior mean be required to vanish through a physical collar?",
-  "summary": "A center-even holonomy test in the actual two-dimensional compact Wilson law proves a strictly positive fixed-area continuum lower bound on the unprojected source variance retained by any admitted collar, while the exact positive-frequency source weight vanishes. The one-cut prediction and full thermal plateau also have different large-area exponents.",
-  "verification": "Exact compact character projection, all-mode Bessel domination, 2,601 exact polynomial checks, 63 independent Bessel comparisons and 18 continuum diagnostics. Not an independent referee review.",
+  "priority": "Track A C/D1: does selecting nonzero momentum remove the original-period zero-frequency plateau without touching the native type of dynamical signal?",
+  "summary": "The same bare action mark in an actual four-dimensional compact anisotropic Wilson torus has exact Gibbs zero-frequency and positive excitation weight at the same nonzero momentum. The plateau survives small positive full spatial coupling by exact reflection degeneracy and a source-overlap inequality; momentum-only filtering cannot separate the two.",
+  "verification": "Full Gauss-space spectral argument, compact exact source matrix elements, explicit resolvent and Gibbs normalization bounds; 108 cyclotomic coefficients, 11,988 reflected faces, 599,031 parity pairs, 24 independent numerical Fourier and intensity checks; no separate referee.",
   "blockers": [
-    "The four-dimensional normalized source has genuinely noncommuting magnetic transitions; the two-dimensional commuting control does not price them.",
-    "Unrestricted exterior-mean covariance after the correct physical projection, inverse-5/2 and the dense threshold remain unpaid."
+    "The example is at a fixed regulator and anisotropic couplings, not the physically normalized isotropic stress.",
+    "Exact zero-frequency removal does not bound small positive frequency or near-null weight from the full interacting ensemble."
   ],
-  "next_step": "Test the actual original-period plateau-removed source through a retained cut without assuming that the physical spectral projection is a local cut operation.",
+  "next_step": "Pivot from the fixed comparators to a joint physical energy-and-momentum source estimate with the original period and complete thermal states; the next allocated manuscript batch should audit the actual rare-midpoint endpoint against primary prior art.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-single-cut-holonomy-plateau.md",
-    "continuation/verify-wilson-single-cut-holonomy-plateau.mjs"
+    "continuation/2026-12-10-wilson-nonzero-momentum-plateau.md",
+    "continuation/verify-wilson-nonzero-momentum-plateau.mjs"
   ]
 }
