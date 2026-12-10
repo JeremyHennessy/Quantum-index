@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T03:00:57.681Z",
-  "finished_utc": "2026-12-10T03:04:43.122Z",
-  "base_commit": "539b4630e949b0855cf729e2137229df912cfed0",
-  "disposition": "advance",
-  "priority": "Track A C/D1: same-normalization Wilson replica bridge for complete connected local-source covariance",
-  "summary": "Proved signed rank-weighted openings are dominated by a positively wired projected law without a frustration probability denominator. Slab parity turns that law into a normalized two-arc factor for the entire connected Wilson pairing, including exterior correlations and actual source weight. An exact compact two-link strip exhibits the strict gain over independent openings. No physical-scale estimate for actual wired strengths or complete signed stress is claimed.",
-  "verification": "Exact affine counts and finite monotone coupling, 3,033 signed hierarchy and direct Walsh checks, 166,947 completion-odds checks, 245 exact periodic arc checks, 80 compact Cartan calibrations and the signed-wiring counterexample. Separate proof referee pending.",
+  "started_utc": "2026-12-10T03:15:16.401Z",
+  "finished_utc": "2026-12-10T03:17:53.607Z",
+  "base_commit": "e47bdd2b20689b1bc516b22b835bf2f72fefa483",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test the typical source-weighted strength of the whole-section normalized replica comparison",
+  "summary": "Proved a uniform compact two-link thermal lower event for a genuine crossing coefficient using the exact Wilson score budget, four-corner tangent argument and same conditional normalization. At true transverse sections the coefficients accumulate extensively with exponentially high probability, including under the actual quadratic local-source weighting. Thus the wired upper factor tends to one; the true covariance itself is not bounded below.",
+  "verification": "Actual bounded-staple density and exact Haar likelihood proof; 16,000 each finite four-corner checks, tangent comparisons, and legal row choices, 14 independent score quadratures, 12,042 periodic geometry cases and 16 deterministic saturation controls. Separate proof referee pending.",
   "blockers": [
-    "Wiring can sum extensive transverse strengths or forget private spectator constraints; the original source-weighted typical bounded-seam law is unproved.",
-    "The full signed stress insertion and its inverse-5/2 physical spectral moment are not controlled."
+    "Whole-section wiring forgets private ranks and is now proved to saturate on typical original Wilson fields.",
+    "No complete signed stress-tail bound or physical spectral threshold."
   ],
-  "next_step": "Find a justified thinner rank cut or joint gauge alignment that retains the actual native source support and pays the weighted rare/wide seams. Do not reintroduce an aligned partition denominator.",
+  "next_step": "Change mechanism: keep original spectator constraints in any thin-cut parity estimate or derive a source-specific signed physical-frequency argument. Do not look for bounded whole-section strengths.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-wired-replica-bridge.md",
-    "continuation/verify-wilson-wired-replica-bridge.mjs"
+    "continuation/2026-12-10-wilson-wired-section-saturation.md",
+    "continuation/verify-wilson-wired-section-saturation.mjs"
   ]
 }
