@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T01:15:05Z",
-  "finished_utc": "2026-12-10T01:20:02.972Z",
-  "base_commit": "5632c98cafef160ca9ce38630890b69bcd93fe0e",
+  "started_utc": "2026-12-10T01:30:30Z",
+  "finished_utc": "2026-12-10T01:34:50.418Z",
+  "base_commit": "e14bf7fafa46336f39b513e7a671803e56c5a440",
   "disposition": "advance",
-  "priority": "Track A C/D1: ambient separator covariance and the complete signed low-Bohr weight",
-  "summary": "Proved a volume-independent bound for genuine compact Wilson plaquette-free interfaces, including multiple crossing routes: pointwise positivity of the unmarked twisted Gibbs kernel pays all charge patterns without a global heat-trace ratio. The result controls ambient covariance across the cut and variation of the separated positive Bohr measure, including arbitrarily high common energies. Magnetic crossings and the neutral spectrum remain open.",
-  "verification": "Proof with forward guard, absolute twisted-envelope and exact vacuum normalization; 3969 Haar/fusion, 324 multiport sector, 169 subdivision, 144 exact guard and 253 numerical Bessel comparisons. Separate proof referee pending.",
+  "priority": "Track A C/D1: active magnetic separator and surviving neutral return",
+  "summary": "Established relative original-period covariance and four-mode test control for genuine nonzero weak spatial crossings, at quadratic cost divided by one-step connector damping independent of the sizes and internal interactions of the sides. Two full-strength Wilson pulses give a nonseparable neutral conditional return at vanishing full-wrap charge. The homogeneous isotropic low-spectrum bound remains open.",
+  "verification": "Exact twisted Wilson integration, compact min-max and Schatten proof; 1788 exact rational block checks, 12960 exact Haar/character checks, 225 twisted finite-path checks, and 30 numerical contact cancellations. Separate proof referee pending.",
   "blockers": [
-    "Actual magnetic crossing plaquettes change the individually conserved charge patterns used here.",
-    "The retained all-trivial corridor sector can carry the whole neutral signal; no uniform absolute normalized envelope or inverse-5/2 moment bound."
+    "The weak continuous budget cannot be applied at isotropic Wilson crossing strength; short neutral returns must be controlled in the actual dense interface law.",
+    "The two-pulse nonseparability is pointwise conditional, not a typical-exterior bound or a mass-gap proof."
   ],
-  "next_step": "Find a relative substitute for the exact port-charge weight under genuine magnetic sector changes, retaining neutral propagation and a strictly physical source guard.",
+  "next_step": "Pursue a source-weighted bound or controlled resummation of typical multiple magnetic returns on a qualified physical-scale interface; keep the full normalized literal source and original thermal clock.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-bare-interface-screen.md",
-    "continuation/verify-wilson-bare-interface-screen.mjs"
+    "continuation/2026-12-10-wilson-magnetic-interface-return.md",
+    "continuation/verify-wilson-magnetic-interface-return.mjs"
   ]
 }
