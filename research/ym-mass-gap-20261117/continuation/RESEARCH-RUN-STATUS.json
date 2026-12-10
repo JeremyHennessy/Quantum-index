@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T21:59:24.648Z",
-  "finished_utc": "2026-12-10T22:02:23.041Z",
-  "base_commit": "437adf298ce61183e4976ca1b784a44aa79e3618",
-  "disposition": "advance",
-  "priority": "Track A D1: decide whether the new aligned Wilson source cancellation can pay more than order two",
-  "summary": "Exact compact Haar returns give a nonzero full-band coefficient: the co-varied action derivative in the actual anisotropic strip has a sharp linear cross-slope amplitude. Second inverse-frequency weight remains positive; higher moments diverge on that pair. This limits the alignment mechanism, not the native isotropic theory.",
-  "verification": "Exact link-parity proof, inclusion-exclusion and two independent positive quaternion cubatures; 6,174 face placements, 444 exact Haar integrals. Reused actual original-period partition and moving full-band bounds. Separate referee open.",
+  "started_utc": "2026-12-10T22:14:54.362Z",
+  "finished_utc": "2026-12-10T22:17:02.326Z",
+  "base_commit": "5ba12b8dd3d56c1e4b015ca66e06c0b71fa603ec",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: can the unsubtracted retained exterior mean be required to vanish through a physical collar?",
+  "summary": "A center-even holonomy test in the actual two-dimensional compact Wilson law proves a strictly positive fixed-area continuum lower bound on the unprojected source variance retained by any admitted collar, while the exact positive-frequency source weight vanishes. The one-cut prediction and full thermal plateau also have different large-area exponents.",
+  "verification": "Exact compact character projection, all-mode Bessel domination, 2,601 exact polynomial checks, 63 independent Bessel comparisons and 18 continuum diagnostics. Not an independent referee review.",
   "blockers": [
-    "The literal normalized isotropic stress still lacks an interacting source-weight bound at fixed physical scale.",
-    "The result is zero momentum and a fixed anisotropic comparison, not the native inverse-5/2 mass statistic or dense threshold."
+    "The four-dimensional normalized source has genuinely noncommuting magnetic transitions; the two-dimensional commuting control does not price them.",
+    "Unrestricted exterior-mean covariance after the correct physical projection, inverse-5/2 and the dense threshold remain unpaid."
   ],
-  "next_step": "Do not optimize further fixed strips. Test a direct Gibbs/retained-exterior bound for the native normalized stress that controls all common thermal energies, or a genuinely stronger macroscopic signed cancellation.",
+  "next_step": "Test the actual original-period plateau-removed source through a retained cut without assuming that the physical spectral projection is a local cut operation.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-aligned-ray-sharp-strip.md",
-    "continuation/verify-wilson-aligned-ray-sharp-strip.mjs"
+    "continuation/2026-12-10-wilson-single-cut-holonomy-plateau.md",
+    "continuation/verify-wilson-single-cut-holonomy-plateau.mjs"
   ]
 }
