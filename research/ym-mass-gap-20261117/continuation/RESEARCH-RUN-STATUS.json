@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T07:00:50Z",
-  "finished_utc": "2026-12-10T07:03:39.038Z",
-  "base_commit": "41705b3c847e721c660024480964a6fc0afa75c6",
-  "disposition": "falsified",
-  "priority": "C/D1: test whether thin magnetic changes preserve the actual fixed physical scalar stress",
-  "summary": "Closed the sparse-switch alternative using the verified original native source envelope. Quieting only two contiguous strips forces the literal normalized connected signal to zero at a nonzero intact anchor. A small positive-strength version and an exact coupling interpolation give a nonzero integrated signed restoring response, not an intact decay estimate.",
-  "verification": "Read pinned source back-transport and threshold definitions; analytically checked original-period probability density and centered derivative; undefined exact rational checks on undefined finite fixtures. No claim of independent referee or intact gap.",
+  "started_utc": "2026-12-10T07:14:58.500Z",
+  "finished_utc": "2026-12-10T07:18:41.248Z",
+  "base_commit": "0dee71d421b96ab0fd62a0f0ace546762fd03b25",
+  "disposition": "advance",
+  "priority": "C/D1: bound a genuinely interacting normalized spatial boundary response in the unchanged Wilson action",
+  "summary": "Proved a beta-times-area bound for the squared unsmoothed signed native cut gradient on tangentially separated patches. Both the uncentered force and the retained conditional normalization mean are paid by separated source anchors and a strictly controlled many-face rare term. No magnetic factors removed.",
+  "verification": "Analytic exact two-cut/orthogonal reflection and joint energy tail; undefined conditional probability identities in undefined exact fixtures, including undefined exceptional cases. No external referee.",
   "blockers": [
-    "No signed full-strength interacting exterior estimate or missing inverse-5/2 moment established.",
-    "The integrated restoring response does not bound the pointwise original coupling or certify a physical gap."
+    "No source-force estimate for central cut links over the tangential source projection.",
+    "No independently controlled physical-scale inverse metric or large-radius connected four-source rate; inverse-5/2 and physical mass gap open."
   ],
-  "next_step": "Pivot to direct original-law source overlap or a Wilson-specific signed scale relation without mandatory deleted windows, pairwise unsigned contraction, or assumed gap.",
+  "next_step": "Test a central mixed-force cancellation or a genuinely source-specific cut coercivity that does not feed back M_2 circularly.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-thin-magnetic-barrier.md",
-    "continuation/verify-native-thin-magnetic-barrier.mjs"
+    "continuation/2026-12-10-native-remote-cut-score.md",
+    "continuation/verify-native-remote-cut-score.mjs"
   ]
 }
