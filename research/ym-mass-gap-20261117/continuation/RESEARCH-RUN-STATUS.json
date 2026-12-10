@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T18:15:54.601Z",
-  "finished_utc": "2026-12-10T18:18:56.841Z",
-  "base_commit": "ea543549fa73c03aff6f36975ded5a456cff8c1b",
-  "disposition": "falsified",
-  "priority": "Track A: can a uniformly finite frozen cut span pay the full physically smeared source divergence?",
-  "summary": "The exact signed Gaussian rank/error formula disproves a generic bounded-rank exact closure. Every fixed rank leaves positive relative error for the original normalized positively smeared Maxwell signal at fixed physical separation. A growing Fourier span pays a controlled comparator residual without deleting low–high terms.",
-  "verification": "Direct weak divergence, Gaussian conditional independence, and paired-sign min-max proof; 1,344 exact Gaussian Wick checks, 392 mixed-inertia cases, and 192 patch Gram comparisons. Not independent referee review.",
+  "started_utc": "2026-12-10T18:30:33.337Z",
+  "finished_utc": "2026-12-10T18:35:06.264Z",
+  "base_commit": "fb808f628a8482d6e391d6d459b7af75ebd5b05b",
+  "disposition": "advance",
+  "priority": "Track A: test the force–source price of a broad original-law Wilson posterior without an assumed finite-dimensional closure",
+  "summary": "A product of exact compact Wilson strips forces a trace/entropy certificate growing linearly with the number of marked strips even for small fixed relative residual. The same actual law admits a radial weak flux with normalized force cost O(beta^-2) independently of the number of strips, including rare fields.",
+  "verification": "Weak-divergence and exact Gibbs proof; angular vs chord quadrature at five couplings, radial asymptotic cost checks and 560 positive-matrix comparisons. Internal, not outside referee.",
   "blockers": [
-    "This comparator does not establish the inertia, rank cost, or residual of the full signed compact Wilson stress.",
-    "The normalized Wilson inverse-5/2 moment, retained exterior covariance, and common physical threshold remain open."
+    "The fixed-dimensional strip symmetry and disjoint-product addition do not control connected noncollinear Wilson boundaries.",
+    "No result for the full fixed-physical normalized stress inverse-5/2 moment, exterior means, or common physical threshold."
   ],
-  "next_step": "Construct an actual signed Wilson residual estimate and charge its physical rank–entropy cost; prefer direct interacting control if either cost cannot be bounded.",
+  "next_step": "Pivot from generic trace rank to actual force–source cancellation in a connected noncollinear Wilson junction or to direct signed physical-window partial control.",
   "evidence_paths": [
-    "continuation/2026-12-10-frozen-direction-quadratic-source.md",
-    "continuation/verify-frozen-direction-quadratic-source.mjs"
+    "continuation/2026-12-10-compact-wilson-trace-debit-obstruction.md",
+    "continuation/verify-compact-wilson-trace-debit-obstruction.mjs"
   ]
 }
