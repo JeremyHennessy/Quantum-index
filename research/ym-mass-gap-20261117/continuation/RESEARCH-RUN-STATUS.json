@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T18:00:08.156Z",
-  "finished_utc": "2026-12-10T18:05:00.187Z",
-  "base_commit": "be85c90a94ebe761e0cea52fef9ab778db82bac5",
-  "disposition": "advance",
-  "priority": "Track B: reach genuinely new all-split matched hard rows above the one-cut sum-deficit cap",
-  "summary": "A parity-repaired actual triple invariant and its swapped cut fill the complete common hard cube, except at most q+1 rows in one parity. It improves the simultaneous twenty-cut lower certificate by 35 directions at n=40,K=10 and lowers quarter/one-third survivor ceilings to 1141/1536 and 127/216.",
-  "verification": "Characteristic-zero Cartan filtration and polynomial jet proof. Exact counts in 10,181 finite cases; 7,792 direct raw two-variable columns in two independent fields. Separate referee pending.",
+  "started_utc": "2026-12-10T18:15:54.601Z",
+  "finished_utc": "2026-12-10T18:18:56.841Z",
+  "base_commit": "ea543549fa73c03aff6f36975ded5a456cff8c1b",
+  "disposition": "falsified",
+  "priority": "Track A: can a uniformly finite frozen cut span pay the full physically smeared source divergence?",
+  "summary": "The exact signed Gaussian rank/error formula disproves a generic bounded-rank exact closure. Every fixed rank leaves positive relative error for the original normalized positively smeared Maxwell signal at fixed physical separation. A growing Fourier span pays a controlled comparator residual without deleting low–high terms.",
+  "verification": "Direct weak divergence, Gaussian conditional independence, and paired-sign min-max proof; 1,344 exact Gaussian Wick checks, 392 mixed-inertia cases, and 192 patch Gram comparisons. Not independent referee review.",
   "blockers": [
-    "The small exceptional parity, full unprojected mixed rank, unequal labels, and novelty remain open.",
-    "No implication for transfer energies or the mass gap."
+    "This comparator does not establish the inertia, rank cost, or residual of the full signed compact Wilson stress.",
+    "The normalized Wilson inverse-5/2 moment, retained exterior covariance, and common physical threshold remain open."
   ],
-  "next_step": "Target physical projections outside the filled hard cube or close the remaining exceptional parity in one common filtration; keep Track A primary.",
+  "next_step": "Construct an actual signed Wilson residual estimate and charge its physical rank–entropy cost; prefer direct interacting control if either cost cannot be bounded.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-ALL-SPLIT-HARD-CUBE-FILLING-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-two-all-split-hard-cube-filling.js"
+    "continuation/2026-12-10-frozen-direction-quadratic-source.md",
+    "continuation/verify-frozen-direction-quadratic-source.mjs"
   ]
 }
