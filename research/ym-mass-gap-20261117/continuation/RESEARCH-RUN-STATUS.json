@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T11:15:28.216Z",
-  "finished_utc": "2026-12-10T11:20:19.651Z",
-  "base_commit": "2670b1f09a0d91cd4d6255152b5cba2fe180e500",
-  "disposition": "advance",
-  "priority": "Track B: exact symmetric zero-cut geometry of the actual pair/triple quotient",
-  "summary": "Derived both exact principal angles for every positive equal highest weight divisible by four from one equilateral 6j and the complete one-cup frame, analytically recovering the ten-direction increment.",
-  "verification": "493,904 exact assertions; independent-input fraction-free full pair projection at n=4,8 and Racah factorial input through n=16. No external or separate mathematical referee.",
+  "started_utc": "2026-12-10T11:30:28.414Z",
+  "finished_utc": "2026-12-10T11:35:04.554Z",
+  "base_commit": "fc42ebada91f3cacaeb25be5e99cc80f3edba0c3",
+  "disposition": "falsified",
+  "priority": "Track A D1: no precision-only inference for the actual forward annular stress test",
+  "summary": "Proved inverse-square-root cone-endpoint resolution and a quantitatively sharp positive shell ambiguity. Local charge-generating free-scalar controls retain all original-period occupations and hide order-delta forward weight from exact early and exponentially close remaining lags at a fixed physical momentum.",
+  "verification": "2,585 exact clock, positivity and higher-lag assertions plus 274 quantitative shell and original-period oscillator tests; no separate referee.",
   "blockers": [
-    "Originality unresolved beyond the checked Brauer, Weingarten and tetrahedral comparisons.",
-    "Positive linear cutoff, unequal full mixed angles, and physical gap remain open."
+    "The reduced clock needs genuinely weighted native spacelike leakage control.",
+    "Forward interacting mixed tube beyond Ward, first missing inverse moment and common gap remain unproved."
   ],
-  "next_step": "Return to Track A forward mixed stress-shell suppression; schedule a separate proof review and check closer spin-network principal-angle predecessors.",
+  "next_step": "Pivot to a Wilson-specific signed anisotropy/contact or source-weighted inequality retaining actual forward weight and exterior means; do not optimize the inverse clock again.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/SYMMETRIC-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-symmetric-zero-cut-principal-angles.mjs"
+    "continuation/2026-12-10-cone-endpoint-clock-obstruction.md",
+    "continuation/verify-cone-endpoint-clock-obstruction.mjs"
   ]
 }
