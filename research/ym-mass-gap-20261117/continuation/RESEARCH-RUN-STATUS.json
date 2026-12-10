@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T11:44:59.422Z",
-  "finished_utc": "2026-12-10T11:49:40.814Z",
-  "base_commit": "c3d113ab52d6087e877bc65846f5519c607fc974",
-  "disposition": "advance",
-  "priority": "Track A C/D1: dense original Wilson anisotropy variation with a separated normalized source",
-  "summary": "A four-dimensional parity mask exactly partitions all plaquettes into independent conditional stars on even pages, yielding the full retained loop action. Exact SU(2) staple scores give an O(beta^-2) error against a separated native source for physically smeared thermal action coefficients, with both original mean terms retained.",
-  "verification": "56,262 exact incidence, seam and quaternion assertions, and 120 radial/conditional numerical checks; a separate mathematical referee remains open.",
+  "started_utc": "2026-12-10T11:59:28.560Z",
+  "finished_utc": "2026-12-10T12:03:09.803Z",
+  "base_commit": "8f7985517c9c624a5f082dc1e23ab4e4bd255d86",
+  "disposition": "falsified",
+  "priority": "Track A B/C/D1: test coarse replacement of actual dense compact Wilson innovations",
+  "summary": "The exact compact retained law fails any small fitted dictionary replacement for the discarded radii in joint total variation at fixed physical volume. Geometry, gauge covariance and an actual squared native-source weight are retained.",
+  "verification": "95,792 exact geometry/grid assertions and 260 numerical tilted-density and Hellinger checks. Analytic conditional anti-concentration and Wilson joint moments supply the proof. No separate referee.",
   "blockers": [
-    "Retained loop correlations and coherent neutral exterior propagation remain unbounded.",
-    "The comparator is an affine action leg, not a proof of identification to the second normalized native stress endpoint.",
-    "Actual forward mixed spectral tube, inverse-5/2 moment and common gap remain open."
+    "Does not bound the signed observable in the exact retained marginal or establish physical decay.",
+    "Source matching, interacting forward annulus, first missing inverse moment and common gap remain open."
   ],
-  "next_step": "Bound the original retained loop covariance or identify the paid native component of this anisotropy score before attacking the physical forward shell.",
+  "next_step": "Use the exact retained loop action and a source-specific covariance estimate; do not repeat small-dictionary or uniform joint-closeness approximations.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-dense-anisotropy-score.md",
-    "continuation/verify-wilson-dense-anisotropy-score.mjs"
+    "continuation/2026-12-10-wilson-dense-radius-dictionary-obstruction.md",
+    "continuation/verify-wilson-dense-radius-dictionary-obstruction.mjs"
   ]
 }
