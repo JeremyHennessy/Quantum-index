@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Symmetric zero-cut angles, December 10:** [Exact principal angles](SYMMETRIC-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) computes both squared overlap values against the full pair union for positive equal n divisible by four. At n=4 they are 4/147 and 3/14. Prior rank credited; separate referee, novelty and positive-cutoff generalization unresolved.
+
 - **Opposite crossings, December 10:** [Staircase increment](OPPOSITE-CROSS-STAIRCASE-2026-12-10.md) proves the old ordinary rectangle is already filled and adds two compatible new rank contributions using wider actual tests with different private rows. Survivor upper bounds within this construction: 1237/1536 at quarter cutoff (not the stronger separate reviewed bound) and 431/648 at ratio 1/3. Separate referee and originality remain open; frozen manuscript/readiness B unchanged.
 
 - **Internal reconstruction and larger certified finite scope, December 10:** [Unequal nine-cut referee note](UNEQUAL-NINE-CUT-INTERNAL-REFEREE-2026-12-10.md) independently reconstructs the rank proof by a sparse-monomial Vandermonde argument and exact SU(2) recoupling, verifies the 433/648 equal-label ceiling at ratio 1/3, and uses actual spectator grades to recover exact ranks outside the old uniform margin. The new extension still needs its own review, and no all-cut rank or readiness upgrade follows.
