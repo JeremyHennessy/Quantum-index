@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T02:30:14.222Z",
-  "finished_utc": "2026-12-10T02:34:03.505Z",
-  "base_commit": "4dd3060f1bfe2b01d7f53cae706c825c2afc9526",
+  "started_utc": "2026-12-10T02:45:44.765Z",
+  "finished_utc": "2026-12-10T02:48:06.519Z",
+  "base_commit": "4191334ec2c3d12feb52bff17d4b107f510d2482",
   "disposition": "advance",
-  "priority": "Track B: exact projected rank of both complete opposite soft cuts and actual simultaneous fourteen-cut lower bound",
-  "summary": "Proved the doubly truncated chart is faithful on the true hard matched rows and simultaneously diagonalized both full opposite soft ranges. The resulting exact fixed-grade rank strengthens the fourteen-cut certificate and gives equal-label all-cut survivor limsup ceilings 393/512 at quarter cutoff and 43/72 at one-third, without a physical energy or originality claim.",
-  "verification": "Characteristic-zero Clebsch–Gordan and binomial proof; 104 two-arm chart matrices, 40 each genuine independent polarized soft and hard matrices, 1,296 modular minors, 7,846 exact finite counts and 12,995,048 summands. Separate proof referee and broader priority remain pending.",
+  "priority": "Track A C/D1: actual thermal mismatch and marginal normalization at a full-strength shared Wilson junction",
+  "summary": "Proved a uniform one-link conditional thermal mismatch event on alternating genuine bonds, then an exponential clock-length suppression of the aligned-reference likelihood under the actual Wilson law and under the normalized cut-reference law. The exact marginal denominator is itself exponentially small, falsifying the order-one-denominator shortcut; no physical source decay is inferred.",
+  "verification": "Nonperturbative bounded-staple Haar cap argument, compact SU(2) relative angle and conditional moment iteration; 14,000 each relative frames, chord bounds, cap centers and cap points, 285 exact dependent-event recursions and 20 returned Gaussian controls. Separate formal referee pending.",
   "blockers": [
-    "The other mixed cuts and their overlap in the actual quotient remain open; this is not the exact all-cut rank.",
-    "Frozen manuscript/readiness B and the physical normalized stress-trace obstruction are unchanged."
+    "The bound is on a relative local conditional partition with an equally vanishing reference normalization, not on complete normalized signed two-marker covariance.",
+    "Physical inverse-5/2 trace moment and dense-family threshold remain open."
   ],
-  "next_step": "Independently referee the exact joint projection and separate prior-art implications; identify the new rank of an actual all-split triple or a third opposite family only in a compatible global quotient. Track A returns to source-weighted typical neutral propagation.",
+  "next_step": "Use a same-normalization connected or centered conditional estimate retaining both true exterior means; do not attempt to turn raw aligned-reference suppression into physical decay.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/OPPOSITE-CROSS-FULL-HARD-RANK-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-opposite-cross-full-hard-rank.mjs"
+    "continuation/2026-12-10-wilson-typical-junction-mismatch.md",
+    "continuation/verify-wilson-typical-junction-mismatch.mjs"
   ]
 }
