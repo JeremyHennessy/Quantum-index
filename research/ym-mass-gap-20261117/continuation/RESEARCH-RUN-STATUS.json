@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T17:45:25.193Z",
-  "finished_utc": "2026-12-10T17:50:31.416Z",
-  "base_commit": "7c79b7ee83c0eb74c886fce493728c93cb07d9bf",
+  "started_utc": "2026-12-10T18:00:08.156Z",
+  "finished_utc": "2026-12-10T18:05:00.187Z",
+  "base_commit": "be85c90a94ebe761e0cea52fef9ab778db82bac5",
   "disposition": "advance",
-  "priority": "Track A C/D1: price rough source-weighted force directions under the complete actual Wilson cut without a derivative of the test field",
-  "summary": "A dimension-free conditional exponential determinant bounds the sum of both true slab force forms. Arbitrary measurable test fields supported in a frozen-frame preconditioner pay effective rank and conditional relative entropy. An actual compact bridge verifies sharp linear entropy necessity.",
-  "verification": "Exact Haar change, conditional independence, Gaussian integral solely as a test transform, entropy chain rule, and ambient compact rare-event asymptotics. 2,023 exact variance identities, 6,000 numerical entropy comparisons, and 45 compact integration checks. No external referee.",
+  "priority": "Track B: reach genuinely new all-split matched hard rows above the one-cut sum-deficit cap",
+  "summary": "A parity-repaired actual triple invariant and its swapped cut fill the complete common hard cube, except at most q+1 rows in one parity. It improves the simultaneous twenty-cut lower certificate by 35 directions at n=40,K=10 and lowers quarter/one-third survivor ceilings to 1141/1536 and 127/216.",
+  "verification": "Characteristic-zero Cartan filtration and polynomial jet proof. Exact counts in 10,181 finite cases; 7,792 direct raw two-variable columns in two independent fields. Separate referee pending.",
   "blockers": [
-    "A full physical-scale weak divergence field with jointly bounded effective rank and entropy is not established.",
-    "No control of the surviving covariance of exterior means or normalized 4D stress forward-shell size follows without that inequality."
+    "The small exceptional parity, full unprojected mixed rank, unequal labels, and novelty remain open.",
+    "No implication for transfer energies or the mass gap."
   ],
-  "next_step": "Build or falsify an actual frozen-frame low effective-rank weak divergence witness for the retained neutral source in original physical units.",
+  "next_step": "Target physical projections outside the filled hard cube or close the remaining exceptional parity in one common filtration; keep Track A primary.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-cut-force-entropy-debit.md",
-    "continuation/verify-native-cut-force-entropy-debit.js"
+    "continuation/manuscript-partial-color/TWO-ALL-SPLIT-HARD-CUBE-FILLING-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-two-all-split-hard-cube-filling.js"
   ]
 }
