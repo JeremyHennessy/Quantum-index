@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T03:45:09.049Z",
-  "finished_utc": "2026-12-10T03:48:24.860Z",
-  "base_commit": "edcd11d1cfe62a293679f4d08d711857f06e26de",
-  "disposition": "advance",
-  "priority": "Track B: independent internal proof review and theorem-level priority comparison of the equal-label opposite-cross hard rank",
-  "summary": "The true two-cut projection and simultaneous fourteen-cut lower rank pass an independent internal proof. A multiplicity-of-root Vandermonde argument replaces the original binomial minor; direct recoupling checks reproduce the cutoff-dependent rank and the nonzero deficit. Equal-label ceilings remain 393/512 and 43/72. No exact all-cut rank, external priority or mass-gap claim.",
-  "verification": "Checked actual hard-projection faithfulness and common nine-cut isolation; 24 direct two-prime coupling matrices with 71,872 overlaps, 1,166 adjacent orthogonality checks, 9,369 finite cutoff pairs and 1,273,192 spectator grades. Checked theorem-level overlap with Fuchs–Jarvis–Rudolph–Schmidt, Howard–Millson–Snowden–Vakil and Gessel–Viennot. Internal review only.",
+  "started_utc": "2026-12-10T03:59:23.264Z",
+  "finished_utc": "2026-12-10T04:02:20.071Z",
+  "base_commit": "b783c176dcd8f1439aabb1fc65676ab326397a2c",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test exact positive site-incidence connections before any slab wiring",
+  "summary": "Uniform local gauge-orbit nonvanishing plus a finite-range planar contour estimate make even the unwired color-incidence positive connection tend to one under actual quadratic gauge-invariant source weighting on comparable physical tori. This invalidates unsigned projected connectivity as a decay mechanism in unfixed gauges, without a lower bound on signed Wilson covariance.",
+  "verification": "Exact quaternion center-Fourier and compact analytic small-ball proof; actual finite positive graph lower coupling and dual cut estimate. Checked 300 exact quaternion inputs, 2,400 center assignments, 1,800 two-row coefficients, 416 face conflicts, 2,896 cuts and 5,398 dual trails. Separate referee pending.",
   "blockers": [
-    "Other actual soft cuts may contribute to the established hard deficit; joint full rank and unequal extension are unknown.",
-    "Scientific priority audit incomplete; readiness B.",
-    "The physical stress moment and common gap remain open."
+    "No signed source-weighted control of retained neutral exterior or complete low-frequency stress.",
+    "No inverse-5/2 stress moment or common gap."
   ],
-  "next_step": "Track A remains primary: test actual sign cancellations at the surviving shared Wilson exterior. For Track B aim at the remaining hard deficit with one other genuine cut, preserving a single simultaneous quotient.",
+  "next_step": "Change mechanism: derive a direct signed physical-frequency estimate or an actual signed cancellation that retains the exact private constraints. Preserve Track B and its verified manuscript rank.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/OPPOSITE-CROSS-FULL-HARD-RANK-INTERNAL-REVIEW-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-opposite-cross-direct-overlaps.mjs"
+    "continuation/2026-12-10-wilson-incidence-orbit-saturation.md",
+    "continuation/verify-wilson-incidence-orbit-saturation.mjs"
   ]
 }
