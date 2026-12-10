@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T10:00:50.955Z",
-  "finished_utc": "2026-12-10T10:05:36.981Z",
-  "base_commit": "041e1b05e4f27cc4ff38afde264ee63171cde964",
+  "started_utc": "2026-12-10T10:15:48.295Z",
+  "finished_utc": "2026-12-10T10:19:18.695Z",
+  "base_commit": "b4ce56c980eeaaa9bc458da903bec20ec52337f6",
   "disposition": "advance",
-  "priority": "Track B: independently reconstruct zero-cut simultaneous pair/triple spin rank and theorem-level attribution",
-  "summary": "Replaced the exceptional spin-3 rank fixture by a closed analytic proof: the exact missing five-dimensional part is one symmetric-group hook. A chosen triple leaves squared norm 24/35 outside all pair cuts, and the analogous higher alternating cases lose no triple direction. Distinguished established double-form,  permutation and contraction results from this mixed-space argument.",
-  "verification": "Analytic central-element Gram, Hodge and primitive projection; exact fixtures for 17 Pieri extensions, 150 signed transposition actions, 4 weight multiplicities, 161 primitive coefficient positions and 110 inequality instances. Separate referee and priority remain open.",
+  "priority": "Track A D1/C: vacuum-preserving kinematic rejection and surviving two-particle thermal cone response",
+  "summary": "The closed future cone preserves all reconstructed vacuum weight and rejects same-mass single-particle scattering. In the gapped massive Gaussian control a fixed quartic local mark has a positive two-particle residual on that cone, with exact joint asymptotic exp(-2mB) B^(-7/2) omega^3 after smearing and a sharp resolved inverse-seven cooling schedule. The interacting native estimate is not established.",
+  "verification": "Exact on-shell and lattice velocity arguments; full Gaussian Wick and two-body phase calculation; independent 48 invariant-mass quadratures and 4800 lattice velocity checks. No separate referee.",
   "blockers": [
-    "Linear positive cutoff and full-family mixed rank remain open.",
-    "The native physical stress moment and common mass gap remain open."
+    "Joint Wilson spectral convergence to the closed cone with a controlled boundary collar is not established.",
+    "Surviving interacting neutral thermal and native inverse-5/2 stress estimates and dense physical threshold remain open."
   ],
-  "next_step": "Return to Track A on channel-specific normalized Wilson stress; use this zero-cut symmetry explanation only as representation theory, not physical energy evidence.",
+  "next_step": "Advance the joint ordered space-time spectral test for the original normalized Wilson source, preserving the light-cone boundary and assessing the actual surviving thermal residual.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ZERO-CUT-HOOK-DOUBLE-FORM-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-zero-cut-hook-double-form.mjs"
+    "continuation/2026-12-10-massive-quartic-cone-thermal.md",
+    "continuation/verify-massive-quartic-cone-thermal.mjs"
   ]
 }
