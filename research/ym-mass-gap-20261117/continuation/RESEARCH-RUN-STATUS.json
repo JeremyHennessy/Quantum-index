@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T09:45:36.290Z",
-  "finished_utc": "2026-12-10T09:49:32.980Z",
-  "base_commit": "cd444bffe17eaa2ada418a38e604945b2d0a2ecb",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: true original-period neutral source after exact scalar return subtraction",
-  "summary": "Proved a dimension-free lower and upper comparison: separated populated soft windows force order-epsilon-squared complementary first-return weight below C epsilon, even after exact complete-source scalar Schur subtraction. Two literal plaquette couplings realize both windows in the full original-period anisotropic Wilson control with positive vacuum gap.",
-  "verification": "Analytic unconditional weighted resolvent inequality; 4116 exact face toggles, 192 direct weighted rational resolvent checks, 1792 cross pairs and 32 closed two-atom checks. No separate referee.",
+  "started_utc": "2026-12-10T10:00:50.955Z",
+  "finished_utc": "2026-12-10T10:05:36.981Z",
+  "base_commit": "041e1b05e4f27cc4ff38afde264ee63171cde964",
+  "disposition": "advance",
+  "priority": "Track B: independently reconstruct zero-cut simultaneous pair/triple spin rank and theorem-level attribution",
+  "summary": "Replaced the exceptional spin-3 rank fixture by a closed analytic proof: the exact missing five-dimensional part is one symmetric-group hook. A chosen triple leaves squared norm 24/35 outside all pair cuts, and the analogous higher alternating cases lose no triple direction. Distinguished established double-form,  permutation and contraction results from this mixed-space argument.",
+  "verification": "Analytic central-element Gram, Hodge and primitive projection; exact fixtures for 17 Pieri extensions, 150 signed transposition actions, 4 weight multiplicities, 161 primitive coefficient positions and 110 inequality instances. Separate referee and priority remain open.",
   "blockers": [
-    "The scalar elimination is not physical channel-resolved irreducibility or a native stress bound.",
-    "The normalized inverse-5/2 moment and dense physical threshold remain open."
+    "Linear positive cutoff and full-family mixed rank remain open.",
+    "The native physical stress moment and common mass gap remain open."
   ],
-  "next_step": "Pivot from scalar first-return subtraction to a channel-specific test or native fixed-physical bound. Retain actual source overlaps and common energies.",
+  "next_step": "Return to Track A on channel-specific normalized Wilson stress; use this zero-cut symmetry explanation only as representation theory, not physical energy evidence.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-two-band-source-return.md",
-    "continuation/verify-wilson-two-band-source-return.mjs"
+    "continuation/manuscript-partial-color/ZERO-CUT-HOOK-DOUBLE-FORM-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-zero-cut-hook-double-form.mjs"
   ]
 }
