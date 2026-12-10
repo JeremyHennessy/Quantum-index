@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T12:14:56.300Z",
-  "finished_utc": "2026-12-10T12:18:25.536Z",
-  "base_commit": "99bd63e80dd7ce67c70b3a863eda89017750c89b",
+  "started_utc": "2026-12-10T12:30:11.474Z",
+  "finished_utc": "2026-12-10T12:34:18.280Z",
+  "base_commit": "8dd4f9a515cd66be940875d9df726209d6f012e7",
   "disposition": "advance",
-  "priority": "Track A B/C: physically accurate retained-loop action and signed interaction obstruction",
-  "summary": "Retaining O(beta) exact Bessel factors gives logarithmic polynomial degree and arbitrary mesh-power full-volume likelihood and score control for the genuine once-decimated Wilson law. Positive mixtures of linear loop energies cannot match its thermal log curvature.",
-  "verification": "8,073 exact rational factor identities and 110 independent-input numerical root, derivative and concavity checks; no separate mathematical referee.",
+  "priority": "Track B: complete even-label zero-cut pair/triple overlap and compare prior theorems",
+  "summary": "Two exact alternating isotypic overlaps reduce to one signed tetrahedral invariant, with the spin-3 exception and quantified asymptotic transversality. Together with the symmetric theorem this gives all equal even labels at zero cutoff.",
+  "verification": "969,755 exact assertions: complete independent-input bracket Gram projections at n=6 and 10; signed Racah arithmetic through n=22 in the alternating class. Standard prior theorems identified; no separate scientific referee.",
   "blockers": [
-    "Connected covariance under the retained signed interactions is unpaid; density comparison alone cannot establish decay.",
-    "No proof of iterated elimination, native forward mixed-shell control, inverse-5/2 moment or common mass gap."
+    "Positive linear cutoff angles/rank and scientific originality remain unestablished; frozen manuscript and readiness B unchanged.",
+    "No new interacting physical bound, inverse-5/2 stress moment, or Yang–Mills mass gap."
   ],
-  "next_step": "Derive a source-specific signed retained-loop covariance estimate rather than optimize the already sufficient one-step approximation.",
+  "next_step": "Resume Track A on the actual retained interacting-loop connected covariance. For Track B, test a genuinely mixed positive-cutoff mechanism or complete a directly overlapping prior-art comparison.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-retained-bessel-hybrid.md",
-    "continuation/verify-wilson-retained-bessel-hybrid.mjs"
+    "continuation/manuscript-partial-color/ALTERNATING-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-alternating-zero-cut-principal-angles.mjs"
   ]
 }

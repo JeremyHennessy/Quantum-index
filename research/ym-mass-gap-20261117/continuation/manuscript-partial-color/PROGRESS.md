@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **All equal even labels at zero cutoff, December 10:** [Alternating principal angles](ALTERNATING-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) resolves the two alternating types against the whole pair union. The previously known spin-3 intersection has squared angles 1 and 1/25; all larger alternating labels are transverse. Combined with the symmetric result, the cross-projection norm decays as 1/(n+1), with exact parity-resolved constants. Two full independent-input Gram solves match; separate referee and priority remain open, as do the positive linear cutoff and physical gaps. Frozen manuscript unchanged.
+
 - **Symmetric zero-cut angles, December 10:** [Exact principal angles](SYMMETRIC-ZERO-CUT-PRINCIPAL-ANGLES-2026-12-10.md) computes both squared overlap values against the full pair union for positive equal n divisible by four. At n=4 they are 4/147 and 3/14. Prior rank credited; separate referee, novelty and positive-cutoff generalization unresolved.
 
 - **Opposite crossings, December 10:** [Staircase increment](OPPOSITE-CROSS-STAIRCASE-2026-12-10.md) proves the old ordinary rectangle is already filled and adds two compatible new rank contributions using wider actual tests with different private rows. Survivor upper bounds within this construction: 1237/1536 at quarter cutoff (not the stronger separate reviewed bound) and 431/648 at ratio 1/3. Separate referee and originality remain open; frozen manuscript/readiness B unchanged.
