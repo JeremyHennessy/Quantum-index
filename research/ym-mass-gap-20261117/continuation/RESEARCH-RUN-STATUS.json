@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T08:44:26.615Z",
-  "finished_utc": "2026-12-10T08:47:06.656Z",
-  "base_commit": "ef17e399a279fbb9a929d16979430c7810850f5c",
+  "started_utc": "2026-12-10T08:59:44.835Z",
+  "finished_utc": "2026-12-10T09:05:15.395Z",
+  "base_commit": "400fc1f17d13aa5b56fcfcf506970e7a6807b7be",
   "disposition": "advance",
-  "priority": "Track A C/D1: integrated covariance form of the full interacting Wilson cut",
-  "summary": "Used the actual two-slab cut marginal and weighted integration to bound the conditional entering-force covariance for all smooth cut tangent fields without a trace factor or a rare remainder. An exact compact opposite-endpoint bridge has β/4 pointwise conditional variance after the scaling, separating the form estimate from a uniform pointwise bound.",
-  "verification": "Analytic conditional Hessian and weighted covariant integration proof, 96 exact vector and 96 fixed-direction Laurent-coefficient cases, 27,954 exact four-dimensional plaquette incidences, and a closed-form SU(2) Haar variance. No external referee.",
+  "priority": "Track B: actual mixed pair and triple rank throughout a growing low-color window",
+  "summary": "Added all ten physical triple-cut ranges to the exact fifteen-pair span without double counting for a growing sub-square-root cutoff and an explicit positive square-root window. Classified every zero-cutoff rank, including five overlapping dimensions at n=6.",
+  "verification": "Exact partial-trace and block Gram proof; 2,385 actual bracket columns, 1,269,145 initial sparse coefficients, complete rational elimination at n=3,6, and 40,218 exact matching/orientation/partial-trace checks. No independent external review.",
   "blockers": [
-    "No source-tailored physical-scale inverse bound on the actual complete cut or interacting suppression of its slowest neutral modes.",
-    "Full normalized stress inverse-5/2 moment and common physical mass gap remain open."
+    "The larger linear quarter cutoff and full original theorem priority remain unresolved.",
+    "No conclusion on physical energies, the trace moment or the mass gap."
   ],
-  "next_step": "Try the actual selected-source weighted divergence equation with a physically priced flux, or pivot to a signed spectral comparison rather than a uniform pointwise force bound.",
+  "next_step": "Return to the primary exact signed Wilson response; for manuscript, test if the representation-specific cross norm can beat general shared-leg bounds without discarding mixed relations.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-wilson-cut-form.md",
-    "continuation/verify-native-wilson-cut-form.mjs"
+    "continuation/manuscript-partial-color/FULL-CUT-GROWING-LOW-COLOR-RANK-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-zero-and-growing-low-cut-rank.mjs"
   ]
 }
