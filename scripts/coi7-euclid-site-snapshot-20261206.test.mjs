@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {deriveCurrentEuclidRegistry} from './coi7-euclid-site-snapshot-20261206.mjs';
+const data=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const blob=b=>createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+String.fromCharCode(0)),b])).digest('hex');
+const archivePath='research/COI0_OBSERVATORY_AND_RELEASE_CENSUS_2026-10-30.json';
+const receiptPath='research/COI4_EUCLID_DR1_FOUNDATION_DELIVERY_2026-11-12.json';
+const historical='docs/observatory-registry.json';
+const live='docs/observatory-registry-current-2026-12-06.json';
+const archive=data(archivePath),receipt=data(receiptPath),current=data(live);
+const copy=x=>JSON.parse(JSON.stringify(x));
+test('Historical archive and achieved-source receipt are byte immutable',()=>{
+  assert.equal(blob(fs.readFileSync(archivePath)),'f4f600632a852f21daea3cacb9e66e9c889ae9d2');
+  assert.equal(blob(fs.readFileSync(historical)),'f4f600632a852f21daea3cacb9e66e9c889ae9d2');
+  assert.equal(blob(fs.readFileSync(receiptPath)),'091482eabf68bb21a28ad193a2972ab949fb321b');
+  assert.equal(archive.releases.find(r=>r.id==='euclid-dr1-foundation').access,'planned-no-observational-products');
+});
+test('Current data matches the exact bounded source-qualified projection',()=>{
+  assert.deepEqual(current,deriveCurrentEuclidRegistry(archive,receipt,'2026-12-06'));
+  assert.equal(current.reviewedAt,'2026-10-30','Other 29 programmes retain historical review day');
+  assert.equal(current.currentStatusRevision.reviewedAt,'2026-12-06');
+  assert.equal(current.publicationStatus,'RESEARCH_ONLY_NOT_RUNTIME');
+  const rel=current.releases.find(r=>r.id==='euclid-dr1-foundation');
+  assert.equal(rel.access,'public-observational-products');
+  assert.equal(rel.availableOn,'2026-11-12');
+  assert.equal(rel.claimReviewStatus,'discovery-metadata-only');
+  assert.equal(current.milestones.find(m=>m.id==='euclid-dr1-foundation-2026').confirmedActual,true);
+  assert.equal(current.currentStatusRevision.scientificEvidencePromoted,false);
+  assert.equal(current.currentStatusRevision.completeReleaseState,'future-not-confirmed');
+  assert.ok(rel.reviewNotes.includes('not independently verified'));
+  const ids=new Set(current.sources.map(s=>s.id));
+  assert.equal(ids.size,current.sources.length);
+  for(const r of current.releases)for(const id of r.sourceIds)assert.ok(ids.has(id));
+  for(const m of current.milestones)for(const id of m.sourceIds)assert.ok(ids.has(id));
+  assert.equal(archive.programmes.find(p=>p.id==='euclid').reviewNote,'Q2 public; DR1 Foundation scheduled, not completed.');
+  assert.deepEqual(current.programmes,archive.programmes.map(p=>p.id==='euclid'?{
+    ...p,reviewNote:'Q2 public; DR1-Foundation released 12 Nov 2026; DR1 Complete expected mid-2027.'
+  }:p));
+  assert.deepEqual(current.studies,archive.studies);
+});
+test('Exactly one approved Observatory JS DATA_URL line changes, no renderer/layout drift',()=>{
+  const next='const DATA_URL="./observatory-registry-current-2026-12-06.json";';
+  const prev='const DATA_URL="./observatory-registry.json";';
+  const js=fs.readFileSync('docs/observatory-explorer.js','utf8');
+  assert.equal(js.split(next).length,2);
+  assert.equal(blob(Buffer.from(js.replace(next,prev))),'a20087a0b41ffc174e7740c59f2f23a61510bf2e');
+  assert.equal(blob(fs.readFileSync('docs/observatory-explorer.css')),'d037f93c0a9063c5617e1e11870d4daf066313fb');
+  assert.equal(blob(fs.readFileSync('docs/observatory-explorer.html')),'254f8f27bd0f49379525466d2b50d7058954261b');
+});
+test('Fabricated delivery, fake new cosmology, wrong historic state and expired review horizon fail closed',()=>{
+  assert.throws(()=>deriveCurrentEuclidRegistry(archive,receipt,'2026-12-07'),/fail-closed/);
+  assert.throws(()=>deriveCurrentEuclidRegistry(archive,receipt,'2026-11-21'),/fail-closed/);
+  const forged=f=>{let x=copy(receipt);f(x);assert.throws(()=>deriveCurrentEuclidRegistry(archive,x,'2026-12-06'),/fail-closed/);};
+  forged(x=>x.foundation.publicReleaseDeclared=false);
+  forged(x=>x.foundation.fullCatalogServiceCompletenessVerified=true);
+  forged(x=>x.foundation.individualFileDownloadVerified=true);
+  forged(x=>x.foundation.scientificEvidencePromoted=true);
+  forged(x=>x.complete.confirmedReleased=true);
+  forged(x=>x.complete.actualReleaseDate='2026-11-12');
+  forged(x=>x.scienceAdmission.weakLensingLikelihoodReleased=true);
+  forged(x=>x.sources.find(s=>s.id==='esa-release').url='https://example.invalid');
+  const wrong=copy(archive);wrong.releases.find(r=>r.id==='euclid-dr1-foundation').access='public-observational-products';
+  assert.throws(()=>deriveCurrentEuclidRegistry(wrong,receipt,'2026-12-06'),/fail-closed/);
+  const wrongNote=copy(archive);wrongNote.programmes.find(p=>p.id==='euclid').reviewNote='unqualified programme summary';
+  assert.throws(()=>deriveCurrentEuclidRegistry(wrongNote,receipt,'2026-12-06'),/fail-closed/);
+  const duplicate=copy(archive);duplicate.sources.push(copy(duplicate.sources[0]));
+  assert.throws(()=>deriveCurrentEuclidRegistry(duplicate,receipt,'2026-12-06'),/fail-closed/);
+});
