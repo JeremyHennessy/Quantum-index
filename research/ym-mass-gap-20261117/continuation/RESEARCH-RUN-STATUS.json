@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T04:45:20.739Z",
-  "finished_utc": "2026-12-10T04:47:14.073Z",
-  "base_commit": "0c995e0b24ac955520d9140dd2611e9e6fa84617",
+  "started_utc": "2026-12-10T04:59:47.612Z",
+  "finished_utc": "2026-12-10T05:02:00Z",
+  "base_commit": "6d8d6fbe9a59be090bc38435b7810e1318847686",
   "disposition": "falsified",
-  "priority": "Track A D1: test fixed source smearing at the strict-positive thermal frequencies of the actual improved massive trace",
-  "summary": "Uniform width crossover proves that fixed physical smearing or width at most thermal diffusion scale sqrt(B) does not change the low-frequency power in the massive gapped control. Wider sources can improve the clock bound, but change locality and do not estimate the fixed native Wilson source.",
-  "verification": "Exact scattering and Bose tails with uniform dominated convergence and an all-power large-width estimate; 64 numerical crossover pages, 5 analytic zero profiles, 5 power checks and large-v controls. No new Wilson bound or independent external review.",
+  "priority": "Track A D1: test whether guarded positive time-derivative moments control low physical frequencies for a true Wilson action derivative",
+  "summary": "A literal single-plaquette derivative has uniformly bounded positive moments of every fixed order but order-one thermal weight on a moving positive band of order beta^(-7), despite a vacuum gap. A matched two-direction derivative cancels the leading block in this anisotropic control, without a native Wilson bound.",
+  "verification": "Full physical transfer projection, Haar strip and guarded Gibbs estimates; independently enumerated 2,058 strips, 512 Haar cubature nodes, 35 derivative entries and 72 guard checks. Internal only.",
   "blockers": [
-    "No estimate of complete native stress at fixed width on the original spatial/thermal limits.",
-    "Inverse-5/2 moment and common physical gap open."
+    "No control of the complete actual isotropic normalized stress across moving physical bands.",
+    "Physical inverse-5/2 moment and common mass gap open."
   ],
-  "next_step": "Test interacting sign cancellation for the literal native fixed profile, rather than changing spatial support. Preserve Track B's separate referee and priority work.",
+  "next_step": "Switch from generic forward smoothness and source deformation to a Wilson-specific signed transfer estimate of the native source; keep the pending separate Track B projection review.",
   "evidence_paths": [
-    "continuation/2026-12-10-massive-stress-width-crossover.md",
-    "continuation/verify-massive-stress-width-crossover.mjs"
+    "continuation/2026-12-10-wilson-magnetic-derivative-low-band.md",
+    "continuation/verify-wilson-magnetic-derivative-low-band.mjs"
   ]
 }
