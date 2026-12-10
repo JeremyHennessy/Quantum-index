@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T00:14:55.532Z",
-  "finished_utc": "2026-12-10T00:18:44.813Z",
-  "base_commit": "7c4b476da3398ec75572f65fd27e263e591f16ad",
+  "started_utc": "2026-12-10T00:30:36Z",
+  "finished_utc": "2026-12-10T00:41:24.937Z",
+  "base_commit": "8494d976a93fe4a8fda53f31482c4332b1607cfa",
   "disposition": "advance",
-  "priority": "Track A C/D1: recover the actual ordered magnetic point-split correction and test neutral cancellations",
-  "summary": "The genuine compact Wilson first variation of a fixed ordered magnetic word is a time-separation-weighted link-gradient sum. In the bilinear spatial plaquette and quartic spatial curvature-slot classes, distinct true color grades certify noncancellation and a positive-frequency physical transition at fixed regulator. Rereading the exact selected-section and terminal identities does not establish coefficients for the full native source.",
-  "verification": "Internal derivation, 4500 exact quaternion checks, 14958 grade geometries, 180 exact ordered-word identities, an independent rational round-sphere harmonic norm 5/144 and 48 temporally refined actual Wilson Galerkin comparisons. Separate proof review pending.",
+  "priority": "Track A C/D1: same-period thermal size for actual normalized angular, spatial and transported-color Wilson words",
+  "summary": "A single true temporal-coupling probe proves a uniform exponential moment of dressed electric labels. Angular Fourier recursion, nearby coupling domination, and a charged trace comparison price exact factorized words on adjacent seams and retain all common physical energies. The finite selected packet has a charged expansion, but its actual terminal coefficient budget and retained small-Bohr weight remain open.",
+  "verification": "Internal proof audit; 2 symbolic radial identities, 130 Bessel comparisons, 375 independent compact-group angular/radial quadratures, 336 padded interacting Wilson comparisons, 90 adjacent interacting word tests and 60 exact finite non-Abelian charged trace tests. Separate referee pending.",
   "blockers": [
-    "The full selected time-spanning and electric source has not been identified with these ordered magnetic words.",
-    "No graph-uniform physical propagation estimate, long-period inverse-5/2 moment, or gap."
+    "No uniform physically normalized exact-selected terminal coefficient budget or signed-sum alternative.",
+    "No estimate of the retained small positive Bohr weight or of the typical exterior means at long physical periods."
   ],
-  "next_step": "Move from proxy slot descriptions to an estimate on the exact marked density/transfer or a controlled full-source approximation, carrying the electric and exterior pieces and original thermal weights.",
+  "next_step": "Price the literal full section's terminal/physical normalization using charged word coefficients or a correlated signed comparison; separately control the resulting retained low-Bohr amplitude.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-point-split-word-and-color-test.md",
-    "continuation/verify-wilson-point-split-word-and-color-test.py"
+    "continuation/2026-12-10-wilson-dressed-electric-seam.md",
+    "continuation/verify-wilson-dressed-electric-seam.py"
   ]
 }
