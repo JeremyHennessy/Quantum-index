@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T23:15:31.007Z",
-  "finished_utc": "2026-12-10T23:18:10.716Z",
-  "base_commit": "207b61fc3b8a4d324b8bbf9f9c668e1b2985291a",
-  "disposition": "falsified",
-  "priority": "Track A D1: test whether one lattice dispersion center suffices for the positive near-light-cone energy-density measurement",
-  "summary": "In exact periodic Gaussian Maxwell theory, two pairs of co-propagating photons with the same momentum split by order a squared. Both carry positive original-Gibbs energy-density weight. Every single O(a squared) center leaves a dyadic weighted term at least c/(a L cubed) along the exhibited mesh/volume sequences, despite the ordered continuum diagnostic decaying as 1/T. Uniform single-clock calibration is ruled out, not the ordered Wilson route or the mass gap.",
-  "verification": "Analytic transverse oscillator and normalized Gibbs calculation; 2,052 dispersion checks, 6,156 center/window tests, 108 direct Fourier sums, 36 normalized thermal occupation sums, five volume counts and 15 quadratic null bounds. Not a separate referee.",
+  "started_utc": "2026-12-10T23:30:26.438Z",
+  "finished_utc": "2026-12-10T23:33:33.275Z",
+  "base_commit": "2d5c3f4ff54ea6a75b4442405377e2ea306fd01b",
+  "disposition": "advance",
+  "priority": "Track B periodic Wilson deletion priority, with Track A high-action normalization",
+  "summary": "Exact four winding commutators remove every coupling-to-volume factor from the original periodic SU(2) log partition ratio. Compact Haar pricing has the same critical logarithm above and below, so the ratio stays at most exponential in volume for every beta>=1. The prescribed rare midpoint and guarded same-period deletion proofs therefore no longer require log(2+beta)/V to be bounded; their geometry and source assumptions stay in force.",
+  "verification": "Analytic Stokes, quaternion, Haar and partition comparison checked against original primary results; 504 periodic plane constructions, 10,080 face words, 54 seam face counts, 1,024 quaternion identities, 3,072 lower tubes and 120 ratio cases. Internal, not independently refereed.",
   "blockers": [
-    "Positive energy-density weight on the interacting compact Wilson light-cone shell is still unbounded by the required source-specific estimate.",
-    "Any moving-scale inference needs independently justified multiparticle source-weighted tightness; continuum Lorentz normalization and dense-family threshold remain separate."
+    "No bound on typical signed neutral propagation, normalized interacting stress inverse moment or physical threshold.",
+    "Broader priority and separate referee review remain unresolved; manuscript readiness B."
   ],
-  "next_step": "Keep the ordered fixed-window test; attack the actual interacting source-weighted bound on the surviving broad neutral contribution. Do not improve a one-particle center or restart finite-lag precision tests.",
+  "next_step": "Return to Track A: seek interacting control of the typical surviving neutral source, without replacing it by the now-priced high-action portion. Later obtain independent review of the exact periodic ratio and same-period transfer implication.",
   "evidence_paths": [
-    "continuation/2026-12-10-maxwell-multiphoton-front-clock.md",
-    "continuation/verify-maxwell-multiphoton-front-clock.mjs"
+    "continuation/manuscript-partial-color/PERIODIC-WINDING-COMMUTATOR-DOUBLING-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-periodic-winding-commutator-doubling.mjs"
   ]
 }
