@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T21:14:38.189Z",
-  "finished_utc": "2026-12-10T21:16:25.394Z",
-  "base_commit": "acb036b5513a92ee6a465a7a3d20717ac4337ae3",
-  "disposition": "falsified",
-  "priority": "Track A D1: can finite signed light-front cancellation establish the inverse moment?",
-  "summary": "A positive fixed-gap comparator and a gapless divergent-inverse-moment comparator match arbitrarily many exact signed light-front jets and remain exponentially close on growing proper-time and filtered lab-time windows. Both traces can come from conserved local tensors, not a translation-generating stress.",
-  "verification": "Exact Lagrange interpolation with positive weights, Pauli–Jordan series and time-spectral reconstruction. 252 exact moment and weight cases of each type and 80 tail bounds; no separate referee or native Wilson claim.",
+  "started_utc": "2026-12-10T21:30:51.184Z",
+  "finished_utc": "2026-12-10T21:33:19.357Z",
+  "base_commit": "465cffb76ba59bade774a82322006916b7cd8458",
+  "disposition": "advance",
+  "priority": "Track B: separate relative ordered band and Gibbs consequences from the actual Wilson deletion input",
+  "summary": "Relative minimax tightens vacuum-relative ordered energy preservation, and the original Gibbs charge can be weighted by the actual deleted component of each low state. Stronger prior relative Ritz majorization and the project's prior full-trace Jensen are explicitly credited; novelty remains at the actual simultaneous Wilson estimate.",
+  "verification": "Direct compact factorization, minimax and Jensen; two same-angle exact limiting controls. 96 dense fixtures, 266 prefixes and energies each, 576 Gibbs checks, five sharpness ratios. No separate referee, novelty or native mass-gap claim.",
   "blockers": [
-    "The literal normalized Wilson stress still lacks a noncircular ambient spectral-weight upper bound.",
-    "Finite signed front matching, finite-window precision, ordinary conservation and locality do not close the inverse moment; null and dense threshold remain open."
+    "Scientific originality of the repeated actual compact Wilson midpoint and complete signed original-period bounds remains unresolved.",
+    "No low-energy source-weight upper bound, null exclusion or dense-family threshold on the physical continuum."
   ],
-  "next_step": "Move away from finite front jets; after the bounded manuscript batch, seek a direct Gibbs or retained-exterior source inequality preserving the full native sign and high common energies.",
+  "next_step": "Return now to Track A and test a direct actual Wilson signed Gibbs or retained-exterior inequality; no further finite-order front certificates. Keep Track B theorem-level midpoint priority audit separate.",
   "evidence_paths": [
-    "continuation/2026-12-10-annular-matched-front-jets.md",
-    "continuation/verify-annular-matched-front-jets.mjs"
+    "continuation/manuscript-partial-color/RELATIVE-LOW-BAND-PRIORITY-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-relative-low-band-ritz.mjs"
   ]
 }
