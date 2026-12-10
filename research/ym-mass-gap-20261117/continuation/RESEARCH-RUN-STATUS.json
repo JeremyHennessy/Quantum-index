@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T23:00:07.202Z",
-  "finished_utc": "2026-12-10T23:03:19.821Z",
-  "base_commit": "6c41824ceba3ee0af3d056aa622b51cc16fef4ee",
-  "disposition": "advance",
-  "priority": "Track A D1: seek a positive original-period energy-and-momentum measurement for the trace shell",
-  "summary": "Full positive native energy-density data need not isolate spin two to upper-bound the trace. In the reconstructed fixed positive annulus the trace shell is bounded by delta squared times the energy-density shell. A nonnegative null-rejecting time window gives a concrete inverse-half tube or weighted demodulated-decay input and preserves all thermal occupations in its finite-period realization.",
-  "verification": "Direct conserved stress projector comparison, positive triangular time kernel, same-period nonnegative polynomial guard and sharp log-soft test; 150 boosted cases, 17 time integrals and 560 scaling checks; no referee or actual decay estimate.",
+  "started_utc": "2026-12-10T23:15:31.007Z",
+  "finished_utc": "2026-12-10T23:18:10.716Z",
+  "base_commit": "207b61fc3b8a4d324b8bbf9f9c668e1b2985291a",
+  "disposition": "falsified",
+  "priority": "Track A D1: test whether one lattice dispersion center suffices for the positive near-light-cone energy-density measurement",
+  "summary": "In exact periodic Gaussian Maxwell theory, two pairs of co-propagating photons with the same momentum split by order a squared. Both carry positive original-Gibbs energy-density weight. Every single O(a squared) center leaves a dyadic weighted term at least c/(a L cubed) along the exhibited mesh/volume sequences, despite the ordered continuum diagnostic decaying as 1/T. Uniform single-clock calibration is ruled out, not the ordered Wilson route or the mass gap.",
+  "verification": "Analytic transverse oscillator and normalized Gibbs calculation; 2,052 dispersion checks, 6,156 center/window tests, 108 direct Fourier sums, 36 normalized thermal occupation sums, five volume counts and 15 quadratic null bounds. Not a separate referee.",
   "blockers": [
-    "The sufficient native interacting energy-density time bound is not established; spin-two and finite-period spacelike weight remain in the positive test.",
-    "The Lorentz inequality applies to the reconstructed continuum, not arbitrary finite-period source matrix elements; dense physical threshold remains open."
+    "Positive energy-density weight on the interacting compact Wilson light-cone shell is still unbounded by the required source-specific estimate.",
+    "Any moving-scale inference needs independently justified multiparticle source-weighted tightness; continuum Lorentz normalization and dense-family threshold remain separate."
   ],
-  "next_step": "Find a direct interacting estimate for the normalized demodulated XX average or its original-period nonnegative tube using the actual exterior dynamics. Do not rely on a scalar-spin identification or vacuum gap alone.",
+  "next_step": "Keep the ordered fixed-window test; attack the actual interacting source-weighted bound on the surviving broad neutral contribution. Do not improve a one-particle center or restart finite-lag precision tests.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-positive-energy-density-shell.md",
-    "continuation/verify-native-positive-energy-density-shell.mjs"
+    "continuation/2026-12-10-maxwell-multiphoton-front-clock.md",
+    "continuation/verify-maxwell-multiphoton-front-clock.mjs"
   ]
 }
