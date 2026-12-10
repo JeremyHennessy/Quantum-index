@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T08:30:34.888Z",
-  "finished_utc": "2026-12-10T08:33:46.174Z",
-  "base_commit": "8c5ad1285d24cfe0c1d6c62524f9e16dc6ba5e01",
+  "started_utc": "2026-12-10T08:44:26.615Z",
+  "finished_utc": "2026-12-10T08:47:06.656Z",
+  "base_commit": "ef17e399a279fbb9a929d16979430c7810850f5c",
   "disposition": "advance",
-  "priority": "Track A C/D1: covariance-preconditioned actual Wilson collar and transverse Maxwell scaling test",
-  "summary": "Obtained a joint retained-drop estimate with the exact conditional force covariance inverse and without a many-link trace factor or exceptional term in that metric. A transverse Maxwell and massive Gaussian calculation rules out ordinary Poincaré on the previous averaged score; fixed-momentum gain in the new metric does not control soft neutral modes.",
-  "verification": "Exact compact conditional regression proof; independent checks of 35808 cyclic entries, 810 bridge and Poincaré identities, 33690 projection entries, and 216 singular covariance checks in a prime field; analytic continuum-scale limits. No outside referee.",
+  "priority": "Track A C/D1: integrated covariance form of the full interacting Wilson cut",
+  "summary": "Used the actual two-slab cut marginal and weighted integration to bound the conditional entering-force covariance for all smooth cut tangent fields without a trace factor or a rare remainder. An exact compact opposite-endpoint bridge has β/4 pointwise conditional variance after the scaling, separating the form estimate from a uniform pointwise bound.",
+  "verification": "Analytic conditional Hessian and weighted covariant integration proof, 96 exact vector and 96 fixed-direction Laurent-coefficient cases, 27,954 exact four-dimensional plaquette incidences, and a closed-form SU(2) Haar variance. No external referee.",
   "blockers": [
-    "A source-weighted physical-scale estimate in the actual compact covariance metric, or an independently controlled low neutral force direction, is still required.",
-    "Actual complete stress inverse-5/2 moment and dense-family mass gap remain open."
+    "No source-tailored physical-scale inverse bound on the actual complete cut or interacting suppression of its slowest neutral modes.",
+    "Full normalized stress inverse-5/2 moment and common physical mass gap remain open."
   ],
-  "next_step": "Obtain an interacting bound on the relevant conditional-force operator or a direct normalized signed spectral comparison; do not spend further batches on ordinary averaged-cut coercivity.",
+  "next_step": "Try the actual selected-source weighted divergence equation with a physically priced flux, or pivot to a signed spectral comparison rather than a uniform pointwise force bound.",
   "evidence_paths": [
-    "continuation/2026-12-10-native-cut-covariance-ellipsoid.md",
-    "continuation/verify-native-cut-covariance-ellipsoid.mjs"
+    "continuation/2026-12-10-native-wilson-cut-form.md",
+    "continuation/verify-native-wilson-cut-form.mjs"
   ]
 }
