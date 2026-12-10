@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T14:30:27.483Z",
-  "finished_utc": "2026-12-10T14:35:09.495Z",
-  "base_commit": "af3370af52aced468ff162a75b4d6993fd5cb24a",
+  "started_utc": "2026-12-10T14:44:34.932Z",
+  "finished_utc": "2026-12-10T14:48:37.724Z",
+  "base_commit": "2b73c834b94e04b7c9f4f8a2817d480119ad7d33",
   "disposition": "advance",
-  "priority": "Track B: exact hypothesis and known-vs-new boundary for same-period signed transfer windows",
-  "summary": "Two same-period even budgets yield an exact fractional-order bound under a sufficient genuine-blank condition. Explicit gapped positive transfer disproves a general pointwise majorant at order three.",
-  "verification": "Analytic original-clock allocation and 210,095 exact plus 1,834 numerical checks; Simon and Araki attribution; no separate referee.",
+  "priority": "Track A C/D1: genuine native scalar projection onto a conditional acoustic band",
+  "summary": "The complete scalar stencil, not a plaquette substitute, overlaps the slow coherent neutral branch of an exact compact parallel-sheet conditional. The sequential vacuum band weight has sharp power M^-4 L^-2 in bare beta-section units.",
+  "verification": "Analytic conditional transfer convergence, exact oscillator creation-leg calculation and calibrated curl symbol, 37,962 exact and 28 numeric checks. No separate referee.",
   "blockers": [
-    "Genuine reflected source budgets still required; unguarded generic domination is false.",
-    "Originality of interacting isotropic rare midpoint input and the native stress inverse moment remain open."
+    "Fixed-size-first weak coupling; no dominant actual ambient neutral distribution or common-high thermal bound.",
+    "Original cutoff multiplier and true joint physical stress moment remain unpaid."
   ],
-  "next_step": "Test the literal native low-frequency source or actual typical neutral remainder next; retain the narrower Wilson rare-input priority comparison.",
+  "next_step": "Pivot from probe substitution and pinned-sheet improvements to actual source-weighted retained exterior influence or full physical spectral control.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/GUARDED-FRACTIONAL-SIGNED-PERIOD-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-guarded-fractional-signed-period.mjs"
+    "continuation/2026-12-10-native-trace-parallel-sheet-soft-weight.md",
+    "continuation/verify-native-trace-parallel-sheet-soft-weight.mjs"
   ]
 }
