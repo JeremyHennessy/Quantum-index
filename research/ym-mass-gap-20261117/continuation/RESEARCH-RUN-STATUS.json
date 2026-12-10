@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T06:15:25Z",
-  "finished_utc": "2026-12-10T06:19:48.443Z",
-  "base_commit": "fc8e234215caa1e32315feb6cdece6300124e2fd",
+  "started_utc": "2026-12-10T06:30:39Z",
+  "finished_utc": "2026-12-10T06:33:16.828Z",
+  "base_commit": "20ab218038ad6e89e6f96ed7fcbff007b3c72da9",
   "disposition": "advance",
-  "priority": "C/D1: preserve the signed complete connected Wilson signal across fixed-physical buffers without using a divergent coincident norm",
-  "summary": "Proved an exact connected periodic covariance upper for arbitrary interacting Wilson slab interiors joined by two magnetically quiet buffers: exponential shorter-arc attenuation relative to separated signed anchors. Removed inner partition and raw-norm assumptions; did not treat the intact magnetic buffers.",
-  "verification": "13456 exact checks; 64 negative and 64 positive mixed signed numerators; 144 slower-gap controls. Internal exact algebra audit and separate compact one-loop sharpness proof; intact native source estimate not proved.",
+  "priority": "C/D1: control the complete signed covariance after restoring magnetic interactions on almost all connecting slices",
+  "summary": "Proved a multiplicative relative rank-one bound for arbitrary strong active Wilson intervals separated by sparse quiet slices, then converted it into a complete normalized connected covariance bound. A vanishing quiet clock fraction can force stretched-exponential attenuation relative to separated anchors, so weak removal alone cannot transfer to a nonzero native covariance with bounded anchors.",
+  "verification": "28440 exact rational checks, 240 ordered bridges, 62 negative and 58 positive signed covariance fixtures. Original-period determinant and probability-Haar normalization checked analytically; no external referee or intact-lattice estimate.",
   "blockers": [
-    "Full isotropic gaps have magnetic multiplication and no justified relative wedge contraction.",
-    "Uniform physically normalized native anchor in the altered action is not established; inverse-5/2 and common mass gap remain open."
+    "Neither bounded switched native-stress anchors nor small switched-to-intact normalized bias is known.",
+    "The wholly magnetic Wilson bridge, inverse-5/2 moment, and common physical gap remain open."
   ],
-  "next_step": "Test whether an actual signed and source-weighted bound for the magnetic transfer can replace either quiet-buffer estimate without assuming its gap.",
+  "next_step": "Avoid repeating quiet-buffer refinements: test a signed intact magnetic estimate or a specific prediction identifying which side of the switched/native source dichotomy holds; continue the promised exact Track B prior-art comparison.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-quiet-gap-connected-wedge.md",
-    "continuation/verify-wilson-quiet-gap-connected-wedge.mjs"
+    "continuation/2026-12-10-wilson-sparse-quiet-bridges.md",
+    "continuation/verify-wilson-sparse-quiet-bridges.mjs"
   ]
 }
