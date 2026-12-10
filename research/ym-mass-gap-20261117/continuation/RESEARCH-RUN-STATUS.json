@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T15:30:24.358Z",
-  "finished_utc": "2026-12-10T15:35:42.520Z",
-  "base_commit": "20c371be72cf5f7fcacfa18aec271a499ca85ceb",
+  "started_utc": "2026-12-10T15:45:30.256Z",
+  "finished_utc": "2026-12-10T15:50:28.413Z",
+  "base_commit": "599a93d6a5a1f7b2c31865ccd887e80ff47170a5",
   "disposition": "advance",
-  "priority": "Track A: test arbitrary gauge-aligned collar repair against the true original Wilson crossing increments",
-  "summary": "An arbitrary width-w collar graft pays at least c m/w in the original-relative thermal plaquette metric for m packed cap witnesses; off-pivot source reweighting preserves the exponential failure bound.",
-  "verification": "Exact transported compact-product inequality, original conditional Wilson bath argument, commuting and Gaussian controls, and 1,935,844 fixture checks. Internal verification only.",
+  "priority": "Track A A2: Price the weighted spacelike leakage of the accelerated mass-tube filter in a physical control",
+  "summary": "The canonical mixed stress of a single scalar exhibits a sharp quadratic-over-log period threshold in the massless case and a nonuniform massive linear threshold for the absolute spacelike endpoint envelope.",
+  "verification": "Full positive-frequency Gibbs mode sum, closed radial threshold calculation, two exterior-exponent saddle checks, and 59,405 exact plus 15,118 numerical assertions. Internal verification only.",
   "blockers": [
-    "No bound on normalized aligned-law overlap by signed cancellations, ambient exterior means or source spectrum.",
-    "The weighted stress inverse moment and common mass gap remain open."
+    "No original Wilson bound on the normalized interacting incoming thermal weight or chosen filtered leakage.",
+    "No weighted trace moment, common gap, or claim against all polynomial readouts."
   ],
-  "next_step": "Do not optimize small pathwise deformation. Test an actual signed/action cancellation or return to the A1 source-weighted coercivity and A2 invariant-mass tube estimates.",
+  "next_step": "Use a genuinely Wilson-specific incoming thermal bound or a bounded two-variable readout. Do not infer a useful accelerated clock from vanishing unweighted leakage and a linear period.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-aligned-collar-graft-price.md",
-    "continuation/verify-wilson-aligned-collar-graft-price.mjs"
+    "continuation/2026-12-10-thermal-spacelike-endpoint-charge.md",
+    "continuation/verify-thermal-spacelike-endpoint-charge.js"
   ]
 }
