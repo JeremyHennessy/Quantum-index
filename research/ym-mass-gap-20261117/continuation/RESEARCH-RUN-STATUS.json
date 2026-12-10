@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T04:59:47.612Z",
-  "finished_utc": "2026-12-10T05:02:00Z",
-  "base_commit": "6d8d6fbe9a59be090bc38435b7810e1318847686",
-  "disposition": "falsified",
-  "priority": "Track A D1: test whether guarded positive time-derivative moments control low physical frequencies for a true Wilson action derivative",
-  "summary": "A literal single-plaquette derivative has uniformly bounded positive moments of every fixed order but order-one thermal weight on a moving positive band of order beta^(-7), despite a vacuum gap. A matched two-direction derivative cancels the leading block in this anisotropic control, without a native Wilson bound.",
-  "verification": "Full physical transfer projection, Haar strip and guarded Gibbs estimates; independently enumerated 2,058 strips, 512 Haar cubature nodes, 35 derivative entries and 72 guard checks. Internal only.",
+  "started_utc": "2026-12-10T05:14:23.382810+00:00",
+  "finished_utc": "2026-12-10T05:16:19Z",
+  "base_commit": "38bf31241881abd9e28fae6ad49590e9f7c5211b",
+  "disposition": "advance",
+  "priority": "Track B: adversarially review and determine the exact three-cross rank in the actual equal-label hard projection",
+  "summary": "The prior sixteen-cut certificate passes separate internal review. The third-cross increment is now proved exact for every admitted hard projection via total-degree deletion and saturated grade tails; quarter and one-third survivor ceilings remain 775/1024 and 43/72.",
+  "verification": "Separate analytic reconstruction including characteristic-zero minor proof and physical projection, plus 314 original-chart cases in each of two prime fields (3,996,258 matrix entries). Internal only.",
   "blockers": [
-    "No control of the complete actual isotropic normalized stress across moving physical bands.",
-    "Physical inverse-5/2 moment and common mass gap open."
+    "Unprojected full-family rank, unequal-label extension and scientific priority remain open.",
+    "Complete native stress estimate and common physical threshold remain open."
   ],
-  "next_step": "Switch from generic forward smoothness and source deformation to a Wilson-specific signed transfer estimate of the native source; keep the pending separate Track B projection review.",
+  "next_step": "Track A retains priority. For the next Track B batch test one actual fourth cross or a distinct spectator degree in the same exact quotient.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-magnetic-derivative-low-band.md",
-    "continuation/verify-wilson-magnetic-derivative-low-band.mjs"
+    "continuation/manuscript-partial-color/THREE-CROSS-EXACT-HARD-RANK-INTERNAL-REVIEW-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-three-cross-exact-hard-rank.mjs"
   ]
 }
