@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T10:15:48.295Z",
-  "finished_utc": "2026-12-10T10:19:18.695Z",
-  "base_commit": "b4ce56c980eeaaa9bc458da903bec20ec52337f6",
+  "started_utc": "2026-12-10T10:30:58.032Z",
+  "finished_utc": "2026-12-10T10:33:57.408Z",
+  "base_commit": "ea2d09ee3fc0dd13fb63fc0b09b67a624a1f2a54",
   "disposition": "advance",
-  "priority": "Track A D1/C: vacuum-preserving kinematic rejection and surviving two-particle thermal cone response",
-  "summary": "The closed future cone preserves all reconstructed vacuum weight and rejects same-mass single-particle scattering. In the gapped massive Gaussian control a fixed quartic local mark has a positive two-particle residual on that cone, with exact joint asymptotic exp(-2mB) B^(-7/2) omega^3 after smearing and a sharp resolved inverse-seven cooling schedule. The interacting native estimate is not established.",
-  "verification": "Exact on-shell and lattice velocity arguments; full Gaussian Wick and two-body phase calculation; independent 48 invariant-mass quadratures and 4800 lattice velocity checks. No separate referee.",
+  "priority": "Track A D1/C: full original-period joint spectral readout under assessed convergence and fixed-energy invariant-mass tubes",
+  "summary": "Established bounded joint momentum-energy limits for the actual native mark under the existing fixed separated-test premises. A smooth outer pad preserves the null boundary and a fixed positive momentum annulus measures near-zero invariant mass without probing zero Bohr energy. Quantified surviving two-particle timelike and elastic spacelike contamination in the massive free control.",
+  "verification": "Exact thermal-frequency folding with momentum labels, superalgebraic spatial quadrature and alias bounds, and independent 2356 folded spatial checks, 198 alias tests, 998 boundary examples and 54 invariant-phase-space quadratures. No separate referee.",
   "blockers": [
-    "Joint Wilson spectral convergence to the closed cone with a controlled boundary collar is not established.",
-    "Surviving interacting neutral thermal and native inverse-5/2 stress estimates and dense physical threshold remain open."
+    "Actual interacting native timelike tube mass, width-uniform control and the inverse-5/2 moment remain unpaid.",
+    "A bound for the selected scalar would not establish a common dense-family threshold."
   ],
-  "next_step": "Advance the joint ordered space-time spectral test for the original normalized Wilson source, preserving the light-cone boundary and assessing the actual surviving thermal residual.",
+  "next_step": "Seek an independently derived native timelike tube upper estimate on the same normalized annulus, with the fixed padding and exact order retained.",
   "evidence_paths": [
-    "continuation/2026-12-10-massive-quartic-cone-thermal.md",
-    "continuation/verify-massive-quartic-cone-thermal.mjs"
+    "continuation/2026-12-10-native-joint-momentum-cone.md",
+    "continuation/verify-native-joint-momentum-cone.mjs"
   ]
 }
