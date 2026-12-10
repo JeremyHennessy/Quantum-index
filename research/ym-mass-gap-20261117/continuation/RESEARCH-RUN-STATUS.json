@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T09:15:16.376Z",
-  "finished_utc": "2026-12-10T09:18:36.613Z",
-  "base_commit": "00c0b8eb6be3ced4c2382a7de4e732d17f7bde53",
-  "disposition": "advance",
-  "priority": "Track A C/D1: exact local-source flux cost in the full transverse Maxwell comparison",
-  "summary": "Constructed the minimal weighted boundary flux for an entire normalized local quadratic curvature mark without filtering its slow modes. Both norm and derivative costs are controlled at any fixed physical scale, but the optimal physical cost grows linearly with distance in the massless law. Thus fixed-scale solvability does not yield an interacting gap.",
-  "verification": "Exact Gaussian second-chaos solution, 7560 finite-field divergence coefficients, 252 duality identities and 252 Wick checks; dominated physical limit and independent midpoint sanity checks. No external referee.",
+  "started_utc": "2026-12-10T09:31:03Z",
+  "finished_utc": "2026-12-10T09:36:14.980Z",
+  "base_commit": "a2a68af174f2fd430db0df19af78de84a3ab1922",
+  "disposition": "falsified",
+  "priority": "Track A B/C/D1: direct continuum continuation of exact compact twisted Wilson neutral binding; Track B theorem-scope comparison",
+  "summary": "In the exact fixed-twist Wilson reference, independently derived a dimension-uniform lower Gaussian covariance on an entire edge fiber. At logarithmic coupling the exact cutoff and Haar singleton costs have absolute sum approaching one regardless of cutoff, even with a fixed-order log-Haar subtraction. This falsifies direct absolute continuation of the cluster mechanism, not a mass gap.",
+  "verification": "Reviewed Misumi v1 Theorems 1–5, Proposition 1 and source equations. Verified 57,200 signed plaquette Hessians, 105 Schur pairs, 12 exact series terms and 23 scale checks. No external referee.",
   "blockers": [
-    "An interacting gain beyond the massless large-distance flux price or a direct signed normalized spectral estimate is still missing.",
-    "The selected Wilson stress inverse-5/2 moment and common mass gap remain open."
+    "Normalized interacting regrouping and the untwisted correlated neutral exterior mean are unpaid.",
+    "The literal signed original-period source inverse-5/2 moment and common continuum mass gap remain open."
   ],
-  "next_step": "Seek an interacting neutral low-frequency suppression mechanism or a source-specific large-distance flux price stronger than the exact local Maxwell control.",
+  "next_step": "Test actual signed irreducible neutral response with original-period normalization, retaining common energies and exterior means; do not use whole-fiber absolute Haar coefficients as a continuum-small input.",
   "evidence_paths": [
-    "continuation/2026-12-10-local-maxwell-source-dual-flux.md",
-    "continuation/verify-local-maxwell-source-dual-flux.mjs"
+    "continuation/2026-12-10-twisted-wilson-fiber-haar-obstruction.md",
+    "continuation/verify-twisted-wilson-fiber-haar-obstruction.py"
   ]
 }
