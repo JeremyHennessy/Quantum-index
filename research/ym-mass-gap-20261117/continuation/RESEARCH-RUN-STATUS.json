@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T04:14:25.503Z",
-  "finished_utc": "2026-12-10T04:17:58.844Z",
-  "base_commit": "661a0cdd6cc78593176fca67c0de580e9c2c0a7e",
-  "disposition": "falsified",
-  "priority": "Track A D1: test vacuum-gap and fixed-window inferences in a bounded physical-clock compact Wilson comparator",
-  "summary": "Resolved the true fundamental-eight kinetic cluster to third Bessel order in a time-refined anisotropic Wilson sequence. At fixed physical period a bounded scalar mark with physical blank guards carries nonvanishing positive thermal weight at frequency beta^-7/4, despite a uniformly positive physical vacuum gap. This does not apply to the native isotropic trace.",
-  "verification": "Exact Casimir and third-order Bessel separation, norm-reducing cluster perturbation, Gauss-restricted original partition squeeze and source-band lower bound. Independently checked 65 coefficients, 4 partitions, 2,058 orbit pairs, 4,235,364 face checks, the strip Haar coefficient and 12 numerical Bessel comparisons. Separate referee pending.",
+  "started_utc": "2026-12-10T04:30:24.701Z",
+  "finished_utc": "2026-12-10T04:33:52.745Z",
+  "base_commit": "2f1582a6e8573e028d5313ce3e973f2455a67667",
+  "disposition": "advance",
+  "priority": "Track B: add a genuine third cross rank in the existing relative hard quotient without reusing surviving directions",
+  "summary": "A Laurent staircase from a third true soft cut adds explicit new hard directions after the full two-cut image. Two compatible spectator families give a sixteen-cut lower rank and the equal-label quarter survivor ceiling 775/1024, with exact three-cut projection rank in wide/high grades. One-third ceiling stays 43/72.",
+  "verification": "Characteristic-zero binomial pivots, integer-exponent Vandermonde, actual spectator isolation and a finite ramp. Direct checks: 12 full coupling matrices, 65,160 entries, 714 orthogonality checks, 3,128 binomial pivots and 5,854,907 grade checks. Separate referee remains pending.",
   "blockers": [
-    "Surviving original normalized isotropic stress thermal bands and physical low-frequency weight not bounded.",
-    "No invariant inverse-5/2 moment, common gap, or continuum existence claim."
+    "Exact total rank and other cuts, unequal-label extension, manuscript priority and independent review remain open.",
+    "Physical normalized stress moment and common mass gap remain open."
   ],
-  "next_step": "Derive or falsify a specific native-source cancellation across near-degenerate bands with both temporal and spatial pieces; do not infer it from a cold spectrum or fixed-window convergence. Keep Track B active.",
+  "next_step": "Track A remains primary: pursue signed native low-frequency cancellation. Track B: independently rederive the 16-cut rank addition, then test an unused genuine pair after the Laurent staircase.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-hamiltonian-clock-detuning.md",
-    "continuation/verify-wilson-hamiltonian-clock-detuning.mjs"
+    "continuation/manuscript-partial-color/THIRD-CROSS-LAURENT-STAIRCASE-2026-12-10.md",
+    "continuation/manuscript-partial-color/verify-third-cross-laurent-staircase.mjs"
   ]
 }
