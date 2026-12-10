@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T04:30:24.701Z",
-  "finished_utc": "2026-12-10T04:33:52.745Z",
-  "base_commit": "2f1582a6e8573e028d5313ce3e973f2455a67667",
-  "disposition": "advance",
-  "priority": "Track B: add a genuine third cross rank in the existing relative hard quotient without reusing surviving directions",
-  "summary": "A Laurent staircase from a third true soft cut adds explicit new hard directions after the full two-cut image. Two compatible spectator families give a sixteen-cut lower rank and the equal-label quarter survivor ceiling 775/1024, with exact three-cut projection rank in wide/high grades. One-third ceiling stays 43/72.",
-  "verification": "Characteristic-zero binomial pivots, integer-exponent Vandermonde, actual spectator isolation and a finite ramp. Direct checks: 12 full coupling matrices, 65,160 entries, 714 orthogonality checks, 3,128 binomial pivots and 5,854,907 grade checks. Separate referee remains pending.",
+  "started_utc": "2026-12-10T04:45:20.739Z",
+  "finished_utc": "2026-12-10T04:47:14.073Z",
+  "base_commit": "0c995e0b24ac955520d9140dd2611e9e6fa84617",
+  "disposition": "falsified",
+  "priority": "Track A D1: test fixed source smearing at the strict-positive thermal frequencies of the actual improved massive trace",
+  "summary": "Uniform width crossover proves that fixed physical smearing or width at most thermal diffusion scale sqrt(B) does not change the low-frequency power in the massive gapped control. Wider sources can improve the clock bound, but change locality and do not estimate the fixed native Wilson source.",
+  "verification": "Exact scattering and Bose tails with uniform dominated convergence and an all-power large-width estimate; 64 numerical crossover pages, 5 analytic zero profiles, 5 power checks and large-v controls. No new Wilson bound or independent external review.",
   "blockers": [
-    "Exact total rank and other cuts, unequal-label extension, manuscript priority and independent review remain open.",
-    "Physical normalized stress moment and common mass gap remain open."
+    "No estimate of complete native stress at fixed width on the original spatial/thermal limits.",
+    "Inverse-5/2 moment and common physical gap open."
   ],
-  "next_step": "Track A remains primary: pursue signed native low-frequency cancellation. Track B: independently rederive the 16-cut rank addition, then test an unused genuine pair after the Laurent staircase.",
+  "next_step": "Test interacting sign cancellation for the literal native fixed profile, rather than changing spatial support. Preserve Track B's separate referee and priority work.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/THIRD-CROSS-LAURENT-STAIRCASE-2026-12-10.md",
-    "continuation/manuscript-partial-color/verify-third-cross-laurent-staircase.mjs"
+    "continuation/2026-12-10-massive-stress-width-crossover.md",
+    "continuation/verify-massive-stress-width-crossover.mjs"
   ]
 }
