@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T00:15:40.238Z",
-  "finished_utc": "2026-12-11T00:17:47.011Z",
-  "base_commit": "02bda872d90da7a8ac89e56914952d1cbd9563b9",
-  "disposition": "advance",
-  "priority": "Track A C/D1: compute the genuine native scalar overlap with the surviving angular winding sector",
-  "summary": "At spatial momentum zero in the full fixed-torus compact SU(2) weak-coupling limit, the complete calibrated native scalar has a positive winding-only conditional means pairing and an exactly opposite mixed winding/curl pairing at each separated time. The sum is a contact kernel. Arbitrary bare orientations, nonzero momentum, pure fluctuation pairing and physical nonlinear scaling are not covered.",
-  "verification": "Pinned native source identity, original winding law, exact periodic curl projector, and coefficient-total normalization. 7,200 separated identities, 1,440 contact identities, 180 Fourier checks, 36 non-scalar cases; no separate referee.",
+  "started_utc": "2026-12-11T00:30:40.952507Z",
+  "finished_utc": "2026-12-11T00:34:40.883Z",
+  "base_commit": "9e7168f1f6151c4c323aba52cad3a81570c045a9",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test uniform extension of the central contact cancellation to retained transverse fluctuations",
+  "summary": "One charged transverse oscillator block of the exact regular flat-holonomy Wilson Hessian gives a neutral pair in the complete native scalar quadratic. A noncontact positive-frequency pairing survives fixed physical refinement of that block and remains after its exact static-line subtraction. Near the center at fixed period, its coefficient tends to twice the derivative-only central block, ruling out uniform center replacement or deleting the constant oscillator.",
+  "verification": "Direct rational cyclic inversions, 525 exact source and deletion pairs each, 770 number-basis checks, offset and physical scaling controls. Limited primary prior-art comparison; no separate mathematician's referee or full-law assertion.",
   "blockers": [
-    "This only prices the leading fixed-regulator winding contribution; no source-weighted uniform nonlinear remainder at growing physical size.",
-    "Full normalized fluctuation sector, interacting original-period spectral window, first missing inverse moment and dense mass threshold are still open."
+    "The normalized Hessian at a specified flat background is not the ambient compact Wilson law. Actual holonomy distribution, other neutral modes, nonlinear errors, and the multiplier b/β remain unpaid.",
+    "No original-period interacting upper bound for the normalized stress trace, inverse-5/2 moment, or common physical threshold."
   ],
-  "next_step": "Test whether the exact fixed-page contact cancellation has a source-weighted nonlinear analogue on growing interacting Wilson pages, or quantify the first obstruction; do not discard the surviving pure fluctuations.",
+  "next_step": "Pay a direct interacting source-weighted transverse return with the actual retained Wilson law and controlled singular region; stop relying on a uniform center chart. Resume theorem-level originality review in the next allocated manuscript batch.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-zero-momentum-winding-cancellation.md",
-    "continuation/verify-native-zero-momentum-winding-cancellation.mjs"
+    "continuation/2026-12-11-native-flat-holonomy-neutral-pair.md",
+    "continuation/verify-native-flat-holonomy-neutral-pair.mjs"
   ]
 }
