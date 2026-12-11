@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T11:15:00Z",
-  "finished_utc": "2026-12-11T11:18:33.648Z",
-  "base_commit": "67cebe0fda6766d89c6b3b8c649a069c11d0c7ba",
-  "disposition": "advance",
-  "priority": "Track B: exact concurrent linear-cut rank and globally descended first syzygy",
-  "summary": "Apolar interpolation proves five concurrent cuts at linear quarter cutoff have additive physical rank even though their hard frame degenerates. At first localized excess, a primitive residue tuple classifies all original invariant relations by exact multidegree.",
-  "verification": "Separate apolarity and collision-pole proof; 260 fiber ranks, 1,461 residue identities, 5,964 direct-cleared agreements and 3,283 exact collision nonvanishings. Readiness B; no separate referee or priority claim.",
+  "started_utc": "2026-12-11T11:30:00Z",
+  "finished_utc": "2026-12-11T11:32:47.627Z",
+  "base_commit": "7e036bfabb8f31b7b77d3aa52ccd99e979098294",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: literal magnetic source control for a nonseparable three-boundary chamber",
+  "summary": "All two-boundary marginals are exactly independent on the original Wilson chamber, yet a genuine calibrated interior plaquette source has nonzero three-loop response. A real Wilson cap produces leading two-loop covariance and the conditional even mode has a nontrivial sign.",
+  "verification": "Exact original-link Schur contraction and mark differentiation; independent Haar character quadrature, conditional signs, cap derivative and 48 irreducible three-way contrasts. No separate referee.",
   "blockers": [
-    "Full multigraded multi-center/mixed linear rank and higher excess remain open.",
-    "Linear rank is not stable hard deletion; actual normalized stress and mass gap remain open."
+    "Static spatial chamber only; full ambient Wilson slab interactions and actual thermal stress uncontrolled.",
+    "Inverse-5/2 moment and dense common physical mass gap remain open."
   ],
-  "next_step": "Track A: use an actual interacting ambient chamber or independently test the original normalized stress; do not extend the surface model by assumption.",
+  "next_step": "Use the literal full normalized stress and bound a conditional mixed term together with correlated exterior means. Do not continue by enlarging the surface benchmark.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/CONCURRENT-CUT-PRIMITIVE-RESIDUE-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-concurrent-cut-residues.mjs"
+    "continuation/2026-12-11-wilson-three-boundary-hidden-response.md",
+    "continuation/verify-wilson-three-boundary-hidden-response.mjs"
   ]
 }
