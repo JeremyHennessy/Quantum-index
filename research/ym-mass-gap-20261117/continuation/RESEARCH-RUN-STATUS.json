@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T19:45:12.617375+00:00",
-  "finished_utc": "2026-12-11T19:49:32.783Z",
-  "base_commit": "5cda648c3b9a959172cff1842fa83681226e2e82",
+  "started_utc": "2026-12-11T19:59:30.065024+00:00",
+  "finished_utc": "2026-12-11T20:04:12.597Z",
+  "base_commit": "acc4e147099d81c8f5474f88c2251dad89411045",
   "disposition": "advance",
-  "priority": "Track B Paper I: sharp native compact Wilson cut retention and adversarial source boundary",
-  "summary": "Reconstructed the matched original-period SU(2) theorem and compact reflected nonnegative lower. A new actual isotropic Wilson counterexample annihilates a fixed center-even, exactly centered signed local source at one hard seam pair with positive uncompressed reflected weight. A separate spatially cubic scalar variant is also possible at each regulator.",
-  "verification": "Primary transfer/seam, tiling, compact-root and truncation controls; independent derivation within this cycle and 2,203 exact skew, rotation, reflection, Haar-moment and geometry checks. No external referee.",
+  "priority": "Track A C/D1: signed mixed-cut force and original-period source correlation",
+  "summary": "The actual compact Wilson transfer, with beta_time=kappa/a and beta_space=a*gamma on a fixed full spatial graph, has a cutoff-uniform physical-time upper bound on its two-cut mixed Hessian and complete two-arc signed source covariance relative to original variances. Neither isotropic spatial refinement nor calibrated stress is controlled.",
+  "verification": "Exact genuine projected Wilson transfer, magnetic Feynman-Kac bounds, distributed endpoint Haar derivative, stationary contraction and original-period ratio; 242 Haar, 112 score, 1920 kernel, 960 derivative and 4320 cycle identities. Internal only.",
   "blockers": [
-    "Broader scientific priority and separate independent referee remain open; readiness B.",
-    "Neither signed example is the physically normalized stress. Track A inverse-5/2 and common dense threshold remain open."
+    "Global magnetic oscillation and simultaneous full-link kinetic minorization do not survive isotropic spatial refinement.",
+    "Unpaid native source-weighted spatial covariance, normalized inverse-5/2 moment and dense-family threshold."
   ],
-  "next_step": "Return Track A to the actual mixed-cut conditional entering-force covariance and physical normalization, rather than more local proxy tests. For Paper I, check the closest rigorous matched norm or cut-probability precedent before any priority verdict.",
+  "next_step": "Test a localized two-arc minorization or mixed-force estimate paying only the original normalized source footprint in the actual isotropic law, or prove a sharp localization failure.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SHARP-WILSON-SEAMS-2026-12-11.md",
-    "continuation/manuscript-partial-color/PAPER-I-ADVERSARIAL-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-paper-i-centered-signed-seam.mjs"
+    "continuation/2026-12-11-wilson-time-refined-mixed-cut.md",
+    "continuation/verify-wilson-time-refined-mixed-cut.mjs"
   ]
 }
