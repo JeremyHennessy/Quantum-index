@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T20:30:08.019Z",
-  "finished_utc": "2026-12-11T20:35:12.356Z",
-  "base_commit": "06559db078813f919c0e85630831a32ad1d7e5f1",
+  "started_utc": "2026-12-11T20:45:36.202Z",
+  "finished_utc": "2026-12-11T20:52:01.546Z",
+  "base_commit": "01c274879aa5eef2804b7d47c3db81e697ebec94",
   "disposition": "advance",
-  "priority": "Track A D1: matched Wilson time-scale source including all common thermal energies",
-  "summary": "The complete uniform electric-plus-magnetic Wilson time-scale mark at fixed spatial graph has sharp O(a^2) off-energy weight on the original thermal period and arbitrary admissible mark length. Correcting one temporal coefficient in the mark alone gives O(a^4), without any spectral truncation or change of ensemble.",
-  "verification": "Uniform all-label kinetic and physical heat estimates, separate sharpness argument, 2,150 exact angular/averaging checks, 660 exact noncommuting identities, 64 kernel quadratures and 27 numerical one-plaquette transfer controls; internal only.",
+  "priority": "Track B Paper II: exact physical ten-pair invariant rank",
+  "summary": "Closed the entire opposing-jet interval for the genuine equal-label ten-pair rank when n≥6q+5. An external same-leaf diagonal vanishes, and an unaffected projection annihilates each polar corner before separating the opposite cluster. This gives polynomial descent and exact rank 10R2−17J2+2D_q.",
+  "verification": "Characteristic-zero proof with explicit collision controls; 63 merged-cluster ranks, 8,736 exact moment checks, eight full physical chart ranks and three explicit nonmembership witnesses. Separate referee and scientific priority remain open.",
   "blockers": [
-    "This is a zero-momentum time-refined derivative at fixed spatial graph, not uniform isotropic refinement or literal normalized native stress.",
-    "Nonzero momentum, retained exterior covariance, exact physical null exclusion, and the inverse-5/2 moment and common threshold remain open."
+    "First boundary n=6q+4, unequal labels and all-cut rank remain unresolved; frozen readiness B.",
+    "No implication for native stress spectral weight, physical thresholds or the mass gap."
   ],
-  "next_step": "Preserve the qualified time-scale control, but do not extend it by assertion to the physical annulus; a spatially varying native source requires a separate source-weighted conserved-current or magnetic estimate.",
+  "next_step": "Return to primary A1 nonzero-momentum source-weighted interacting estimates; separately seek an adversarial reconstruction of the exact ten-cut proof for Paper II.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-calibrated-time-scale.md",
-    "continuation/verify-wilson-calibrated-time-scale.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-TEN-PAIR-PHYSICAL-DESCENT-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-two-center-ten-pair-physical-descent.mjs"
   ]
 }
