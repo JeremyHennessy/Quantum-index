@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T02:15:27.872Z",
-  "finished_utc": "2026-12-11T02:18:27.102Z",
-  "base_commit": "11330b5b87b2ca6434cc031d691ddbd8ec047cc3",
+  "started_utc": "2026-12-11T02:30:20.913Z",
+  "finished_utc": "2026-12-11T02:36:14.521Z",
+  "base_commit": "2b669d5ba3b47990f1c752c0f0f2f7dd0d2501c9",
   "disposition": "advance",
-  "priority": "Track A D1/C: original compact Wilson magnetic derivative of the relative clock, all thermal energies",
-  "summary": "On the exact Wilson site transfer under a genuine spatial magnetic congruence, the full physical-interval clock derivative is a bounded relative-filter sum of magnetic commutators. The source bound keeps correlated endpoint action differences inside the square, is independent of common heat denominators, and exactly cancels tensor spectator clocks.",
-  "verification": "Analytic product/strong-limit derivation and sharp geometric sum; 17,920 independent finite differences, 3,360 source estimates, 910 geometric evaluations, 30 sharp and 540 hot controls. No separate referee.",
+  "priority": "Track A C/D1: original-period ambient moment and rare-field control of the native magnetic response",
+  "summary": "Exact same-period Schatten allocations bound both endpoints of the original one-sided Wilson source by actual site and signed conditional slab moments, with no hot-state cutoff. An original-law rare-event gain is quantified, with an explicit marginal endpoint. Maxwell keeps order-one soft spectral weight with bounded moments.",
+  "verification": "Analytic calculus and independent matrix fixture: 2,160 threshold masks, 14,400 ideal tests, 2,520 period tests, 1,008 oriented shifts, 112 capped checks, 486 rarity sums, 100 spectator cases, nine Maxwell sums and one negative control. No separate referee.",
   "blockers": [
-    "No small integrated commutator estimate for the complete normalized native stress, or justified matching to the Gaussian reference under full kinetic/stochastic refinement.",
-    "The interacting native inverse moment, physical null exclusion and common dense threshold remain open."
+    "No proved physically bounded L4 of the whole normalized signed stress conditional mean or small integrated regular magnetic term and endpoint.",
+    "Original interacting near-null decay, the inverse-5/2 moment, null exclusion and common dense threshold remain open."
   ],
-  "next_step": "Bound the actual relative-filtered endpoint magnetic difference for a genuine two-body or coupled Wilson slab and account for the physical source scale before extending to dense curvature.",
+  "next_step": "Qualify the literal site realization and actual normalized conditional fourth moment on a genuine resolved slab; charge regular coherent action and the exceptional/endpoint terms in its actual physical scaling.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-wilson-magnetic-clock-derivative.md",
-    "continuation/verify-native-wilson-magnetic-clock-derivative.mjs"
+    "continuation/2026-12-11-native-wilson-original-period-magnetic-moments.md",
+    "continuation/verify-native-wilson-original-period-magnetic-moments.mjs"
   ]
 }
