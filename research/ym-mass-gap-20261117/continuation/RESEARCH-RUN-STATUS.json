@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T03:00:19.831Z",
-  "finished_utc": "2026-12-11T03:06:58.048Z",
-  "base_commit": "f3192e77172a341a338ae06b72951864f12b5ccc",
+  "started_utc": "2026-12-11T03:15:21.092Z",
+  "finished_utc": "2026-12-11T03:17:32.118Z",
+  "base_commit": "5759aa03ea347a50baa048fff16e0251a4ff11a6",
   "disposition": "advance",
-  "priority": "Track A D1/C: sharp fixed-physical slab endpoint fourth-moment test with the complete electric/magnetic sign",
-  "summary": "Exact original-period transverse Maxwell bridges retain the full signed energy density. At a thin time guard, its nonzero-momentum conditional L4 still grows as the square root of the effective ultraviolet cutoff; the magnetic-only exponent is 5/2. Genuine bounded time averaging gives a uniform comparator moment; time pileup at inverse square-root is borderline.",
-  "verification": "Analytic Gaussian/thermal proof plus 320 tensor, 80 endpoint/velocity, 15 shell, five zero-momentum, 160 gapped mass, 25 temporal-profile and one fourth-moment fixture checks. No separate referee.",
+  "priority": "Track A D1/C: finite-mesh compensated Ward bound on original slab endpoint moments",
+  "summary": "A signed guarded profile gives a two-term endpoint L4 bound by the longitudinal spatial stress and a measured mesh Ward defect. Its exact hyperbolic multiplier is invertible on the original positive physical annulus even at common high thermal energies. A rare-event construction on the actual compact Wilson endpoint law shows L2 control alone cannot pay the defect.",
+  "verification": "Analytic guarded discrete algebra and transfer calculation; 192 exact Ward, 768 parity boundary, 960 exact rational transfer, 191 grouped exterior and 38 rare-norm controls. No separate referee.",
   "blockers": [
-    "No same-normalization comparison of the literal interacting Wilson conditional stress body, temporal connectors and nonlinear remainder to the controlled signed comparator.",
-    "The small interacting magnetic-action budget, positive physical inverse-5/2 trace moment, null exclusion and common dense threshold remain open."
+    "The actual complete translated native stress body/contact terms and the conditional L4 estimates of its signed Ward residual and longitudinal stress remain unproved.",
+    "No small original magnetic response, inverse-5/2 trace moment, exact-null exclusion or common dense physical gap."
   ],
-  "next_step": "Qualify the native finite-mesh signed temporal coefficients or identify the first missing source-comparison estimate; preserve the genuine physical time smearing and prove original-period remainder and regular magnetic costs.",
+  "next_step": "Reconstruct the exact executable native stress slots and site mapping on the guarded slab and bound its actual signed conditional Ward defect and longitudinal moment, or exhibit a failure at that exact layer.",
   "evidence_paths": [
-    "continuation/2026-12-11-signed-maxwell-endpoint-fourth-moment.md",
-    "continuation/verify-signed-maxwell-endpoint-fourth-moment.mjs"
+    "continuation/2026-12-11-guarded-ward-endpoint-source.md",
+    "continuation/verify-guarded-ward-endpoint-source.mjs"
   ]
 }
