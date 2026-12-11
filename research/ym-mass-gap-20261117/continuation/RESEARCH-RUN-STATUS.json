@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T00:45:32.219Z",
-  "finished_utc": "2026-12-11T00:48:46.051Z",
-  "base_commit": "386a4207d3dfae3b217f813f14fcb6cff5a0b221",
-  "disposition": "advance",
-  "priority": "Track B: extend and audit the same-regulator Wilson rare-action budget; Track A still primary",
-  "summary": "Matched periodic Wilson integral bounds and a classical analytic resolution on compact winding space give a coupling- and shape-unrestricted pressure ratio for fixed compact groups. At fixed rectangle the residual weak-coupling power and logarithmic multiplicity agree with those of the winding integral. The existing SU(r) site deletion estimates no longer spend log coupling divided by period.",
-  "verification": "Primary analytic normal-crossing and Wilson stability theorem checks; exact noncommutative signed-permutation coordinate, seam and plane reconstructions; proof of the positive chart contraction. No separate referee or completed priority review.",
+  "started_utc": "2026-12-11T01:01:01.440Z",
+  "finished_utc": "2026-12-11T01:06:02.374Z",
+  "base_commit": "c4ed9355ed9bf651d119c50f66eee5ef3609f455",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: can exact multi-channel neutral return removal pay a fractional moment after the Ward-level bound?",
+  "summary": "Under a uniform matrix inverse-second bound, exact Schur channel removal with a fixed zero-resolvent matching preserves inverse-5/2 divergence up to bounded error independent of rank. A first time difference of an actual compact Wilson original-period source has bounded inverse-second and divergent inverse-5/2 Bohr weights, so increasing exact Ward-bounded channel count cannot repair this model.",
+  "verification": "Exact differentiated Schur identities, positive Mellin integral and return metric control; 960 rational matrix identities including noncommuting blocks, six numerical fractional pairs, and an actual Wilson hard-window quasimode in the known two-soft-band control. No separate mathematical referee.",
   "blockers": [
-    "Higher-group compact kinetic half-root, source-specific marked bridge, and rigorous originality determination are not settled.",
-    "Typical ambient neutral propagation, normalized interacting stress weight, inverse moment and common mass gap remain open."
+    "Proof does not identify the analog in bounded Bohr frequency with the native invariant squared-mass measure, nor pay the actual normalized isotropic stress.",
+    "The full interacting retained-law transverse bound, inverse moment and dense threshold remain unset."
   ],
-  "next_step": "Return to Track A and construct a source-weighted bound on the complete interacting transverse return without uniform center replacement or global heat-trace domination.",
+  "next_step": "Pivot away from frequency-blind source returns; prove an interacting bound before subtraction using source-specific neutral channels or a genuinely controlled native invariant-mass window.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ANALYTIC-WINDING-PERIODIC-PRESSURE-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-analytic-periodic-winding-comparison.mjs"
+    "continuation/2026-12-11-wilson-block-return-fractional-moment.md",
+    "continuation/verify-wilson-block-return-fractional-moment.mjs"
   ]
 }
