@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T18:15:42Z",
-  "finished_utc": "2026-12-11T18:20:03.971Z",
-  "base_commit": "686390b3e1595cdccdf7be017da1d532e238dadb",
+  "started_utc": "2026-12-11T18:29:53Z",
+  "finished_utc": "2026-12-11T18:33:44.631Z",
+  "base_commit": "38cb04ed6a612d29d40cae8699d03a33e529cd28",
   "disposition": "advance",
-  "priority": "Track A D1: literal local Wilson source and spacelike control",
-  "summary": "An exact finite isotropic Wilson local bare scalar Fourier mark has a positive spacelike line of order beta^(4N) at a genuine first-band splitting of order beta^4. A single cube separates two physical quartic effective entries, proving the failure of the frequency-only uniform matched suppression for this local mark.",
-  "verification": "Actual midpoint Feshbach and same-period heat check; 12,287 adjacency guards, 24 grade-six parity filters, 4,096 cube candidates, exact Haar contraction, and 184 Fourier checks. Internal.",
+  "priority": "Track A D1: separate the genuine spacelike debit from the native timelike readout",
+  "summary": "A bounded-coefficient original-period real-time window exactly notches the zero and null atoms and suppresses any spacelike/reverse weight exponentially, at time O(delta^-1 log(1/epsilon)). A two-sided-safe bounded linear Euclidean lag contrast must amplify by exp(c/delta), even at arbitrary real nonnegative lags.",
+  "verification": "Fourier rectangle/Gauss synthesis, original anchor and double notch, and independent interior Laplace truncation proof. 198 passband, 66 away, 66 independent quadratures, 192 notch and 288 reverse-atom checks, seven Laplace dynamic-range budgets. Internal.",
   "blockers": [
-    "The line is strictly spacelike at fixed even spatial regulator and strong coupling, not a timelike or continuum counterexample.",
-    "No original continuum-normalized stress identification, isotropic refinement estimate, exterior covariance, null exclusion, or inverse-5/2 moment."
+    "No genuine interacting bound on the remaining timelike packet or associated real-time stress correlation.",
+    "No spatial locality for the half-wave demodulation, weak-coupling uniformity, null exclusion, exact inverse moment, or mass gap."
   ],
-  "next_step": "Require a joint frequency-momentum estimate for the signed source and keep the spacelike debit. Do not use more localized strong-coupling lines to infer weak-coupling physics.",
+  "next_step": "Use the filtered original real-time readout to seek an actual source-weighted on-cone estimate, retaining common hot energy and the complete normalized source; do not optimize another filter without a physical bound.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-local-coupling-spacelike-floor.md",
-    "continuation/verify-wilson-local-coupling-spacelike-floor.mjs"
+    "continuation/2026-12-11-native-one-sided-clock-gain.md",
+    "continuation/verify-native-one-sided-clock-gain.mjs"
   ]
 }
