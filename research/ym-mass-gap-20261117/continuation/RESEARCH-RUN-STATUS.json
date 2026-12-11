@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T07:30:38.361Z",
-  "finished_utc": "2026-12-11T07:33:14.169Z",
-  "base_commit": "56dc14756e1b8b2b4ef1683be95c9ee0700fdae4",
+  "started_utc": "2026-12-11T07:44:37.227Z",
+  "finished_utc": "2026-12-11T07:47:19.196Z",
+  "base_commit": "79fb24c84e5c86ce2fa56ff10fb58c738cd5baaa",
   "disposition": "advance",
-  "priority": "Track B: test sharpness of the physical Wilson partial-color cutoff",
-  "summary": "Proved a volume- and period-uniform lower bound for the actual partial-singlet Gibbs weight from original Wilson seam inversion averaging. Taking the vacuum limit at fixed regulator gives the true interacting midpoint ground-state overlap. For fixed cutoffs on the qualified pages the coupling exponents match the previously proved upper bounds, beyond the earlier Haar-only sharpness.",
-  "verification": "Exact Gauss-compatible trace and orientation Jensen proof; 240 independent quaternion checks with 540 doubly affected links, nine Haar integral cases; comparison with primary transfer and seam literature. Separate referee and scientific priority open.",
+  "priority": "Track A C/D1: test the joint positive replica comparison under the original source weight",
+  "summary": "In the original isotropic Wilson pair, independent Haar gauge averaging forces strong inconsistent opening triangles at a positive density of typically flat faces, including under any separately gauge-invariant source tilt after charging its rough face tail. The positive joint-incidence proxy can open these impossible signed triples, giving an explicit total-variation separation. The one-sided covariance comparison is not invalidated.",
+  "verification": "Exact quaternion factor and gauge-coordinate proof; 1,120 center-orbit checks, 160 noncommuting cap/holonomy checks and 80 exact opening-odds comparisons. No separate referee.",
   "blockers": [
-    "Matching growing-cutoff dependence and separate referee/priority review are open; manuscript readiness B.",
-    "This is not a lower bound on excited-state stress or a bound on retained neutral physical propagation, the inverse-5/2 moment, or the mass gap."
+    "Signed consistency remains unpaid for actual source-to-source propagation. Positive comparison separation does not establish failure of every one-sided bound.",
+    "The full normalized stress moment, null exclusion, and physical mass gap remain open."
   ],
-  "next_step": "Track A: test an annealed bound for the common Wilson replica witness in original source units. Track B: independently reconstruct the seam trace and scope for the matched actual Gibbs/vacuum powers.",
+  "next_step": "Keep original sign-consistent witnesses; test whether cancellations of local frustrated returns yield a physically normalized bound instead of replacing them by unweighted positive openings.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ACTUAL-WILSON-SOFT-SINGLET-LOWER-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-actual-wilson-soft-singlet-lower.mjs"
+    "continuation/2026-12-11-wilson-ambient-frustration-density.md",
+    "continuation/verify-wilson-ambient-frustration-density.mjs"
   ]
 }
