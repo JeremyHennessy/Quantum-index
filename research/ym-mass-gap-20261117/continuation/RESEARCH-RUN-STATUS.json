@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T19:15:27.879Z",
-  "finished_utc": "2026-12-11T19:19:47.652Z",
-  "base_commit": "061bdf4160bcccdb81838d17cb8dae73d934b10b",
+  "started_utc": "2026-12-11T19:30:52.288Z",
+  "finished_utc": "2026-12-11T19:37:27.848Z",
+  "base_commit": "3f2a71156f4b113cd7dacc53cbc019213e9fed09",
   "disposition": "advance",
-  "priority": "Track A D1: does the local normalized stress-section identification control the actual timelike line?",
-  "summary": "A quartic transported-slot clover with zero jet through weight four retains a genuine timelike line in the same Wilson clusters. Its exact two-step relative amplitude has a beta^-1 term and the original hot weight is order beta^(12N-2). The local section contract alone cannot transfer the bare-action result.",
-  "verification": "Exact open two-step Wilson convolution and clover multiplicities, SU(2) character asymptotics, complete high-color tail restriction, and finite-grade crossed frame. 41 link expansions, 77 label partitions, 32 reach controls, nine incidences and 11 Fourier checks; internal.",
+  "priority": "Track A C/D1: optimal unmarked-collar changes for the actual retained exterior means",
+  "summary": "On the original finite compact Wilson regulator, the least conditional relative likelihood cost of a source-preserving cut motion is attained and equals the cost of the true effective two-cut law. Nested costs telescope exactly. An actual planar SU(2) control pays a sharp beta/m Fisher rate and sharp finite-angle scales; it does not pay four-dimensional exterior covariance.",
+  "verification": "Conditional volume transport, exact changed-measure decomposition and compact-group score proof; 93 orthogonal costs, 186 signed responses, 93 optimal-variance identities, 224688 group products, 240 endpoint projections and 10005 Gaussian variational checks. Internal, no external referee.",
   "blockers": [
-    "The selected calibrated section/terminal contraction is not evaluated by the exported local contracts. The construction does not preserve an arbitrary exact Based history by default.",
-    "No actual physically normalized weak-coupling timelike upper, inverse-5/2 moment, common mass gap or separate referee."
+    "The original four-dimensional mixed-cut force covariance and calibrated exterior source weighting are uncontrolled at physical separation.",
+    "The inverse-5/2 moment and dense-family physical threshold remain open."
   ],
-  "next_step": "Leave matching-jet surrogate calculations and attack an inequality on the actual calibrated cylinder, charging its coefficient and retained exterior law at the original physical time and thermal period.",
+  "next_step": "Attempt a source-weighted bound on the true double-cut force covariance without assuming exterior coercivity, then price both original signed predictors or give an exact four-dimensional obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-jet-null-timelike-line.md",
-    "continuation/verify-native-jet-null-timelike-line.mjs"
+    "continuation/2026-12-11-wilson-optimal-collar-lift.md",
+    "continuation/verify-wilson-optimal-collar-lift.mjs"
   ]
 }
