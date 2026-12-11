@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T18:45:32Z",
-  "finished_utc": "2026-12-11T18:48:48.825Z",
-  "base_commit": "aff82496c02b6c60ea21a5ddb1a050620d433faf",
+  "started_utc": "2026-12-11T19:01:07.631787+00:00",
+  "finished_utc": "2026-12-11T19:07:59.395Z",
+  "base_commit": "26778961f95262700753a4ed1be9f91a0e3050f9",
   "disposition": "advance",
-  "priority": "Track B4: original-period Wilson cutoff scope and theorem-level attribution",
-  "summary": "A sharp absolute cutoff upper survives arbitrary native seam spacings. The actual Wilson path gives a matching averaged hard irrep-mask lower; positive reflection alone does not give a fixed hard-word floor.",
-  "verification": "Analytic original-clock Schatten splitting, positive central Wilson cap with exact independent spectral layers, and a strictly positive 3-by-3 reflected counterexample. 64 exact projection checks, 72 exact layer averages, 72 clock identities, 32 character cutoffs, three sign/reflection checks. Primary seam/Ritz/dissemination comparisons. Internal, not peer review.",
+  "priority": "Track A D1: true isotropic Wilson timelike contribution on the original thermal clock",
+  "summary": "Two grade-12 Gauss-singlet clusters give a genuine timelike bare-action line near log(3/2) at shrinking cone widths on enlarging tori. The complete matched source retains the magnetic term; the actual positive weight is of order beta^(12N+2) at each fixed torus.",
+  "verification": "Analytic Haar projection, original-kernel Feshbach/crossed derivative and heat bounds. Exact 23,752 periodic pairs, 64 Haar glues, fourth-moment check and 2,352 derivative products; internal, not peer review.",
   "blockers": [
-    "No fixed arbitrary hard-word lower, signed normalized trace comparison, or retained neutral spectral upper.",
-    "The actual inverse-5/2 moment, common mass gap, separate manuscript referee and worldwide priority remain unresolved."
+    "Strong-coupling fixed-regulator family; no normalization match to the physical stress trace or uniform weak-coupling moment estimate.",
+    "Actual retained neutral covariance, exact null exclusion, the inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Return Track A to the genuine interacting timelike source with the exact original-period cut comparison; do not replace the surviving physical signal by an averaged hard mask.",
+  "next_step": "On the qualified original physical clock test the actual normalized timelike source and its thermal dependence; do not mistake a finite-volume exclusion, bare-source selection rule or filter for a physical infrared bound.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/ARBITRARY-SEAM-COLOR-MASKS-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-arbitrary-seam-color-masks.mjs"
+    "continuation/2026-12-11-wilson-timelike-thermal-color-line.md",
+    "continuation/verify-wilson-timelike-thermal-color-line.mjs"
   ]
 }
