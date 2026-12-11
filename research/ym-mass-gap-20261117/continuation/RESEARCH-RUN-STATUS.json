@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T12:00:16.787Z",
-  "finished_utc": "2026-12-11T12:05:34.123Z",
-  "base_commit": "fcc3fcaf18ce17f76f3219f211cc662c3bad65da",
+  "started_utc": "2026-12-11T12:15:35.661Z",
+  "finished_utc": "2026-12-11T12:21:28.175Z",
+  "base_commit": "ee59c4cb695a7f4e146d07c020a3799dc0dee688",
   "disposition": "advance",
-  "priority": "Track B: exact two-center mixed pair rank and theorem-level attribution",
-  "summary": "Exact nine-pair rank 9R2−12J2 for 3n>22q+9, including all n≥40 at the linear quarter cutoff. Proved physical descent across leaf collisions; repaired the common fiber-to-polynomial gap.",
-  "verification": "17 finite-field and 8 characteristic-zero independent physical chart comparisons, 2,275 positive connector minors and 198 collision unit minors. No separate referee or priority certification.",
+  "priority": "Track A C/D1: nonlinear-source timelike obstruction and actual Wilson source-weighted holonomy caps",
+  "summary": "The bare cubic action mark in the exact flat Hessian has a genuinely timelike thermal line of order a^-4 at squared mass order a^2; the actual Wilson law conditionally pays off-line-weighted raw inverse-square central caps with O(r) cost.",
+  "verification": "Exact SU(2) vertex and periodic oscillator occupations; quaternion link jets at ten refinements and 12 independent Haar polar calculations. Analytical conditional convolution bound. No separate referee.",
   "blockers": [
-    "Unpaid leaf-to-leaf/triple additions, full linear cut rank, separate referee and originality.",
-    "Track A normalized source inverse-5/2 moment and common mass gap remain open."
+    "Raw winding holonomy is not the coherent ambient low mode; no actual signed full stress bound from the cubic Gaussian comparison.",
+    "Missing native inverse-5/2 trace moment and dense common physical threshold."
   ],
-  "next_step": "Return to Track A: bound total literal native stress weight in the actual hot near-null tube rather than excluding all hot transitions.",
+  "next_step": "Test a source-preserving coupling between the actual collective curvature coordinate and an integrable conditional cap law, or control the full signed expansion jointly.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CENTER-CUT-COLLISION-DESCENT-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-two-center-cut-collision-descent.mjs"
+    "continuation/2026-12-11-wilson-cubic-holonomy-timelike.md",
+    "continuation/verify-wilson-cubic-holonomy-timelike.mjs"
   ]
 }
