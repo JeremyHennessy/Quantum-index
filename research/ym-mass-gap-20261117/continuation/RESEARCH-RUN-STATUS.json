@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T23:14:29.121Z",
-  "finished_utc": "2026-12-11T23:17:11.008Z",
-  "base_commit": "8d545a45852d8e22dc62e4f929c63b739d75e55c",
+  "started_utc": "2026-12-11T23:30:22.385Z",
+  "finished_utc": "2026-12-11T23:33:32.854Z",
+  "base_commit": "d132461784d114351d6184d2d37911a0096cb53f",
   "disposition": "advance",
-  "priority": "Track A D1: spatial locality and sharp coefficient cost of the actual native light-cone readout",
-  "summary": "Exact radial Fourier analysis gives unavoidable inverse-width spatial-time variation for the specified clock, matched after smooth plateau choice while keeping exact null/zero-frequency notches and original separated anchor. It identifies the physical wave-front L² source estimate that would pay the moment; amplitude remains open.",
-  "verification": "Analytic Fourier and spherical tail proof, fixed-energy uniqueness lower, fine-mesh/periodic upper, and source-weighted dyadic comparison. Internal 25 angular, four front-norm, five tube-width, 40 window checks; no original Wilson amplitude estimate.",
+  "priority": "Track A D1: eliminate heavy invariant-mass components of the normalized reconstructed stress light front",
+  "summary": "Exact angular Fourier and uniform nonstationary estimates remove the genuinely higher-mass part of the recovered Lorentz-vacuum positive stress front, retaining spin two and the original positive anchor. A log-soft positive measure shows the remaining amplitude cannot follow from the Ward budget.",
+  "verification": "Analytic radial, Plancherel, velocity, and source-weighted exterior bounds; 45 velocity, 36 angular, nine heavy, four co-moving and five log-soft controls. Not finite-regulator Wilson source estimation.",
   "blockers": [
-    "Unpaid interacting light-front L² or directly measured original timelike shell weight, including retained neutral response.",
+    "Genuine small-s interacting weight and the separate original-period thermal contribution remain unpaid.",
     "No inverse-5/2 moment, null exclusion or common mass threshold."
   ],
-  "next_step": "Attempt a native source-weighted light-front bound or the original positive spectral shell directly, without any new readout-only rearrangement.",
+  "next_step": "Attempt an actual soft interacting source or source-relative thermal remainder inequality; the reconstructed vacuum higher-mass phase-space contribution is no longer the next obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-light-cone-spatial-cost.md",
-    "continuation/verify-native-light-cone-spatial-cost.mjs"
+    "continuation/2026-12-11-native-vacuum-invariant-mass-front.md",
+    "continuation/verify-native-vacuum-invariant-mass-front.mjs"
   ]
 }
