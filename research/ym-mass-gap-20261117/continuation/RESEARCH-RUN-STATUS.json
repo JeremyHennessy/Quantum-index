@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T14:45:52.131Z",
-  "finished_utc": "2026-12-11T14:51:20.553Z",
-  "base_commit": "812ff061885570579f2385cca5b543bdaa90a0d6",
+  "started_utc": "2026-12-11T15:00:41.697Z",
+  "finished_utc": "2026-12-11T15:05:45.559Z",
+  "base_commit": "f9a7d0d3265bb4c4d6a2651386c147b25e8bac41",
   "disposition": "advance",
-  "priority": "Track A D1: actual signed source matching and all-state same-period response",
-  "summary": "The connected Wilson bridge has exact all-label cancellation of the first-order dressed coupling term; changing its positive support leaves a quadratic frequency coefficient. The full finite-regulator shell packet is differentiable across emerging transfer-null states, with an original-period O(a^2 delta^4) first-variation weight bound.",
-  "verification": "Analytic site-kernel identities, moving isometry perturbation and two-sided Fourier/Duhamel heat bound; 175 Bessel, 144 direct finite-model derivative, 24 emerging-level and 60 shell-weight checks. No independent referee or isotropic continuum claim.",
+  "priority": "Track A D1: full isotropic same-period payment of the temporal matching residual",
+  "summary": "A uniform Bessel derivative estimate through all link labels gives a calibrated kinetic scale residual of order 1/beta per link in the full interacting isotropic Wilson midpoint Gibbs norm. The original signed packet retains all common thermal energies; magnetic and physical normalization debts remain.",
+  "verification": "Analytic Riccati, exact one-link strengthening and thermal packet proofs; 117 scalar, 351 strengthening, 20 independent asymptotic and 80 noncommuting weight checks. No independent referee or continuum simulation.",
   "blockers": [
-    "The chosen matching is anisotropic and first-order; no cutoff-uniform remainder or comparison to the complete isotropic stress has been supplied.",
-    "Actual nonzero-momentum near-null upper bound, exterior means, inverse-5/2 moment, null exclusion and common mass threshold remain open."
+    "The logarithmic kinetic score is not the full physical transfer log. Its signed combination with the original magnetic source is unresolved.",
+    "Actual accumulated physical normalization, near-null bound, inverse-5/2 moment, null exclusion and common threshold remain open."
   ],
-  "next_step": "Use matched versus unmatched source as a control for the actual isotropic signed stress. Seek an interacting uniform bound rather than another thin-bridge calculation.",
+  "next_step": "Test whether the remaining logarithmic kinetic-plus-magnetic source admits a local physical commutator or aggregate shell bound without hiding the volume/normalization cost.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-bridge-matched-signed-scale.md",
-    "continuation/verify-wilson-bridge-matched-signed-scale.mjs"
+    "continuation/2026-12-11-wilson-full-kinetic-scale-residual.md",
+    "continuation/verify-wilson-full-kinetic-scale-residual.mjs"
   ]
 }
