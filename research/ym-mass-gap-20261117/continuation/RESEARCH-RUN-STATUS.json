@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T00:30:40.952507Z",
-  "finished_utc": "2026-12-11T00:34:40.883Z",
-  "base_commit": "9e7168f1f6151c4c323aba52cad3a81570c045a9",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test uniform extension of the central contact cancellation to retained transverse fluctuations",
-  "summary": "One charged transverse oscillator block of the exact regular flat-holonomy Wilson Hessian gives a neutral pair in the complete native scalar quadratic. A noncontact positive-frequency pairing survives fixed physical refinement of that block and remains after its exact static-line subtraction. Near the center at fixed period, its coefficient tends to twice the derivative-only central block, ruling out uniform center replacement or deleting the constant oscillator.",
-  "verification": "Direct rational cyclic inversions, 525 exact source and deletion pairs each, 770 number-basis checks, offset and physical scaling controls. Limited primary prior-art comparison; no separate mathematician's referee or full-law assertion.",
+  "started_utc": "2026-12-11T00:45:32.219Z",
+  "finished_utc": "2026-12-11T00:48:46.051Z",
+  "base_commit": "386a4207d3dfae3b217f813f14fcb6cff5a0b221",
+  "disposition": "advance",
+  "priority": "Track B: extend and audit the same-regulator Wilson rare-action budget; Track A still primary",
+  "summary": "Matched periodic Wilson integral bounds and a classical analytic resolution on compact winding space give a coupling- and shape-unrestricted pressure ratio for fixed compact groups. At fixed rectangle the residual weak-coupling power and logarithmic multiplicity agree with those of the winding integral. The existing SU(r) site deletion estimates no longer spend log coupling divided by period.",
+  "verification": "Primary analytic normal-crossing and Wilson stability theorem checks; exact noncommutative signed-permutation coordinate, seam and plane reconstructions; proof of the positive chart contraction. No separate referee or completed priority review.",
   "blockers": [
-    "The normalized Hessian at a specified flat background is not the ambient compact Wilson law. Actual holonomy distribution, other neutral modes, nonlinear errors, and the multiplier b/β remain unpaid.",
-    "No original-period interacting upper bound for the normalized stress trace, inverse-5/2 moment, or common physical threshold."
+    "Higher-group compact kinetic half-root, source-specific marked bridge, and rigorous originality determination are not settled.",
+    "Typical ambient neutral propagation, normalized interacting stress weight, inverse moment and common mass gap remain open."
   ],
-  "next_step": "Pay a direct interacting source-weighted transverse return with the actual retained Wilson law and controlled singular region; stop relying on a uniform center chart. Resume theorem-level originality review in the next allocated manuscript batch.",
+  "next_step": "Return to Track A and construct a source-weighted bound on the complete interacting transverse return without uniform center replacement or global heat-trace domination.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-flat-holonomy-neutral-pair.md",
-    "continuation/verify-native-flat-holonomy-neutral-pair.mjs"
+    "continuation/manuscript-partial-color/ANALYTIC-WINDING-PERIODIC-PRESSURE-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-analytic-periodic-winding-comparison.mjs"
   ]
 }
