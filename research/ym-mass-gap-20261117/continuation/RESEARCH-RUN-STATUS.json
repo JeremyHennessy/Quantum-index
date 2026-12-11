@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T10:15:00Z",
-  "finished_utc": "2026-12-11T10:18:45.637Z",
-  "base_commit": "f464e790e507d8ca51475d7c0e0841f30a3dc90e",
+  "started_utc": "2026-12-11T10:30:00Z",
+  "finished_utc": "2026-12-11T10:33:13.101Z",
+  "base_commit": "9177804c978a42167d0a9e5eb89f54b4f318af40",
   "disposition": "advance",
-  "priority": "Track B: simultaneous partial-color rank and exact compact overlap threshold",
-  "summary": "The exact unequal-label 25-cut rank extends to mixed scales measured by crossing cutoff products. A compact rectangular recoupling proof shows the crossing obstruction is real even with no common range.",
-  "verification": "Separate partial-trace and terminating-series proofs; 1,200 exact envelopes, 5,439 exact factorial identities, finite skewed and linear-column controls; primary reference conditions compared. No separate referee or priority claim.",
+  "priority": "Track A C/D1: exact compact spatial magnetic response and signed cancellation control",
+  "summary": "On a growing compact Wilson surface the actual calibrated off-face covariance matches the product of the first face character ratios. Zero-total-coefficient signed marks quantitatively cancel the common Casimir, with a uniform residual bound.",
+  "verification": "Exact Schur contraction, Riccati bounds and connected derivatives; 891 independent Bessel comparisons, 2,673 ratio/derivative envelope checks, 156 Haar quadratures and heterogeneous surface controls. No separate referee.",
   "blockers": [
-    "Full all-linear quarter-cutoff rank is not implied.",
-    "Larger cutoffs do not have automatically small Wilson costs. Original D1 inverse moment, physical gap, and worldwide priority remain unresolved."
+    "Spatial surface only: ambient degree-four links permit branching and do not retain one common label.",
+    "Original period, literal normalized stress compensation, inverse-5/2 moment, and dense physical gap remain open."
   ],
-  "next_step": "Track A: seek a native interacting spatial magnetic bound on the complete normalized neutral source, instead of another generic collar or representation deletion.",
+  "next_step": "Test a shared Wilson loop, where the ambient magnetic connection is not a constant one-link boundary, and bound its signed neutral transfer without assuming a single representation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/MIXED-SCALE-ALL-CUT-RECTANGULAR-CONTROL-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-mixed-scale-cut-frame.mjs"
+    "continuation/2026-12-11-wilson-surface-signed-neutral-response.md",
+    "continuation/verify-wilson-surface-signed-response.mjs"
   ]
 }
