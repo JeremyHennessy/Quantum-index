@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T08:45:32.239Z",
-  "finished_utc": "2026-12-11T08:49:19.115Z",
-  "base_commit": "7a374e4be02f473f9e3164c7683339950818284c",
+  "started_utc": "2026-12-11T08:59:57.484462+00:00",
+  "finished_utc": "2026-12-11T09:03:30.869Z",
+  "base_commit": "577f13a145f81e87119bcd7c8e69313c53073a97",
   "disposition": "advance",
-  "priority": "Track A D1: actual temporal–magnetic scalar cancellation",
-  "summary": "Uniform temporal differentiation cancels the leading uniform magnetic return in an actual matched compact Wilson scalar mark. Exact fundamental kinetic calibration removes a further cutoff power but leaves a signed −2273/26460 coefficient.",
-  "verification": "Whole compact cluster proof, original-period weight, 49 exact Bessel-label checks and nine exact signed channel checks; no separate referee.",
+  "priority": "Track A C/D1: signed actual-Wilson exterior covariance",
+  "summary": "Exact weighted Hodge localization pays the short-time and high auxiliary-frequency parts of the two-source exterior covariance at diffusive separation. The low signed band survives; even localized massive Gaussian marks retain all their individual weight there.",
+  "verification": "Full compact Hodge argument and separated Wilson slab identity; 648 exact signed form checks, 384 exact Gaussian second-chaos checks, 5,130 cutoff checks. No separate referee.",
   "blockers": [
-    "Fixed spatial size and strong temporal anisotropy; the mark is not the literal isotropic normalized stress.",
-    "Original inverse-5/2 moment, ambient exterior covariance and common physical threshold remain open."
+    "No bound on the signed surviving two-source soft pairing in the actual interacting ensemble.",
+    "No identification of auxiliary modes with physical Hamiltonian energy; inverse-5/2 moment and common physical threshold remain open."
   ],
-  "next_step": "Pivot from anisotropic strip optimization to a genuine source-weighted bound on both retained exterior legs in the actual isotropic signed observable.",
+  "next_step": "Seek interacting suppression or cancellation of the signed projected cross pairing while preserving actual normalized source support and original period; do not target small individual auxiliary norms.",
   "evidence_paths": [
-    "continuation/2026-12-11-calibrated-wilson-scalar-clock-response.md",
-    "continuation/verify-calibrated-wilson-scalar-clock-response.mjs"
+    "continuation/2026-12-11-native-wilson-signed-diffusive-exterior-cutoff.md",
+    "continuation/verify-native-wilson-signed-diffusive-exterior-cutoff.mjs"
   ]
 }
