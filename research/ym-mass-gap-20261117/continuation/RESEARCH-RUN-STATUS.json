@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T22:45:56.811Z",
-  "finished_utc": "2026-12-11T22:48:17.241Z",
-  "base_commit": "b6e34f054a4e3c355356ee9b9584241f266e186b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test the bare continuous quotient action in the actual gauge-invariant Wilson seam geometry",
-  "summary": "The dominant local positive-lift replacement has negative reflected pairings for every coupling. First bad representation and sharp negative scale proved; an optimal stochastic positivity repair is strictly cheaper than restoring the original even seam but does not compare the complete continuous law.",
-  "verification": "Analytic character, endpoint, saddle and operator proofs. Internal 42 Haar coefficients, 100 independent Bessel logarithms, 40 endpoint checks, 16 signs, eight onset/size sweeps, six lazy and four even-kernel checks.",
+  "started_utc": "2026-12-11T22:59:25.345Z",
+  "finished_utc": "2026-12-11T23:01:59.356Z",
+  "base_commit": "c52eeb4f3bf7286de04b99f4e36fc5eb669165fc",
+  "disposition": "advance",
+  "priority": "Track B / Paper I: original-even-period fixed-hard cut placement and named proof dependencies",
+  "summary": "The same native Wilson hard cut is quantitatively paid for arbitrary two-hit separation and any qualified equal-spacing repeated word. An exact gapped five-state Gauss-singlet control rules out upgrading arbitrary three unequal placements through operator positivity or rarity alone.",
+  "verification": "Analytic spectral pairing, min–max and actual compact-group cap dependency; 13 exact negative examples, 65 cyclic/reversal, 1,859 two-gap, 65 equal-gap, and 13 rare-marginal checks. Primary precedent scopes distinguished; internal only.",
   "blockers": [
-    "Original coupled continuous exterior cumulants and calibrated timelike scalar source remain unpaid.",
-    "No inverse-5/2 moment, null exclusion or common mass threshold."
+    "The genuine native fixed-hard lower at three unequal gaps is unproved; arbitrary signed normalized stress remains unpaid.",
+    "No independent referee, scientific priority finding, inverse-5/2 moment, null exclusion or mass gap."
   ],
-  "next_step": "Preserve the exact constrained quotient law. Use a direct near-cone or retained ambient source estimate, not bare action positivity or another sign-only cutoff.",
+  "next_step": "Track A: obtain an actual retained continuous or timelike stress estimate. On Paper I preserve the paid fixed-cut cases and require Wilson-specific evidence before extending arbitrary three-gap lower bounds.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-bare-quotient-seam-obstruction.md",
-    "continuation/verify-wilson-bare-quotient-seam.mjs"
+    "continuation/manuscript-partial-color/FIXED-CUT-UNEQUAL-WILSON-SPACING-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-fixed-cut-unequal-wilson-spacing.mjs"
   ]
 }
