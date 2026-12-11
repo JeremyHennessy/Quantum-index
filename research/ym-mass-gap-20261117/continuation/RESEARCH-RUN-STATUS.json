@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T19:59:30.065024+00:00",
-  "finished_utc": "2026-12-11T20:04:12.597Z",
-  "base_commit": "acc4e147099d81c8f5474f88c2251dad89411045",
+  "started_utc": "2026-12-11T20:15:25.793869+00:00",
+  "finished_utc": "2026-12-11T20:18:54.252Z",
+  "base_commit": "c792dbfb1cde0168d80691e1ae0a7751e7f121a6",
   "disposition": "advance",
-  "priority": "Track A C/D1: signed mixed-cut force and original-period source correlation",
-  "summary": "The actual compact Wilson transfer, with beta_time=kappa/a and beta_space=a*gamma on a fixed full spatial graph, has a cutoff-uniform physical-time upper bound on its two-cut mixed Hessian and complete two-arc signed source covariance relative to original variances. Neither isotropic spatial refinement nor calibrated stress is controlled.",
-  "verification": "Exact genuine projected Wilson transfer, magnetic Feynman-Kac bounds, distributed endpoint Haar derivative, stationary contraction and original-period ratio; 242 Haar, 112 score, 1920 kernel, 960 derivative and 4320 cycle identities. Internal only.",
+  "priority": "Track A C/D1: local actual Wilson coarse-time comparison without global-volume penalty",
+  "summary": "An exact independent kinetic bridge/polymer construction followed by relative Dobrushin density comparison proves volume-uniform time and local spatial decay in the genuine anisotropic Wilson law for small beta_space*beta_time, including periodic gauge holonomies. The optimal constant-centered absolute magnetic activity rules out this specific argument at isotropic logarithmic coupling.",
+  "verification": "Exact native temporal gauge and coarse endpoint assembly, primary KP and Dobrushin tools, 348 seam, 696 polymer, 4032 density/covariance, and 172 minimax checks; internal.",
   "blockers": [
-    "Global magnetic oscillation and simultaneous full-link kinetic minorization do not survive isotropic spatial refinement.",
-    "Unpaid native source-weighted spatial covariance, normalized inverse-5/2 moment and dense-family threshold."
+    "Absolute activity cannot remain small on the isotropic trajectory; original signed source-specific interacting comparison still needed.",
+    "No result for calibrated stress, inverse-5/2 moment, spatial continuum, or dense-family threshold."
   ],
-  "next_step": "Test a localized two-arc minorization or mixed-force estimate paying only the original normalized source footprint in the actual isotropic law, or prove a sharp localization failure.",
+  "next_step": "Pivot from absolute independent-bridge activity: test a signed normalized center-neutral contribution in the native interacting transfer, with the original period and actual spectral weight kept.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-time-refined-mixed-cut.md",
-    "continuation/verify-wilson-time-refined-mixed-cut.mjs"
+    "continuation/2026-12-11-wilson-local-coarse-mixing.md",
+    "continuation/verify-wilson-local-coarse-mixing.mjs"
   ]
 }
