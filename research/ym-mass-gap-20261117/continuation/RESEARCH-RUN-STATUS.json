@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T09:15:50.650055+00:00",
-  "finished_utc": "2026-12-11T09:19:32.100Z",
-  "base_commit": "de609a9a105158741083bd533ac8b3392e7eb3f5",
-  "disposition": "advance",
-  "priority": "Track B / Track A tool: unequal all-cut frame and qualified Wilson deletion",
-  "summary": "Exact unequal-carrier union rank and a stable frame for all 25 cuts in a growing low-cutoff window. The hard span now has a genuine Wilson thermal and low-band upper bound on qualified placements.",
-  "verification": "Analytic partial traces, exact intersection allocation, spin-network embedding, and variational proof; 32,768 masks, 89,600 rank comparisons, 4,615 cutoff checks. No separate referee.",
+  "started_utc": "2026-12-11T09:30:07.899759+00:00",
+  "finished_utc": "2026-12-11T09:33:05.829Z",
+  "base_commit": "070b62121e02ab06d3378cba1980a243dac98561",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: no automatic physical reflection positivity after auxiliary filtering",
+  "summary": "A neutral cubic-scalar source on the true positive-time half has strictly positive original periodic Gaussian reflected norm but exactly negative hard auxiliary low-band norm, even with positive transverse mass and a growing diffusive cutoff.",
+  "verification": "Analytic exact mode construction and polynomial normalization; 2,208 exact positivity checks, 253 interpolation checks, 253 cutoff isolation checks; no separate referee.",
   "blockers": [
-    "No coverage of arbitrary small carriers or the linear quarter cutoff.",
-    "Retained neutral source and physical inverse-5/2 moment remain open. Originality and separate referee review remain unresolved."
+    "No automatic Osterwalder–Schrader positivity for the globally filtered auxiliary band.",
+    "Actual interacting stress covariance and inverse-5/2 target remain open."
   ],
-  "next_step": "Return to the native signed low-band cross-source estimate; do not infer neutral decay from exact cut rank or qualified compression.",
+  "next_step": "Try an actual positive-half support-preserving auxiliary control with priced boundary error, or attack the full signed cross pairing without a positivity substitution.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNEQUAL-ALL-CUT-FRAME-AND-WILSON-DELETION-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-unequal-all-cut-frame.mjs"
+    "continuation/2026-12-11-diffusive-auxiliary-cutoff-breaks-reflection-positivity.md",
+    "continuation/verify-diffusive-auxiliary-reflection-obstruction.mjs"
   ]
 }
