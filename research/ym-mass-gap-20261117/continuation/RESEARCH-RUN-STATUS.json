@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T14:15:19.400Z",
-  "finished_utc": "2026-12-11T14:19:46.991Z",
-  "base_commit": "74e50c710f42abbbae76b575602d0fc30063e5c0",
+  "started_utc": "2026-12-11T14:30:04.471Z",
+  "finished_utc": "2026-12-11T14:39:19.507Z",
+  "base_commit": "222d2c87921356267feef933a25a55bec88807c6",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual ambient transfer of a retained exterior source",
-  "summary": "An exact compact Wilson bridge pulls a literal neutral temporal plaquette score back to a two-endpoint spectator transfer mark; its vacuum-to-adjoint line stays nonzero while the direct spatial bridge score centers to zero. The line persists in a strictly positive, thin anisotropic coupling family.",
-  "verification": "Exact Haar, Gauss, spectral isometry and bounded-kernel perturbation proofs; 441 group-angle, 49 scalar-score, 384 fusion, ten spectral and 36 temporal coefficient checks. No separate referee, isotropic continuum, or external novelty assertion.",
+  "priority": "Track B: isolate the actual tenth pair-cut chord obstruction",
+  "summary": "Removed both chord-endpoint families from the localized test by two successive root-operator injections. Counted the full opposing collision jet quotient and proved the physical ten-cut rank is within binomial(q+2,3) of its pairwise inclusion formula for n>=6q+5. Certified exact ranks in eight finite instances, not an all-q formula.",
+  "verification": "Analytic apolar, rank and polynomial lifting arguments; 18 differential matrices, 11 saturated charts and eight exact in-range physical ranks, plus four exploratory boundary modular checks. Related primary literature compared; no separate referee or priority claim.",
   "blockers": [
-    "This is a single native plaquette subsource, not the complete normalized stress; cancellation with the other source terms is unresolved.",
-    "No connected isotropic fixed-scale upper bound, inverse-5/2 moment, null exclusion, or common physical threshold."
+    "Which opposing jet vectors are realized by the original eight physical spokes remains open, as do full mixed-cut rank, conditioning and independent originality review.",
+    "Track A connected normalized stress estimate, inverse-5/2 moment, and common physical threshold remain open."
   ],
-  "next_step": "Test a signed complete-stress coefficient through a genuine neutral bridge; do not use the direct spatial score or rank-one refresh as an ambient bound.",
+  "next_step": "Test whether the actual physical eight-spoke sum forces each collision corner's jets to vanish separately. Keep the primary track on the complete signed Wilson source.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-connected-holonomy-source-transfer.md",
-    "continuation/verify-wilson-connected-holonomy-source-transfer.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-CHORD-OPPOSING-JETS-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-two-center-chord-opposing-jets.mjs"
   ]
 }
