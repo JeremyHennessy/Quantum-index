@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T12:15:35.661Z",
-  "finished_utc": "2026-12-11T12:21:28.175Z",
-  "base_commit": "ee59c4cb695a7f4e146d07c020a3799dc0dee688",
-  "disposition": "advance",
-  "priority": "Track A C/D1: nonlinear-source timelike obstruction and actual Wilson source-weighted holonomy caps",
-  "summary": "The bare cubic action mark in the exact flat Hessian has a genuinely timelike thermal line of order a^-4 at squared mass order a^2; the actual Wilson law conditionally pays off-line-weighted raw inverse-square central caps with O(r) cost.",
-  "verification": "Exact SU(2) vertex and periodic oscillator occupations; quaternion link jets at ten refinements and 12 independent Haar polar calculations. Analytical conditional convolution bound. No separate referee.",
+  "started_utc": "2026-12-11T12:30:27.548Z",
+  "finished_utc": "2026-12-11T12:35:15.026Z",
+  "base_commit": "5907f97800c6d84346691ba835b82171d52c3882",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: actual joint winding-array test for the collective harmonic surrogate",
+  "summary": "Even an entire dense array of adjacent bare winding lines has a conditional joint Haar law to controlled relative error with eligible source support untouched. Adjacent trace disparity persists and the nearest-center inverse-square moment grows as K^(2/3).",
+  "verification": "Analytical selection, conditional convolution and cap law; 192,942 conflict checks, 4,200 masked line allocations, 35 Haar cap checks, five moment integrations. No separate referee.",
   "blockers": [
-    "Raw winding holonomy is not the coherent ambient low mode; no actual signed full stress bound from the cubic Gaussian comparison.",
-    "Missing native inverse-5/2 trace moment and dense common physical threshold."
+    "Raw windings neither track the collective harmonic nor price the complete native stress. Source-preserving smoothed coordinates or a direct signed law estimate remain needed.",
+    "Original inverse-5/2 moment and dense common physical threshold remain open."
   ],
-  "next_step": "Test a source-preserving coupling between the actual collective curvature coordinate and an integrable conditional cap law, or control the full signed expansion jointly.",
+  "next_step": "Stop using raw winding surrogates. Return to the interacting retained-cut force or measure a smoothed, shared-link curvature coordinate with actual source-normalized control.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-cubic-holonomy-timelike.md",
-    "continuation/verify-wilson-cubic-holonomy-timelike.mjs"
+    "continuation/2026-12-11-source-aware-winding-array.md",
+    "continuation/verify-source-aware-winding-array.mjs"
   ]
 }
