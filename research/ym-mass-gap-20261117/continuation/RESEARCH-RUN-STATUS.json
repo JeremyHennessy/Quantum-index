@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T21:14:45.004Z",
-  "finished_utc": "2026-12-11T21:18:11.449Z",
-  "base_commit": "83fbacf73b1ff5926ee0f3ed9c4d47eaa755cf68",
+  "started_utc": "2026-12-11T21:30:01.913Z",
+  "finished_utc": "2026-12-11T21:34:51.571Z",
+  "base_commit": "ef73f0557486b3775eaf3c28bd971efbff4229e2",
   "disposition": "advance",
-  "priority": "Track A C: actual center-neutral exterior transmission and cycle obstruction",
-  "summary": "The exact compact Wilson neutral marginal on an annular tree gives a sharp variance-weighted path bound with a direct adjoint term plus products of fundamental rates from distinct sheets. On a true triangle, a fundamental circuit creates a leading connected neutral third cumulant missed by independent edge projection.",
-  "verification": "Uniform exact character-tail and conditional proof, 320 sign sums, 121 Haar inner products, 24 two-boundary moments and 27 triangle cumulant controls; internal only.",
+  "priority": "Track B Paper II: exact ten-pair rank at the first chord-endpoint boundary",
+  "summary": "The exact rank 10R2−17J2+2D_q now holds for all n≥6q+4. At the first boundary, simultaneous elimination of both chord endpoints uses dual grid interpolation and strict diagonal peeling; the physical q=0 case uses a separate 35-by-35 nonzero integer determinant.",
+  "verification": "Characteristic-zero proof, 6,326,804 diagonal inequalities, 15,223 complement counts, 42 small direct moment ranks and a fraction-free physical rank certificate. Separate referee and scientific priority remain open.",
   "blockers": [
-    "The network is a Wilson annular complex, not a justified decomposition of the isotropic slab or the native source.",
-    "No fixed-physical-scale stress bound, null exclusion, inverse-5/2 moment or common threshold."
+    "The next boundary n=6q+3 retains a critical eight-spoke diagonal, and unequal or full-family ranks remain open.",
+    "No physical energy or mass-gap inference; original manuscript remains frozen at readiness B."
   ],
-  "next_step": "Test whether the genuine four-dimensional retained action admits a source-weighted grouping of paired and cyclic crossings without replacing exterior correlations by tree independence.",
+  "next_step": "Return to primary Track A source-weighted interacting paths/cycles at physical scale; separately request genuine adversarial reconstruction of the Paper II theorem when available.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-neutral-paired-annuli.md",
-    "continuation/verify-wilson-neutral-paired-annuli.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-JOINT-ENDPOINT-BOUNDARY-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-two-center-joint-endpoint-boundary.mjs"
   ]
 }
