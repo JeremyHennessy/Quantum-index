@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T20:45:36.202Z",
-  "finished_utc": "2026-12-11T20:52:01.546Z",
-  "base_commit": "01c274879aa5eef2804b7d47c3db81e697ebec94",
-  "disposition": "advance",
-  "priority": "Track B Paper II: exact physical ten-pair invariant rank",
-  "summary": "Closed the entire opposing-jet interval for the genuine equal-label ten-pair rank when n≥6q+5. An external same-leaf diagonal vanishes, and an unaffected projection annihilates each polar corner before separating the opposite cluster. This gives polynomial descent and exact rank 10R2−17J2+2D_q.",
-  "verification": "Characteristic-zero proof with explicit collision controls; 63 merged-cluster ranks, 8,736 exact moment checks, eight full physical chart ranks and three explicit nonmembership witnesses. Separate referee and scientific priority remain open.",
+  "started_utc": "2026-12-11T21:00:21.397Z",
+  "finished_utc": "2026-12-11T21:03:23.964Z",
+  "base_commit": "5f9288625e8cfd04d3dd6045d3c56064f5fa5589",
+  "disposition": "falsified",
+  "priority": "Track A D1: nonzero-momentum test of calibrated local Wilson time probe",
+  "summary": "The first contribution of the matched local time probe cancels on a single face, but the genuine interacting rectangle has a second-order vacuum coupling proportional to the second spatial difference. A true line survives time refinement and can sit arbitrarily close on the timelike side in the fixed-space anisotropic family, with the same original clock.",
+  "verification": "Exact Wilson mark, genuine finite-band and original-period argument, 7,206 first-order checks, 14,412 rectangle differences, 14,412 unique parity paths, 195 Haar checks and 840 body weights; internal only.",
   "blockers": [
-    "First boundary n=6q+4, unequal labels and all-cut rank remain unresolved; frozen readiness B.",
-    "No implication for native stress spectral weight, physical thresholds or the mass gap."
+    "Anisotropy is tunable at fixed spatial lattice, not isotropic Lorentz reconstruction or literal native normalized stress.",
+    "No uniform physical timelike shell estimate, exact null exclusion, inverse-5/2 moment or dense-family threshold."
   ],
-  "next_step": "Return to primary A1 nonzero-momentum source-weighted interacting estimates; separately seek an adversarial reconstruction of the exact ten-cut proof for Paper II.",
+  "next_step": "Seek a joint-energy–momentum source identity retaining the literal normalized source, or pivot to an interacting signed neutral covariance bound; do not optimize another time-only proxy.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CENTER-TEN-PAIR-PHYSICAL-DESCENT-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-two-center-ten-pair-physical-descent.mjs"
+    "continuation/2026-12-11-wilson-calibrated-local-energy-line.md",
+    "continuation/verify-wilson-calibrated-local-energy-line.mjs"
   ]
 }
