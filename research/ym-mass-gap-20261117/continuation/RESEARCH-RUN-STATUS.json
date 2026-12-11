@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T16:30:10.067Z",
-  "finished_utc": "2026-12-11T16:35:39.330Z",
-  "base_commit": "0a5ad3a96990065b1e4b20cf4725abc7545b3cf9",
+  "started_utc": "2026-12-11T16:46:01Z",
+  "finished_utc": "2026-12-11T16:49:50.600Z",
+  "base_commit": "b77a34528c966da19c05316643605b474564d61a",
   "disposition": "advance",
-  "priority": "Track A C/D1: isolate the unpaid thermal covariance and test true neutral static content",
-  "summary": "A compact-time positive split makes the Kubo high part spatially bounded in the Wilson Hamiltonian comparison; its narrow original-spectral remainder still includes conserved weight. Gauss-related distant center cuts give an actual zero-band signal and a nonzero bare isotropic coupling-score overlap at fixed spatial regulator and small beta.",
-  "verification": "Exact thermal spectral and finite-time filter law, spatial locality implication with leakage, center Gauss constraint and analytic strong-coupling grade count; 80 filter, 35 Gibbs, 20 dressing, 24 leakage, 534 strip, five winding and 36 Bessel controls. Internal verification only.",
+  "priority": "Track B4: independently reconstruct the group-dependent part of the actual reflected Wilson lower bound",
+  "summary": "Extended the original-period hard-projector lower bound under unchanged nonnegative reflected sources from SU(2) to connected compact Lie groups, including noncommuting SU(3) and the circle. The factor per cut is its Peter–Weyl Casimir-window rank times beta^(-dim G/2), capped at one.",
+  "verification": "Analytic tensor-Casimir support, quadratic matrix inversion, classical Weyl count and original Wilson seam trace; 5,184 exact SU(3) matrix fixtures and 18 exact Casimir ranks; primary comparisons recorded. Internal mathematical verification only.",
   "blockers": [
-    "The conserved probe is nonlocal; neither its overlap with the complete normalized stress nor an interacting center-neutral near-null upper bound is established.",
-    "Inverse-5/2 stress moment, physical null exclusion and a common dense threshold remain open."
+    "Matching upper estimate still requires the separate SU(2) dynamical hypothesis; signed stress is not covered.",
+    "Scientific priority and separate referee unverified; inverse-5/2 moment and dense physical mass gap still open."
   ],
-  "next_step": "Use the positive low remainder to seek an actual center-neutral source-specific estimate; do not remove its residual by an auxiliary projection or count the strong-coupling sector as continuum information.",
+  "next_step": "Return to Track A's native signed center-neutral low-frequency weight; a finite-regulator deletion floor also applies to the circle and does not provide a mass-generating mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-kubo-finite-time-center-floor.md",
-    "continuation/verify-wilson-kubo-finite-time-center-floor.mjs"
+    "continuation/manuscript-partial-color/COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-compact-group-reflected-deletion-floor.mjs"
   ]
 }
