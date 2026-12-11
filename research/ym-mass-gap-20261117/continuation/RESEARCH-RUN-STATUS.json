@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T00:00:03.092Z",
-  "finished_utc": "2026-12-11T00:02:22.093Z",
-  "base_commit": "a3f57882d062091a371d7f7a15c182ca66304b92",
+  "started_utc": "2026-12-11T00:15:40.238Z",
+  "finished_utc": "2026-12-11T00:17:47.011Z",
+  "base_commit": "02bda872d90da7a8ac89e56914952d1cbd9563b9",
   "disposition": "advance",
-  "priority": "Track A C/D1: quantify the actual retained angular source covariance and test geometric suppression",
-  "summary": "The full fixed-torus Wilson winding-conditioned mean of beta times a bare plaquette price has same-orientation covariance 5/(12 V squared) in the weak-coupling limit, independent of the two face positions. The exact six-orientation covariance matrix is positive definite and identifies when signed orientation totals do or do not cancel this leading harmonic term. In an iterated physical normalization it remains nonzero at fixed physical volume, not a statement about the actual logarithmic trajectory.",
-  "verification": "Normalized shape-free angular Gaussian limit via exact rooted-winding reduction; relative conditional Laplace and uniform integrability on the original law; 125 Gram and 125 projection checks, 36 exact covariance entries, and 105,000 independent seeded mixture draws. No separate referee.",
+  "priority": "Track A C/D1: compute the genuine native scalar overlap with the surviving angular winding sector",
+  "summary": "At spatial momentum zero in the full fixed-torus compact SU(2) weak-coupling limit, the complete calibrated native scalar has a positive winding-only conditional means pairing and an exactly opposite mixed winding/curl pairing at each separated time. The sum is a contact kernel. Arbitrary bare orientations, nonzero momentum, pure fluctuation pairing and physical nonlinear scaling are not covered.",
+  "verification": "Pinned native source identity, original winding law, exact periodic curl projector, and coefficient-total normalization. 7,200 separated identities, 1,440 contact identities, 180 Fourier checks, 36 non-scalar cases; no separate referee.",
   "blockers": [
-    "The result is only a fixed-lattice retained-means covariance for bare thermal plaquette sources; conditional mixed responses and full normalized trace overlap/Bohr dynamics remain unpaid.",
-    "No uniform moving-lattice and coupling estimate, no scalar inverse moment or dense physical threshold."
+    "This only prices the leading fixed-regulator winding contribution; no source-weighted uniform nonlinear remainder at growing physical size.",
+    "Full normalized fluctuation sector, interacting original-period spectral window, first missing inverse moment and dense mass threshold are still open."
   ],
-  "next_step": "Determine the actual native stress overlap with the surviving winding-angle directions and which pieces live at nonzero energy difference. Do not replace the full source by bare plaquette prices or infer staticity from spacetime windings.",
+  "next_step": "Test whether the exact fixed-page contact cancellation has a source-weighted nonlinear analogue on growing interacting Wilson pages, or quantify the first obstruction; do not discard the surviving pure fluctuations.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-winding-angular-covariance.md",
-    "continuation/verify-wilson-winding-angular-covariance.mjs"
+    "continuation/2026-12-11-native-zero-momentum-winding-cancellation.md",
+    "continuation/verify-native-zero-momentum-winding-cancellation.mjs"
   ]
 }
