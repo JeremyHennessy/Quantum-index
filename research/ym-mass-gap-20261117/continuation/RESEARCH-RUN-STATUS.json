@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T09:44:35.415674+00:00",
-  "finished_utc": "2026-12-11T09:46:29.675Z",
-  "base_commit": "7502580748832dcab17a317ff1afd1349064f9c1",
-  "disposition": "advance",
-  "priority": "Track A C/D1: actual half-clock support and surviving exterior",
-  "summary": "Conditional Wilson heat preserves positive-half support, and the difference from full heat is diffusive with explicit source cost. Any such half filter fixing the conditional constant leaves the separated exterior-means covariance unchanged, so a contraction proof needs another mechanism.",
-  "verification": "Actual compact conditional Hodge/Duhamel proof; 5,600 exact parameter derivatives, 448 boundary path checks, 3,600 stationarity checks; no separate referee.",
+  "started_utc": "2026-12-11T10:00:02.392164+00:00",
+  "finished_utc": "2026-12-11T10:04:07.518Z",
+  "base_commit": "a39b821b135fc6fcad3aad91b3ec0ed56c9246b8",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: genuine compact all-collar survival control",
+  "summary": "A nontrivial magnetic tilt survives the original-period one-plaquette compact Wilson limit. Literal signed plaquette covariance persists across all admissible time separators while total collar loss and fixed ordered physical energies vanish.",
+  "verification": "Exact character transfer trace, exchange centering and separate strong transfer/min-max proof; 13,013 exact seam checks, 1,188 angular and 3,888 exchange checks. No separate referee.",
   "blockers": [
-    "No bound on the shared exterior-means covariance in the original normalized source.",
-    "Physical inverse-5/2 moment, physical threshold and dense-state gap remain open."
+    "Strong time anisotropy and fixed one-plaquette spatial graph; no isotropic physical-scale bridge.",
+    "Actual normalized stress exterior covariance, inverse-5/2 moment and dense-family gap remain open."
   ],
-  "next_step": "Pivot to the actual signed exterior response across changing buffers or a direct source-weighted physical transfer bound; do not repeat half-only filtering.",
+  "next_step": "Use genuine spatial magnetic dynamics at fixed physical scale; don't try another generic collar contraction certificate.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-wilson-half-clock-support-and-unchanged-exterior.md",
-    "continuation/verify-native-wilson-half-clock-support.mjs"
+    "continuation/2026-12-11-compact-interacting-wilson-all-collar-lock.md",
+    "continuation/verify-compact-interacting-wilson-all-collar-lock.mjs"
   ]
 }
