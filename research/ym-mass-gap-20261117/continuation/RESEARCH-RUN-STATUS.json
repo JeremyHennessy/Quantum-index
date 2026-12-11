@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T05:30:39.910Z",
-  "finished_utc": "2026-12-11T05:35:05.928Z",
-  "base_commit": "682e916fe016acbd795bfa6d90b6e6e439591288",
-  "disposition": "advance",
-  "priority": "Track A C/D1: separate regular hard-frequency rotation from the genuine near-resonant magnetic response",
-  "summary": "An exact physical-frequency moving frame removes the far part of the regular compressed Wilson clock deformation into a rotation of the literal signed source. Its original-period source-weighted derivative bound has no inverse Lorentzian width. The ordinary near-resonant and diagonal magnetic blocks remain and are not presumed small.",
-  "verification": "Analytic uniform Fourier ideal bound and exact conjugation. 648 noncommuting matrix cases, 64 scalar kernel checks, five finite joint rotations and nine sharp inverse-scale tests. No separate referee.",
+  "started_utc": "2026-12-11T05:45:11.551Z",
+  "finished_utc": "2026-12-11T05:47:44.499Z",
+  "base_commit": "284cdd149c6dc88257fb6d3ca08d1802c19b06f5",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test the actual matched linear Wilson ray at the next soft magnetic order",
+  "summary": "The exact matched ray, on an even compact Wilson torus at the original physical period, retains a strictly positive growing inverse-frequency cost beyond the second power. Two zero-momentum strip orientations have opposite kinetic detunings and a shared virtual magnetic return, forcing a nonzero transition of first order in the Bohr frequency on at least one band. This is an anisotropic countercontrol, not the native isotropic stress.",
+  "verification": "Analytic complete-cluster expansion and actual periodic center parity. 4536 periodic center signs, 54432 one-face comparisons, 12 strip and 15 Casimir cases, 241 exact orientation coefficient tests. No separate referee.",
   "blockers": [
-    "No small true near-resonant magnetic/retained exterior bound for the full normalized four-dimensional stress.",
-    "No inverse-5/2 summability, null exclusion, common threshold or continuum existence proof."
+    "No actual signed near-resonant stress upper bound on the isotropic physical pages or independently paid ambient neutral covariance.",
+    "No original inverse-5/2 moment, null exclusion, common threshold or continuum existence proof."
   ],
-  "next_step": "Test a native orientation cancellation or a source-weighted dynamical estimate for the actual soft magnetic block, with both stress ends and the original partition retained.",
+  "next_step": "Test a native orientation cancellation beyond first-order bare-action matching against the actual retained signed stress response.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-wilson-magnetic-moving-frame.md",
-    "continuation/verify-native-wilson-magnetic-moving-frame.mjs"
+    "continuation/2026-12-11-wilson-linear-ray-second-detuning.md",
+    "continuation/verify-wilson-linear-ray-second-detuning.mjs"
   ]
 }
