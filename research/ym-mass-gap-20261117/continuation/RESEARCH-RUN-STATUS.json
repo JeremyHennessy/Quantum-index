@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T15:59:36.513Z",
-  "finished_utc": "2026-12-11T16:06:05.630Z",
-  "base_commit": "6fa51ee608b00ba8ca9517e389b48394116c6f95",
+  "started_utc": "2026-12-11T16:15:46.708Z",
+  "finished_utc": "2026-12-11T16:21:31.231Z",
+  "base_commit": "27593b3b6e05044cd94efe086d8c4248b2b19545",
   "disposition": "advance",
-  "priority": "Track A D1: bypass the failed quadratic exponential price without changing the Wilson period",
-  "summary": "A genuine nonperturbative magnetic log-transfer bound uses one original site tilt, retains both original spectral bands and grows at most linearly with localized or full-slice support. Actual compact cube redistribution pays the tilt above one without contradicting the previous exponent-two obstruction.",
-  "verification": "Exact relative spectral-overlap law, inverse-form identity, two-band heat comparison, compact cube-halo/tile redistribution and one-period tail integration; 144 log/inverse tests, 864 band checks, 288 cube tests, 96 halo/whole-slice tests. Internal verification only.",
+  "priority": "Track A C/D1: separate two-source mixed dynamics from retained thermal covariance",
+  "summary": "The actual Wilson mixed logarithmic response of commuting magnetic marks is an exact crossed real-time commutator with both physical heat weights intact. It has a spatial bound in the temporal Hamiltonian comparison. The original-period susceptibility has a separate Kubo–Mori covariance, which can survive when the crossed response vanishes.",
+  "verification": "Relative resolvent to antisymmetric two-frequency kernel; original compact finite-regulator domain and heat bounds; 48 scalar and 21 full-matrix comparisons plus spectator, near-null and classical countercontrols. Internal checks only.",
   "blockers": [
-    "Linear support cost can still be extensive after physical normalization; no full signed stress cancellation or retained exterior covariance estimate.",
-    "Inverse-5/2 moment, null exclusion and common physical threshold remain open."
+    "No native isotropic log-clock locality or full signed stress estimate.",
+    "Retained exterior Kubo–Mori covariance, inverse-5/2 stress moment, null exclusion and common physical threshold remain open."
   ],
-  "next_step": "Localize the signed stress contribution while accounting for the true conditional exterior mean and its original-period near-null support.",
+  "next_step": "Test the genuine retained-source Kubo–Mori covariance or prove an isotropic original-period bound on the crossed commutator. Do not infer total decay from the mixed-log term.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-single-tilt-log-transfer.md",
-    "continuation/verify-wilson-single-tilt-log-transfer.mjs"
+    "continuation/2026-12-11-wilson-mixed-log-crossed-commutator.md",
+    "continuation/verify-wilson-mixed-log-crossed-commutator.mjs"
   ]
 }
