@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T02:30:20.913Z",
-  "finished_utc": "2026-12-11T02:36:14.521Z",
-  "base_commit": "2b669d5ba3b47990f1c752c0f0f2f7dd0d2501c9",
+  "started_utc": "2026-12-11T02:44:52.346Z",
+  "finished_utc": "2026-12-11T02:48:14.939Z",
+  "base_commit": "aa03606d2b47a8e87aea63e1dbd571a8786c288b",
   "disposition": "advance",
-  "priority": "Track A C/D1: original-period ambient moment and rare-field control of the native magnetic response",
-  "summary": "Exact same-period Schatten allocations bound both endpoints of the original one-sided Wilson source by actual site and signed conditional slab moments, with no hot-state cutoff. An original-law rare-event gain is quantified, with an explicit marginal endpoint. Maxwell keeps order-one soft spectral weight with bounded moments.",
-  "verification": "Analytic calculus and independent matrix fixture: 2,160 threshold masks, 14,400 ideal tests, 2,520 period tests, 1,008 oriented shifts, 112 capped checks, 486 rarity sums, 100 spectator cases, nine Maxwell sums and one negative control. No separate referee.",
+  "priority": "Track B: exact point-split link truncation versus actual isotropic Wilson low-color deletion",
+  "summary": "Primary graph-coarsening comparison identifies the same kinematic partial color. Ordinary extra virtual-link heat is not native: original-period Wilson partition falls by a definite factor per separated star, whole-period modification has a stronger necessary scale, and the raw complete native low-band form is attenuated.",
+  "verification": "Analytic original-period and low-band derivation with exact gauge/schedule/trace checks (65,536, 400/400/400), 1,661 correlated-event, 900 Bessel and 36 scale fixtures. Burbano/Bauer, Zache et al., Draper/Gupta and Liang/Qian compared at specific sections. No separate referee.",
   "blockers": [
-    "No proved physically bounded L4 of the whole normalized signed stress conditional mean or small integrated regular magnetic term and endpoint.",
-    "Original interacting near-null decay, the inverse-5/2 moment, null exclusion and common dense threshold remain open."
+    "Overall scientific priority of the quantitative repeated native proper-color estimate remains unresolved; readiness B.",
+    "No low-frequency suppression on the original normalized stress, or inverse moment or common gap."
   ],
-  "next_step": "Qualify the literal site realization and actual normalized conditional fourth moment on a genuine resolved slab; charge regular coherent action and the exceptional/endpoint terms in its actual physical scaling.",
+  "next_step": "Return Track A to the physical original-period conditional fourth moment of the intact native stress and charge its actual coherent regular magnetic contribution.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-wilson-original-period-magnetic-moments.md",
-    "continuation/verify-native-wilson-original-period-magnetic-moments.mjs"
+    "continuation/manuscript-partial-color/POINT-SPLIT-AUXILIARY-WILSON-HEAT-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-point-split-auxiliary-wilson-heat.mjs"
   ]
 }
