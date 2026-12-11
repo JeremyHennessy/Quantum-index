@@ -1,0 +1,46 @@
+# Unequal native Wilson seams: a sharp averaged hard-cut bound, not a fixed-cut floor
+
+December 11, 2026 UTC · Track B4 / Track A scope check · exact base `aff82496c02b6c60ea21a5ddb1a050620d433faf`. Additive proof packet; manuscript freeze unchanged.
+
+**Result.** The rank-sensitive upper estimate extends to raw hard insertions at arbitrarily unequal gaps on one original compatible Wilson period, even without reflection and even when the cyclic amplitude need not be positive. The actual compact Wilson path gives a matching lower bound on the **mean over specified hard representation-subset masks**. It is not a lower bound for the single prescribed hard cutoff history. Global reflection alone does not validate replacing multiple hard insertions with smaller positive ones.
+
+## 1. Normalization and quantitative statement
+
+Use the normalized physical midpoint transfer A=K^(1/2) M² K^(1/2)/Λ of the actual isotropic periodic Wilson SU(2) action. Use the existing nondegenerate geometry and original even compatible N with log(2+β)/N bounded for the upper estimate. Each integer arc g_i≥1 is the number of actual slices from seam i to seam i+1, with Σg_i=N; no equal spacing or enlarged period. At seam i mark m_i distinct stars, let P_ij be the proper-partial-rotation projector to inclusive cutoff J_ij, and set P_i=∏_j P_ij. For the upper assertion each original seam list must satisfy the [genuine midpoint pivot and period hypotheses](RANK-SENSITIVE-WILSON-MIDPOINT-2026-12-11.md), including the half-step endpoint. Write M*=Σm_i and w_ij=min(1,d(J_ij) β^(−3/2)), where d(J)=Σ_(n≤J)(n+1)². All traces are divided by the unchanged original Z_N=Tr A^N.
+
+Let R_ij be any orthogonal **central representation-subset** projector inside P_ij, R_i=∏_j R_ij. Define C(R)=Tr(R_1 A^g_1 ··· R_k A^g_k)/Z_N. Then for all these masks,
+
+    |C(R)| ≤ C^M* ∏_(i,j) w_ij .                                   (A)
+
+There are explicitly determined, mutually independent, finite-valued random masks R_ij supported in P_ij, constructed below, such that
+
+    E Re C(R) ≥ c^M* ∏_(i,j) w_ij .                                 (B)
+
+The lower uses the genuine original Wilson seam and does not require the pivot hypothesis or even-period condition used in the upper. In the common regime it follows that the probability of Re C(R) at least half the right side of (B) is at least (c/C)^M*/2, after choosing c≤C. The deterministic existence consequence is of a possibly **different irrep subset at each hit**, not selection of new time slices, nor an assertion about the full contiguous cut P_i.
+
+## 2. The upper bound uses both sides of each seam exactly once
+
+Cyclicity writes the numerator as the trace of the product of B_i=A^(g_(i−1)/2) R_i A^(g_i/2). Factor each B_i into two pieces with R_i²=R_i. For either half power h=g/2, the inherited original-period bound gives
+
+    ||R_i A^h||_(N/h) / Z_N^(h/N) ≤ C_0^m_i ∏_j w_ij^(1/2).
+
+Indeed R_i is a contraction times P_i, and saturated marks may first be omitted in the upper input. The bound at h=1/2 is the positive kinetic midpoint result, while h up to N/2 uses the remaining A^(h−1/2) through Hölder. Adjoint gives the same bound for A^h R_i. Across all factors the reciprocal Schatten exponents sum to 1 exactly; their normalizing powers sum to one entire Z_N. Each seam's factor occurs twice, giving the w exponents in (A). This argument is an ordinary Schatten-Hölder consequence **once** the genuine midpoint estimates are available. It neither requires nor supplies positivity of a signed cyclic hard history.
+
+## 3. Path lower and finite spectral layers
+
+For each cutoff J put j=floor(J/2), use the standard positive kernel Φ_j(h)=[Σ_(n≤j)(n+1)χ_n(h)]²/d(j), and set S=∫Φ_j(h)L_h dh. Peter–Weyl and Clebsch–Gordan give an irrep scalar α_n in [0,1], with α_n=0 for n>J (indeed n>2j). The sum is pointwise on the group. Define R(t) as the irrep sum with α_n≥t for t uniform on (0,1]. Then E R(t)=S, exactly; the law has finitely many distinct masks. Draw an independent threshold for each star and each actual periodic hit, including for a star revisited at two times. At each seam the central actions at the marked distinct stars commute, so E R_i=S_i=∏_j S_ij. Finite multilinearity of the trace gives E C(R)=Tr(S_1 A^g_1 ··· S_k A^g_k)/Z_N. This step cannot identify the expectation with C(P). The thresholds are fixed by representation coefficients, not sampled from Wilson fields.
+
+Inside that smoothed trace, commute each S_i with the kinetic square roots and the full Gauss operator; Cauchy bounds from (A) are not used. At each original seam join the two square roots into the original kinetic kernel. The result is an exact compact path integral averaging independent Φ_j rotations; M² and any Gauss projection are unchanged. For one fixed untwisted path, independent inversion of every marker leaves its density invariant. The mean rotation is (h+h*)/2=cos θ times the identity in the defining SU(2) representation. Each individual insertion occurs at most once per affected temporal plaquette, including opposite actions at both ends of a shared link. Replace each by its mean in the ordered product, telescope the contractions, and charge at most C_1 β Σ θ² to the action (the number of touched plaquettes per hit is bounded). Jensen in the **independent inversion signs**, not in the retained Wilson law, yields a pointwise product lower bound exp(−C_1 βΣθ²) times the unchanged integrand. The result survives arbitrary correlations across the actual Wilson cycle. Bounded degree and normalized Haar then give one lower factor per hit: on θ≤c_0 min((j+1)^(−1), β^(−1/2)), all character terms in the sum are ≥(2/π)(n+1); Φ_j≥(2/π)²d(j), the exponential is bounded below and cap volume is comparable to θ³ at that radius. The integral is ≥ c min(1,d(J) β^(−3/2)), uniformly including J=0. This proves (B). For the probability claim, if X=Re C, L denotes the lower mean and U the uniform upper, then E X≤L/2+(U−L/2)Pr(X≥L/2); no assumption X≥0 is needed.
+
+## 4. Exact adversarial check: reflection alone does not pay a fixed hard path
+
+On R³ let A=(2I+11ᵀ)/5, positive definite, normalized, and strictly positive entrywise. Use P_1 onto e_1, P_2 onto span(e_1,e_2), and P_3 onto w=(-3,5,0)/sqrt(34). The original reflected 4-step cyclic amplitude is ||P_1 A P_2 A P_3||²_HS=0 because the relevant row is (10,6,0)/25. Replace both internal P_2 factors by S_2=diag(1,1/2,0): S_2≤P_2 and S_2 has exactly the same support. The new row is (19/2,9/2,0)/25, giving squared amplitude 36/(34·625)>0. This falsifies the abstract lower transfer from all smoothed internal slices to one fixed hard word, **even with reflection, strictly positive transfer and no loss of support**. It is not a Wilson counterexample; the repeated two-endpoint norm result is unaffected, because multiplying endpoint contractions there cannot increase the norm. The genuine fixed-hard lower for multiple changing interior seams would require an additional Wilson comparison. An arbitrary unreflected word still need not be nonnegative.
+
+## 5. Attribution and proof boundary
+
+- [Draper–Gupta, §§3.2–3.3 (43)–(54), §4.1 (62)–(63), §5.1](https://arxiv.org/html/2610.23681v1#S3.SS2) supply genuine site-seam measurements, vacuum normalization and anisotropic SU(3) representation-basis numerics. The definitions and observables are credited; those formulas do not give uniform upper and lower bounds on the unchanged finite-period product over arbitrary isotropic midpoint placements.
+- [Knyazev–Argentati, Theorems 2.3–2.4](https://arxiv.org/pdf/math/0701784#page=7) give prior Ritz/angle estimates behind low-band preservation, separate from (A)–(B). [Biskup–Chayes–Starr, Theorem 2.4](https://arxiv.org/pdf/math-ph/0509017#page=9) give reflected dissemination inequalities, not a lower bound for an unequal native Wilson word. Quantum-history interference itself is classical; see [Griffiths, §III](https://arxiv.org/abs/quant-ph/9606004). The matrix obstruction is a simple exact control, not a new general interference theorem.
+- Spectral layers and Hölder are standard. The quantitative extension pairs the actual Wilson cap lower with the inherited *native* kinetic moment on the same clock. Of the claims here, only this specific uniform Wilson synthesis is a possible distinct contribution. Scientific priority and a separate adversarial proof review of the native inputs remain unresolved. This is internal work, not peer review, and does not move readiness B.
+- Neither the cap lower nor the mask test estimates absolute physical stress weight, the retained exterior or an inverse-5/2 moment. The upper is independent of mass generation and a positive averaged insertion may coexist with massless or hidden states. Track A returns to the original interacting timelike source, not to another uncharged cut/filter proxy.
+
+[Exact fixture](verify-arbitrary-seam-color-masks.mjs): 64 projection checks, 72 exact independent layer averages, 72 original-clock splits with unequal arcs, 32 SU(2) cutoff coefficient checks, and three signed/reflected checks. The finite arithmetic corroborates the operator algebra; the Wilson inequalities use the analytic proof and prior native input.
