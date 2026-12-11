@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T04:45:32.757Z",
-  "finished_utc": "2026-12-11T04:49:47.170Z",
-  "base_commit": "a4364a27ed05e6ca50d4a1c0efed0841e722e316",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test typical retained-cut magnetic response in an interacting compact Wilson control",
-  "summary": "A genuine fixed-physical-period open-square Wilson rotor has vanishing conditional magnetic derivatives on both sides but an order-one normalized ambient covariance derivative. Its sign is strictly negative at every positive physical tilt. The two retained means become almost perfectly correlated, and the existing positive soft band survives exact plateau subtraction.",
-  "verification": "Analytic Wilson conditional factorization, trace-norm joint-time bridge, killed Brownian loop comparison and strict angular cumulant sign. 108 finite positive transfer configurations and finite differences, 36 soft sequences and 16 angular checks, not a separate referee.",
+  "started_utc": "2026-12-11T04:59:46.250Z",
+  "finished_utc": "2026-12-11T05:03:20.965Z",
+  "base_commit": "931fdd87980905818057a0f4618d8583c916c20c",
+  "disposition": "advance",
+  "priority": "Track B theorem-level priority, and Track A exact momentum-compatible Wilson frequency compression",
+  "summary": "A noncommuting thermally rare Wilson color projector has exponentially small current Gibbs weight during a full penalty path. Original-period normalized signed frequency tests survive hard compression, with an explicit source/partition and resolvent error. A translation-average threshold preserves exact physical momentum and suppresses overlap simultaneously without imposing a false exact common kernel. Read-through of primary seam and Hamiltonian papers identifies a nontrivial extension, priority unresolved.",
+  "verification": "Analytic convex trace and paired guarded resolvent proof. 21450 exact trace cases, 480 finite-difference derivatives, 1440 ideal splits, 96 hard cases, 15 symmetry threshold tests, three source-normalization controls. No independent referee.",
   "blockers": [
-    "No small typical ambient retained-marginal covariance or Wilson-specific cancellation for the native four-dimensional stress.",
-    "No original inverse-5/2 moment, null exclusion, common threshold or existence proof."
+    "No controlled regular magnetic dynamics or ambient covariance within the surviving actual Wilson sector.",
+    "Original inverse-5/2 moment, mass-gap threshold, and all-groups existence unresolved; manuscript readiness B."
   ],
-  "next_step": "Pivot to an orientation-sensitive cancellation in the literal signed retained marginal, or directly price the regular magnetic transition in the compressed physical sector instead of refining local conditional scores.",
+  "next_step": "Test the literal signed source against the regular magnetic dynamics of the momentum-resolved surviving sector, rather than optimizing rare deletion or local conditional rates.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-rotor-retained-magnetic-score.md",
-    "continuation/verify-wilson-rotor-retained-magnetic-score.mjs"
+    "continuation/manuscript-partial-color/EQUIVARIANT-WILSON-FREQUENCY-DELETION-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-noncommuting-wilson-frequency-deletion.mjs"
   ]
 }
