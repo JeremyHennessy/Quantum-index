@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T22:00:46Z",
-  "finished_utc": "2026-12-11T22:05:58.174Z",
-  "base_commit": "8b7f425751deb76680d61984a4bba05333f391d7",
+  "started_utc": "2026-12-11T22:15:05.972Z",
+  "finished_utc": "2026-12-11T22:18:28.634Z",
+  "base_commit": "225ea0654f0311376b6d9435307fc45fc73f7005",
   "disposition": "advance",
-  "priority": "Track A C/D1: original periodic Wilson residual flux after local current capping",
-  "summary": "After local caps on short projective monopole currents, nonzero residual flux in the actual periodic Wilson quotient costs at most CV exp(−cβL^α) at logarithmic coupling and fixed physical volume. Exact original source covariance restriction costs superpolynomially little under polynomial L^p source moments. Retained signed and continuous covariance are not bounded.",
-  "verification": "Exact dual-chain localization and genuine Wilson chessboard price; 240 local, 240 alternate-cap, 1440 winding, 1440 lift, 96 grouped, 2 exact cutoff and 192 actual compact link fixtures (68 charged). Internal only.",
+  "priority": "Track B Paper I independent internal scope check, with retained-source consequence",
+  "summary": "A genuine faithful fundamental-plus-adjoint SU(6) Wilson kinetic law has strictly positive Fourier blocks but a non-Markov principal square root; sufficiently large finite family members admit no probability convolution square root at all. The SU(2) root lemma and general-group full-step reflected lower estimate survive. Neither bounds the physical stress.",
+  "verification": "Exact compact-group concentration and coset-support argument, finite nonnegative character witness, six integer Fourier blocks, eight sign certificates, six shifted real-mode checks and 36 central interpolations. Internal only; not independent external review.",
   "blockers": [
-    "Homologically trivial sign sheets, local capped currents and continuous retained exterior means remain in the original law.",
-    "No bound on the whole physical stress moment, null-cone exclusion, or common threshold."
+    "No arbitrary-faithful-group extension of the SU(2) probability half-step method; standard fundamental-only groups were not tested.",
+    "Full-paper referee and originality remain open. Actual near-cone signed/continuous stress weight remains uncontrolled."
   ],
-  "next_step": "Derive an actual signed source upper bound on the good retained affine/continuous quotient fiber or the literal timelike spectral shell.",
+  "next_step": "Return to the primary actual signed Wilson stress at the original period; any future general-group upper must avoid the disproved probability half-step assumption.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-current-capped-flux.md",
-    "continuation/verify-wilson-current-capped-flux.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-WILSON-SQUARE-ROOT-OBSTRUCTION-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-paper-i-wilson-square-root-obstruction.mjs"
   ]
 }
