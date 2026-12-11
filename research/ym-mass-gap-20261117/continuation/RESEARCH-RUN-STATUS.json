@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T16:46:01Z",
-  "finished_utc": "2026-12-11T16:49:50.600Z",
-  "base_commit": "b77a34528c966da19c05316643605b474564d61a",
+  "started_utc": "2026-12-11T16:59:26Z",
+  "finished_utc": "2026-12-11T17:03:37.196Z",
+  "base_commit": "fb7c2dce7cba87448e1e6c96251131481518c42f",
   "disposition": "advance",
-  "priority": "Track B4: independently reconstruct the group-dependent part of the actual reflected Wilson lower bound",
-  "summary": "Extended the original-period hard-projector lower bound under unchanged nonnegative reflected sources from SU(2) to connected compact Lie groups, including noncommuting SU(3) and the circle. The factor per cut is its Peter–Weyl Casimir-window rank times beta^(-dim G/2), capped at one.",
-  "verification": "Analytic tensor-Casimir support, quadratic matrix inversion, classical Weyl count and original Wilson seam trace; 5,184 exact SU(3) matrix fixtures and 18 exact Casimir ranks; primary comparisons recorded. Internal mathematical verification only.",
+  "priority": "Track A C/D1: isolate actual neutral energy memory after center conditioning and pay the remaining bare source in an exact control",
+  "summary": "In the actual isotropic Wilson transfer on a fixed even spatial torus, the all-trivial center sector still has a bare uniform coupling-score zero-Bohr plateau 16m(beta/4)^(4N) to leading order. For N>=3, the energy-orthogonal static remainder and the entire positive near-null bare-score window have O(beta^(4N+4)) upper bounds at small beta on the unchanged period.",
+  "verification": "Grade-four spin-network identification, exact Gauss and Haar parity, two-sided Bessel-tail and eigenvector estimates, dephasing in complete degenerate blocks, and original-period weighted sum; 3 tori, 1,245,420 face-pair checks, 2,664 link incidences, and 116 finite Gibbs plus 116 positive-window comparator checks. The comparators are not Wilson simulations; internal only.",
   "blockers": [
-    "Matching upper estimate still requires the separate SU(2) dynamical hypothesis; signed stress is not covered.",
-    "Scientific priority and separate referee unverified; inverse-5/2 moment and dense physical mass gap still open."
+    "No uniformity as beta grows or under fixed physical distance/refinement; no gain in the small-window power at fixed coupling.",
+    "Complete normalized stress, inverse-5/2 moment and common physical threshold remain open."
   ],
-  "next_step": "Return to Track A's native signed center-neutral low-frequency weight; a finite-regulator deletion floor also applies to the circle and does not provide a mass-generating mechanism.",
+  "next_step": "Seek source-specific control of the complete plateau-subtracted signed physical weight at the combined physical momentum and small positive frequency. Do not infer weak-coupling decay from the fixed strong-coupling coefficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-compact-group-reflected-deletion-floor.mjs"
+    "continuation/2026-12-11-wilson-neutral-energy-plateau.md",
+    "continuation/verify-wilson-neutral-energy-plateau.mjs"
   ]
 }
