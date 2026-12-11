@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T07:15:39.962Z",
-  "finished_utc": "2026-12-11T07:18:51.173Z",
-  "base_commit": "f8765d485d4682a40d33d581363eff6d7aabc0e4",
+  "started_utc": "2026-12-11T07:30:38.361Z",
+  "finished_utc": "2026-12-11T07:33:14.169Z",
+  "base_commit": "56dc14756e1b8b2b4ef1683be95c9ee0700fdae4",
   "disposition": "advance",
-  "priority": "Track A C/D1: joint source-charge witness in the exact Wilson exterior",
-  "summary": "The original two-source Wilson covariance admits a joint-incidence bound no worse than either separate vertex-color connection probability. A positive same-law minimal-witness expansion retains both color charges in the same rows. A genuine isotropic compact opening blocks both-source transmission despite two separately connecting color graphs.",
-  "verification": "Exact affine averaging, open-rank domination, normalized multispin expansion, and local Cartan realization; 160 exact rational comparisons (52 strictly stronger than both marginals) and 40 compact coefficient evaluations. No separate referee.",
+  "priority": "Track B: test sharpness of the physical Wilson partial-color cutoff",
+  "summary": "Proved a volume- and period-uniform lower bound for the actual partial-singlet Gibbs weight from original Wilson seam inversion averaging. Taking the vacuum limit at fixed regulator gives the true interacting midpoint ground-state overlap. For fixed cutoffs on the qualified pages the coupling exponents match the previously proved upper bounds, beyond the earlier Haar-only sharpness.",
+  "verification": "Exact Gauss-compatible trace and orientation Jensen proof; 240 independent quaternion checks with 540 doubly affected links, nine Haar integral cases; comparison with primary transfer and seam literature. Separate referee and scientific priority open.",
   "blockers": [
-    "No bound yet on the probability of common witnesses under the actual source-weighted weak-coupling law at fixed physical separation.",
-    "The complete physically normalized stress moment and physical mass gap remain open."
+    "Matching growing-cutoff dependence and separate referee/priority review are open; manuscript readiness B.",
+    "This is not a lower bound on excited-state stress or a bound on retained neutral physical propagation, the inverse-5/2 moment, or the mass gap."
   ],
-  "next_step": "Bound sparse pivotal common-witness openings after integrating the original two-replica geometry against its actual signed-source quadratic weight, rather than assuming globally weak incidence.",
+  "next_step": "Track A: test an annealed bound for the common Wilson replica witness in original source units. Track B: independently reconstruct the seam trace and scope for the matched actual Gibbs/vacuum powers.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-joint-bipartite-charge-witness.md",
-    "continuation/verify-wilson-joint-bipartite-charge-witness.mjs"
+    "continuation/manuscript-partial-color/ACTUAL-WILSON-SOFT-SINGLET-LOWER-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-actual-wilson-soft-singlet-lower.mjs"
   ]
 }
