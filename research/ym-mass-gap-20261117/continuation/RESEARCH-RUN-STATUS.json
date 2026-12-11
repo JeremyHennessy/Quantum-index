@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T22:29:52.920Z",
-  "finished_utc": "2026-12-11T22:33:34.678Z",
-  "base_commit": "12fcdc76985b8286b8a515a9e9770d251b6b4907",
-  "disposition": "advance",
-  "priority": "Track A C/D1: exact native Wilson multi-source center cancellation and continuous quotient reduction",
-  "summary": "Conditioned on retained projected links, exact affine copy permutations cancel disconnected cumulant contributions. True Wilson marginals bound the marked joining set and winding exception. Separated, polynomially normalized signed plaquette packets' connected response is reduced to actual local continuous quotient marks to fixed orders; no bound on that response or the complete calibrated stress.",
-  "verification": "Partition Möbius and torus proofs; 812,142 partition pairs, 21,052 meet groups, 23,040 affine switch checks, a nonzero connected-cube control and two winding tests. Internal only.",
+  "started_utc": "2026-12-11T22:45:56.811Z",
+  "finished_utc": "2026-12-11T22:48:17.241Z",
+  "base_commit": "b6e34f054a4e3c355356ee9b9584241f266e186b",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test the bare continuous quotient action in the actual gauge-invariant Wilson seam geometry",
+  "summary": "The dominant local positive-lift replacement has negative reflected pairings for every coupling. First bad representation and sharp negative scale proved; an optimal stochastic positivity repair is strictly cheaper than restoring the original even seam but does not compare the complete continuous law.",
+  "verification": "Analytic character, endpoint, saddle and operator proofs. Internal 42 Haar coefficients, 100 independent Bessel logarithms, 40 endpoint checks, 16 signs, eight onset/size sweeps, six lazy and four even-kernel checks.",
   "blockers": [
-    "Actual continuous retained neutral cumulants and original calibrated timelike shell, not the conditional sign fiber, remain unpaid.",
-    "No inverse-5/2 moment, null exclusion, or common mass threshold."
+    "Original coupled continuous exterior cumulants and calibrated timelike scalar source remain unpaid.",
+    "No inverse-5/2 moment, null exclusion or common mass threshold."
   ],
-  "next_step": "Seek a Wilson-specific upper bound for the actual continuous connected source or the literal original-period timelike shell; do not re-filter the center layer.",
+  "next_step": "Preserve the exact constrained quotient law. Use a direct near-cone or retained ambient source estimate, not bare action positivity or another sign-only cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-center-cumulant-switching.md",
-    "continuation/verify-wilson-center-cumulant-switching.mjs"
+    "continuation/2026-12-11-wilson-bare-quotient-seam-obstruction.md",
+    "continuation/verify-wilson-bare-quotient-seam.mjs"
   ]
 }
