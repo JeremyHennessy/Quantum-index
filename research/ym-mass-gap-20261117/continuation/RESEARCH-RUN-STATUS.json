@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T06:00:00Z",
-  "finished_utc": "2026-12-11T06:05:05.582Z",
-  "base_commit": "e0d896cb0e0ccf1509109dd9ab11ae78e6ab18e7",
+  "started_utc": "2026-12-11T06:15:28.418Z",
+  "finished_utc": "2026-12-11T06:19:56.512Z",
+  "base_commit": "ce99dfd7e218e1a9c625ad0ec5be6cd751264962",
   "disposition": "falsified",
-  "priority": "Track A C/D1: test spatial cubic cancellation on actual signed neutral magnetic return",
-  "summary": "In a genuine temporally anisotropic compact SU(2) Wilson control, the full cubic-scalar zero-momentum magnetic mark retains a nonzero linear-frequency coefficient. Exact signed virtual returns of the two orbit-summed Gauss singlets differ by −19/420; the moving cross-band source coefficient is −19/840. Original-period positive frequency weight survives even though the vacuum gap tends to 6. This falsifies direction-independent symmetry-only suppression, not full four-dimensional stress cancellation.",
-  "verification": "Analytic offcluster denominator and common-temperature bounds; exact geometry across 26,832 translated/oriented witnesses and 13,416 periodic faces on two even sides, direct private-forest Haar cubature and rational return values. No separate referee.",
+  "priority": "Track A C/D1: test whether the correlated Wilson exterior can be discounted after equal-energy plateau subtraction",
+  "summary": "The actual compact open-square Wilson rotor at fixed original period has an exact nonstatic soft limit: the Gibbs average of within-orbit variance. Its small-tilt change is −c√(Bg) with c>0, versus a quadratic change of the total covariance. Equal-energy subtraction leaves a dynamically active joint-cut contribution despite small within-arc scores; this is an anisotropic comparison, not the native stress.",
+  "verification": "Odd periodic extension and two exact ODE identities for spectral diagonal measures; Dirichlet–Neumann counting, trace-tail and true-period bounds; analytic cusp and large-tilt coefficients; 22 quadrature cases compared with independent canonical variance. No separate referee.",
   "blockers": [
-    "The actual isotropic stress's complete signed near-resonant block and retained exterior covariance are unpaid.",
-    "No native inverse-5/2 moment, null exclusion, common physical gap or continuum construction."
+    "No suppression of the complete signed isotropic source under its actual correlated retained law.",
+    "Native inverse-5/2 moment, common gap and continuum construction remain open."
   ],
-  "next_step": "Pivot to a signed bound for the actual correlated retained exterior with both normalized stress-source legs, or a native source-specific cancellation at fixed physical separation.",
+  "next_step": "Test a source-specific signed bound on the dynamically active retained contribution at fixed physical separation, without discarding high common thermal energies.",
   "evidence_paths": [
-    "continuation/2026-12-11-spatial-scalar-wilson-magnetic-return.md",
-    "continuation/verify-spatial-scalar-wilson-magnetic-return.mjs"
+    "continuation/2026-12-11-wilson-rotor-nonstatic-cusp.md",
+    "continuation/verify-wilson-rotor-nonstatic-cusp.mjs"
   ]
 }
