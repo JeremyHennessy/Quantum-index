@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Wider exact pair-cut rank, December 11:** [Two moving diagonals and one leaf chord](TWO-CENTER-MOVING-DIAGONAL-AND-CHORD-2026-12-11.md) improve the previous nine-cut window to n≥6q+4 and determine the central rank increment R₂−J₂ even after a leaf chord is included. The critical local model is exact; actual critical global relations, the remaining chord-to-spokes intersection, external priority and a uniform frame remain open. The frozen manuscript stays at readiness B.
+
 - **Growing-cut geometry, December 10:** [Compact pair-cut Hankel limit and a stronger all-cut condition](PAIR-CUT-HANKEL-ANGLE-2026-12-10.md). Near-common pair directions persist without overlap of the exact subspaces at linear cutoff. Counting only actual crossing incidences strengthens the smaller-window all-cut theorem; frozen manuscript and readiness B unchanged.
 
 - **Exact Brauer attribution and cubic extension, December 10:** [Compact group and Jacobi test](COMPACT-GROUP-CUBIC-ZERO-CUT-PRIORITY-2026-12-10.md) identifies the zero-pair projector and its spectrum with established Brauer traceless projection. The source-specific cubic evaluation extends beyond SU(2); adjoint SU(3) gives zero hook overlap and 7/22 rectangle overlap. Closest audited theorem distinguished; separate referee, originality and positive cutoffs remain open. Frozen paper and readiness B unchanged.

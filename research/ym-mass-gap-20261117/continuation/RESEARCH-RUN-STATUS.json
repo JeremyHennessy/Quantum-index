@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T13:01:35.432Z",
-  "finished_utc": "2026-12-11T13:05:06.939Z",
-  "base_commit": "9b245eaa27087474ef80ca5d5d25b838f1cc8f5e",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test a physically spread covariant Wilson displacement",
-  "summary": "Exact normal parallelism keeps the temporal action cost bounded, but raw temporal transports scramble adjacent axes and force a diverging magnetic likelihood cost in actual compact Wilson, including an even mixture and eligible supported source-square weights. Both free comparators pay the same thick profile.",
-  "verification": "Full finite Wilson quaternion action, conditional adjoint mixing, actual joint energy and entropy bound; 7200 quaternion identities, 949824 incidence tests, 160 entropy checks, 13 compact quadratures and eight Gaussian mesh controls. No separate referee.",
+  "started_utc": "2026-12-11T13:15:44.406Z",
+  "finished_utc": "2026-12-11T13:20:51.962Z",
+  "base_commit": "6ce1bbeee327665e2da6760ceb400c125978f17e",
+  "disposition": "advance",
+  "priority": "Track B: exact overlapping pair-cut rank and one actual leaf-collision test",
+  "summary": "Two moving graph restrictions extend the nine-cut double-star rank to n≥6q+4 and classify its critical local numerator model. An integral central minor on the chord divisor proves exact central addition R₂−J₂ after the leaf chord.",
+  "verification": "Characteristic-zero moving-divisor proof, classical apolar and Cox comparison; 45 jet-rank cases, 369 exact lift identities and seven physical cases with and without the chord. Not an external referee.",
   "blockers": [
-    "The raw thick translation does not control the unchanged ambient neutral source; bounded entropy and exact support are hypotheses in the weighted version.",
-    "The original inverse-5/2 moment and common physical threshold remain open."
+    "Chord intersection with the eight spokes, actual critical global relations, all-family rank, uniform Wilson frame and scientific priority remain open.",
+    "Track A original inverse-5/2 moment and common gap are unchanged."
   ],
-  "next_step": "Pivot to original signed spectral weight and near-null thermal shells with common high energies; do not try another raw expansion of the same kick.",
+  "next_step": "Return to native signed near-null spectral weight on Track A; on Track B test whether additional chord relations survive in the original eight-spoke multidegree.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-thick-raw-transport.md",
-    "continuation/verify-wilson-thick-raw-transport.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-MOVING-DIAGONAL-AND-CHORD-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-two-center-moving-diagonal.mjs"
   ]
 }
