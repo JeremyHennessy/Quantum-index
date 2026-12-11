@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T15:30:45.751Z",
-  "finished_utc": "2026-12-11T15:36:32.236Z",
-  "base_commit": "b3b457e216a30c8c2e4c765e894de621012429dc",
-  "disposition": "falsified",
-  "priority": "Track A D1: test the spatial magnetic price at the balanced original-period exponent",
-  "summary": "The genuine periodic isotropic Wilson law fails uniform balanced exponential magnetic integrability even for one spatial plaquette. An allowed spatial holonomy yields an open compact witness and a fixed-volume lower rate c/L^8. This falsifies the absolute thermal budget, not the signed source or the mass gap.",
-  "verification": "Exact covariant-curl Fourier and geometric-resolvent proof, compact Taylor witness and unconditioned Haar lower bound; 75 spectral comparisons, 18 direct curl checks, 18 compact-quaternion tests and one exact rational case. No external referee.",
+  "started_utc": "2026-12-11T15:44:34.732Z",
+  "finished_utc": "2026-12-11T15:49:56.380Z",
+  "base_commit": "b9be880cbd5ed13230dcf0b2968a696b3a914c8b",
+  "disposition": "advance",
+  "priority": "Track B4: compare full-window truncation and establish quantitative reflected hard-cut scope",
+  "summary": "The actual periodic Wilson lower deletion cost survives nonnegative reflected weighting on both native hard cuts. Established an exact signed winding-trace obstruction. Whole-window Ritz preservation and seam geometry are prior; quantitative Wilson priority remains unresolved.",
+  "verification": "Exact original-period sign average and two-sided positive-contraction proof; 160 SU(2) shared-end checks, 90 two-cut trace checks, 36 quaternion parity controls, three transfer countercontrols. Internally verified, no external referee.",
   "blockers": [
-    "The signed, physically normalized spatial score and retained exterior-mean covariance remain unpaid.",
-    "The fixed-volume rate does not decide simultaneous logarithmic-coupling refinement, the inverse-5/2 moment, null exclusion or the common physical threshold."
+    "Signed complete center-even stress, retained exterior means and inverse-5/2 moment remain open.",
+    "Separate proof referee and theorem-level worldwide originality assessment are outstanding."
   ],
-  "next_step": "Pivot from absolute exponential pricing to actual signed conditional response with retained exterior means, or prove a safely censored localized comparison with a separately paid exceptional term.",
+  "next_step": "Resume Track A with a direct signed conditional-response bound without exponential magnetic prices. Use the new reflected floor only for certified nonnegative source weights.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-twisted-spatial-tilt.md",
-    "continuation/verify-wilson-twisted-spatial-tilt.mjs"
+    "continuation/manuscript-partial-color/REFLECTED-SOURCE-WILSON-DELETION-FLOOR-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-wilson-reflected-source-deletion-floor.mjs",
+    "continuation/manuscript-partial-color/LITERATURE.md"
   ]
 }
