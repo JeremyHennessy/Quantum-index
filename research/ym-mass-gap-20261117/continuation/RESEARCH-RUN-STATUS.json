@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T11:45:47.994Z",
-  "finished_utc": "2026-12-11T11:50:04.167Z",
-  "base_commit": "3b9c0e99d43c0a2b7ddf643efc7d7c4e06e48fc2",
-  "disposition": "falsified",
-  "priority": "Track A D1: actual isotropic Wilson transfer and near-degenerate hot physical pairs",
-  "summary": "The full isotropic adjacent-square SU(2) Wilson transfer has a genuine local source transition at frequency asymptotic to beta^4/128 despite a diverging vacuum gap. Its unchanged-period weight is suppressed at order beta^(4N); the complete native stress does not follow.",
-  "verification": "Analytical infinite-space Schur bounds and exact Haar factorization; independent direct parity fixture at eight couplings and two resolutions. No separate referee.",
+  "started_utc": "2026-12-11T12:00:16.787Z",
+  "finished_utc": "2026-12-11T12:05:34.123Z",
+  "base_commit": "fcc3fcaf18ce17f76f3219f211cc662c3bad65da",
+  "disposition": "advance",
+  "priority": "Track B: exact two-center mixed pair rank and theorem-level attribution",
+  "summary": "Exact nine-pair rank 9R2−12J2 for 3n>22q+9, including all n≥40 at the linear quarter cutoff. Proved physical descent across leaf collisions; repaired the common fiber-to-polynomial gap.",
+  "verification": "17 finite-field and 8 characteristic-zero independent physical chart comparisons, 2,275 positive connector minors and 198 collision unit minors. No separate referee or priority certification.",
   "blockers": [
-    "Finite open strong-coupling control; original normalized stress during isotropic refinement is not estimated.",
-    "Missing inverse-5/2 moment, null exclusion and common physical threshold."
+    "Unpaid leaf-to-leaf/triple additions, full linear cut rank, separate referee and originality.",
+    "Track A normalized source inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Bound summed hot native stress weight on the true forward near-null tube; do not require pointwise suppression of every transition or add another small-graph comparator.",
+  "next_step": "Return to Track A: bound total literal native stress weight in the actual hot near-null tube rather than excluding all hot transitions.",
   "evidence_paths": [
-    "continuation/2026-12-11-isotropic-wilson-hot-doublet.md",
-    "continuation/verify-isotropic-wilson-hot-doublet.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-CUT-COLLISION-DESCENT-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-two-center-cut-collision-descent.mjs"
   ]
 }
