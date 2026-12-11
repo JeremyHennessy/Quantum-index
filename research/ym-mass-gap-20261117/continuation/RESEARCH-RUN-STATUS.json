@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T06:15:28.418Z",
-  "finished_utc": "2026-12-11T06:19:56.512Z",
-  "base_commit": "ce99dfd7e218e1a9c625ad0ec5be6cd751264962",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test whether the correlated Wilson exterior can be discounted after equal-energy plateau subtraction",
-  "summary": "The actual compact open-square Wilson rotor at fixed original period has an exact nonstatic soft limit: the Gibbs average of within-orbit variance. Its small-tilt change is −c√(Bg) with c>0, versus a quadratic change of the total covariance. Equal-energy subtraction leaves a dynamically active joint-cut contribution despite small within-arc scores; this is an anisotropic comparison, not the native stress.",
-  "verification": "Odd periodic extension and two exact ODE identities for spectral diagonal measures; Dirichlet–Neumann counting, trace-tail and true-period bounds; analytic cusp and large-tilt coefficients; 22 quadrature cases compared with independent canonical variance. No separate referee.",
+  "started_utc": "2026-12-11T06:30:27.999Z",
+  "finished_utc": "2026-12-11T06:34:10.498Z",
+  "base_commit": "9a2817abb1b587b1d465764343ed4bc7a7f981d6",
+  "disposition": "advance",
+  "priority": "Track B theorem priority and Track A C: compare the normalized balanced two-cut law under actual Wilson deletion",
+  "summary": "An ordered-power scalar Jensen bound in the exact site chart preserves balanced two-cut affinity at least √(Z_Q/Z) and bounds signed endpoint tests with both source norms. True reperiodization differs from Winter/Gao postselection. The abstract comparison is a direct synthesis; Wilson-specific low proper-color rarity remains a nontrivial originality candidate, not established priority.",
+  "verification": "Analytic positive-power trace, original period gluing and source-weighted Cauchy–Schwarz; 240 exact integer trace cases, 240 weighted endpoint controls, nine commuting saturation cases and a two-level obstruction to a linear thermal-rarity price. Primary theorem comparison; no separate referee.",
   "blockers": [
-    "No suppression of the complete signed isotropic source under its actual correlated retained law.",
-    "Native inverse-5/2 moment, common gap and continuum construction remain open."
+    "Actual complete isotropic conditional source moments and the dynamically active exterior correlations are unpaid.",
+    "Wilson rare-input originality and separate external review remain unestablished; readiness B, mass gap open."
   ],
-  "next_step": "Test a source-specific signed bound on the dynamically active retained contribution at fixed physical separation, without discarding high common thermal energies.",
+  "next_step": "Use the balanced cut comparison only with verified two-law signed source envelopes, then test the genuinely retained interacting covariance rather than a rare-deletion surrogate.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-rotor-nonstatic-cusp.md",
-    "continuation/verify-wilson-rotor-nonstatic-cusp.mjs"
+    "continuation/manuscript-partial-color/BALANCED-CUT-AFFINITY-PRIORITY-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-balanced-wilson-cut-affinity.mjs"
   ]
 }
