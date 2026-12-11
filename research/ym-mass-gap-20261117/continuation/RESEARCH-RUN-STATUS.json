@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T12:30:27.548Z",
-  "finished_utc": "2026-12-11T12:35:15.026Z",
-  "base_commit": "5907f97800c6d84346691ba835b82171d52c3882",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: actual joint winding-array test for the collective harmonic surrogate",
-  "summary": "Even an entire dense array of adjacent bare winding lines has a conditional joint Haar law to controlled relative error with eligible source support untouched. Adjacent trace disparity persists and the nearest-center inverse-square moment grows as K^(2/3).",
-  "verification": "Analytical selection, conditional convolution and cap law; 192,942 conflict checks, 4,200 masked line allocations, 35 Haar cap checks, five moment integrations. No separate referee.",
+  "started_utc": "2026-12-11T12:44:50.582Z",
+  "finished_utc": "2026-12-11T12:48:45.771Z",
+  "base_commit": "2e9b43c49431748e2b79b9bcd133e1a8d4e53a69",
+  "disposition": "advance",
+  "priority": "Track A C/D1: finite interacting Wilson cut changes for the original signed source",
+  "summary": "A two-sided collective cut translation pays original stopped source-predictor drift with quadratic relative chi-square cost in beta times the squared link kick. The integrated force form loses no dimension factor. Dense thin-cut perturbations nevertheless exceed the budget even in Maxwell and massive controls.",
+  "verification": "Full compact Haar change of variables and exact stopped identity; 36 cyclic-ring fixtures, 864 conditional likelihood tests, 5184 fibre and 144 paid-probe checks, 42 one-link compact quadratures and eight Gaussian checks. No separate referee.",
   "blockers": [
-    "Raw windings neither track the collective harmonic nor price the complete native stress. Source-preserving smoothed coordinates or a direct signed law estimate remain needed.",
-    "Original inverse-5/2 moment and dense common physical threshold remain open."
+    "No upper bound for the unchanged exterior-mean covariance or a general dense physical cut displacement.",
+    "Original inverse-5/2 stress moment, null exclusion and common dense-state physical threshold remain open."
   ],
-  "next_step": "Stop using raw winding surrogates. Return to the interacting retained-cut force or measure a smoothed, shared-link curvature coordinate with actual source-normalized control.",
+  "next_step": "Test a thick gauge-covariant change of variables on the actual original source law, including its full accumulated curvature cost, or pivot to an interacting signed spectral bound.",
   "evidence_paths": [
-    "continuation/2026-12-11-source-aware-winding-array.md",
-    "continuation/verify-source-aware-winding-array.mjs"
+    "continuation/2026-12-11-wilson-even-cut-translation.md",
+    "continuation/verify-wilson-even-cut-translation.mjs"
   ]
 }
