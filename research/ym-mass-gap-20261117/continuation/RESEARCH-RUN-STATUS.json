@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T10:45:00Z",
-  "finished_utc": "2026-12-11T10:48:20.825Z",
-  "base_commit": "089472f3b22bb967d39f5156d2d6e49ea4bc11e1",
+  "started_utc": "2026-12-11T11:00:00Z",
+  "finished_utc": "2026-12-11T11:03:55.459Z",
+  "base_commit": "a3c2a1aba572bc1c540a9aa6731cc96698a82740",
   "disposition": "advance",
-  "priority": "Track A C/D1: signed relative magnetic transmission at a truly branching Wilson loop",
-  "summary": "On two marked Wilson disks sharing one original loop with arbitrary positive spectator law, the full signed connected response has a page-weighted leading term and a quantitative error relative to the actual exterior loop variance. The seam admits three-/four-face fusion and nonidentical labels.",
-  "verification": "Exact disk Schur law, true conditional mixed covariance, quotient C1 estimate; 512/4,096 exact independent Haar-fusion checks and direct versus conditional marked derivatives with strong exterior and compensation controls. No separate referee.",
+  "priority": "Track A C/D1: quantitative two-loop and branching-network neutral propagation",
+  "summary": "Actual Wilson annuli give signed two-loop covariance relative to both end variances. Explicit summed character influences pay full connected covariance in a branching annular network. Individually tiny parallel routes can still transmit finite weight when their sum stays positive.",
+  "verification": "Original-edge Schur sewing, determinant covariance identity and finite comparison proof; 144 rectangle checks, 20 Haar sewings, strong pinning, diamond network and parallel accumulation controls. No separate referee.",
   "blockers": [
-    "Several coupled boundary loops and ambient nonseparable Wilson chambers are not paid.",
-    "Complete physical thermal stress, inverse-5/2 moment and dense mass gap remain open."
+    "Ambient Wilson multi-loop factors are not shown to have the needed summed influence; unpriced interactions are not independent end laws.",
+    "Original-period normalized stress, inverse-5/2, null exclusion and common physical gap remain open."
   ],
-  "next_step": "Price the cross covariance of actual boundary holonomies at two different Wilson loops, retaining their exterior interactions and signed source normalization.",
+  "next_step": "Pivot from annular controls to the actual connected ambient exterior or literal normalized stress. Preserve signed and common-energy source weights.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-shared-loop-relative.md",
-    "continuation/verify-wilson-shared-loop-relative.mjs"
+    "continuation/2026-12-11-wilson-annular-network-relative-decay.md",
+    "continuation/verify-wilson-annular-network.mjs"
   ]
 }
