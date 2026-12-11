@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T10:30:00Z",
-  "finished_utc": "2026-12-11T10:33:13.101Z",
-  "base_commit": "9177804c978a42167d0a9e5eb89f54b4f318af40",
+  "started_utc": "2026-12-11T10:45:00Z",
+  "finished_utc": "2026-12-11T10:48:20.825Z",
+  "base_commit": "089472f3b22bb967d39f5156d2d6e49ea4bc11e1",
   "disposition": "advance",
-  "priority": "Track A C/D1: exact compact spatial magnetic response and signed cancellation control",
-  "summary": "On a growing compact Wilson surface the actual calibrated off-face covariance matches the product of the first face character ratios. Zero-total-coefficient signed marks quantitatively cancel the common Casimir, with a uniform residual bound.",
-  "verification": "Exact Schur contraction, Riccati bounds and connected derivatives; 891 independent Bessel comparisons, 2,673 ratio/derivative envelope checks, 156 Haar quadratures and heterogeneous surface controls. No separate referee.",
+  "priority": "Track A C/D1: signed relative magnetic transmission at a truly branching Wilson loop",
+  "summary": "On two marked Wilson disks sharing one original loop with arbitrary positive spectator law, the full signed connected response has a page-weighted leading term and a quantitative error relative to the actual exterior loop variance. The seam admits three-/four-face fusion and nonidentical labels.",
+  "verification": "Exact disk Schur law, true conditional mixed covariance, quotient C1 estimate; 512/4,096 exact independent Haar-fusion checks and direct versus conditional marked derivatives with strong exterior and compensation controls. No separate referee.",
   "blockers": [
-    "Spatial surface only: ambient degree-four links permit branching and do not retain one common label.",
-    "Original period, literal normalized stress compensation, inverse-5/2 moment, and dense physical gap remain open."
+    "Several coupled boundary loops and ambient nonseparable Wilson chambers are not paid.",
+    "Complete physical thermal stress, inverse-5/2 moment and dense mass gap remain open."
   ],
-  "next_step": "Test a shared Wilson loop, where the ambient magnetic connection is not a constant one-link boundary, and bound its signed neutral transfer without assuming a single representation.",
+  "next_step": "Price the cross covariance of actual boundary holonomies at two different Wilson loops, retaining their exterior interactions and signed source normalization.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-surface-signed-neutral-response.md",
-    "continuation/verify-wilson-surface-signed-response.mjs"
+    "continuation/2026-12-11-wilson-shared-loop-relative.md",
+    "continuation/verify-wilson-shared-loop-relative.mjs"
   ]
 }
