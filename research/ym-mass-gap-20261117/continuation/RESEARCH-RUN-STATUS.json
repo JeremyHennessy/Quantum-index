@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T10:00:02.392164+00:00",
-  "finished_utc": "2026-12-11T10:04:07.518Z",
-  "base_commit": "a39b821b135fc6fcad3aad91b3ec0ed56c9246b8",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: genuine compact all-collar survival control",
-  "summary": "A nontrivial magnetic tilt survives the original-period one-plaquette compact Wilson limit. Literal signed plaquette covariance persists across all admissible time separators while total collar loss and fixed ordered physical energies vanish.",
-  "verification": "Exact character transfer trace, exchange centering and separate strong transfer/min-max proof; 13,013 exact seam checks, 1,188 angular and 3,888 exchange checks. No separate referee.",
+  "started_utc": "2026-12-11T10:15:00Z",
+  "finished_utc": "2026-12-11T10:18:45.637Z",
+  "base_commit": "f464e790e507d8ca51475d7c0e0841f30a3dc90e",
+  "disposition": "advance",
+  "priority": "Track B: simultaneous partial-color rank and exact compact overlap threshold",
+  "summary": "The exact unequal-label 25-cut rank extends to mixed scales measured by crossing cutoff products. A compact rectangular recoupling proof shows the crossing obstruction is real even with no common range.",
+  "verification": "Separate partial-trace and terminating-series proofs; 1,200 exact envelopes, 5,439 exact factorial identities, finite skewed and linear-column controls; primary reference conditions compared. No separate referee or priority claim.",
   "blockers": [
-    "Strong time anisotropy and fixed one-plaquette spatial graph; no isotropic physical-scale bridge.",
-    "Actual normalized stress exterior covariance, inverse-5/2 moment and dense-family gap remain open."
+    "Full all-linear quarter-cutoff rank is not implied.",
+    "Larger cutoffs do not have automatically small Wilson costs. Original D1 inverse moment, physical gap, and worldwide priority remain unresolved."
   ],
-  "next_step": "Use genuine spatial magnetic dynamics at fixed physical scale; don't try another generic collar contraction certificate.",
+  "next_step": "Track A: seek a native interacting spatial magnetic bound on the complete normalized neutral source, instead of another generic collar or representation deletion.",
   "evidence_paths": [
-    "continuation/2026-12-11-compact-interacting-wilson-all-collar-lock.md",
-    "continuation/verify-compact-interacting-wilson-all-collar-lock.mjs"
+    "continuation/manuscript-partial-color/MIXED-SCALE-ALL-CUT-RECTANGULAR-CONTROL-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-mixed-scale-cut-frame.mjs"
   ]
 }
