@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T14:30:04.471Z",
-  "finished_utc": "2026-12-11T14:39:19.507Z",
-  "base_commit": "222d2c87921356267feef933a25a55bec88807c6",
+  "started_utc": "2026-12-11T14:45:52.131Z",
+  "finished_utc": "2026-12-11T14:51:20.553Z",
+  "base_commit": "812ff061885570579f2385cca5b543bdaa90a0d6",
   "disposition": "advance",
-  "priority": "Track B: isolate the actual tenth pair-cut chord obstruction",
-  "summary": "Removed both chord-endpoint families from the localized test by two successive root-operator injections. Counted the full opposing collision jet quotient and proved the physical ten-cut rank is within binomial(q+2,3) of its pairwise inclusion formula for n>=6q+5. Certified exact ranks in eight finite instances, not an all-q formula.",
-  "verification": "Analytic apolar, rank and polynomial lifting arguments; 18 differential matrices, 11 saturated charts and eight exact in-range physical ranks, plus four exploratory boundary modular checks. Related primary literature compared; no separate referee or priority claim.",
+  "priority": "Track A D1: actual signed source matching and all-state same-period response",
+  "summary": "The connected Wilson bridge has exact all-label cancellation of the first-order dressed coupling term; changing its positive support leaves a quadratic frequency coefficient. The full finite-regulator shell packet is differentiable across emerging transfer-null states, with an original-period O(a^2 delta^4) first-variation weight bound.",
+  "verification": "Analytic site-kernel identities, moving isometry perturbation and two-sided Fourier/Duhamel heat bound; 175 Bessel, 144 direct finite-model derivative, 24 emerging-level and 60 shell-weight checks. No independent referee or isotropic continuum claim.",
   "blockers": [
-    "Which opposing jet vectors are realized by the original eight physical spokes remains open, as do full mixed-cut rank, conditioning and independent originality review.",
-    "Track A connected normalized stress estimate, inverse-5/2 moment, and common physical threshold remain open."
+    "The chosen matching is anisotropic and first-order; no cutoff-uniform remainder or comparison to the complete isotropic stress has been supplied.",
+    "Actual nonzero-momentum near-null upper bound, exterior means, inverse-5/2 moment, null exclusion and common mass threshold remain open."
   ],
-  "next_step": "Test whether the actual physical eight-spoke sum forces each collision corner's jets to vanish separately. Keep the primary track on the complete signed Wilson source.",
+  "next_step": "Use matched versus unmatched source as a control for the actual isotropic signed stress. Seek an interacting uniform bound rather than another thin-bridge calculation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CENTER-CHORD-OPPOSING-JETS-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-two-center-chord-opposing-jets.mjs"
+    "continuation/2026-12-11-wilson-bridge-matched-signed-scale.md",
+    "continuation/verify-wilson-bridge-matched-signed-scale.mjs"
   ]
 }
