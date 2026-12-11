@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T09:30:07.899759+00:00",
-  "finished_utc": "2026-12-11T09:33:05.829Z",
-  "base_commit": "070b62121e02ab06d3378cba1980a243dac98561",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: no automatic physical reflection positivity after auxiliary filtering",
-  "summary": "A neutral cubic-scalar source on the true positive-time half has strictly positive original periodic Gaussian reflected norm but exactly negative hard auxiliary low-band norm, even with positive transverse mass and a growing diffusive cutoff.",
-  "verification": "Analytic exact mode construction and polynomial normalization; 2,208 exact positivity checks, 253 interpolation checks, 253 cutoff isolation checks; no separate referee.",
+  "started_utc": "2026-12-11T09:44:35.415674+00:00",
+  "finished_utc": "2026-12-11T09:46:29.675Z",
+  "base_commit": "7502580748832dcab17a317ff1afd1349064f9c1",
+  "disposition": "advance",
+  "priority": "Track A C/D1: actual half-clock support and surviving exterior",
+  "summary": "Conditional Wilson heat preserves positive-half support, and the difference from full heat is diffusive with explicit source cost. Any such half filter fixing the conditional constant leaves the separated exterior-means covariance unchanged, so a contraction proof needs another mechanism.",
+  "verification": "Actual compact conditional Hodge/Duhamel proof; 5,600 exact parameter derivatives, 448 boundary path checks, 3,600 stationarity checks; no separate referee.",
   "blockers": [
-    "No automatic Osterwalder–Schrader positivity for the globally filtered auxiliary band.",
-    "Actual interacting stress covariance and inverse-5/2 target remain open."
+    "No bound on the shared exterior-means covariance in the original normalized source.",
+    "Physical inverse-5/2 moment, physical threshold and dense-state gap remain open."
   ],
-  "next_step": "Try an actual positive-half support-preserving auxiliary control with priced boundary error, or attack the full signed cross pairing without a positivity substitution.",
+  "next_step": "Pivot to the actual signed exterior response across changing buffers or a direct source-weighted physical transfer bound; do not repeat half-only filtering.",
   "evidence_paths": [
-    "continuation/2026-12-11-diffusive-auxiliary-cutoff-breaks-reflection-positivity.md",
-    "continuation/verify-diffusive-auxiliary-reflection-obstruction.mjs"
+    "continuation/2026-12-11-native-wilson-half-clock-support-and-unchanged-exterior.md",
+    "continuation/verify-native-wilson-half-clock-support.mjs"
   ]
 }
