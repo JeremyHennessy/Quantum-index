@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T13:30:35.064Z",
-  "finished_utc": "2026-12-11T13:35:41.491Z",
-  "base_commit": "e1838893e99d036ffd48cb9732835c9484c32ef9",
+  "started_utc": "2026-12-11T13:45:36.349Z",
+  "finished_utc": "2026-12-11T13:49:14.170Z",
+  "base_commit": "1799bbe23f6fa135dd00a3c54706fe43465afc08",
   "disposition": "advance",
-  "priority": "Track A D1: actual Wilson near-null shell and common hot energies under a finite relative comparison",
-  "summary": "A relative magnetic deformation of the true transfer yields a bounded log-clock difference. With the exact marked source and original Gibbs period, positive shell leakage has quadratic cost in clock error over shell width. High-common-energy counterexample defeats small absolute transfer error.",
-  "verification": "Analytic log-order, normalized Schatten Duhamel, and Fourier filter proof; 480 relative sandwiches, 5760 heat checks, 20 exact angle cases and 18 hot multiplicity checks. No separate referee.",
+  "priority": "Track A D1: pay the full normalized signed mark in an actual Wilson comparison",
+  "summary": "Four genuine Wilson seams outside the marked core pay both the log-clock error and the marked fourth-Schatten difference from an original eight-copy budget. The original forward anchor remains bounded; a strictly positive signed-core example invalidates the same argument for interior perturbations.",
+  "verification": "Exact compact transfer placement, normalized Schatten order and forward-anchor proof; 80 path trace comparisons, 80 associated Schatten checks, 20 interior cancellations and 30 central-field checks. No separate referee.",
   "blockers": [
-    "Need an actual interacting reference shell and a qualified bound on the native normalized marked-packet difference.",
-    "Unchanged exterior means, original inverse-5/2 moment, null exclusion and dense common physical threshold remain open."
+    "No actual Reference near-null upper estimate at an affordable finite seam cost, and uniform eight-copy budgets across chosen cooling remain to be shown.",
+    "Unchanged exterior means, inverse-5/2 stress moment, null exclusion and common dense-family threshold remain open."
   ],
-  "next_step": "Identify a genuinely interacting reference reduction that pays the actual relative clock and complete source difference at the needed scale; do not substitute another absolute approximation or raw alignment.",
+  "next_step": "Give an interacting source-resolved upper bound in a genuinely affordable comparison law or switch to a direct original-law spectral mechanism; do not repeat the same seam approximation.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-thermal-shell-relative-clock.md",
-    "continuation/verify-wilson-thermal-shell-relative-clock.mjs"
+    "continuation/2026-12-11-wilson-four-seam-signed-source.md",
+    "continuation/verify-wilson-four-seam-signed-source.mjs"
   ]
 }
