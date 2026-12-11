@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T05:45:11.551Z",
-  "finished_utc": "2026-12-11T05:47:44.499Z",
-  "base_commit": "284cdd149c6dc88257fb6d3ca08d1802c19b06f5",
+  "started_utc": "2026-12-11T06:00:00Z",
+  "finished_utc": "2026-12-11T06:05:05.582Z",
+  "base_commit": "e0d896cb0e0ccf1509109dd9ab11ae78e6ab18e7",
   "disposition": "falsified",
-  "priority": "Track A C/D1: test the actual matched linear Wilson ray at the next soft magnetic order",
-  "summary": "The exact matched ray, on an even compact Wilson torus at the original physical period, retains a strictly positive growing inverse-frequency cost beyond the second power. Two zero-momentum strip orientations have opposite kinetic detunings and a shared virtual magnetic return, forcing a nonzero transition of first order in the Bohr frequency on at least one band. This is an anisotropic countercontrol, not the native isotropic stress.",
-  "verification": "Analytic complete-cluster expansion and actual periodic center parity. 4536 periodic center signs, 54432 one-face comparisons, 12 strip and 15 Casimir cases, 241 exact orientation coefficient tests. No separate referee.",
+  "priority": "Track A C/D1: test spatial cubic cancellation on actual signed neutral magnetic return",
+  "summary": "In a genuine temporally anisotropic compact SU(2) Wilson control, the full cubic-scalar zero-momentum magnetic mark retains a nonzero linear-frequency coefficient. Exact signed virtual returns of the two orbit-summed Gauss singlets differ by −19/420; the moving cross-band source coefficient is −19/840. Original-period positive frequency weight survives even though the vacuum gap tends to 6. This falsifies direction-independent symmetry-only suppression, not full four-dimensional stress cancellation.",
+  "verification": "Analytic offcluster denominator and common-temperature bounds; exact geometry across 26,832 translated/oriented witnesses and 13,416 periodic faces on two even sides, direct private-forest Haar cubature and rational return values. No separate referee.",
   "blockers": [
-    "No actual signed near-resonant stress upper bound on the isotropic physical pages or independently paid ambient neutral covariance.",
-    "No original inverse-5/2 moment, null exclusion, common threshold or continuum existence proof."
+    "The actual isotropic stress's complete signed near-resonant block and retained exterior covariance are unpaid.",
+    "No native inverse-5/2 moment, null exclusion, common physical gap or continuum construction."
   ],
-  "next_step": "Test a native orientation cancellation beyond first-order bare-action matching against the actual retained signed stress response.",
+  "next_step": "Pivot to a signed bound for the actual correlated retained exterior with both normalized stress-source legs, or a native source-specific cancellation at fixed physical separation.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-linear-ray-second-detuning.md",
-    "continuation/verify-wilson-linear-ray-second-detuning.mjs"
+    "continuation/2026-12-11-spatial-scalar-wilson-magnetic-return.md",
+    "continuation/verify-spatial-scalar-wilson-magnetic-return.mjs"
   ]
 }
