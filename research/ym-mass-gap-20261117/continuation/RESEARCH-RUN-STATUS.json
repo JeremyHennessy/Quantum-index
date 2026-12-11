@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T01:01:01.440Z",
-  "finished_utc": "2026-12-11T01:06:02.374Z",
-  "base_commit": "c4ed9355ed9bf651d119c50f66eee5ef3609f455",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: can exact multi-channel neutral return removal pay a fractional moment after the Ward-level bound?",
-  "summary": "Under a uniform matrix inverse-second bound, exact Schur channel removal with a fixed zero-resolvent matching preserves inverse-5/2 divergence up to bounded error independent of rank. A first time difference of an actual compact Wilson original-period source has bounded inverse-second and divergent inverse-5/2 Bohr weights, so increasing exact Ward-bounded channel count cannot repair this model.",
-  "verification": "Exact differentiated Schur identities, positive Mellin integral and return metric control; 960 rational matrix identities including noncommuting blocks, six numerical fractional pairs, and an actual Wilson hard-window quasimode in the known two-soft-band control. No separate mathematical referee.",
+  "started_utc": "2026-12-11T01:15:14.214Z",
+  "finished_utc": "2026-12-11T01:19:18.678Z",
+  "base_commit": "0cf84f8d03a7ff554d14ecfdb8a009984c5cee61",
+  "disposition": "advance",
+  "priority": "Track A D1/C: conditional relative-angle shear for the complete positive energy-density annulus",
+  "summary": "A source-weighted angular Lorentz endpoint bound with inverse-root shear pays the missing half-power tube moment if verified on the complete native measure; ordinary angular L² does not. A positive unequal-mass thermal line remains inside the cone of a literally conserved gapped stress, with linear tube weight, and a massless variant attains a tolerable logarithm.",
+  "verification": "Analytic rearrangement, exact positive thermal cut and two-species conserved improvement; 96 rational, 600 direct angular, 432 independent Gibbs integration and 27 limiting tests plus the exact endpoint series. No separate referee and no Wilson continuum bound.",
   "blockers": [
-    "Proof does not identify the analog in bounded Bohr frequency with the native invariant squared-mass measure, nor pay the actual normalized isotropic stress.",
-    "The full interacting retained-law transverse bound, inverse moment and dense threshold remain unset."
+    "No proven relative-angular disintegration on the complete physical Wilson joint measure or uniform source-weighted cost in collective neutral directions.",
+    "The native inverse moment, null exclusion and common dense physical threshold remain open."
   ],
-  "next_step": "Pivot away from frequency-blind source returns; prove an interacting bound before subtraction using source-specific neutral channels or a genuinely controlled native invariant-mass window.",
+  "next_step": "Test actual Wilson relative-angle shear (not global rotation), or isolate a rigorously controlled complementary neutral channel, with the original normalization and complete source support.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-block-return-fractional-moment.md",
-    "continuation/verify-wilson-block-return-fractional-moment.mjs"
+    "continuation/2026-12-11-native-annular-relative-angle.md",
+    "continuation/verify-native-annular-relative-angle.mjs"
   ]
 }
