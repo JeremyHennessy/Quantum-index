@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T01:29:38.572Z",
-  "finished_utc": "2026-12-11T01:33:47.120Z",
-  "base_commit": "96c3e2e09a7b5f8c4a1f04216139648238bea3cb",
+  "started_utc": "2026-12-11T01:45:34.849Z",
+  "finished_utc": "2026-12-11T01:49:46.918Z",
+  "base_commit": "b4e04503ac3c7dabba1c0b86878e1802ecd81627",
   "disposition": "advance",
-  "priority": "Track A D1/C: full discrete relative-momentum annulus for the periodic flat Wilson Hessian",
-  "summary": "With complete normalized curvature quadratics, both Gaussian finite-period images and all common oscillator energies, the exact periodic flat Wilson Hessian has O(delta+a^2+h^2) two-sided invariant collar weight uniformly in phases and boxes. Count shifted cells in transverse cylinders, including the collinear degeneracy and central derivative-only modes. The free magnetic comparison saturates O(delta) in the ordered limit.",
-  "verification": "Analytic covariant curl/oscillator decomposition and thermal cylinder bounds, 4,500 velocity and dispersion checks, 912 independent DFT checks, 216 shifted cell checks, 400 Bose tail checks and exact-limit central derivative controls. No separate referee.",
+  "priority": "Track B: exact original-period endpoint-conditioned signed cost and theorem-level priority attribution",
+  "summary": "Under the existing real blank guard, ordinary even cycles and matched interpolation give a same-period signed inequality paid by the exact endpoint-conditioned Lp norm, including noncommuting auxiliary matrix marks. A bridge innovation can disappear from the true cost while raw amplitude grows arbitrarily. Classify operator comparison as a direct classical synthesis and retain the actual isotropic proper-color midpoint rare input as a substantive, priority-unresolved candidate.",
+  "verification": "Analytic exact-period cycles, Araki, polar-power interpolation and pointwise bridge disintegration; 4410 even, 19440 fractional, 4860 clock, 2520 constant-matrix, 450 noncommuting and 24 exact conditional-cancellation numerical/arithmetic controls. No separate referee.",
   "blockers": [
-    "The true nonlinear interacting Wilson measure, actual compact Gauss projection, physical source calibration and long-distance weight comparison are not controlled by the flat Gaussian result.",
-    "The native inverse moment, physical null exclusion and common dense mass threshold remain open."
+    "The actual normalized interacting stress endpoint norm and low physical shell estimate are not paid by the conditional operator bound.",
+    "Independent scientific priority and the dense physical mass threshold are unresolved; manuscript readiness B remains."
   ],
-  "next_step": "Prove a source-normalized spectral comparison at a fixed annulus that bounds the interacting extra shell weight, or isolate a specific genuine nonlinear on-cone residual showing what that comparison must charge.",
+  "next_step": "Return to Track A: price original interacting signed endpoint means after the full flat comparison, retaining near-null thermal channels and actual normalization.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-flat-annular-pair-count.md",
-    "continuation/verify-wilson-flat-annular-pair-count.mjs"
+    "continuation/manuscript-partial-color/ENDPOINT-LP-SIGNED-PERIOD-PRIORITY-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-same-period-endpoint-ideal.mjs"
   ]
 }
