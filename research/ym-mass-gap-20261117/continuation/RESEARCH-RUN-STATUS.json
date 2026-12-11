@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T16:59:26Z",
-  "finished_utc": "2026-12-11T17:03:37.196Z",
-  "base_commit": "fb7c2dce7cba87448e1e6c96251131481518c42f",
-  "disposition": "advance",
-  "priority": "Track A C/D1: isolate actual neutral energy memory after center conditioning and pay the remaining bare source in an exact control",
-  "summary": "In the actual isotropic Wilson transfer on a fixed even spatial torus, the all-trivial center sector still has a bare uniform coupling-score zero-Bohr plateau 16m(beta/4)^(4N) to leading order. For N>=3, the energy-orthogonal static remainder and the entire positive near-null bare-score window have O(beta^(4N+4)) upper bounds at small beta on the unchanged period.",
-  "verification": "Grade-four spin-network identification, exact Gauss and Haar parity, two-sided Bessel-tail and eigenvector estimates, dephasing in complete degenerate blocks, and original-period weighted sum; 3 tori, 1,245,420 face-pair checks, 2,664 link incidences, and 116 finite Gibbs plus 116 positive-window comparator checks. The comparators are not Wilson simulations; internal only.",
+  "started_utc": "2026-12-11T17:15:31Z",
+  "finished_utc": "2026-12-11T17:19:06.968Z",
+  "base_commit": "d958730b801a6b1b44f2b1b6e57f4dfde9b01a24",
+  "disposition": "pivot",
+  "priority": "Track A D1: falsify a putative mass mechanism using the exact lattice positive-frequency front",
+  "summary": "At every sufficiently small nonzero Maxwell mesh after spatial thermodynamic integration, the original-period positive timelike energy-density tube has matching constant-times-width bounds in all directions; 1-Lipschitz dispersion excludes common hot scattering on this side. A finite box has the explicit O(delta+1/L) upper penalty.",
+  "verification": "Analytic exact-clock Lipschitz, two-dimensional strong-convexity coarea, retained original Bose weights, and matching creation front lower bound; 23,220 scattering checks, 14,400 curvature checks, 21,600 exact-dispersion shell crossings. Numeric fixtures and internal proof only.",
   "blockers": [
-    "No uniformity as beta grows or under fixed physical distance/refinement; no gain in the small-window power at fixed coupling.",
-    "Complete normalized stress, inverse-5/2 moment and common physical threshold remain open."
+    "Free comparators passing do not control interacting compact neutral transitions or identify literal normalized stress.",
+    "Finite-volume low windows below the resolution penalty remain unpaid; inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Seek source-specific control of the complete plateau-subtracted signed physical weight at the combined physical momentum and small positive frequency. Do not infer weak-coupling decay from the fixed strong-coupling coefficient.",
+  "next_step": "Use the contrast to test an interacting mechanism for the normalized positive forward annular weight; do not generalize one-photon kinematics to compact gauge singlets or repeat free Maxwell bounds.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-neutral-energy-plateau.md",
-    "continuation/verify-wilson-neutral-energy-plateau.mjs"
+    "continuation/2026-12-11-lattice-maxwell-positive-shell-coarea.md",
+    "continuation/verify-lattice-maxwell-positive-shell-coarea.mjs"
   ]
 }
