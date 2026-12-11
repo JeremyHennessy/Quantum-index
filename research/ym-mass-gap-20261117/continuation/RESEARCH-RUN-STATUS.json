@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T21:45:02.469Z",
-  "finished_utc": "2026-12-11T21:49:32.419Z",
-  "base_commit": "f2c4fb44ea1fc2e56425342e7d6d2c64b4cd3246",
+  "started_utc": "2026-12-11T22:00:46Z",
+  "finished_utc": "2026-12-11T22:05:58.174Z",
+  "base_commit": "8b7f425751deb76680d61984a4bba05333f391d7",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual isotropic projective Wilson current and quotient obstruction",
-  "summary": "In the original four-dimensional Wilson law a projective monopole cube has sharp cost 1+5(1−cos(π/10)). Chessboard products suppress macroscopic connected monopole currents. Two explicit actual periodic fields have identical all-plaquette magnitudes but retained quotient log weights differing by βV√3/2+O(V).",
-  "verification": "Exact Bianchi and cohomology proofs, original joint Wilson energy estimate, 8,448 CRT checks, 5,632 cube charges, 456 periods, 8,448 binary lift constraints and 959 angular checks; internal only.",
+  "priority": "Track A C/D1: original periodic Wilson residual flux after local current capping",
+  "summary": "After local caps on short projective monopole currents, nonzero residual flux in the actual periodic Wilson quotient costs at most CV exp(−cβL^α) at logarithmic coupling and fixed physical volume. Exact original source covariance restriction costs superpolynomially little under polynomial L^p source moments. Retained signed and continuous covariance are not bounded.",
+  "verification": "Exact dual-chain localization and genuine Wilson chessboard price; 240 local, 240 alternate-cap, 1440 winding, 1440 lift, 96 grouped, 2 exact cutoff and 192 actual compact link fixtures (68 charged). Internal only.",
   "blockers": [
-    "Continuous quotient covariance, small neutral defect clusters and closed center flux remain unpaid; dense fixed-field comparison is not a prevalence claim.",
-    "No actual native stress moment, null exclusion or dense-family threshold."
+    "Homologically trivial sign sheets, local capped currents and continuous retained exterior means remain in the original law.",
+    "No bound on the whole physical stress moment, null-cone exclusion, or common threshold."
   ],
-  "next_step": "Pay the actual source-weighted typical continuous quotient response without a uniform magnitude-only replacement, or attack the literal timelike source with both retained contributions.",
+  "next_step": "Derive an actual signed source upper bound on the good retained affine/continuous quotient fiber or the literal timelike spectral shell.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-projective-monopole-barrier.md",
-    "continuation/verify-wilson-projective-monopole-barrier.mjs"
+    "continuation/2026-12-11-wilson-current-capped-flux.md",
+    "continuation/verify-wilson-current-capped-flux.mjs"
   ]
 }
