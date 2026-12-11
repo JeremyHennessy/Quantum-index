@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T07:44:37.227Z",
-  "finished_utc": "2026-12-11T07:47:19.196Z",
-  "base_commit": "79fb24c84e5c86ce2fa56ff10fb58c738cd5baaa",
+  "started_utc": "2026-12-11T08:00:39.120Z",
+  "finished_utc": "2026-12-11T08:03:18.017Z",
+  "base_commit": "019d958773e6e96fdbf3e3bc9e223e295858b83d",
   "disposition": "advance",
-  "priority": "Track A C/D1: test the joint positive replica comparison under the original source weight",
-  "summary": "In the original isotropic Wilson pair, independent Haar gauge averaging forces strong inconsistent opening triangles at a positive density of typically flat faces, including under any separately gauge-invariant source tilt after charging its rough face tail. The positive joint-incidence proxy can open these impossible signed triples, giving an explicit total-variation separation. The one-sided covariance comparison is not invalidated.",
-  "verification": "Exact quaternion factor and gauge-coordinate proof; 1,120 center-orbit checks, 160 noncommuting cap/holonomy checks and 80 exact opening-odds comparisons. No separate referee.",
+  "priority": "Track A C/D1: actual normalized signed-replica label geometry",
+  "summary": "Two independent actual conditional Wilson orientations at the same unordered bare links are locally rigid in relative swap signs. A connected self-avoiding mixed-label contour at fixed physical distance is suppressed through logarithmic refinement, using independent gauge-orbit rare hybrids and the exact original second marginal. Common-label channels and the actual normalized signed covariance are not suppressed by this estimate.",
+  "verification": "Hybrid single-gauge Haar identity, actual second marginal and marked-moment proof; 2,240 quaternion isometries, 350 exact conditional moment checks, 19,692 periodic face-degree checks. No separate referee.",
   "blockers": [
-    "Signed consistency remains unpaid for actual source-to-source propagation. Positive comparison separation does not establish failure of every one-sided bound.",
-    "The full normalized stress moment, null exclusion, and physical mass gap remain open."
+    "The connected physically normalized contribution of uniform-label channels remains unpaid.",
+    "Inverse-5/2 moment, null exclusion and physical gap remain open."
   ],
-  "next_step": "Keep original sign-consistent witnesses; test whether cancellations of local frustrated returns yield a physically normalized bound instead of replacing them by unweighted positive openings.",
+  "next_step": "Analyze the original centered two-source weight carried by common-label transport, not another mixed-path estimate; justify the gauge-invariant response and physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-ambient-frustration-density.md",
-    "continuation/verify-wilson-ambient-frustration-density.mjs"
+    "continuation/2026-12-11-wilson-quenched-swap-overlap-rigidity.md",
+    "continuation/verify-wilson-quenched-swap-overlap-rigidity.mjs"
   ]
 }
