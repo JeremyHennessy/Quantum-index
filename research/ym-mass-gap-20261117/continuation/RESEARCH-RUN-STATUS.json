@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T04:14:39.527Z",
-  "finished_utc": "2026-12-11T04:17:15.040Z",
-  "base_commit": "4a552372f80e788d32e600ae8d7ce5876bc32895",
+  "started_utc": "2026-12-11T04:30:10.327Z",
+  "finished_utc": "2026-12-11T04:34:22.784Z",
+  "base_commit": "2bfac341baa51a7dd0b1074d73b4a3fc97659cec",
   "disposition": "advance",
-  "priority": "Track A D1/C: pay the original relative-clock rare endpoint with genuine blank time",
-  "summary": "An existing right guard gives every original relative-clock derivative row positive thermal allocation. Compact separated signed two/four-source budgets replace the unproved endpoint fourth moment for this estimate. The resulting rare slice bound gains a true probability power at the former endpoint, and exact polar transport transfers the rank-sensitive rare proper-color bound to the original clock tangent.",
-  "verification": "Analytic same-period guarded factorization, Schatten interpolation and positive-support polar transport. 5400 exact entries, 2359 independent derivative entries, 720 cycle checks, 504 rare sums. No separate referee.",
+  "priority": "Track A D1/C: finite same-period matched signed frequency bound for rare Wilson fields",
+  "summary": "Symmetric guarded resolvent estimates and the exact signed half-path likelihood pay the original stress-frequency comparison through an infinite rare-slice penalty, retaining actual source normalization and the full original-length partition. An actual compatible logarithmic-coupling Wilson rough-patch example has arbitrarily prescribed polynomial rarity at fixed physical geometry.",
+  "verification": "Analytic original-period estimates; 432 independent source and clock derivative cases, 1728 guarded checks, 72 finite and 72 hard rare controls, 432 spectator and four inverse-width sharpness checks. No separate referee.",
   "blockers": [
-    "No small bound for the typical retained magnetic or coherent variation, or source/partition matching across finite deformations.",
-    "No native inverse-5/2 moment, null exclusion, dense threshold or existence proof."
+    "No typical regular/coherent magnetic source bound or interacting ambient retained exterior covariance.",
+    "No native inverse-5/2 moment, null exclusion, common dense threshold or continuum existence proof."
   ],
-  "next_step": "Test the typical source-weighted neutral magnetic response on the actual original packet and the matching of its normalization across a justified finite deformation, without revisiting the now-paid rare endpoint.",
+  "next_step": "Pivot from rare penalties to testing the actual normalized paired-cut signed score and regular magnetic commutator in the surviving neutral sector.",
   "evidence_paths": [
-    "continuation/2026-12-11-guarded-relative-clock-rare-directions.md",
-    "continuation/verify-guarded-relative-clock-rare-directions.mjs"
+    "continuation/2026-12-11-native-finite-magnetic-rare-matching.md",
+    "continuation/verify-native-finite-magnetic-rare-matching.mjs"
   ]
 }
