@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T06:45:22.243Z",
-  "finished_utc": "2026-12-11T06:49:34.952Z",
-  "base_commit": "fb918c44975259f9d8eecddb18c8f94f1befb389",
+  "started_utc": "2026-12-11T07:00:31.396Z",
+  "finished_utc": "2026-12-11T07:03:11.733Z",
+  "base_commit": "30d4d07367aa67be20796dc0ce02952f2a698874",
   "disposition": "advance",
-  "priority": "Track A C/D1: close the high-moment gap in recomputed two-cut source comparisons",
-  "summary": "In an actual compact Wilson open square, a single arbitrarily rare hard deletion gives a simple zero in the balanced half-kernel while the literal plaquette numerator remains nonzero. The recalculated signed bridge loses every moment p≥3 although the original conditional mark is bounded. A two-leg L² comparison avoids that requirement by controlling true marked amplitudes and the original predictor envelope.",
-  "verification": "Analytic compact convolution tail with its first derivative, exact SU(2) neighboring-character insertions, regular node and local integrability, Hölder proof of the replacement. Four actual Bessel parameter checks and twelve annulus ratio checks; no separate referee.",
+  "priority": "Track A C/D1: pay the literal marked Wilson half-amplitude from original-period control",
+  "summary": "Derived a partition-deficit bound for an unchanged bounded literal Wilson site mark with both exact original arcs. The center costs a quarter power of the deficit. A genuine compact Wilson control with positive spatial tilt disproves any better universal exponent from rarity and boundedness alone. The estimate does not require higher moments of the changed predictor.",
+  "verification": "Ordered-power Jensen/Schatten proof, independent exact matrix arithmetic (4,500 comparisons), and 30 compact Wilson Bessel fixtures. No separate referee.",
   "blockers": [
-    "No complete original isotropic marked-amplitude or retained joint exterior attenuation bound at physical scales.",
-    "Original inverse-5/2 moment, null exclusion and common physical gap unproved."
+    "The full physically normalized signed path and kinetic stress is not a fixed bounded site multiplier uniformly in the physical limit.",
+    "Unpaid original interacting joint exterior weight at fixed physical separation, inverse-5/2 moment and common gap."
   ],
-  "next_step": "Bound actual original-predictor envelopes or the literal marked Hilbert–Schmidt amplitudes under the true joint exterior; do not divide by small hard half-kernel values.",
+  "next_step": "Pivot to an interacting two-source bound for the original exterior at physical separation, preserving both signed amplitudes and their physical normalizations.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-hard-cut-bridge-node.md",
-    "continuation/verify-wilson-hard-cut-bridge-node.mjs"
+    "continuation/2026-12-11-wilson-marked-arc-partition-deficit.md",
+    "continuation/verify-wilson-marked-arc-partition-deficit.mjs"
   ]
 }
