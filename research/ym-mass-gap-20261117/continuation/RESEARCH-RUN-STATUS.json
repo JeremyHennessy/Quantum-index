@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T05:14:31.232Z",
-  "finished_utc": "2026-12-11T05:18:00.036Z",
-  "base_commit": "891c4ecc6ac9501b8d565f7e3616743ea5558d36",
+  "started_utc": "2026-12-11T05:30:39.910Z",
+  "finished_utc": "2026-12-11T05:35:05.928Z",
+  "base_commit": "682e916fe016acbd795bfa6d90b6e6e439591288",
   "disposition": "advance",
-  "priority": "Track A C/D1: exact site-source and regular magnetic response under momentum-preserving Wilson compression",
-  "summary": "The literal Wilson site-core frequency test can be compared through hard midpoint deletion without an assumed midpoint source identity. The one-step rarity cost stays controlled under a true finite bounded magnetic change. Exact compressed susceptibility has a positive virtual excursion missing from the compressed score alone, even on a thermally rare two-state control.",
-  "verification": "Analytic polar derivative, same-period site ideal and pressure telescoping. 144 independent source/clock derivative cases, 144 magnetic pressure comparisons, 36 exact hard complements, 36 bounded tilt cases and six virtual-response controls. No separate referee.",
+  "priority": "Track A C/D1: separate regular hard-frequency rotation from the genuine near-resonant magnetic response",
+  "summary": "An exact physical-frequency moving frame removes the far part of the regular compressed Wilson clock deformation into a rotation of the literal signed source. Its original-period source-weighted derivative bound has no inverse Lorentzian width. The ordinary near-resonant and diagonal magnetic blocks remain and are not presumed small.",
+  "verification": "Analytic uniform Fourier ideal bound and exact conjugation. 648 noncommuting matrix cases, 64 scalar kernel checks, five finite joint rotations and nine sharp inverse-scale tests. No separate referee.",
   "blockers": [
-    "No native signed low-frequency upper bound in the surviving physical neutral sector, including the correlated exterior means.",
-    "No native inverse-5/2 moment, common dense threshold, null exclusion or continuum existence proof."
+    "No small true near-resonant magnetic/retained exterior bound for the full normalized four-dimensional stress.",
+    "No inverse-5/2 summability, null exclusion, common threshold or continuum existence proof."
   ],
-  "next_step": "Test an actual regular signed transition in the surviving physical momentum channel, using the literal transported site stress and avoiding false pressure-to-spectral inference.",
+  "next_step": "Test a native orientation cancellation or a source-weighted dynamical estimate for the actual soft magnetic block, with both stress ends and the original partition retained.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-site-compressed-regular-magnetic.md",
-    "continuation/verify-native-site-compressed-regular-magnetic.mjs"
+    "continuation/2026-12-11-native-wilson-magnetic-moving-frame.md",
+    "continuation/verify-native-wilson-magnetic-moving-frame.mjs"
   ]
 }
