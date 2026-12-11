@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T01:15:14.214Z",
-  "finished_utc": "2026-12-11T01:19:18.678Z",
-  "base_commit": "0cf84f8d03a7ff554d14ecfdb8a009984c5cee61",
+  "started_utc": "2026-12-11T01:29:38.572Z",
+  "finished_utc": "2026-12-11T01:33:47.120Z",
+  "base_commit": "96c3e2e09a7b5f8c4a1f04216139648238bea3cb",
   "disposition": "advance",
-  "priority": "Track A D1/C: conditional relative-angle shear for the complete positive energy-density annulus",
-  "summary": "A source-weighted angular Lorentz endpoint bound with inverse-root shear pays the missing half-power tube moment if verified on the complete native measure; ordinary angular L² does not. A positive unequal-mass thermal line remains inside the cone of a literally conserved gapped stress, with linear tube weight, and a massless variant attains a tolerable logarithm.",
-  "verification": "Analytic rearrangement, exact positive thermal cut and two-species conserved improvement; 96 rational, 600 direct angular, 432 independent Gibbs integration and 27 limiting tests plus the exact endpoint series. No separate referee and no Wilson continuum bound.",
+  "priority": "Track A D1/C: full discrete relative-momentum annulus for the periodic flat Wilson Hessian",
+  "summary": "With complete normalized curvature quadratics, both Gaussian finite-period images and all common oscillator energies, the exact periodic flat Wilson Hessian has O(delta+a^2+h^2) two-sided invariant collar weight uniformly in phases and boxes. Count shifted cells in transverse cylinders, including the collinear degeneracy and central derivative-only modes. The free magnetic comparison saturates O(delta) in the ordered limit.",
+  "verification": "Analytic covariant curl/oscillator decomposition and thermal cylinder bounds, 4,500 velocity and dispersion checks, 912 independent DFT checks, 216 shifted cell checks, 400 Bose tail checks and exact-limit central derivative controls. No separate referee.",
   "blockers": [
-    "No proven relative-angular disintegration on the complete physical Wilson joint measure or uniform source-weighted cost in collective neutral directions.",
-    "The native inverse moment, null exclusion and common dense physical threshold remain open."
+    "The true nonlinear interacting Wilson measure, actual compact Gauss projection, physical source calibration and long-distance weight comparison are not controlled by the flat Gaussian result.",
+    "The native inverse moment, physical null exclusion and common dense mass threshold remain open."
   ],
-  "next_step": "Test actual Wilson relative-angle shear (not global rotation), or isolate a rigorously controlled complementary neutral channel, with the original normalization and complete source support.",
+  "next_step": "Prove a source-normalized spectral comparison at a fixed annulus that bounds the interacting extra shell weight, or isolate a specific genuine nonlinear on-cone residual showing what that comparison must charge.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-annular-relative-angle.md",
-    "continuation/verify-native-annular-relative-angle.mjs"
+    "continuation/2026-12-11-wilson-flat-annular-pair-count.md",
+    "continuation/verify-wilson-flat-annular-pair-count.mjs"
   ]
 }
