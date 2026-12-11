@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T19:01:07.631787+00:00",
-  "finished_utc": "2026-12-11T19:07:59.395Z",
-  "base_commit": "26778961f95262700753a4ed1be9f91a0e3050f9",
+  "started_utc": "2026-12-11T19:15:27.879Z",
+  "finished_utc": "2026-12-11T19:19:47.652Z",
+  "base_commit": "061bdf4160bcccdb81838d17cb8dae73d934b10b",
   "disposition": "advance",
-  "priority": "Track A D1: true isotropic Wilson timelike contribution on the original thermal clock",
-  "summary": "Two grade-12 Gauss-singlet clusters give a genuine timelike bare-action line near log(3/2) at shrinking cone widths on enlarging tori. The complete matched source retains the magnetic term; the actual positive weight is of order beta^(12N+2) at each fixed torus.",
-  "verification": "Analytic Haar projection, original-kernel Feshbach/crossed derivative and heat bounds. Exact 23,752 periodic pairs, 64 Haar glues, fourth-moment check and 2,352 derivative products; internal, not peer review.",
+  "priority": "Track A D1: does the local normalized stress-section identification control the actual timelike line?",
+  "summary": "A quartic transported-slot clover with zero jet through weight four retains a genuine timelike line in the same Wilson clusters. Its exact two-step relative amplitude has a beta^-1 term and the original hot weight is order beta^(12N-2). The local section contract alone cannot transfer the bare-action result.",
+  "verification": "Exact open two-step Wilson convolution and clover multiplicities, SU(2) character asymptotics, complete high-color tail restriction, and finite-grade crossed frame. 41 link expansions, 77 label partitions, 32 reach controls, nine incidences and 11 Fourier checks; internal.",
   "blockers": [
-    "Strong-coupling fixed-regulator family; no normalization match to the physical stress trace or uniform weak-coupling moment estimate.",
-    "Actual retained neutral covariance, exact null exclusion, the inverse-5/2 moment and common mass gap remain open."
+    "The selected calibrated section/terminal contraction is not evaluated by the exported local contracts. The construction does not preserve an arbitrary exact Based history by default.",
+    "No actual physically normalized weak-coupling timelike upper, inverse-5/2 moment, common mass gap or separate referee."
   ],
-  "next_step": "On the qualified original physical clock test the actual normalized timelike source and its thermal dependence; do not mistake a finite-volume exclusion, bare-source selection rule or filter for a physical infrared bound.",
+  "next_step": "Leave matching-jet surrogate calculations and attack an inequality on the actual calibrated cylinder, charging its coefficient and retained exterior law at the original physical time and thermal period.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-timelike-thermal-color-line.md",
-    "continuation/verify-wilson-timelike-thermal-color-line.mjs"
+    "continuation/2026-12-11-native-jet-null-timelike-line.md",
+    "continuation/verify-native-jet-null-timelike-line.mjs"
   ]
 }
