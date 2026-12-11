@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T20:15:25.793869+00:00",
-  "finished_utc": "2026-12-11T20:18:54.252Z",
-  "base_commit": "c792dbfb1cde0168d80691e1ae0a7751e7f121a6",
+  "started_utc": "2026-12-11T20:30:08.019Z",
+  "finished_utc": "2026-12-11T20:35:12.356Z",
+  "base_commit": "06559db078813f919c0e85630831a32ad1d7e5f1",
   "disposition": "advance",
-  "priority": "Track A C/D1: local actual Wilson coarse-time comparison without global-volume penalty",
-  "summary": "An exact independent kinetic bridge/polymer construction followed by relative Dobrushin density comparison proves volume-uniform time and local spatial decay in the genuine anisotropic Wilson law for small beta_space*beta_time, including periodic gauge holonomies. The optimal constant-centered absolute magnetic activity rules out this specific argument at isotropic logarithmic coupling.",
-  "verification": "Exact native temporal gauge and coarse endpoint assembly, primary KP and Dobrushin tools, 348 seam, 696 polymer, 4032 density/covariance, and 172 minimax checks; internal.",
+  "priority": "Track A D1: matched Wilson time-scale source including all common thermal energies",
+  "summary": "The complete uniform electric-plus-magnetic Wilson time-scale mark at fixed spatial graph has sharp O(a^2) off-energy weight on the original thermal period and arbitrary admissible mark length. Correcting one temporal coefficient in the mark alone gives O(a^4), without any spectral truncation or change of ensemble.",
+  "verification": "Uniform all-label kinetic and physical heat estimates, separate sharpness argument, 2,150 exact angular/averaging checks, 660 exact noncommuting identities, 64 kernel quadratures and 27 numerical one-plaquette transfer controls; internal only.",
   "blockers": [
-    "Absolute activity cannot remain small on the isotropic trajectory; original signed source-specific interacting comparison still needed.",
-    "No result for calibrated stress, inverse-5/2 moment, spatial continuum, or dense-family threshold."
+    "This is a zero-momentum time-refined derivative at fixed spatial graph, not uniform isotropic refinement or literal normalized native stress.",
+    "Nonzero momentum, retained exterior covariance, exact physical null exclusion, and the inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Pivot from absolute independent-bridge activity: test a signed normalized center-neutral contribution in the native interacting transfer, with the original period and actual spectral weight kept.",
+  "next_step": "Preserve the qualified time-scale control, but do not extend it by assertion to the physical annulus; a spatially varying native source requires a separate source-weighted conserved-current or magnetic estimate.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-local-coarse-mixing.md",
-    "continuation/verify-wilson-local-coarse-mixing.mjs"
+    "continuation/2026-12-11-wilson-calibrated-time-scale.md",
+    "continuation/verify-wilson-calibrated-time-scale.mjs"
   ]
 }
