@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T08:15:09.183Z",
-  "finished_utc": "2026-12-11T08:17:41.061Z",
-  "base_commit": "5637b812f5be35ecdf5ccef1894d13cbfa8bdb95",
+  "started_utc": "2026-12-11T08:30:05.114Z",
+  "finished_utc": "2026-12-11T08:32:50.379Z",
+  "base_commit": "a559510fdfdbeb8c672102f2e942cb78d85e406a",
   "disposition": "advance",
-  "priority": "Track A C/D1: the surviving common-label channel in the original Wilson pair",
-  "summary": "Proved connection of two specified good faces in a guarded planar box without a site-independence assumption. The original signed conditional raw-swap correlation squared tends to one at fixed physical endpoint separation. Two literal planar sources have a conditional Gram determinant supported in the exceptional disconnected event, but the uniform-label signed amplitude remains unpaid.",
-  "verification": "Deterministic matching-lattice crossing, planar boundary and exact conditional sign algebra; 65,536 crossing patterns, 9,488 external boundaries, 11,072 ray anchors and 60 exact source Gram fixtures. No separate referee.",
+  "priority": "Track B / Track A compression control: matching growing-color rank cost",
+  "summary": "A positive finite-character minorant and exact Wilson seam sign average produce the matching growing-cutoff rank floor in the genuine original Gibbs law and vacuum. Noncommuting hard compression therefore loses at least that mass in the original same-period partition. A fixed number of thermal-size deletions is not a vanishing perturbation.",
+  "verification": "Exact character positivity, gauge-compatible trace and cap proof, and ordered partition comparison. 3,136 exact character inequalities, 60 Haar quadratures, 5,488 exact trace checks; no separate referee.",
   "blockers": [
-    "The surviving signed common-label amplitude, not the conditional Gram determinant, contains the uncontrolled physical stress contribution.",
-    "No full physical source norm, inverse-5/2 trace moment, null exclusion or common mass gap."
+    "Same-period partition loss is not a lower bound on physical normalized stress or the original locked signal.",
+    "Separate referee and scientific priority unresolved; readiness B; inverse-5/2 and mass gap open."
   ],
-  "next_step": "Pivot away from raw swap-label contraction; estimate the genuine centered scalar amplitude or the surviving magnetic/near-Bohr source directly.",
+  "next_step": "Return to the original signed interacting scalar or magnetic low-frequency amplitude, keeping source normalization and the growing-cutoff cost; do not equate representation labels with the locked swap labels.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-common-label-macroscopic-lock.md",
-    "continuation/verify-wilson-common-label-macroscopic-lock.mjs"
+    "continuation/manuscript-partial-color/GROWING-CUTOFF-ACTUAL-WILSON-SHARPNESS-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-growing-cutoff-wilson-sharpness.mjs"
   ]
 }
