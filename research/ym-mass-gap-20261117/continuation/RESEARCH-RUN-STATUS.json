@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T11:30:00Z",
-  "finished_utc": "2026-12-11T11:32:47.627Z",
-  "base_commit": "7e036bfabb8f31b7b77d3aa52ccd99e979098294",
+  "started_utc": "2026-12-11T11:45:47.994Z",
+  "finished_utc": "2026-12-11T11:50:04.167Z",
+  "base_commit": "3b9c0e99d43c0a2b7ddf643efc7d7c4e06e48fc2",
   "disposition": "falsified",
-  "priority": "Track A C/D1: literal magnetic source control for a nonseparable three-boundary chamber",
-  "summary": "All two-boundary marginals are exactly independent on the original Wilson chamber, yet a genuine calibrated interior plaquette source has nonzero three-loop response. A real Wilson cap produces leading two-loop covariance and the conditional even mode has a nontrivial sign.",
-  "verification": "Exact original-link Schur contraction and mark differentiation; independent Haar character quadrature, conditional signs, cap derivative and 48 irreducible three-way contrasts. No separate referee.",
+  "priority": "Track A D1: actual isotropic Wilson transfer and near-degenerate hot physical pairs",
+  "summary": "The full isotropic adjacent-square SU(2) Wilson transfer has a genuine local source transition at frequency asymptotic to beta^4/128 despite a diverging vacuum gap. Its unchanged-period weight is suppressed at order beta^(4N); the complete native stress does not follow.",
+  "verification": "Analytical infinite-space Schur bounds and exact Haar factorization; independent direct parity fixture at eight couplings and two resolutions. No separate referee.",
   "blockers": [
-    "Static spatial chamber only; full ambient Wilson slab interactions and actual thermal stress uncontrolled.",
-    "Inverse-5/2 moment and dense common physical mass gap remain open."
+    "Finite open strong-coupling control; original normalized stress during isotropic refinement is not estimated.",
+    "Missing inverse-5/2 moment, null exclusion and common physical threshold."
   ],
-  "next_step": "Use the literal full normalized stress and bound a conditional mixed term together with correlated exterior means. Do not continue by enlarging the surface benchmark.",
+  "next_step": "Bound summed hot native stress weight on the true forward near-null tube; do not require pointwise suppression of every transition or add another small-graph comparator.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-three-boundary-hidden-response.md",
-    "continuation/verify-wilson-three-boundary-hidden-response.mjs"
+    "continuation/2026-12-11-isotropic-wilson-hot-doublet.md",
+    "continuation/verify-isotropic-wilson-hot-doublet.mjs"
   ]
 }

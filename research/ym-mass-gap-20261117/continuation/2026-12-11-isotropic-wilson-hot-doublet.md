@@ -1,0 +1,50 @@
+# An isotropic Wilson chamber with a hot pair at frequency beta^4/128
+
+December 11, 2026 UTC · Track A D1 · base 3b9c0e99d43c0a2b7ddf643efc7d7c4e06e48fc2.
+
+**Result.** In an actual compact SU(2) Wilson transfer with the **same** coupling beta on every temporal and spatial plaquette, two neutral eigenstates have strictly positive frequency difference asymptotic to beta^4/128 at fixed mesh time unit. Both energies and the vacuum gap diverge. The exact mirror-odd local temporal action derivative, normalized by the genuine kinetic half weights, has a matrix element tending to one. An included mirror-odd spatial log-coupling action derivative cannot cancel it. The weight of this transition in the unchanged N-period one-step oriented source is asymptotic to (beta/4)^(4N), not order one. This is an open two-square strong-coupling control, **not** the native uniform stress trace, an isotropic refinement limit, or a gap obstruction for the actual four-dimensional problem.
+
+## 1. Exact color spaces of the full transfer
+
+Use the open two adjacent square graph with seven spatial links, multiplied by the original periodic time circle N≥2. Gauss project at every vertex. The spatial graph is a theta graph of path lengths 3,3,1 joining the two trivalent shared-edge endpoints. Bivalent vertices force the same SU(2) highest-weight label along each respective path. At both trivalent vertices the allowed labels (x,y,c) satisfy the ordinary triangle and even-sum rules and give a one-dimensional invariant. Thus there is exactly one physical kinetic state per allowed triple, including possible large labels; the normalized kinetic K has eigenvalues r_x^3 r_y^3 r_c, where r_j=I_(j+1)(beta)/I_1(beta). This follows from character orthogonality on the temporal convolution and the Bessel recurrence. See [Lüscher, positive transfer matrix](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) and [Wilson strong-coupling glueball effective transfer](https://www-library.desy.de/preparch/desy/postpr/1985/desy85-007.pdf) for the established method, not for a claim of new strong-coupling spectral theory.
+
+A tree gauge fixes the quotient integration to two independent Haar elements X,Y modulo simultaneous conjugacy. Choose their orientations so the two elementary half-traces are A/2 and B/2 with A=chi_1(X), B=chi_1(Y), and the open six-edge outer trace is C=chi_1(XY) (the inverse convention gives the same identities). The constant and A,B,C are unit vectors, orthogonal by integration in either Haar coordinate as appropriate. Let P=span(A,B), k=r_1^4 and let Q be the complement of P and the vacuum. The only grades 0 and 4 are the vacuum and P, and the unique grade 6 state is C with k_C=r_1^6. All other grades are at least 8: this follows by enumerating 3x+3y+c<8 under the triangle/parity rules. The coefficient series for I_n uniformly gives r_j≤C(beta/2)^j/(j+1)! for 0<beta≤1, r_1~beta/4. Therefore K_Q=O(beta^6) in norm, and outside C it is O(beta^8). Trace finiteness follows from the same bound and the one-dimensional label multiplicities, not from a truncation.
+
+Set V=(A+B)/2, E=e^(beta V), S=K^(1/2) E K^(1/2). This is the kinetic midpoint of the genuine site T=E^(1/2) K E^(1/2), with identical positive eigenvalues. Minimax from e^(-2beta)K≤S≤e^(2beta)K gives exactly two eigenvalues z~k in the isolated cluster. The midpoint operator intertwines mirror exchange A↔B; the two cluster vectors are one of each parity by projection continuity, for example by the Schur estimates below and perturbation of the finite rank projections (or minimax on each mirror subspace separately).
+
+## 2. The naive magnetic bridge cancels; the real outer loop sets the splitting
+
+Eliminate the vacuum at a candidate z~k. For I,J in {P,Q}, set
+    Sbar_IJ(z)=S_IJ - S_I0 (E_00-z)^(-1) S_0J.
+Then eliminate Q using the positive resolvent of z-Sbar_QQ(z). The exact two-dimensional Schur matrix is
+    F(z)=Sbar_PP(z)+Sbar_PQ(z)(z-Sbar_QQ(z))^(-1)Sbar_QP(z).
+It is real symmetric and mirror-invariant, hence has equal diagonals a(z) and off-diagonal b(z). Neither of these operations truncates the physical transfer.
+
+In Sbar_PP(z)/k the off-diagonal at z=0 is **exactly zero for every beta**, since E(X,Y)=exp(beta A/2)exp(beta B/2) and Haar factors:
+    <A,EB> = <A,E1><1,EB>/<1,E1>.
+At z~k the residual from this identity is O(z beta^2)=O(beta^6). Thus the apparent order-beta^2 magnetic hopping through the common color is cancelled by the actual vacuum complement, not by throwing away magnetic signs.
+
+Taylor expansion in operator norm gives
+    Sbar_QP(z)=sqrt(k) K_Q^(1/2)[beta QVP+O(beta^2)].
+The subtraction contributes only O(beta^2) inside brackets (both zero-to-other entries of E-I are O(beta)); and Sbar_QQ(z)=O(beta^6). Expand its resolvent against z^(-1) with relative O(beta^2) error. Operators K^(1/2) remain on the appropriate ends, so the O(beta^2) in the bracket is charged by the same Q grade. The only leading color is C. Schur integration of a fundamental, or conditional quaternion-axis averaging, gives E_Haar[A B C]=1/2, whereas E_Haar[A^2 C]=E_Haar[B^2 C]=0. Therefore <C,VA>=<C,VB>=1/4, and uniformly for z/k→1,
+    b(z)/k = beta^2 (k_C/z)/16 + O(beta^5) + O(beta^6)
+           = (1+o(1)) beta^4/256.
+The same estimates differentiated in z bound |a'(z)|=O(k beta^2 + k beta^2 beta^6/z^2)=O(beta^4) on z~k; derivatives of the vacuum denominator are bounded and of the retained resolvent cost O(z^(-2)). Since z_±=a(z_±)±b(z_±), subtraction gives (z_+-z_-)/k~beta^4/128, with z_+>z_- for small beta. Hence the positive physical Bohr frequency log(z_+/z_-)~beta^4/128 at time unit one. The vacuum gap is -4 log(beta/4)+o(1): the vacuum eigenvalue tends to one. The two states are actual Gauss singlets; no individual electric energy difference is substituted for their transferred energies.
+
+## 3. Nonvanishing kinetic mark and original thermal weight
+
+Pick one nonshared edge of the A square and its reflection in the B square. Vary their temporal plaquette couplings by beta exp(theta) and beta exp(-theta), leaving all others equal to beta at theta=0. This is a genuine local Wilson action derivative, with only the character normalization constants removed. If the two log normalizing derivatives are included they cancel by mirror symmetry; any scalar transfer derivative has no interband effect. At theta=0 write K'=K^(1/2) D K^(1/2), where D is diagonal on the allowed triples with entries
+    d_x-d_y,   d_j = beta d(log r_j)/d beta.
+The Bessel series yields d_1→1 and |d_j|≤j+C for 0<beta≤1 (the normalized positive series after the leading power has weighted mean order beta^2 for every j). Consequently ||D K_Q^(1/2)||=O(beta^3), and D=0 on the vacuum. For the exact normalized midpoint eigenvectors u_±, the eliminated vacuum component is O(beta sqrt(k))=O(beta^3), and the exact Q equation gives ||Q u_±||=O(beta^2). One can also apply D to the original Q equation: S=K+K^(1/2)(E-I)K^(1/2), ||K^(1/2)u_±||=O(beta^2), ||D K_Q^(1/2)||=O(beta^3), and (z-K_Q)^(-1)=O(beta^(-4)) commutes with D. Thus ||D Q u_±||=O(beta^2). Limit and domain control do not rely on unweighted small tails for an unbounded kinetic score. The two remaining coordinates are precisely the normalized plus/minus P vectors up to phase and norm. For the corresponding site vectors w_±=E^(1/2)K^(1/2)u_±/sqrt(z_±), the complete varying-kinetic one-step site mark B_t=T' satisfies
+    <w_+,B_t w_->/sqrt(z_+ z_-) = <u_+,D u_-> → 1
+with the chosen phases. This equality is direct from the polar relation, with no assumed high-state matching.
+
+If the spatial plaquette log-couplings on A,B are also varied with fixed opposite coefficients, their derivative contributes B_s=(WT+TW)/2, with ||W||=O(beta). The same half-step normalized matrix element is bounded by ||W|| cosh(log(z_+/z_-)/2)=O(beta). Any such signed combination retaining the displayed temporal derivative with nonzero fixed coefficient has nonvanishing half-step matrix element; this does not identify the selected normalized continuum stress with that combination.
+
+For B=B_t (or with the specified spatial correction), the positive oriented one-step weight at the unchanged N is z_+^(N-2)|<w_+,B w_->|^2 / Tr T^N. The denominator tends to 1 by trace comparison with K, and this expression is (1+o(1))k^N for each fixed N≥2. There is no subtraction of thermally high energies or swap to a vacuum trace. Opposite orientation and static disconnected terms do not cancel a positive offdiagonal square in this measure. A mirror-even source instead has exactly zero matrix element between the two parities; this control deliberately does not claim the homogeneous scalar mark sees them.
+
+## 4. Decision and verification
+
+At equal compact Wilson couplings one cannot infer a pointwise relative source suppression on every soft positive Bohr frequency from kinetic color, a growing vacuum gap, or the small absolute heat eigenvalue. There is, however, strong thermal suppression in this control: the near-resonance cost for the tested normalized oriented source is order beta^(4N). The surviving source piece in the genuine extended isotropic problem must therefore be estimated with its actual signed source, hot populations, momentum, cooling period and original normalization, and not inferred from either this open chamber or the earlier anisotropic matched scalar. The control does not assert a continuum stress lower bound, proximity to a solution or original priority. Maxwell/log-soft and hidden-sector tests still apply. The inverse-5/2 moment, null exclusion and common threshold remain open.
+
+[Independent-formula numerical fixture](verify-isotropic-wilson-hot-doublet.mjs) uses Haar one-coordinate quadrature, exact two-point integration in the relative axis cosine, uniform-coupling Bessel factors, and direct parity eigenvalue solving without the analytic vacuum cancellation. The seven-mode inclusion is only a cross-check (eight beta values, two Haar resolutions, 49 Haar Gram entries). The infinite complementary-space estimates above are analytical. No separate referee.
