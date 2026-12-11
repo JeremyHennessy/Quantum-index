@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-10T23:44:41.949Z",
-  "finished_utc": "2026-12-10T23:47:21.947Z",
-  "base_commit": "d584c61af1d8bdc86a331de26cc2dab6d183a943",
+  "started_utc": "2026-12-11T00:00:03.092Z",
+  "finished_utc": "2026-12-11T00:02:22.093Z",
+  "base_commit": "a3f57882d062091a371d7f7a15c182ca66304b92",
   "disposition": "advance",
-  "priority": "Track A C/B: actual interacting harmonic winding distribution and thermal source response at fixed regulator",
-  "summary": "For the full fixed periodic SU(2) Wilson law the log winding exponent converges to uniform on [0,1/4] and is asymptotically independent of the complete thermal plaquette array. The winding angular and commutator fluctuations do remain in that array. Exact seam projection and relative nonlinear error pay nearly commuting fields; no center cutoff or one thermal scale is imposed. The fixed-torus critical partition logarithm is explicitly credited to 1981–85 prior work.",
-  "verification": "Analytic finite-gauge minimization and uniform fixed-lattice Laplace estimates, explicit harmonic seam projection and tail exhaustion. 46,692 integer curl equations, 30 exact projection checks, 100 relative quaternion cases, 75 transverse blowups and eight normalization cases. Internal only.",
+  "priority": "Track A C/D1: quantify the actual retained angular source covariance and test geometric suppression",
+  "summary": "The full fixed-torus Wilson winding-conditioned mean of beta times a bare plaquette price has same-orientation covariance 5/(12 V squared) in the weak-coupling limit, independent of the two face positions. The exact six-orientation covariance matrix is positive definite and identifies when signed orientation totals do or do not cancel this leading harmonic term. In an iterated physical normalization it remains nonzero at fixed physical volume, not a statement about the actual logarithmic trajectory.",
+  "verification": "Normalized shape-free angular Gaussian limit via exact rooted-winding reduction; relative conditional Laplace and uniform integrability on the original law; 125 Gram and 125 projection checks, 36 exact covariance entries, and 105,000 independent seeded mixture draws. No separate referee.",
   "blockers": [
-    "Constants depend on the fixed lattice, and physically normalized stress, actual nonzero energy transitions and angular-sector source propagation are unbounded on growing physical charts.",
-    "No mass gap or dense threshold; broader originality and separate referee unresolved."
+    "The result is only a fixed-lattice retained-means covariance for bare thermal plaquette sources; conditional mixed responses and full normalized trace overlap/Bohr dynamics remain unpaid.",
+    "No uniform moving-lattice and coupling estimate, no scalar inverse moment or dense physical threshold."
   ],
-  "next_step": "Seek a quantitative source-weighted comparison for the surviving angular and commutator contributions at growing size, not a further bound on the center sign or the now-resolved exponent alone.",
+  "next_step": "Determine the actual native stress overlap with the surviving winding-angle directions and which pieces live at nonzero energy difference. Do not replace the full source by bare plaquette prices or infer staticity from spacetime windings.",
   "evidence_paths": [
-    "continuation/2026-12-10-wilson-fixed-torus-log-winding.md",
-    "continuation/verify-wilson-fixed-torus-log-winding.mjs",
-    "continuation/manuscript-partial-color/LITERATURE.md"
+    "continuation/2026-12-11-wilson-winding-angular-covariance.md",
+    "continuation/verify-wilson-winding-angular-covariance.mjs"
   ]
 }
