@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T19:30:52.288Z",
-  "finished_utc": "2026-12-11T19:37:27.848Z",
-  "base_commit": "3f2a71156f4b113cd7dacc53cbc019213e9fed09",
+  "started_utc": "2026-12-11T19:45:12.617375+00:00",
+  "finished_utc": "2026-12-11T19:49:32.783Z",
+  "base_commit": "5cda648c3b9a959172cff1842fa83681226e2e82",
   "disposition": "advance",
-  "priority": "Track A C/D1: optimal unmarked-collar changes for the actual retained exterior means",
-  "summary": "On the original finite compact Wilson regulator, the least conditional relative likelihood cost of a source-preserving cut motion is attained and equals the cost of the true effective two-cut law. Nested costs telescope exactly. An actual planar SU(2) control pays a sharp beta/m Fisher rate and sharp finite-angle scales; it does not pay four-dimensional exterior covariance.",
-  "verification": "Conditional volume transport, exact changed-measure decomposition and compact-group score proof; 93 orthogonal costs, 186 signed responses, 93 optimal-variance identities, 224688 group products, 240 endpoint projections and 10005 Gaussian variational checks. Internal, no external referee.",
+  "priority": "Track B Paper I: sharp native compact Wilson cut retention and adversarial source boundary",
+  "summary": "Reconstructed the matched original-period SU(2) theorem and compact reflected nonnegative lower. A new actual isotropic Wilson counterexample annihilates a fixed center-even, exactly centered signed local source at one hard seam pair with positive uncompressed reflected weight. A separate spatially cubic scalar variant is also possible at each regulator.",
+  "verification": "Primary transfer/seam, tiling, compact-root and truncation controls; independent derivation within this cycle and 2,203 exact skew, rotation, reflection, Haar-moment and geometry checks. No external referee.",
   "blockers": [
-    "The original four-dimensional mixed-cut force covariance and calibrated exterior source weighting are uncontrolled at physical separation.",
-    "The inverse-5/2 moment and dense-family physical threshold remain open."
+    "Broader scientific priority and separate independent referee remain open; readiness B.",
+    "Neither signed example is the physically normalized stress. Track A inverse-5/2 and common dense threshold remain open."
   ],
-  "next_step": "Attempt a source-weighted bound on the true double-cut force covariance without assuming exterior coercivity, then price both original signed predictors or give an exact four-dimensional obstruction.",
+  "next_step": "Return Track A to the actual mixed-cut conditional entering-force covariance and physical normalization, rather than more local proxy tests. For Paper I, check the closest rigorous matched norm or cut-probability precedent before any priority verdict.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-optimal-collar-lift.md",
-    "continuation/verify-wilson-optimal-collar-lift.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SHARP-WILSON-SEAMS-2026-12-11.md",
+    "continuation/manuscript-partial-color/PAPER-I-ADVERSARIAL-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-paper-i-centered-signed-seam.mjs"
   ]
 }
