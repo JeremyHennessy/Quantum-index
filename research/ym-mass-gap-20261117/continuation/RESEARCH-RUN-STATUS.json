@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T22:59:25.345Z",
-  "finished_utc": "2026-12-11T23:01:59.356Z",
-  "base_commit": "c52eeb4f3bf7286de04b99f4e36fc5eb669165fc",
+  "started_utc": "2026-12-11T23:14:29.121Z",
+  "finished_utc": "2026-12-11T23:17:11.008Z",
+  "base_commit": "8d545a45852d8e22dc62e4f929c63b739d75e55c",
   "disposition": "advance",
-  "priority": "Track B / Paper I: original-even-period fixed-hard cut placement and named proof dependencies",
-  "summary": "The same native Wilson hard cut is quantitatively paid for arbitrary two-hit separation and any qualified equal-spacing repeated word. An exact gapped five-state Gauss-singlet control rules out upgrading arbitrary three unequal placements through operator positivity or rarity alone.",
-  "verification": "Analytic spectral pairing, min–max and actual compact-group cap dependency; 13 exact negative examples, 65 cyclic/reversal, 1,859 two-gap, 65 equal-gap, and 13 rare-marginal checks. Primary precedent scopes distinguished; internal only.",
+  "priority": "Track A D1: spatial locality and sharp coefficient cost of the actual native light-cone readout",
+  "summary": "Exact radial Fourier analysis gives unavoidable inverse-width spatial-time variation for the specified clock, matched after smooth plateau choice while keeping exact null/zero-frequency notches and original separated anchor. It identifies the physical wave-front L² source estimate that would pay the moment; amplitude remains open.",
+  "verification": "Analytic Fourier and spherical tail proof, fixed-energy uniqueness lower, fine-mesh/periodic upper, and source-weighted dyadic comparison. Internal 25 angular, four front-norm, five tube-width, 40 window checks; no original Wilson amplitude estimate.",
   "blockers": [
-    "The genuine native fixed-hard lower at three unequal gaps is unproved; arbitrary signed normalized stress remains unpaid.",
-    "No independent referee, scientific priority finding, inverse-5/2 moment, null exclusion or mass gap."
+    "Unpaid interacting light-front L² or directly measured original timelike shell weight, including retained neutral response.",
+    "No inverse-5/2 moment, null exclusion or common mass threshold."
   ],
-  "next_step": "Track A: obtain an actual retained continuous or timelike stress estimate. On Paper I preserve the paid fixed-cut cases and require Wilson-specific evidence before extending arbitrary three-gap lower bounds.",
+  "next_step": "Attempt a native source-weighted light-front bound or the original positive spectral shell directly, without any new readout-only rearrangement.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/FIXED-CUT-UNEQUAL-WILSON-SPACING-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-fixed-cut-unequal-wilson-spacing.mjs"
+    "continuation/2026-12-11-native-light-cone-spatial-cost.md",
+    "continuation/verify-native-light-cone-spatial-cost.mjs"
   ]
 }
