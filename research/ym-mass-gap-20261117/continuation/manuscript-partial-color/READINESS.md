@@ -273,3 +273,7 @@ Calvin's concurrent [matched weak-temporal derivative cancellation](../2026-12-0
 **Additive December 6 grid certificate (not in the frozen paper):** [Full mixed-family rational-cube bound](MIXED-LEADING-RATIONAL-CUBES-2026-12-06.md) tightens the survivor limsup to 6561/8192, with a separately reproduced integer certificate. No exact mixed rank or originality claim. Readiness B remains unchanged.
 
 **Additive exact-volume result, December 6:** [All-cut leading-opening volume](MIXED-LEADING-EXACT-VOLUME-2026-12-06.md) further tightens the survivor limsup to 101/128, without computing the actual rank. Classical ingredients acknowledged, originality unresolved, readiness B unchanged.
+
+### December 11: unequal all-cut stable window
+
+The [unequal-carrier frame and Wilson deletion companion](UNEQUAL-ALL-CUT-FRAME-AND-WILSON-DELETION-2026-12-11.md) proves exact all-25-cut ranks and a hard span domination for separated qualified stars, arbitrary unequal carriers above the specified lower label floor, and sublinear cutoff. The argument gives an actual original-period and low-band cost, not dynamics of surviving states. Full linear cutoff, separate proof review and scientific priority remain open; readiness B and frozen manuscript unchanged.

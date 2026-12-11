@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T08:59:57.484462+00:00",
-  "finished_utc": "2026-12-11T09:03:30.869Z",
-  "base_commit": "577f13a145f81e87119bcd7c8e69313c53073a97",
+  "started_utc": "2026-12-11T09:15:50.650055+00:00",
+  "finished_utc": "2026-12-11T09:19:32.100Z",
+  "base_commit": "de609a9a105158741083bd533ac8b3392e7eb3f5",
   "disposition": "advance",
-  "priority": "Track A C/D1: signed actual-Wilson exterior covariance",
-  "summary": "Exact weighted Hodge localization pays the short-time and high auxiliary-frequency parts of the two-source exterior covariance at diffusive separation. The low signed band survives; even localized massive Gaussian marks retain all their individual weight there.",
-  "verification": "Full compact Hodge argument and separated Wilson slab identity; 648 exact signed form checks, 384 exact Gaussian second-chaos checks, 5,130 cutoff checks. No separate referee.",
+  "priority": "Track B / Track A tool: unequal all-cut frame and qualified Wilson deletion",
+  "summary": "Exact unequal-carrier union rank and a stable frame for all 25 cuts in a growing low-cutoff window. The hard span now has a genuine Wilson thermal and low-band upper bound on qualified placements.",
+  "verification": "Analytic partial traces, exact intersection allocation, spin-network embedding, and variational proof; 32,768 masks, 89,600 rank comparisons, 4,615 cutoff checks. No separate referee.",
   "blockers": [
-    "No bound on the signed surviving two-source soft pairing in the actual interacting ensemble.",
-    "No identification of auxiliary modes with physical Hamiltonian energy; inverse-5/2 moment and common physical threshold remain open."
+    "No coverage of arbitrary small carriers or the linear quarter cutoff.",
+    "Retained neutral source and physical inverse-5/2 moment remain open. Originality and separate referee review remain unresolved."
   ],
-  "next_step": "Seek interacting suppression or cancellation of the signed projected cross pairing while preserving actual normalized source support and original period; do not target small individual auxiliary norms.",
+  "next_step": "Return to the native signed low-band cross-source estimate; do not infer neutral decay from exact cut rank or qualified compression.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-wilson-signed-diffusive-exterior-cutoff.md",
-    "continuation/verify-native-wilson-signed-diffusive-exterior-cutoff.mjs"
+    "continuation/manuscript-partial-color/UNEQUAL-ALL-CUT-FRAME-AND-WILSON-DELETION-2026-12-11.md",
+    "continuation/manuscript-partial-color/verify-unequal-all-cut-frame.mjs"
   ]
 }
