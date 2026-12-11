@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T04:59:46.250Z",
-  "finished_utc": "2026-12-11T05:03:20.965Z",
-  "base_commit": "931fdd87980905818057a0f4618d8583c916c20c",
+  "started_utc": "2026-12-11T05:14:31.232Z",
+  "finished_utc": "2026-12-11T05:18:00.036Z",
+  "base_commit": "891c4ecc6ac9501b8d565f7e3616743ea5558d36",
   "disposition": "advance",
-  "priority": "Track B theorem-level priority, and Track A exact momentum-compatible Wilson frequency compression",
-  "summary": "A noncommuting thermally rare Wilson color projector has exponentially small current Gibbs weight during a full penalty path. Original-period normalized signed frequency tests survive hard compression, with an explicit source/partition and resolvent error. A translation-average threshold preserves exact physical momentum and suppresses overlap simultaneously without imposing a false exact common kernel. Read-through of primary seam and Hamiltonian papers identifies a nontrivial extension, priority unresolved.",
-  "verification": "Analytic convex trace and paired guarded resolvent proof. 21450 exact trace cases, 480 finite-difference derivatives, 1440 ideal splits, 96 hard cases, 15 symmetry threshold tests, three source-normalization controls. No independent referee.",
+  "priority": "Track A C/D1: exact site-source and regular magnetic response under momentum-preserving Wilson compression",
+  "summary": "The literal Wilson site-core frequency test can be compared through hard midpoint deletion without an assumed midpoint source identity. The one-step rarity cost stays controlled under a true finite bounded magnetic change. Exact compressed susceptibility has a positive virtual excursion missing from the compressed score alone, even on a thermally rare two-state control.",
+  "verification": "Analytic polar derivative, same-period site ideal and pressure telescoping. 144 independent source/clock derivative cases, 144 magnetic pressure comparisons, 36 exact hard complements, 36 bounded tilt cases and six virtual-response controls. No separate referee.",
   "blockers": [
-    "No controlled regular magnetic dynamics or ambient covariance within the surviving actual Wilson sector.",
-    "Original inverse-5/2 moment, mass-gap threshold, and all-groups existence unresolved; manuscript readiness B."
+    "No native signed low-frequency upper bound in the surviving physical neutral sector, including the correlated exterior means.",
+    "No native inverse-5/2 moment, common dense threshold, null exclusion or continuum existence proof."
   ],
-  "next_step": "Test the literal signed source against the regular magnetic dynamics of the momentum-resolved surviving sector, rather than optimizing rare deletion or local conditional rates.",
+  "next_step": "Test an actual regular signed transition in the surviving physical momentum channel, using the literal transported site stress and avoiding false pressure-to-spectral inference.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/EQUIVARIANT-WILSON-FREQUENCY-DELETION-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-noncommuting-wilson-frequency-deletion.mjs"
+    "continuation/2026-12-11-native-site-compressed-regular-magnetic.md",
+    "continuation/verify-native-site-compressed-regular-magnetic.mjs"
   ]
 }
