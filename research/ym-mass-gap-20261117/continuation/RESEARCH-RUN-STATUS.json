@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T04:00:31.998Z",
-  "finished_utc": "2026-12-11T04:03:27.761Z",
-  "base_commit": "d8a31d8f2048b660eef44402620a9dc4fcad9d71",
+  "started_utc": "2026-12-11T04:14:39.527Z",
+  "finished_utc": "2026-12-11T04:17:15.040Z",
+  "base_commit": "4a552372f80e788d32e600ae8d7ce5876bc32895",
   "disposition": "advance",
-  "priority": "Track B: rank-dependent refinement and original-source distinction for isotropic Wilson deletion",
-  "summary": "Continuous Haar reweighting of the already established genuine compact Wilson midpoint exponential moment yields an exact per-star norm scale C sqrt(d(J)) beta^(-3/4), with a sharp gauge-invariant Haar witness. At logarithmic coupling and fixed cutoffs, polynomial mesh tolerance needs only order log(1/a)/loglog(1/a) separated marks in the admissible geometry. The interacting rare input is the originality candidate, not the classical operator synthesis.",
-  "verification": "Proof by original positive layer estimates, weighted Haar projection and polar/Schatten balance; 40 exact layer checks, 320 exact traces, 500 rank sums, 12 angular scales and 64 normalized numerical kernel controls. Primary theorem comparison checked; no separate referee.",
+  "priority": "Track A D1/C: pay the original relative-clock rare endpoint with genuine blank time",
+  "summary": "An existing right guard gives every original relative-clock derivative row positive thermal allocation. Compact separated signed two/four-source budgets replace the unproved endpoint fourth moment for this estimate. The resulting rare slice bound gains a true probability power at the former endpoint, and exact polar transport transfers the rank-sensitive rare proper-color bound to the original clock tangent.",
+  "verification": "Analytic same-period guarded factorization, Schatten interpolation and positive-support polar transport. 5400 exact entries, 2359 independent derivative entries, 720 cycle checks, 504 rare sums. No separate referee.",
   "blockers": [
-    "Scientific priority and separate referee review remain unresolved; comparison is not an independent novelty claim.",
-    "The typical neutral physical sector, missing stress-trace moment and dense mass gap remain uncontrolled."
+    "No small bound for the typical retained magnetic or coherent variation, or source/partition matching across finite deformations.",
+    "No native inverse-5/2 moment, null exclusion, dense threshold or existence proof."
   ],
-  "next_step": "Keep the sharper deletion as a verified transfer input. Return to Track A source-weighted suppression of the neutral sector retained by those cuts, and continue the exact interacting midpoint priority audit.",
+  "next_step": "Test the typical source-weighted neutral magnetic response on the actual original packet and the matching of its normalization across a justified finite deformation, without revisiting the now-paid rare endpoint.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/RANK-SENSITIVE-WILSON-MIDPOINT-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-rank-sensitive-wilson-midpoint.mjs"
+    "continuation/2026-12-11-guarded-relative-clock-rare-directions.md",
+    "continuation/verify-guarded-relative-clock-rare-directions.mjs"
   ]
 }
