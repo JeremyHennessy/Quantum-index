@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T04:30:10.327Z",
-  "finished_utc": "2026-12-11T04:34:22.784Z",
-  "base_commit": "2bfac341baa51a7dd0b1074d73b4a3fc97659cec",
-  "disposition": "advance",
-  "priority": "Track A D1/C: finite same-period matched signed frequency bound for rare Wilson fields",
-  "summary": "Symmetric guarded resolvent estimates and the exact signed half-path likelihood pay the original stress-frequency comparison through an infinite rare-slice penalty, retaining actual source normalization and the full original-length partition. An actual compatible logarithmic-coupling Wilson rough-patch example has arbitrarily prescribed polynomial rarity at fixed physical geometry.",
-  "verification": "Analytic original-period estimates; 432 independent source and clock derivative cases, 1728 guarded checks, 72 finite and 72 hard rare controls, 432 spectator and four inverse-width sharpness checks. No separate referee.",
+  "started_utc": "2026-12-11T04:45:32.757Z",
+  "finished_utc": "2026-12-11T04:49:47.170Z",
+  "base_commit": "a4364a27ed05e6ca50d4a1c0efed0841e722e316",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test typical retained-cut magnetic response in an interacting compact Wilson control",
+  "summary": "A genuine fixed-physical-period open-square Wilson rotor has vanishing conditional magnetic derivatives on both sides but an order-one normalized ambient covariance derivative. Its sign is strictly negative at every positive physical tilt. The two retained means become almost perfectly correlated, and the existing positive soft band survives exact plateau subtraction.",
+  "verification": "Analytic Wilson conditional factorization, trace-norm joint-time bridge, killed Brownian loop comparison and strict angular cumulant sign. 108 finite positive transfer configurations and finite differences, 36 soft sequences and 16 angular checks, not a separate referee.",
   "blockers": [
-    "No typical regular/coherent magnetic source bound or interacting ambient retained exterior covariance.",
-    "No native inverse-5/2 moment, null exclusion, common dense threshold or continuum existence proof."
+    "No small typical ambient retained-marginal covariance or Wilson-specific cancellation for the native four-dimensional stress.",
+    "No original inverse-5/2 moment, null exclusion, common threshold or existence proof."
   ],
-  "next_step": "Pivot from rare penalties to testing the actual normalized paired-cut signed score and regular magnetic commutator in the surviving neutral sector.",
+  "next_step": "Pivot to an orientation-sensitive cancellation in the literal signed retained marginal, or directly price the regular magnetic transition in the compressed physical sector instead of refining local conditional scores.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-finite-magnetic-rare-matching.md",
-    "continuation/verify-native-finite-magnetic-rare-matching.mjs"
+    "continuation/2026-12-11-wilson-rotor-retained-magnetic-score.md",
+    "continuation/verify-wilson-rotor-retained-magnetic-score.mjs"
   ]
 }
