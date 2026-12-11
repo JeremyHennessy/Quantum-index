@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T08:30:05.114Z",
-  "finished_utc": "2026-12-11T08:32:50.379Z",
-  "base_commit": "a559510fdfdbeb8c672102f2e942cb78d85e406a",
+  "started_utc": "2026-12-11T08:45:32.239Z",
+  "finished_utc": "2026-12-11T08:49:19.115Z",
+  "base_commit": "7a374e4be02f473f9e3164c7683339950818284c",
   "disposition": "advance",
-  "priority": "Track B / Track A compression control: matching growing-color rank cost",
-  "summary": "A positive finite-character minorant and exact Wilson seam sign average produce the matching growing-cutoff rank floor in the genuine original Gibbs law and vacuum. Noncommuting hard compression therefore loses at least that mass in the original same-period partition. A fixed number of thermal-size deletions is not a vanishing perturbation.",
-  "verification": "Exact character positivity, gauge-compatible trace and cap proof, and ordered partition comparison. 3,136 exact character inequalities, 60 Haar quadratures, 5,488 exact trace checks; no separate referee.",
+  "priority": "Track A D1: actual temporal–magnetic scalar cancellation",
+  "summary": "Uniform temporal differentiation cancels the leading uniform magnetic return in an actual matched compact Wilson scalar mark. Exact fundamental kinetic calibration removes a further cutoff power but leaves a signed −2273/26460 coefficient.",
+  "verification": "Whole compact cluster proof, original-period weight, 49 exact Bessel-label checks and nine exact signed channel checks; no separate referee.",
   "blockers": [
-    "Same-period partition loss is not a lower bound on physical normalized stress or the original locked signal.",
-    "Separate referee and scientific priority unresolved; readiness B; inverse-5/2 and mass gap open."
+    "Fixed spatial size and strong temporal anisotropy; the mark is not the literal isotropic normalized stress.",
+    "Original inverse-5/2 moment, ambient exterior covariance and common physical threshold remain open."
   ],
-  "next_step": "Return to the original signed interacting scalar or magnetic low-frequency amplitude, keeping source normalization and the growing-cutoff cost; do not equate representation labels with the locked swap labels.",
+  "next_step": "Pivot from anisotropic strip optimization to a genuine source-weighted bound on both retained exterior legs in the actual isotropic signed observable.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/GROWING-CUTOFF-ACTUAL-WILSON-SHARPNESS-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-growing-cutoff-wilson-sharpness.mjs"
+    "continuation/2026-12-11-calibrated-wilson-scalar-clock-response.md",
+    "continuation/verify-calibrated-wilson-scalar-clock-response.mjs"
   ]
 }
