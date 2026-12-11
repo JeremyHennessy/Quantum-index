@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T16:15:46.708Z",
-  "finished_utc": "2026-12-11T16:21:31.231Z",
-  "base_commit": "27593b3b6e05044cd94efe086d8c4248b2b19545",
+  "started_utc": "2026-12-11T16:30:10.067Z",
+  "finished_utc": "2026-12-11T16:35:39.330Z",
+  "base_commit": "0a5ad3a96990065b1e4b20cf4725abc7545b3cf9",
   "disposition": "advance",
-  "priority": "Track A C/D1: separate two-source mixed dynamics from retained thermal covariance",
-  "summary": "The actual Wilson mixed logarithmic response of commuting magnetic marks is an exact crossed real-time commutator with both physical heat weights intact. It has a spatial bound in the temporal Hamiltonian comparison. The original-period susceptibility has a separate Kubo–Mori covariance, which can survive when the crossed response vanishes.",
-  "verification": "Relative resolvent to antisymmetric two-frequency kernel; original compact finite-regulator domain and heat bounds; 48 scalar and 21 full-matrix comparisons plus spectator, near-null and classical countercontrols. Internal checks only.",
+  "priority": "Track A C/D1: isolate the unpaid thermal covariance and test true neutral static content",
+  "summary": "A compact-time positive split makes the Kubo high part spatially bounded in the Wilson Hamiltonian comparison; its narrow original-spectral remainder still includes conserved weight. Gauss-related distant center cuts give an actual zero-band signal and a nonzero bare isotropic coupling-score overlap at fixed spatial regulator and small beta.",
+  "verification": "Exact thermal spectral and finite-time filter law, spatial locality implication with leakage, center Gauss constraint and analytic strong-coupling grade count; 80 filter, 35 Gibbs, 20 dressing, 24 leakage, 534 strip, five winding and 36 Bessel controls. Internal verification only.",
   "blockers": [
-    "No native isotropic log-clock locality or full signed stress estimate.",
-    "Retained exterior Kubo–Mori covariance, inverse-5/2 stress moment, null exclusion and common physical threshold remain open."
+    "The conserved probe is nonlocal; neither its overlap with the complete normalized stress nor an interacting center-neutral near-null upper bound is established.",
+    "Inverse-5/2 stress moment, physical null exclusion and a common dense threshold remain open."
   ],
-  "next_step": "Test the genuine retained-source Kubo–Mori covariance or prove an isotropic original-period bound on the crossed commutator. Do not infer total decay from the mixed-log term.",
+  "next_step": "Use the positive low remainder to seek an actual center-neutral source-specific estimate; do not remove its residual by an auxiliary projection or count the strong-coupling sector as continuum information.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-mixed-log-crossed-commutator.md",
-    "continuation/verify-wilson-mixed-log-crossed-commutator.mjs"
+    "continuation/2026-12-11-wilson-kubo-finite-time-center-floor.md",
+    "continuation/verify-wilson-kubo-finite-time-center-floor.mjs"
   ]
 }
