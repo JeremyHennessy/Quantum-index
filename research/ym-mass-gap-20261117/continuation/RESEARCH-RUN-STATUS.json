@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T12:44:50.582Z",
-  "finished_utc": "2026-12-11T12:48:45.771Z",
-  "base_commit": "2e9b43c49431748e2b79b9bcd133e1a8d4e53a69",
-  "disposition": "advance",
-  "priority": "Track A C/D1: finite interacting Wilson cut changes for the original signed source",
-  "summary": "A two-sided collective cut translation pays original stopped source-predictor drift with quadratic relative chi-square cost in beta times the squared link kick. The integrated force form loses no dimension factor. Dense thin-cut perturbations nevertheless exceed the budget even in Maxwell and massive controls.",
-  "verification": "Full compact Haar change of variables and exact stopped identity; 36 cyclic-ring fixtures, 864 conditional likelihood tests, 5184 fibre and 144 paid-probe checks, 42 one-link compact quadratures and eight Gaussian checks. No separate referee.",
+  "started_utc": "2026-12-11T13:01:35.432Z",
+  "finished_utc": "2026-12-11T13:05:06.939Z",
+  "base_commit": "9b245eaa27087474ef80ca5d5d25b838f1cc8f5e",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test a physically spread covariant Wilson displacement",
+  "summary": "Exact normal parallelism keeps the temporal action cost bounded, but raw temporal transports scramble adjacent axes and force a diverging magnetic likelihood cost in actual compact Wilson, including an even mixture and eligible supported source-square weights. Both free comparators pay the same thick profile.",
+  "verification": "Full finite Wilson quaternion action, conditional adjoint mixing, actual joint energy and entropy bound; 7200 quaternion identities, 949824 incidence tests, 160 entropy checks, 13 compact quadratures and eight Gaussian mesh controls. No separate referee.",
   "blockers": [
-    "No upper bound for the unchanged exterior-mean covariance or a general dense physical cut displacement.",
-    "Original inverse-5/2 stress moment, null exclusion and common dense-state physical threshold remain open."
+    "The raw thick translation does not control the unchanged ambient neutral source; bounded entropy and exact support are hypotheses in the weighted version.",
+    "The original inverse-5/2 moment and common physical threshold remain open."
   ],
-  "next_step": "Test a thick gauge-covariant change of variables on the actual original source law, including its full accumulated curvature cost, or pivot to an interacting signed spectral bound.",
+  "next_step": "Pivot to original signed spectral weight and near-null thermal shells with common high energies; do not try another raw expansion of the same kick.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-even-cut-translation.md",
-    "continuation/verify-wilson-even-cut-translation.mjs"
+    "continuation/2026-12-11-wilson-thick-raw-transport.md",
+    "continuation/verify-wilson-thick-raw-transport.mjs"
   ]
 }
