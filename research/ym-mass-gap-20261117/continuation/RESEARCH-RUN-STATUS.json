@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T03:29:48.519Z",
-  "finished_utc": "2026-12-11T03:35:07.357Z",
-  "base_commit": "acaefcace7dab1671274db4fc2dd5b96db7d330c",
+  "started_utc": "2026-12-11T03:45:29.984Z",
+  "finished_utc": "2026-12-11T03:48:58.160Z",
+  "base_commit": "e7701b79df715823e8372d88a16162e296cefae2",
   "disposition": "advance",
-  "priority": "Track A D1/C: exact original site-slab readout of the native translated stress",
-  "summary": "Open-body temporal gauge with the endpoint twist retained gives the actual signed conditional mean and closes the same-stencil site-slice translation condition for the fixed normalized native source. Exact finite intermediate SU(2) color bounds leave non-singlet terms inside the marked core; the original compact temporal plaquette disproves a singlet-only replacement.",
-  "verification": "Analytical Haar disintegration and independent exact integer controls: 57 signed seam pairs, 342 endpoint-invariance comparisons, three original-shift factorizations, compact singlet falsification, 49 quaternion and 169 Clebsch–Gordan fixtures. No separate referee.",
+  "priority": "Track A D1/C: exact compact Wilson translation contact and physical matching obstruction",
+  "summary": "The centered link curvature variation yields an exact original site-slab contact, explicit Haar plaquette compensation and cubic compact remainder. Conditional L4 of the bare current response is bounded by a thermal beta^-1/2 counting cost. A three-link non-Abelian witness has true cubic coefficient -1/2, ruling out exact classical cancellation of this remainder.",
+  "verification": "Direct conditional Haar integration and exact transported summation by parts; 2430 noncommuting finite identities, 30 force and 30 divergence comparisons, separate integer cubic witness on four sizes. No separate referee.",
   "blockers": [
-    "Uniform fourth moments of the actual signed finite-mesh Ward defect and longitudinal stress remain unpaid, as does the small interacting magnetic response.",
-    "No inverse-5/2 moment, exact-null exclusion, common dense physical gap or continuum existence result."
+    "Bare contact current is not the matched normalized native stress. Quantitative refinement, longitudinal moment and interacting magnetic response are unpaid.",
+    "No inverse-5/2 moment, null exclusion, dense gap or existence result."
   ],
-  "next_step": "Price the complete signed Ward-residual and longitudinal marks on the exact original endpoint law with the required internal colors retained; test whether a real local contact cancellation applies to the selected source.",
+  "next_step": "Test actual native-source matching and pay the physically normalized remainder, or pivot to a source-weighted bound rather than repeat the bare-contact calculation.",
   "evidence_paths": [
-    "continuation/2026-12-11-native-temporal-gauge-marked-core.md",
-    "continuation/verify-native-temporal-gauge-marked-core.mjs"
+    "continuation/2026-12-11-compact-wilson-translation-contact.md",
+    "continuation/verify-compact-wilson-translation-contact.mjs"
   ]
 }
