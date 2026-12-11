@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T17:15:31Z",
-  "finished_utc": "2026-12-11T17:19:06.968Z",
-  "base_commit": "d958730b801a6b1b44f2b1b6e57f4dfde9b01a24",
-  "disposition": "pivot",
-  "priority": "Track A D1: falsify a putative mass mechanism using the exact lattice positive-frequency front",
-  "summary": "At every sufficiently small nonzero Maxwell mesh after spatial thermodynamic integration, the original-period positive timelike energy-density tube has matching constant-times-width bounds in all directions; 1-Lipschitz dispersion excludes common hot scattering on this side. A finite box has the explicit O(delta+1/L) upper penalty.",
-  "verification": "Analytic exact-clock Lipschitz, two-dimensional strong-convexity coarea, retained original Bose weights, and matching creation front lower bound; 23,220 scattering checks, 14,400 curvature checks, 21,600 exact-dispersion shell crossings. Numeric fixtures and internal proof only.",
+  "started_utc": "2026-12-11T17:29:54Z",
+  "finished_utc": "2026-12-11T17:33:06.174Z",
+  "base_commit": "121e3c0a5d5dcce4f5c8f0bec966db128f10d51f",
+  "disposition": "advance",
+  "priority": "Track A C/D1: genuine variance-weighted collective transmission through the interacting retained law",
+  "summary": "Strong genuine compact Wilson pins reduce site transport by actual conditional variance. The resulting signed connected annular-network bound keeps both ambient endpoint variances and allows the original bare incident sum to grow linearly with pin strength. The exact many-parallel-annuli comparison attains order B^(-1) after physical thermal-variable normalization.",
+  "verification": "Analytic true conditional slope/variance bounds, signed Wasserstein contraction and original corner-ratio asymptotics; 60 conditional variances, 192 Bessel rectangle comparisons and 12 actual many-annulus numerical controls. Internal only.",
   "blockers": [
-    "Free comparators passing do not control interacting compact neutral transitions or identify literal normalized stress.",
-    "Finite-volume low windows below the resolution penalty remain unpaid; inverse-5/2 moment and mass gap remain open."
+    "Genuine input is one conditioned compact loop coordinate, not unrestricted multidimensional exterior harmonic/neutral modes in isotropic 4D.",
+    "No normalized physical stress estimate, inverse-5/2 moment, or common threshold follows."
   ],
-  "next_step": "Use the contrast to test an interacting mechanism for the normalized positive forward annular weight; do not generalize one-photon kinematics to compact gauge singlets or repeat free Maxwell bounds.",
+  "next_step": "Find an actual multidimensional conditional precision mechanism in the isotropic retained slab that pays marked and coherent collective directions together; the unpinned counterexample rules out promoting individual annulus rarity.",
   "evidence_paths": [
-    "continuation/2026-12-11-lattice-maxwell-positive-shell-coarea.md",
-    "continuation/verify-lattice-maxwell-positive-shell-coarea.mjs"
+    "continuation/2026-12-11-wilson-annular-variance-weighted.md",
+    "continuation/verify-wilson-annular-variance-weighted.mjs"
   ]
 }
