@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T13:45:36.349Z",
-  "finished_utc": "2026-12-11T13:49:14.170Z",
-  "base_commit": "1799bbe23f6fa135dd00a3c54706fe43465afc08",
+  "started_utc": "2026-12-11T14:00:36.000Z",
+  "finished_utc": "2026-12-11T14:05:20.243Z",
+  "base_commit": "ed7e808ab2b27bbf9c77f138590b58a7df5be76d",
   "disposition": "advance",
-  "priority": "Track A D1: pay the full normalized signed mark in an actual Wilson comparison",
-  "summary": "Four genuine Wilson seams outside the marked core pay both the log-clock error and the marked fourth-Schatten difference from an original eight-copy budget. The original forward anchor remains bounded; a strictly positive signed-core example invalidates the same argument for interior perturbations.",
-  "verification": "Exact compact transfer placement, normalized Schatten order and forward-anchor proof; 80 path trace comparisons, 80 associated Schatten checks, 20 interior cancellations and 30 central-field checks. No separate referee.",
+  "priority": "Track A D1/C: replace global Wilson seam cost by source-resolved response",
+  "summary": "Derived an exact compact Wilson clock derivative and a signed crossed comparison bound. Arbitrary disjoint spectator changes cancel exactly in the shell estimate even when the vector estimates give nonzero costs; conserved-block reweighting proves that the centered mark remains mandatory.",
+  "verification": "Bounded-log derivative proved on the common physical support by integrated resolvents; 51 Fourier, 32 noncommuting derivative, 16 spectator (64 direct crossed contractions) and 12 block reweighting checks passed. No separate referee or continuum simulation.",
   "blockers": [
-    "No actual Reference near-null upper estimate at an affordable finite seam cost, and uniform eight-copy budgets across chosen cooling remain to be shown.",
-    "Unchanged exterior means, inverse-5/2 stress moment, null exclusion and common dense-family threshold remain open."
+    "The crossed commutator and centered mark are unpaid across a connected retained interaction at fixed physical scales.",
+    "No near-null reference bound, inverse-5/2 moment, null exclusion or common dense physical threshold."
   ],
-  "next_step": "Give an interacting source-resolved upper bound in a genuinely affordable comparison law or switch to a direct original-law spectral mechanism; do not repeat the same seam approximation.",
+  "next_step": "Test the crossed term and centered mark in the actual connected neutral exterior, or pivot if the same reweighting persists. Do not treat disjoint factorization as a physical gap.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-four-seam-signed-source.md",
-    "continuation/verify-wilson-four-seam-signed-source.mjs"
+    "continuation/2026-12-11-wilson-seam-response-spectator.md",
+    "continuation/verify-wilson-seam-response-spectator.mjs"
   ]
 }
