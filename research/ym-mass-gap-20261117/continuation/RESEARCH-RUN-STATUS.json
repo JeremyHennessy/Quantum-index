@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T13:15:44.406Z",
-  "finished_utc": "2026-12-11T13:20:51.962Z",
-  "base_commit": "6ce1bbeee327665e2da6760ceb400c125978f17e",
+  "started_utc": "2026-12-11T13:30:35.064Z",
+  "finished_utc": "2026-12-11T13:35:41.491Z",
+  "base_commit": "e1838893e99d036ffd48cb9732835c9484c32ef9",
   "disposition": "advance",
-  "priority": "Track B: exact overlapping pair-cut rank and one actual leaf-collision test",
-  "summary": "Two moving graph restrictions extend the nine-cut double-star rank to n≥6q+4 and classify its critical local numerator model. An integral central minor on the chord divisor proves exact central addition R₂−J₂ after the leaf chord.",
-  "verification": "Characteristic-zero moving-divisor proof, classical apolar and Cox comparison; 45 jet-rank cases, 369 exact lift identities and seven physical cases with and without the chord. Not an external referee.",
+  "priority": "Track A D1: actual Wilson near-null shell and common hot energies under a finite relative comparison",
+  "summary": "A relative magnetic deformation of the true transfer yields a bounded log-clock difference. With the exact marked source and original Gibbs period, positive shell leakage has quadratic cost in clock error over shell width. High-common-energy counterexample defeats small absolute transfer error.",
+  "verification": "Analytic log-order, normalized Schatten Duhamel, and Fourier filter proof; 480 relative sandwiches, 5760 heat checks, 20 exact angle cases and 18 hot multiplicity checks. No separate referee.",
   "blockers": [
-    "Chord intersection with the eight spokes, actual critical global relations, all-family rank, uniform Wilson frame and scientific priority remain open.",
-    "Track A original inverse-5/2 moment and common gap are unchanged."
+    "Need an actual interacting reference shell and a qualified bound on the native normalized marked-packet difference.",
+    "Unchanged exterior means, original inverse-5/2 moment, null exclusion and dense common physical threshold remain open."
   ],
-  "next_step": "Return to native signed near-null spectral weight on Track A; on Track B test whether additional chord relations survive in the original eight-spoke multidegree.",
+  "next_step": "Identify a genuinely interacting reference reduction that pays the actual relative clock and complete source difference at the needed scale; do not substitute another absolute approximation or raw alignment.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CENTER-MOVING-DIAGONAL-AND-CHORD-2026-12-11.md",
-    "continuation/manuscript-partial-color/verify-two-center-moving-diagonal.mjs"
+    "continuation/2026-12-11-wilson-thermal-shell-relative-clock.md",
+    "continuation/verify-wilson-thermal-shell-relative-clock.mjs"
   ]
 }
