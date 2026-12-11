@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-11T08:00:39.120Z",
-  "finished_utc": "2026-12-11T08:03:18.017Z",
-  "base_commit": "019d958773e6e96fdbf3e3bc9e223e295858b83d",
+  "started_utc": "2026-12-11T08:15:09.183Z",
+  "finished_utc": "2026-12-11T08:17:41.061Z",
+  "base_commit": "5637b812f5be35ecdf5ccef1894d13cbfa8bdb95",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual normalized signed-replica label geometry",
-  "summary": "Two independent actual conditional Wilson orientations at the same unordered bare links are locally rigid in relative swap signs. A connected self-avoiding mixed-label contour at fixed physical distance is suppressed through logarithmic refinement, using independent gauge-orbit rare hybrids and the exact original second marginal. Common-label channels and the actual normalized signed covariance are not suppressed by this estimate.",
-  "verification": "Hybrid single-gauge Haar identity, actual second marginal and marked-moment proof; 2,240 quaternion isometries, 350 exact conditional moment checks, 19,692 periodic face-degree checks. No separate referee.",
+  "priority": "Track A C/D1: the surviving common-label channel in the original Wilson pair",
+  "summary": "Proved connection of two specified good faces in a guarded planar box without a site-independence assumption. The original signed conditional raw-swap correlation squared tends to one at fixed physical endpoint separation. Two literal planar sources have a conditional Gram determinant supported in the exceptional disconnected event, but the uniform-label signed amplitude remains unpaid.",
+  "verification": "Deterministic matching-lattice crossing, planar boundary and exact conditional sign algebra; 65,536 crossing patterns, 9,488 external boundaries, 11,072 ray anchors and 60 exact source Gram fixtures. No separate referee.",
   "blockers": [
-    "The connected physically normalized contribution of uniform-label channels remains unpaid.",
-    "Inverse-5/2 moment, null exclusion and physical gap remain open."
+    "The surviving signed common-label amplitude, not the conditional Gram determinant, contains the uncontrolled physical stress contribution.",
+    "No full physical source norm, inverse-5/2 trace moment, null exclusion or common mass gap."
   ],
-  "next_step": "Analyze the original centered two-source weight carried by common-label transport, not another mixed-path estimate; justify the gauge-invariant response and physical normalization.",
+  "next_step": "Pivot away from raw swap-label contraction; estimate the genuine centered scalar amplitude or the surviving magnetic/near-Bohr source directly.",
   "evidence_paths": [
-    "continuation/2026-12-11-wilson-quenched-swap-overlap-rigidity.md",
-    "continuation/verify-wilson-quenched-swap-overlap-rigidity.mjs"
+    "continuation/2026-12-11-wilson-common-label-macroscopic-lock.md",
+    "continuation/verify-wilson-common-label-macroscopic-lock.mjs"
   ]
 }
