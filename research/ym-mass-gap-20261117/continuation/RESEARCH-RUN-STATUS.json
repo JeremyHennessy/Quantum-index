@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T05:44:43Z",
-  "finished_utc": "2026-12-12T05:47:29Z",
-  "base_commit": "139aad12a96178debff5e46cce5443917b9341e5",
+  "started_utc": "2026-12-12T05:59:49Z",
+  "finished_utc": "2026-12-12T06:03:02Z",
+  "base_commit": "c9f38fe1c1a20d41044ad05e5b05ccfb576d8afe",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact band-retimed marked-anchor derivative",
-  "summary": "Preserved both actual normalized marked derivative terms by an exact compact-band compensation, leaving only genuine seam-to-core blanks for the diffuse Wilson bound. Together with the prior clock estimate this pays the entire first derivative of the calibrated physical readout at fixed period and band in the mesh-first limit under the assessed separated C1 premise.",
-  "verification": "Reconstructed exact centered four-seam partition, integer/half-integer lattice path compatibility and hot-inclusive frequency compensation. 1,800 left and 900 right cell identities, 300 signed band contractions, 900 normalization checks, 335 lattice-parity cases and 128 uncompensated-tail failures. Internal verification only.",
+  "priority": "Track B Paper I — actual ungrounded periodic Wilson rows",
+  "summary": "Established the full leading fixed-window suppression exponent on extensive ungrounded SU(2) rows for the declared positive original-period histories, despite exact coherent common rotation. Sparse holes are used only in the homogeneous positive comparison; a radial Dirichlet determinant supplies the unequal-word upper. Frozen manuscript and readiness B unchanged.",
+  "verification": "Reconstructed original split-site pressure, cap lower scope, cyclic bound and determinant. Checked 182,784 literal spatial plaquettes, 19,040 flat coherent rotations, 9,439 cycle partitions, 707,264 Green identities, 2,560 energy and 640 radial box controls. Internal, not peer review or Wilson simulation.",
   "blockers": [
-    "No bound on the absolute unchanged-law normalized stress shell or arbitrary retained exterior covariance.",
-    "Finite-strength change, inverse-5/2, null exclusion and a common physical threshold remain open."
+    "No fixed arbitrary hard-word lower, general ungrounded geometry or certified manuscript originality.",
+    "Track A absolute normalized timelike weight, inverse-5/2 and common mass gap remain open."
   ],
-  "next_step": "Stop optimizing the paid diffuse first derivative; attack an absolute timelike bound or the actual ambient normalized exterior correlations.",
+  "next_step": "Return to the actual unchanged-law absolute timelike source or ambient exterior dynamics rather than another weak seam derivative.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-band-retimed-marked-anchor.md",
-    "continuation/verify-wilson-band-retimed-marked-anchor.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-UNGROUNDED-PERIODIC-ROWS-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-ungrounded-periodic-rows.mjs"
   ]
 }
