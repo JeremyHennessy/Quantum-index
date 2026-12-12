@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T17:59:30Z",
-  "finished_utc": "2026-12-12T18:05:39Z",
-  "base_commit": "2ebe906ea3e45a65b966a08518af135711095a96",
+  "started_utc": "2026-12-12T18:15:28Z",
+  "finished_utc": "2026-12-12T18:18:47Z",
+  "base_commit": "085b71f7b11410e62da4c95182ddbbe6bf5524e7",
   "disposition": "advance",
-  "priority": "Track B B2 — complete relation structure for admitted two-center cut families",
-  "summary": "Proved a common nonorthogonal decomposition of the actual invariant space into pieces labeled by matchings for the admitted two-center graph. It gives exact ranks for every subfamily and a signed relation complex; the nonorthogonal projector control rules out a physical frame inference.",
-  "verification": "Reconstructed each local link, including single-center elimination after true chord division and the first endpoint exception. Original bracket evaluations tested all 1,024 subsets at the zero-cut boundary and selected subfamilies in four further equal/unequal grades, with independent Clebsch–Gordan counts and 35 overlap controls. The n=15 critical atom ledger was recomputed separately; earlier exact physical rank reused.",
+  "priority": "Track A A2/C/D1 — exact Wilson link innovation and sharp limit of the conditional mechanism",
+  "summary": "An all-angle conditional S³ estimate proves gap at least max(3, κ−3) for the exact staple field and sharp leading κ. Original-law conditional energy then pays one inverse auxiliary moment of the localized source innovation including a source-weighted rare-staple debit. Even Gaussian innovations show the resulting squared t^-1 tail cannot generically be improved to the needed t^-4.",
+  "verification": "Reconstructed the spherical harmonics, Barta bounds, radial differentiation and Gibbs duality; checked 30,351 exact rational trial points, 302 endpoint checks, and 999 Gaussian overlap controls. No claim of physical spectral comparison.",
   "blockers": [
-    "No uniform Hilbert frame or physical energy bound; no all-grade unequal or full 25-cut assertion. Complete integrated proof and independent originality/referee audit are still required; readiness B unchanged."
+    "The retained exterior means and actual interacting higher-order slow source overlap remain uncontrolled. The positive physical inverse-5/2 moment and common gap remain open."
   ],
-  "next_step": "Return to Track A and the actual interacting normalized source-tail obstruction. On Track B, independently review the local links and integrate full-descent dependencies in one manuscript proof.",
+  "next_step": "Switch from conditional-gap tuning to a genuinely Wilson-specific cancellation or retained collective source overlap bound, preserving physical normalization and the nonzero anchor.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SUBFAMILY-COORDINATE-DECOMPOSITION-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-two-center-subfamily-coordinate-decomposition.mjs"
+    "continuation/2026-12-12-wilson-conditional-link-innovation.md",
+    "continuation/verify-wilson-conditional-link-innovation.mjs"
   ]
 }
