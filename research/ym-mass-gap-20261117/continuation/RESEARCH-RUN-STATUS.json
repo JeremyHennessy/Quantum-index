@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T15:38:44Z",
-  "finished_utc": "2026-12-12T15:40:30Z",
-  "base_commit": "ae0d49e4bf05586de543fb7ed5fe7d93da506313",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — short normalization-preserving clock changes cannot pay the original static covariance",
-  "summary": "An exact thermal boundary identity and the real physical outer-cone commutator prove separated zero-time-harmonic invariance under local time derivatives and superpolynomial stability under short normalized signed real-time reweighting, even with polynomial source prefactors.",
-  "verification": "Checked true Gibbs boundary orientation, two-ordering spatial separation, and 75 two-site derivative, 225 signed clocks, and 45 physical margin fixtures. The toy also shows unrestricted long reweighting can change the coefficient.",
+  "started_utc": "2026-12-12T15:41:19Z",
+  "finished_utc": "2026-12-12T15:45:12Z",
+  "base_commit": "7a4756b94bb1e88f5a66f5f9ce3ab37de1863064",
+  "disposition": "advance",
+  "priority": "Track A C — direct static spatial difference bound in the actual unperturbed Wilson measure",
+  "summary": "The original positive spatial Wilson transfer gives a sign and physical inverse-distance-squared bound for separated static difference quotients of tangent magnetic profiles. The complete ordinary zero harmonic is not changed or bounded by this result.",
+  "verification": "Checked time-average source supports, all positive actual transfer pairs and periodic reverse arc, true fixed-time variance input, 1,476 periodic identities, 1,476 distance-power inequalities and 246 plateau cancellations.",
   "blockers": [
-    "No bound on the untreated static covariance, cooling limit, normalized low-energy stress, inverse-5/2 moment or common threshold."
+    "Slow collective weight may still dominate the undifferenced static covariance, including positive small Bohr contributions. No complete physical stress, vacuum limit or mass gap."
   ],
-  "next_step": "Pivot from short clocks to direct original spatial static covariance under source-weighted retained exterior dynamics.",
+  "next_step": "Do not take more differences as a substitute for decay. Seek an absolute undifferenced retained-source weight estimate or pivot to a new signed or multiscale mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-static-short-clock.md",
-    "continuation/verify-wilson-static-short-clock.mjs"
+    "continuation/2026-12-12-wilson-static-spatial-dipole.md",
+    "continuation/verify-wilson-static-spatial-dipole.mjs"
   ]
 }
