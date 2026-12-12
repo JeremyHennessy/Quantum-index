@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T19:59:56Z",
-  "finished_utc": "2026-12-12T20:05:17Z",
-  "base_commit": "0ffac2151f9ac35acd3236d11e9ead0f2dfd9f5e",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — physical normalization of the actual retained Wilson source",
-  "summary": "The complete original local retained mean has thermal variance of order beta^-2, energy at most C beta^-2, and a one-power positive resolvent floor even after bounded contact changes. This falsifies gaining the missing time powers by optimizing its unchanged retained current, not decay of the true physical band.",
-  "verification": "Independent two-sided tree-gauge Haar transport and exact Gibbs density ratio; nonzero coherent quadratic of the calibrated scalar and exact bounded-contact cancellation. Fixture passed 96 compact transports, 96 gauge actions, 32 contact checks. Main and frozen manuscript unchanged.",
+  "started_utc": "2026-12-12T20:14:27Z",
+  "finished_utc": "2026-12-12T20:19:37Z",
+  "base_commit": "f13c0072f1e3f20f918ece7c3d0cb3759894edf4",
+  "disposition": "advance",
+  "priority": "Track A D1 — direct physical band of the complete signed Wilson Hamiltonian mark",
+  "summary": "A true mirror-even positive-frequency line survives in the fixed spatial time-refined Wilson Hamiltonian under exact homogeneous electric-minus-magnetic weighting and uniform vacuum gap. Its balanced original-period weight is asymptotically a positive multiple of omega^4; no stronger generic suppression or gap-based deletion.",
+  "verification": "Exact ten-link Casimirs in Haar gauge coordinates, graph perturbation and physical connection debit, 1,922 rational Haar moments, two zero residual solves per source, independent grade-4 calculation and 132 direct raw-link Casimir checks.",
   "blockers": [
-    "No sign-sensitive physical low-energy upper; finite source b not bounded below here.",
-    "The positive inverse-5/2 moment, scalar null exclusion and dense-family gap remain open."
+    "This is fixed spatial geometry in the ordered time limit, not an isotropic continuum assertion.",
+    "No absolute upper on the calibrated source's physical band, positive inverse-5/2, null exclusion or dense-family gap."
   ],
-  "next_step": "Pivot from first-resolvent/current optimization to a genuine original-period signed frequency-band or exact band-pass estimate of the surviving physical weight, without dropping common energies or a source tail.",
+  "next_step": "Use a genuinely signed or band-limited physical upper at full fixed separation; keep the uniform-vacuum-gap hot-pair control and original Gibbs period. Do not refine the solved small strip merely for more terms.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-retained-scalar-transport-floor.md",
-    "continuation/verify-wilson-retained-scalar-transport-floor.mjs"
+    "continuation/2026-12-12-wilson-hamiltonian-signed-hot-line.md",
+    "continuation/verify-wilson-hamiltonian-signed-hot-line.mjs"
   ]
 }
