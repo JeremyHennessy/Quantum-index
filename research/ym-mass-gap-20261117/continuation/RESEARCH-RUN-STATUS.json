@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T18:15:28Z",
-  "finished_utc": "2026-12-12T18:18:47Z",
-  "base_commit": "085b71f7b11410e62da4c95182ddbbe6bf5524e7",
+  "started_utc": "2026-12-12T18:30:30Z",
+  "finished_utc": "2026-12-12T18:34:51Z",
+  "base_commit": "960727c766e6a7a318efa50ec9330acb4ad64555",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1 — exact Wilson link innovation and sharp limit of the conditional mechanism",
-  "summary": "An all-angle conditional S³ estimate proves gap at least max(3, κ−3) for the exact staple field and sharp leading κ. Original-law conditional energy then pays one inverse auxiliary moment of the localized source innovation including a source-weighted rare-staple debit. Even Gaussian innovations show the resulting squared t^-1 tail cannot generically be improved to the needed t^-4.",
-  "verification": "Reconstructed the spherical harmonics, Barta bounds, radial differentiation and Gibbs duality; checked 30,351 exact rational trial points, 302 endpoint checks, and 999 Gaussian overlap controls. No claim of physical spectral comparison.",
+  "priority": "Track A A2/C/D1 — coherent physical source surviving exact compact conditioning",
+  "summary": "One original-law plaquette-disjoint conditional refresh retains the leading calibrated stress response on prescribed smooth retained fields with relative O(a+beta^-1) correction after flat subtraction. For a complete bare Wilson star the first thermal bias is exactly constant; the centered error is O(a^6+a^4 beta^-2). A single-face control invalidates automatic transfer of that sharper cancellation.",
+  "verification": "Checked compact angular differentiation, original mode alignment, true source multiplier, and exact star identity. Independently checked 1,080 oriented staple products, 180 noncommuting coherent links, 24 radial moments, 18 exact star cancellations and 18 individual-face controls.",
   "blockers": [
-    "The retained exterior means and actual interacting higher-order slow source overlap remain uncontrolled. The positive physical inverse-5/2 moment and common gap remain open."
+    "No bound on the distribution or ambient covariance of actual retained nonflat fields and no normalized positive physical transfer estimate. The inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Switch from conditional-gap tuning to a genuinely Wilson-specific cancellation or retained collective source overlap bound, preserving physical normalization and the nonzero anchor.",
+  "next_step": "Control the original-law source-weighted retained neutral covariance at physical separation, rather than treating further local averaging as coherent suppression.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-conditional-link-innovation.md",
-    "continuation/verify-wilson-conditional-link-innovation.mjs"
+    "continuation/2026-12-12-wilson-retained-coherent-response.md",
+    "continuation/verify-wilson-retained-coherent-response.mjs"
   ]
 }
