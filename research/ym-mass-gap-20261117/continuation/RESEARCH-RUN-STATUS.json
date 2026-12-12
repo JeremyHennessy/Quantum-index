@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T07:44:34Z",
-  "finished_utc": "2026-12-12T07:48:46Z",
-  "base_commit": "15faa4558c2951b9f8327ee73f788ebfc1084c17",
+  "started_utc": "2026-12-12T08:01:01Z",
+  "finished_utc": "2026-12-12T08:06:05Z",
+  "base_commit": "5909f1709741bfd4f81d3cbb851f713bd4dc7c63",
   "disposition": "advance",
-  "priority": "Track B Paper I — original-period marked upper with reflection-compatible positive profiles",
-  "summary": "Paid the exact normalized cube-action moment for extensive positive Wilson site sources whose induced couplings stay in a fixed positive band and retain the declared reflections. The full marked retention now has matching upper and lower cutoff scale in that class; genuinely periodic Haar coordinates replace the old time-only guard by a full spacetime-volume guard.",
-  "verification": "Reconstructed the positive cut operator, exact tilted ratio, chessboard exponent, and periodic tree coordinates. Checked 6,786 noncommuting coordinate readbacks, 4,860 selected words, 125 tilted normalizations and positive-action ordering checks, and 512 cut spectral entries in finite diagnostics. Frozen paper untouched; internal review only.",
+  "priority": "Track A C — paid complete ambient Wilson covariance after a signed tilt average",
+  "summary": "The true signed Wilson face-profile susceptibility controls all positive spatial covariances, including the complete shared exterior means, after integrating the conjugate coupling. This gives O(1/r) in explicitly bare thermal units and a period-capped first inverse spatial Bohr moment. A strictly positive transfer with uniformly gapped vacuum and many hot doublets defeats the pointwise inference.",
+  "verification": "Derived exact finite-period transfer kernel, signed convex action budget and retained-seam identity; checked 102 exact susceptibilities, 204 positivity/monotonicity checks, 306 finite Bohr sums, 54 kernels and seven hot-doublet controls. No continuum simulation or external review.",
   "blockers": [
-    "No arbitrary positive source, genuinely signed calibrated stress, or vanishing coupling ratio.",
-    "4D inverse-5/2 moment, dense-family threshold and external manuscript priority remain open."
+    "Actual identical-coupling, physically normalized stress is not bounded by a tilt average of bare probes.",
+    "No first spatial moment can be identified with the original inverse-5/2 stress moment or the dense physical-family gap."
   ],
-  "next_step": "Return to primary Track A: quantitatively control the genuine unpinned center-even normalized stress weight beyond the restricted Wilson annular comparison, or bound the original timelike band with retained sources and all common thermal energies.",
+  "next_step": "Seek a genuine Wilson-specific bound on concentration of the normalized source at the undeformed coupling, or switch to the actual timelike weight through a distinct interacting mechanism. Do not accumulate further averaged thermometry or generic positive-transfer examples.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-REFLECTED-POSITIVE-PROFILE-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-reflected-positive-profile.mjs"
+    "continuation/2026-12-12-wilson-spatial-susceptibility-shell.md",
+    "continuation/verify-wilson-spatial-susceptibility-shell.mjs"
   ]
 }
