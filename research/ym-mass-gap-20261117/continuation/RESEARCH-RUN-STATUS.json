@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T16:30:30Z",
-  "finished_utc": "2026-12-12T16:35:06Z",
-  "base_commit": "db732da488b22ef993d396bafadf0b6e8f3ef55a",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — actual neutral electric-flux between-sector static covariance",
-  "summary": "The seven genuine temporal center twists have nondegenerate transverse action of rank 9V at their projectively flat minima. Disjoint near-commuting toron scales strengthen the untwisted denominator, giving a fixed-lattice ratio beta^(-3/2)/(1+log beta) and between-flux mean covariance O(beta^-3) for bare spatial plaquette-action sources.",
-  "verification": "Independently counted actual twists and their Haar tube exponents and checked 16,464 exact plaquette words, 672 flat Q8 holonomy assignments, 8,232 adjoint-curl ranks, 4,850 disjoint-shell weights and 300 exact sector Parseval cases.",
+  "started_utc": "2026-12-12T16:44:42Z",
+  "finished_utc": "2026-12-12T16:50:18Z",
+  "base_commit": "fbc1894efd64ffbf2093e894dd5fb67f2b7125b4",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — test whether actual neutral covariance survives within each electric-flux sector",
+  "summary": "A two-sided original compact action chart and integration over the true logarithmic radii yield the Gaussian curl plus six constant curvature directions in the fixed-lattice limit. The induced connected trace of the unsigned six-face action stays at least 1/(4V^2) for distinct bases within every electric-flux sector.",
+  "verification": "Independently verified 421 nonzero Fourier projections, 425 cross-block traces, 112 six-direction harmonic projections, 95,200 exact two-form closure identities and 80 exponent/Cauchy/published-mean checks. Matched the known perturbative one-point zero/nonzero coefficients without using them for the covariance.",
   "blockers": [
-    "No mesh-uniform tube constants, within-sector neutral propagation, full physically normalized stress, positive near-zero spectral weight, inverse-5/2 moment, or common mass gap."
+    "No uniform chart/filling constants under refinement; finite-size floor is not an estimate of physical signed stress or positive Bohr weight. Inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Switch to within-sector connected dynamics; identify a genuine source-weighted estimate that survives growing volume and refinement rather than sharpening the fixed-lattice flux prefactor.",
+  "next_step": "Pivot from topological sector conditioning to source-specific signed covariance with mesh-uniform physical normalization; do not optimize the fixed-lattice prefactor.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-electric-flux-mean-screen.md",
-    "continuation/verify-wilson-electric-flux-mean-screen.mjs"
+    "continuation/2026-12-12-wilson-within-flux-harmonic-floor.md",
+    "continuation/verify-wilson-within-flux-harmonic-floor.mjs"
   ]
 }
