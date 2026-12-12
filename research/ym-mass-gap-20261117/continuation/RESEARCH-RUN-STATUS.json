@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T06:30:33Z",
-  "finished_utc": "2026-12-12T06:34:13Z",
-  "base_commit": "1b2f99e49d9e81ffbc005138e7fa37a21fd584f3",
+  "started_utc": "2026-12-12T06:45:02Z",
+  "finished_utc": "2026-12-12T06:48:23Z",
+  "base_commit": "28ee389d15cca0c6c3d1d01c0c785b768ac09430",
   "disposition": "advance",
-  "priority": "Track A D1 — original Wilson electric guard and full Hamiltonian light-front source",
-  "summary": "A physical-duration angular guard pays the true local electric label tail uniformly in volume and original period. The actual unbounded electric/magnetic Hamiltonian density then has a source-weighted real-time cone and O(delta) original thermal timelike mass with no annular null atom in the same strictly subluminal anisotropic comparison.",
-  "verification": "Independently reconstructed entire-kernel rotation, exact same-period Schatten argument, capped axis average, original discrete logarithmic mark, and distance-dependent thermal approximation. Checked 400 exact quaternion rotations, 6,724 period allocations, 516 compact weight sums, 840 even traces, 138 derivative quadratures and 1,205 cone debit checks. Not a physical simulation or independent peer review.",
+  "priority": "Track B Paper I — reflected marked upper and primary dependency audit",
+  "summary": "Verified the exact normalized source-weighted cube moment needed for a matching reflected upper and constructed an actual strictly positive local compact Wilson source that defeats any source-uniform sharp upper by canceling the spatial action of one link. Unweighted results and general nonnegative lower are preserved.",
+  "verification": "Reconstructed original same-period weighted trace, saturation and coupling-local Perron counterexample; checked 768 exact quaternion whole-face values, 2,000 reflected trace checks and 160 exact finite-group physical quotient powers. Checked Draper–Gupta 47c/§5.1, Biskup–Chayes–Starr Theorem 2.4, Faria da Veiga–O’Carroll (83), and Bhattacharjee et al. v6 Proposition 160. Internal review only.",
   "blockers": [
-    "Neither the strict speed margin nor the complete physically calibrated source and its normalization are proved for isotropic spatial refinement.",
-    "Actual inverse-5/2 moment, ambient retained exterior covariance, true null exclusion and dense-family mass threshold remain open."
+    "No actual normalized signed stress moment or source-independent marked upper; priority unresolved, readiness B.",
+    "Actual isotropic physical light-front estimate and common mass gap remain open."
   ],
-  "next_step": "Return to source-weighted decay at the actual isotropic front; allocate the next Track B batch to the named Paper I proof dependency and priority reconstruction rather than widening this comparison.",
+  "next_step": "Return to Track A absolute isotropic light-front source or ambient exterior dynamics; the degenerate positive mark example is a limitation, not a new mass-gap tactic.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-electric-guard-light-front.md",
-    "continuation/verify-wilson-electric-guard-light-front.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-REFLECTED-MARKED-UPPER-DEPENDENCY-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-reflected-marked-upper.mjs"
   ]
 }
