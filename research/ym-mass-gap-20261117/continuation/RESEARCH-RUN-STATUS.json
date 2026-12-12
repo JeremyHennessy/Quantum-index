@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T18:59:55Z",
-  "finished_utc": "2026-12-12T19:05:10Z",
-  "base_commit": "a4f184701f4e7a8083d71892d4425adad3485a05",
+  "started_utc": "2026-12-12T19:15:24Z",
+  "finished_utc": "2026-12-12T19:19:31Z",
+  "base_commit": "0d99a1244c502f9934dd0d2c8ec555d50d9137e8",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1 — actual jointly centered compact Wilson source and a shared neutral gate",
-  "summary": "The original Wilson law gives a one-inverse-moment bound with the sum of the conditional gaps and a joint source-weighted rare debit exponential in beta times active link count. A full reversible countermodel rules out multiplying inverse-time powers by the number of conditionally independent, jointly centered links.",
-  "verification": "Proved the original product-sector conditional form and full-law marked-action debit. Derived the actual bridge witness eigenpair, nonzero highest-order overlap and slow bound. Reproduced 42 finite chains, 10,752 marginal centering identities, 510 limiting bridge equations and 132 product-form controls.",
+  "priority": "Track A C/D1 — exact full transfer source through a diffusive guard",
+  "summary": "Confined diffusion preserves all original supported transfer entries. A retained-boundary gradient forcing estimate bounds full-versus-confined diffusion at nearly diffusive physical guard time, with arbitrary absolute mesh accuracy for the literal normalized signed source.",
+  "verification": "Checked exact fiber conditioning and reflected transfer, restricted one-form crossing, and full-law energy balance. Independent Gaussian periodic and Dirichlet tests covered 270 cases, 1,890 boundary checks and nine massive/massless mode controls.",
   "blockers": [
-    "The result controls only the jointly centered component in auxiliary diffusion, not the complete retained normalized scalar source or the physical transfer.",
-    "Absolute low-positive stress weight, inverse-5/2 moment and common physical threshold remain open."
+    "The actual late full-law norm, absolute low-positive stress weight and normalized inverse-5/2 moment are not bounded by this comparison; the common physical gap remains open."
   ],
-  "next_step": "Use Wilson-specific joint evolution of the retained neutral field or the actual signed transfer, not more tensorized conditional gap powers.",
+  "next_step": "Use the new longer auxiliary window to test a source-specific estimate on the actual Wilson retained neutral overlap, or directly bound the original signed physical band.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-joint-innovation-gate.md",
-    "continuation/verify-wilson-joint-innovation-gate.mjs"
+    "continuation/2026-12-12-wilson-guarded-diffusion-transfer.md",
+    "continuation/verify-wilson-guarded-diffusion-transfer.mjs"
   ]
 }
