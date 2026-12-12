@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T05:30:28Z",
-  "finished_utc": "2026-12-12T05:34:34Z",
-  "base_commit": "5ecc437e5957f0b149a301d04ede0edfb0d0067f",
+  "started_utc": "2026-12-12T05:44:43Z",
+  "finished_utc": "2026-12-12T05:47:29Z",
+  "base_commit": "139aad12a96178debff5e46cce5443917b9341e5",
   "disposition": "advance",
-  "priority": "Track A C/D1 — diffuse original Wilson clock of the selected trace",
-  "summary": "Actual joint Wilson plaquette pressure removes the fourth-moment prerequisite for a bounded-strength diffuse seam. The existing assessed adjacent separated C1 and literal polynomial envelope now pay the complete normalized trace clock under their stated premises, with all common hot energies retained in the ordered limit.",
-  "verification": "Reconstructed fractional pressure, Schatten debit and exact adjacent-origin spectral bound. Checked 288 set and 28,125 fractional dependent-law pressure cases, nine sharp dyadic pressure checks, 3,040 exact separated-origin comparisons with 320 anchor identities, 160 guard allocations and 120 rare-sector clock controls. Internal, not peer review or continuum simulation.",
+  "priority": "Track A C/D1 — exact band-retimed marked-anchor derivative",
+  "summary": "Preserved both actual normalized marked derivative terms by an exact compact-band compensation, leaving only genuine seam-to-core blanks for the diffuse Wilson bound. Together with the prior clock estimate this pays the entire first derivative of the calibrated physical readout at fixed period and band in the mesh-first limit under the assessed separated C1 premise.",
+  "verification": "Reconstructed exact centered four-seam partition, integer/half-integer lattice path compatibility and hot-inclusive frequency compensation. 1,800 left and 900 right cell identities, 300 signed band contractions, 900 normalization checks, 335 lattice-parity cases and 128 uncompensated-tail failures. Internal verification only.",
   "blockers": [
-    "The marked-anchor derivative and ambient retained/exterior covariance of the complete source are not controlled.",
-    "An original-law absolute timelike estimate, weighted inverse-5/2 moment, exact null exclusion and common physical threshold remain open."
+    "No bound on the absolute unchanged-law normalized stress shell or arbitrary retained exterior covariance.",
+    "Finite-strength change, inverse-5/2, null exclusion and a common physical threshold remain open."
   ],
-  "next_step": "Work on the absolute retained timelike response or the genuine marked-anchor covariance rather than optimize the already paid diffuse relative clock.",
+  "next_step": "Stop optimizing the paid diffuse first derivative; attack an absolute timelike bound or the actual ambient normalized exterior correlations.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-diffuse-clock-two-copy.md",
-    "continuation/verify-wilson-diffuse-clock-two-copy.mjs"
+    "continuation/2026-12-12-wilson-band-retimed-marked-anchor.md",
+    "continuation/verify-wilson-band-retimed-marked-anchor.mjs"
   ]
 }
