@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T03:14:57.101Z",
-  "finished_utc": "2026-12-12T03:18:44.177Z",
-  "base_commit": "ea817ac8d12a4de881ec61da5d3a9965af70d804",
-  "disposition": "advance",
-  "priority": "Track A C/D1: physical normalized finite Wilson seam comparison with actual centered moments",
-  "summary": "Proved a finite original-period compact Wilson shell comparison paid by thermal centered seam moments instead of pointwise tilt size. Actual native bare plaquette tails pay a bounded-strength spatial-average tilt at O(1/beta) at fixed physical scales with a true original separated source budget. No improved reference shell or ambient decay is inferred.",
-  "verification": "Exact regularized polar log derivative, literal signed-mark normalization, normalized Schatten/Duhamel proof and actual all-field seam tail. 234 separate finite positive-kernel, Fourier and rare-guard checks; not a 4D simulation or external referee.",
+  "started_utc": "2026-12-12T03:30:11.197Z",
+  "finished_utc": "2026-12-12T03:33:51.189Z",
+  "base_commit": "bb463cd6afcd800510fae17346089b3fe91f5e7f",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: fixed-physical-momentum right-guard obstruction and actual source-weighted terminal signal",
+  "summary": "At fixed nonzero physical momentum, a strictly positive gapped four-state transfer with four real seams and the full signed marked core loses a nonvanishing near-cone line under a change exponentially rare in all fixed Gibbs seam moments. Reallocating the guard exponentially suppresses the same signal. The exact source-weighted polar endpoint cost identifies why; no result on actual 4D Wilson decay.",
+  "verification": "Exact determinant, bounded separated signed mark and same-period positive endpoint trace calculation, rebuilt analytic controls, and 256 finite positive-kernel/rotated-terminal/retiming checks. Not a Wilson simulation or external referee.",
   "blockers": [
-    "Actual interacting reference shell, complete shared exterior suppression and an original weighted right guard as physical period grows are still unpaid.",
+    "Genuine Wilson source-conditioned polar endpoint estimates or direct original interacting shell upper are unpaid.",
     "Inverse-5/2, exact null exclusion and common dense physical threshold remain open."
   ],
-  "next_step": "Find a true energy-difference-localized guard estimate or an interacting physical reference that actually lowers the neutral shell without an unpaid centered seam cost.",
+  "next_step": "Pivot away from pure temporal guard reallocation. Exploit a Wilson-specific property of the actual signed source and collective magnetic sector, or prove direct interacting spatial decay retaining its exterior contribution.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-four-seam-thermal-debit.md",
-    "continuation/verify-wilson-four-seam-thermal-debit.mjs"
+    "continuation/2026-12-12-wilson-near-cone-rare-seam-guard.md",
+    "continuation/verify-near-cone-rare-seam-guard.mjs"
   ]
 }
