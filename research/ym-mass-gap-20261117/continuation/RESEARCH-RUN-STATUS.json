@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T18:45:28Z",
-  "finished_utc": "2026-12-12T18:48:22Z",
-  "base_commit": "31684f164a4f94b2ddec95740abcfee341ec4579",
+  "started_utc": "2026-12-12T18:59:55Z",
+  "finished_utc": "2026-12-12T19:05:10Z",
+  "base_commit": "a4f184701f4e7a8083d71892d4425adad3485a05",
   "disposition": "advance",
-  "priority": "Track B B2 — independent local-link descent and exact two-center survivor characters",
-  "summary": "The qualified two-center local-link proof survives an independent reconstruction. Its signed intersection complex yields exact finite-degree symmetry multiplicities for every admitted cut subfamily fixed by the selected group; both edge-order and bracket signs are necessary.",
-  "verification": "Checked named characteristic-zero polynomial descent, signed complex equivariance and weight-zero minus weight-two traces. Independently projected actual polynomial sectors in six configurations, with 76 matching lower ranks, two orientation falsifiers and 154 Clebsch–Gordan face counts.",
+  "priority": "Track A A2/C/D1 — actual jointly centered compact Wilson source and a shared neutral gate",
+  "summary": "The original Wilson law gives a one-inverse-moment bound with the sum of the conditional gaps and a joint source-weighted rare debit exponential in beta times active link count. A full reversible countermodel rules out multiplying inverse-time powers by the number of conditionally independent, jointly centered links.",
+  "verification": "Proved the original product-sector conditional form and full-law marked-action debit. Derived the actual bridge witness eigenpair, nonzero highest-order overlap and slow bound. Reproduced 42 finite chains, 10,752 marginal centering identities, 510 limiting bridge equations and 132 product-form controls.",
   "blockers": [
-    "Full consolidated critical endpoint and unequal geometric proof still need independent mathematical review; originality and readiness B are unchanged.",
-    "No physical spectral estimate or mass-gap improvement follows."
+    "The result controls only the jointly centered component in auxiliary diffusion, not the complete retained normalized scalar source or the physical transfer.",
+    "Absolute low-positive stress weight, inverse-5/2 moment and common physical threshold remain open."
   ],
-  "next_step": "Return to the primary retained neutral covariance and physically normalized low-energy stress source; next manuscript allocation should consolidate the full geometric endpoints.",
+  "next_step": "Use Wilson-specific joint evolution of the retained neutral field or the actual signed transfer, not more tensorized conditional gap powers.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-SURVIVOR-CHARACTERS-REFEREE-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-two-exact-survivor-characters.mjs"
+    "continuation/2026-12-12-wilson-joint-innovation-gate.md",
+    "continuation/verify-wilson-joint-innovation-gate.mjs"
   ]
 }
