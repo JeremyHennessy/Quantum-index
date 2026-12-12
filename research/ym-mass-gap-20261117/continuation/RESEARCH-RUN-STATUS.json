@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T12:45:08Z",
-  "finished_utc": "2026-12-12T13:00:54Z",
-  "base_commit": "e4c80a3f97c1360150c9432c83fca1f5940c5e96",
+  "started_utc": "2026-12-12T13:01:31Z",
+  "finished_utc": "2026-12-12T13:03:45Z",
+  "base_commit": "7beda6ca83f871ea31aa2fe7ac0731abbb169045",
   "disposition": "advance",
-  "priority": "Track A D1 — physical Bohr-band multiplier and exact Wilson opposite-leg obstruction",
-  "summary": "Fixed physical difference filtering on a complete bounded source pays its original Gibbs multiplier norm with all common energies and preserves its plateau. In the actual interacting compact two-plaquette Hamiltonian control, two high opposite differences give a fixed low positive total difference; a leg-by-leg filter loses that actual transition.",
-  "verification": "Fourier/Duhamel/window proof on original physical transfer, exact singlet products. Checked 228 pair gap identities, 63 finite two-loop perturbation cases and 315 modular-band fixtures.",
+  "priority": "Track A D1 — charge opposite high Bohr excursions in actual signed Wilson source products",
+  "summary": "The exact low external Bohr split forces both omitted legs to be large. Actual local Wilson commutator moments and two-sided original Gibbs norm pay C_nΛ^(-2n) for every fixed n at fixed spatial parameters, without removing high common energies.",
+  "verification": "Analytic finite-shift graph derivative, physical moment, Fourier and exact two-leg spectral split proof. Checked 89,536 triples, including 78,016 high-common centers, 1,188 shift moments and 494 opposite physical-loop gap cases.",
   "blockers": [
-    "No bound on the original signed on-front amplitude or uniform spatial refinement; absolute low-energy Wilson trace and mass gap remain open."
+    "No uniform spatial-refinement or retained near-null mass bound. Actual normalized isotropic stress, inverse-5/2 moment and dense-family mass gap stay open."
   ],
-  "next_step": "Pay the high opposite-frequency intermediate contributions in the complete original source, or prove an actual interacting near-front estimate without per-leg deletion.",
+  "next_step": "Use the retained low-difference sector for a genuine on-front estimate or prove a spatially uniform bound on physical current moments in the complete signed source.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-bohr-leg-filter-obstruction.md",
-    "continuation/verify-wilson-bohr-leg-filter-obstruction.mjs"
+    "continuation/2026-12-12-wilson-opposite-bohr-excursion-budget.md",
+    "continuation/verify-wilson-opposite-bohr-excursion-budget.mjs"
   ]
 }
