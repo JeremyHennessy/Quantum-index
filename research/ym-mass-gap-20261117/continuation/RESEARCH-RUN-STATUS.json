@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T09:15:29Z",
-  "finished_utc": "2026-12-12T09:22:41Z",
-  "base_commit": "e4b13a3caa288dbb814019a48612d3e85e94cfd7",
+  "started_utc": "2026-12-12T09:30:44Z",
+  "finished_utc": "2026-12-12T09:39:28Z",
+  "base_commit": "321a62354985403408cef67d50a848945a63e8a6",
   "disposition": "falsified",
-  "priority": "Track A D1 — physical-cone scalar calibration and order of limits",
-  "summary": "Exact transverse Gaussian Wilson benchmark: continuum curvature-square density has the same Bose logarithm on both sides, s^2 log(1/|s|); at fixed positive mesh the physical cone crosses genuinely hard pairs with an a^4 density floor. Scalar retuning or fixed finite regular local curvature corrections cannot remove it, so prelimit direct inverse-5/2 summability is false.",
-  "verification": "Derived centered face transfer, coarea bounds, exact thermal integrals and Legendre projection. Verified 288 thermal quadratures, 32 leading logs, 29,952 exact hard roots, 192 scalar retunings and eight finite-stencil projection tests; hard a^(8/3) diagonal crossover and a separate free lattice-clock margin checked.",
+  "priority": "Track A C/D1 — true weighted gauge-quotient pointwise curvature",
+  "summary": "In the actual logarithmic four-dimensional Wilson law, many negative link-curvature directions persist as genuine gauge-invariant gradients on the weighted quotient. A bounded orbit-volume/submersion correction cannot erase the growing negative span. The event survives the complete qualified reflected source weight.",
+  "verification": "Derived the vertical Killing connection, diagonal adjoint Green bound, compact discrete-curl trials, deleted-edge face-word gauge alignment, exact bath packing and source-weight transfer. Verified a 14,159-link finite Hodge stencil, independent lazy-walk formula, 5,792 circuits, 12 complementary cubes, 1,320 loop gradients and 240 vertical derivatives. No physical dynamics or bulk Monte Carlo inferred.",
   "blockers": [
-    "Only transverse Gaussian of the Wilson quadratic action, not the full compact measure or renormalized native source.",
-    "The physical limit needs mesh-first or a proven joint error budget; no absolute interacting near-null bound or new mass threshold."
+    "Pointwise curvature is not the full integrated diffusion form or physical transfer. No alignment of trial directions with the actual retained native source gradient established.",
+    "Actual crossed neutral-source covariance, inverse-5/2 stress estimate and common continuum gap remain open."
   ],
-  "next_step": "Use the existing ordered physical shell or positive energy-density route in the actual theory without presuming fixed-mesh cancellation. Seek Wilson-specific control of the normalized two-copy source and exterior mean at physical separation.",
+  "next_step": "Take the next bounded Track B referee/originality batch after three primary cycles, then return to integrated source-specific compensation or a genuinely separated normalized Wilson transfer estimate, not another pointwise curvature lower attempt.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-hessian-scalar-mesh-cone-floor.md",
-    "continuation/verify-wilson-hessian-scalar-mesh-cone-floor.mjs"
+    "continuation/2026-12-12-wilson-quotient-negative-curvature-typicality.md",
+    "continuation/verify-wilson-quotient-negative-curvature-typicality.mjs"
   ]
 }
