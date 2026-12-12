@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T14:45:37Z",
-  "finished_utc": "2026-12-12T15:04:07Z",
-  "base_commit": "1b32d4f716ff86d3c255e91ee8579d45197f2b92",
+  "started_utc": "2026-12-12T15:10:56Z",
+  "finished_utc": "2026-12-12T15:32:06Z",
+  "base_commit": "bf46f78820e2b36214edf79b72992f6cf2c90dc8",
   "disposition": "advance",
-  "priority": "Track A D1/C — physical fixed-distance outer-cone control of the actual retained signed-source commutator",
-  "summary": "The original uncut signed thermally balanced commutator now vanishes at fixed physical margin outside the previously established coarse tilted rotor cone along qualified spatial refinements, with any polynomial spatial smear factors. No improvement in cone speed or covariance is claimed.",
-  "verification": "Independently checked propagation prefactors at true weak-coupling scaling, full Gibbs cap replacement in Schatten norms and 720 cap scale, 45 margin and 500 contraction checks.",
+  "priority": "Track A C/D1 — original-period nonzero Euclidean-time correlation at fixed physical separation",
+  "summary": "Exact KMS Laplace orientation plus coarse physical commutator and uniform cell derivative bounds give summable spatial control of the full nonzero Euclidean-time covariance at bounded physical period. Zero harmonic, density normalization and vacuum limits remain outside scope.",
+  "verification": "Reconciled concurrent manuscript-only history before writing. Independently verified 120 Lehmann orientations, 140 resonant convolution and 140 frequency-band cases and distinguished Maxwell static magnetic response.",
   "blockers": [
-    "Near the actual physical light cone and inside the coarse cone the normalized signed response remains unpaid. No covariance decay, inverse-5/2 moment, simultaneous isotropic limit or common threshold."
+    "The time-average includes genuinely small positive Bohr pairs, not only plateau. No renormalized physical stress, vacuum decay, inverse-5/2 moment or common positive threshold is established."
   ],
-  "next_step": "Seek a mechanism that uses signed coupling or true retained exterior covariance to reach near the physical cone; the coarse unsigned speed floor cannot be optimized into a physical conclusion.",
+  "next_step": "Target the actual time-averaged connected spatial response, or a signed source-weighted estimate that survives cooling rather than repeatedly paying nonzero Matsubara sectors.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-refined-outer-cone.md",
-    "continuation/verify-wilson-refined-outer-cone.mjs"
+    "continuation/2026-12-12-wilson-nonzero-matsubara-screen.md",
+    "continuation/verify-wilson-nonzero-matsubara-screen.mjs"
   ]
 }
