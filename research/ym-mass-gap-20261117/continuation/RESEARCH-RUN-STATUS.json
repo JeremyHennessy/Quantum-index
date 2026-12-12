@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T02:45:14.772Z",
-  "finished_utc": "2026-12-12T02:48:48.537Z",
-  "base_commit": "d79becb019de4674199f669c64dbd6b27cc4669e",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: original-period signed retained means and physical versus rescaled infrared control",
-  "summary": "In the actual compact Wilson rotor at fixed physical period, proved the full ordered signed scale-mismatch coefficient and sharp positive scaled separatrix tail. Nonzero imbalance still forces divergence of every unscaled inverse moment in the soft parameter, with the entire separated signal carried by the shared seams. This is an anisotropic control, not the four-dimensional normalized stress.",
-  "verification": "Exact Wilson all-label derivative and original Gibbs tail proof, odd-sector semiclassical trace, exact elliptic contour normalization, and 172 separate AGM/time-quadrature/pulse checks. No external referee; no simultaneous small-band limit claimed.",
+  "started_utc": "2026-12-12T03:00:34.497Z",
+  "finished_utc": "2026-12-12T03:04:58.466Z",
+  "base_commit": "f7a44f8770a0a160e15bac4e0386d89f1c915af3",
+  "disposition": "advance",
+  "priority": "Track B Paper II: separate physical descent audit and exact asymmetric two-center ranks",
+  "summary": "Reconstructed the equal-label ten-cut proof's true polynomial collision steps. Proved exact unequal eight-spoke and qualified ninth-cut ranks with leafwise center choices and unequal mixed jets, plus the central increment after a qualified chord. A genuine unequal example has eight/nine ranks 217/234 and ten rank 247 for the specified chord; no general unequal ten-cut formula.",
+  "verification": "Independent characteristic-zero center-degree, unequal coalescence and central-divisor proof; separate six-slot Clebsch–Gordan coefficient fixtures, including physical ranks 35 and 278 at exceptional equal-label boundaries. Classical attribution checked; internal review only.",
   "blockers": [
-    "Actual four-dimensional isotropic signed normalization and the shared neutral contribution are still unpaid at fixed physical separation.",
-    "Inverse-5/2, exact null exclusion, and dense common physical threshold remain open."
+    "Generic unequal ten-cut chord intersection, full mixed family and quantitative frame remain open.",
+    "Scientific priority and external review not established; no change in stress inverse moment or mass-gap status."
   ],
-  "next_step": "Bound the original normalized stress on a fixed physical block through the full interacting neutral spectral dynamics. Require a physical-unit estimate that is not inferred from the rescaled band or conditional within-arc variance.",
+  "next_step": "Continue Track A on actual normalized physical-scale neutral dynamics. For Paper II, test the genuine asymmetric chord endpoint and Hessian-free frame obstructions, not just finite rank numerics.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-rotor-rescaled-separatrix.md",
-    "continuation/verify-wilson-rotor-rescaled-separatrix.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-ASYMMETRIC-DESCENT-INTERNAL-REVIEW-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-unequal-two-center-invariant-tensor.mjs"
   ]
 }
