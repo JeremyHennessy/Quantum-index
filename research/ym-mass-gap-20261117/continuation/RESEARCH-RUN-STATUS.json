@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T02:00:56.942Z",
-  "finished_utc": "2026-12-12T02:04:51.901Z",
-  "base_commit": "730425f0aa73fd2ba19207dbcbca3c0e3c2e6e1d",
+  "started_utc": "2026-12-12T02:15:18.393Z",
+  "finished_utc": "2026-12-12T02:17:47.635Z",
+  "base_commit": "8eea467f3d1fc48db73e934626c8c6b814c1043e",
   "disposition": "advance",
-  "priority": "Track A C/D1: separated signed electric action with actual Wilson magnetic dressing",
-  "summary": "Proved a nonzero original separated positive-frequency contribution for every nonzero signed temporal-action weight at fixed strong coupling via an exact plaquette-rectangle source frame. Showed a sharp beta^10 midpoint norm-squared order on the plaquette-blind family and a fixed-regulator discrete-exception extension.",
-  "verification": "Analytic genuine Wilson ground/transfer proof, compact Haar recoupling, signed frame and spectral-domain comparison. 1,024 exact Haar and 1,024 rectangle coefficient checks, 5,772 actual frame and unique-boundary controls, six signed frames and two blind patterns. No external referee.",
+  "priority": "Track A C/D1: exact cancellation test for joined separated electric and magnetic Wilson sources",
+  "summary": "Proved a sharp beta^8 residual in the genuine contact-free bare source norm after optimal signed spatial-plaquette compensation of an arbitrary temporal Wilson action. A six-edge frame with bent as well as flat loops forces the residual after exact plaquette-projection cancellation.",
+  "verification": "Analytic positive Wilson transfer, exact joint ground conjugation and compact Haar/frame argument. 15,354 unique original six-edge boundaries, 30,708 exact frame identities, nine signed checks and 3,069 independent comparator identities. No external referee.",
   "blockers": [
-    "The bare finite-lattice visibility estimate does not bound the complete physically normalized mixed stress or any specified physical band, nor give continuum uniformity.",
-    "Inverse-5/2 moment, null exclusion, dense common threshold and scientific originality remain open."
+    "Fixed even regulator at small beta; not a physical-scale source, positive-time bound in a fixed shell, or stress-trace estimate.",
+    "Common hot transitions, shared exterior, inverse-5/2 moment, null exclusion and dense-family threshold remain open."
   ],
-  "next_step": "Find a genuine original-normalization mixed-source estimate at fixed physical separation or positive energy/momentum, with source-weighted relative exterior control; avoid optimizing bare strong-coupling loop orders.",
+  "next_step": "Stop extending bare strong-coupling loop orders. Seek a genuinely normalized original-law mixed-source inequality at fixed physical separation/energy and explicit exterior error; alternately advance the manuscript's independent proof and exact prior comparison.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-signed-electric-rectangle-frame.md",
-    "continuation/verify-wilson-signed-electric-rectangle-frame.mjs"
+    "continuation/2026-12-12-wilson-mixed-electric-magnetic-residual.md",
+    "continuation/verify-wilson-mixed-electric-magnetic-residual.mjs"
   ]
 }
