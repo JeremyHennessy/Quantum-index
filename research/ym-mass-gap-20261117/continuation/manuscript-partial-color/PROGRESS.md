@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Exact local torus debit, December 12:** [Referee reconstruction](PAPER-I-TORUS-LOCAL-WILSON-DEBIT-2026-12-12.md) separates the classical finite Fourier/Ginibre comparison from its quantitative application to the original reflected Wilson midpoint. For any faithful connected torus representation and declared positive Fourier-marked scope, the pressure guard and tiling requirement disappear; each cut pays its own weakest actual witness-face coupling. Non-Abelian normalized ratios and external priority remain unresolved. No frozen-manuscript or readiness change.
+
 - **Exact reflected high-cutoff retention, December 12:** [Native temporal one-face majorant and joint hardening](PAPER-I-REFLECTED-WILSON-HIGH-CUTOFF-2026-12-12.md) prove an original-period quantitative near-unit retention criterion for arbitrary nonnegative seam-independent reflected SU(2) midpoint marks. The low-window rank theorem remains scoped and distinct; known spectral, Bessel and measurement inputs are credited, priority unresolved, readiness B unchanged.
 
 - **Exact unequal double-star leaf chord, December 12:** [Ordered endpoint and opposing-corner theorem](UNEQUAL-TWO-CENTER-LEAF-CHORD-2026-12-12.md) characterizes the original invariant intersection with the leaf chord under explicit unequal margins. Both untouched and chord-added central steps have exact ranks; the two unequal fixtures require opposite orders in the sufficient endpoint test. No conclusion for missing margins, uniform frames, energies or priority; readiness B unchanged.

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T10:14:59Z",
-  "finished_utc": "2026-12-12T10:18:54Z",
-  "base_commit": "e4f95939597cdba8ab58dfcc301ee54871d8e6bd",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — uniform local electric–magnetic virial cancellation",
-  "summary": "Constructed an exact closed horizontal geodesic of the regular compact Wilson gauge quotient inside arbitrarily small plaquette-action bands. Its noncommuting transverse spectator holonomies keep the stabilizer central. The period integral forces the principal electric residual; unequal directional coefficients survive subtraction of any common conserved Hamiltonian multiple.",
-  "verification": "Independent analytic principal-symbol, stabilizer, quaternion-product and geodesic reconstruction; 38,016 horizontal vertex checks, 114,048 plaquette checks, 108 noncommuting and 6,336 return fixtures, 162 periodic residual and 18 energy-offset tests.",
+  "started_utc": "2026-12-12T10:30:32Z",
+  "finished_utc": "2026-12-12T10:35:52Z",
+  "base_commit": "be7303de48f408a433568efb92f2ebe31a769244",
+  "disposition": "advance",
+  "priority": "Track B Paper I — exact Abelian weakening debit and original-period referee dependency audit",
+  "summary": "Proved an original normalized local-coupling comparison by positive Fourier fluxes for faithful compact tori. It pays the exact reflected exposed-witness upper without a tiling or pressure guard, even under qualified Fourier-positive marks, using the weakest actual face coefficient at each witness. The partition lemma itself is a direct classical consequence; the quantitative assembly is a narrower torus scope extension.",
+  "verification": "Reconstructed exact Wilson Fourier constraints, Bessel ratio monotonicity and a separate Ginibre cosine check; audited Banks–Myerson–Kogut, Oeckl–Pfeiffer and Draper–Gupta at theorem and equation level; 616 scalar, 87 ratio, 44 independent quadrature, seven cancellation and 192 cyclic finite-section checks.",
   "blockers": [
-    "Homogeneous energy subtraction and source-weighted or nonlocal generators are not excluded. The result is a fixed-spatial compact Hamiltonian obstruction, not isotropic stress spectral mass or a statement about typicality.",
-    "Retained normalized neutral covariance, the inverse-5/2 moment and the physical gap remain open."
+    "This termwise partition order is not established for non-Abelian contractions or arbitrary signed marks. The original signed stress-trace moment and mass gap are not advanced.",
+    "External priority and paper readiness remain unresolved; frozen paper and readiness B unchanged."
   ],
-  "next_step": "Leave uniform local dilation strategies. Test an integrated original-source covariance bound for the winding seam, including the conserved homogeneous component; keep the next manuscript referee batch separate.",
+  "next_step": "Return to Track A: seek an original-law source-weighted covariance bound for a winding-neutral seam with the conserved energy component separated, rather than more cutoff variants.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-near-flat-horizontal-virial-obstruction.md",
-    "continuation/verify-wilson-near-flat-horizontal-virial-obstruction.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-TORUS-LOCAL-WILSON-DEBIT-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-torus-local-wilson-debit.mjs"
   ]
 }
