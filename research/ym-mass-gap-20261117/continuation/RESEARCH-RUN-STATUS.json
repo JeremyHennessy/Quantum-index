@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T10:44:23Z",
-  "finished_utc": "2026-12-12T10:47:46Z",
-  "base_commit": "285a10481a0d41baef1156867333e467e58704ef",
+  "started_utc": "2026-12-12T11:00:21Z",
+  "finished_utc": "2026-12-12T11:05:01Z",
+  "base_commit": "7e2f41300b8ae0de135de018e7151d61280efb59",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-law coherent winding angular covariance",
-  "summary": "Disintegrated the full periodic compact SU(2) Wilson law along an actual simultaneous wrapping-seam circle. Proved its exact single-resultant density, a uniform conditional variance bound for the complete thermal seam action, and a signed split for complementary regions. Four actual near-flat crossing faces falsify angle-based conditional mixing from a cancelled total resultant.",
-  "verification": "Independent rooted Haar and quaternion reconstruction, conditional angular integration and variational calculation; 2,800 harmonic and center-even checks, 1,145,088 four-torus face evaluations, 448 separated probes, 210 covariance and 150 variational checks.",
+  "priority": "Track A C/D1 — original-law randomized winding orbit and signed source projection error",
+  "summary": "Proved an exponentially small bad-resultant probability in the actual SU(2) Wilson law with independent auxiliary seam signs, and paid complete signed polynomial conditional variance by C||w||^2/M including atypical source weight. One common angle across arbitrary parallel planes in forest gauge gives a mesh-power error for the literal fixed physical 4D smears when a shared blank slab exists. All original covariance outside this paid error remains in the retained means.",
+  "verification": "Independent quaternion expansion, exact rooted forest disintegration, sign martingale bound, actual moment/Taylor/exceptional-field proof; 16,800 angular word checks, 2,400 derivatives, 256 sign and 2,048 flip cases, 64 squared sign sums, 84 nonlinear quadratures and 89,424 multi-seam geometry checks.",
   "blockers": [
-    "No retained exterior-mean covariance bound, distribution estimate for the collective resultant, or actual normalized scalar angular-budget bound in the prescribed physical limit.",
-    "No stress inverse-5/2 moment, annular null exclusion or common physical mass gap."
+    "This contracts an auxiliary sign-varying angular component, not the true common coherent direction. Exterior-mean ambient covariance and the original physical spectral shell remain uncontrolled.",
+    "No stress inverse-5/2 moment, null exclusion, or physical mass gap."
   ],
-  "next_step": "Bound the coupled retained action constants and resultant for two separated actual marks under the original Wilson marginal, or find a signed contact cancellation distinguishing that exterior contribution from a static plateau.",
+  "next_step": "Attack the retained covariance directly with the jointly conditioned action constants and common-sign neutral sector; do not add another increasingly stiff auxiliary angle or treat the mesh-small difference as mixing.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-winding-orbit-angular-budget.md",
-    "continuation/verify-wilson-winding-orbit-angular-budget.mjs"
+    "continuation/2026-12-12-wilson-random-sign-orbit-debit.md",
+    "continuation/verify-wilson-random-sign-orbit-debit.mjs"
   ]
 }
