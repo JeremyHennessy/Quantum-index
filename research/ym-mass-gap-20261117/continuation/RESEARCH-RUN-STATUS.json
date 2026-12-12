@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T20:30:56Z",
-  "finished_utc": "2026-12-12T20:38:52Z",
-  "base_commit": "0f2df3352a8fc302e74ccb5db6a151c5496f56f5",
-  "disposition": "advance",
-  "priority": "Track B B2 — five-generator ordinary/symbolic collision powers and original-label ranks",
-  "summary": "The mixed pair/triple survivor space reduces to one explicit Segre cubic quotient. Ordinary plane powers equal their symbolic powers; node powers require a tangent quadratic of order three. Exact original ten-pair ranks now proven at n=7,8,q=1 and n=12,13,q=2, with hereditary matching and character consequences.",
-  "verification": "Characteristic-zero associated graded domain arguments; 2,080 plane and 2,080 node counts against independent Clebsch–Gordan; four full mixed benchmarks in two primes; four lower original-label ranks certified by modular minors attaining analytic upper. Primary HMSV, Dolgachev and Cox theorem scopes read.",
+  "started_utc": "2026-12-12T20:44:40Z",
+  "finished_utc": "2026-12-12T20:49:11Z",
+  "base_commit": "f7d192814b0f7a0296cfdee54394b769377b6da4",
+  "disposition": "falsified",
+  "priority": "Track A D1/C — source stability at an interacting physical avoided crossing",
+  "summary": "In genuine compact Wilson Hamiltonian strips the complete signed heat line is not stable under vanishing detuning. Three faces produce an order-frequency-squared line instead of fourth order; a tuned positive two-face family gives nonvanishing line weight at arbitrarily small positive frequency despite a uniform vacuum gap.",
+  "verification": "Exact Gauss-invariant spectral graph and parity calculation, analytic crossing lock and fixed-coupling Hellmann–Feynman; 25 Haar Gram, 25 direct shared-link Haar and 25 Casimir checks; independent finite rational coefficients. Original period and full heat denominator. Fixed spatial and internally checked only.",
   "blockers": [
-    "No all-grade moving mixed rank, verified world priority, external review, or readiness change.",
-    "No physical mass-gap or normalized stress estimate follows from these algebraic results."
+    "No bound for the homogeneous, properly calibrated continuum low-energy trace, nonzero spatial momentum annulus, inverse-5/2 moment, null exclusion or common threshold.",
+    "Suppression established in a symmetric model does not transfer on clock or energy comparison alone; excited-state source precision remains unpaid."
   ],
-  "next_step": "Return to primary actual normalized physical source weights. For Paper II consolidate the five-variable quotient and full exact degree scope into the main proof packet, then adversarial review at theorem level.",
+  "next_step": "Pivot from stripped perturbative detunings to a source-resolved physical comparison in the unchanged isotropic law, with a local hot-leg budget at the original period and all modes retained.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SEGRE-COLLISION-POWER-QUOTIENT-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-segre-labelled-cut-powers.mjs",
-    "continuation/manuscript-partial-color/verify-segre-standard-mixed-powers.mjs"
+    "continuation/2026-12-12-wilson-signed-hot-detuning.md",
+    "continuation/verify-wilson-signed-hot-detuning.mjs"
   ]
 }
