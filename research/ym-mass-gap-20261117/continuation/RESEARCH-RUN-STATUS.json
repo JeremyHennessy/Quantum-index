@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T14:30:40Z",
-  "finished_utc": "2026-12-12T14:44:44Z",
-  "base_commit": "9061f8216f2fe86fe7bc93731c9b3fb7b0bb5d1c",
+  "started_utc": "2026-12-12T14:45:37Z",
+  "finished_utc": "2026-12-12T15:04:07Z",
+  "base_commit": "1b32d4f716ff86d3c255e91ee8579d45197f2b92",
   "disposition": "advance",
-  "priority": "Track A D1 — mixed electric–magnetic cell commutators and uniform ultraviolet Bohr omission",
-  "summary": "Normal ordering the squared native mixed words, not improperly multiplying thermal norms, gives uniform fixed-order cell-clock derivatives of the full local signed Hamiltonian source. The two-leg omission is now uniform at physical cutoff Λ/ℓ on qualified tori after time refinement.",
-  "verification": "Independently reviewed noncommuting gauge differential algebra, raw Gauss trace domain, pure electric representation block bound and weighted operator contraction. Ran 3,822 integer word, 126 scale and 4,689 exact external-band split checks.",
+  "priority": "Track A D1/C — physical fixed-distance outer-cone control of the actual retained signed-source commutator",
+  "summary": "The original uncut signed thermally balanced commutator now vanishes at fixed physical margin outside the previously established coarse tilted rotor cone along qualified spatial refinements, with any polynomial spatial smear factors. No improvement in cone speed or covariance is claimed.",
+  "verification": "Independently checked propagation prefactors at true weak-coupling scaling, full Gibbs cap replacement in Schatten norms and 720 cap scale, 45 margin and 500 contraction checks.",
   "blockers": [
-    "No uniform fixed physical frequency cost; retained infrared weight, physical stress normalization, simultaneous isotropic refinement, inverse-5/2 moment and common threshold are open."
+    "Near the actual physical light cone and inside the coarse cone the normalized signed response remains unpaid. No covariance decay, inverse-5/2 moment, simultaneous isotropic limit or common threshold."
   ],
-  "next_step": "Treat local ultraviolet derivative control as paid. Test a genuinely connected retained signed stress weight at fixed physical separation; do not extrapolate the cell-clock factor to a physical cutoff.",
+  "next_step": "Seek a mechanism that uses signed coupling or true retained exterior covariance to reach near the physical cone; the coarse unsigned speed floor cannot be optimized into a physical conclusion.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-mixed-cell-derivatives.md",
-    "continuation/verify-wilson-mixed-cell-derivatives.mjs"
+    "continuation/2026-12-12-wilson-refined-outer-cone.md",
+    "continuation/verify-wilson-refined-outer-cone.mjs"
   ]
 }
