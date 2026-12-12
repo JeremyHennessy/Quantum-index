@@ -1,21 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T01:30:47.671Z",
-  "finished_utc": "2026-12-12T01:36:56.511Z",
-  "base_commit": "df5d1bf59b040f0fe06caf0971bf2610240a19c5",
-  "disposition": "advance",
-  "priority": "Track A C/D1: native dynamic magnetic band; Track B: critical two-center endpoint elimination",
-  "summary": "Bounded the actual finite Wilson off-diagonal magnetic band by a genuine half-bridge innovation that cancels the entire common seam mean. Obtained a coupling-integrated bare bound. For the manuscript, proved generic chord elimination one grade deeper for q>=2, and certified exact physical ranks at the first two positive cutoff grades.",
-  "verification": "Analytic finite-period Fourier and Wilson convexity arguments, 432 kernel, 36 static, 915 band and 13 explicit finite half-bridge checks. Separate characteristic-zero factor argument; 4,738,699 integer inequalities, 7,259 degree checks, seven local isotypes and two rigorous physical rank certificates. No external referee.",
+  "started_utc": "2026-12-12T01:45:22.738Z",
+  "finished_utc": "2026-12-12T01:47:35.407Z",
+  "base_commit": "c2cecc634c87bac6cd6bc550924af11fb8106546",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: robustness of the dynamic half-bridge method to the electric time-edge source",
+  "summary": "Proved a uniform lower bound on the raw conditional electric half-slab variance in the intact isotropic compact SU(2) Wilson law, for arbitrary signed temporal weights and spatial-only additions. The new two-link angular estimate pays exact cancellation of the sum of incident weights. Fixed physical spacetime support yields a bare a^-4 contact cost.",
+  "verification": "Analytic SU(2) radial/tangent lower bounds, exact conditional angular wedge and disjoint-link variance. 66,024 actual face-incidence checks, 33,012 graph checks, 4,096 exact wedge checks, 16,384 exact tangent identities and 17 supporting radial quadratures. No simulation or external referee.",
   "blockers": [
-    "Original physically normalized four-dimensional stress at the exact isotropic coupling, shell-width gain, inverse-5/2, null exclusion and dense-family threshold remain open.",
-    "Global critical physical pole descent for q>=3, full mixed-cut rank, uniform frame and scientific originality unresolved; readiness B."
+    "The lower bound is for raw time-edge path variance, not the separated, reconstructed normalized stress; no near-cone bound, inverse-5/2, null exclusion or common physical gap.",
+    "Do not infer that better prediction of the shared seam or balanced orientation weights pay the contact floor."
   ],
-  "next_step": "Test an original-law normalised half-bridge innovation using the complete finite-width signed source and either obtain a shell-width rate or isolate a precise obstruction; for the manuscript couple the four same-leaf residues globally.",
+  "next_step": "Pivot to a contact-free mixed source comparison on the original complete finite-span stress pair, with relative control of the genuine exterior contribution and a quantitative positive shell bound; no repetition of positive raw-clock variance.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-original-period-magnetic-sine.md",
-    "continuation/verify-wilson-original-period-magnetic-sine.mjs",
-    "continuation/manuscript-partial-color/TWO-CENTER-CRITICAL-ENDPOINT-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-two-center-critical-endpoint.mjs"
+    "continuation/2026-12-12-wilson-electric-innovation-floor.md",
+    "continuation/verify-wilson-electric-innovation-floor.mjs"
   ]
 }
