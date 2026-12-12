@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Internal hostile review and wider unequal chord margin, December 12:** [Merged collision valuation and physical reassignment](UNEQUAL-LEAF-CHORD-MERGED-POLE-REFEREE-2026-12-12.md) repay the actual nine/tenth-cut invariant ranks under the weaker summed polar budget. Exact independent bracket evaluations test the inclusive boundary and a finite outside case. Other endpoint, strip, split and priority limits remain; frozen manuscript and readiness B unchanged.
+
 - **Whole-step periodic pressure removal, December 12:** [Consolidated dependence and proof]( PAPER-I-PERIODIC-PRESSURE-REMOVAL-2026-12-12.md) retains arbitrary unequal placements on the actual compact Wilson clock. The explicit log-volume price replaces the old temporal-length guard; existing sharp factors hold throughout bounded full-volume pressure. Native midpoint scope distinct from ordinary-link real-time truncation. No change to frozen manuscript, physical infrared status or readiness B.
 
 - **Exact local torus debit, December 12:** [Referee reconstruction](PAPER-I-TORUS-LOCAL-WILSON-DEBIT-2026-12-12.md) separates the classical finite Fourier/Ginibre comparison from its quantitative application to the original reflected Wilson midpoint. For any faithful connected torus representation and declared positive Fourier-marked scope, the pressure guard and tiling requirement disappear; each cut pays its own weakest actual witness-face coupling. Non-Abelian normalized ratios and external priority remain unresolved. No frozen-manuscript or readiness change.
