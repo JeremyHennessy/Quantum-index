@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T13:15:07Z",
-  "finished_utc": "2026-12-12T13:17:12Z",
-  "base_commit": "ef117db98fab23363fc96c42a5b45ba38f48584f",
+  "started_utc": "2026-12-12T13:30:49Z",
+  "finished_utc": "2026-12-12T13:38:57Z",
+  "base_commit": "710e992bb93cc622e3d4107253159a92781975ff",
   "disposition": "advance",
-  "priority": "Track A D1 — weak-coupling spatial normalization of the actual local electric source budget",
-  "summary": "An adaptive original-period guard gives joint ordinary electric-label bounds at the Wilson weak-coupling scale after time refinement, uniform in volume and spatial mesh in local electric cell units; no removal of common energies.",
-  "verification": "Reconstructed the actual noncommuting shared-plaquette rotated kernel and capped joint axis average; executed 2,401 convex-incidence and 2,401 coefficient checks, 1,407 character checks, 252 unchanged-period partitions and 1,512 scaled debit checks.",
+  "priority": "Track A D1 — actual magnetic mean at the adaptive original-period cell scale",
+  "summary": "The Gauss-projected heat trace removes tree-link entropy before a classical Wilson trial estimate. The true normalized Gibbs magnetic mean in cell units has no bulk logarithmic cost, with explicit log(r²)/L boundary factor after time refinement.",
+  "verification": "Analytic Haar axial reconstruction, physical Golden–Thompson, one projected Haar tree trace and original-period convexity argument. Ran 6,600 quaternion reconstructions, 32 shape counts, 15 twisted tree sums, 9 heat scales and 36 entropy identities.",
   "blockers": [
-    "Complete magnetic source, physical stress-density normalization, retained low-energy weight, inverse-5/2 moment and dense threshold remain open. No simultaneous isotropic refinement is shown."
+    "Magnetic higher or source-weighted moments, simultaneous isotropic limits, stress-density normalization, retained low-energy weight, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Seek a matching actual interacting magnetic cell moment bound without paying extensive entropy; test whether it combines with the electric guard in physical source units.",
+  "next_step": "Look for an actual source-weighted local magnetic tail stronger than the mean; do not divide a global extensive trace estimate to obtain it.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-adaptive-electric-guard.md",
-    "continuation/verify-wilson-adaptive-electric-guard.mjs"
+    "continuation/2026-12-12-wilson-gauss-magnetic-mean.md",
+    "continuation/verify-wilson-gauss-magnetic-mean.mjs"
   ]
 }
