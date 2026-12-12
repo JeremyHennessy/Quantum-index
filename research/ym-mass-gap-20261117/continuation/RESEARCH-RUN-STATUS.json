@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T16:44:42Z",
-  "finished_utc": "2026-12-12T16:50:18Z",
-  "base_commit": "fbc1894efd64ffbf2093e894dd5fb67f2b7125b4",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — test whether actual neutral covariance survives within each electric-flux sector",
-  "summary": "A two-sided original compact action chart and integration over the true logarithmic radii yield the Gaussian curl plus six constant curvature directions in the fixed-lattice limit. The induced connected trace of the unsigned six-face action stays at least 1/(4V^2) for distinct bases within every electric-flux sector.",
-  "verification": "Independently verified 421 nonzero Fourier projections, 425 cross-block traces, 112 six-direction harmonic projections, 95,200 exact two-form closure identities and 80 exponent/Cauchy/published-mean checks. Matched the known perturbative one-point zero/nonzero coefficients without using them for the covariance.",
+  "started_utc": "2026-12-12T17:00:21Z",
+  "finished_utc": "2026-12-12T17:06:02Z",
+  "base_commit": "0ae2568397212a33811c6fed5f4c45af2264db7e",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — signed covariance of actual retained harmonic modes, with pinned stencil calibration",
+  "summary": "The angular density in the true Wilson fixed-lattice weak limit is round projective. For the bare matched electric-minus-magnetic source a nonzero harmonic variance and a mixed Wick term cancel exactly off contact. For the actual calibrated real scalar stencil the remaining correction has an explicit mixed leg whose ordered-benchmark decay is O(1/[V(1+r)^6]).",
+  "verification": "Reconstructed exact angle determinant and coupled Gaussian covariance. Checked 256 spherical fourth-moment entries, 15,625 diagonal profiles, 729 cubic profiles, 121 mixed blocks, 720 determinants, 2,000 clover multipliers and 199 contact scales. Exact clover countercontrol excludes contact for a merely scalar-calibrated stencil.",
   "blockers": [
-    "No uniform chart/filling constants under refinement; finite-size floor is not an estimate of physical signed stress or positive Bohr weight. Inverse-5/2 moment and common threshold remain open."
+    "No simultaneous Wilson mesh-error estimate at logarithmic coupling, full physical source normalization, actual positive Bohr stress weight, inverse-5/2 moment, or common threshold."
   ],
-  "next_step": "Pivot from topological sector conditioning to source-specific signed covariance with mesh-uniform physical normalization; do not optimize the fixed-lattice prefactor.",
+  "next_step": "Target mesh-uniform interacting error for the calibrated signed near-null/low-weight response. Do not promote this ordered Maxwell-like benchmark or further tune its fixed-lattice prefactor.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-within-flux-harmonic-floor.md",
-    "continuation/verify-wilson-within-flux-harmonic-floor.mjs"
+    "continuation/2026-12-12-wilson-harmonic-signed-contact.md",
+    "continuation/verify-wilson-harmonic-signed-contact.mjs"
   ]
 }
