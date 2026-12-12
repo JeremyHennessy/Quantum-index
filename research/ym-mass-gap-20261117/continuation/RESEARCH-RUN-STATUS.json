@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T08:45:41Z",
-  "finished_utc": "2026-12-12T08:50:04Z",
-  "base_commit": "f453c7f46b860b2e3c2341ce0002250c5ebb1946",
+  "started_utc": "2026-12-12T08:59:44Z",
+  "finished_utc": "2026-12-12T09:07:39Z",
+  "base_commit": "b8bb90505073037abd4a5ee637eacd30dea6cd3d",
   "disposition": "advance",
-  "priority": "Track B Paper II — exact original-space unequal leaf-chord increment",
-  "summary": "Proved an exact asymmetric ten-pair rank formula in a checkable regime: different ordered endpoint inequalities, fused unequal corner strips and projected pole removal give the genuine four-spoke chord intersection, not just a generic rank.",
-  "verification": "Reconstructed the height-one reassignment and checked the original six-slot ranks 325/435/482 and 473/574/645 over prime 8191 against exact triangle-count upper bounds; 160 paid and 140 shortfall directional tests. Compared the claim to primary weighted-invariant and Cox-ring presentations; priority unresolved.",
+  "priority": "Track A D1 — true isotropic homogeneous even hot band and signed source suppression",
+  "summary": "Found an actual even near-resonance in the full three-square isotropic compact Wilson transfer. A real outer Wilson loop gives nonzero homogeneous additive coefficient at order t^8; exact opposite temporal–magnetic weighting cancels it to O(t^10). The hot weight is retained, not mistaken for a vacuum line.",
+  "verification": "Full Schur/Neumann and polar argument checks all grades, exact disjoint cancellation, actual Bessel kinetic factors and logarithmic derivatives. Independent 13-mode checks with 169 Haar inner products, five isotropic and two ratio fixtures plus three intentionally outer-masked controls. Read original Wilson-transfer and effective-transfer primary references.",
   "blockers": [
-    "No arbitrary unequal endpoint result, full mixed 25-cut rank, uniform frame or low-energy conclusion.",
-    "Manuscript readiness B and independent theorem referee unresolved; physical stress inverse-5/2 and mass gap unchanged."
+    "Open fixed-size strong-coupling geometry, not the selected physically normalized 4D logarithmic trajectory or a fixed nonzero-momentum null estimate.",
+    "No next signed coefficient asserted; no inverse-5/2 estimate, annular null exclusion at actual parameters, or common continuum gap."
   ],
-  "next_step": "Return to Track A with the original normalized source and target a strictly positive-time stress bound or physical near-degeneracy squeeze, not another same-slab variance floor.",
+  "next_step": "Return to the actual normalized trace at physical scales. Investigate a source-specific estimate using the complete signed electric–magnetic covariance, not another microscopic chamber or a parity-only hot deletion.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/UNEQUAL-TWO-CENTER-LEAF-CHORD-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-unequal-two-center-leaf-chord.mjs"
+    "continuation/2026-12-12-isotropic-wilson-three-square-scalar-hot-band.md",
+    "continuation/verify-isotropic-wilson-three-square-scalar-hot-band.mjs"
   ]
 }
