@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T21:00:35Z",
-  "finished_utc": "2026-12-12T21:06:24Z",
-  "base_commit": "d60a2e5ab8f2344d292778eb05cbb8517d70c767",
+  "started_utc": "2026-12-12T21:15:02Z",
+  "finished_utc": "2026-12-12T21:24:15Z",
+  "base_commit": "d02b9583af31e536a8352c4c8ee4caec6bc7e1a0",
   "disposition": "advance",
-  "priority": "Track A D1/C — actual signed local stress and all original thermal energies in a Gauss-closed bridge law",
-  "summary": "A volume-uniform midpoint bound for the complete signed Wilson Hamiltonian source holds at every lattice momentum in a stated strong-coupling region. A deterministic half-block shift identifies the exact electric Laplacian score, and an ambient heat-bridge comparison pays both retained and conditional covariance terms.",
-  "verification": "Exact Feynman–Kac/Gauss closure, local Girsanov likelihood, bounded conditional fourth moments and explicit comparison row bound. Nine factor graphs, 43740 factors and 3688740 incidence checks; independent free wrapped and unwrapped clock checks plus free physical Gauss plateau.",
+  "priority": "Track B B2 — self-contained exact small-cutoff statement and original eight-spoke relation",
+  "summary": "The ten-pair equal-label rank is settled at every admissible K≤5. At n=10,q=2 the matching prediction misses one collective relation. The class is odd under all three swaps and requires all eight spokes. A 51-term exact original bracket witness detects it.",
+  "verification": "17 characteristic-zero degree checks and five original subfamily ranks, independent original-spinor overlap rank certificates at five grades, eight involutions each in two exact character decompositions, and direct integer verification of the witness plus non-membership in the rank-293 pair-relation span. Checked closest invariant, Cox, power-ideal and intersection-complex results.",
   "blockers": [
-    "Fixed spatial mesh after the time limit and κγ≤10⁻⁷; no continuum normalization, logarithmic-coupling propagation, inverse-5/2 moment, near-null exclusion or dense-family common threshold.",
-    "Bare compact Haar regeneration cannot be combined with uniform small magnetic influence in the target weak-coupling regime by retiming alone."
+    "No all-grade growing-cutoff relation theorem, conclusion for other graphs or unequal weights, independent external referee, or confirmed scientific priority. Readiness B unchanged.",
+    "No physical spectral conclusion follows."
   ],
-  "next_step": "Retain the exact local electric score and test adapted, interacting source-weighted block influence at the logarithmic clock; no further bare regeneration constant optimization.",
+  "next_step": "Return to Track A and use the exact local electric score in a source-weighted interacting block at logarithmic coupling. Later consolidate the new original-space homology obstruction into Paper II without chasing peripheral finite ranks.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-thermal-bridge-regeneration.md",
-    "continuation/verify-wilson-thermal-bridge-regeneration.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-EXACT-SMALL-CUTOFFS-EIGHT-SPOKE-RELATION-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-ten-cut-exact-small-grades.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-eight-spoke-relations.mjs"
   ]
 }
