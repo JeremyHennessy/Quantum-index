@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T07:00:32Z",
-  "finished_utc": "2026-12-12T07:04:34Z",
-  "base_commit": "9d970c7710f58e58b63dccd108acf21c4a39fd41",
+  "started_utc": "2026-12-12T07:14:47Z",
+  "finished_utc": "2026-12-12T07:17:58Z",
+  "base_commit": "5cba6c34311692d2877327e47a9197ca8a9483a4",
   "disposition": "advance",
-  "priority": "Track A D1 — actual compact Wilson second-order propagation",
-  "summary": "Proved a physical Wilson Hamiltonian Gibbs commutator cone with improved speed e*l*sqrt(12 gamma/kappa) for the full unbounded electric/magnetic source. The bound is order one at usual Hamiltonian weak-coupling scaling instead of diverging like g^-2, and pays the existing absolute timelike shell in new subluminal parameters.",
-  "verification": "Reconstructed exact rotor matrix identity, force evolution, raw-to-Gauss restriction, positive Volterra series and unbounded-source recovery. Checked 840 quaternion polynomial identities, 630 Casimir commutations, 29,172 link dependencies, 828 weighted time-series checks, 128 exact spectral kernel costs, and four parameter controls. Internal verification; no peer review, many-body simulation, or isotropic gap claim.",
+  "priority": "Track A D1 — deterministic compact coherent Floquet falsification",
+  "summary": "An exact classical compact Wilson orbit has O(mesh^4) spatial plaquette prices and a genuinely growing nonzero-momentum Gauss-admissible perturbation at physical scale. Electric orientation contrast sees the mode, but the complete symmetric scalar has no first-order signal. Reject uniform stable Maxwell comparison from good action alone.",
+  "verification": "Reconstructed exact compact forces, invariant manifold, signed mode, period bound and periodic-form no-crossing argument. Ran 3,645 face checks, 10,935 force-component checks, 30 numerical monodromies, 15 small-angle comparisons and 2,280 exact-symbol checks. Credited the known continuum Lamé instability. Not quantum spectral simulation or external review.",
   "blockers": [
-    "Order-one velocity bound is not a strict margin below the unit-speed isotropic front.",
-    "Complete isotropic renormalized stress, actual inverse-5/2 moment, ambient retained exterior covariance and dense-family threshold are open."
+    "A classical trajectory is not a quantum Gibbs weight, actual causal speed or scalar spectral contribution.",
+    "Actual isotropic front, inverse-5/2 moment, ambient retained exterior covariance and dense-family threshold remain open."
   ],
-  "next_step": "Seek a source-weighted isotropic front amplitude or a true sharp dispersion correction; after a second serious attempt on this mechanism, pivot to interacting ambient exterior dynamics.",
+  "next_step": "Pivot to actual interacting ambient retained/exterior covariance or a source-weighted physical spectral method; no further uniform good-field wave surrogate.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-rotor-second-order-cone.md",
-    "continuation/verify-wilson-rotor-second-order-cone.mjs"
+    "continuation/2026-12-12-wilson-coherent-floquet-control.md",
+    "continuation/verify-coherent-wilson-floquet-control.mjs"
   ]
 }
