@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T13:01:31Z",
-  "finished_utc": "2026-12-12T13:03:45Z",
-  "base_commit": "7beda6ca83f871ea31aa2fe7ac0731abbb169045",
+  "started_utc": "2026-12-12T13:15:07Z",
+  "finished_utc": "2026-12-12T13:17:12Z",
+  "base_commit": "ef117db98fab23363fc96c42a5b45ba38f48584f",
   "disposition": "advance",
-  "priority": "Track A D1 — charge opposite high Bohr excursions in actual signed Wilson source products",
-  "summary": "The exact low external Bohr split forces both omitted legs to be large. Actual local Wilson commutator moments and two-sided original Gibbs norm pay C_nΛ^(-2n) for every fixed n at fixed spatial parameters, without removing high common energies.",
-  "verification": "Analytic finite-shift graph derivative, physical moment, Fourier and exact two-leg spectral split proof. Checked 89,536 triples, including 78,016 high-common centers, 1,188 shift moments and 494 opposite physical-loop gap cases.",
+  "priority": "Track A D1 — weak-coupling spatial normalization of the actual local electric source budget",
+  "summary": "An adaptive original-period guard gives joint ordinary electric-label bounds at the Wilson weak-coupling scale after time refinement, uniform in volume and spatial mesh in local electric cell units; no removal of common energies.",
+  "verification": "Reconstructed the actual noncommuting shared-plaquette rotated kernel and capped joint axis average; executed 2,401 convex-incidence and 2,401 coefficient checks, 1,407 character checks, 252 unchanged-period partitions and 1,512 scaled debit checks.",
   "blockers": [
-    "No uniform spatial-refinement or retained near-null mass bound. Actual normalized isotropic stress, inverse-5/2 moment and dense-family mass gap stay open."
+    "Complete magnetic source, physical stress-density normalization, retained low-energy weight, inverse-5/2 moment and dense threshold remain open. No simultaneous isotropic refinement is shown."
   ],
-  "next_step": "Use the retained low-difference sector for a genuine on-front estimate or prove a spatially uniform bound on physical current moments in the complete signed source.",
+  "next_step": "Seek a matching actual interacting magnetic cell moment bound without paying extensive entropy; test whether it combines with the electric guard in physical source units.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-opposite-bohr-excursion-budget.md",
-    "continuation/verify-wilson-opposite-bohr-excursion-budget.mjs"
+    "continuation/2026-12-12-wilson-adaptive-electric-guard.md",
+    "continuation/verify-wilson-adaptive-electric-guard.mjs"
   ]
 }
