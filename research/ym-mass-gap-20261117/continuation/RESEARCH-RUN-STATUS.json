@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T09:30:44Z",
-  "finished_utc": "2026-12-12T09:39:28Z",
-  "base_commit": "321a62354985403408cef67d50a848945a63e8a6",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — true weighted gauge-quotient pointwise curvature",
-  "summary": "In the actual logarithmic four-dimensional Wilson law, many negative link-curvature directions persist as genuine gauge-invariant gradients on the weighted quotient. A bounded orbit-volume/submersion correction cannot erase the growing negative span. The event survives the complete qualified reflected source weight.",
-  "verification": "Derived the vertical Killing connection, diagonal adjoint Green bound, compact discrete-curl trials, deleted-edge face-word gauge alignment, exact bath packing and source-weight transfer. Verified a 14,159-link finite Hodge stencil, independent lazy-walk formula, 5,792 circuits, 12 complementary cubes, 1,320 loop gradients and 240 vertical derivatives. No physical dynamics or bulk Monte Carlo inferred.",
+  "started_utc": "2026-12-12T09:45:23Z",
+  "finished_utc": "2026-12-12T09:50:01Z",
+  "base_commit": "fdb2e1f3515f0074f521783b1f5303945f75db97",
+  "disposition": "advance",
+  "priority": "Track B Paper I — exact high-window retention and theorem-level prior comparison",
+  "summary": "Proved a high ordinary-label tail exp(-cJ log(1+J/beta)) in arbitrary nonnegative reflected SU(2) midpoint words, then bounded simultaneous unequal endpoint window loss linearly in repetitions. Differentiated this exact one-face comparison from established split-site measurements, Bessel estimates, pressure methods and ordinary unweighted compression.",
+  "verification": "Direct analytic reconstruction using Riccati barriers, positive single-face environment and two-sided Schatten Young/Cauchy argument. 2,000 exact matrix traces, 47,168 Bessel-barrier checks, 121 double-coupling ratios, 240 original-period cyclic fixtures and a signed countercontrol. Primary Draper–Gupta Eqs. 47c–54 and periodic pressure theorem compared.",
   "blockers": [
-    "Pointwise curvature is not the full integrated diffusion form or physical transfer. No alignment of trial directions with the actual retained native source gradient established.",
-    "Actual crossed neutral-source covariance, inverse-5/2 stress estimate and common continuum gap remain open."
+    "Does not extend the small-cutoff marked upper outside its profile/witness guards or yield a signed physical source bound.",
+    "No priority confirmation, readiness change, physically normalized stress tail or mass gap."
   ],
-  "next_step": "Take the next bounded Track B referee/originality batch after three primary cycles, then return to integrated source-specific compensation or a genuinely separated normalized Wilson transfer estimate, not another pointwise curvature lower attempt.",
+  "next_step": "Resume primary side: test integrated source-specific compensation or a physically separated original-law bound, not another local pointwise curvature attempt.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-quotient-negative-curvature-typicality.md",
-    "continuation/verify-wilson-quotient-negative-curvature-typicality.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-REFLECTED-WILSON-HIGH-CUTOFF-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-reflected-wilson-high-cutoff.mjs"
   ]
 }

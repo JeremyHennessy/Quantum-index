@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Exact reflected high-cutoff retention, December 12:** [Native temporal one-face majorant and joint hardening](PAPER-I-REFLECTED-WILSON-HIGH-CUTOFF-2026-12-12.md) prove an original-period quantitative near-unit retention criterion for arbitrary nonnegative seam-independent reflected SU(2) midpoint marks. The low-window rank theorem remains scoped and distinct; known spectral, Bessel and measurement inputs are credited, priority unresolved, readiness B unchanged.
+
 - **Exact unequal double-star leaf chord, December 12:** [Ordered endpoint and opposing-corner theorem](UNEQUAL-TWO-CENTER-LEAF-CHORD-2026-12-12.md) characterizes the original invariant intersection with the leaf chord under explicit unequal margins. Both untouched and chord-added central steps have exact ranks; the two unequal fixtures require opposite orders in the sufficient endpoint test. No conclusion for missing margins, uniform frames, energies or priority; readiness B unchanged.
 
 - **Matched upper under positive reflected profiles, December 12:** [Paid the normalized source action moment](PAPER-I-REFLECTED-POSITIVE-PROFILE-2026-12-12.md) for extensive spatial face weights with a reflection-compatible finite tiling and fixed positive coefficient bracket. Exact original-period marked upper and lower cutoff scales now match in this class; no arbitrary source, signed stress, disappearing coupling or external priority conclusion. The volume guard uses full spacetime volume rather than period alone. Frozen manuscript and readiness B unchanged.
