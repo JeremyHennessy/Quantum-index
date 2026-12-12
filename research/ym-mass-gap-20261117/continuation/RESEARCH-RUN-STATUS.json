@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T00:45:09.811Z",
-  "finished_utc": "2026-12-12T00:48:29.324Z",
-  "base_commit": "18cfceabf2f71492d73d4cb76a7cfd38afee6544",
+  "started_utc": "2026-12-12T01:00:46.888Z",
+  "finished_utc": "2026-12-12T01:03:31.563Z",
+  "base_commit": "96fea0514210558f4cbdf929e7396e2dc7e4c184",
   "disposition": "advance",
-  "priority": "Track B Paper I: adversarial whole-step Wilson review and nonreflected compact-group scope",
-  "summary": "Reconstructed the original-period homogeneous cutoff moment without any positive kinetic half-kernel. It gives absolute upper bounds at unequal compact-group cuts, with a matching averaged hard-submask lower and no general fixed-word lower.",
-  "verification": "Primary theorem/observable comparison and separate internal derivation. Exact checks: 49125 unequal trace cases, 90 homogeneous identities/order checks, 48 finite layer averages, one negative history, 49152 tile placements. Not independent external review.",
+  "priority": "Track A C/D1: weak-coupling local magnetic moment budgets in the finite Wilson comparison",
+  "summary": "Bounded coupling-integrated centered slice and half-path magnetic moments for the actual weak-coupling Wilson law using the count of deformed faces; the half-path retains correlated seam means. Inserts into the original-period resolved comparison without a global transfer norm.",
+  "verification": "Analytic original-Gibbs convexity plus two exact trace/path comparisons. 2,016 single-slice and 2,016 half-path arithmetic checks, 1,680 noncommuting instances, 120 curvature checks, 24 pointwise countercontrols. No external referee or full physics simulation.",
   "blockers": [
-    "Scientific priority and external referee unresolved; arbitrary fixed hard words do not inherit the averaged lower.",
-    "Track A normalized weak-coupling neutral response, inverse-5/2 moment and common threshold still open."
+    "No decay in spatial separation, no pointwise coupling bound, and no physical normalized stress or qualified reference shell budget.",
+    "Inverse-5/2, null exclusion and common continuum threshold remain open."
   ],
-  "next_step": "Return to the actual resolved neutral magnetic response at weak coupling; exploit the new compact-group blank-time bound only if its complete normalized source conditions are paid.",
+  "next_step": "Use the exact remote half path with its original source in a distance-sensitive inequality; do not infer the missing conditional/exterior cancellation from average magnetic thermometry.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ROOT-FREE-UNEQUAL-COMPACT-SEAMS-2026-12-12.md",
-    "continuation/manuscript-partial-color/PAPER-I-ROOT-FREE-REFEREE-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-root-free-unequal.mjs"
+    "continuation/2026-12-12-wilson-integrated-magnetic-thermometry.md",
+    "continuation/verify-wilson-integrated-magnetic-thermometry.mjs"
   ]
 }
