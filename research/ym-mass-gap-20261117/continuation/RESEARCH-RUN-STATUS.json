@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T03:00:34.497Z",
-  "finished_utc": "2026-12-12T03:04:58.466Z",
-  "base_commit": "f7a44f8770a0a160e15bac4e0386d89f1c915af3",
+  "started_utc": "2026-12-12T03:14:57.101Z",
+  "finished_utc": "2026-12-12T03:18:44.177Z",
+  "base_commit": "ea817ac8d12a4de881ec61da5d3a9965af70d804",
   "disposition": "advance",
-  "priority": "Track B Paper II: separate physical descent audit and exact asymmetric two-center ranks",
-  "summary": "Reconstructed the equal-label ten-cut proof's true polynomial collision steps. Proved exact unequal eight-spoke and qualified ninth-cut ranks with leafwise center choices and unequal mixed jets, plus the central increment after a qualified chord. A genuine unequal example has eight/nine ranks 217/234 and ten rank 247 for the specified chord; no general unequal ten-cut formula.",
-  "verification": "Independent characteristic-zero center-degree, unequal coalescence and central-divisor proof; separate six-slot Clebsch–Gordan coefficient fixtures, including physical ranks 35 and 278 at exceptional equal-label boundaries. Classical attribution checked; internal review only.",
+  "priority": "Track A C/D1: physical normalized finite Wilson seam comparison with actual centered moments",
+  "summary": "Proved a finite original-period compact Wilson shell comparison paid by thermal centered seam moments instead of pointwise tilt size. Actual native bare plaquette tails pay a bounded-strength spatial-average tilt at O(1/beta) at fixed physical scales with a true original separated source budget. No improved reference shell or ambient decay is inferred.",
+  "verification": "Exact regularized polar log derivative, literal signed-mark normalization, normalized Schatten/Duhamel proof and actual all-field seam tail. 234 separate finite positive-kernel, Fourier and rare-guard checks; not a 4D simulation or external referee.",
   "blockers": [
-    "Generic unequal ten-cut chord intersection, full mixed family and quantitative frame remain open.",
-    "Scientific priority and external review not established; no change in stress inverse moment or mass-gap status."
+    "Actual interacting reference shell, complete shared exterior suppression and an original weighted right guard as physical period grows are still unpaid.",
+    "Inverse-5/2, exact null exclusion and common dense physical threshold remain open."
   ],
-  "next_step": "Continue Track A on actual normalized physical-scale neutral dynamics. For Paper II, test the genuine asymmetric chord endpoint and Hessian-free frame obstructions, not just finite rank numerics.",
+  "next_step": "Find a true energy-difference-localized guard estimate or an interacting physical reference that actually lowers the neutral shell without an unpaid centered seam cost.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/TWO-CENTER-ASYMMETRIC-DESCENT-INTERNAL-REVIEW-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-unequal-two-center-invariant-tensor.mjs"
+    "continuation/2026-12-12-wilson-four-seam-thermal-debit.md",
+    "continuation/verify-wilson-four-seam-thermal-debit.mjs"
   ]
 }
