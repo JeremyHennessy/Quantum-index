@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T22:59:46Z",
-  "finished_utc": "2026-12-12T23:03:51Z",
-  "base_commit": "a0230757899eb6c33492c08e294c70e3cf53efab",
+  "started_utc": "2026-12-12T23:15:29Z",
+  "finished_utc": "2026-12-12T23:18:14Z",
+  "base_commit": "77db68653d0f8594fb6e26550e45ad9ed1115e82",
   "disposition": "advance",
-  "priority": "Track B B2 — original polynomial overlap descent at the first non-direct boundary",
-  "summary": "Primitive residue divisibility extends physical pair-overlap exactness to n=3q+1 for all positive q and a genuinely unequal carrier family. At zero cutoff there is exactly one extra overlap class for subfamilies with all eight spokes. New exact augmented defects at (4,1) and (7,2) use distinct preexisting physical sum ranks.",
-  "verification": "Characteristic-zero proof with independent residue, collision, degree and original-bracket coefficient checks, including 1,024 full boundary masks at q=0 and two physical unequal ranks. Internally verified only; priority and complete referee open.",
+  "priority": "Track A C/D1 — amplify the original signed cell only after paying the complete Euclidean high-harmonic tail",
+  "summary": "A quantitative original-period tail bound permits polynomial source amplification at fixed physical spatial separation with an explicit logarithmic physical-frequency cutoff. Low and static harmonics are retained. Exact soft positive and retained-exterior controls exclude promoting the tail bound to inverse spectral control.",
+  "verification": "Weighted original-period spectral derivation, scaled Laplace bound and Parseval, with 1,135 reproducible finite checks including independent quadrature and full Ising enumeration. Internal only; no original continuum source identification or external review.",
   "blockers": [
-    "Pair-overlap results do not give growing-cutoff sum rank or physical energies.",
-    "Track A absolute normalized fixed-scale low-energy trace bound and common positive threshold remain open."
+    "The actual normalized low and static interacting exterior response at original coupling remains uncontrolled.",
+    "The calibrated inverse-5/2 moment, physical spectral null exclusion, and dense common threshold remain unpaid."
   ],
-  "next_step": "Return to Track A's unscreened magnetic/exterior response in a resolved physical window; for Track B multiple primitive residue directions require a new cancellation mechanism.",
+  "next_step": "Pivot away from further high harmonics: target an original-coupling source-weighted upper for the retained two-seam zero-harmonic or actual near-zero physical response.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-RESIDUE-OVERLAP-BOUNDARY-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-residue-overlap-boundary.mjs"
+    "continuation/2026-12-12-wilson-normalized-matsubara-tail.md",
+    "continuation/verify-wilson-normalized-matsubara-tail.mjs"
   ]
 }
