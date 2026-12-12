@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T15:10:56Z",
-  "finished_utc": "2026-12-12T15:32:06Z",
-  "base_commit": "bf46f78820e2b36214edf79b72992f6cf2c90dc8",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — original-period nonzero Euclidean-time correlation at fixed physical separation",
-  "summary": "Exact KMS Laplace orientation plus coarse physical commutator and uniform cell derivative bounds give summable spatial control of the full nonzero Euclidean-time covariance at bounded physical period. Zero harmonic, density normalization and vacuum limits remain outside scope.",
-  "verification": "Reconciled concurrent manuscript-only history before writing. Independently verified 120 Lehmann orientations, 140 resonant convolution and 140 frequency-band cases and distinguished Maxwell static magnetic response.",
+  "started_utc": "2026-12-12T15:38:44Z",
+  "finished_utc": "2026-12-12T15:40:30Z",
+  "base_commit": "ae0d49e4bf05586de543fb7ed5fe7d93da506313",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — short normalization-preserving clock changes cannot pay the original static covariance",
+  "summary": "An exact thermal boundary identity and the real physical outer-cone commutator prove separated zero-time-harmonic invariance under local time derivatives and superpolynomial stability under short normalized signed real-time reweighting, even with polynomial source prefactors.",
+  "verification": "Checked true Gibbs boundary orientation, two-ordering spatial separation, and 75 two-site derivative, 225 signed clocks, and 45 physical margin fixtures. The toy also shows unrestricted long reweighting can change the coefficient.",
   "blockers": [
-    "The time-average includes genuinely small positive Bohr pairs, not only plateau. No renormalized physical stress, vacuum decay, inverse-5/2 moment or common positive threshold is established."
+    "No bound on the untreated static covariance, cooling limit, normalized low-energy stress, inverse-5/2 moment or common threshold."
   ],
-  "next_step": "Target the actual time-averaged connected spatial response, or a signed source-weighted estimate that survives cooling rather than repeatedly paying nonzero Matsubara sectors.",
+  "next_step": "Pivot from short clocks to direct original spatial static covariance under source-weighted retained exterior dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-nonzero-matsubara-screen.md",
-    "continuation/verify-wilson-nonzero-matsubara-screen.mjs"
+    "continuation/2026-12-12-wilson-static-short-clock.md",
+    "continuation/verify-wilson-static-short-clock.mjs"
   ]
 }
