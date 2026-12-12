@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T06:14:46Z",
-  "finished_utc": "2026-12-12T06:19:07Z",
-  "base_commit": "4bda7d0f74cba2eb697c1078038743c1b0217f22",
+  "started_utc": "2026-12-12T06:30:33Z",
+  "finished_utc": "2026-12-12T06:34:13Z",
+  "base_commit": "1b2f99e49d9e81ffbc005138e7fa37a21fd584f3",
   "disposition": "advance",
-  "priority": "Track A D1 — unchanged-law absolute thermal Wilson light-front estimate",
-  "summary": "Proved O(delta) absolute positive timelike mass and exclusion of an annular null atom for bounded local marks in time-refined spatially fixed SU(2) Wilson with a strict subluminal physical commutator cone; full original finite-period normalization and common hot energies retained.",
-  "verification": "Reconstructed norm-resolvent/trace passage, actual Gauss restriction, KMS reversal and annular spatial periodization. Checked 4,431 edge and 4,431 face incidences, 70,896 midpoint metric cases, 2,304 Gibbs pairs, 320 Fourier clocks and 56 exact shell-width controls. Internal analytic and fixture checks, not simulation or external review.",
+  "priority": "Track A D1 — original Wilson electric guard and full Hamiltonian light-front source",
+  "summary": "A physical-duration angular guard pays the true local electric label tail uniformly in volume and original period. The actual unbounded electric/magnetic Hamiltonian density then has a source-weighted real-time cone and O(delta) original thermal timelike mass with no annular null atom in the same strictly subluminal anisotropic comparison.",
+  "verification": "Independently reconstructed entire-kernel rotation, exact same-period Schatten argument, capped axis average, original discrete logarithmic mark, and distance-dependent thermal approximation. Checked 400 exact quaternion rotations, 6,724 period allocations, 516 compact weight sums, 840 even traces, 138 derivative quadratures and 1,205 cone debit checks. Not a physical simulation or independent peer review.",
   "blockers": [
-    "Strict speed margin and bounded local marks do not cover the complete calibrated stress under isotropic spatial refinement.",
-    "Actual inverse-5/2 moment, ambient retained exterior covariance and dense-family mass threshold remain open."
+    "Neither the strict speed margin nor the complete physically calibrated source and its normalization are proved for isotropic spatial refinement.",
+    "Actual inverse-5/2 moment, ambient retained exterior covariance, true null exclusion and dense-family mass threshold remain open."
   ],
-  "next_step": "Seek a source-specific physical stress-commutator bound near the unit light front without requiring a uniform subluminal operator norm cone.",
+  "next_step": "Return to source-weighted decay at the actual isotropic front; allocate the next Track B batch to the named Paper I proof dependency and priority reconstruction rather than widening this comparison.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-commutator-light-front.md",
-    "continuation/verify-wilson-commutator-light-front.mjs"
+    "continuation/2026-12-12-wilson-electric-guard-light-front.md",
+    "continuation/verify-wilson-electric-guard-light-front.mjs"
   ]
 }
