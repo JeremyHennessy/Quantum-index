@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T13:45:24Z",
-  "finished_utc": "2026-12-12T13:54:15Z",
-  "base_commit": "3b37271ae78f9448c1e61dcda6aea90bb2652913",
+  "started_utc": "2026-12-12T14:01:26Z",
+  "finished_utc": "2026-12-12T14:15:54Z",
+  "base_commit": "16d71a10824aafdb7a0ed3f07c023e68bfab8c37",
   "disposition": "advance",
-  "priority": "Track A D1 — local rare magnetic occupation in the original Wilson time block",
-  "summary": "Four-direction site reflection and Gauss-projected pressure give a local exponential tail at natural cell units for one native time-averaged spatial plaquette on qualified dyadic tori. Unlike the previous first moment this also pays fourth moments and long-duration rare fields.",
-  "verification": "Analytic site-plane split, dyadic Schwarz dissemination, homogeneous pressure ratio and exact piecewise time-transfer limit; 12 period choices, 192 interior tilings, 1,538 dyadic duplications, 36 independent conditional site-reflection and 24 normalized dissemination checks.",
+  "priority": "Track B Paper I — adversarial originality test of the qualitative adjacent partial-cut high tail",
+  "summary": "Full Gauss gave two locally qualifying ordinary links per high cut. Hall chooses one distinct link per vertex, proving the qualitative adjacent proper-cut tail follows from a true joint ordinary midpoint bound, not from single-link data. Preserved explicit direct-cut and low-window distinctions.",
+  "verification": "Read Draper–Gupta §3 seam and Fang–Tong spectral-window primary results. Checked exact ambient Casimir and Schatten order plus 14,872 qualifying matching cases, 79,640 Hall subset counts and 9,906 cases with potential shared witness links.",
   "blockers": [
-    "Instantaneous and concentrated endpoint magnetic tails, original signed stress normalization, simultaneous isotropic limits, retained low-energy weight, inverse-5/2 moment and dense threshold remain open."
+    "Exact priority of the explicit cut debit and low-window reflected theorem remains unresolved; frozen manuscript readiness B. No mass-gap implication."
   ],
-  "next_step": "Test whether a short-time occupation estimate can control actual marked endpoints or be used without changing normalization in the original signed body; the Jensen direction forbids assuming a slice bound.",
+  "next_step": "Return to Track A absolute retained stress signal or prove a genuine local endpoint bound; keep the Track B priority focus on exact reflected constants and the low proper-subset comparison that distinct high witnesses cannot reproduce.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-magnetic-time-block-tail.md",
-    "continuation/verify-wilson-magnetic-time-block-tail.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-PROPER-CUT-DISTINCT-WITNESS-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-proper-cut-distinct-witness.mjs"
   ]
 }
