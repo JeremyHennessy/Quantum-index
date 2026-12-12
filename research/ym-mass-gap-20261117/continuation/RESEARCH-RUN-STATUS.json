@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T16:00:21Z",
-  "finished_utc": "2026-12-12T16:02:16Z",
-  "base_commit": "adce4cc4ddf732986760c3f2a779e22b82f41957",
+  "started_utc": "2026-12-12T16:15:11Z",
+  "finished_utc": "2026-12-12T16:18:20Z",
+  "base_commit": "e6446dbbd635b1f0842b4f056a371c93c9de5e64",
   "disposition": "advance",
-  "priority": "Track A B/C — source-weighted exceptional magnetic paths at fixed physical distance",
-  "summary": "The exact all-box endpoint moment before the spatial root gives joint same-time magnetic tail bounds and an exponential physical path debit for severe face prices in the original interacting ensemble. Absolute local magnetic products weighted by this event are suppressed.",
-  "verification": "Reconstructed whole spatial mask occupation and gauge-aligned motion comparisons without marginal independence, global chessboard norm and coloring; ran 153,600 strict face/tile cases, 153,600 degree cases and 48 path budget checks.",
+  "priority": "Track B B1 — consolidate original-period Wilson low-cut normalization and compare truncation scope",
+  "summary": "The whole-step compact Wilson absolute upper at unequal placements needs no hard temporal pressure guard. A full-volume periodic quotient and fractional weakening produce effective cutoff scale beta/(1+log(2+beta)/V), with the sharp inherited scale at bounded full-volume pressure.",
+  "verification": "Independently reconstructed the periodic Haar coordinates and explicit normalization, checked 4,900 noncommutative word identities, 2,268 exact counting and exponent cases, and 18 pressure regimes. Rechecked Draper–Gupta (42)–(54) and Fang–Tong Definition 1 and Theorems 1–2 against the actual midpoint and window.",
   "blockers": [
-    "Typical low-curvature correlated neutral propagation and actual time-averaged mixed stress are not controlled; no normalized physical inverse-5/2 moment or common threshold."
+    "No matching lower at unbounded pressure, arbitrary positive or signed source estimate, external scientific priority, or physical mass gap."
   ],
-  "next_step": "Address the retained low-curvature field rather than optimize the already-paid exceptional paths; test a genuinely interacting neutral suppression mechanism.",
+  "next_step": "Resume Track A on the actual interacting typical retained neutral source; consolidate the finite-regulator Paper I scope for separate review.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-rare-magnetic-paths.md",
-    "continuation/verify-wilson-rare-magnetic-paths.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-PERIODIC-PRESSURE-REMOVAL-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-periodic-pressure-removal.mjs"
   ]
 }
