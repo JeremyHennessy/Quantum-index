@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T21:45:36Z",
-  "finished_utc": "2026-12-12T21:50:13Z",
-  "base_commit": "d4cca6f163b66fcbd0d5456e1bb071676d7611a2",
+  "started_utc": "2026-12-12T22:00:21Z",
+  "finished_utc": "2026-12-12T22:04:37Z",
+  "base_commit": "4df1b3c4601582305bf0d1940981a38b635038dc",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual signed source and localized electric correction on matched weak-clock anchors",
-  "summary": "For the complete signed Wilson source, the matched-anchor electric correction and localization tail cost gamma*ell/kappa after the exact free contact. The retained magnetic difference at nonzero axial momentum remains even for prescribed fields with plaquette action of order one over kappa*gamma.",
-  "verification": "Original compact bridge inversion and anti-development, two parity gains in the unbounded electric tag, explicit rooted cluster bound and original plaquette Fourier form factor. 105 zero Ito-contraction, 420 quaternion parity, 60 score-budget, 16 torus Fourier and four compact heat-contact checks.",
+  "priority": "Track A C/D1 — original Wilson short-chord population and source-weighted physical-window comparison",
+  "summary": "Proved joint Gaussian-scale chord tails in the unchanged Gauss-closed interacting law and a full electric-insertion replacement by its off-diagonal free rotor score on the exact interacting kernel. Balanced dressing retains both original physical energy legs and yields absolute total-variation approximation on every finite-regulator frequency window.",
+  "verification": "Single-link conditional proof without independent Wilson links, compact heat bound including the antipode, both Schur directions, exact signed two-leg normalization and relative original heat trace. 512 independent heat/derivative comparisons, 76 compact thermal checks, 96 weighted tail checks, 600 balanced matrix checks, 900 band checks and 600 heat-budget checks.",
   "blockers": [
-    "Matched endpoint fields only; no uniform stationary weight for the open witness neighborhoods. No quantitative nonlocal retained covariance, original low Bohr bound, continuum normalization, inverse-5/2 moment or common physical gap."
+    "Absolute spectral approximation does not bound the retained low positive weight or the inverse-5/2 moment.",
+    "The interacting signed covariance at fixed physical separation, simultaneous isotropic continuum limit, physical null exclusion and common dense-state gap are open."
   ],
-  "next_step": "Extend the exact signed electric control to the source-weighted interacting near-diagonal population and attack separated retained neutral covariance rather than worst-case retiming.",
+  "next_step": "Attack the retained interacting signed electric-chord and magnetic covariance or physical low positive Bohr band beyond the Ward budget, not a further absolute short-time approximation.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-diagonal-source-retention.md",
-    "continuation/verify-wilson-diagonal-source-retention.mjs"
+    "continuation/2026-12-12-wilson-typical-chord-source.md",
+    "continuation/verify-wilson-typical-chord-source.mjs"
   ]
 }
