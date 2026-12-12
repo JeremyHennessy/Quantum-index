@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T22:15:40Z",
-  "finished_utc": "2026-12-12T22:18:07Z",
-  "base_commit": "dc3c9da42d62306e0dc49edd4ed1ff53b40110c4",
+  "started_utc": "2026-12-12T22:30:14Z",
+  "finished_utc": "2026-12-12T22:34:49Z",
+  "base_commit": "78f9e03e46054148ba6ff6c02151ffa6c0d14937",
   "disposition": "advance",
-  "priority": "Track B B2 — analytic referee of the original ten-cut overlap dependency",
-  "summary": "Established that every pair-overlap syzygy is a sum of the two perfect-matching boundaries for all subfamilies at n≥3q+2 and under explicit unequal caps. The independent physical rank table then certifies new extra-relation dimensions 1, 7 and 28 at grades (3,0), (5,1), (8,2).",
-  "verification": "Direct original polynomial factor division, apolar degree-cap pruning and exact signed triangle reconstruction. Verified 1024 subfamily masks, 246 three-family cap instances and four clean original-bracket lower ranks independently against the exact integer upper ledger; exact source dependency comparison is included.",
+  "priority": "Track A C/D1 — actual opposite-edge quantum current and signed magnetic window",
+  "summary": "The exact divergence-free quantum current kills its own plaquette trace but acts on touching plaquettes. The original interacting Gibbs current has uniform cell-unit control; it gives a quantitative near-rest window relation. At zero spatial momentum and every nonzero physical frequency the signed source has exactly four times the magnetic weight, not sign cancellation.",
+  "verification": "Original Haar integration by parts, exact opposite-edge Fourier factors, both endpoint and balanced Plancherel, and a soft oscillator negative control. Reran 2880 quaternion, 288 tangency, 20 touching, 780 Fourier, 315 spectral and 30 oscillator checks.",
   "blockers": [
-    "The full physical sum and the larger-cutoff surplus mechanism do not follow from pair-overlap exactness.",
-    "Full integrated paper review and theorem-level originality remain unresolved; the primary infrared/mass-gap obligations remain open."
+    "The retained magnetic weight and actual current's physical near-null window are unbounded by this method.",
+    "The calibrated inverse-5/2 moment, fixed-separation neutral covariance, continuum null exclusion and dense-family threshold remain open."
   ],
-  "next_step": "Return to Track A and bound the retained signed electric-chord/magnetic covariance or low positive Bohr weight beyond the Ward budget. On the next B2 batch target an analytic growing-grade surplus description rather than sample ranks.",
+  "next_step": "Leave local current envelopes behind; seek a genuine interacting near-shell bound on the nonzero touching-plaquette current or on the surviving magnetic propagation beyond the Ward budget.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ANALYTIC-OVERLAP-PRUNING-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-overlap-pruning.mjs"
+    "continuation/2026-12-12-wilson-opposite-edge-thermal-current.md",
+    "continuation/verify-wilson-opposite-edge-thermal-current.mjs"
   ]
 }
