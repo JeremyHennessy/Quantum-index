@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T04:00:38Z",
-  "finished_utc": "2026-12-12T04:06:19Z",
-  "base_commit": "8502655db9f7eb43be268220093695c633333bfc",
+  "started_utc": "2026-12-12T04:15:01Z",
+  "finished_utc": "2026-12-12T04:21:23Z",
+  "base_commit": "d15c142d054d225a1c44aebb56b5d550ef48cfde",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual original-period source-weighted Wilson seam clock",
-  "summary": "Proved a true polar seam bound at one microscopic step in the interacting isotropic Wilson law on qualified pages. The cold tested clock contribution and all anchor derivatives are paid at O(1/beta) for bounded aM and tau*delta bounded below; the arbitrary short right guard is unchanged. The hot tested contribution survives and no absolute infrared upper or mass gap follows.",
-  "verification": "Independent Hansen–Pedersen and resolvent proofs of the coarse-root operator bound; 4,800 exact rational resolvent cases, 448 each for fractional roots, seam weights and thin clock checks, 2,240 real-time phases and 64 gapped spectator controls. Native one-face pressure and complete signed original normalization rechecked. Internal verification only.",
+  "priority": "Track A C/D1 — KMS localization of the all-energy crossed Wilson clock",
+  "summary": "Derived an exact original-period formula converting the two seam-clock midpoint traces for a bounded slice word into true real-time source commutators, with only logarithmic short-guard cost. It gives a connected temporal Hamiltonian volume bound including all absolute energies for qualified Fourier marks. It does not bound the isotropic stress, anchor covariance or absolute infrared weight.",
+  "verification": "7,425 exact two-mark matrix entries (2,805 zero-frequency), 1,440 exact multi-insertion rows, 81 independent complex Fourier integrals and 45 guard/moment checks. Analytic compact spectral limit and finite-range locality in the actual temporal Hamiltonian verified internally.",
   "blockers": [
-    "A source-local bound on the unweighted hot tested response (and the original separated source norm through the limit) is not available without additional interacting estimates.",
-    "No stronger absolute timelike shell bound, inverse-5/2 moment, null exclusion, dense-family threshold, or continuum construction."
+    "Native temporal/kinetic stress insertions need a source-weighted KMS representation and actual isotropic Wilson-log commutator control.",
+    "The separated source budget, anchor covariance, absolute near-cone response, missing inverse moment and common threshold remain open."
   ],
-  "next_step": "Use the signed crossed form or a local-energy substitute for the one-step source weight to control the actual hot tested remainder without charging disjoint or distant spectators, then bound the absolute native response.",
+  "next_step": "Apply the thermal word cancellation to the actual electric/temporal kinetic insertion while preserving the full signed stress and original source moments; then test the isotropic real-time commutators instead of an absolute Gibbs energy cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-microscopic-source-clock.md",
-    "continuation/verify-wilson-microscopic-source-clock.mjs"
+    "continuation/2026-12-12-wilson-kms-crossed-seam.md",
+    "continuation/verify-wilson-kms-crossed-seam.mjs"
   ]
 }
