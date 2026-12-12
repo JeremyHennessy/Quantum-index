@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T12:30:47Z",
-  "finished_utc": "2026-12-12T12:33:29Z",
-  "base_commit": "9eb7c187a88cc48087c3c3ccd62d097f24191011",
+  "started_utc": "2026-12-12T12:45:08Z",
+  "finished_utc": "2026-12-12T13:00:54Z",
+  "base_commit": "e4c80a3f97c1360150c9432c83fca1f5940c5e96",
   "disposition": "advance",
-  "priority": "Track B — jointly suppress high partial Casimirs in an original compact Wilson period",
-  "summary": "Extended the joint high-tail and large-window retention comparison to proper partial-color cuts in connected compact matrix groups, with adjacent stars at opposite ends of shared links, using a Casimir Jensen filter and same-source full-step complex debit. One-time marginal and repeated reflected hard word retain distinct exponents.",
-  "verification": "Exact group-action, centralization, two-rotation Taylor, positive environment and reflected trace derivations; 960 compact shared-face cases, 960 budgets, 237 representation Jensen and 133 Legendre-rate tests; direct review of split-site and real-time prior scopes.",
+  "priority": "Track A D1 — physical Bohr-band multiplier and exact Wilson opposite-leg obstruction",
+  "summary": "Fixed physical difference filtering on a complete bounded source pays its original Gibbs multiplier norm with all common energies and preserves its plateau. In the actual interacting compact two-plaquette Hamiltonian control, two high opposite differences give a fixed low positive total difference; a leg-by-leg filter loses that actual transition.",
+  "verification": "Fourier/Duhamel/window proof on original physical transfer, exact singlet products. Checked 228 pair gap identities, 63 finite two-loop perturbation cases and 315 modular-band fixtures.",
   "blockers": [
-    "No new general-group low-cut upper, signed/nonreflected extension, physical energy control, independent outside review or established priority. Track A mass-gap obligations remain open."
+    "No bound on the original signed on-front amplitude or uniform spatial refinement; absolute low-energy Wilson trace and mass gap remain open."
   ],
-  "next_step": "Return to Track A and use a direct signed source or same-period spectral estimate for the surviving neutral response; in the manuscript verify compact-group high/low scope independently.",
+  "next_step": "Pay the high opposite-frequency intermediate contributions in the complete original source, or prove an actual interacting near-front estimate without per-leg deletion.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-COMPACT-JOINT-HIGH-CASIMIR-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-compact-joint-high-casimir-2026-12-12.mjs",
-    "continuation/manuscript-partial-color/LITERATURE.md"
+    "continuation/2026-12-12-wilson-bohr-leg-filter-obstruction.md",
+    "continuation/verify-wilson-bohr-leg-filter-obstruction.mjs"
   ]
 }
