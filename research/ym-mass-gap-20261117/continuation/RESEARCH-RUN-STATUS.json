@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T01:00:46.888Z",
-  "finished_utc": "2026-12-12T01:03:31.563Z",
-  "base_commit": "96fea0514210558f4cbdf929e7396e2dc7e4c184",
-  "disposition": "advance",
-  "priority": "Track A C/D1: weak-coupling local magnetic moment budgets in the finite Wilson comparison",
-  "summary": "Bounded coupling-integrated centered slice and half-path magnetic moments for the actual weak-coupling Wilson law using the count of deformed faces; the half-path retains correlated seam means. Inserts into the original-period resolved comparison without a global transfer norm.",
-  "verification": "Analytic original-Gibbs convexity plus two exact trace/path comparisons. 2,016 single-slice and 2,016 half-path arithmetic checks, 1,680 noncommuting instances, 120 curvature checks, 24 pointwise countercontrols. No external referee or full physics simulation.",
+  "started_utc": "2026-12-12T01:14:39.374Z",
+  "finished_utc": "2026-12-12T01:17:27.060Z",
+  "base_commit": "eb5a32bdc906bed81dad873e31daa7be72077ab8",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: physical normalization of the surviving neutral exterior signal",
+  "summary": "Computed the positive fixed-area physical covariance from actual two-seam conditional means in the compact 2D SU(2) Wilson law. Exact local factorization and O(a^4) bare thermal covariance do not imply negligible physically normalized covariance. The entire comparator signal is static and is removed by exact plateau subtraction.",
+  "verification": "Analytical all-index character and probability kernel bounds; 60 direct two-seam Haar quadrature moments against the character trace, 400 character inner products, 160 derivative checks, 320 ratio steps and four ordered-area controls. Floating-point fixtures are not external verification.",
   "blockers": [
-    "No decay in spatial separation, no pointwise coupling bound, and no physical normalized stress or qualified reference shell budget.",
-    "Inverse-5/2, null exclusion and common continuum threshold remain open."
+    "Does not control the original four-dimensional interacting off-diagonal magnetic signal, inverse-5/2 stress moment, null exclusion or common dense-family threshold."
   ],
-  "next_step": "Use the exact remote half path with its original source in a distance-sensitive inequality; do not infer the missing conditional/exterior cancellation from average magnetic thermometry.",
+  "next_step": "Test a bound directly on signed off-diagonal magnetic transitions in the original period, using the separate static and dynamic source pieces; do not increase the precision of microscopic absolute estimates as a substitute.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-integrated-magnetic-thermometry.md",
-    "continuation/verify-wilson-integrated-magnetic-thermometry.mjs"
+    "continuation/2026-12-12-wilson-fixed-area-neutral-plateau.md",
+    "continuation/verify-wilson-fixed-area-neutral-plateau.mjs"
   ]
 }
