@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T19:45:41Z",
-  "finished_utc": "2026-12-12T19:49:14Z",
-  "base_commit": "8804c2184de8228fcd25673009e4432961bdc61c",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — actual retained exterior mean in the original Wilson law",
-  "summary": "One dense face-disjoint layer has a two-sided, source-weighted original-law auxiliary resolvent bound using the unchanged interacting marginal. All conditional innovations are paid in the same form. A genuine gauge-invariant compact six-staple cancellation disproves dropping the mobility debit pointwise.",
-  "verification": "Conditional score and exact product form, gauge covariance, direct-integral resolvent and low-band min-max checked analytically. Independent original-gradient fixtures: 1728 form, 6912 resolvent, 1728 projection, 18 Haar and 15 soft-neutral controls. Main and frozen manuscript unchanged.",
+  "started_utc": "2026-12-12T19:59:56Z",
+  "finished_utc": "2026-12-12T20:05:17Z",
+  "base_commit": "0ffac2151f9ac35acd3236d11e9ead0f2dfd9f5e",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — physical normalization of the actual retained Wilson source",
+  "summary": "The complete original local retained mean has thermal variance of order beta^-2, energy at most C beta^-2, and a one-power positive resolvent floor even after bounded contact changes. This falsifies gaining the missing time powers by optimizing its unchanged retained current, not decay of the true physical band.",
+  "verification": "Independent two-sided tree-gauge Haar transport and exact Gibbs density ratio; nonzero coherent quadratic of the calibrated scalar and exact bounded-contact cancellation. Fixture passed 96 compact transports, 96 gauge actions, 32 contact checks. Main and frozen manuscript unchanged.",
   "blockers": [
-    "No small normalized retained current or absolute physical stress-band estimate.",
+    "No sign-sensitive physical low-energy upper; finite source b not bounded below here.",
     "The positive inverse-5/2 moment, scalar null exclusion and dense-family gap remain open."
   ],
-  "next_step": "Attempt an actual signed normalized retained-current estimate, or direct physical transfer suppression when the marginal bound cannot pay that source. Preserve the unchanged exterior and all thermal energies.",
+  "next_step": "Pivot from first-resolvent/current optimization to a genuine original-period signed frequency-band or exact band-pass estimate of the surviving physical weight, without dropping common energies or a source tail.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-weighted-retained-resolvent.md",
-    "continuation/verify-wilson-weighted-retained-resolvent.mjs"
+    "continuation/2026-12-12-wilson-retained-scalar-transport-floor.md",
+    "continuation/verify-wilson-retained-scalar-transport-floor.mjs"
   ]
 }
