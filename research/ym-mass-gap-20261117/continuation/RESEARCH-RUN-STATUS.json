@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T14:21:45Z",
-  "finished_utc": "2026-12-12T14:24:05Z",
-  "base_commit": "bc303583f5f4c00553692808cb17de2caa531bee",
+  "started_utc": "2026-12-12T14:30:40Z",
+  "finished_utc": "2026-12-12T14:44:44Z",
+  "base_commit": "9061f8216f2fe86fe7bc93731c9b3fb7b0bb5d1c",
   "disposition": "advance",
-  "priority": "Track A D1 — actual instantaneous magnetic tail and complete signed cell source norm",
-  "summary": "A spatially disseminated gauge-aligned motion comparison pays the actual time endpoint from the prior block occupation tail. Electric and magnetic signed local Hamiltonian cell terms now have spatially uniform fixed-time Gibbs S4 bounds after time refinement on the qualified tori.",
-  "verification": "Audited physical Gauss gluing, single-interval kinetic broadening using sharp SU(2) heat, actual relative original heat debit and positive Jensen direction. Verified 2,400 endpoint, 9,600 gauge-distance, 336 heat-envelope, 70 period and 1,000 trace-contraction checks.",
+  "priority": "Track A D1 — mixed electric–magnetic cell commutators and uniform ultraviolet Bohr omission",
+  "summary": "Normal ordering the squared native mixed words, not improperly multiplying thermal norms, gives uniform fixed-order cell-clock derivatives of the full local signed Hamiltonian source. The two-leg omission is now uniform at physical cutoff Λ/ℓ on qualified tori after time refinement.",
+  "verification": "Independently reviewed noncommuting gauge differential algebra, raw Gauss trace domain, pure electric representation block bound and weighted operator contraction. Ran 3,822 integer word, 126 scale and 4,689 exact external-band split checks.",
   "blockers": [
-    "Physical stress-density normalization and a source-specific transported/connected low-energy estimate remain unresolved. No simultaneous isotropic refinement, inverse-5/2 moment or dense-family threshold."
+    "No uniform fixed physical frequency cost; retained infrared weight, physical stress normalization, simultaneous isotropic refinement, inverse-5/2 moment and common threshold are open."
   ],
-  "next_step": "Derive weak-coupling-uniform dimensionless mixed electric–magnetic commutator moments from the new joint cell control, or pivot to a genuinely physical signed source estimate if local ultraviolet budgets cannot be converted.",
+  "next_step": "Treat local ultraviolet derivative control as paid. Test a genuinely connected retained signed stress weight at fixed physical separation; do not extrapolate the cell-clock factor to a physical cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-magnetic-endpoint-bridge.md",
-    "continuation/verify-wilson-magnetic-endpoint-bridge.mjs"
+    "continuation/2026-12-12-wilson-mixed-cell-derivatives.md",
+    "continuation/verify-wilson-mixed-cell-derivatives.mjs"
   ]
 }
