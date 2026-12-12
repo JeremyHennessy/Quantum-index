@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T22:30:14Z",
-  "finished_utc": "2026-12-12T22:34:49Z",
-  "base_commit": "78f9e03e46054148ba6ff6c02151ffa6c0d14937",
+  "started_utc": "2026-12-12T22:45:42Z",
+  "finished_utc": "2026-12-12T22:49:43Z",
+  "base_commit": "0ae9ea122957012822d28591241685a8602d97e2",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual opposite-edge quantum current and signed magnetic window",
-  "summary": "The exact divergence-free quantum current kills its own plaquette trace but acts on touching plaquettes. The original interacting Gibbs current has uniform cell-unit control; it gives a quantitative near-rest window relation. At zero spatial momentum and every nonzero physical frequency the signed source has exactly four times the magnetic weight, not sign cancellation.",
-  "verification": "Original Haar integration by parts, exact opposite-edge Fourier factors, both endpoint and balanced Plancherel, and a soft oscillator negative control. Reran 2880 quaternion, 288 tangency, 20 touching, 780 Fourier, 315 spectral and 30 oscillator checks.",
+  "priority": "Track A C/D1 — actual collective magnetic and signed-cell f-sums",
+  "summary": "An actual Wilson collective magnetic first-moment lower and local third-moment upper force nonstatic positive weight. Energy conservation extends the lower to the signed cell at small nonzero spatial momenta, in a cell-frequency band only. Matching moment soft controls rule out a physical infrared inference.",
+  "verification": "5,721 independent algebraic/numerical checks of double commutators, cubic stencils, finite range, conservation, two-moment matching and actual oscillator sums; analytic locality and full-ambient thermal bounds reviewed internally. Not external review or continuum verification.",
   "blockers": [
-    "The retained magnetic weight and actual current's physical near-null window are unbounded by this method.",
-    "The calibrated inverse-5/2 moment, fixed-separation neutral covariance, continuum null exclusion and dense-family threshold remain open."
+    "The upper frequency is O(1/t_*) and diverges in physical units.",
+    "No upper on the resolved unchanged physically normalized stress signal, inverse-5/2 moment, null exclusion or common dense-family spectral threshold."
   ],
-  "next_step": "Leave local current envelopes behind; seek a genuine interacting near-shell bound on the nonzero touching-plaquette current or on the surviving magnetic propagation beyond the Ward budget.",
+  "next_step": "Change mechanism to an actual connected magnetic or multi-plaquette current bound at fixed physical separation in a resolved source-weighted original-period window.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-opposite-edge-thermal-current.md",
-    "continuation/verify-wilson-opposite-edge-thermal-current.mjs"
+    "continuation/2026-12-12-wilson-collective-magnetic-fsum.md",
+    "continuation/verify-wilson-collective-magnetic-fsum.mjs"
   ]
 }
