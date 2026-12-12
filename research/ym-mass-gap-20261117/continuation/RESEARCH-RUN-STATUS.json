@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T23:15:29Z",
-  "finished_utc": "2026-12-12T23:18:14Z",
-  "base_commit": "77db68653d0f8594fb6e26550e45ad9ed1115e82",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — amplify the original signed cell only after paying the complete Euclidean high-harmonic tail",
-  "summary": "A quantitative original-period tail bound permits polynomial source amplification at fixed physical spatial separation with an explicit logarithmic physical-frequency cutoff. Low and static harmonics are retained. Exact soft positive and retained-exterior controls exclude promoting the tail bound to inverse spectral control.",
-  "verification": "Weighted original-period spectral derivation, scaled Laplace bound and Parseval, with 1,135 reproducible finite checks including independent quadrature and full Ising enumeration. Internal only; no original continuum source identification or external review.",
+  "started_utc": "2026-12-12T23:30:36Z",
+  "finished_utc": "2026-12-12T23:33:56Z",
+  "base_commit": "1d3d34ca7da63ebdfaefa8e99e45ac4648ad3632",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — test the locality-plus-vacuum-gap shortcut for original-period retained means and slow positive signed weight",
+  "summary": "One fixed-dimensional bounded-range interacting comparison simultaneously retains long-distance two-seam static covariance and arbitrary positive soft signed-source weight despite a unique uniformly gapped vacuum and strict locality. Plateau deletion or a nonzero momentum condition does not remove its positive line. This does not estimate the actual Wilson law.",
+  "verification": "Exact original thermal trace and spectral calculation, toroidal contour argument and 124,416 finite configuration enumerations plus independent marginal, two-seam and two-leg checks. Internal verification, not an external referee.",
   "blockers": [
-    "The actual normalized low and static interacting exterior response at original coupling remains uncontrolled.",
-    "The calibrated inverse-5/2 moment, physical spectral null exclusion, and dense common threshold remain unpaid."
+    "The actual Wilson low and static interacting exterior response in calibrated physical units remains unbounded.",
+    "The calibrated inverse-5/2 moment, physical null exclusion and dense common threshold remain unpaid."
   ],
-  "next_step": "Pivot away from further high harmonics: target an original-coupling source-weighted upper for the retained two-seam zero-harmonic or actual near-zero physical response.",
+  "next_step": "Do not improve another generic locality or vacuum-gap certificate. Seek a Wilson-specific coupling or curvature estimate for the complete retained neutral source; keep the manuscript track active at its next allocated batch.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-normalized-matsubara-tail.md",
-    "continuation/verify-wilson-normalized-matsubara-tail.mjs"
+    "continuation/2026-12-12-local-gapped-vacuum-neutral-control.md",
+    "continuation/verify-local-gapped-vacuum-neutral-control.mjs"
   ]
 }
