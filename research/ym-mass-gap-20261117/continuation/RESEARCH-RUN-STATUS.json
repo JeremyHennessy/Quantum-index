@@ -1,18 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T01:14:39.374Z",
-  "finished_utc": "2026-12-12T01:17:27.060Z",
-  "base_commit": "eb5a32bdc906bed81dad873e31daa7be72077ab8",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: physical normalization of the surviving neutral exterior signal",
-  "summary": "Computed the positive fixed-area physical covariance from actual two-seam conditional means in the compact 2D SU(2) Wilson law. Exact local factorization and O(a^4) bare thermal covariance do not imply negligible physically normalized covariance. The entire comparator signal is static and is removed by exact plateau subtraction.",
-  "verification": "Analytical all-index character and probability kernel bounds; 60 direct two-seam Haar quadrature moments against the character trace, 400 character inner products, 160 derivative checks, 320 ratio steps and four ordered-area controls. Floating-point fixtures are not external verification.",
+  "started_utc": "2026-12-12T01:30:47.671Z",
+  "finished_utc": "2026-12-12T01:36:56.511Z",
+  "base_commit": "df5d1bf59b040f0fe06caf0971bf2610240a19c5",
+  "disposition": "advance",
+  "priority": "Track A C/D1: native dynamic magnetic band; Track B: critical two-center endpoint elimination",
+  "summary": "Bounded the actual finite Wilson off-diagonal magnetic band by a genuine half-bridge innovation that cancels the entire common seam mean. Obtained a coupling-integrated bare bound. For the manuscript, proved generic chord elimination one grade deeper for q>=2, and certified exact physical ranks at the first two positive cutoff grades.",
+  "verification": "Analytic finite-period Fourier and Wilson convexity arguments, 432 kernel, 36 static, 915 band and 13 explicit finite half-bridge checks. Separate characteristic-zero factor argument; 4,738,699 integer inequalities, 7,259 degree checks, seven local isotypes and two rigorous physical rank certificates. No external referee.",
   "blockers": [
-    "Does not control the original four-dimensional interacting off-diagonal magnetic signal, inverse-5/2 stress moment, null exclusion or common dense-family threshold."
+    "Original physically normalized four-dimensional stress at the exact isotropic coupling, shell-width gain, inverse-5/2, null exclusion and dense-family threshold remain open.",
+    "Global critical physical pole descent for q>=3, full mixed-cut rank, uniform frame and scientific originality unresolved; readiness B."
   ],
-  "next_step": "Test a bound directly on signed off-diagonal magnetic transitions in the original period, using the separate static and dynamic source pieces; do not increase the precision of microscopic absolute estimates as a substitute.",
+  "next_step": "Test an original-law normalised half-bridge innovation using the complete finite-width signed source and either obtain a shell-width rate or isolate a precise obstruction; for the manuscript couple the four same-leaf residues globally.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-fixed-area-neutral-plateau.md",
-    "continuation/verify-wilson-fixed-area-neutral-plateau.mjs"
+    "continuation/2026-12-12-wilson-original-period-magnetic-sine.md",
+    "continuation/verify-wilson-original-period-magnetic-sine.mjs",
+    "continuation/manuscript-partial-color/TWO-CENTER-CRITICAL-ENDPOINT-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-two-center-critical-endpoint.mjs"
   ]
 }
