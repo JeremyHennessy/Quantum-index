@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T19:15:24Z",
-  "finished_utc": "2026-12-12T19:19:31Z",
-  "base_commit": "0d99a1244c502f9934dd0d2c8ec555d50d9137e8",
+  "started_utc": "2026-12-12T19:30:40Z",
+  "finished_utc": "2026-12-12T19:35:13Z",
+  "base_commit": "befa64b8c4b427df9894b62bc97cab8da42d47c8",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact full transfer source through a diffusive guard",
-  "summary": "Confined diffusion preserves all original supported transfer entries. A retained-boundary gradient forcing estimate bounds full-versus-confined diffusion at nearly diffusive physical guard time, with arbitrary absolute mesh accuracy for the literal normalized signed source.",
-  "verification": "Checked exact fiber conditioning and reflected transfer, restricted one-form crossing, and full-law energy balance. Independent Gaussian periodic and Dirichlet tests covered 270 cases, 1,890 boundary checks and nine massive/massless mode controls.",
+  "priority": "Track B B2 — actual ten-cut rank on the newly paid lower endpoint",
+  "summary": "The ten-cut rank and its subfamily and exact symmetry extensions now cover equal-label n=6q+2 for every q>=2. A hinge moment proves generic elimination for q>=3; at q=2 two genuine original-polynomial computations prove rank 937 despite real local kernel exceptions.",
+  "verification": "Reconstructed the chart denominator and moment condition, proved the low/high strip tests and middle-strip hinge, and paid every actual polynomial descent dependency. Exact integer q2 local ranks and two independent modular original polynomial matrices agree on physical 937.",
   "blockers": [
-    "The actual late full-law norm, absolute low-positive stress weight and normalized inverse-5/2 moment are not bounded by this comparison; the common physical gap remains open."
+    "Originality and full independent manuscript review are not established; readiness B stays unchanged.",
+    "No physical energy, normalized stress moment or mass-gap advance follows."
   ],
-  "next_step": "Use the new longer auxiliary window to test a source-specific estimate on the actual Wilson retained neutral overlap, or directly bound the original signed physical band.",
+  "next_step": "Return to the actual surviving normalized Wilson source in the next primary cycle; later consolidate Paper II around the exact original-space boundary.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-guarded-diffusion-transfer.md",
-    "continuation/verify-wilson-guarded-diffusion-transfer.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-N6Q2-EXACT-TEN-CUT-BOUNDARY-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-two-center-one-lower-boundary.mjs"
   ]
 }
