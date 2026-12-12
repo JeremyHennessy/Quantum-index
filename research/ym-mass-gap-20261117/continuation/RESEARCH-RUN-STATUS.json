@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T12:03:26Z",
-  "finished_utc": "2026-12-12T12:06:19Z",
-  "base_commit": "583900b3abc629eb7225afa6c18a5cfbc7fd0afd",
-  "disposition": "falsified",
-  "priority": "Track A D1 — quantum thermal obstruction to the undebited signed-force flux argument",
-  "summary": "Proved that commutation with the bounded single-plaquette trace amplifies the usual sandwiched Gibbs and Kubo–Mori Hilbert norms without bound on the actual interacting isotropic kinetic midpoint and its fixed-spatial-mesh time-refined Hamiltonian. Explicit high physical Gauss-singlet ladder survives in two interacting windows; two commutator signs cannot cancel across the orthogonal windows.",
-  "verification": "Exact regulated logarithm-form and window argument, character recurrence, 3,920 character checks, 100 ladder comparisons, 1,200 modular and 27 finite log-order checks.",
+  "started_utc": "2026-12-12T12:15:04Z",
+  "finished_utc": "2026-12-12T12:17:31Z",
+  "base_commit": "ad5aa1eb3517232d7e3cb7bf3f87bf0a8f216f42",
+  "disposition": "advance",
+  "priority": "Track A D1 — fixed-spatial same-period two-sided actual Wilson thermal source-word bound",
+  "summary": "Closed a literal local signed source word with both source endpoints in thermal fourth norm and an arbitrary bounded central physical insertion. True original Gibbs color moments pay exp[-cR log(2+R)] source-only removal; the one-sided spectral detector has the same absolute omission budget without deleting common hot energies.",
+  "verification": "Analytic finite representation shift, local thermal label control, exact fourth norm inequality and Fourier trace pairing. Verified 768 cutoff checks, 2,304 fourth-moment fixtures, 1,152 ordered-product and 384 rotated-source tests.",
   "blockers": [
-    "The original scalar source was not replaced by the witness. Its actual source-restricted thermal norm, low physical Bohr weight, inverse-5/2 moment and common mass gap remain open."
+    "No retained normalized near-null source bound or spatially refined isotropic control. The result does not pay the inverse-5/2 moment or dense-family threshold."
   ],
-  "next_step": "Replace any proposed uniform thermal multiplier transfer by source-restricted two-sided norm control or an interacting direct on-front estimate; no more trajectory or norm-only refinements.",
+  "next_step": "Use the now-paid physically ordered source word in an actual connected force estimate or pivot to on-front amplitude; do not refine the same color tail as a surrogate.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-quantum-thermal-flux-obstruction.md",
-    "continuation/verify-wilson-quantum-thermal-flux-obstruction.mjs"
+    "continuation/2026-12-12-wilson-balanced-source-word.md",
+    "continuation/verify-wilson-balanced-source-word.mjs"
   ]
 }
