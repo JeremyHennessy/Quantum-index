@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T00:15:04.388Z",
-  "finished_utc": "2026-12-12T00:17:51.268Z",
-  "base_commit": "c087c4bbf3d35b5d452b6f24adfd9ddd46342d0f",
+  "started_utc": "2026-12-12T00:30:15.074Z",
+  "finished_utc": "2026-12-12T00:33:51.946Z",
+  "base_commit": "866c53d843d28df93d443ea6fffb1242b6629c12",
   "disposition": "advance",
-  "priority": "Track A D1: actual all-grade collar upper bound for the complete strong-coupling Wilson mark",
-  "summary": "Combined exact physical support multiplicities, absolute original-period source weights and discrete momentum coarea to bound all transitions of the actual matched isotropic Wilson derivative in its strong-coupling regime. The positive collar pays a linear width plus explicit beta-volume, momentum-mesh and all-hot-grade terms, not a physical continuum estimate.",
-  "verification": "Analytic native transfer form, finite Gauss component count and full source estimate; 216 grid, 36 cycle, 124 normalized Bessel, 210 factorial and 36 weighted grade checks. No external referee.",
+  "priority": "Track A C/D1: source-weighted finite Wilson spectral comparison at the original period",
+  "summary": "Bounded finite changes of the actual Wilson magnetic action through the normalized marked packet and a resolved clock derivative, with both halves, signed source and all common energies retained. At explicit strong coupling the comparison charges a square-sum rather than a volume-wide norm.",
+  "verification": "Analytic original site path and bounded-variation/Schatten comparison; 54 glued derivatives, 6 variance decompositions, 540 commuting and 432 noncommuting derivative checks, 28 variation checks, 987 guard allocations and 3744 incidence controls. Separate finite calculations, not external review.",
   "blockers": [
-    "Find a genuine source-weighted bound on frequency drift/nonconcentration at weak coupling; strong-coupling rank counting and the global beta-volume budget do not survive target refinement.",
-    "No original trace moment, null exclusion or common threshold; actual calibrated stress differs from the bare strong-coupling mark."
+    "The weak-coupling interacting resolved neutral response and half-path score for the physically normalized stress remain unpaid.",
+    "No original inverse-5/2 moment, null exclusion or common threshold."
   ],
-  "next_step": "Test a local interacting source-weighted replacement for the global frequency displacement and thermal tail, not another fixed-grade coefficient.",
+  "next_step": "Seek a weak-coupling source-local cancellation in the resolved magnetic commutator with its actual exterior dependence; do not spend another batch on ideal filter equivalences.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-all-grade-strong-collar.md",
-    "continuation/verify-strong-coupling-wilson-collar.mjs"
+    "continuation/2026-12-12-wilson-finite-source-weighted-resolvent.md",
+    "continuation/verify-wilson-finite-source-weighted-resolvent.mjs"
   ]
 }
