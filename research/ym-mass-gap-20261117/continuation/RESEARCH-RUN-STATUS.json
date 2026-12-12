@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T20:14:27Z",
-  "finished_utc": "2026-12-12T20:19:37Z",
-  "base_commit": "f13c0072f1e3f20f918ece7c3d0cb3759894edf4",
+  "started_utc": "2026-12-12T20:30:56Z",
+  "finished_utc": "2026-12-12T20:38:52Z",
+  "base_commit": "0f2df3352a8fc302e74ccb5db6a151c5496f56f5",
   "disposition": "advance",
-  "priority": "Track A D1 — direct physical band of the complete signed Wilson Hamiltonian mark",
-  "summary": "A true mirror-even positive-frequency line survives in the fixed spatial time-refined Wilson Hamiltonian under exact homogeneous electric-minus-magnetic weighting and uniform vacuum gap. Its balanced original-period weight is asymptotically a positive multiple of omega^4; no stronger generic suppression or gap-based deletion.",
-  "verification": "Exact ten-link Casimirs in Haar gauge coordinates, graph perturbation and physical connection debit, 1,922 rational Haar moments, two zero residual solves per source, independent grade-4 calculation and 132 direct raw-link Casimir checks.",
+  "priority": "Track B B2 — five-generator ordinary/symbolic collision powers and original-label ranks",
+  "summary": "The mixed pair/triple survivor space reduces to one explicit Segre cubic quotient. Ordinary plane powers equal their symbolic powers; node powers require a tangent quadratic of order three. Exact original ten-pair ranks now proven at n=7,8,q=1 and n=12,13,q=2, with hereditary matching and character consequences.",
+  "verification": "Characteristic-zero associated graded domain arguments; 2,080 plane and 2,080 node counts against independent Clebsch–Gordan; four full mixed benchmarks in two primes; four lower original-label ranks certified by modular minors attaining analytic upper. Primary HMSV, Dolgachev and Cox theorem scopes read.",
   "blockers": [
-    "This is fixed spatial geometry in the ordered time limit, not an isotropic continuum assertion.",
-    "No absolute upper on the calibrated source's physical band, positive inverse-5/2, null exclusion or dense-family gap."
+    "No all-grade moving mixed rank, verified world priority, external review, or readiness change.",
+    "No physical mass-gap or normalized stress estimate follows from these algebraic results."
   ],
-  "next_step": "Use a genuinely signed or band-limited physical upper at full fixed separation; keep the uniform-vacuum-gap hot-pair control and original Gibbs period. Do not refine the solved small strip merely for more terms.",
+  "next_step": "Return to primary actual normalized physical source weights. For Paper II consolidate the five-variable quotient and full exact degree scope into the main proof packet, then adversarial review at theorem level.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-hamiltonian-signed-hot-line.md",
-    "continuation/verify-wilson-hamiltonian-signed-hot-line.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-SEGRE-COLLISION-POWER-QUOTIENT-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-segre-labelled-cut-powers.mjs",
+    "continuation/manuscript-partial-color/verify-segre-standard-mixed-powers.mjs"
   ]
 }
