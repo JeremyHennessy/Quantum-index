@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T22:00:21Z",
-  "finished_utc": "2026-12-12T22:04:37Z",
-  "base_commit": "4df1b3c4601582305bf0d1940981a38b635038dc",
+  "started_utc": "2026-12-12T22:15:40Z",
+  "finished_utc": "2026-12-12T22:18:07Z",
+  "base_commit": "dc3c9da42d62306e0dc49edd4ed1ff53b40110c4",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original Wilson short-chord population and source-weighted physical-window comparison",
-  "summary": "Proved joint Gaussian-scale chord tails in the unchanged Gauss-closed interacting law and a full electric-insertion replacement by its off-diagonal free rotor score on the exact interacting kernel. Balanced dressing retains both original physical energy legs and yields absolute total-variation approximation on every finite-regulator frequency window.",
-  "verification": "Single-link conditional proof without independent Wilson links, compact heat bound including the antipode, both Schur directions, exact signed two-leg normalization and relative original heat trace. 512 independent heat/derivative comparisons, 76 compact thermal checks, 96 weighted tail checks, 600 balanced matrix checks, 900 band checks and 600 heat-budget checks.",
+  "priority": "Track B B2 — analytic referee of the original ten-cut overlap dependency",
+  "summary": "Established that every pair-overlap syzygy is a sum of the two perfect-matching boundaries for all subfamilies at n≥3q+2 and under explicit unequal caps. The independent physical rank table then certifies new extra-relation dimensions 1, 7 and 28 at grades (3,0), (5,1), (8,2).",
+  "verification": "Direct original polynomial factor division, apolar degree-cap pruning and exact signed triangle reconstruction. Verified 1024 subfamily masks, 246 three-family cap instances and four clean original-bracket lower ranks independently against the exact integer upper ledger; exact source dependency comparison is included.",
   "blockers": [
-    "Absolute spectral approximation does not bound the retained low positive weight or the inverse-5/2 moment.",
-    "The interacting signed covariance at fixed physical separation, simultaneous isotropic continuum limit, physical null exclusion and common dense-state gap are open."
+    "The full physical sum and the larger-cutoff surplus mechanism do not follow from pair-overlap exactness.",
+    "Full integrated paper review and theorem-level originality remain unresolved; the primary infrared/mass-gap obligations remain open."
   ],
-  "next_step": "Attack the retained interacting signed electric-chord and magnetic covariance or physical low positive Bohr band beyond the Ward budget, not a further absolute short-time approximation.",
+  "next_step": "Return to Track A and bound the retained signed electric-chord/magnetic covariance or low positive Bohr weight beyond the Ward budget. On the next B2 batch target an analytic growing-grade surplus description rather than sample ranks.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-typical-chord-source.md",
-    "continuation/verify-wilson-typical-chord-source.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ANALYTIC-OVERLAP-PRUNING-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-overlap-pruning.mjs"
   ]
 }
