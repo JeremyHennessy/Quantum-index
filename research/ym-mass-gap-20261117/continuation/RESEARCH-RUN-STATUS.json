@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T22:45:42Z",
-  "finished_utc": "2026-12-12T22:49:43Z",
-  "base_commit": "0ae9ea122957012822d28591241685a8602d97e2",
+  "started_utc": "2026-12-12T22:59:46Z",
+  "finished_utc": "2026-12-12T23:03:51Z",
+  "base_commit": "a0230757899eb6c33492c08e294c70e3cf53efab",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual collective magnetic and signed-cell f-sums",
-  "summary": "An actual Wilson collective magnetic first-moment lower and local third-moment upper force nonstatic positive weight. Energy conservation extends the lower to the signed cell at small nonzero spatial momenta, in a cell-frequency band only. Matching moment soft controls rule out a physical infrared inference.",
-  "verification": "5,721 independent algebraic/numerical checks of double commutators, cubic stencils, finite range, conservation, two-moment matching and actual oscillator sums; analytic locality and full-ambient thermal bounds reviewed internally. Not external review or continuum verification.",
+  "priority": "Track B B2 — original polynomial overlap descent at the first non-direct boundary",
+  "summary": "Primitive residue divisibility extends physical pair-overlap exactness to n=3q+1 for all positive q and a genuinely unequal carrier family. At zero cutoff there is exactly one extra overlap class for subfamilies with all eight spokes. New exact augmented defects at (4,1) and (7,2) use distinct preexisting physical sum ranks.",
+  "verification": "Characteristic-zero proof with independent residue, collision, degree and original-bracket coefficient checks, including 1,024 full boundary masks at q=0 and two physical unequal ranks. Internally verified only; priority and complete referee open.",
   "blockers": [
-    "The upper frequency is O(1/t_*) and diverges in physical units.",
-    "No upper on the resolved unchanged physically normalized stress signal, inverse-5/2 moment, null exclusion or common dense-family spectral threshold."
+    "Pair-overlap results do not give growing-cutoff sum rank or physical energies.",
+    "Track A absolute normalized fixed-scale low-energy trace bound and common positive threshold remain open."
   ],
-  "next_step": "Change mechanism to an actual connected magnetic or multi-plaquette current bound at fixed physical separation in a resolved source-weighted original-period window.",
+  "next_step": "Return to Track A's unscreened magnetic/exterior response in a resolved physical window; for Track B multiple primitive residue directions require a new cancellation mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-collective-magnetic-fsum.md",
-    "continuation/verify-wilson-collective-magnetic-fsum.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-RESIDUE-OVERLAP-BOUNDARY-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-residue-overlap-boundary.mjs"
   ]
 }
