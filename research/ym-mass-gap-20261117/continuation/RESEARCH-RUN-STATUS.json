@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T15:46:02Z",
-  "finished_utc": "2026-12-12T15:54:14Z",
-  "base_commit": "0f503b68a4e7b2e3144cb4880ed59c40e58d2ac0",
-  "disposition": "falsified",
-  "priority": "Track A C — test direct signed mechanisms against the undifferenced static Maxwell control",
-  "summary": "An exact signed free Maxwell thermal covariance keeps a positive B^-2 d^-6 term for every nonzero electric/magnetic square mix. Opposing signs cancel leading nonzero-mode contributions but not the static floor; the exact cooling susceptibility is still d^-7. This rejects a sign-only static mechanism, not a Yang–Mills gap.",
-  "verification": "Independently reconstructed projected curvature propagators, the mixed Wick sign and full periodic sum. Verified 77 tensor polynomials, 11 geometric series and 3 cooling cases.",
+  "started_utc": "2026-12-12T16:00:21Z",
+  "finished_utc": "2026-12-12T16:02:16Z",
+  "base_commit": "adce4cc4ddf732986760c3f2a779e22b82f41957",
+  "disposition": "advance",
+  "priority": "Track A B/C — source-weighted exceptional magnetic paths at fixed physical distance",
+  "summary": "The exact all-box endpoint moment before the spatial root gives joint same-time magnetic tail bounds and an exponential physical path debit for severe face prices in the original interacting ensemble. Absolute local magnetic products weighted by this event are suppressed.",
+  "verification": "Reconstructed whole spatial mask occupation and gauge-aligned motion comparisons without marginal independence, global chessboard norm and coloring; ran 153,600 strict face/tile cases, 153,600 degree cases and 48 path budget checks.",
   "blockers": [
-    "Actual interacting Wilson undifferenced zero harmonic, physical normalization, inverse-5/2 moment and common gap remain unresolved."
+    "Typical low-curvature correlated neutral propagation and actual time-averaged mixed stress are not controlled; no normalized physical inverse-5/2 moment or common threshold."
   ],
-  "next_step": "Seek a genuinely non-Abelian source/retained-law estimate that is not shared by the explicit gapless comparator; do not retreat to additional UV, time filtering or dipole bounds.",
+  "next_step": "Address the retained low-curvature field rather than optimize the already-paid exceptional paths; test a genuinely interacting neutral suppression mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-12-maxwell-static-signed-floor.md",
-    "continuation/verify-maxwell-static-signed-floor.mjs"
+    "continuation/2026-12-12-wilson-rare-magnetic-paths.md",
+    "continuation/verify-wilson-rare-magnetic-paths.mjs"
   ]
 }
