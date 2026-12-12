@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T03:30:11.197Z",
-  "finished_utc": "2026-12-12T03:33:51.189Z",
-  "base_commit": "bb463cd6afcd800510fae17346089b3fe91f5e7f",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: fixed-physical-momentum right-guard obstruction and actual source-weighted terminal signal",
-  "summary": "At fixed nonzero physical momentum, a strictly positive gapped four-state transfer with four real seams and the full signed marked core loses a nonvanishing near-cone line under a change exponentially rare in all fixed Gibbs seam moments. Reallocating the guard exponentially suppresses the same signal. The exact source-weighted polar endpoint cost identifies why; no result on actual 4D Wilson decay.",
-  "verification": "Exact determinant, bounded separated signed mark and same-period positive endpoint trace calculation, rebuilt analytic controls, and 256 finite positive-kernel/rotated-terminal/retiming checks. Not a Wilson simulation or external referee.",
+  "started_utc": "2026-12-12T03:44:44.838Z",
+  "finished_utc": "2026-12-12T03:48:15.131Z",
+  "base_commit": "77d5c803eb3c1d5a69b6cf54a38cb2b86bd11399",
+  "disposition": "advance",
+  "priority": "Track B Paper I: fixed hard Wilson cutoff lower bounds at the original integer period",
+  "summary": "Proved fixed-word compact Wilson floors beyond the previously averaged lower: same hard list at alternating unequal gaps with integer mean; also separate reflection-axis hard lists with irregular reflected trivial-color companions. Matching upper inherited on the original witness geometry. No general hard unequal lower or physical gap implication.",
+  "verification": "Analytic Schatten trace factorization/interpolation and trace derivative at each fixed reflection axis; exact integer comparison fixtures for 5,120 alternating placements and 312 reflected interpolation checks plus balance/adjoint controls. Existing compact Wilson whole-step input and restrictions rechecked; internal, not external referee.",
   "blockers": [
-    "Genuine Wilson source-conditioned polar endpoint estimates or direct original interacting shell upper are unpaid.",
-    "Inverse-5/2, exact null exclusion and common dense physical threshold remain open."
+    "General arbitrary hard histories, odd-mean native lower, signed-source lower and priority adjudication remain open.",
+    "Physical-scale stress inverse moment and mass gap unchanged."
   ],
-  "next_step": "Pivot away from pure temporal guard reallocation. Exploit a Wilson-specific property of the actual signed source and collective magnetic sector, or prove direct interacting spatial decay retaining its exterior contribution.",
+  "next_step": "Return Track A to interacting Wilson normalized-source propagation and original physical exterior. For Paper I, include the quoted placement hypotheses in the theorem-level independent priority packet; do not infer a fixed lower from mean alone.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-near-cone-rare-seam-guard.md",
-    "continuation/verify-near-cone-rare-seam-guard.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-FIXED-ALTERNATING-AND-AXIS-WORDS-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-fixed-alternating-axis.mjs"
   ]
 }
