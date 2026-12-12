@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T09:45:23Z",
-  "finished_utc": "2026-12-12T09:50:01Z",
-  "base_commit": "fdb2e1f3515f0074f521783b1f5303945f75db97",
+  "started_utc": "2026-12-12T10:00:52Z",
+  "finished_utc": "2026-12-12T10:05:42Z",
+  "base_commit": "eaa4a6a6ce8963f891cf205a24c553bdf274be24",
   "disposition": "advance",
-  "priority": "Track B Paper I — exact high-window retention and theorem-level prior comparison",
-  "summary": "Proved a high ordinary-label tail exp(-cJ log(1+J/beta)) in arbitrary nonnegative reflected SU(2) midpoint words, then bounded simultaneous unequal endpoint window loss linearly in repetitions. Differentiated this exact one-face comparison from established split-site measurements, Bessel estimates, pressure methods and ordinary unweighted compression.",
-  "verification": "Direct analytic reconstruction using Riccati barriers, positive single-face environment and two-sided Schatten Young/Cauchy argument. 2,000 exact matrix traces, 47,168 Bessel-barrier checks, 121 double-coupling ratios, 240 original-period cyclic fixtures and a signed countercontrol. Primary Draper–Gupta Eqs. 47c–54 and periodic pressure theorem compared.",
+  "priority": "Track A C/D1 — original all-energy signed source retention at two kinetic midpoint cuts",
+  "summary": "Transferred the actual unweighted compact Wilson color tails to both endpoints of the complete signed source using genuine blank heat and its same-period signed four-copy measurement. Proved quadratic absolute error for bounded-gain original-clock tests, uniform in physical time, without clipping common thermal energies, comparing signed and absolute partitions, or changing the physical transfer.",
+  "verification": "Analytic polar-unitary, Araki trace-ideal and orthogonal-corner reconstruction; 450 noncommuting finite matrix geometries, 900 trace-ideal checks, 3,600 single and 1,800 double endpoint checks, 1,800 clocks, actual tensor spectator enumeration and gapless/sign countercontrols.",
   "blockers": [
-    "Does not extend the small-cutoff marked upper outside its profile/witness guards or yield a signed physical source bound.",
-    "No priority confirmation, readiness change, physically normalized stress tail or mass gap."
+    "Absolute signed weight in the surviving neutral corner and exterior-conditioned means remain uncontrolled.",
+    "Physical four-copy normalization is needed wherever not independently qualified; no inverse-5/2 moment, annular null exclusion or physical gap was established."
   ],
-  "next_step": "Resume primary side: test integrated source-specific compensation or a physically separated original-law bound, not another local pointwise curvature attempt.",
+  "next_step": "Use the preserved original-clock corner to test interacting cancellation of neutral magnetic/transverse stresses inside it at fixed physical separation; do not optimize another color cutoff.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-REFLECTED-WILSON-HIGH-CUTOFF-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-reflected-wilson-high-cutoff.mjs"
+    "continuation/2026-12-12-wilson-signed-source-color-retention.md",
+    "continuation/verify-wilson-signed-source-color-retention.mjs"
   ]
 }
