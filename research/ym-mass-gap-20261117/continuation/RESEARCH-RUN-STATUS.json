@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T04:29:56Z",
-  "finished_utc": "2026-12-12T04:35:28Z",
-  "base_commit": "35e841793b76c740fe14da710dbceaf746c7c2cc",
+  "started_utc": "2026-12-12T04:45:16Z",
+  "finished_utc": "2026-12-12T04:49:58Z",
+  "base_commit": "ba1e1d3dd9056af0270e8003bd914fda260256f0",
   "disposition": "advance",
-  "priority": "Track B Paper I — quantitative original-period bounds on the prior split site seam",
-  "summary": "Proved the matched compact Wilson rank scale at the genuine split site seam using two real spatial half-actions. It yields arbitrary-placement absolute hard uppers, scoped matching lower bounds and a complete site low-band angle estimate. Site/midpoint probabilities remain different despite matching scaling.",
-  "verification": "Reconstructed the Gauss-projected twisted site path, homogeneous Schatten input and periodic pressure, and checked Draper–Gupta, classical dissemination, site-energy truncation and Ritz precedents. Internal adversarial reconstruction and exact fixtures: 7,424 ordered face/sign cases, 1,856 witness costs, 945 cyclic identities, 350 homogeneous orders, 2,240 contractions and coherent overlap controls.",
+  "priority": "Track A C/D1 — Gauss-exact KMS crossing and the actual temporal plaquette",
+  "summary": "Applied exact KMS seam crossing to the native time-link polynomial without replacing internal charged evolution or the physical partition. The two endpoints of one bare beta*h temporal plaquette have a paired normalized clock bound in the original interacting isotropic law. All common energies remain; the full physical trace normalization and absolute infrared response are unpaid.",
+  "verification": "Native marked-core correspondence and charged Haar absolute trace argument reconstructed. Independent exact fixtures: 96 charged trace checks, 2,880 charged Schatten comparisons, 208 literal temporal kernels and paired cancellations (all nonzero before identity limit); 24 short-guard integrations. No unphysical partition ratio or external referee.",
   "blockers": [
-    "Scientific priority unresolved: prior site observations and classical operator tools attributed, new quantitative estimate scoped to compatible isotropic pages. Signed original-period site comparison, arbitrary fixed hard lower and anisotropic limit unproved.",
-    "Full native physical stress, inverse-5/2 moment and mass gap remain open."
+    "Need joint cancellation and uniform separated-source bounds for the entire physically normalized native electric–magnetic cylinder; the elementary clock bound is not vanishing in general.",
+    "Actual isotropic real-time decay, marked-anchor covariance, absolute timelike shell, inverse-5/2 moment, null exclusion and the common physical mass gap remain open."
   ],
-  "next_step": "Return Track A to original time-link/kinetic source commutators under same-period KMS crossing. For Paper I, carry the distinct site/midpoint hypotheses and quantitative attribution into the next internal manuscript review without changing frozen text.",
+  "next_step": "Test whether grouping the true signed electric and magnetic native commutators leaves a small gauge-local crossed remainder after the paired elementary time-link identity, without charging a coincident ultraviolet variance.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SITE-SEAM-SCALE-2026-12-12.md",
-    "continuation/manuscript-partial-color/PAPER-I-SITE-SEAM-ADVERSARIAL-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-site-seam-scale.mjs"
+    "continuation/2026-12-12-wilson-charged-electric-kms.md",
+    "continuation/verify-wilson-charged-electric-kms.mjs"
   ]
 }
