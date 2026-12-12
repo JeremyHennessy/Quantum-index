@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T06:45:02Z",
-  "finished_utc": "2026-12-12T06:48:23Z",
-  "base_commit": "28ee389d15cca0c6c3d1d01c0c785b768ac09430",
+  "started_utc": "2026-12-12T07:00:32Z",
+  "finished_utc": "2026-12-12T07:04:34Z",
+  "base_commit": "9d970c7710f58e58b63dccd108acf21c4a39fd41",
   "disposition": "advance",
-  "priority": "Track B Paper I — reflected marked upper and primary dependency audit",
-  "summary": "Verified the exact normalized source-weighted cube moment needed for a matching reflected upper and constructed an actual strictly positive local compact Wilson source that defeats any source-uniform sharp upper by canceling the spatial action of one link. Unweighted results and general nonnegative lower are preserved.",
-  "verification": "Reconstructed original same-period weighted trace, saturation and coupling-local Perron counterexample; checked 768 exact quaternion whole-face values, 2,000 reflected trace checks and 160 exact finite-group physical quotient powers. Checked Draper–Gupta 47c/§5.1, Biskup–Chayes–Starr Theorem 2.4, Faria da Veiga–O’Carroll (83), and Bhattacharjee et al. v6 Proposition 160. Internal review only.",
+  "priority": "Track A D1 — actual compact Wilson second-order propagation",
+  "summary": "Proved a physical Wilson Hamiltonian Gibbs commutator cone with improved speed e*l*sqrt(12 gamma/kappa) for the full unbounded electric/magnetic source. The bound is order one at usual Hamiltonian weak-coupling scaling instead of diverging like g^-2, and pays the existing absolute timelike shell in new subluminal parameters.",
+  "verification": "Reconstructed exact rotor matrix identity, force evolution, raw-to-Gauss restriction, positive Volterra series and unbounded-source recovery. Checked 840 quaternion polynomial identities, 630 Casimir commutations, 29,172 link dependencies, 828 weighted time-series checks, 128 exact spectral kernel costs, and four parameter controls. Internal verification; no peer review, many-body simulation, or isotropic gap claim.",
   "blockers": [
-    "No actual normalized signed stress moment or source-independent marked upper; priority unresolved, readiness B.",
-    "Actual isotropic physical light-front estimate and common mass gap remain open."
+    "Order-one velocity bound is not a strict margin below the unit-speed isotropic front.",
+    "Complete isotropic renormalized stress, actual inverse-5/2 moment, ambient retained exterior covariance and dense-family threshold are open."
   ],
-  "next_step": "Return to Track A absolute isotropic light-front source or ambient exterior dynamics; the degenerate positive mark example is a limitation, not a new mass-gap tactic.",
+  "next_step": "Seek a source-weighted isotropic front amplitude or a true sharp dispersion correction; after a second serious attempt on this mechanism, pivot to interacting ambient exterior dynamics.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-REFLECTED-MARKED-UPPER-DEPENDENCY-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-i-reflected-marked-upper.mjs"
+    "continuation/2026-12-12-wilson-rotor-second-order-cone.md",
+    "continuation/verify-wilson-rotor-second-order-cone.mjs"
   ]
 }
