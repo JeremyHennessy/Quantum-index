@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T02:15:18.393Z",
-  "finished_utc": "2026-12-12T02:17:47.635Z",
-  "base_commit": "8eea467f3d1fc48db73e934626c8c6b814c1043e",
+  "started_utc": "2026-12-12T02:30:56.015Z",
+  "finished_utc": "2026-12-12T02:34:24.684Z",
+  "base_commit": "dde9d7284287cacf33900ac4c187b38d25b74c81",
   "disposition": "advance",
-  "priority": "Track A C/D1: exact cancellation test for joined separated electric and magnetic Wilson sources",
-  "summary": "Proved a sharp beta^8 residual in the genuine contact-free bare source norm after optimal signed spatial-plaquette compensation of an arbitrary temporal Wilson action. A six-edge frame with bent as well as flat loops forces the residual after exact plaquette-projection cancellation.",
-  "verification": "Analytic positive Wilson transfer, exact joint ground conjugation and compact Haar/frame argument. 15,354 unique original six-edge boundaries, 30,708 exact frame identities, nine signed checks and 3,069 independent comparator identities. No external referee.",
+  "priority": "Track B: actual mixed-cut rank and global critical same-leaf descent",
+  "summary": "Eliminated physical same-leaf diagonal pieces by dividing the true column factor before applying the other center's fixed-family annihilators. Exact eight/nine-cut rank now holds for n>=5q+4; exact ten-cut rank holds throughout the earlier missing n=6q+3 boundary for all q>=1.",
+  "verification": "Characteristic-zero primitive bracket divisibility and actual physical pole reassignment with rechecked bounds; 45 direct modular raising checks (7,440 columns), 15 borderline kernel controls and four independent genuine physical rank constructions, including new rank 879. No external referee or originality adjudication.",
   "blockers": [
-    "Fixed even regulator at small beta; not a physical-scale source, positive-time bound in a fixed shell, or stress-trace estimate.",
-    "Common hot transitions, shared exterior, inverse-5/2 moment, null exclusion and dense-family threshold remain open."
+    "Full family and unequal-label ranks, uniform frame and separate novelty/referee review remain open.",
+    "This mathematical rank theorem does not establish any physically normalized Wilson trace decay, inverse-5/2, null exclusion or common mass gap."
   ],
-  "next_step": "Stop extending bare strong-coupling loop orders. Seek a genuinely normalized original-law mixed-source inequality at fixed physical separation/energy and explicit exterior error; alternately advance the manuscript's independent proof and exact prior comparison.",
+  "next_step": "Independently reconstruct and audit the divided-column descent, then challenge the full mixed family without double-counting. Return Track A to original normalized physical-scale neutral propagation rather than further fixed-box strong-coupling coefficients.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-mixed-electric-magnetic-residual.md",
-    "continuation/verify-wilson-mixed-electric-magnetic-residual.mjs"
+    "continuation/manuscript-partial-color/TWO-CENTER-DIVIDED-COLUMN-DESCENT-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-two-center-divided-column-descent.mjs"
   ]
 }
