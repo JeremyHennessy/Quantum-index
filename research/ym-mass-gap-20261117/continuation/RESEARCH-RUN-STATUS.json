@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T04:15:01Z",
-  "finished_utc": "2026-12-12T04:21:23Z",
-  "base_commit": "d15c142d054d225a1c44aebb56b5d550ef48cfde",
+  "started_utc": "2026-12-12T04:29:56Z",
+  "finished_utc": "2026-12-12T04:35:28Z",
+  "base_commit": "35e841793b76c740fe14da710dbceaf746c7c2cc",
   "disposition": "advance",
-  "priority": "Track A C/D1 — KMS localization of the all-energy crossed Wilson clock",
-  "summary": "Derived an exact original-period formula converting the two seam-clock midpoint traces for a bounded slice word into true real-time source commutators, with only logarithmic short-guard cost. It gives a connected temporal Hamiltonian volume bound including all absolute energies for qualified Fourier marks. It does not bound the isotropic stress, anchor covariance or absolute infrared weight.",
-  "verification": "7,425 exact two-mark matrix entries (2,805 zero-frequency), 1,440 exact multi-insertion rows, 81 independent complex Fourier integrals and 45 guard/moment checks. Analytic compact spectral limit and finite-range locality in the actual temporal Hamiltonian verified internally.",
+  "priority": "Track B Paper I — quantitative original-period bounds on the prior split site seam",
+  "summary": "Proved the matched compact Wilson rank scale at the genuine split site seam using two real spatial half-actions. It yields arbitrary-placement absolute hard uppers, scoped matching lower bounds and a complete site low-band angle estimate. Site/midpoint probabilities remain different despite matching scaling.",
+  "verification": "Reconstructed the Gauss-projected twisted site path, homogeneous Schatten input and periodic pressure, and checked Draper–Gupta, classical dissemination, site-energy truncation and Ritz precedents. Internal adversarial reconstruction and exact fixtures: 7,424 ordered face/sign cases, 1,856 witness costs, 945 cyclic identities, 350 homogeneous orders, 2,240 contractions and coherent overlap controls.",
   "blockers": [
-    "Native temporal/kinetic stress insertions need a source-weighted KMS representation and actual isotropic Wilson-log commutator control.",
-    "The separated source budget, anchor covariance, absolute near-cone response, missing inverse moment and common threshold remain open."
+    "Scientific priority unresolved: prior site observations and classical operator tools attributed, new quantitative estimate scoped to compatible isotropic pages. Signed original-period site comparison, arbitrary fixed hard lower and anisotropic limit unproved.",
+    "Full native physical stress, inverse-5/2 moment and mass gap remain open."
   ],
-  "next_step": "Apply the thermal word cancellation to the actual electric/temporal kinetic insertion while preserving the full signed stress and original source moments; then test the isotropic real-time commutators instead of an absolute Gibbs energy cutoff.",
+  "next_step": "Return Track A to original time-link/kinetic source commutators under same-period KMS crossing. For Paper I, carry the distinct site/midpoint hypotheses and quantitative attribution into the next internal manuscript review without changing frozen text.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-kms-crossed-seam.md",
-    "continuation/verify-wilson-kms-crossed-seam.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SITE-SEAM-SCALE-2026-12-12.md",
+    "continuation/manuscript-partial-color/PAPER-I-SITE-SEAM-ADVERSARIAL-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-site-seam-scale.mjs"
   ]
 }
