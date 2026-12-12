@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T23:30:36Z",
-  "finished_utc": "2026-12-12T23:33:56Z",
-  "base_commit": "1d3d34ca7da63ebdfaefa8e99e45ac4648ad3632",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — test the locality-plus-vacuum-gap shortcut for original-period retained means and slow positive signed weight",
-  "summary": "One fixed-dimensional bounded-range interacting comparison simultaneously retains long-distance two-seam static covariance and arbitrary positive soft signed-source weight despite a unique uniformly gapped vacuum and strict locality. Plateau deletion or a nonzero momentum condition does not remove its positive line. This does not estimate the actual Wilson law.",
-  "verification": "Exact original thermal trace and spectral calculation, toroidal contour argument and 124,416 finite configuration enumerations plus independent marginal, two-seam and two-leg checks. Internal verification, not an external referee.",
+  "started_utc": "2026-12-12T23:44:45Z",
+  "finished_utc": "2026-12-12T23:47:55Z",
+  "base_commit": "fd6f5dfb0f81c4a056636514a0d7f621a369822c",
+  "disposition": "advance",
+  "priority": "Track B B2 — physical degree descent for the first two-dimensional residue overlap kernel",
+  "summary": "The bounded-degree double-collision module and its one-dimensional higher-bracket submodule prove exact pair-overlap rank at n=3q for all subfamilies and all q>=2, with the q=2 endpoint verified in original bracket coordinates. q=1 has four additional pair-overlap relations. This does not assert cut-sum exactness.",
+  "verification": "Characteristic-zero analytical descent for q>=3, exact 102-column integer elimination at q=1, exact upper plus modular lower for q=2, independent weight-module and 6,426 residue coefficient checks. Classical related methods attributed, comprehensive priority and external referee open.",
   "blockers": [
-    "The actual Wilson low and static interacting exterior response in calibrated physical units remains unbounded.",
-    "The calibrated inverse-5/2 moment, physical null exclusion and dense common threshold remain unpaid."
+    "The full physical cut-sum rank for growing cutoffs and originality readiness remain open.",
+    "Track A owes the actual Wilson-specific, normalized slow exterior response and complete physical gap."
   ],
-  "next_step": "Do not improve another generic locality or vacuum-gap certificate. Seek a Wilson-specific coupling or curvature estimate for the complete retained neutral source; keep the manuscript track active at its next allocated batch.",
+  "next_step": "Return to the actual Wilson magnetic/exterior source in Track A; on the manuscript track pursue genuine augmented cut relations rather than claiming pair-overlap exactness is full rank.",
   "evidence_paths": [
-    "continuation/2026-12-12-local-gapped-vacuum-neutral-control.md",
-    "continuation/verify-local-gapped-vacuum-neutral-control.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TWO-RESIDUE-PHYSICAL-DESCENT-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-two-residue-physical-descent.mjs"
   ]
 }
