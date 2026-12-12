@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T11:00:21Z",
-  "finished_utc": "2026-12-12T11:05:01Z",
-  "base_commit": "7e2f41300b8ae0de135de018e7151d61280efb59",
+  "started_utc": "2026-12-12T11:20:35Z",
+  "finished_utc": "2026-12-12T11:23:59Z",
+  "base_commit": "b7202c905c572d79a34852ad6ac50dc2ed947bd5",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-law randomized winding orbit and signed source projection error",
-  "summary": "Proved an exponentially small bad-resultant probability in the actual SU(2) Wilson law with independent auxiliary seam signs, and paid complete signed polynomial conditional variance by C||w||^2/M including atypical source weight. One common angle across arbitrary parallel planes in forest gauge gives a mesh-power error for the literal fixed physical 4D smears when a shared blank slab exists. All original covariance outside this paid error remains in the retained means.",
-  "verification": "Independent quaternion expansion, exact rooted forest disintegration, sign martingale bound, actual moment/Taylor/exceptional-field proof; 16,800 angular word checks, 2,400 derivatives, 256 sign and 2,048 flip cases, 64 squared sign sums, 84 nonlinear quadratures and 89,424 multi-seam geometry checks.",
+  "priority": "Track A D1 — original signed Wilson finite-volume near-null bound and positive-envelope obstruction",
+  "summary": "Proved C(δ+1/L) near-null spectral window control for the complete native local signed electric-plus-magnetic Hamiltonian mark at fixed spatial spacing under the improved sufficient margin 3.642ℓ√(γ/κ)<1, uniformly in original periods B≥B0. Exact axial tilted matrix proves that the same unsigned mechanism cannot obtain the Maxwell comparator’s speed.",
+  "verification": "Exact covering-path fold, independent compact rotor and distinct positive-interval proof; 9,260 directions, 27,780 projection moments, 500,040 orientation entries, 4,096 axial thresholds, 3,016 folded kernel and 2,049 majorant checks.",
   "blockers": [
-    "This contracts an auxiliary sign-varying angular component, not the true common coherent direction. Exterior-mean ambient covariance and the original physical spectral shell remain uncontrolled.",
-    "No stress inverse-5/2 moment, null exclusion, or physical mass gap."
+    "No signed source-restricted interacting bound at the original relativistic front. Spatially refined isotropic normalization, trace inverse-5/2 moment and common dense-family threshold remain open."
   ],
-  "next_step": "Attack the retained covariance directly with the jointly conditioned action constants and common-sign neutral sector; do not add another increasingly stiff auxiliary angle or treat the mesh-small difference as mixing.",
+  "next_step": "Use signed physical force cancellations or a source-weighted on-front inequality; stop optimizing the same unsigned adjacency envelope.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-random-sign-orbit-debit.md",
-    "continuation/verify-wilson-random-sign-orbit-debit.mjs"
+    "continuation/2026-12-12-wilson-tilted-link-cone.md",
+    "continuation/verify-wilson-tilted-link-cone.mjs"
   ]
 }
