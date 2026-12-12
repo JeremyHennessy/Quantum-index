@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T00:30:15.074Z",
-  "finished_utc": "2026-12-12T00:33:51.946Z",
-  "base_commit": "866c53d843d28df93d443ea6fffb1242b6629c12",
+  "started_utc": "2026-12-12T00:45:09.811Z",
+  "finished_utc": "2026-12-12T00:48:29.324Z",
+  "base_commit": "18cfceabf2f71492d73d4cb76a7cfd38afee6544",
   "disposition": "advance",
-  "priority": "Track A C/D1: source-weighted finite Wilson spectral comparison at the original period",
-  "summary": "Bounded finite changes of the actual Wilson magnetic action through the normalized marked packet and a resolved clock derivative, with both halves, signed source and all common energies retained. At explicit strong coupling the comparison charges a square-sum rather than a volume-wide norm.",
-  "verification": "Analytic original site path and bounded-variation/Schatten comparison; 54 glued derivatives, 6 variance decompositions, 540 commuting and 432 noncommuting derivative checks, 28 variation checks, 987 guard allocations and 3744 incidence controls. Separate finite calculations, not external review.",
+  "priority": "Track B Paper I: adversarial whole-step Wilson review and nonreflected compact-group scope",
+  "summary": "Reconstructed the original-period homogeneous cutoff moment without any positive kinetic half-kernel. It gives absolute upper bounds at unequal compact-group cuts, with a matching averaged hard-submask lower and no general fixed-word lower.",
+  "verification": "Primary theorem/observable comparison and separate internal derivation. Exact checks: 49125 unequal trace cases, 90 homogeneous identities/order checks, 48 finite layer averages, one negative history, 49152 tile placements. Not independent external review.",
   "blockers": [
-    "The weak-coupling interacting resolved neutral response and half-path score for the physically normalized stress remain unpaid.",
-    "No original inverse-5/2 moment, null exclusion or common threshold."
+    "Scientific priority and external referee unresolved; arbitrary fixed hard words do not inherit the averaged lower.",
+    "Track A normalized weak-coupling neutral response, inverse-5/2 moment and common threshold still open."
   ],
-  "next_step": "Seek a weak-coupling source-local cancellation in the resolved magnetic commutator with its actual exterior dependence; do not spend another batch on ideal filter equivalences.",
+  "next_step": "Return to the actual resolved neutral magnetic response at weak coupling; exploit the new compact-group blank-time bound only if its complete normalized source conditions are paid.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-finite-source-weighted-resolvent.md",
-    "continuation/verify-wilson-finite-source-weighted-resolvent.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ROOT-FREE-UNEQUAL-COMPACT-SEAMS-2026-12-12.md",
+    "continuation/manuscript-partial-color/PAPER-I-ROOT-FREE-REFEREE-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-paper-i-root-free-unequal.mjs"
   ]
 }
