@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T11:45:23Z",
-  "finished_utc": "2026-12-12T11:48:28Z",
-  "base_commit": "bda7d78cc802a36219f5d111163099e46b445006",
-  "disposition": "advance",
-  "priority": "Track A D1 — exact signed propagation mechanism in a coherent compact Wilson sector",
-  "summary": "Proved a sharp physical-speed exterior estimate for the finite nonlinear difference of two actual same-sector classical SU(2) Wilson trajectories under explicit envelopes. The signed bond flux cancels at uniform weight, so the physical limiting cone is not spoiled by the certified interior instability. Paid the exterior scalar difference under bounded physical gradients; no quantum Gibbs or on-front bound.",
-  "verification": "Analytic weighted energy/periodic bond summation with exact mean forces; 360 configurations, 7,440 nonlinear force and 7,440 independent Hessian quadrature checks, 3,003 flat dispersion checks.",
+  "started_utc": "2026-12-12T12:03:26Z",
+  "finished_utc": "2026-12-12T12:06:19Z",
+  "base_commit": "583900b3abc629eb7225afa6c18a5cfbc7fd0afd",
+  "disposition": "falsified",
+  "priority": "Track A D1 — quantum thermal obstruction to the undebited signed-force flux argument",
+  "summary": "Proved that commutation with the bounded single-plaquette trace amplifies the usual sandwiched Gibbs and Kubo–Mori Hilbert norms without bound on the actual interacting isotropic kinetic midpoint and its fixed-spatial-mesh time-refined Hamiltonian. Explicit high physical Gauss-singlet ladder survives in two interacting windows; two commutator signs cannot cancel across the orthogonal windows.",
+  "verification": "Exact regulated logarithm-form and window argument, character recurrence, 3,920 character checks, 100 ladder comparisons, 1,200 modular and 27 finite log-order checks.",
   "blockers": [
-    "The actual full quantum source norm, typical fields, curvature remainder and near-cone amplitude remain uncontrolled. No inverse-5/2 moment, isotropic trace threshold or dense-family mass gap."
+    "The original scalar source was not replaced by the witness. Its actual source-restricted thermal norm, low physical Bohr weight, inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Test signed flux cancellation directly in an original-period Gibbs inner product; the distinct quantum remainder and on-front amplitude must be paid before taking the isotropic limit.",
+  "next_step": "Replace any proposed uniform thermal multiplier transfer by source-restricted two-sided norm control or an interacting direct on-front estimate; no more trajectory or norm-only refinements.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-signed-coherent-energy-front.md",
-    "continuation/verify-wilson-signed-coherent-energy-front.mjs"
+    "continuation/2026-12-12-wilson-quantum-thermal-flux-obstruction.md",
+    "continuation/verify-wilson-quantum-thermal-flux-obstruction.mjs"
   ]
 }
