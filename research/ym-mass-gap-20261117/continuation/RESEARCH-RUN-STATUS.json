@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T13:30:49Z",
-  "finished_utc": "2026-12-12T13:38:57Z",
-  "base_commit": "710e992bb93cc622e3d4107253159a92781975ff",
+  "started_utc": "2026-12-12T13:45:24Z",
+  "finished_utc": "2026-12-12T13:54:15Z",
+  "base_commit": "3b37271ae78f9448c1e61dcda6aea90bb2652913",
   "disposition": "advance",
-  "priority": "Track A D1 — actual magnetic mean at the adaptive original-period cell scale",
-  "summary": "The Gauss-projected heat trace removes tree-link entropy before a classical Wilson trial estimate. The true normalized Gibbs magnetic mean in cell units has no bulk logarithmic cost, with explicit log(r²)/L boundary factor after time refinement.",
-  "verification": "Analytic Haar axial reconstruction, physical Golden–Thompson, one projected Haar tree trace and original-period convexity argument. Ran 6,600 quaternion reconstructions, 32 shape counts, 15 twisted tree sums, 9 heat scales and 36 entropy identities.",
+  "priority": "Track A D1 — local rare magnetic occupation in the original Wilson time block",
+  "summary": "Four-direction site reflection and Gauss-projected pressure give a local exponential tail at natural cell units for one native time-averaged spatial plaquette on qualified dyadic tori. Unlike the previous first moment this also pays fourth moments and long-duration rare fields.",
+  "verification": "Analytic site-plane split, dyadic Schwarz dissemination, homogeneous pressure ratio and exact piecewise time-transfer limit; 12 period choices, 192 interior tilings, 1,538 dyadic duplications, 36 independent conditional site-reflection and 24 normalized dissemination checks.",
   "blockers": [
-    "Magnetic higher or source-weighted moments, simultaneous isotropic limits, stress-density normalization, retained low-energy weight, inverse-5/2 moment and common threshold remain open."
+    "Instantaneous and concentrated endpoint magnetic tails, original signed stress normalization, simultaneous isotropic limits, retained low-energy weight, inverse-5/2 moment and dense threshold remain open."
   ],
-  "next_step": "Look for an actual source-weighted local magnetic tail stronger than the mean; do not divide a global extensive trace estimate to obtain it.",
+  "next_step": "Test whether a short-time occupation estimate can control actual marked endpoints or be used without changing normalization in the original signed body; the Jensen direction forbids assuming a slice bound.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-gauss-magnetic-mean.md",
-    "continuation/verify-wilson-gauss-magnetic-mean.mjs"
+    "continuation/2026-12-12-wilson-magnetic-time-block-tail.md",
+    "continuation/verify-wilson-magnetic-time-block-tail.mjs"
   ]
 }
