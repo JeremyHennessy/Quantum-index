@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T17:44:28Z",
-  "finished_utc": "2026-12-12T17:47:51Z",
-  "base_commit": "5902bb93a1b9a73b670265b2140c5c31b03e5a1c",
+  "started_utc": "2026-12-12T17:59:30Z",
+  "finished_utc": "2026-12-12T18:05:39Z",
+  "base_commit": "2ebe906ea3e45a65b966a08518af135711095a96",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1 — log-free finite diffusive window for the actual Wilson covariance",
-  "summary": "Original-law signed one-form dyadic localization combines a local source's time decay and distance suppression without a logarithm. A thermal-source squared tail t^-4 through the finite diffusive window would give full r^-8 covariance. Actual starting source and gradient budgets are verified, and uniformly faster thermal decay would erase any independently established nonzero normalized separated anchor.",
-  "verification": "Checked finite-window localization, derivative-energy calculus, initial local Wilson moments and physical multipliers. Ran 7,285 dyadic stages, 555 terminal cases, 48 paired integral checks, 30 min-estimate log-loss controls and 28 explicit massless Maxwell axes. Exact archive and proof paths retained.",
+  "priority": "Track B B2 — complete relation structure for admitted two-center cut families",
+  "summary": "Proved a common nonorthogonal decomposition of the actual invariant space into pieces labeled by matchings for the admitted two-center graph. It gives exact ranks for every subfamily and a signed relation complex; the nonorthogonal projector control rules out a physical frame inference.",
+  "verification": "Reconstructed each local link, including single-center elimination after true chord division and the first endpoint exception. Original bracket evaluations tested all 1,024 subsets at the zero-cut boundary and selected subfamilies in four further equal/unequal grades, with independent Clebsch–Gordan counts and 35 overlap controls. The n=15 critical atom ledger was recomputed separately; earlier exact physical rank reused.",
   "blockers": [
-    "The required time-dependent interacting source bound, actual calibrated coefficient control, and comparison to the physical low-positive transfer band are unproved. Maxwell attains the conditional power and remains gapless."
+    "No uniform Hilbert frame or physical energy bound; no all-grade unequal or full 25-cut assertion. Complete integrated proof and independent originality/referee audit are still required; readiness B unchanged."
   ],
-  "next_step": "Control or falsify the normalized interacting source autocorrelation through the finite diffusive window while retaining the nonzero separated anchor; do not identify auxiliary and physical spectral measures.",
+  "next_step": "Return to Track A and the actual interacting normalized source-tail obstruction. On Track B, independently review the local links and integrate full-descent dependencies in one manuscript proof.",
   "evidence_paths": [
-    "continuation/2026-12-12-wilson-log-free-source-crossing.md",
-    "continuation/verify-wilson-log-free-source-crossing.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-SUBFAMILY-COORDINATE-DECOMPOSITION-2026-12-12.md",
+    "continuation/manuscript-partial-color/verify-two-center-subfamily-coordinate-decomposition.mjs"
   ]
 }
