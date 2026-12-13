@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T15:30:30Z",
-  "finished_utc": "2026-12-13T15:37:18Z",
-  "base_commit": "31b7789bcabe3e167978ca02a40e124321d93879",
+  "started_utc": "2026-12-13T15:45:21Z",
+  "finished_utc": "2026-12-13T15:50:17Z",
+  "base_commit": "57b2c7dd387620791af2f199d2dab9878ffd2774",
   "disposition": "advance",
-  "priority": "Track B2 — close the actual adjacent-chord overlap by bounded-degree matching lift",
-  "summary": "The four-spoke relations on the specialized bracket divisor are precisely the two matching duplicates at the allowed degree. Their polynomial lifts justify cancellation in the original space, proving the exact ten-cut adjacent rank for n≥6q+4 and exact eleven-cut rank with the prior center theorem for n≥9q+8.",
-  "verification": "Direct exact polynomial and primitive-bracket proof, 25 independent monomial slices (5,620 columns and 42 matching relations), 36,465 checked polarizations, explicit true same-leaf high-degree adverse case, two new original rank certificates and an independent unsplit second-prime cross-check.",
+  "priority": "Track A C/D1 — second-order mixed zero-first-order Wilson sector",
+  "summary": "Proved exact blocks of size at most three in every original homogeneous monomer shell. Rational reconstruction gives polynomial separation for distinct roots and an inverse-5/2 physical-frequency debit after two exact spectral continuations. Repeated-root groups are not relabeled as separated.",
+  "verification": "Complete two-step arithmetic and reflection proof, algebraic-integer norm separation and source-weighted Riesz comparison. Checked 3013 occupied shells, 28271 monomers, 115492 actual intermediate paths and 50 Wigner products; exact genuine coupled 468 and mixed-parity 504 matrices.",
   "blockers": [
-    "The adjacent eleven-cut growing quarter case still lacks the central increment below n≥9q+8; all 25 cuts and physical energy are outside the conclusion.",
-    "Known polarization and ordinary graph-ideal mathematics credited. Worldwide priority and complete separate independent referee review remain unresolved; readiness B unchanged."
+    "Repeated second-order root groups and the ultrasoft high thermal remainder remain open at fixed coupling.",
+    "Finite ordered homogeneous graph and weak magnetic ratio are not a native connected stress bound or physical continuum mass gap."
   ],
-  "next_step": "The next genuinely distinct Track B issue is the central increment in the remaining adjacent quarter range, or full independent referee assembly. Continue Track A on genuine normalized physical spectral weight.",
+  "next_step": "Resolve an actual repeated-root group or a connected counterpart at native parameters rather than another isolated coefficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-MATCHING-LIFT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-matching-lift-2026-12-13.mjs"
+    "continuation/2026-12-13-wilson-zero-slope-three-blocks.md",
+    "continuation/verify-wilson-zero-slope-three-blocks.mjs"
   ]
 }
