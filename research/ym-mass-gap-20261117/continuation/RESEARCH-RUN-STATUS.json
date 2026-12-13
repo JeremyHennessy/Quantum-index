@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T10:44:38Z",
-  "finished_utc": "2026-12-13T10:48:53Z",
-  "base_commit": "e717bc08414247e3444a1373051bdaef8c73b692",
+  "started_utc": "2026-12-13T11:00:17Z",
+  "finished_utc": "2026-12-13T11:04:44Z",
+  "base_commit": "8f5f8a8edf4cc0c2bf77cff86fdeace082d9a559",
   "disposition": "advance",
-  "priority": "Track A C/D1 — original-period genuine magnetic control for hot near-zero transitions",
-  "summary": "On a connected two-square Wilson graph with actual positive spatial plaquettes, exhibited true original-period hot neutral transitions 8/(a n)+O(1/(a n^2)) with nonzero joint-source matrix elements and superfactorially small weight for the selected pairs. Fixed-coupling control, not coupled bulk stress.",
-  "verification": "Relative Schur analysis and weighted sine orthogonalization; 384 orthogonality, 96 norm, 136 source, 288 relative eigenvalue, 208 positive clock checks with 12,960 inertia evaluations.",
+  "priority": "Track B B2 — consolidated physical rank and simultaneous two-chord central split",
+  "summary": "Proved exact central-cut increment after both disjoint leaf chords for equal n≥5q+4 and an asymmetric split condition. Analytic uppers with new modular witnesses give exact eleven-cut ranks 37 and 294 in two finite grades.",
+  "verification": "Height-two polynomial minors and filtered determinant-power contraction; 1,800 BigInt blocks, 3,240 designated rows and independent original standard-tableau ranks over prime 65537, including both exceptional and two-chord cases.",
   "blockers": [
-    "The exact reducing sector on squares meeting at a vertex does not extend to coupled shared-edge magnetic dynamics.",
-    "No native normalized stress-weight estimate or inverse-5/2 moment, null exclusion, or continuum threshold."
+    "All-grade two-chord overlap with the eight spokes, adjacent chords, full mixed ranks and comprehensive originality/referee remain open.",
+    "Representation dimensions give no physical energy or trace-gap conclusion."
   ],
-  "next_step": "Seek a source-weighted transition bound for the genuinely coupled shared-edge magnetic sector; do not infer all thermal near-detunings are excluded by magnetic action or the vacuum gap.",
+  "next_step": "Return Track A to coupled shared-edge magnetic dynamics or original retained late source; do not repeat decoupled hot controls.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-magnetic-hot-clock.md",
-    "continuation/verify-wilson-magnetic-hot-clock.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-SIMULTANEOUS-CENTRAL-SPLIT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-simultaneous-central-split.mjs",
+    "continuation/manuscript-partial-color/PROGRESS.md"
   ]
 }
