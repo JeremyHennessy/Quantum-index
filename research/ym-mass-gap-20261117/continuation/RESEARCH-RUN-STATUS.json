@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T12:00:00Z",
-  "finished_utc": "2026-12-13T12:02:34Z",
-  "base_commit": "5767d480a5bce17fa2d1b5f2a68996740f5408cf",
+  "started_utc": "2026-12-13T12:14:59Z",
+  "finished_utc": "2026-12-13T12:17:55Z",
+  "base_commit": "929db6f2c9d6e9ef2aabe26f78430224fc25bbd8",
   "disposition": "advance",
-  "priority": "Track B2 — grade-wise simultaneous collision and physical two-chord descent",
-  "summary": "Independently reconstructed the original two-powered-chord descent and replaced a single shared shift with an exact grade-wise row-capacity criterion. A new infinite unequal-carrier common-cutoff family has exact central marginal (2g+1)(95g²+68g+12)/3, 175 at g=1.",
-  "verification": "Height-two quotient contraction, falling-factorial determinant proof, 82,944 full-width tests, 6,470 exact minors, 80 growing fusion enumerations, and closest primary precedence comparison.",
+  "priority": "Track A D1 — interacting weak-magnetic suppression of physical rest-source transitions",
+  "summary": "Proved a full original-Gibbs low-frequency weight bound of fourth order in the magnetic perturbation for the exact ordered Wilson rest cell across all common electric energies. A scalar first-order block gives sixth order; the virtual intercluster operator and genuine shared-edge resonance are identified.",
+  "verification": "Exact spectral subspace debit, uniform resolvent remainder with the unbounded kinetic operator handled on its domain, exact two-square Gauss/fusion fixtures, 120 finite diagonalizations and 480 Gibbs band checks.",
   "blockers": [
-    "The exact criterion is for the named two-cluster specialization; its failure does not establish a physical rank defect.",
-    "Full two-chord overlap, adjacent chords, paper-wide review and originality remain open. No physical energy, stress moment or mass-gap claim."
+    "Global magnetic norm small relative to electric spacing is volume-dependent and excludes the native interacting continuum limit.",
+    "Rest cell and unweighted sub-spacing band do not control the complete calibrated moving-cone stress, inverse-5/2 moment, null exclusion or common gap."
   ],
-  "next_step": "Return to the actual Wilson signed low-band/late-covariance mechanism at the next Track A cycle, not more auxiliary-local estimates. In Paper II the remaining decisive extension is overlap of the two original disjoint leaf chords with the eight spokes.",
+  "next_step": "Try to localize the virtual cost at genuine physical coupling without comparing auxiliary kinetic labels with actual energies. Do not count derivatives or retiming as an upper on the unchanged normalized stress.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-GRADEWISE-COLLISION-REFEREE-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-gradewise-collision-referee.mjs"
+    "continuation/2026-12-13-wilson-rest-kinetic-cluster-selection.md",
+    "continuation/verify-wilson-rest-kinetic-cluster-selection.mjs"
   ]
 }
