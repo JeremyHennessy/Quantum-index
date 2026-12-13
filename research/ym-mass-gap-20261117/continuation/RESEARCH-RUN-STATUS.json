@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T14:45:36Z",
-  "finished_utc": "2026-12-13T14:50:22Z",
-  "base_commit": "ffe03242c66ea6ac469e1844991a6d0c5de426f6",
+  "started_utc": "2026-12-13T14:59:37Z",
+  "finished_utc": "2026-12-13T15:09:09Z",
+  "base_commit": "92b4d27c494f6014494fe313506d5494e938e67d",
   "disposition": "advance",
-  "priority": "Track A C/D1 — source-weighted quadratic-frequency sector in homogeneous compact Wilson theory",
-  "summary": "Exact center parity cancels the entire leading virtual rest source in all qualifying weak-magnetic kinetic clusters, with squared weight of order g^8. Genuine equal-weight shared-edge thermal eigenpairs at 138Δ realize this order at a second-order physical frequency; separated second-order eigenvalues have a genuine inverse-5/2 column estimate.",
-  "verification": "Uniform projected analytic differentiation and exact signed Schur expansion; whole SU(2) kinetic shell, 642 Wigner fusion comparisons, 2480 center congruences, and 20 signed paths with independently folded exact rational sum. Unchanged Gibbs period and full partition retained.",
+  "priority": "Track B2 — adjacent leaf chords and their exact original central marginal",
+  "summary": "Paid both powered primary components for adjacent chord powers, including the extra zero-spinor locus, and proved the actual central increment R₂−2J₂ at n≥9q+8. Seven original full ranks meet the analytic upper, including 1,589 at the finite exact quarter cutoff. The remaining possible pre-central relation is supported at the untouched leaf's origin in the four-spoke quotient.",
+  "verification": "Exact nonintersecting path and Artinian moving-multiplier proof; 1530 integer Toeplitz minors, 3025 moving-row placements, direct local component matrices and seven original bracket certificates. Two unsplit cases reproduced over a different prime. Primary theorem comparison and true missing-component counterexample retained.",
   "blockers": [
-    "Global weak-magnetic condition; mixed parity, degenerate or nonuniform second-order separations remain open.",
-    "Ordered rest source on a finite spatial graph, not the full physical calibrated moving-cone trace, continuum inverse-5/2 moment, physical null exclusion or mass gap."
+    "General adjacent pre-central overlap not proved zero, and the all-25-cut result and energy interpretation remain open.",
+    "Worldwide originality and separate independent referee review unresolved; readiness B and the frozen manuscript are unchanged."
   ],
-  "next_step": "Find a parity-mixed frequency bound or a genuinely local connected thermal analogue at native parameters, rather than computing another isolated coefficient.",
+  "next_step": "Test origin-supported torsion in the actual four-spoke degrees or develop a genuinely different mechanism for the adjacent image intersection. Return to the original physically normalized source for the next Track A cycle.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-center-parity-quadratic-frequency.md",
-    "continuation/verify-wilson-center-parity-quadratic-frequency.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-PRIMARY-CENTRAL-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-primary-central-2026-12-13.mjs"
   ]
 }
