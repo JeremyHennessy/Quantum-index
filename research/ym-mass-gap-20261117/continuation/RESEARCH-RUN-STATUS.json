@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T04:45:39Z",
-  "finished_utc": "2026-12-13T04:51:09Z",
-  "base_commit": "a63f8c4eb8a8a75f76d6e5beecffc109cbc8e3e9",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — exact first-order clock calibration and virtual magnetic source at physical soft frequency",
-  "summary": "In a genuine compact Wilson comparator with exactly matched fundamental log clock, virtual magnetic states give a nonzero normalized interband weight of order frequency squared on the original thermal period. Inverse-frequency orders above two diverge despite uniformly bounded guarded forward moments.",
-  "verification": "Checked the full-cluster second-order transfer formula, actual shared-edge Haar weights, 42 strip placements and the exact virtual diagonal difference -19/420. No external referee.",
+  "started_utc": "2026-12-13T05:00:08Z",
+  "finished_utc": "2026-12-13T05:05:39Z",
+  "base_commit": "4eb25b624f5d1719e83f1c9e02c5e6cff760e54c",
+  "disposition": "advance",
+  "priority": "Track B B2 — exact original tenth-cut rank at the critical simultaneous leaf-endpoint boundary",
+  "summary": "Proved the original ten-cut rank on n=6q+4 for every q≥1: the second endpoint's image constraint rules out the local single-endpoint kernel. Certified three lower individual grades without extrapolation.",
+  "verification": "Reconstructed both transvectant image tests, actual integral descent margins, and the matching ledger. Literal finite joint maps tested with 9,803 columns; independent original bracket ranks meet the upper at (4,0), (10,1), (9,1). No external referee.",
   "blockers": [
-    "The comparator has a fixed spatial graph and weak anisotropic magnetic ray, not the native homogeneous physically normalized scalar stress.",
-    "The absolute original near-null sigma inverse-5/2 moment, physical null exclusion and dense common threshold remain open."
+    "The entire next n=6q+3 line, further chords, all-cut and frame results are not established.",
+    "Manuscript originality and independent referee remain open; no physical energy or mass-gap conclusion."
   ],
-  "next_step": "Test whether the complete original homogeneous source has a genuine second-order magnetic cancellation or connected upper bound; do not infer it from exact first-order calibration or optimize the paid path screening.",
+  "next_step": "At the next manuscript batch, test the one residual leaf coefficient on n=6q+3 or pursue a separate reviewed theorem dependency. Track A returns to native homogeneous interacting scalar weight, with no further first-order clock or path-screening work.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-matched-clock-virtual-response.md",
-    "continuation/verify-wilson-matched-clock-virtual-response.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-JOINT-LEAF-CHORD-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-joint-leaf-chord.mjs"
   ]
 }
