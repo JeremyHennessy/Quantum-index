@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T07:45:17Z",
-  "finished_utc": "2026-12-13T07:48:18Z",
-  "base_commit": "899399e943c0472fba18ccfcb141c94c31121d85",
+  "started_utc": "2026-12-13T08:00:27Z",
+  "finished_utc": "2026-12-13T08:07:17Z",
+  "base_commit": "9f65c8eac6a0a5b04c59f32f8d6987a0cfd6c4a0",
   "disposition": "advance",
-  "priority": "Track A C/D1 — same-period two-slice signed coarse Wilson measurement",
-  "summary": "Derived the configuration-dependent leading electric withdrawal and finite ordering term for two actual gauge-aligned flowed slices. Proved that any positive Wilson flow produces a nonconstant contact and naive scalar centering diverges in a genuine bounded positive physical Bohr band. Corrected mark has a two-leg original-period fixed-graph bound.",
-  "verification": "Two independent operator/product-rule derivations, compact central-field Hessian trace comparison, and replay of 1,024 clock, 3,600 spherical ordering and five explicit nonflat contact tests.",
+  "priority": "Track B B2 — exact chord and central increment on three collision directions",
+  "summary": "Proved exact growing original-space chord and central increments for two unequal-carrier families beyond every chord-preserving two-part split. Isolated the exact nonzero residue kernel in the previous augmented-boundary family.",
+  "verification": "Reconstructed joint dual SU(2) orbit and a three-point central unit by positive torus integral. Checked 2,346 exact coefficients, 46 central scalars, eight literal orbit grids and four failed-unit residue ranks. Two independently sampled original tableau counts verified 288/296/305 and 608/620/633.",
   "blockers": [
-    "No fixed-physical spatial uniformity, original pinned stress substitution, or absolute near-null interacting upper follows.",
-    "The original exterior covariance, inverse-5/2 moment and common threshold remain open."
+    "Previous shifted augmented-boundary central family needs higher jets or a different argument; exact residue kernel is not an original rank counterexample.",
+    "Independent full manuscript review, publication priority, all-cut theorem and physical mass gap remain open."
   ],
-  "next_step": "Quantify the corrected joint mark's actual overlap with the original physically normalized Wilson stencil under fixed spatial refinement; preserve both thermal ends and use a Wilson source-specific covariance inequality.",
+  "next_step": "Return to Track A and compare the corrected joint electric–magnetic mark to the original normalized stress at fixed physical spatial scale. For Paper II, consolidate exact three-point scope and avoid extrapolating finite checks.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-flowed-electric-contact.md",
-    "continuation/verify-wilson-flowed-electric-contact.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-THREE-POINT-CHORD-CENTRAL-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-three-point-chord-central.mjs"
   ]
 }
