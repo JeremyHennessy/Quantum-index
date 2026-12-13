@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T07:00:47Z",
-  "finished_utc": "2026-12-13T07:05:44Z",
-  "base_commit": "2953ea6388e722433da4d230d7df63206ca598db",
-  "disposition": "advance",
-  "priority": "Track B B2 — projection-first original polynomial chord descent",
-  "summary": "Eliminated both older strict corner-separation assumptions from the physical chord descent with the existing leafwise and pole budgets. Derived the exact first residue coefficient and a new infinite unequal-carrier family with chord increment 12.",
-  "verification": "Reconstructed the DVR at the independent internal collision, used separate chart assignments for each external projector, and verified original polynomial reassignment. Checked 73,721 residue coefficients and 54 fusion grades; two separate original-polynomial evaluations matched three exact rank cases, including 672 and 894.",
+  "started_utc": "2026-12-13T07:14:44Z",
+  "finished_utc": "2026-12-13T07:17:09Z",
+  "base_commit": "28abc9ae2d1885458f06805c10c3af264436252f",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — original-period signed source versus scalar spatial magnetic flow",
+  "summary": "Ruled out scalar magnetic flow as a leading near-cone regression tool on the Maxwell control, even with arbitrary per-pair scalar weights. Found the exact finite-period and vacuum loss, a bounded longitudinal coefficient obstruction, and the nonlocal two-tensor reconstruction required in the free model.",
+  "verification": "Derived the polarization projector and retained the full original-period Bose weights under coarea. Cross-product reconstruction checked 349,664 exact entries and 87,416 projections; 48 independent quadratures checked the endpoint limits.",
   "blockers": [
-    "The pole budget, full equal lower chord core, full 25-cut linear range and external priority/refereeing remain open.",
-    "No physical spectrum or mass-gap result."
+    "The frozen normalized Wilson low-Bohr weight, original exterior covariance and first inverse-5/2 moment remain unpaid.",
+    "The comparator does not cover arbitrary nonlinear bounded-box flows or provide an interacting free-field comparison."
   ],
-  "next_step": "Keep Track A primary. For Paper II, consolidate the projection-first descent and test actual coefficient cancellation at the exact first residue only if that opens a larger original range.",
+  "next_step": "Stop scalar magnetic regression. Test a gauge-covariant two-slice signed electric–magnetic coarse pairing at the same Wilson period with physical source normalization and both thermal endpoints; demand an interacting estimate. Keep the next allocated manuscript batch active.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-PROJECTION-FIRST-CHORD-DESCENT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-projection-first-chord-descent.mjs"
+    "continuation/2026-12-13-maxwell-coarse-magnetic-polarization.md",
+    "continuation/verify-maxwell-coarse-magnetic-polarization.mjs"
   ]
 }
