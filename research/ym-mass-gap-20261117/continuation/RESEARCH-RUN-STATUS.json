@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T22:00:13.735Z",
-  "finished_utc": "2026-12-13T22:02:56.143Z",
-  "base_commit": "5c7c154afc522ea68863af09e873c3e500d7c69e",
-  "disposition": "advance",
-  "priority": "Track B1: short proof and precise priority of the original signed Wilson tail",
-  "summary": "Replaced the long derivative/Taylor dependency by an exact complex shift with a dimension-uniform Casimir gain and a local relative Wilson growth estimate. Full conditional Fourier matrices admit heterogeneous local face strengths. The integrated same-period bound still uses the existing isotropic witness. Lassalle's exact prior contour/character mechanism is now explicitly credited.",
-  "verification": "Named primary propositions and equations, exact matrix shift, pointwise shared-face parity, spherical Jensen, Legendre and Weyl sums; 567 SU(2) gain, 320 coupled shifts, 180 noncommuting words, 70 scalar regimes and 42 tail checks. Internal only.",
+  "started_utc": "2026-12-13T22:15:20.993Z",
+  "finished_utc": "2026-12-13T22:18:00.670Z",
+  "base_commit": "2cb77b72ec68518512aa69fe557c9a25a7ad963a",
+  "disposition": "falsified",
+  "priority": "Track A: fixed-magnetic Wilson source with bounded electric ratios",
+  "summary": "An exact reflection crossing on two shared-edge Wilson squares leaves a positive original signed thermal line as its energy difference tends linearly to zero. Both magnetic strengths stay equal and fixed, every electric edge stays in a fixed positive box, and the vacuum-relative gap stays uniformly positive. Comparability alone does not pay even the first positive-frequency thermal inverse moment.",
+  "verification": "Full Gauss rank-three kinetic shell; exact second and third magnetic coefficients via independent polynomial resolvents and 729 two-method rational Haar moments; parity-resolved implicit crossing, nonzero odd electrical coupling, exact signed identity and full Gibbs trace domination. Internal only.",
   "blockers": [
-    "Independent full manuscript review and worldwide scientific priority remain unresolved.",
-    "No arbitrary lifted sign, relative stress normalization, comparable-electric Bohr suppression or continuum claim."
+    "Not isotropic native finite-mesh stress, not a vacuum-gap counterexample, and no bound for the complete trace measure.",
+    "Inverse-5/2 moment, dense common threshold and four-dimensional continuum construction remain unresolved."
   ],
-  "next_step": "Resume primary Track A at comparable electric coefficients. In Paper I keep the shorter signed-path analysis and independently audit the original exposed-witness normalization, rather than expanding the cutoff proof.",
+  "next_step": "Derive or falsify a source-local two-leg thermal subtraction or period/volume estimate that removes thermally excited resonances while retaining the complete normalized physical source. Do not repeat compact detuning variants.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-complex-shift-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2200.md"
+    "continuation/2026-12-13-wilson-bounded-electric-reflection-crossing.md",
+    "continuation/verify-wilson-bounded-electric-reflection-crossing-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2215.md"
   ]
 }
