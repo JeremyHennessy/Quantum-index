@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T02:59:37Z",
-  "finished_utc": "2026-12-13T03:03:48Z",
-  "base_commit": "678a9f00b579f55e1036593ef5b39a0662399aea",
+  "started_utc": "2026-12-13T03:14:23Z",
+  "finished_utc": "2026-12-13T03:18:29Z",
+  "base_commit": "b81bfaf07216e9d6f8762ac353cf729324117a83",
   "disposition": "advance",
-  "priority": "Track B B2 — true double-star rank at and below the critical carrier grade",
-  "summary": "Proved exact eight-cut ranks at n=5q+3 (q≥1) and n=5q+2 (q≥2), and uniform fixed-offset defect bounds. Used the actual two-center polynomial identity to remove a real one-column kernel.",
-  "verification": "Checked three collision valuations, path minors, and the strict Möbius-ratio obstruction; ran 629 exact minors, 34 diagonal, 528 Möbius, and 695 derivative checks, including whole finite modular ranks certified by characteristic-zero minors. No external referee.",
+  "priority": "Track A C/D1 — explicit finite color source on the true retained exterior and positive spatial cut",
+  "summary": "Constructed a gauge-invariant normalized stress representative with logarithmically many exterior links per summand and quadratic-logarithmic color. Proved arbitrary mesh-precision preservation of the actual spatial-cut norm and all bounded original-period transfer windows in time and space.",
+  "verification": "Verified multi-trajectory free-halo error, local quantitative analyticity, uniform central filtering and reflected geometry; 456,192 incidence, 557 multiplier, 2,091 fusion and 448 thermal exponent fixture cases. No external referee.",
   "blockers": [
-    "The next line n=5q+1, chord intersections and localized overload remain analytically unresolved.",
-    "This is representation theory, not a physical energy estimate; manuscript originality and external verification remain unresolved."
+    "The surviving spatial response of the retained color polynomial is not bounded at long physical distance.",
+    "No uncut inverse-5/2 moment, physical null exclusion, or dense common threshold follows."
   ],
-  "next_step": "Prove or falsify the second-order center-jet comparison for delta=2; keep ordinary local arithmetic separate from full original invariant rank.",
+  "next_step": "Use the explicit finite-color support to test genuine magnetic evolution and source-weighted spatial propagation of retained neutral channels, without removing common hot legs.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TWO-CENTER-CRITICAL-LINES-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-two-center-critical-lines.mjs"
+    "continuation/2026-12-13-wilson-exterior-polylog-color.md",
+    "continuation/verify-wilson-exterior-polylog-color.mjs"
   ]
 }
