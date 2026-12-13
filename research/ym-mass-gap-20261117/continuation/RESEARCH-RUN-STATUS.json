@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T00:15:07Z",
-  "finished_utc": "2026-12-13T00:19:00Z",
-  "base_commit": "67378d90c4c697e78814cf7f1cba19992fef04d2",
+  "started_utc": "2026-12-13T00:29:59Z",
+  "finished_utc": "2026-12-13T00:33:55Z",
+  "base_commit": "54e650fcc7db14da0830f9895de2c29ba9a12a81",
   "disposition": "advance",
-  "priority": "Track A C/D1 — complete signed Wilson stress in an intermediate actual Bohr band",
-  "summary": "Exact local Casimir averaging and a signed second-order commutator cancellation bound the original-period two-leg momentum-averaged weight of the full interacting Wilson Hamiltonian stress cell; at strong electric coupling on the stated intermediate band the squared weight is O(g^4), uniformly in spatial volume.",
-  "verification": "Full compact domain, exact Gauss projection and Gibbs normalization checked in the proof; 3,136 exact signed matrix identities, 22,680 geometric Fourier checks, 63 L1 controls, 36 two-leg Parseval checks and six soft-gap and source-line controls. Internal only.",
+  "priority": "Track A C/D1 — actual weak-first Wilson harmonic contribution to repeated-slab source response",
+  "summary": "The exact signed Wilson weak-limit generator relative to all ordinary curl modes cancels every wholly disjoint connected time-slab mark, yet has a nonzero mixed fourth derivative for two separated repeated slabs. The partial-diagonal debit can survive fixed-period ordered refinement and has an exact uniform finite-tilt upper.",
+  "verification": "Original compact angular reduction; independent Gaussian hyperplane, wedge and angular-moment checks, 10,397 exact formal cumulant comparisons, 119 disjoint-mark controls and 4,356 finite-tilt fixtures. Internal only.",
   "blockers": [
-    "The central |omega| of order g^2 or smaller is uncontrolled. A genuine soft signed line in an integer-graded comparator forbids a hard-gap inference.",
-    "Large g at usual weak coupling, physically normalized exterior response at fixed separation, the inverse-5/2 moment and dense common threshold remain unresolved."
+    "This is a comparison after the fixed-lattice weak-coupling limit and is not uniform for simultaneous refinement or the calibrated stress.",
+    "No bound on absolute weak-coupling low positive Bohr weight, the inverse-5/2 moment, or dense common threshold follows."
   ],
-  "next_step": "Switch from the strong-electric resonance expansion to a source-specific weak-coupling bound on the unchanged central magnetic response with both Gibbs legs.",
+  "next_step": "Avoid more ordered-limit coefficients; test an interacting simultaneous-mesh estimate that pays the repeated-source partial diagonals with both Gibbs legs. Next manuscript batch also due for actual cut-sum proof or theorem-level priority.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-electric-resonance-band.md",
-    "continuation/verify-wilson-electric-resonance-band.mjs"
+    "continuation/2026-12-13-wilson-harmonic-slab-response.md",
+    "continuation/verify-wilson-harmonic-slab-response.mjs"
   ]
 }
