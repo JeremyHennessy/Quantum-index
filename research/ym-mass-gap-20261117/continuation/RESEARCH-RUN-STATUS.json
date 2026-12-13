@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T03:59:28Z",
-  "finished_utc": "2026-12-13T04:09:58Z",
-  "base_commit": "e76ab79a502e513569e0b8722873a57d3829ec38",
-  "disposition": "advance",
-  "priority": "Track B B2 — true original ninth cut and exact leaf-collision integrality",
-  "summary": "Proved a common leaf-discriminant power for every actual central overlap, gave its exact odd Smith torsion and explicit dual congruences, and certified 26 finite original nine-cut grades.",
-  "verification": "Rechecked torus weight and original polynomial support, 6,132 exact anti-diagonal minors, 599 exact Smith minors and 45 constraint counts; full modular minors certify the original characteristic-zero finite grades. No external referee.",
+  "started_utc": "2026-12-13T04:14:37Z",
+  "finished_utc": "2026-12-13T04:18:26Z",
+  "base_commit": "a67f2fd2450b2b61aa073709350c65b4cf4094a3",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — full interacting transverse transport and surviving neutral paired scalar",
+  "summary": "Proved a uniform product-Haar relative density estimate for all interacting adjacent rails at fixed physical length; original paired-ribbon centering still leaves one quarter of the retained transverse-plaquette covariance.",
+  "verification": "Reconstructed actual Wilson incidence, conditional product-color expectation, Fourier inversion and both exact Haar projections. Exact finite geometry, quaternion and dependent-column fixtures pass. No external referee.",
   "blockers": [
-    "A general growing ninth-cut theorem and separate tenth chord are not established.",
-    "No physical energy result; priority and independent manuscript verification remain open."
+    "No absolute decay bound on the original retained scalar covariance and no low physical stress source bound.",
+    "Inverse-5/2 moment, null exclusion and a common positive threshold remain open."
   ],
-  "next_step": "Exploit exact Smith constraints uniformly in the reduced central range rather than inferring a true defect from rational rank loss.",
+  "next_step": "Leave single/parallel transport-color estimates and target a connected inequality for the unchanged magnetic plaquette means, preserving complete normalized source and both thermal legs.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-NINTH-COLLISION-DESCENT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-ninth-collision-descent.mjs"
+    "continuation/2026-12-13-wilson-cross-section-haar.md",
+    "continuation/verify-wilson-cross-section-haar.mjs"
   ]
 }
