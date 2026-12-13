@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Two exact original double-star critical lines, December 13:** [Coupled center theorem](PAPER-II-TWO-CENTER-CRITICAL-LINES-2026-12-13.md) rules out excess beyond twelve disjoint overlaps at n=5q+3 for q≥1 and n=5q+2 for q≥2. Three collision valuations plus actual joint center jets also replace the prior quadratic envelope by a bound independent of q in every fixed-width strip. This does not cover the next line analytically, chords, or physical energies. Broader priority and independent referee review remain unresolved; frozen manuscript and readiness B unchanged.
+
 - **Quadratic critical double-star defect envelope, December 13:** [Physical overlap and mandatory full support](PAPER-II-DOUBLE-STAR-DEFECT-ENVELOPE-2026-12-13.md) proves a bound on the real eight-spoke excess where the stable rank theorem does not apply and makes the cubic leading rank exact at n=5q+O(1). Any one signed divided-column diagnostic is injective on the quotient. Unknown exact defect, lower localized-overload range, separate referee and originality unchanged.
 
 - **Growing physical star directness, December 13:** [Multiple-residue theorem](PAPER-II-MULTIPLE-RESIDUE-STAR-DIRECTNESS-2026-12-13.md) proves exact original four-/five-spoke rank beyond binary saturation with a growing numerator dimension and explicit unequal caps. Jacobi–Trudi and apolarity are credited prior. The two-center span intersection, larger cut system, priority and readiness B remain open.

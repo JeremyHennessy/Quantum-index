@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T02:45:48Z",
-  "finished_utc": "2026-12-13T02:48:12Z",
-  "base_commit": "52a19754b16971031216f505bbba5138eeeda080",
+  "started_utc": "2026-12-13T02:59:37Z",
+  "finished_utc": "2026-12-13T03:03:48Z",
+  "base_commit": "678a9f00b579f55e1036593ef5b39a0662399aea",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual exterior halo for the complete calibrated scalar",
-  "summary": "Localized the actual full stress predictor using two genuine Wilson marginals, removed the exp(4 beta) endpoint law price, and proved arbitrarily precise original-period bounded physical Bohr-band source preservation.",
-  "verification": "Rechecked Wilson incidence and marked-action marginals, conditional swap involution, forward/symmetric thermal weights; ran 512 marginal, 32 signed mean, 180,224 swap and 1,179 transfer checks. No external referee.",
+  "priority": "Track B B2 — true double-star rank at and below the critical carrier grade",
+  "summary": "Proved exact eight-cut ranks at n=5q+3 (q≥1) and n=5q+2 (q≥2), and uniform fixed-offset defect bounds. Used the actual two-center polynomial identity to remove a real one-column kernel.",
+  "verification": "Checked three collision valuations, path minors, and the strict Möbius-ratio obstruction; ran 629 exact minors, 34 diagonal, 528 Möbius, and 695 derivative checks, including whole finite modular ranks certified by characteristic-zero minors. No external referee.",
   "blockers": [
-    "Actual interacting low positive weight and the physical covariance of the localized retained predictors remain unbounded.",
-    "Bounded-band variation does not control the uncut inverse-5/2 moment, physical null exclusion, or a dense common threshold."
+    "The next line n=5q+1, chord intersections and localized overload remain analytically unresolved.",
+    "This is representation theory, not a physical energy estimate; manuscript originality and external verification remain unresolved."
   ],
-  "next_step": "Investigate spatial profiles of the actual interacting retained predictors with their bounded-band matched source weights, not another conditional-time improvement.",
+  "next_step": "Prove or falsify the second-order center-jet comparison for delta=2; keep ordinary local arithmetic separate from full original invariant rank.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-same-law-stress-halo.md",
-    "continuation/verify-wilson-same-law-stress-halo.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TWO-CENTER-CRITICAL-LINES-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-two-center-critical-lines.mjs"
   ]
 }

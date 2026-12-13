@@ -1,0 +1,69 @@
+# Paper II: the original eight SU(2) color cuts have no excess on two new critical lines
+
+December 13, 2026 UTC · Track B B2 · exact base 678a9f00b579f55e1036593ef5b39a0662399aea · additive internal proof only.
+
+**Theorem.** Let the six SU(2) carriers have common highest weight \(n\), the inclusive soft bound be \(K<n\), and \(q=\lfloor K/2\rfloor\). For the eight actual two-carrier cuts joining two centers to the other four carriers, the rank of their sum is exactly \(8R_2-12J_2\) if \(n=5q+3,\ q\ge1\), or if \(n=5q+2,\ q\ge2\). Here \(R_2=(n+1)(q+1)^2-q(q+1)(q+2)/2\) and \(J_2=(q+1)^2+q(q+1)(2q+1)/3\). These are **original invariant** subspaces, not rational fiber ranks. In addition, at \(n=5q+3-\delta\), \(0\le\delta\le q\), the excess above the twelve expected overlap spaces has
+\[
+ h\le (\min(q,3\delta)+1)^2(\delta+1).
+\]
+For \(\delta\ge1,\ q>3\delta\) it instead has \(h\le(3\delta)^2(\delta+1)\). In particular at each fixed distance below the critical line the new upper is independent of \(q\). The two explicitly exact lines do not rely on this upper being saturated.
+
+## 1. Compare the two centers before dropping the shared leaf
+
+Use the coordinates and precise actual polynomial ranges of the [full-support theorem](PAPER-II-DOUBLE-STAR-DEFECT-ENVELOPE-2026-12-13.md), with six original degree-\(n\) slots \(X,Y,u_1,\ldots,u_4\). Fix one leaf \(t=u_i\), put \(m=n-q\), \(s=q+1\), \(p=q-\delta=m-3s\). Let \(H\) be the excess intersection of the original stars modulo their twelve actual disjoint pair-overlaps. The cited theorem proves unique rational cells, regularity after removing zero diagonal classes, and an injective divided-column map on \(H\). In particular every nonzero \(H\) has nonzero reduced polynomial in this fixed column. The exact quotient dimension is the \(h\) above and the rank is \(8R_2-12J_2-h\).
+
+In the two actual polynomial star decompositions of a common \(F\), let \(C_i\) be the Y-column and \(R_i\) the X-row. Define
+\[
+ D_Z=\prod_{j\ne i}(u_j\cdot\partial_Z)^s,\quad
+ P=\frac{D_X(C_i/[Yt]^m)}{[Xt]^p},\qquad
+ Q=\frac{D_Y(R_i/[Xt]^m)}{[Yt]^p}.
+\]
+Both are original polynomial invariants of center degrees \(q,q\), moving degree \(\delta\), and other leaf degrees \(L=n+s\). The bracket divisions and injectivity on \(H\) are those of the preceding theorem. In \(D_YD_X F\) every Y-column except \(i\) is killed; in the reverse order every X-row except \(i\) is killed. Therefore the commuting mixed derivative and subsequent division by both small brackets give the exact identity
+\[
+ \mathcal L_t^Y P=\mathcal L_t^X Q,\qquad
+ \mathcal L_t v(Z)=\frac{D_Z([Zt]^m v(Z))}{[Zt]^p}.
+ \tag{1}
+\]
+Here \(D_Z\) differentiates only the center variable. This formula defines a degree-\(q\) map on that center with polynomial dependence on \(t\), by the Leibniz rule; no projection or factorization of a genuine diagonal cell was assumed. All subsequent bounds apply to **any** solution of (1), which is a necessary condition, not presumed sufficient to reconstruct the original eight cuts.
+
+## 2. Three true collision valuations force simultaneous vanishing
+
+Work for the moment over the characteristic-zero field of the three fixed leaf spinors, with distinct projective directions. Treat one of them as \((1,0)\); the other two have nonzero second coordinates \(b,c\). In a chart at that leaf put \(t=(1,z)\), and use \(Z=Z_0 t+Z_1(0,1)\). In these moving coordinates \([Zt]=-Z_1\); the distinguished direction is \(\partial_0-z\partial_1\), and the other two have second derivative coefficients equal to \(b,c\) at \(z=0\). Index monomials by the exponent of \(Z_1\). Let \(\mathcal L_{r,l}\) denote the matrix entry from index \(l\) to index \(r\). It vanishes for \(r<l\). For \(r\ge l\) exactly \(r-l\) derivatives in \(\partial_0\) are needed. The smallest power of \(z\) is \(s-r+l\) and occurs only when **all** those \(\partial_0\)'s come from the distinguished direction. It follows that
+\[
+ \mathcal L_t=z^s D_z^{-1}M(z)D_z,\quad D_z=\mathrm{diag}(1,z,\ldots,z^q),
+\quad
+ M_{r,l}(0)=C\,(-1)^{s-r+l}{s\choose r-l}
+                 \frac{(q-l)!(m+l)!}{(q-r)!(p+r)!}.
+ \tag{2}
+\]
+The nonzero common factor \(C\) comes only from opposite determinant convention and \(b^s c^s\). All terms with a different assignment of \(\partial_0\) have at least one extra power of \(z\). The factorial ratio counts the two derivative strings. Thus \(M(0)\) is diagonally equivalent to the lower triangular binomial matrix \({s\choose r-l}\), and is invertible.
+
+That binomial matrix has full rank on bottom rows \(q-d,\ldots,q\), first columns \(0,\ldots,d\), \(0\le d\le q\). Indeed its determinant counts ordered nonintersecting paths with \(s\) increments of size 0 or 1, starts \(0,\ldots,d\), ends \(q-d,\ldots,q\). Intersecting path tuples cancel by exchanging tails at their first intersection, and choosing the same \(q-d\) unit increments for every path gives a strictly positive term. This is a direct standard path-minor calculation, in the tradition of [Gessel–Viennot, §2](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=3), not a new determinant theorem.
+
+Let \(A(z)=D_z P_{\mathrm{mov}}(z)D_z\), \(B(z)=D_z Q_{\mathrm{mov}}(z)D_z\), using X as row and Y as column of the two coefficient matrices. Then (1) reads \(A M^\mathsf T=M B\). The least order \(k\) of entries of \(A\) equals the true vanishing order of the triform at \((t,X,Y)=(u_j,u_j,u_j)\): this is substituting projective coordinates \(z,z(1+x),z(1+y)\) in the three slots. The leading nonzero homogeneous polynomial evaluated at \((1,1+x,1+y)\) cannot vanish identically, by homogeneity. If one of \(A,B\) is nonzero, both have the same least order, by invertibility of \(M(0)\). Their leading matrices \(A_0,B_0\) have support only at indices \(i+j\le k\).
+
+Let \(r\) be the last nonzero row of \(A_0\), and \(l\) the last nonzero column of \(B_0\). In that column of \(B_0\), support is confined to rows \(0,\ldots,k-l\). Its image under \(M(0)\) is supported in rows \(0,\ldots,r\). If \(r+k-l<q\), the bottom \(k-l+1\) rows would annihilate it, contradicting the strict minor of (2). Thus \(l\le k+r-q\). Applying the same argument to row \(r\) of \(A_0\) and the transpose gives \(r\le k+l-q\). Addition implies \(k\ge q\). As nothing depended on which fixed leaf collided with \(t\), **both** \(P,Q\) vanish to order \(\ge q\) at the three distinct triple-diagonal points.
+
+## 3. A fixed-width excess budget and the first exact line
+
+Suppose both forms contain \([XY]^{q-r}\), leaving degrees \((r,r,\delta)\) and vanishing order \(\ge r\) at each of the three points. This includes \(r=q\) with no assumed divisibility. Restrict the residual forms to \(X=Y=x\). The results have bidegree \((\delta,2r)\) in \(t,x\). In a local \(t\)-chart near each fixed leaf, every coefficient of their degree-\(\le\delta\) polynomial in \(t\) has order at least \(r-\delta\) in \(x\) there, if \(r\ge\delta\); a change of basis in the \(t\)-polynomials preserves divisibility in \(x\). Thus each coefficient is divisible by the product of the three distinct leaf factors to power \(r-\delta\). When \(r>3\delta\), \(3(r-\delta)>2r\), so the entire restriction is zero. The smooth diagonal is the determinant divisor for the two centers; its prime polynomial divides the residual, then each triple-point order drops by exactly one if the form is nonzero. Iterate to \(r=\min(q,3\delta)\). Divisibility proved over the fixed-leaf field descends by primitivity of \([XY]\). Equivariance gives an invariant target with two \(V_r\)'s, one \(V_\delta\) and three \(V_L\)'s. As \(2r+\delta\le L\), and \(\delta\equiv L\bmod 2\), the three equal large carriers give multiplicity \(\ell+1\) at every compatible \(\ell\) that the first three carriers supply, by the exact Clebsch–Gordan count in the envelope. The target has dimension \((r+1)^2(\delta+1)\), not four times that number.
+
+There is a further reduction whenever \(q-r=k\ge1\). For generic \(t\) in its moving frame, \(\mathcal L_t\) is lower triangular with diagonal a common nonzero scalar times \(d_j=(m+j)_{3s}\) (falling factorial). The \(d_j\)'s are strictly positive and strictly increasing in \(j\). At total transverse degree \(k\) of (1), only the diagonal operator coefficients contribute, since both forms contain \((Y_1-X_1)^k\) in the affine center chart. If the two residuals have constants \(a,b\) at \(X=Y=t\), the two extreme monomials require \(d_k a=d_0 b\) and \(d_0 a=d_k b\). Thus \(a=b=0\). For \(\delta\ge1\), the restriction to \(X=Y=x\) of each residual has the factor \([tx]\). If \(r=3\delta<q\), its quotient has degrees \((\delta-1,2r-1)\) and order at least \(r-1\) at the three points. Its coefficient degree \(2r-1\) is below \(3(r-\delta)\). The quotient vanishes, proving the extra step \(r\mapsto3\delta-1\). For \(\delta=0,\ q\ge1\), the first descent had already reached \(r=0\). The extreme-monomial test with \(k=q\) now kills both remaining constants. This proves the line \(n=5q+3,\ q\ge1\); the \((q,\delta)=(0,0)\) scalar case is deliberately not claimed.
+
+## 4. The adjacent exact line: two center jets cannot share a Möbius ratio
+
+Let \(\delta=1,\ q\ge4\). The previous steps give \(k\ge q-2\ge2\) bracket factors. Suppose \(k<q\). The constant jet of the residual in the two centers at \(X=Y=t\) vanishes, as above. For the first jet take total degree \(w=k+1\), so \(3\le w\le q\). Lower triangularity now leaves just the diagonal map on the homogeneous forms \((Y_1-X_1)^{w-1}(a X_1+b Y_1)\) and its Q counterpart. Divide their index-\(i\) coefficients by \((-1)^i {w\choose i}\); each sequence is affine in \(i\) by two adjacent binomial identities. Their ratio must equal \(d_{w-i}/d_i\) for every index with nonzero denominator. A nonzero pair cannot have a common index zero: two affine sequences with the same zero are proportional, while this ratio is strictly monotone at the other at least three indices. Thus a nonzero pair forces the ratio to be a Möbius function on all \(0,\ldots,w\).
+
+Here this is impossible. Write \(x=w/2-i\), and put \(b_h=m+w/2-h\) for \(0\le h<3s\); every \(b_h>|x|\). Transform the ratio by \(R\mapsto(R-1)/(R+1)\). At these points it equals
+\[
+ T(x)=\tanh\left(\sum_{h=0}^{3s-1}\operatorname{artanh}(x/b_h)\right).
+\]
+This is odd, strictly increasing, and \(T(x)/x\) strictly decreases on \(0<x\le w/2\). For the last property build the sum one term at a time using \(\tanh(a+b)\): if the current value is \(x u(x)\) with \(u>0\) nonincreasing, the new value divided by \(x\) is \((u+c)/(1+c x^2 u)\), \(c=1/b_h\). It is strictly decreasing at fixed positive \(u\) as \(x\) increases, and increasing in \(u\) for \(cx<1\). The first term gives constant \(u\); all additions give strict decrease. An odd-on-two-opposite-pairs Möbius function \((A+B x)/(C+D x)\), with finite values at those four points, must be \(c_1 x\) or \(c_2/x\): summing at \(x,-x\) gives numerator \(2(AC-BD x^2)\), so \(AC=BD=0\). The points \(\pm w/2,\ \pm(w/2-1)\) have two distinct positive magnitudes; neither form fits the two strict properties just proved. This excludes nonzero first jets.
+
+The residual restricted to \(X=Y=x\) thus vanishes to second order along \(x=t\), and is divisible by \([tx]^2\). Its degree in \(t\) is only one, so it is zero. This supplies another bracket \([XY]\). Repeat until \(k=q\); the constant-jet test at that stage kills what remains since the centers then have degree zero. For \(q=2,3,\delta=1\), the [exact finite certificate](verify-paper-ii-two-center-critical-lines.mjs) supplies full column rank of (1) at a legal specialization \(u_j=(1,0),(0,1),(1,1)\) by evaluating \(t=(1,z)\) at the integers in the script and reducing modulo 65521. These equations have integer entries (literal derivative followed by monic-up-to-sign division), so full modular rank exhibits a characteristic-zero nonzero maximal minor. It also exhibits generic full rank in the unfixed leaves; no unjustified specialization of P or Q and no modular rank upper are used. This establishes \(n=5q+2\) for \(q\ge2\). The \(q=1,\delta=1\) reduced condition alone really has a kernel in the check and is not treated by that reasoning.
+
+## 5. Scientific scope and comparisons
+
+This closes two growing original eight-cut lines by imposing both actual divided equations at once. The fixed-width bound comes from three genuine leaf collisions and does not follow from an individual divided-column dimension, classical rank of a one-center rational fiber, or the total invariant-ring presentation. [Howard–Millson–Snowden–Vakil, §1.4](https://arxiv.org/html/0909.3230v1#S1.SS4) identify the classical equal-weight six-point Segre equation; that theorem is a prior invariant-ring description and does not assert the ranks of these labelled sums of high collision powers. The binomial path mechanism is classical as credited above; originality of the application and extensions is not certified by this narrow comparison. The frozen manuscript remains untouched and readiness stays B pending broader prior-art work and independent referee review.
+
+The checks include 629 exact bottom minors, 34 scalar diagonal comparisons, 528 exact Möbius-ratio checks and 695 modular literal derivative divisions. The finite coupled equations have nullity zero on the two claimed lines at the checked positive grades; the \(\delta=2\) equations also have zero computed nullity at \(3\le q\le8\), which is not an analytic theorem for all q. The known overloaded \((n,q)=(10,2)\) example is outside the unique-cell hypotheses. Neither central/leaf chords nor lower overloads are inferred, and there is no assertion about physical energy. A decisive next test is the higher-order version of the Möbius argument for \(\delta=2\), using second-order jets and genuine residual-degree constraints, or an explicit incompatible example.
