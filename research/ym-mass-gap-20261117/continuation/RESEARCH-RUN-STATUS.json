@@ -1,21 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T18:29:46.867Z",
-  "finished_utc": "2026-12-13T18:35:42.296Z",
-  "base_commit": "a7b726797f65b11d0eef5051291f1f7cc8b4b941",
+  "started_utc": "2026-12-13T18:45:53.407Z",
+  "finished_utc": "2026-12-13T18:49:51.338Z",
+  "base_commit": "7dd6d0dd73397436d90a3db896a1c005c4767e6f",
   "disposition": "advance",
-  "priority": "Track B2: exact unequal ten-cut symmetry and proportional-quarter survivor fraction",
-  "summary": "Established a symmetry-preserving unequal family for the actual one-chord ten-cut graph. Exhausted its oriented matching relations, obtained every exact character including odd mixed pair parity, and proved a nonmonotone proportional-label quarter fraction: 287/384 at equal labels and 72503/95080 at five-percent offsets, with a small initial decrease.",
-  "verification": "Original degree and signed matching proof; separately verified 1890 exact degree-margin cases, 480 Clebsch triangle versus weight counts, rational ray polynomials, and eight actual modular projected ranks on 332 original powered bracket columns. Internal; credited established weighted invariant theory; frozen manuscript and readiness B unchanged.",
+  "priority": "Track A: original-period all-positive rest band beyond global total-size restriction",
+  "summary": "Proved exact positive-Bohr orthogonality of shared-link magnetic components in the actual Gauss subspace, and local rounding with quartic source weight at arbitrary total volume under component-size control. Oversized face fraction pays a quadratic debit.",
+  "verification": "Checked full gauge and domain logic, deleted-factor influence majorant, complete rest identity, and exact support and tail bounds. Separately ran 441 exact Gauss multiplicity cases, four kinetic covariance reconstructions, 1459 joint spectral pairs, and 64 tail balances. Internal; no product Gibbs or external review claim.",
   "blockers": [
-    "No unequal adjacent eleven-cut or full-25 rank formula; the graph here has one leaf chord.",
-    "No energy or stress-source overlap implication; scientific priority and separate full referee remain open.",
-    "Primary physical stress inverse moment and common threshold remain unproved."
+    "Magnetic plaquettes that link former islands break exact regional-energy conservation. A fully active large cubic torus still has just the earlier strong-coupling exponential-floor estimate and a quadratic all-positive debit.",
+    "No positive-frequency power, continuum normalization, first inverse-5/2 moment, or dense common threshold."
   ],
-  "next_step": "Track A: pursue source-specific truly local ultra-soft control beyond the exact global-total-size regime, under original period and normalization. Track B: use the exact unequal margin proof as a base for genuine missing relation exhaustion, not another finite fixture count.",
+  "next_step": "Address actual positive-band interference from magnetic overlap or pivot to another Wilson-specific source mechanism; do not optimize the global phase radius.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-TEN-CUT-SECTORS-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-unequal-ten-cut-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1830.md"
+    "continuation/2026-12-13-wilson-gauss-magnetic-island-band.md",
+    "continuation/verify-wilson-gauss-magnetic-island-band-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1845.md"
   ]
 }
