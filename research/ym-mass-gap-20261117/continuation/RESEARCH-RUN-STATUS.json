@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T16:59:58Z",
-  "finished_utc": "2026-12-13T17:04:22Z",
-  "base_commit": "01f45be68a25e080a1d1081c218bbd8c6622c6e4",
+  "started_utc": "2026-12-13T17:15:40Z",
+  "finished_utc": "2026-12-13T17:18:48Z",
+  "base_commit": "341f970cea424bbf8847f51226f6a7d0ffbc6704",
   "disposition": "advance",
-  "priority": "Track B1 and A-C — short-bridge originality and rare-relative obstruction",
-  "summary": "Proved that a positive gauge-compatible parity projector attains sharp short-time moment blowup in the actual Wilson score; exponentially rare antipodal endpoints carry order-one mean. Identified the qualitative fixed-mesh vacuum gap as direct prior art.",
-  "verification": "Exact stopped inside/outside heat comparison retaining the gauge seam, two-image cut-locus asymptotics and dominated moments. Checked 84 independent heat formulas and 30 rescaled quadratures plus closed r=2 constant. Verified theorem-level scope of Fegan, Nowak–Sjögren–Szarek, Yarotsky, Draper–Gupta and Shen–Zhu–Zhu.",
+  "priority": "Track A C/D1 — falsify isolated rare-score control for the actual neutral Wilson source",
+  "summary": "The literal neutral U2 kernel is positive at opposite central holonomies on the compact Gauss square. Its exact original-period score has an exponentially concentrated rare mean and sharp r>1 moment. The zero-coupling Bohr test shows the score divergence alone has no spectral implication.",
+  "verification": "Exact Wilson character and signed denominator computation, Dirichlet Green conjugation, orbital class heat and two-corner asymptotic retaining the true period. Checked 65 original Haar inversions, 36 orbital heat comparisons, and 36 corner-rescaled heat and source checks.",
   "blockers": [
-    "The adverse result is for a genuine bounded gauge mark, not an identification of the native stress or a proof of its divergence.",
-    "Short-block generic uniform integrability cannot transfer Dobrushin to native refinement; sub-crossover stress, continuum mass gap, originality and independent external review remain open."
+    "The theorem diagnoses the isolated short-score method, not the full connected stress or its spectral inverse moment.",
+    "Native physical scale, sub-crossover propagation and common mass gap remain open."
   ],
-  "next_step": "Seek a source-specific short-block replacement for U2 rather than control of all bounded marks; preserve long-block connected estimates and physical normalization.",
+  "next_step": "After the generic and source-specific failures, pivot to joint-source cancellation or direct spectral U2 control; preserve long-block connected theorem and all controls.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SHORT-BRIDGE-SCORE-PRIORITY-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-compact-short-score-2026-12-13.mjs"
+    "continuation/2026-12-13-wilson-actual-virtual-short-score.md",
+    "continuation/verify-wilson-actual-virtual-short-score-2026-12-13.mjs"
   ]
 }
