@@ -1,0 +1,83 @@
+# Paper II: simultaneous unequal adjacent cuts and the diagonal cubic wall
+
+December 13, 2026 UTC · internal additive Track B2 proof · baseline 6075aa73843d4aedee4aef0272a21b7d5de06774. The frozen manuscript is unchanged. The two unequal directions occur in the **same** original eleven-cut graph. They are not obtained by multiplying or adding one-label bounds.
+
+## Statement
+
+Let \(X,Y\) be the centers, \(a,b,c,d\) the leaves. Use the eight spokes \(Zi\), the adjacent chords \(ab,ac\), and the central edge \(XY\). In order \(X,Y,a,b,c,d\) take actual highest weights
+\[
+ D=(n,n,n+2\delta,n,n,n+2\varepsilon),\qquad
+ q\ge1,\quad 0\le\delta,\varepsilon\le q
+\]
+with integer parameters and inclusive soft cutoff \(K=2q\) or \(2q+1\). Define
+\[
+ s=q+1,\quad A=s-\delta,\quad B=s-\varepsilon,\quad
+ m=n-q,\quad p=m+\delta,\quad p_d=m+\varepsilon.
+\]
+Assume \(n\ge \max(7q+6-2\delta,\;6q+\max(\delta,\varepsilon)+4)\). For a matching \(M\), let \(H_M\) be the invariant space after subtracting each matching edge's actual bracket power at both ends. Write \(E=\sum_M(-1)^{|M|}\dim H_M\), including the original \(H_\varnothing\). Then the common kernel of the actual soft projectors has dimension
+\[
+ E+r,\qquad 0\le r\le (8q+5-n-4\delta)_+(q+1)^2 .
+\]
+In each of the four signs \(u,v\) of \((X\,Y),(b\,c)\), its Euler dimension is the signed cycle trace in §3 of the [shared-endpoint proof](PAPER-II-TALLER-SHARED-ENDPOINT-2026-12-13.md#3-matching-and-character-count), using the new actual \(D\) and edge powers; the true dimension adds \(r_{uv}\ge0\), with \(\sum_v r_{uv}\le h((q+1)^2+u(-1)^m(q+1))/2\), \(h=(8q+5-n-4\delta)_+\).
+
+In particular, at the literal quarter cutoff every admitted residue is exact for \(\delta\ge2\). On the two-parameter quarter surface \(n=40t,\ \delta/t\to\lambda,\ \varepsilon/t\to\mu,\ 0\le\lambda,\mu\le2\), the survivor fraction is the explicit continuous piecewise-cubic **ratio** below. With both labels 10% taller it is \(159089/209344\), about \(75.99\%\), compared with \(72.72\%\) at equality. The diagonal \(\lambda=\mu\) is a genuine third-derivative wall, not an interpolation artifact.
+
+## 1. Original matching spaces and adjacent chords
+
+The fusion rule gives divisibility by \([ij]^{(D_i+D_j-2q)/2}\): the powers are \(p\) on the four edges incident to \(a\), \(p_d\) on the two \(Zd\), and \(m\) otherwise. All pair sums are even. Two powers meeting a vertex require more than its degree, so only matching intersections are possible. They are literal invariant multigrades, by unique factorization and invariant averaging.
+
+Write \(S\) for the eight-spoke sum. The original [unequal endpoint/descent lemma](UNEQUAL-TWO-CENTER-LEAF-CHORD-2026-12-12.md) applies to each chord. The star free degree is \(n+1-(A+2s+B)>\max(q+\delta,q+\varepsilon)\). Dividing \(ab\) or \(ac\) leaves residual endpoint degrees \(q+\delta,q-\delta\). Eliminating \(a\) then the other endpoint uses \(n-(2s+B)\ge q+\delta+2A\) and \(n-(s+B)\ge q-\delta+2s\). The complementary leaves have residual-pair total \(k_*=2q\), chart parameters \(T_*=n+q+\varepsilon,\ h_*=q-\varepsilon\), and strip conditions \(2s-2<T_*-k_*\), \(2p_d>T_*\), \(h_*\le s\). In each complementary pair the ordinary leaf anchors the polar test. Thus each one-chord intersection with \(S\) is its four actual complementary spokes.
+
+To show the two chord images have no further mutual intersection modulo \(S\), suppose \([ab]^p U\equiv[ac]^p V\) there. The full two-center annihilator (lengths \(A,s,s,B\) in each center) gives equality of the divided derivatives with their respective bracket powers. The powers are coprime and the raised \(a\)-degree \(q+\delta+2A<p\); both derivatives vanish. Moving-endpoint elimination puts each divided representative in the corresponding four-spoke sum over the leaf field. This is not yet an original membership statement.
+
+In the \(b,d\) frame for \(V\), the residual outer weight \(2j\) has \(\delta\le j\le q\). Inverse-frame substitution has determinant denominator \([bd]^{j-\varepsilon}\) when that exponent is positive. This uses the actual extra \(2\varepsilon\) degree at \(d\), not the earlier equal lengths. Hence \(z^{t_0}[ab]^p U\in S\) in the shifted \(b,d\) multigrade, where \(z=[bd]\), \(t_0=q-\varepsilon\). Norms, powers and ranges are not redefined after multiplication.
+
+Apply the [integral merged-family projection and reassignment](TWO-CENTER-ASYMMETRIC-DESCENT-INTERNAL-REVIEW-2026-12-12.md) to this actual representation using interior leaves \(c,d\). For each exterior family the shared diagonal vanishes by primitive division: at \(a\), its divided degree \(q+\delta<p-(2s+B)\); at \(b\), its divided degree is at most \(q+t_0<m-(A+s+B)\). These inequalities apply to actual coordinates, not to the degree after dividing the chord. At an exterior–interior collision use the integral merged projector minus the vanished exterior diagonal. At a collision with the other exterior branch use the unaffected center's integral projection and subtract the ordinary projected original column before separating the interior branches. At the \(cd\) prime the split \(U\) corners have polar transverse indices \(<q-\varepsilon\le s\), so the unaffected exterior projector annihilates the poles, even for the unequal \(d\) slot. Multiplication by \(z\) is regular there. Thus all needed mixed projections are integral at every possible height-one denominator; they are polynomial and in their genuine spoke ranges by primitivity. The exterior-only terms cancel. The resulting \(c,d\) ideal is extended from the ring not involving \(a,b\), so \([ab]^p\) cancels in the free external polynomial module.
+
+It remains to divide \(z^{t_0}\) in that four-spoke ideal. When dividing one \(z\) at a time, specialize \(b=d\) at step \(1\le j\le t_0\). The actual merged \(d\)-degree is \(h_d=n+2\varepsilon+q-\delta+2j\le n+3q-\delta\); \(h_c=n\). The [four-spoke relation argument](PAPER-II-ADJACENT-MATCHING-LIFT-2026-12-13.md#2-the-exact-bounded-degree-four-spoke-relation-lemma) allows different directional lengths: a same-leaf relation on \(i\) is zero when \(h_i-m_i<m_i-s_{\rm other}\). Here \(h_c<2m-B,\ h_d<2p_d-s\). The remaining opposite matching duplicates lift by binary multiplication in \(b,d\): after dividing the one \(d\)-spoke, their respective coefficient degrees are \(q-\delta+j,\ q+\varepsilon+j\). Subtract these lifted identities. Each remaining column vanishes at \(b=d\), hence is divisible by the prime \([bd]\) by bihomogeneity. Coprimeness with its own bracket power keeps it inside the same original range after division. Induct to \(j=0\), then average in the original degrees. Thus \(U\) is in its actual complementary four spokes, and no extra precentral relation remains.
+
+## 2. The powered center, with a needed unequal row correction
+
+For a central element \([XY]^mH\) in the sum of the ten other ranges, the full annihilator puts its coefficients in \(I=([ab]^p,[ac]^p)\). The coprime generators form a complete intersection with exactly two detecting primes: \(P_0=(a_0,a_1)\) and \(P_1=([ab],[ac],[bc])\), from the two reduced rank-one components. There are no embedded primes. This is detection of membership in the full powered ring, not membership in its radical.
+
+At \(P_1\) use the rank test \(a=b=c=e_0,d=e_1\). The rectangle of allowed second exponents before differentiation is \([B,n-A-2s]\). Multiply a degree-\((q,q)\) input by \([XY]^m\). At fixed total \(i+j\) of its original second exponents choose successive rows with second exponents \(i+t_1,j+m-t_1\), \(t_1=A+2s\). They fit since \(m\ge2t_1\), \(t_1\ge B\). The square minor is \(\binom m{t_1+i-i'}\) up to signs, column/row factors, and a global scalar; consecutive paths with the same \(t_1\) shifts give a nonintersecting family, so its absolute determinant is positive. The differential factorials are nonzero in characteristic zero. The minor is a unit in the local ring at \(P_1\), forcing \(H\in I\) at that component.
+
+At \(P_0\) invert the generic \(b,c,d\) leaf field and set \(b=e_0,c=e_1\). The powered \(a\)-ring truncates by \(a_0^p,a_1^p\). Test minors with \(d=b\), where each center operator is \(\partial_0^{s+B}\partial_1^s(a\cdot\partial)^A\). This tests coefficient rank, not a specialization of the unknown invariant. The exponent of \(a_1\) before differentiation ranges over \(s+\delta\le r<p\); afterward \(3s-\delta\le r'<p\). For input exponents \(i,j\), \(w=r+i+j\) is preserved in the sense that the two output exponents sum to \(w+m-2s-r'\).
+
+- If \(w\ge2q+3s-\delta\), work downward in \(i+j\), using \(r'=w-i-j\). No smaller input total contributes and the same total uses only all-\(\partial_0\) moving terms. The actual rectangle is \([s,n-A-s-B]\). Take translation \(t_2=A+s+B\), so \(m\ge2t_2\).
+- If \(w\le p-2A-1\), work upward with \(r'=w-i-j+2A\). No larger input total contributes. The all-\(\partial_1\) moving terms use rectangle \([s+A,n-s-B]\). Take translation \(t_3=\max(s+A,s+B)\), so \(m\ge2t_3\). In particular \(s+B\) alone fails the lower endpoint when \(\varepsilon>\delta\). Reusing just the untouched-leaf shorter translation would not prove the result.
+
+Both cases use a consecutive minor as above, with its rows truly inside the specified rectangle and its selected \(a_1\) exponent inside the truncated output. Thus only the \(h=(8q+5-n-4\delta)_+\) interior weights can be deficient, each with at most \((q+1)^2\) inputs. The generic rank is at least the specialized rank; this also holds in each center-swap sector where domain transpose carries the sign \((-1)^m\). There is no separate assignment of the remaining error to either \(b,c\) parity.
+
+To transfer this bound to original invariants, evaluate on any generic distinct projective \(b,c,d\). All such ordered triples are one PGL(2) orbit; after lifting to SL(2) and restoring separate homogeneous scalars, zero residue at one such triple means zero generic residue. The evaluation of extra original central classes is therefore injective into the coefficient kernel. Indeed, zero residue here together with the \(P_1\) result gives original \(H\in I\) by detecting localization, meaning just the two known literal chord intersections. This is not a dimension comparison between arbitrary invariant polynomial sections and an unconstrained generic fiber.
+
+With one matching edge fixed and another active, the two soft pair labels are at most \(2q\), so the third coupled pair is at most \(4q\). Of the up-to-three possible residual partner jets, each at an ordinary uncovered vertex has length at most \(2q+1\). At \(a\) or \(d\) the respective limits are \(2q+\delta+1\) and \(2q+\varepsilon+1\): those vertices are not adjacent to one another. All three-jet degree inequalities follow from the stated lower bound on \(n\). Thus in each edge slot the original matching partners separate by Hermite independence. Inside a matching, the pair projectors commute and the oriented simplex gives the relation counts. Together with the exhausted chord/center relations, this proves the Euler and sign-sector formulas with the stated possible positive central deficit. Both the edge-order sign and actual bracket-reversal signs appear in each fixed matching trace. The quotient and orthogonal kernel are equivariantly isomorphic.
+
+## 3. The two-variable limit has a real diagonal wall
+
+At quarter, \(q=\lfloor n/8\rfloor\). Scale by \(t\) with \(n=40t\). After subtracting half of the endpoint-sum minus ten on each matched pair, let \(a_i\) denote the six residual scaled degrees. With
+\[
+ C_J=\tfrac12\sum_i a_i-\sum_{i\in J}a_i,\qquad
+ L(a)=\sum_{J\subseteq\{1,\ldots,6\}}(-1)^{|J|}(10-4|J|)(C_J)_+^3,
+\]
+the scaled invariant dimension \(24\dim H_M/t^3\) tends to \(L(a)\). To derive this, subtract consecutive bounded weight-composition coefficients, giving the inclusion-exclusion term \(\binom{tC_J-|J|+4}{4}\) for each positive support. Its quartic contribution is zero: complementary subsets have the same parity and the full sixth difference of the quartic is identically zero. This cancellation uses the exact degrees before limits, and the positive-part cubic is continuous, so integer rounding does not change the leading limit. Nonidentity equivariant traces are only \(O(t^2)\): there are at least two singleton factors, and the invariant weight difference telescopes against both, leaving at most three variables with one fixed linear sum. The same limit thus holds in all four characters. Bounded central debit at quarter cannot affect it.
+
+Here are the full integer coefficients of the four matching sums of \(L\) and their signed survivor combination; columns in order are \(1,\lambda,\mu,\lambda^2,\lambda\mu,\mu^2,\lambda^3,\lambda^2\mu,\lambda\mu^2,\mu^3,|\lambda-\mu|^3\).
+
+| Order | 1 | λ | μ | λ² | λμ | μ² | λ³ | λ²μ | λμ² | μ³ | absolute cubic |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| H | 768000 | 19200 | 19200 | −1440 | 960 | −1440 | 4 | 12 | 12 | 4 | 12 |
+| singles | 247500 | 2100 | 2700 | −5100 | 600 | −3540 | 56 | 120 | 144 | 56 | 76 |
+| pairs | 44000 | 0 | 0 | −2640 | 480 | −2640 | 96 | 240 | 240 | 120 | 104 |
+| triples | 6000 | 0 | 0 | −480 | 0 | −480 | 32 | 48 | 48 | 32 | 16 |
+| E | 558500 | 17100 | 16500 | 1500 | 840 | −60 | 12 | 84 | 60 | 36 | 24 |
+
+For an exact reconstruction independent of interpolation, list the \(1,11,22,4\) original matchings, compute each of the 64 linear forms \(C_J=c+x\lambda+y\mu\), and accumulate its signed integer coefficient at the key \((c,x,y)\). At each matching size the only surviving keys with a strict sign change on the square are \((0,1,-1)\) and \((0,-1,1)\) with equal coefficients (last column). The endpoints of the sign test are \(c+2\min(0,x)+2\min(0,y)\) and \(c+2\max(0,x)+2\max(0,y)\). For every other key keep the ordinary cube if the form is nonnegative and zero otherwise. This proves each table entry by a finite integer certificate extracting the actual positive parts, without assuming a single smooth polynomial when both labels change.
+
+The required fraction is \(E/H\) using these last and first rows. On the open diagonal \(H>0,\ E\le H\); consequently the coefficient of the nonsmooth cubic at a given interior point is \((24H-12E)/H^2>0\). The ratio really loses third differentiability across this line. Axis checks are \(1117/1536\) at \((0,0)\), \(149747/200192\) at \((2,0)\), \(147935/200192\) at \((0,2)\). At \((2,2)\) it is \(159089/209344\). This wall and the different axis values rule out adding two independent one-label corrections.
+
+## 4. Controls, antecedents and boundaries
+
+The [exact verifier](verify-paper-ii-two-raised-leaves-2026-12-13.mjs) checks actual positive-part chambers, integer analytic margins, a literal original-graph four-sector rank computed by bracket expansion, independent Clebsch–Gordan counts, and original truncated specialization matrices. In the original grade (11,11,13,11,11,13) at cutoff 2, the 428 literal columns give ranks (100,86,93,85) and survivors (173,160,153,141) in signs (++,-+,+-,--). The checker verified 20,539 degree triples, 151,837 valid lifted quarter cases and 9,880 strict corrections to the old low row selection, plus 342 Clebsch-versus-weight counts and 324 cubic checks. All 69,999 inputs across 87 original d=b truncated matrices, and 6,027 inputs across nine alternate d=c matrices, had full column rank in the samples. A modular nonzero minor gives a characteristic-zero lower rank; upper bounds come from the proof. Tests outside zero debit do not prove injectivity in every untested interior weight.
+
+[HMSV, Theorems 1.1–1.2 and §2](https://arxiv.org/pdf/0909.3230#page=3) provide the invariant presentation and signs. [Herzog–Hibi–Hreinsdóttir–Kahle–Rauh, Theorem 3.2](https://arxiv.org/pdf/0909.4717#page=9) describes the reduced graph components, and [Gessel–Viennot, Theorem 1](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2) proves the binomial determinant interpretation. These are inputs, not novelty claims. The new arithmetic statement is jointly paying the original two-chord relation and the powered two-label center, then extracting the actual diagonal wall in this quotient. It extends rather than just composes the two earlier one-label proofs. No worldwide priority certification, external referee, arbitrary unequal multigrades, all-25 equality, physical energy estimate, or source overlap follows. Carrier counting is insensitive to changing the physical Hamiltonian, and thus cannot by itself separate a gapped theory from a neutral gapless comparator. Readiness B remains.

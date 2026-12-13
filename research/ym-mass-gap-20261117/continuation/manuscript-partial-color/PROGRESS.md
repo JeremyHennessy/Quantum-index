@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper II simultaneous unequal labels, December 13:** [Two raised leaves and the diagonal wall](PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md) pays the actual paired transition in both endpoint degrees and the central minor using the corrected low translation. Its exact quarter fraction is a two-variable ratio with a genuine absolute cubic at equal lifts; an original four-sector rank and both specialized charts were checked. No arbitrary unequal scope, all-25, physical energy or priority claim. Readiness B.
+
 - **Paper I factorial far seam tail, December 13:** [Selective Wilson face expansion](PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md) pays every independently chosen far radius by exp(−c r log(1+r/β)) without losing moderate derivatives or finite-window saturation at neighboring seams. The shared count, original measure, and bounded signed mark stay exact. Fixed-coupling Bessel control has this far-tail scale. Not an infrared theorem; readiness B.
 
 - **Paper II taller shared chord endpoint, December 13:** [Exact original eleven-cut proof](PAPER-II-TALLER-SHARED-ENDPOINT-2026-12-13.md) reconstructs the unequal moving endpoint, cancels original chord poles and uses the shorter directional length to reduce the genuine central debit to (8q+5−n−4δ)₊. All quarter residues covered when δ≥2 in the stated margins; the 10%-taller shared endpoint yields 149747/200192 surviving, compared with 147935/200192 for the untouched endpoint. Distinct carrier benchmark, not a physical gap or an all-cut count. Readiness B.

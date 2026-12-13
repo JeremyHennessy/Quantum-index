@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: simultaneous unequal labels and a diagonal cubic wall
+
+[Two raised leaves](PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md) uses [HMSV Theorems 1.1–1.2 and §2](https://arxiv.org/pdf/0909.3230#page=3), [Herzog et al. Theorem 3.2](https://arxiv.org/pdf/0909.4717#page=9), and [Gessel–Viennot Theorem 1](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2) for ambient invariants, reduced component detection and ordinary binomial minors respectively. None of those three inputs evaluates the joint original powered-quotient relation, the needed low-row correction when the untouched lift exceeds the shared lift, or the survivor ratio's noncancelling signed diagonal cubic. The two earlier one-label theorems give only axis restrictions and do not imply the joint limit. Nontrivial internal extension of the audited comparisons, not complete scientific priority review.
+
 ### December 13: factorial far-color scaling
 
 [Selective mixed Wilson tail](PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md) credits [Oeckl–Pfeiffer's exact character/dual expansion and SU(2) coefficients](https://arxiv.org/abs/hep-th/0008095), [DLMF §10.25](https://dlmf.nist.gov/10.25.E2) for the classical factorial comparator, and the already distinguished [Draper–Gupta split-seam occupation](https://arxiv.org/html/2610.23681v1#S3.SS2) and [Tong et al. real-time truncation](https://arxiv.org/pdf/2110.06942) scopes. The step here is integrating the actual *selected rotation* Taylor orders with bounded-degree incidence, independent cut radii and unchanged original-sign/normalization, while retaining full finite-window derivative saturation even in neighboring coordinates. Neither character expansion alone nor the scalar Bessel rate establishes this joint bound; no worldwide priority conclusion follows.
