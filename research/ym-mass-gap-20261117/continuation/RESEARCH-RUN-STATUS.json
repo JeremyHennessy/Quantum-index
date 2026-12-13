@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T14:30:30Z",
-  "finished_utc": "2026-12-13T14:38:21Z",
-  "base_commit": "9bf6b30a8ad346631c7b52b506273c812f6ba14e",
+  "started_utc": "2026-12-13T14:45:36Z",
+  "finished_utc": "2026-12-13T14:50:22Z",
+  "base_commit": "ffe03242c66ea6ac469e1844991a6d0c5de426f6",
   "disposition": "advance",
-  "priority": "Track B2 — exact eleven-cut SU(2) rank through the quarter cutoff",
-  "summary": "Factored the original reverse arrows through their exact directional kernels, and used opposite orders to remove the degree-specific cohomology obstruction at n≥7q+6. The selected eleven-cut quarter-limit survivor fraction is exactly 559/768.",
-  "verification": "Independently reconstructed the single-arrow kernel, tensor kernel-sum and integer degree threshold. Original bracket minors over two primes agree at three endpoint grades, with extended rank 3756 at (27,3). Direct reverse matrices check 9534 columns, including the earlier off-range failure. Character counts and theorem-level Maakestad/Perkinson comparison completed.",
+  "priority": "Track A C/D1 — source-weighted quadratic-frequency sector in homogeneous compact Wilson theory",
+  "summary": "Exact center parity cancels the entire leading virtual rest source in all qualifying weak-magnetic kinetic clusters, with squared weight of order g^8. Genuine equal-weight shared-edge thermal eigenpairs at 138Δ realize this order at a second-order physical frequency; separated second-order eigenvalues have a genuine inverse-5/2 column estimate.",
+  "verification": "Uniform projected analytic differentiation and exact signed Schur expansion; whole SU(2) kinetic shell, 642 Wigner fusion comparisons, 2480 center congruences, and 20 signed paths with independently folded exact rational sum. Unchanged Gibbs period and full partition retained.",
   "blockers": [
-    "Only the selected eleven pair ranges; adjacent chords, all 25 cuts, projection angles and physical energies are not established.",
-    "Known one-center identity explicitly credited; worldwide originality and separate full independent referee review remain unresolved. Readiness B and the physical mass-gap problem are unchanged."
+    "Global weak-magnetic condition; mixed parity, degenerate or nonuniform second-order separations remain open.",
+    "Ordered rest source on a finite spatial graph, not the full physical calibrated moving-cone trace, continuum inverse-5/2 moment, physical null exclusion or mass gap."
   ],
-  "next_step": "Consolidate an independent referee packet for the exact eleven-cut theorem, or test a genuinely different adjacent-chord geometry. Do not optimize this endpoint again without a new graph. The next Track A cycle returns to the original physical normalized source.",
+  "next_step": "Find a parity-mixed frequency bound or a genuinely local connected thermal analogue at native parameters, rather than computing another isolated coefficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FACTORIZED-REVERSE-JET-QUARTER-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-factorized-reverse-jet-quarter.mjs",
-    "continuation/manuscript-partial-color/verify-paper-ii-factorized-reverse-jet-quarter-extended.mjs"
+    "continuation/2026-12-13-wilson-center-parity-quadratic-frequency.md",
+    "continuation/verify-wilson-center-parity-quadratic-frequency.mjs"
   ]
 }
