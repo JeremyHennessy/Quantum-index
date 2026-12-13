@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Growing physical star directness, December 13:** [Multiple-residue theorem](PAPER-II-MULTIPLE-RESIDUE-STAR-DIRECTNESS-2026-12-13.md) proves exact original four-/five-spoke rank beyond binary saturation with a growing numerator dimension and explicit unequal caps. Jacobi–Trudi and apolarity are credited prior. The two-center span intersection, larger cut system, priority and readiness B remain open.
+
 - **Two-residue priority and capped symmetry, December 13:** [Exact braid multiderivation comparison](PAPER-II-BRAID-MULTIDERIVATION-PRIORITY-2026-12-13.md) matches the uncapped order-three contact module and both generators to Terao and Suyama–Yoshinaga. The physical coordinate caps give an analytic joint SL₂×S₃ character and identify a two-dimensional space spanned by three higher-partner lines. Treat uncapped freeness as prior work; growing physical cut-sum rank, full priority and external review stay open. Frozen manuscript and readiness B unchanged.
 
 - **Internal hostile review and wider unequal chord margin, December 12:** [Merged collision valuation and physical reassignment](UNEQUAL-LEAF-CHORD-MERGED-POLE-REFEREE-2026-12-12.md) repay the actual nine/tenth-cut invariant ranks under the weaker summed polar budget. Exact independent bracket evaluations test the inclusive boundary and a finite outside case. Other endpoint, strip, split and priority limits remain; frozen manuscript and readiness B unchanged.
