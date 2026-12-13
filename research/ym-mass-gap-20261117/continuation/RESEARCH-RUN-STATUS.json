@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T10:30:51Z",
-  "finished_utc": "2026-12-13T10:35:19Z",
-  "base_commit": "3f0f4b6494e7425e3be80fad085d234632f7543c",
+  "started_utc": "2026-12-13T10:44:38Z",
+  "finished_utc": "2026-12-13T10:48:53Z",
+  "base_commit": "e717bc08414247e3444a1373051bdaef8c73b692",
   "disposition": "advance",
-  "priority": "Track B B1 — consolidated compact Wilson seam theorem, signed physical path saturation",
-  "summary": "Closed the previously unpaid all-window bound for bounded signed original-path marks across actual edited temporal faces, with a joint high-color tail. Kept the unmarked lower scopes, arbitrary twist-dependent counterexample and distinct site operators. Paper I priority remains unresolved.",
-  "verification": "Weighted compact divergence, graph-colored joint moments, local ordered chain-rule count and original Wilson partition debit. Fixture: 1,400 conditional identities, 360 mixed derivatives, 280 windows, 125 independent Bessel checks, 377 partitions, 3,160 incidence and 111 Weyl checks.",
+  "priority": "Track A C/D1 — original-period genuine magnetic control for hot near-zero transitions",
+  "summary": "On a connected two-square Wilson graph with actual positive spatial plaquettes, exhibited true original-period hot neutral transitions 8/(a n)+O(1/(a n^2)) with nonzero joint-source matrix elements and superfactorially small weight for the selected pairs. Fixed-coupling control, not coupled bulk stress.",
+  "verification": "Relative Schur analysis and weighted sine orthogonalization; 384 orthogonality, 96 norm, 136 source, 288 relative eigenvalue, 208 positive clock checks with 12,960 inertia evaluations.",
   "blockers": [
-    "Original denominator only; physical stress and arbitrary twist-dependent saturation do not follow.",
-    "Complete consolidated referee and scientific originality remain open; readiness B. Native inverse-5/2 moment and mass gap remain open."
+    "The exact reducing sector on squares meeting at a vertex does not extend to coupled shared-edge magnetic dynamics.",
+    "No native normalized stress-weight estimate or inverse-5/2 moment, null exclusion, or continuum threshold."
   ],
-  "next_step": "Return Track A to source-weighted joint transition weights of the actual compressed magnetic transfer; Track B should independently audit the consolidated proof and exact novelty limits.",
+  "next_step": "Seek a source-weighted transition bound for the genuinely coupled shared-edge magnetic sector; do not infer all thermal near-detunings are excluded by magnetic action or the vacuum gap.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-physical-path-saturation.mjs",
-    "continuation/manuscript-partial-color/PROGRESS.md"
+    "continuation/2026-12-13-wilson-magnetic-hot-clock.md",
+    "continuation/verify-wilson-magnetic-hot-clock.mjs"
   ]
 }
