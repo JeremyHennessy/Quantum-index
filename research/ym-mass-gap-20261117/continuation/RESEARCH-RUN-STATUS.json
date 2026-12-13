@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T09:45:14Z",
-  "finished_utc": "2026-12-13T09:48:51Z",
-  "base_commit": "b767a3548f797aebe37bdf91c163e89df14d60c7",
+  "started_utc": "2026-12-13T10:00:51Z",
+  "finished_utc": "2026-12-13T10:04:04Z",
+  "base_commit": "9552b96377a68c705cb8a8f44e6e68510d3af788",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1 — unchanged exterior stress currents and fixed-distance short-time propagation",
-  "summary": "Proved a cutoff-polynomial fourth-moment bound uniform in auxiliary time for the complete normalized stress gradient in the actual Wilson marginal. Positive row compensation pays annealed Hessian trimming and makes the early contribution negligible to arbitrary mesh power at fixed physical separation without changing the law.",
-  "verification": "Separate weighted differential identities and form comparison; 60 circle cases, 100 compensated noncommuting matrices, 300 time debits, 12 periodic Fourier controls and an explicit uncompensated counterexample.",
+  "priority": "Track B B1 — complete bounded crossing marks and the saturation boundary",
+  "summary": "Proved the original-partition absolute small-color bound for bounded signed path marks across actual edited Wilson temporal steps without a blank guard. Explicit near-identity vanishing improves the cost; a literal compact-circle cut rules out uniform saturation for arbitrary bounded twist-dependent lifts.",
+  "verification": "Exact heterogeneous original-period Schatten comparison after pointwise Wilson cube and pressure debit; 480 noncommuting cube checks, 1,080 shared-face multiplicities, 180 heterogeneous words, five circle cutoffs and primary-source scope review.",
   "blockers": [
-    "The complete late covariance remains unpaid and can carry the entire continuum covariance in a Gaussian control.",
-    "No implication for the physical low stress spectral weight, inverse-5/2 moment, null exclusion or common mass threshold."
+    "No arbitrary marked-denominator, arbitrary marked-operator or calibrated stress estimate.",
+    "Consolidated Paper I still requires independent complete referee and originality decision; no physical gap."
   ],
-  "next_step": "Test a genuine original-law late source relaxation or direct signed physical-band inequality; do not refine the already-paid early error.",
+  "next_step": "Retain separate absolute path and signed-operator theorem statements in Paper I; return primary research to the unchanged Wilson late neutral signal.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-retained-current-crossing.md",
-    "continuation/verify-wilson-retained-current-crossing.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-CROSSING-SIGNED-CUT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-crossing-signed-cut.mjs"
   ]
 }
