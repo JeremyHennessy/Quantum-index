@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T18:00:42.222Z",
-  "finished_utc": "2026-12-13T18:09:24.997Z",
-  "base_commit": "067751ea61c7ca892ab23f043b72d664f817bf28",
+  "started_utc": "2026-12-13T18:15:07.778Z",
+  "finished_utc": "2026-12-13T18:19:17.658Z",
+  "base_commit": "c25b46c542cef425d6ea129a180c638b76e425aa",
   "disposition": "advance",
-  "priority": "Track B2: adjacent eleven-cut exact symmetry characters and scope audit",
-  "summary": "Computed all four exact carrier-swap survivor dimensions for the actual adjacent eleven-cut graph in its exact total-rank regime. An involution-preserving specialization splits the finite-grade debit and proves the parity reversal of the two middle symmetry sectors across every eventual quarter residue, without claiming exact finite rank in the debited range.",
-  "verification": "Analytic oriented matching complex and explicit SU(2) characters; 64 independent exact weight-trace tables, 1445 actual residue weight strips (5227467 monomial positions), 296 correction-dominated ordering checks, and four independent original-grade modular projected ranks at n=13 q=1. Internal only; published ambient tools credited; frozen manuscript and readiness B unchanged.",
+  "priority": "C/D1: original all-positive connected Wilson rest band on mesoscopic tori",
+  "summary": "Removed the positive lower-frequency floor from the connected quartic rest bound for N≤η₀Δ/g by exactly identifying all local charge coefficients with the conserved period logarithm and paying the full nonlocal tail in the original Gauss Gibbs covariance. A genuine compact square-chain sector falsifies unrestricted global phase unwrapping from weak local coupling.",
+  "verification": "Analytic Duhamel, formal conjugation and original-period full covariance proofs; 340 independent exact logarithm coefficients and time-power checks, 36 tail balances and five converged compact-square phase controls. Internal only.",
   "blockers": [
-    "Actual full-25 moving rank and exact extra-central multiplicities in the five finite quarter offsets are unresolved.",
-    "No physical transfer or source overlap follows from the carrier symmetry ranks; worldwide priority is not established.",
-    "Primary normalized continuum stress inverse moment and dense-family threshold remain open."
+    "The growing N≤η₀Δ/g window is not an unrestricted volume limit at fixed coupling.",
+    "Connected band mass without a low-frequency power does not establish the missing inverse-5/2 moment.",
+    "Physically normalized continuum source and common threshold remain open."
   ],
-  "next_step": "Track A: target the actual ultra-soft source weight below the previous exponential cutoff or an interacting signed normalized estimate at the physical scale. Track B: resolve additional genuine relation exhaustion or seek closer prior result, not another numerical sector table.",
+  "next_step": "Attack source-resolved ultra-soft weights without global phase rounding or a small total perturbation; preserve the actual signed source and correlated exterior. Do not tune the mesoscopic prefactor as a substitute for a physical estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-FOUR-SECTORS-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-four-sectors-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1800.md"
+    "continuation/2026-12-13-wilson-exact-rounded-rest-band.md",
+    "continuation/verify-wilson-exact-rounded-rest-band-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1815.md"
   ]
 }
