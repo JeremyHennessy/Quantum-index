@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T08:00:27Z",
-  "finished_utc": "2026-12-13T08:07:17Z",
-  "base_commit": "9f65c8eac6a0a5b04c59f32f8d6987a0cfd6c4a0",
+  "started_utc": "2026-12-13T08:14:58Z",
+  "finished_utc": "2026-12-13T08:17:31Z",
+  "base_commit": "74851ac87c6b770229bd0bc0bd6ff7d27de991b3",
   "disposition": "advance",
-  "priority": "Track B B2 — exact chord and central increment on three collision directions",
-  "summary": "Proved exact growing original-space chord and central increments for two unequal-carrier families beyond every chord-preserving two-part split. Isolated the exact nonzero residue kernel in the previous augmented-boundary family.",
-  "verification": "Reconstructed joint dual SU(2) orbit and a three-point central unit by positive torus integral. Checked 2,346 exact coefficients, 46 central scalars, eight literal orbit grids and four failed-unit residue ranks. Two independently sampled original tableau counts verified 288/296/305 and 608/620/633.",
+  "priority": "Track A C/D1 — actual Wilson corrected signed flow derivative",
+  "summary": "Derived the exact matched electric–magnetic double commutator and physical squared-frequency rest derivative, with no common-energy cutoff. Bound the original-period nonzero-momentum corrected derivative and isolated an exact linear bent-loop remainder.",
+  "verification": "Independent principal-order and formal-symmetry reconstruction; actual endpoint Gibbs moment budget, exact bent-loop Haar coefficient and compact parity support. Replayed 1,024 Jacobi identities, 512 quaternion contractions and 128 isolated-face cancellations.",
   "blockers": [
-    "Previous shifted augmented-boundary central family needs higher jets or a different argument; exact residue kernel is not an original rank counterexample.",
-    "Independent full manuscript review, publication priority, all-cut theorem and physical mass gap remain open."
+    "No original pinned trace identification or finite physical-flow uniformity follows.",
+    "Absolute near-null stress weight, exterior covariance, inverse-5/2 moment and physical threshold remain unpaid."
   ],
-  "next_step": "Return to Track A and compare the corrected joint electric–magnetic mark to the original normalized stress at fixed physical spatial scale. For Paper II, consolidate exact three-point scope and avoid extrapolating finite checks.",
+  "next_step": "Test a genuinely finite fixed-output source-weighted stability or the unchanged native trace's ambient response. Do not extrapolate the infinitesimal or zero-spatial result.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-THREE-POINT-CHORD-CENTRAL-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-three-point-chord-central.mjs"
+    "continuation/2026-12-13-wilson-flowed-signed-commutator.md",
+    "continuation/verify-wilson-flowed-signed-commutator.mjs"
   ]
 }
