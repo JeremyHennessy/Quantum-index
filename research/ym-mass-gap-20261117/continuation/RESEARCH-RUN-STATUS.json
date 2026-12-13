@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T06:30:21Z",
-  "finished_utc": "2026-12-13T06:36:05Z",
-  "base_commit": "27ce8932f71a36808e992023138292541d436b98",
+  "started_utc": "2026-12-13T06:45:20Z",
+  "finished_utc": "2026-12-13T06:49:55Z",
+  "base_commit": "af6a6672194f12bebae8060d4d42a845aaee48ad",
   "disposition": "advance",
-  "priority": "Track B B2 — hereditary original chord syzygies and theorem-level priority audit",
-  "summary": "Proved exact ranks and signed survivor characters for each ten-cut subfamily missing any spoke or the chord at n at least 5q+4. All possible excess relations require the nine-edge chord core; the center cut adds none. Published algebra and abstract exactness theorems are credited and distinguished.",
-  "verification": "Reconstructed the actual local links, invariant and height-one descent assumptions. Checked all 1,024 subfamilies, 31,744 simplex incidences and 90 literal raising maps. Original-polynomial modular lower ranks independently matched both n=19 Ya-omission parity sectors, 1,041 and 1,021; the all-grade upper is analytic.",
+  "priority": "Track A C/D1 — actual mixed coarse-magnetic and scalar Bohr weights after lift projection",
+  "summary": "Proved superpolynomial absolute lift-residual and mixed spectral-weight error in the original logarithmic Wilson law up to c beta/a, using a shrinking reflected arc and both orientations. The result applies to the normalized stress and dense nonlinear probes on fixed physical spatial blocks.",
+  "verification": "Checked 56,160 exact padding identities, 1,296 two-orientation comparisons, 1,080 mixed-window inequalities, 7,458 separating distances and the actual torus face incidence. The all-mark switching and source bounds are analytic in the original law.",
   "blockers": [
-    "The complete nine-edge core in the lower strip, full 25-cut linear quotient, external referee and scientific priority remain open.",
-    "No physical stress moment, spectral gap or common threshold follows."
+    "The absolute continuous quotient stress and coarse magnetic overlap remain unpaid in the low physical band.",
+    "The inverse-5/2 stress moment, null exclusion and common mass threshold remain open."
   ],
-  "next_step": "Keep Track A primary. For Paper II consolidate the integral-descent lemma and challenge the full nine-edge core rather than rechecking known subfamilies.",
+  "next_step": "Do not tighten lift screening. Test a fixed-output coarse magnetic probe's absolute low-Bohr overlap with the complete normalized continuous quotient stress in the unchanged law.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-HEREDITARY-CHORD-SYZYGY-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-hereditary-chord.mjs",
-    "continuation/manuscript-partial-color/verify-paper-ii-hereditary-parity.mjs"
+    "continuation/2026-12-13-wilson-short-arc-quotient-band.md",
+    "continuation/verify-wilson-short-arc-quotient-band.mjs"
   ]
 }
