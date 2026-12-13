@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T09:30:47Z",
-  "finished_utc": "2026-12-13T09:35:10Z",
-  "base_commit": "218a1d8ae41665f388631a7911985e364dc25fc9",
+  "started_utc": "2026-12-13T09:45:14Z",
+  "finished_utc": "2026-12-13T09:48:51Z",
+  "base_commit": "b767a3548f797aebe37bdf91c163e89df14d60c7",
   "disposition": "advance",
-  "priority": "Track B B1 — compact whole-step Wilson deletion theorem and priority",
-  "summary": "Reconstructed the operator defect from the scaled same-period compact Wilson moment and derived actual ordered vacuum-relative levels, real-time logarithmic evolution on the original full low band, and guarded signed words without a positive kinetic-root kernel.",
-  "verification": "Exact spectral and source placement proof with bounded-clock Sylvester leakage and Fourier functional calculus; 128 noncommuting band checks, 32 nonzero leakage cases, 128 signed word controls and five same-period guard budgets. Reviewed current primary Draper–Gupta, Tong et al., Liang–Qian and Fang–Tong locators.",
+  "priority": "Track A A2/C/D1 — unchanged exterior stress currents and fixed-distance short-time propagation",
+  "summary": "Proved a cutoff-polynomial fourth-moment bound uniform in auxiliary time for the complete normalized stress gradient in the actual Wilson marginal. Positive row compensation pays annealed Hessian trimming and makes the early contribution negligible to arbitrary mesh power at fixed physical separation without changing the law.",
+  "verification": "Separate weighted differential identities and form comparison; 60 circle cases, 100 compensated noncommuting matrices, 300 time debits, 12 periodic Fourier controls and an explicit uncompensated counterexample.",
   "blockers": [
-    "Whole-step witness geometry stays binding; no arbitrary signed lower or full normalized stress estimate.",
-    "Separate complete referee and originality determination remain open; no continuum or mass-gap claim."
+    "The complete late covariance remains unpaid and can carry the entire continuum covariance in a Gaussian control.",
+    "No implication for the physical low stress spectral weight, inverse-5/2 moment, null exclusion or common mass threshold."
   ],
-  "next_step": "Use the narrower compact site theorem in the consolidated Paper I draft and independently challenge the witness hypotheses; return Track A to the unchanged ambient low-energy source.",
+  "next_step": "Test a genuine original-law late source relaxation or direct signed physical-band inequality; do not refine the already-paid early error.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-COMPACT-SITE-DYNAMICS-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-compact-site-dynamics.mjs"
+    "continuation/2026-12-13-wilson-retained-current-crossing.md",
+    "continuation/verify-wilson-retained-current-crossing.mjs"
   ]
 }
