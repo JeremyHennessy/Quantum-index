@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: actual unequal adjacent eleven
+
+[One-taller-leaf theorem](PAPER-II-UNEQUAL-ADJACENT-ELEVEN-2026-12-13.md) is a narrow, nontrivial extension of this project's original adjacent relation and central debit: unequal (d) changes the two (Zd) powers and cannot be replaced by equal slot dimensions. [HMSV §2](https://arxiv.org/pdf/0909.3230#page=6) supplies ordinary invariants and straightening, and [Gessel–Viennot](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2) supplies the binomial minor. They do not by themselves give the pole cancellation in the original unequal multigrade or the two primary-component debit; no novelty claim about the established tools, broader all-25 ranks, or worldwide priority. Separate full referee remains open.
+
 ### December 13: unequal ten-cut character and cubic ray
 
 [Unequal exact family](PAPER-II-UNEQUAL-TEN-CUT-SECTORS-2026-12-13.md) credits HMSV weighted invariant/straightening and polytope results, and binary inverse systems. The original moving pair ideals and exhausted matching relations are the additional input. The finite eight-character formula and nonmonotone proportional-label quarter ray are consequences of those established scoped margins; not originality of ambient weights, Clebsch–Gordan, or an unrestricted rank claim.

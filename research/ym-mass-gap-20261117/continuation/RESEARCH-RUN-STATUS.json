@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T18:45:53.407Z",
-  "finished_utc": "2026-12-13T18:49:51.338Z",
-  "base_commit": "7dd6d0dd73397436d90a3db896a1c005c4767e6f",
+  "started_utc": "2026-12-13T19:00:38.542Z",
+  "finished_utc": "2026-12-13T19:05:52.823Z",
+  "base_commit": "b1bcc96816e1e3bfb97e9951530c27b74a96e53d",
   "disposition": "advance",
-  "priority": "Track A: original-period all-positive rest band beyond global total-size restriction",
-  "summary": "Proved exact positive-Bohr orthogonality of shared-link magnetic components in the actual Gauss subspace, and local rounding with quartic source weight at arbitrary total volume under component-size control. Oversized face fraction pays a quadratic debit.",
-  "verification": "Checked full gauge and domain logic, deleted-factor influence majorant, complete rest identity, and exact support and tail bounds. Separately ran 441 exact Gauss multiplicity cases, four kinetic covariance reconstructions, 1459 joint spectral pairs, and 64 tail balances. Internal; no product Gibbs or external review claim.",
+  "priority": "Track B2: exact adjacent eleven-cut rank with one genuinely unequal spectator",
+  "summary": "Extended the original adjacent graph to five equal carriers and one taller untouched leaf: lifted the remaining unequal pole cancellation, paid both central primary components within the exact range, retained the finite-grade center-swap debit, and obtained a strictly increasing explicit quarter-ray survivor fraction.",
+  "verification": "Original polynomial descent and orientation proof. Separately checked 1,890 exact degree-margin cases, 608 triangle/composition checks, 546 original bracket columns in four characters, 17 specialized derivative matrices with 5,828 independent columns, and the rational derivative. Internal only; prior weighted invariant and determinant work credited.",
   "blockers": [
-    "Magnetic plaquettes that link former islands break exact regional-energy conservation. A fully active large cubic torus still has just the earlier strong-coupling exponential-floor estimate and a quadratic all-positive debit.",
-    "No positive-frequency power, continuum normalization, first inverse-5/2 moment, or dense common threshold."
+    "Unequal shared chord endpoint, exact rank in all five debited finite quarter classes, and the full 25-cut system remain open.",
+    "No transfer-energy or physical source implication. Scientific priority and separate full referee remain open; readiness B and frozen manuscript unchanged."
   ],
-  "next_step": "Address actual positive-band interference from magnetic overlap or pivot to another Wilson-specific source mechanism; do not optimize the global phase radius.",
+  "next_step": "Track A: test positive-band interference of genuine magnetic link overlaps in the original Gibbs law, or pivot from charge separation. Track B: test an unequal shared chord endpoint rather than another finite fit.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-gauss-magnetic-island-band.md",
-    "continuation/verify-wilson-gauss-magnetic-island-band-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1845.md"
+    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-ADJACENT-ELEVEN-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-unequal-adjacent-eleven-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1900.md"
   ]
 }
