@@ -1,0 +1,73 @@
+name: One-off Euclid catalogue byte audit
+on:
+  push:
+    branches: [diagnostics/euclid-catalogue-byte-audit-20261213]
+    paths: ['.github/workflows/euclid-catalogue-byte-audit-20261213.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify exact public archive, no catalogue redistribution
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import collections, csv, hashlib, io, json, pathlib, re, urllib.request, zipfile
+          record = 'https://zenodo.org/api/records/19654904'
+          filename = 'ECLIPSE_object_catalogue.zip'
+          expected = '56433fecbdc459046ffe9eca44bb4dcf'
+          def get(url, maximum):
+              req = urllib.request.Request(url, headers={'User-Agent':'QuantumIndex-public-catalogue-validation/1.0'})
+              with urllib.request.urlopen(req, timeout=40) as response:
+                  assert response.geturl().startswith('https://'), 'non-HTTPS redirect'
+                  data = response.read(maximum+1)
+                  assert len(data) <= maximum, 'download exceeds budget'
+                  return data
+          meta = json.loads(get(record, 2_000_000))
+          assert str(meta['id']) == '19654904'
+          entry = [f for f in meta['files'] if f['key'] == filename]
+          assert len(entry) == 1
+          entry = entry[0]
+          assert entry['checksum'] == 'md5:'+expected, 'metadata checksum changed'
+          assert 0 < entry['size'] < 10_000_000
+          license = meta['metadata'].get('license')
+          print(json.dumps({'record_id':meta['id'],'version':meta['metadata'].get('version'),'license':license,'access_right':meta['metadata'].get('access_right'),'published_checksum':entry['checksum'],'published_bytes':entry['size']}), flush=True)
+          data = get('https://zenodo.org/records/19654904/files/'+filename+'?download=1', 10_000_000)
+          assert len(data) == entry['size'], 'size mismatch'
+          md5 = hashlib.md5(data).hexdigest()
+          assert md5 == expected, 'MD5 mismatch'
+          print(json.dumps({'download_bytes':len(data),'md5':md5,'sha256':hashlib.sha256(data).hexdigest()}), flush=True)
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              infos = z.infolist()
+              assert len(infos) < 30 and sum(i.file_size for i in infos) < 100_000_000
+              assert z.testzip() is None
+              print('ZIP members:', [(i.filename,i.file_size) for i in infos], flush=True)
+              csvs = [i for i in infos if pathlib.PurePosixPath(i.filename).name == 'ECLIPSE_object_catalogue.csv']
+              readmes = [i for i in infos if pathlib.PurePosixPath(i.filename).name.lower().startswith('readme') and not i.is_dir()]
+              assert len(csvs) == 1 and readmes, 'missing CSV or README'
+              print('README digests:', [(i.filename,hashlib.sha256(z.read(i)).hexdigest()) for i in readmes], flush=True)
+              with z.open(csvs[0]) as f:
+                  reader = csv.DictReader(io.TextIOWrapper(f, encoding='utf-8-sig', newline=''))
+                  headers = reader.fieldnames
+                  print('CSV headers:', headers, flush=True)
+                  assert headers and len(set(headers)) == len(headers)
+                  def norm(s): return re.sub(r'[^a-z0-9]','',s.lower())
+                  ids = [h for h in headers if norm(h)=='uniqueidentifier']
+                  grades = [h for h in headers if norm(h) in {'grade','expertgrade','expertinspectiongrade','lensgrade','finalgrade'}]
+                  assert len(ids)==1 and len(grades)==1, 'ambiguous or unknown identifier/grade field; inspect headers'
+                  seen=set(); counts=collections.Counter(); missing=collections.Counter(); n=0
+                  for row in reader:
+                      assert None not in row and all(v is not None for v in row.values()), 'malformed row'
+                      key=row[ids[0]].strip()
+                      assert key and key not in seen, 'empty or duplicate ID'
+                      seen.add(key); n+=1
+                      counts[row[grades[0]].strip()]+=1
+                      for k,v in row.items():
+                          if v.strip().lower() in {'','nan','null','na','n/a'}: missing[k]+=1
+                  print(json.dumps({'rows':n,'unique_ids':len(seen),'grade_counts':dict(counts),'blank_or_na_counts':dict(missing),'id_field':ids[0],'grade_field':grades[0]}), flush=True)
+                  assert n == 26662 and counts == {'A':6073,'B':8999,'C':9010,'X':2580}, 'published grade totals mismatch'
+          assert license, 'licence metadata missing; no reuse authorized'
+          print('PASS: archive byte integrity, unique IDs, grade totals and licence metadata present; no claim of scientific confirmation or modelling validation.')
+          PY
