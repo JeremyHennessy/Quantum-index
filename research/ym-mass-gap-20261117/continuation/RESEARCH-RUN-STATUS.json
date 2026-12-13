@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T05:44:39Z",
-  "finished_utc": "2026-12-13T05:49:05Z",
-  "base_commit": "259e5ec5a6605dc833faa38976fee15ac3ec5f92",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — compact Wilson angular cancellation versus null exclusion",
-  "summary": "In the actual weak-coupling-then-mesh compact Wilson limit at fixed physical box, the averaged harmonic cross term is contact but the ordinary zero-spatial electric Wick block gives an exact positive scalar atom at a primitive null momentum.",
-  "verification": "Checked 1372 exact harmonic Grams, 1072 separated original-circle cases, 11023 integer momentum and 512 collinear vertex controls, and the physical residue at nine meshes. This is an ordered-limit bare action, not a calibrated stress or finite-beta spectrum.",
+  "started_utc": "2026-12-13T05:59:24Z",
+  "finished_utc": "2026-12-13T06:05:12Z",
+  "base_commit": "ed031828b5a5efd6492eb49417eed0f9ae3bcaed",
+  "disposition": "advance",
+  "priority": "Track B B2 — first coupled chord edge and scoped internal referee",
+  "summary": "Checked the previous joint-image proof and proved exact original ten-cut rank on q=3g, n=17g+4. Computed a subcritical physical defect envelope by keeping the two leaf carriers and using multiplicity one.",
+  "verification": "Analytic opposite-sign edge proof plus 153 modular edge blocks, 180 subcritical bounds and 5049 finite convolution checks. The fixtures are internal corroboration, not external peer review or a priority verdict.",
   "blockers": [
-    "Uniformity at logarithmic coupling, the fully normalized stress, the ordered infinite-volume null exclusion, and the inverse-5/2 moment remain unproved.",
-    "The atom is finite-volume and exact-mesh precursor lies on the spacelike side."
+    "Exact ranks deeper than the new boundary and complete linear 25-cut rank remain open.",
+    "No uniform frame or relevance to the physical mass-gap threshold has been established."
   ],
-  "next_step": "Seek a source-weighted estimate with the prescribed coupling and size order that bounds or separates the surviving ordinary zero-spatial block and the interacting neutral part; do not optimize the fixed-box coefficient.",
+  "next_step": "Return Track A to the actual normalized Wilson low neutral source; consolidate the existing Paper II dependency ledger before testing a further graph.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-toron-zero-spatial-line.md",
-    "continuation/verify-wilson-toron-zero-spatial-line.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-COUPLED-CHORD-EDGE-REFEREE-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-coupled-chord-edge.mjs"
   ]
 }
