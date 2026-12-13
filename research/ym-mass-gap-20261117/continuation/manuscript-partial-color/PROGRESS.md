@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Two-residue priority and capped symmetry, December 13:** [Exact braid multiderivation comparison](PAPER-II-BRAID-MULTIDERIVATION-PRIORITY-2026-12-13.md) matches the uncapped order-three contact module and both generators to Terao and Suyama–Yoshinaga. The physical coordinate caps give an analytic joint SL₂×S₃ character and identify a two-dimensional space spanned by three higher-partner lines. Treat uncapped freeness as prior work; growing physical cut-sum rank, full priority and external review stay open. Frozen manuscript and readiness B unchanged.
+
 - **Internal hostile review and wider unequal chord margin, December 12:** [Merged collision valuation and physical reassignment](UNEQUAL-LEAF-CHORD-MERGED-POLE-REFEREE-2026-12-12.md) repay the actual nine/tenth-cut invariant ranks under the weaker summed polar budget. Exact independent bracket evaluations test the inclusive boundary and a finite outside case. Other endpoint, strip, split and priority limits remain; frozen manuscript and readiness B unchanged.
 
 - **Whole-step periodic pressure removal, December 12:** [Consolidated dependence and proof]( PAPER-I-PERIODIC-PRESSURE-REMOVAL-2026-12-12.md) retains arbitrary unequal placements on the actual compact Wilson clock. The explicit log-volume price replaces the old temporal-length guard; existing sharp factors hold throughout bounded full-volume pressure. Native midpoint scope distinct from ordinary-link real-time truncation. No change to frozen manuscript, physical infrared status or readiness B.

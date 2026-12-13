@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T00:29:59Z",
-  "finished_utc": "2026-12-13T00:33:55Z",
-  "base_commit": "54e650fcc7db14da0830f9895de2c29ba9a12a81",
+  "started_utc": "2026-12-13T00:45:08Z",
+  "finished_utc": "2026-12-13T00:48:12Z",
+  "base_commit": "4e21ec96a132a6df65996478fd30d83e6d7d269a",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual weak-first Wilson harmonic contribution to repeated-slab source response",
-  "summary": "The exact signed Wilson weak-limit generator relative to all ordinary curl modes cancels every wholly disjoint connected time-slab mark, yet has a nonzero mixed fourth derivative for two separated repeated slabs. The partial-diagonal debit can survive fixed-period ordered refinement and has an exact uniform finite-tilt upper.",
-  "verification": "Original compact angular reduction; independent Gaussian hyperplane, wedge and angular-moment checks, 10,397 exact formal cumulant comparisons, 119 disjoint-mark controls and 4,356 finite-tilt fixtures. Internal only.",
+  "priority": "Track B — precise attribution and analytic physical capped symmetry for the two-residue SU(2) overlap",
+  "summary": "An exact Vandermonde map identifies the uncapped two-residue collision module with published A2 multiplicity-three braid multiderivations modulo translation. The physical degree caps give a fully analytic joint SL2 and S3 character; the three partner-raising lines span its two-dimensional invariant part.",
+  "verification": "Primary Terao Theorem 1.1 and Suyama–Yoshinaga Eq. (2.1), Prop. 2.1 and Cor. 2.2 checked; independent symbolic generator determinant, 36 exact cap/trace/partner rank systems, 5,040 signed residue permutations and 504 raised-order checks. Internal only.",
   "blockers": [
-    "This is a comparison after the fixed-lattice weak-coupling limit and is not uniform for simultaneous refinement or the calibrated stress.",
-    "No bound on absolute weak-coupling low positive Bohr weight, the inverse-5/2 moment, or dense common threshold follows."
+    "Uncapped freeness and explicit generators are prior art. Priority of the original capped and physical transfer statements is not established by this identification.",
+    "Full actual cut-sum rank at growing cutoff, unified referee review and the mass-gap obligations remain open."
   ],
-  "next_step": "Avoid more ordered-limit coefficients; test an interacting simultaneous-mesh estimate that pays the repeated-source partial diagonals with both Gibbs legs. Next manuscript batch also due for actual cut-sum proof or theorem-level priority.",
+  "next_step": "Return next to Track A actual simultaneous-mesh source control; in the next manuscript batch attack full growing-grade relations or the precise surviving original Wilson transfer claim, not the already established uncapped module.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-harmonic-slab-response.md",
-    "continuation/verify-wilson-harmonic-slab-response.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-BRAID-MULTIDERIVATION-PRIORITY-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-braid-multiderivation.mjs"
   ]
 }
