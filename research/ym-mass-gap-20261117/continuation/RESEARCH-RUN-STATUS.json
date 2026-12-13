@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T11:00:17Z",
-  "finished_utc": "2026-12-13T11:04:44Z",
-  "base_commit": "8f5f8a8edf4cc0c2bf77cff86fdeace082d9a559",
+  "started_utc": "2026-12-13T11:15:38Z",
+  "finished_utc": "2026-12-13T11:18:34Z",
+  "base_commit": "b2257fedd30f246a79f955cdbdd588c98e031150",
   "disposition": "advance",
-  "priority": "Track B B2 — consolidated physical rank and simultaneous two-chord central split",
-  "summary": "Proved exact central-cut increment after both disjoint leaf chords for equal n≥5q+4 and an asymmetric split condition. Analytic uppers with new modular witnesses give exact eleven-cut ranks 37 and 294 in two finite grades.",
-  "verification": "Height-two polynomial minors and filtered determinant-power contraction; 1,800 BigInt blocks, 3,240 designated rows and independent original standard-tableau ranks over prime 65537, including both exceptional and two-chord cases.",
+  "priority": "Track A C/D1 — genuine shared-edge magnetic relative propagation",
+  "summary": "Computed all actual shared-edge fusion weights for the high balanced class inputs and proved that a low common-color window carries their original magnetic whole-step output despite rare incoming weight. Separate class projection retains only O(1/n) in norm at fixed couplings.",
+  "verification": "Actual Gauss-reduced Haar matrix orthogonality, coherent block comparison, and 10,201 dimension counts, 154 independent one-/two-step Haar radial quadratures, 35 sharp-ratio, 245 tail, 35 direct magnetic angular checks.",
   "blockers": [
-    "All-grade two-chord overlap with the eight spokes, adjacent chords, full mixed ranks and comprehensive originality/referee remain open.",
-    "Representation dimensions give no physical energy or trace-gap conclusion."
+    "Declared magnetically dressed high class trial inputs are not the calibrated scalar stress.",
+    "No source weight on the native physical Bohr window, original late covariance bound, inverse-5/2 moment, null exclusion or physical threshold."
   ],
-  "next_step": "Return Track A to coupled shared-edge magnetic dynamics or original retained late source; do not repeat decoupled hot controls.",
+  "next_step": "Use the actual joint low shared-edge channel only if the complete normalized source can be represented and controlled there; otherwise pivot to the original exterior late covariance.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SIMULTANEOUS-CENTRAL-SPLIT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-simultaneous-central-split.mjs",
-    "continuation/manuscript-partial-color/PROGRESS.md"
+    "continuation/2026-12-13-wilson-shared-edge-relative-propagation.md",
+    "continuation/verify-wilson-shared-edge-relative-propagation.mjs"
   ]
 }
