@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper II central boundary, December 13:** [Quarter-cut debit](PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md) bounds the remaining native eleven-cut dimension deficit by fourteen at most, with exact specified center parities and a small residual complement. The zero opposite lift supplies a nested row test for all larger lifts. Full uniform rank, broader scope and independent priority review remain open.
+
 - **Paper I analytic proof and attribution, December 13:** [Complex shift and local Wilson growth](PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md) replaces the long coefficient argument by an exact Lassalle-style proof, including unrelated local face strengths at the conditional matrix level. Keep the actual isotropic exposed-witness normalization for the final signed bound. Credit the contour/character method to Lassalle; present the scoped joint Wilson estimate as an application, not a new Fourier principle. Readiness B.
 
 - **Paper II simultaneous unequal labels, December 13:** [Two raised leaves and the diagonal wall](PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md) pays the actual paired transition in both endpoint degrees and the central minor using the corrected low translation. Its exact quarter fraction is a two-variable ratio with a genuine absolute cubic at equal lifts; an original four-sector rank and both specialized charts were checked. No arbitrary unequal scope, all-25, physical energy or priority claim. Readiness B.

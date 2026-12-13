@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-13T22:29:34.785Z",
+  "finished_utc": "2026-12-13T22:31:59.150Z",
+  "base_commit": "259bb528d58c035a63d693506d6a7147e97b5df4",
+  "disposition": "advance",
+  "priority": "Track B2: reduce the actual central coefficient debit",
+  "summary": "Two independent triangular sweeps recover each interior-weight kernel vector from its shorter corner. The native quarter deficit is at most 14 dimensions and vanishes in the specified center-swap sector when h ≤ 2. The generic complement has at most fourteen columns.",
+  "verification": "Exact powered-row inclusion, triangular minors, parity count and generic detecting pivot; 140,515 admitted geometric controls, 11,028 central weights, and 70 original direct modular rank and row-nesting checks. No external review.",
+  "blockers": [
+    "Generic complement full rank and all-25 rank remain open; no worldwide priority finding.",
+    "GitHub and messaging were unavailable on that actual wake; this dated receipt and its evidence were reconciled in the 22:45 cycle without backdating the live status."
+  ],
+  "next_step": "Prove the remaining small complement nonzero on the allowed n mod 8 residues in the zero-opposite-lift specialization. Paper outcome does not change the physical missing moment.",
+  "evidence_paths": [
+    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-central-boundary-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2245.md"
+  ]
+}

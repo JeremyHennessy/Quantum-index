@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: finite boundary debit in the powered center
+
+[Quarter-cut boundary proof](PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md) uses the already attributed binomial minors of Gessel–Viennot (Theorem 1) and primary-component reduction. The explicit fourteen-dimensional cap and parity accounting apply to this powered, moving-cut specialization; the underlying path determinant and elimination are prior. Classify as an internal nontrivial quantitative refinement with priority unresolved, not an independent priority claim.
+
 ### December 13: exact Fourier–Laurent antecedent and shortest proof
 
 [Lassalle, Propositions 2 and 4 and proof of Theorem 1, pp. 123–126](https://www.numdam.org/article/AIF_1978__28_1_115_0.pdf#page=13) already uses holomorphic translation, Schur averaging, and division by the normalized complex character. The [same-period Wilson application](PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md) supplies explicit relative pointwise growth for actual bounded-incidence shared faces, independent local strengths, dimension-uniform sphere/Casimir gain and the already proved original witness normalization. Thus generic compact Fourier analyticity, contour and averaging are prior; the signed coupled Wilson bound is a quantitative application with narrower physical assumptions, not a separately original analytic technique. Integer-rate and arbitrary-lift controls remain. No general priority certification.

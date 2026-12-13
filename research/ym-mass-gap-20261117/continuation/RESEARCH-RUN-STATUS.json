@@ -1,20 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T22:15:20.993Z",
-  "finished_utc": "2026-12-13T22:18:00.670Z",
-  "base_commit": "2cb77b72ec68518512aa69fe557c9a25a7ad963a",
-  "disposition": "falsified",
-  "priority": "Track A: fixed-magnetic Wilson source with bounded electric ratios",
-  "summary": "An exact reflection crossing on two shared-edge Wilson squares leaves a positive original signed thermal line as its energy difference tends linearly to zero. Both magnetic strengths stay equal and fixed, every electric edge stays in a fixed positive box, and the vacuum-relative gap stays uniformly positive. Comparability alone does not pay even the first positive-frequency thermal inverse moment.",
-  "verification": "Full Gauss rank-three kinetic shell; exact second and third magnetic coefficients via independent polynomial resolvents and 729 two-method rational Haar moments; parity-resolved implicit crossing, nonzero odd electrical coupling, exact signed identity and full Gibbs trace domination. Internal only.",
+  "started_utc": "2026-12-13T22:45:24.705Z",
+  "finished_utc": "2026-12-13T22:48:02.071Z",
+  "base_commit": "259bb528d58c035a63d693506d6a7147e97b5df4",
+  "disposition": "advance",
+  "priority": "Track A: original positive thermal-to-vacuum band comparison with explicit local price",
+  "summary": "Proved a source-local two-leg comparison at the original thermal period with compact frequency support and logarithmic temporal overhead. A uniformly gapped fixed-range comparator disproves deriving the needed local Gibbs-vacuum closeness from a gap and locality alone. Also reconciled the independently computed 22:30 Paper II proof, which reduces the literal-quarter deficit to fourteen dimensions.",
+  "verification": "Exact Fourier convolution and absolute time-tail count; positive trace identity and two-leg cutoff seminorm; transfer/Perron and 2,410 filter, 90 transform, 128 finite-chain and 18 low-frequency checks. Paper II: 70 exact original powered controls. Internal only.",
   "blockers": [
-    "Not isotropic native finite-mesh stress, not a vacuum-gap counterexample, and no bound for the complete trace measure.",
-    "Inverse-5/2 moment, dense common threshold and four-dimensional continuum construction remain unresolved."
+    "No actual uniform physical Wilson two-leg expectation, complete signed source cutoff control or mesh-uniform physical locality.",
+    "No inverse-5/2 moment, external priority determination, or common continuum gap."
   ],
-  "next_step": "Derive or falsify a source-local two-leg thermal subtraction or period/volume estimate that removes thermally excited resonances while retaining the complete normalized physical source. Do not repeat compact detuning variants.",
+  "next_step": "Price the actual signed Wilson two-leg expectation in its physical norm, or prove an adequate regulator-uniform propagation bound with the protected controls. For Paper II, test the at-most-fourteen-column complement at zero opposite lift.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-bounded-electric-reflection-crossing.md",
-    "continuation/verify-wilson-bounded-electric-reflection-crossing-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2215.md"
+    "continuation/2026-12-13-source-local-thermal-vacuum-frequency-band.md",
+    "continuation/verify-source-local-thermal-vacuum-frequency-band-2026-12-13.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-central-boundary-2026-12-13.mjs",
+    "continuation/RESEARCH-RUN-RECEIPT-2026-12-13-2230.json",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2245.md"
   ]
 }
