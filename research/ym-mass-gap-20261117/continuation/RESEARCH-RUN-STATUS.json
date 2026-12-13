@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T13:45:32Z",
-  "finished_utc": "2026-12-13T13:48:33Z",
-  "base_commit": "7dce422d8e0373cf727d850f6e02b988ab71ae64",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — precise full-rest soft-weight falsifier by an exact protected crossing",
-  "summary": "Tuned an exact crossing of two Gauss color blocks in the actual compact coupled two-square Hamiltonian. Turning on a positive second-face interaction yields arbitrarily soft positive lines that retain finite complete signed rest-density weight at the original Gibbs period.",
-  "verification": "Exact charge conservation and detuning, compact resolvent perturbation and original heat trace, 135 signed Haar entries, full isolated-shell enumeration, sixteen compressed crossing and 48 Gibbs numerator checks.",
+  "started_utc": "2026-12-13T13:59:27Z",
+  "finished_utc": "2026-12-13T14:05:33Z",
+  "base_commit": "b0b32b902ba4106b60eb36f005752230d0ca4e89",
+  "disposition": "advance",
+  "priority": "Track B2 — independent dependency audit, improved exact eleven-cut range and a quarter-ray bound",
+  "summary": "Rechecked the original degree and pole descent and proved exact eleven-cut rank for n≥9q+6 with oppositely oriented filtrations. Bounded the genuine rank deficit by a cubic down to n=8q+5, narrowing the selected eleven-cut quarter-ray survivor interval to width 1/3072. Published standard inputs and nontrivial scoped extension explicitly separated.",
+  "verification": "Equivariant H¹ injection and character proof; 706 strip checks, 95 independent weight calculations, 37 same-orientation controls, five original sign-sector rank certificates and two separate coefficient-elimination checks on the labelled Segre cubic.",
   "blockers": [
-    "Counterexample requires kinetic anisotropy and a spatial magnetic face approaching the boundary.",
-    "Does not establish or disprove the native isotropic trace moment, continuum weight, null exclusion or mass gap."
+    "No general equality in the remaining strip, all-25 rank, uniform projector angle or physical energy result.",
+    "Scientific priority and external referee review remain unconfirmed. Frozen core and readiness B unchanged."
   ],
-  "next_step": "Pivot from generic soft exclusion to an interacting covariant estimate that pays quantitative crossing transversality or source suppression under comparable native isotropic couplings and original normalization.",
+  "next_step": "Consolidate the two-chord proof and verify the connecting maps or admit a reviewer-facing bounded theorem. Keep Track A focused on the native normalized neutral soft sector.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-protected-crossing-soft-rest.md",
-    "continuation/verify-wilson-protected-crossing-soft-rest.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-OPPOSITE-FILTRATION-QUARTER-BAND-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-opposite-filtration-quarter-band.mjs"
   ]
 }
