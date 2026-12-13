@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T21:00:27.663Z",
-  "finished_utc": "2026-12-13T21:03:19.005Z",
-  "base_commit": "638560ef0966c7cd647b1549e10655247e75e023",
+  "started_utc": "2026-12-13T21:15:14.191Z",
+  "finished_utc": "2026-12-13T21:17:32.258Z",
+  "base_commit": "2c6e3ba179dd50fe96210eaca6a2c5aa52272574",
   "disposition": "advance",
-  "priority": "Track B1: factorial far-color scaling for heterogeneous seams in the signed Wilson path",
-  "summary": "Proved exp[-c sum_j r_j log(1+r_j/beta)] with independently chosen Wilson cutoffs, preserving moderate Gaussian and finite submask saturation. Selective actual-face Taylor support and a shared-count allocation pay the genuinely interacting far tail.",
-  "verification": "Checked original witness normalization, exact mixed derivatives and tensor support. 260 representation tests, 30 shared noncommuting Laurent degrees, 2100 neighboring budgets, 27 joint positive sums, 16 tilted allocations, 27 SU(2) joint coefficients and 12 far-tail scales. Prior character/dual expansions and truncation explicitly credited. Internal only.",
+  "priority": "Track A: two-energy signed Wilson bridge and all-hot thermal debit",
+  "summary": "Derived the actual unequal-energy joint coefficient 4g²/(27Λ³) instead of the fixed anchor value. The angular-subtracted original thermal weight pays O(g⁴Λ⁻⁶) plus an exponential hot debit at fixed heavy bridge, without dividing by ω.",
+  "verification": "Exact two-energy Schur identity, original Gauss and Gibbs normalization, uniform old graph norms and both hot endpoint columns. 72 finite resolvent expansions and transpose tests, 9 anchor and 9 sign-flip coefficient checks, and 48 Gibbs hot-tail/reference cases. Internal only.",
   "blockers": [
-    "Admitted exposed witnesses and bounded original-field marks; does not cover arbitrary auxiliary lifts or rare denominators.",
-    "No normalized stress inverse-5/2 moment, low physical frequency bound, common threshold or scientific-priority clearance."
+    "Angular-preserving remainder of the literal signed stress and its reorganized sector weights are not suppressed.",
+    "No small-frequency power, uniform volume/isotropic control, inverse-5/2 moment or continuum gap."
   ],
-  "next_step": "Track A: assess source-specific actual Bohr weight of the heavy Wilson bridge and prices over common thermal energies. Track B: independently review shared mixed Taylor/derivative comparison without widening physical claims.",
+  "next_step": "Test whether actual Wilson angular-preserving source weight is suppressed in the same bounded-frequency band; do not equate a small heavy-bridge error with physical spectral summability.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-factorial-wilson-seam-tail-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2100.md"
+    "continuation/2026-12-13-wilson-heavy-bridge-two-energy-gibbs.md",
+    "continuation/verify-wilson-heavy-bridge-two-energy-gibbs-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2115.md"
   ]
 }
