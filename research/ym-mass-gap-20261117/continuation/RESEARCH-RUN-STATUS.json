@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T13:59:27Z",
-  "finished_utc": "2026-12-13T14:05:33Z",
-  "base_commit": "b0b32b902ba4106b60eb36f005752230d0ca4e89",
+  "started_utc": "2026-12-13T14:14:34Z",
+  "finished_utc": "2026-12-13T14:18:03Z",
+  "base_commit": "23df839dede13a264c53202b3e9495a31e8b9873",
   "disposition": "advance",
-  "priority": "Track B2 — independent dependency audit, improved exact eleven-cut range and a quarter-ray bound",
-  "summary": "Rechecked the original degree and pole descent and proved exact eleven-cut rank for n≥9q+6 with oppositely oriented filtrations. Bounded the genuine rank deficit by a cubic down to n=8q+5, narrowing the selected eleven-cut quarter-ray survivor interval to width 1/3072. Published standard inputs and nontrivial scoped extension explicitly separated.",
-  "verification": "Equivariant H¹ injection and character proof; 706 strip checks, 95 independent weight calculations, 37 same-orientation controls, five original sign-sector rank certificates and two separate coefficient-elimination checks on the labelled Segre cubic.",
+  "priority": "Track A C/D1 — homogeneous compact-Wilson quartic rest weight, beyond the tuned boundary control",
+  "summary": "Proved a positive quartic-weight band for the complete original rest source with every electric weight equal and both magnetic faces equally coupled. Exact noncommuting signed virtual excursions saturate the previous bound in order on a true interacting reflection-even thermal line.",
+  "verification": "Whole SU(2) Casimir shell, signed rational virtual denominators and twenty normalized fundamental moves independently checked by a direct Wigner magnetic-number summation, plus domain-safe original spectral perturbation and normalization.",
   "blockers": [
-    "No general equality in the remaining strip, all-25 rank, uniform projector angle or physical energy result.",
-    "Scientific priority and external referee review remain unconfirmed. Frozen core and readiness B unchanged."
+    "Fixed spatial graph and weak common coupling; only a line at frequency of order g, not the ultra-soft or moving physical continuum source.",
+    "No claim about the inverse-5/2 target, light-cone exclusion, common gap or scientific priority."
   ],
-  "next_step": "Consolidate the two-chord proof and verify the connecting maps or admit a reviewer-facing bounded theorem. Keep Track A focused on the native normalized neutral soft sector.",
+  "next_step": "Seek a native connected spectral estimate or a frequency-sensitive family of coupled thermal shells that genuinely tests higher-order softness. Do not repeat an isolated quartic coefficient or the prior tuned unequal-coupling crossing.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-OPPOSITE-FILTRATION-QUARTER-BAND-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-opposite-filtration-quarter-band.mjs"
+    "continuation/2026-12-13-wilson-homogeneous-quartic-rest.md",
+    "continuation/verify-wilson-homogeneous-quartic-rest.mjs"
   ]
 }
