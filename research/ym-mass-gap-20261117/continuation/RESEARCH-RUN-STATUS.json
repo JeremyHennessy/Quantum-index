@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T09:00:50Z",
-  "finished_utc": "2026-12-13T09:07:02Z",
-  "base_commit": "259fc114024afb3d299a2628f16cbdff28f74ab0",
+  "started_utc": "2026-12-13T09:14:31Z",
+  "finished_utc": "2026-12-13T09:18:26Z",
+  "base_commit": "304fcd2a7317919eadd716a0d166e5cf7c3de8cf",
   "disposition": "advance",
-  "priority": "Track B B2 — true unequal chord filtration and original central-rank bound",
-  "summary": "Recovered the original first 10j−1 chord orders for the shifted ten-cut central overlap, and bounded the complete original excess by 2(4j+1)^2. At j=1 exact modular coefficient tests tighten excess to at most 30.",
-  "verification": "Proved weighted pivot exponents by exact minors, derivative-sweep vanishing and global homogeneous fusion count. Replayed 440 nonzero pivots, 27 literal directional ranks, 50 fusion counts, and a rank-142 lower certificate in 177 original residual invariants.",
+  "priority": "Track A C/D1 — effective action of the unchanged retained Wilson law",
+  "summary": "Proved coupling-uniform summable temporal Hessian tails in original exterior Gibbs L^p and the normalized retained source derivative tails. Resolved the distinction from pointwise control with an explicit actual compact cycle at a zero-side-staple exterior.",
+  "verification": "Original-law two-copy absolute covariance and three-marker diameter split; actual Wilson √action force bounds; exact compact conditional transfer lower. Replayed 256 quotient identities, 89,964 cyclic splits, signed staple layout and six convolution quadratures.",
   "blockers": [
-    "A passing high-order coefficient test does not construct or exclude a genuine remaining original polynomial relation.",
-    "Full ten-cut rank at this shifted boundary, wider cuts, external priority and complete separate referee are unresolved; no physical gap claim."
+    "Controlling higher current moments and the original neutral ambient covariance is still required; summable interactions do not imply decay.",
+    "No original physical near-null weight, inverse-5/2 moment or mass threshold established."
   ],
-  "next_step": "Pay higher-order compatibility of surviving residues in the actual polynomial decomposition rather than reusing saturated charts alone; Track A returns to the unchanged ambient normalized stress.",
+  "next_step": "Use the weighted exterior Hessian with a separately verified moment bound for the evolved original source currents, or derive a direct signed ambient cancellation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SHIFTED-CENTRAL-CHORD-FILTRATION-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-shifted-central-chord-filtration.mjs"
+    "continuation/2026-12-13-wilson-retained-hessian-tail.md",
+    "continuation/verify-wilson-retained-hessian-tail.mjs"
   ]
 }
