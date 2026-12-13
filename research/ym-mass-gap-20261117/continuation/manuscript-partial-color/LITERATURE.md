@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: an exact product for the original SU(2) plaquette cost
+
+[Transfer normalization](PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md) compares the actual one-link Bessel spectra with an exact vacuum factor, before organizing choices by their time direction. The classical Bessel ratios, character expansion, operator ordering and Schatten inequalities are inputs. Faria da Veiga–O’Carroll (71)–(78) concern factorized lattice stability, and Biskup–Chayes–Starr Theorem 2.4 disseminates reflected events; neither comparison identifies the same affected-face original normalization product. Classify as a quantitative refinement with priority unresolved.
+
 ### December 13: finite boundary debit in the powered center
 
 [Quarter-cut boundary proof](PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md) uses the already attributed binomial minors of Gessel–Viennot (Theorem 1) and primary-component reduction. The explicit fourteen-dimensional cap and parity accounting apply to this powered, moving-cut specialization; the underlying path determinant and elimination are prior. Classify as an internal nontrivial quantitative refinement with priority unresolved, not an independent priority claim.

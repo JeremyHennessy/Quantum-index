@@ -1,23 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T22:45:24.705Z",
-  "finished_utc": "2026-12-13T22:48:02.071Z",
-  "base_commit": "259bb528d58c035a63d693506d6a7147e97b5df4",
+  "started_utc": "2026-12-13T23:00:51.435Z",
+  "finished_utc": "2026-12-13T23:03:21.296Z",
+  "base_commit": "1a16699a9eea55d3d9fa04e9ce5bdfd80ee6ad3c",
   "disposition": "advance",
-  "priority": "Track A: original positive thermal-to-vacuum band comparison with explicit local price",
-  "summary": "Proved a source-local two-leg comparison at the original thermal period with compact frequency support and logarithmic temporal overhead. A uniformly gapped fixed-range comparator disproves deriving the needed local Gibbs-vacuum closeness from a gap and locality alone. Also reconciled the independently computed 22:30 Paper II proof, which reduces the literal-quarter deficit to fourteen dimensions.",
-  "verification": "Exact Fourier convolution and absolute time-tail count; positive trace identity and two-leg cutoff seminorm; transfer/Perron and 2,410 filter, 90 transform, 128 finite-chain and 18 low-frequency checks. Paper II: 70 exact original powered controls. Internal only.",
+  "priority": "Track B1: original-period Wilson normalization without finite-size loss for defining SU(2)",
+  "summary": "Derived exact fundamental SU(2) one-link convolution order and an affected-plaquette product for the original compact Wilson partition via direction-grouped positive step sandwiches. This pays the genuine exposed witness with no finite-size H penalty in its established isotropic SU(2) scope.",
+  "verification": "Independent Haar-Bessel integral, Riccati ratio, exact vacuum scaling and whole Gauss-transfer proof; 8,514 eigenvalue checks, 110 direct Haar coefficients, 100 actual two-dimensional torus ratios, 25 one-face tests and a genuine circle counterexample to the constant-one power. Internal only.",
   "blockers": [
-    "No actual uniform physical Wilson two-leg expectation, complete signed source cutoff control or mesh-uniform physical locality.",
-    "No inverse-5/2 moment, external priority determination, or common continuum gap."
+    "No fully inhomogeneous or all-compact normalization claim; no stress moment, physical mass gap or external originality verdict."
   ],
-  "next_step": "Price the actual signed Wilson two-leg expectation in its physical norm, or prove an adequate regulator-uniform propagation bound with the protected controls. For Paper II, test the at-most-fourteen-column complement at zero opposite lift.",
+  "next_step": "Resume the primary normalized physical source problem. For Paper I integrate the independently derived SU(2) normalization into the additive consolidated packet and compare the exact signed variance and anisotropy scope to primary precedents.",
   "evidence_paths": [
-    "continuation/2026-12-13-source-local-thermal-vacuum-frequency-band.md",
-    "continuation/verify-source-local-thermal-vacuum-frequency-band-2026-12-13.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-central-boundary-2026-12-13.mjs",
-    "continuation/RESEARCH-RUN-RECEIPT-2026-12-13-2230.json",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2245.md"
+    "continuation/manuscript-partial-color/PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-su2-transfer-normalization-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2300.md"
   ]
 }

@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I SU(2) normalization, December 13:** [Original partition without the finite-size price](PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md) gives an exact affected-plaquette product and pays the existing fundamental-SU(2) exposed witness at constant weakening. The separate arbitrary-compact and conditional Fourier results remain scoped. Readiness B.
+
 - **Paper II central boundary, December 13:** [Quarter-cut debit](PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md) bounds the remaining native eleven-cut dimension deficit by fourteen at most, with exact specified center parities and a small residual complement. The zero opposite lift supplies a nested row test for all larger lifts. Full uniform rank, broader scope and independent priority review remain open.
 
 - **Paper I analytic proof and attribution, December 13:** [Complex shift and local Wilson growth](PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md) replaces the long coefficient argument by an exact Lassalle-style proof, including unrelated local face strengths at the conditional matrix level. Keep the actual isotropic exposed-witness normalization for the final signed bound. Credit the contour/character method to Lassalle; present the scoped joint Wilson estimate as an application, not a new Fourier principle. Readiness B.
