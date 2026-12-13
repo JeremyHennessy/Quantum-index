@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T12:59:38Z",
-  "finished_utc": "2026-12-13T13:05:54Z",
-  "base_commit": "45feffd4c0f1c740effeb9915d1f9aa2586210a8",
+  "started_utc": "2026-12-13T13:14:32Z",
+  "finished_utc": "2026-12-13T13:17:46Z",
+  "base_commit": "a84b4742e6d232574c104508cfbb09f8289c2a83",
   "disposition": "advance",
-  "priority": "Track B2 — original two-chord defect via exact one-center and full-diagonal jet comparison",
-  "summary": "Proved the original one-center mixed-image identity, a fixed-size tensor chart reduction and uniform cross-divisor annihilator. An exact nonzero chart defect at the original torus weight with zero physical debit disproves a local-weight-only descent argument.",
-  "verification": "Direct determinant-divisibility descent, CRT and independent DVR minor proof, 78 exact integer confluent minors, seven exact rational and modular chart rank comparisons, separate original 71-row bracket evaluation reproducing physical rank 48.",
+  "priority": "Track A C/D1 — complete collective ordered rest source and neutral virtual dynamics",
+  "summary": "Exactly identified the signed neutral virtual source in the original fully coupled rest-band readout. Replaced the total magnetic-smallness condition by a local interaction bound for quartic weight per plaquette density above the virtual scale, without dropping common hot energies.",
+  "verification": "Exact domain and Gauss check; local three-step commutator and signed resolvent derivations; 43 rational controls, 129 paired source/conservation identities, 1,721 independent resolvent entries and 27 actual compact character interior checks.",
   "blockers": [
-    "The four original leaf degree ceilings and two-center affine zero-spinor torsion remain unpaid.",
-    "No general eleven-cut equality, complete external referee, novelty certification, physical-energy or mass-gap conclusion."
+    "No bound below the virtual frequency crossover, for connected spatial normalization or at native continuum parameters.",
+    "Neutral virtual source weight, near-null calibrated trace, weighted inverse moment, null exclusion and common physical threshold remain unresolved."
   ],
-  "next_step": "For B2, enforce all original individual leaf degrees in the fixed-size jet recovery before computing the physical debit. Return Track A to actual neutral interacting physical-source weight at the next assigned wake.",
+  "next_step": "Use actual interacting dynamics to bound low positive-frequency weight of the neutral virtual operator or show a quantitative native-scale obstruction. Do not repeat nonzero-grade, local collar, or formal normal-form refinements that do not address the normalized soft sector.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FULL-DIAGONAL-JET-DEFECT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-full-diagonal-jet-defect.mjs"
+    "continuation/2026-12-13-wilson-collective-rest-neutral-virtual.md",
+    "continuation/verify-wilson-collective-rest-neutral-virtual.mjs"
   ]
 }
