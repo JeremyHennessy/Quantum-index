@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T23:59:31Z",
-  "finished_utc": "2026-12-13T00:03:40Z",
-  "base_commit": "a4df381ca3176d526240e192be8a12ece121ecb2",
+  "started_utc": "2026-12-13T00:15:07Z",
+  "finished_utc": "2026-12-13T00:19:00Z",
+  "base_commit": "67378d90c4c697e78814cf7f1cba19992fef04d2",
   "disposition": "advance",
-  "priority": "Track A C/D1 — exact-resonant Wilson magnetic dynamics and a signed resummation obstruction",
-  "summary": "A negative six-face cycle survives projection onto one exact electric Casimir, all even lifts, and exact adiabatic identification of the whole interacting compact-cube cluster at uniformly small magnetic strength. This rules out rephasing to nonnegative entries solely by dropping nonresonant electric transitions.",
-  "verification": "Closed spinor factors including the local slot permutation signs, 156 independent forward/reverse Wigner entries, 102 exact energy and Gauss checks, large-lift asymptote and norm-convergent contour perturbation. Internal check only.",
+  "priority": "Track A C/D1 — complete signed Wilson stress in an intermediate actual Bohr band",
+  "summary": "Exact local Casimir averaging and a signed second-order commutator cancellation bound the original-period two-leg momentum-averaged weight of the full interacting Wilson Hamiltonian stress cell; at strong electric coupling on the stated intermediate band the squared weight is O(g^4), uniformly in spatial volume.",
+  "verification": "Full compact domain, exact Gauss projection and Gibbs normalization checked in the proof; 3,136 exact signed matrix identities, 22,680 geometric Fourier checks, 63 L1 controls, 36 two-leg Parseval checks and six soft-gap and source-line controls. Internal only.",
   "blockers": [
-    "No normalized scalar stress source overlap or continuum fixed-scale estimate follows from a fixed magnetic cycle.",
-    "The actual low and static original-period exterior response, inverse-5/2 moment and dense common mass threshold remain open."
+    "The central |omega| of order g^2 or smaller is uncontrolled. A genuine soft signed line in an integer-graded comparator forbids a hard-gap inference.",
+    "Large g at usual weak coupling, physically normalized exterior response at fixed separation, the inverse-5/2 moment and dense common threshold remain unresolved."
   ],
-  "next_step": "Use original-period magnetic dynamics in a true signed resummation or connected source-weighted upper; do not infer payoff solely from an exact kinetic projection or refine more finite cycles without this bridge.",
+  "next_step": "Switch from the strong-electric resonance expansion to a source-specific weak-coupling bound on the unchanged central magnetic response with both Gibbs legs.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-casimir-resonant-magnetic-sign.md",
-    "continuation/verify-wilson-casimir-resonant-magnetic-sign.mjs"
+    "continuation/2026-12-13-wilson-electric-resonance-band.md",
+    "continuation/verify-wilson-electric-resonance-band.mjs"
   ]
 }
