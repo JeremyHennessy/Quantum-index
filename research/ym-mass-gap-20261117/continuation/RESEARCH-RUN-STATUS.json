@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T20:30:02.947Z",
-  "finished_utc": "2026-12-13T20:34:39.193Z",
-  "base_commit": "15cee3408ccb68c3a70093792ff4e1d359da6d10",
+  "started_utc": "2026-12-13T20:44:42.648Z",
+  "finished_utc": "2026-12-13T20:48:28.191Z",
+  "base_commit": "24099019e1a437a7d397b6c35455eb8e7e9fe948",
   "disposition": "advance",
-  "priority": "Track B2: exact adjacent eleven-cut rank with an unequal shared chord endpoint",
-  "summary": "Proved the original unequal eleven-cut dimension and character formula with central debit (8q+5−n−4δ)_+(q+1)^2. A shared endpoint lift δ≥2 eliminates the debit at every quarter residue in the admitted range. A 10 percent lift gives 149747/200192 surviving on the quarter ray.",
-  "verification": "Original two-stage chord lift, both powered primary components, edge-slot matching relations and exact signed characters checked. 1890 degree margins, 14160 quarter residue checks, 608 triangle counts, 37 derivative matrices (41179 columns), and actual four-sector bracket ranks from 440 columns. Primary precedents attributed; internal only.",
+  "priority": "Track A: actual shared-link Wilson coupling in the signed neutral rest source",
+  "summary": "Computed the first joint angular mixing on two genuine Wilson petals reconnected by a third face. The actual Schur map has a nonzero relative-gradient term at g²/Λ³ and the full signed common-anchor source has an explicit neutral matrix element. Lower orders preserve separate sectors.",
+  "verification": "Original compact Gauss/Haar reduction, parity, exact resolvent remainder and C1 anchor derivative checked. 130 Haar identities, 702 tangent checks, 576 joint singlet samples, 108 remainder and 108 signed tests, 27 parity controls. Primary Schur and Hamiltonian inputs credited. Internal only.",
   "blockers": [
-    "Smaller lifts or degrees outside the zero-debit region and genuinely multi-label patterns are not settled; the full 25-cut rank remains open.",
-    "No transfer energies, connected continuum stress bound, scientific priority or independent external referee clearance. Frozen manuscript readiness B."
+    "Fixed heavy-link anisotropy and bounded endpoint energies; no all-hot or uniform physical scale price.",
+    "Nonzero joint source matrix element is not a positive-frequency upper bound or inverse-5/2 moment; no mass-gap claim."
   ],
-  "next_step": "Track A: attack how shared-link magnetic couplings transmit a source change across cells at fixed coupling. Track B: review the exact shifted collision/debit proof before widening the manuscript theorem.",
+  "next_step": "Determine the actual positive Bohr weight of the joint relative-gradient contribution and whether its heavy-link remainder can be paid against all common Gibbs energies.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TALLER-SHARED-ENDPOINT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-taller-shared-endpoint-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2030.md"
+    "continuation/2026-12-13-wilson-heavy-bridge-neutral-rest.md",
+    "continuation/verify-wilson-heavy-bridge-neutral-rest-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2045.md"
   ]
 }
