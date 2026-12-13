@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T20:44:42.648Z",
-  "finished_utc": "2026-12-13T20:48:28.191Z",
-  "base_commit": "24099019e1a437a7d397b6c35455eb8e7e9fe948",
+  "started_utc": "2026-12-13T21:00:27.663Z",
+  "finished_utc": "2026-12-13T21:03:19.005Z",
+  "base_commit": "638560ef0966c7cd647b1549e10655247e75e023",
   "disposition": "advance",
-  "priority": "Track A: actual shared-link Wilson coupling in the signed neutral rest source",
-  "summary": "Computed the first joint angular mixing on two genuine Wilson petals reconnected by a third face. The actual Schur map has a nonzero relative-gradient term at g²/Λ³ and the full signed common-anchor source has an explicit neutral matrix element. Lower orders preserve separate sectors.",
-  "verification": "Original compact Gauss/Haar reduction, parity, exact resolvent remainder and C1 anchor derivative checked. 130 Haar identities, 702 tangent checks, 576 joint singlet samples, 108 remainder and 108 signed tests, 27 parity controls. Primary Schur and Hamiltonian inputs credited. Internal only.",
+  "priority": "Track B1: factorial far-color scaling for heterogeneous seams in the signed Wilson path",
+  "summary": "Proved exp[-c sum_j r_j log(1+r_j/beta)] with independently chosen Wilson cutoffs, preserving moderate Gaussian and finite submask saturation. Selective actual-face Taylor support and a shared-count allocation pay the genuinely interacting far tail.",
+  "verification": "Checked original witness normalization, exact mixed derivatives and tensor support. 260 representation tests, 30 shared noncommuting Laurent degrees, 2100 neighboring budgets, 27 joint positive sums, 16 tilted allocations, 27 SU(2) joint coefficients and 12 far-tail scales. Prior character/dual expansions and truncation explicitly credited. Internal only.",
   "blockers": [
-    "Fixed heavy-link anisotropy and bounded endpoint energies; no all-hot or uniform physical scale price.",
-    "Nonzero joint source matrix element is not a positive-frequency upper bound or inverse-5/2 moment; no mass-gap claim."
+    "Admitted exposed witnesses and bounded original-field marks; does not cover arbitrary auxiliary lifts or rare denominators.",
+    "No normalized stress inverse-5/2 moment, low physical frequency bound, common threshold or scientific-priority clearance."
   ],
-  "next_step": "Determine the actual positive Bohr weight of the joint relative-gradient contribution and whether its heavy-link remainder can be paid against all common Gibbs energies.",
+  "next_step": "Track A: assess source-specific actual Bohr weight of the heavy Wilson bridge and prices over common thermal energies. Track B: independently review shared mixed Taylor/derivative comparison without widening physical claims.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-heavy-bridge-neutral-rest.md",
-    "continuation/verify-wilson-heavy-bridge-neutral-rest-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2045.md"
+    "continuation/manuscript-partial-color/PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-factorial-wilson-seam-tail-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2100.md"
   ]
 }

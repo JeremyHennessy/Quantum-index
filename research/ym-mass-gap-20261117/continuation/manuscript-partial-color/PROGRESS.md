@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I factorial far seam tail, December 13:** [Selective Wilson face expansion](PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md) pays every independently chosen far radius by exp(−c r log(1+r/β)) without losing moderate derivatives or finite-window saturation at neighboring seams. The shared count, original measure, and bounded signed mark stay exact. Fixed-coupling Bessel control has this far-tail scale. Not an infrared theorem; readiness B.
+
 - **Paper II taller shared chord endpoint, December 13:** [Exact original eleven-cut proof](PAPER-II-TALLER-SHARED-ENDPOINT-2026-12-13.md) reconstructs the unequal moving endpoint, cancels original chord poles and uses the shorter directional length to reduce the genuine central debit to (8q+5−n−4δ)₊. All quarter residues covered when δ≥2 in the stated margins; the 10%-taller shared endpoint yields 149747/200192 surviving, compared with 147935/200192 for the untouched endpoint. Distinct carrier benchmark, not a physical gap or an all-cut count. Readiness B.
 
 - **Paper I heterogeneous cutoffs, December 13:** [Local variable-order proof](PAPER-I-HETEROGENEOUS-ORIGINAL-PATH-TAIL-2026-12-13.md) replaces the common radius by independent actual seam radii with exponent sum_j r_j²/(β+r_j), even across shared faces. Finite-window saturation and the exact original unmarked partition stay. The degree-local budget avoids charging high neighboring derivative orders globally. No new infrared, arbitrary lift or priority claim. Readiness B.
