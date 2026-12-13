@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T23:30:16.597Z",
-  "finished_utc": "2026-12-13T23:33:25.812Z",
-  "base_commit": "bbf1991b7e540e6d52731f03b54aba885c790c62",
+  "started_utc": "2026-12-13T23:44:32.873Z",
+  "finished_utc": "2026-12-13T23:47:10.650Z",
+  "base_commit": "472581842ba6e55b37033f952f96ec5492e6f02b",
   "disposition": "advance",
-  "priority": "Track B2: exact common-kernel dimension at the admitted quarter cutoff",
-  "summary": "Closed the last at-most-fourteen-dimensional central defect for every admitted literal-quarter grade on the actual eleven-cut graph. Transformed the powered strip to corner moment polynomials and used a root multiplicity argument; 42 exact blocks cover the finite exception set.",
-  "verification": "Exact row rectangles, factorial and sign identity, binomial-difference leading coefficients, characteristic-zero sparse Vandermonde and complete finite modular rank. Verified 2,993 residual columns over 20,402 rows, 14,176 coefficient cross-checks and 2,594 strip checks. Internal only.",
+  "priority": "Track A: transfer the one-face hard cutoff to the actual physical fractional Wilson guard",
+  "summary": "Local symmetric pinning and operator concavity carry the exact fixed-coupling alpha>1/4 threshold to the full interacting transfer with no spatial-volume penalty. For alpha at least 280/289 the unmodified hard event inherits its one-link rare weight uniformly in coupling on both actual source legs.",
+  "verification": "Full positive Gauss top-eigenvalue identification, centered compact-pair pinning, local spin compensation and true operator Jensen in both directions; 2,048 Bessel, 3,360 compensation, 420 noncommutative form and 500 quaternion controls. Internal only.",
   "blockers": [
-    "Other grades and all-25 rank, external manuscript-level inspection and scientific priority remain open.",
-    "No actual Wilson stress measure, physical spectrum or continuum claim."
+    "One temporal face, not the full stress observable. No bound transferring the physical padding to the absolute low-frequency source.",
+    "No inverse-5/2 moment, common threshold, continuum result or external review."
   ],
-  "next_step": "Resume primary physical source work; for Paper II perform a hostile unified proof review with the new exact scoped theorem and compare only substantively relevant precedents before claiming originality.",
+  "next_step": "Use the physical one-face estimate only with a true normalized source factorization; price overlapping temporal neighborhoods or the remaining source-local two-leg comparison. Do not use arbitrary-pointwise hard majorization on signed forms.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-central-quarter-exact-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2330.md"
+    "continuation/2026-12-13-wilson-local-physical-guard.md",
+    "continuation/verify-wilson-local-physical-guard-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2345.md"
   ]
 }
