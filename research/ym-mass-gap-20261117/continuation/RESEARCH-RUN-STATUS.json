@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T13:14:32Z",
-  "finished_utc": "2026-12-13T13:17:46Z",
-  "base_commit": "a84b4742e6d232574c104508cfbb09f8289c2a83",
+  "started_utc": "2026-12-13T13:29:37Z",
+  "finished_utc": "2026-12-13T13:40:01Z",
+  "base_commit": "0b8912507634993e96ee9722c10e9afd82226e28",
   "disposition": "advance",
-  "priority": "Track A C/D1 — complete collective ordered rest source and neutral virtual dynamics",
-  "summary": "Exactly identified the signed neutral virtual source in the original fully coupled rest-band readout. Replaced the total magnetic-smallness condition by a local interaction bound for quartic weight per plaquette density above the virtual scale, without dropping common hot energies.",
-  "verification": "Exact domain and Gauss check; local three-step commutator and signed resolvent derivations; 43 rational controls, 129 paired source/conservation identities, 1,721 independent resolvent entries and 27 actual compact character interior checks.",
+  "priority": "Track B2 — exact original eleven-cut rank by global degree and bounded-pole descent",
+  "summary": "Proved the original two-chord defect vanishes for every n≥10q+7, closing exact eleven-cut rank in a linearly growing window. Reverse-arrow cohomology restores the individual leaf bounds and a separate use of both representatives rules out the residual pole and zero-spinor defects.",
+  "verification": "Bundle filtration and H¹ exactness, independently audited height-one reassignment, 29 directly constructed reverse-arrow weight slices and an exact four-column off-range failure. Independent original bracket lower ranks 70, 646, 2,278 meet the analytic upper; two smaller ranks crosschecked unsplit.",
   "blockers": [
-    "No bound below the virtual frequency crossover, for connected spatial normalization or at native continuum parameters.",
-    "Neutral virtual source weight, near-null calibrated trace, weighted inverse moment, null exclusion and common physical threshold remain unresolved."
+    "The theorem covers limiting K/n below one fifth for the eleven selected cuts only; the quarter cutoff, adjacent chords, full 25-cut rank and physical energies are not settled.",
+    "External referee review and scientific priority have not been established; frozen paper and readiness B unchanged."
   ],
-  "next_step": "Use actual interacting dynamics to bound low positive-frequency weight of the neutral virtual operator or show a quantitative native-scale obstruction. Do not repeat nonzero-grade, local collar, or formal normal-form refinements that do not address the normalized soft sector.",
+  "next_step": "For B2, consolidate and adversarially review the new two-chord theorem and theorem-level priority before trying to sharpen the linear boundary; preserve the local counterexamples. Return Track A to the neutral virtual source at its assigned wake.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-collective-rest-neutral-virtual.md",
-    "continuation/verify-wilson-collective-rest-neutral-virtual.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-GLOBAL-DESCENT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-eleven-cut-global-descent.mjs"
   ]
 }
