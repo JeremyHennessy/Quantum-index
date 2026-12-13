@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T03:45:23Z",
-  "finished_utc": "2026-12-13T03:48:51Z",
-  "base_commit": "cea21a77ed43c925fb00bdf67376a77d48f1b13d",
+  "started_utc": "2026-12-13T03:59:28Z",
+  "finished_utc": "2026-12-13T04:09:58Z",
+  "base_commit": "e76ab79a502e513569e0b8722873a57d3829ec38",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual spatial bridge, genuine positive-color attenuation versus undamped scalar propagation",
-  "summary": "Proved source-weighted full-law adjoint and positive-color screening across a genuine straight bridge at fixed physical separation. The exact singlet term retains original scalar covariance and appears in a literal first loop-deformation exit.",
-  "verification": "Checked actual plaquette-disjoint conditioning, ordered Schur transfer, Bessel bounds, and the signed link equation; 10,272 incidence, 168 ratio, 28 adjoint, 299 loop identity, 175 unitary tests. No external referee.",
+  "priority": "Track B B2 — true original ninth cut and exact leaf-collision integrality",
+  "summary": "Proved a common leaf-discriminant power for every actual central overlap, gave its exact odd Smith torsion and explicit dual congruences, and certified 26 finite original nine-cut grades.",
+  "verification": "Rechecked torus weight and original polynomial support, 6,132 exact anti-diagonal minors, 599 exact Smith minors and 45 constraint counts; full modular minors certify the original characteristic-zero finite grades. No external referee.",
   "blockers": [
-    "The scalar singlet coefficient is exactly one, and its connected ambient weight is still unbounded.",
-    "No full normalized stress long-distance upper, inverse-5/2 moment, physical null exclusion, or dense common threshold follows."
+    "A general growing ninth-cut theorem and separate tenth chord are not established.",
+    "No physical energy result; priority and independent manuscript verification remain open."
   ],
-  "next_step": "Estimate the original correlated scalar end product or an actual mixed singlet interaction; do not optimize already negligible adjoint attenuation.",
+  "next_step": "Exploit exact Smith constraints uniformly in the reduced central range rather than inferring a true defect from rational rank loss.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-spatial-bridge-channels.md",
-    "continuation/verify-wilson-spatial-bridge-channels.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-NINTH-COLLISION-DESCENT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-ninth-collision-descent.mjs"
   ]
 }
