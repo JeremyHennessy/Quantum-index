@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: exact Fourier–Laurent antecedent and shortest proof
+
+[Lassalle, Propositions 2 and 4 and proof of Theorem 1, pp. 123–126](https://www.numdam.org/article/AIF_1978__28_1_115_0.pdf#page=13) already uses holomorphic translation, Schur averaging, and division by the normalized complex character. The [same-period Wilson application](PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md) supplies explicit relative pointwise growth for actual bounded-incidence shared faces, independent local strengths, dimension-uniform sphere/Casimir gain and the already proved original witness normalization. Thus generic compact Fourier analyticity, contour and averaging are prior; the signed coupled Wilson bound is a quantitative application with narrower physical assumptions, not a separately original analytic technique. Integer-rate and arbitrary-lift controls remain. No general priority certification.
+
 ### December 13: simultaneous unequal labels and a diagonal cubic wall
 
 [Two raised leaves](PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md) uses [HMSV Theorems 1.1–1.2 and §2](https://arxiv.org/pdf/0909.3230#page=3), [Herzog et al. Theorem 3.2](https://arxiv.org/pdf/0909.4717#page=9), and [Gessel–Viennot Theorem 1](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2) for ambient invariants, reduced component detection and ordinary binomial minors respectively. None of those three inputs evaluates the joint original powered-quotient relation, the needed low-row correction when the untouched lift exceeds the shared lift, or the survivor ratio's noncancelling signed diagonal cubic. The two earlier one-label theorems give only axis restrictions and do not imply the joint limit. Nontrivial internal extension of the audited comparisons, not complete scientific priority review.

@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I analytic proof and attribution, December 13:** [Complex shift and local Wilson growth](PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md) replaces the long coefficient argument by an exact Lassalle-style proof, including unrelated local face strengths at the conditional matrix level. Keep the actual isotropic exposed-witness normalization for the final signed bound. Credit the contour/character method to Lassalle; present the scoped joint Wilson estimate as an application, not a new Fourier principle. Readiness B.
+
 - **Paper II simultaneous unequal labels, December 13:** [Two raised leaves and the diagonal wall](PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md) pays the actual paired transition in both endpoint degrees and the central minor using the corrected low translation. Its exact quarter fraction is a two-variable ratio with a genuine absolute cubic at equal lifts; an original four-sector rank and both specialized charts were checked. No arbitrary unequal scope, all-25, physical energy or priority claim. Readiness B.
 
 - **Paper I factorial far seam tail, December 13:** [Selective Wilson face expansion](PAPER-I-FACTORIAL-WILSON-SEAM-TAIL-2026-12-13.md) pays every independently chosen far radius by exp(−c r log(1+r/β)) without losing moderate derivatives or finite-window saturation at neighboring seams. The shared count, original measure, and bounded signed mark stay exact. Fixed-coupling Bessel control has this far-tail scale. Not an infrared theorem; readiness B.

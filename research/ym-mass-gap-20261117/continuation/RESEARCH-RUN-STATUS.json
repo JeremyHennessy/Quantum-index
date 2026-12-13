@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T21:44:27.254Z",
-  "finished_utc": "2026-12-13T21:47:18.709Z",
-  "base_commit": "dd319ec64f5c74d45e0fab97c155b2f5b6670bda",
-  "disposition": "falsified",
-  "priority": "C/D1: full Wilson rest weight at small frequency after bridge reconnection",
-  "summary": "All three actual magnetic couplings stay equal and fixed, yet exact excited pairs on the three-face graph have gaps of order Λ^-3 and positive limiting original Gibbs rest weights. The old coefficients can stay fixed after the initial crossing. Angular-preserving source weight survives through mixing of actual states.",
-  "verification": "Old exact Gauss crossing and distinct magnetic slopes; independent normalized Haar tangent calculation; nested full and old-doublet Feshbach estimates with all-energy Gibbs dominated convergence. Eight radial checks in two truncations, 24 tuned and 120 fixed-old finite controls. Internal only.",
+  "started_utc": "2026-12-13T22:00:13.735Z",
+  "finished_utc": "2026-12-13T22:02:56.143Z",
+  "base_commit": "5c7c154afc522ea68863af09e873c3e500d7c69e",
+  "disposition": "advance",
+  "priority": "Track B1: short proof and precise priority of the original signed Wilson tail",
+  "summary": "Replaced the long derivative/Taylor dependency by an exact complex shift with a dimension-uniform Casimir gain and a local relative Wilson growth estimate. Full conditional Fourier matrices admit heterogeneous local face strengths. The integrated same-period bound still uses the existing isotropic witness. Lassalle's exact prior contour/character mechanism is now explicitly credited.",
+  "verification": "Named primary propositions and equations, exact matrix shift, pointwise shared-face parity, spherical Jensen, Legendre and Weyl sums; 567 SU(2) gain, 320 coupled shifts, 180 noncommuting words, 70 scalar regimes and 42 tail checks. Internal only.",
   "blockers": [
-    "The electric bridge ratio is unbounded. The counterexample does not cover uniformly comparable coefficients, simultaneous isotropic refinement or the complete calibrated annular stress.",
-    "No native inverse-5/2 moment, null exclusion, or dense-family continuum threshold."
+    "Independent full manuscript review and worldwide scientific priority remain unresolved.",
+    "No arbitrary lifted sign, relative stress normalization, comparable-electric Bohr suppression or continuum claim."
   ],
-  "next_step": "Pivot to a source-specific low-weight inequality at comparable electric coefficients, or find an actual comparable-coupling resonance that disproves it.",
+  "next_step": "Resume primary Track A at comparable electric coefficients. In Paper I keep the shorter signed-path analysis and independently audit the original exposed-witness normalization, rather than expanding the cutoff proof.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-heavy-bridge-fixed-magnetic-crossing.md",
-    "continuation/verify-wilson-heavy-bridge-fixed-magnetic-crossing-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2145.md"
+    "continuation/manuscript-partial-color/PAPER-I-ANALYTIC-SHIFT-AND-ATTRIBUTION-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-complex-shift-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2200.md"
   ]
 }
