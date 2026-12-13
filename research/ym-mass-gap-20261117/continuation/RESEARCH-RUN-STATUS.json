@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T06:45:20Z",
-  "finished_utc": "2026-12-13T06:49:55Z",
-  "base_commit": "af6a6672194f12bebae8060d4d42a845aaee48ad",
+  "started_utc": "2026-12-13T07:00:47Z",
+  "finished_utc": "2026-12-13T07:05:44Z",
+  "base_commit": "2953ea6388e722433da4d230d7df63206ca598db",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual mixed coarse-magnetic and scalar Bohr weights after lift projection",
-  "summary": "Proved superpolynomial absolute lift-residual and mixed spectral-weight error in the original logarithmic Wilson law up to c beta/a, using a shrinking reflected arc and both orientations. The result applies to the normalized stress and dense nonlinear probes on fixed physical spatial blocks.",
-  "verification": "Checked 56,160 exact padding identities, 1,296 two-orientation comparisons, 1,080 mixed-window inequalities, 7,458 separating distances and the actual torus face incidence. The all-mark switching and source bounds are analytic in the original law.",
+  "priority": "Track B B2 — projection-first original polynomial chord descent",
+  "summary": "Eliminated both older strict corner-separation assumptions from the physical chord descent with the existing leafwise and pole budgets. Derived the exact first residue coefficient and a new infinite unequal-carrier family with chord increment 12.",
+  "verification": "Reconstructed the DVR at the independent internal collision, used separate chart assignments for each external projector, and verified original polynomial reassignment. Checked 73,721 residue coefficients and 54 fusion grades; two separate original-polynomial evaluations matched three exact rank cases, including 672 and 894.",
   "blockers": [
-    "The absolute continuous quotient stress and coarse magnetic overlap remain unpaid in the low physical band.",
-    "The inverse-5/2 stress moment, null exclusion and common mass threshold remain open."
+    "The pole budget, full equal lower chord core, full 25-cut linear range and external priority/refereeing remain open.",
+    "No physical spectrum or mass-gap result."
   ],
-  "next_step": "Do not tighten lift screening. Test a fixed-output coarse magnetic probe's absolute low-Bohr overlap with the complete normalized continuous quotient stress in the unchanged law.",
+  "next_step": "Keep Track A primary. For Paper II, consolidate the projection-first descent and test actual coefficient cancellation at the exact first residue only if that opens a larger original range.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-short-arc-quotient-band.md",
-    "continuation/verify-wilson-short-arc-quotient-band.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-PROJECTION-FIRST-CHORD-DESCENT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-projection-first-chord-descent.mjs"
   ]
 }
