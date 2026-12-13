@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T19:44:48.750Z",
-  "finished_utc": "2026-12-13T19:48:20.634Z",
-  "base_commit": "2220d44c62c83d7e56d32887e89d701d6d9ad53e",
+  "started_utc": "2026-12-13T19:59:48.345Z",
+  "finished_utc": "2026-12-13T20:02:18.377Z",
+  "base_commit": "1e45ec3ba4ea4ea1cde553cfaf3b977de426086e",
   "disposition": "advance",
-  "priority": "Track A: curvature mechanism for true arbitrarily small positive Bohr differences",
-  "summary": "Bounded the first inverse Bohr moment averaged over the ordinary common magnetic coupling in the original full Wilson rest Gibbs spectrum, using positive concavity of energy prefixes. Almost every coupling has o(Omega) weight at fixed finite regulator.",
-  "verification": "Reviewed compact domains, persistent degeneracies, positive Stieltjes accounting and exact original normalizers. Independently checked 26 curvature cancellations, 335 two-leg payments, 20 rank budgets, five avoided crossing scales and nine exact product-rank cases. Internal; classical variational and perturbation inputs credited.",
+  "priority": "Track B1: independent high-color seam radii in the actual signed Wilson path",
+  "summary": "Proved a mixed Wilson derivative bound with independent orders, and thus separate exponential color-tail factors for arbitrarily unequal cutoffs on neighboring seams, in the exact original path and normalization.",
+  "verification": "Internal proof reconstruction and falsification: 662337 partitions, 1050 exact block payments, 43328 local-ratio comparisons, 1088 graph budgets, 12 cutoff optimizations and 12 independent shared-rotor Fourier checks. Prior split-seam and real-time truncation theorems explicitly compared.",
   "blockers": [
-    "Only almost-every-coupling finite-regulator estimate, not a fixed chosen coupling bound; actual gapped compact products show the rank cost can grow exponentially.",
-    "No physical trace normalization, inverse-5/2 bound or dense common continuum gap."
+    "Requires the admitted exposed-cube geometry and bounded original-field marks; no arbitrary h-dependent lifted mark or normalized physical stress bound.",
+    "No weighted inverse-5/2 moment, physical gap or claim of priority. Manuscript readiness B, frozen bytes unchanged."
   ],
-  "next_step": "Seek a source-weighted local curvature or separated Wilson mechanism at fixed coupling; do not tune a global rank or a small positive cutoff. Continue additive Track B priority independently.",
+  "next_step": "Track A: attack the fixed-coupling local curvature or another source-local magnetic mechanism without the extensive ordered-rank debit. Track B: adversarial proof review of exact center/transfer and normalization; no need to optimize common radii again.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-coupling-averaged-first-bohr.md",
-    "continuation/verify-wilson-coupling-averaged-first-bohr-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1945.md"
+    "continuation/manuscript-partial-color/PAPER-I-HETEROGENEOUS-ORIGINAL-PATH-TAIL-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-heterogeneous-original-path-tail-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2000.md"
   ]
 }

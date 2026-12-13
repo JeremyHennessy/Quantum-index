@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: independently optimized seam orders
+
+[Variable-order original path tail](PAPER-I-HETEROGENEOUS-ORIGINAL-PATH-TAIL-2026-12-13.md): [Draper–Gupta §3.2, (47c)–(48)](https://arxiv.org/html/2610.23681v1#S3.SS2) supplies the prior split-seam character measurement and anisotropic occupation comparison, not the joint interacting order inequality. [Tong et al. Theorems 6 and 12](https://arxiv.org/pdf/2110.06942) pays real-time commuting-number truncation and an isolated eigenstate, not an unmarked-normalized signed Gibbs path. Both are relevant prior contributions. The demonstrated refinement over our common high-tail optimization is the bounded-degree order debit and individual simultaneous Weyl optimizations, not original thresholding, character expansions, or a new real-time bound. Bessel and compact harmonic-analysis inputs are standard. The audit is not complete enough for a worldwide scientific priority claim.
+
 ### December 13: exponential high-color tail on the original Wilson path
 
 [Exact quantitative optimization](PAPER-I-EXPONENTIAL-ORIGINAL-PATH-TAIL-2026-12-13.md): [Draper–Gupta §§3.2–3.3, (47c)–(48)](https://arxiv.org/html/2610.23681v1#S3) establishes split-site representation measurements and their occupation limits. [Tong et al., Theorems 6 and 12](https://arxiv.org/pdf/2110.06942#page=40) already establish real-time high-number truncation and isolated-state tails in their separate assumptions. [Bessel integral](https://dlmf.nist.gov/10.32.E3), elliptic counting and ordered product rule are classical. The demonstrated extension here is the explicit order-growth estimate for the **joint** compact Wilson rotation density, with neighboring faces, original bounded signed paths, separate finite-window saturation, and original unmarked normalization. This is not a new cutoff principle for every Hamiltonian or a claim of worldwide priority.

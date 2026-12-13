@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I heterogeneous cutoffs, December 13:** [Local variable-order proof](PAPER-I-HETEROGENEOUS-ORIGINAL-PATH-TAIL-2026-12-13.md) replaces the common radius by independent actual seam radii with exponent sum_j r_j²/(β+r_j), even across shared faces. Finite-window saturation and the exact original unmarked partition stay. The degree-local budget avoids charging high neighboring derivative orders globally. No new infrared, arbitrary lift or priority claim. Readiness B.
+
 - **Paper I optimized signed-path high tail, December 13:** [Uniform mixed derivatives](PAPER-I-EXPONENTIAL-ORIGINAL-PATH-TAIL-2026-12-13.md) sharpen the original-period high-color cutoff error from arbitrary fixed powers to exp(−c r²/(β+r)) per selected seam, preserving finite-window saturation elsewhere. The bounded source is still the unchanged original path, not an auxiliary twist lift or normalized continuum stress. Primary QCD-truncation precedents and single-face Bessel control are separated. Readiness B.
 
 - **Paper II unequal adjacent eleven, December 13:** [Taller untouched leaf](PAPER-II-UNEQUAL-ADJACENT-ELEVEN-2026-12-13.md) pays the actual adjacent two-chord pole cancellation, matching relations, and center-swap-resolved powered-component debit; the exact four-character count now covers the admitted unequal family. The quarter ratio grows from 1117/1536 to 147935/200192 when the untouched leaf label is 10% higher. An unequal shared chord endpoint and the full 25-cut problem are not established. Readiness B.
