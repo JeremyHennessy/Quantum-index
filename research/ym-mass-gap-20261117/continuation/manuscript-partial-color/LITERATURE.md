@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: unequal ten-cut character and cubic ray
+
+[Unequal exact family](PAPER-II-UNEQUAL-TEN-CUT-SECTORS-2026-12-13.md) credits HMSV weighted invariant/straightening and polytope results, and binary inverse systems. The original moving pair ideals and exhausted matching relations are the additional input. The finite eight-character formula and nonmonotone proportional-label quarter ray are consequences of those established scoped margins; not originality of ambient weights, Clebsch–Gordan, or an unrestricted rank claim.
+
 ### December 13: exact adjacent-cut characters and finite-grade debit
 
 [Four-sector companion](PAPER-II-ADJACENT-FOUR-SECTORS-2026-12-13.md) credits HMSV 0710.5916 §2.1 and 0909.3230 §2 for the signed ambient action and standard brackets. Earlier matching relation and full-cut equidistribution packets already pay the leading multiplicity. The present exact signed chain evaluates the selected moving-power rank within each character; the central-swap-equivariant specialization, not the unsigned ambient decomposition, proves the quadratic ordering through the debited residues. Do not promote this direct consequence to a separate priority claim.
