@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T17:30:29.686Z",
-  "finished_utc": "2026-12-13T17:36:15.242Z",
-  "base_commit": "81fb3827fbee1263b630af7fc5201d0e7e69f716",
+  "started_utc": "2026-12-13T17:44:46.111Z",
+  "finished_utc": "2026-12-13T17:49:54.091Z",
+  "base_commit": "9496a1b3887cd4ded80757085d82a99c6ab2479a",
   "disposition": "advance",
-  "priority": "Track B1: Wilson proper-color deletion, original-period signed-source scope and attribution",
-  "summary": "From the actual repeated low proper-color Wilson defect, proved an explicit guard-free balanced Gibbs frequency comparison for bounded site marks on two homogeneous pages at the original period. A hard-cut gapped control proves the necessity of frequency resolution cost and the discontinuity of zero-atom removal. Attributed the balanced Hilbert–Schmidt deduction to classical operator theory, not a new independent originality claim.",
-  "verification": "Exact trace/complex-power proof and theorem-level primary-source comparison; independent mixed-basis/trace evaluations in 1080 power and 3240 mark cases, 18 singular compressed matrices, 72 narrow-window/zero-atom controls. Internal only. Frozen manuscript and readiness B unchanged.",
+  "priority": "C/D1: complete signed connected Wilson rest band below quadratic crossover",
+  "summary": "A stopped all-order local charge with uniform factorial coefficient bounds and an explicit exponential-in-support actual Gauss Gibbs covariance cost extends the connected quartic signed rest band from a quadratic to an exponentially small frequency floor at fixed weak-magnetic regulator.",
+  "verification": "Exact finite commutator, scalar majorant and full exterior-covariance derivation; 50 block and 56 coefficient checks, 178 stopped identities in exact arithmetic, 50 independent product conjugations, 12720 binomial and 20 optimal-cutoff checks. Internal, no external referee or continuum inference.",
   "blockers": [
-    "Bounded site marks do not identify or budget the calibrated complete stress packet.",
-    "The actual fixed-scale infrared source weight, correlated exterior, inverse-5/2 moment and dense-family threshold remain open.",
-    "Priority of the original Wilson-specific repeated-defect theorem remains unresolved."
+    "No frequency law or upper below the exponentially small floor.",
+    "Weak magnetic ordered fixed spatial regulator has not been bridged to logarithmic coupling, fixed physical separation or the calibrated complete stress.",
+    "Correlated physical exterior, inverse-5/2 moment and dense-family common threshold remain open."
   ],
-  "next_step": "Track A: pivot from failed short-block score bounds to a joint physically normalized source cancellation or direct connected neutral U2 estimate; Track B: audit the distinctive actual compact Wilson pressure and proper-color witness input, not the already classical balanced deduction.",
+  "next_step": "Use source-specific control of the residual ultra-soft positive weight or transfer the signed local charge mechanism to a genuinely normalized physical-scale observable; do not optimize the tiny exponential constant or reuse short-score clipping.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-homogeneous-thermal-frequency-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1730.md"
+    "continuation/2026-12-13-wilson-connected-exponential-rest-band.md",
+    "continuation/verify-wilson-connected-exponential-rest-band-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1745.md"
   ]
 }
