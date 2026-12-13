@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T01:00:13Z",
-  "finished_utc": "2026-12-13T01:04:20Z",
-  "base_commit": "3f710359c1f95afe15ee52d0e0870d9aac3db23c",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — whole-grid repeated-source innovation and retained nonlinear variance",
-  "summary": "Original compact one-link generator and joint action moments give simultaneous-page square-summed log errors O(beta^-2) for radial stars and O(beta^-1) for signed stars, with an indispensable fluctuating transverse statistic. Exact repeated separated innovation response reduces to the latter's retained covariance.",
-  "verification": "All-angle conditional identities, rare masks without independence and original private-link variance proof; internal fixture includes 1,760 good-field tilt, 300 all-angle tilt, 440 variance and 28 correlated-mask checks plus exact fourth-moment control.",
+  "started_utc": "2026-12-13T01:15:12Z",
+  "finished_utc": "2026-12-13T01:17:25Z",
+  "base_commit": "21eb9bf6dcded9a889b6ca359f5f7c2f69173bba",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — actual signed Wilson variance and source-local force cancellation",
+  "summary": "Exact compact split and Haar contacts identify the payable part, but the weighted force square survives every nontrivial positive opposite-pair aggregate in the fixed-stencil contact test and on real compact stationary interior fields.",
+  "verification": "Original-force algebra, Laurent-null classification and real arcsine compact fields; fixture verified 47,664 compact stationary links, 11,916 gauge-transformed sites, 160 tangent/Laplacian cases and 588 exact reciprocal-null rows.",
   "blockers": [
-    "Bare innovation error does not pay the original complete physically normalized stress or the connected retained covariance; no assumed independence of exterior fields.",
-    "Unchanged weak-coupling low positive Bohr weight, inverse-5/2 moment, null exclusion and dense common threshold still open."
+    "Actual exterior covariance, retained full calibrated mean and absolute positive Bohr weight remain unpaid.",
+    "No inverse-5/2 moment, physical null exclusion or dense positive threshold."
   ],
-  "next_step": "Test an original-law cancellation or a physical-shell upper on the retained signed variance/mean, not another refinement of the already paid single-link generator.",
+  "next_step": "Pivot from local innovation cancellation to original-law separated connected directional-force or magnetic transfer estimates with both energy legs.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-signed-innovation-generator.md",
-    "continuation/verify-wilson-signed-innovation-generator.mjs"
+    "continuation/2026-12-13-wilson-signed-contact-force-obstruction.md",
+    "continuation/verify-wilson-signed-contact-force-obstruction.mjs"
   ]
 }
