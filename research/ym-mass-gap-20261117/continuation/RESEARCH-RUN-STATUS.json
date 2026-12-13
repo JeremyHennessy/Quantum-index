@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T16:30:13Z",
-  "finished_utc": "2026-12-13T16:37:07Z",
-  "base_commit": "39af3e1bb51843dcbd24cf1a00e30a632847aac5",
+  "started_utc": "2026-12-13T16:45:25Z",
+  "finished_utc": "2026-12-13T16:49:28Z",
+  "base_commit": "263d21f1f821a2d7e1bb2fb698ec7173029525be",
   "disposition": "advance",
-  "priority": "Track B2/B3 — exact rank originality audit and whole-family consequence",
-  "summary": "Strengthened the equal-label all-25-test quarter survivor upper to 1117/1536. At the same invariant grade, ordinary edge powers give zero quotient, and a genuine Frobenius family loses Dq directions relative to characteristic zero.",
-  "verification": "Checked primary graph-join, symbolic-power, arrangement-power and invariant-basis theorems. Proved the full-cut bound by one nested subgraph and an original multigrade characteristic test. Exact sparse coefficients for seven grade/prime-power families, 15246 total original cut columns across both characteristics; reconstructed 22 disjoint pair incidences and four matchings.",
+  "priority": "Track A C/D1 — actual connected Wilson rest-source band, original thermal law",
+  "summary": "Proved connected square-root volume scaling for the complete signed rest band on the interacting strong-coupling cubic torus, retaining the full exterior and Gauss law. The quartic bound reaches the neutral crossover at order g²/Δ.",
+  "verification": "Exact positive two-block denominator and signed bounded quantum insertion, full stopped exterior product and Dobrushin estimates. Verified 300 compact heat ratios, 512 exact stopped trace checks, 875 rational commutator identities and 75 spatial row sums.",
   "blockers": [
-    "Exact all-25-cut rank, angles and unequal-label ceiling remain open.",
-    "The scoped algebraic result is not a physical-energy theorem; worldwide originality and external referee review remain open."
+    "Frequencies below the neutral crossover remain uncontrolled; the bounded midpoint total is not an inverse-5/2 bound.",
+    "Quantitative strong magnetic weakness at fixed spatial spacing does not reach logarithmic coupling, the native moving-cone stress or a continuum mass gap."
   ],
-  "next_step": "Consolidate the selected rank theorem and its characteristic-zero dependencies into the review packet; pivot primary work to a native connected Wilson stress or neutral-sector estimate.",
+  "next_step": "Resolve source-weighted neutral U2 propagation below the crossover on the connected original ensemble or replace Dobrushin by physically normalized relative local control.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-RANK-PRIORITY-ALL-CUT-BOUND-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-rank-priority-bound-2026-12-13.mjs"
+    "continuation/2026-12-13-wilson-connected-rest-band.md",
+    "continuation/verify-wilson-connected-rest-band-2026-12-13.mjs"
   ]
 }
