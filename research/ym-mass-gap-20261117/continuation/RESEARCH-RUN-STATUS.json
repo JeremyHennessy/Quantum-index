@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T11:44:40Z",
-  "finished_utc": "2026-12-13T11:48:39Z",
-  "base_commit": "89ca29992f775f75a337fafc179ec1f5ff3cc74d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — unchanged late scalar covariance in the true checkerboard Gaussian comparator",
-  "summary": "Exact Maxwell Schur elimination with the same retained geometry shows that auxiliary diffusion through the paid short-time scale leaves the entire separated normalized scalar in the late component, beyond any mesh power. Gauge, contact and flat-mode removal do not supply late decay.",
-  "verification": "Actual discrete coboundary and Gaussian quotient; exact semigroup/Wick and uniform spatial heat estimates; 432 original/Schur cross-block comparisons, 144 disjoint-line checks, 2 gauge-null checks, 2 independent heat actions.",
+  "started_utc": "2026-12-13T12:00:00Z",
+  "finished_utc": "2026-12-13T12:02:34Z",
+  "base_commit": "5767d480a5bce17fa2d1b5f2a68996740f5408cf",
+  "disposition": "advance",
+  "priority": "Track B2 — grade-wise simultaneous collision and physical two-chord descent",
+  "summary": "Independently reconstructed the original two-powered-chord descent and replaced a single shared shift with an exact grade-wise row-capacity criterion. A new infinite unequal-carrier common-cutoff family has exact central marginal (2g+1)(95g²+68g+12)/3, 175 at g=1.",
+  "verification": "Height-two quotient contraction, falling-factorial determinant proof, 82,944 full-width tests, 6,470 exact minors, 80 growing fusion enumerations, and closest primary precedence comparison.",
   "blockers": [
-    "This is a genuinely transverse Gaussian falsification, not an interacting compact Wilson estimate or identification with calibrated trace.",
-    "The absolute original interacting late covariance/physical Bohr source weight, inverse-5/2 moment, null exclusion and dense threshold are unpaid."
+    "The exact criterion is for the named two-cluster specialization; its failure does not establish a physical rank defect.",
+    "Full two-chord overlap, adjacent chords, paper-wide review and originality remain open. No physical energy, stress moment or mass-gap claim."
   ],
-  "next_step": "Do not refine the locality-only auxiliary split. Attack a Wilson-specific signed/source-weighted physical inequality, or use the unchanged native two-marker covariance with explicitly non-Gaussian input. Next allocated manuscript pass: adversarial Paper II simultaneous ideal and polynomial descent.",
+  "next_step": "Return to the actual Wilson signed low-band/late-covariance mechanism at the next Track A cycle, not more auxiliary-local estimates. In Paper II the remaining decisive extension is overlap of the two original disjoint leaf chords with the eight spokes.",
   "evidence_paths": [
-    "continuation/2026-12-13-maxwell-checkerboard-retained-late-stress.md",
-    "continuation/verify-maxwell-checkerboard-retained-late-stress.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-GRADEWISE-COLLISION-REFEREE-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-gradewise-collision-referee.mjs"
   ]
 }
