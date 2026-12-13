@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T05:30:28Z",
-  "finished_utc": "2026-12-13T05:36:29Z",
-  "base_commit": "9272566130a5d031d611e9be77c6a8389d249f4e",
-  "disposition": "advance",
-  "priority": "Track B B2 — original ten-cut rank in a growing coupled boundary strip",
-  "summary": "Proved joint endpoint injectivity and exact original ten-range rank at n=6q+4−g for q≥3g+1, using positive beta moments, polynomial jets and separately grounded integral descent. The gridded n=6q+2 boundary was prior work.",
-  "verification": "Compared 1327 literal transvectants with integrated moments in 59 blocks and independently verified 200 exact modular coupled highest-weight blocks. The analytic proof supplies the growing scope; external referee and scientific priority are unverified.",
+  "started_utc": "2026-12-13T05:44:39Z",
+  "finished_utc": "2026-12-13T05:49:05Z",
+  "base_commit": "259e5ec5a6605dc833faa38976fee15ac3ec5f92",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — compact Wilson angular cancellation versus null exclusion",
+  "summary": "In the actual weak-coupling-then-mesh compact Wilson limit at fixed physical box, the averaged harmonic cross term is contact but the ordinary zero-spatial electric Wick block gives an exact positive scalar atom at a primitive null momentum.",
+  "verification": "Checked 1372 exact harmonic Grams, 1072 separated original-circle cases, 11023 integer momentum and 512 collinear vertex controls, and the physical residue at nine meshes. This is an ordered-limit bare action, not a calibrated stress or finite-beta spectrum.",
   "blockers": [
-    "No higher strip, additional leaf chord, all-cut linear rank, or uniform frame established.",
-    "This is representation-space rank, not a physical energy or stress-trace bound."
+    "Uniformity at logarithmic coupling, the fully normalized stress, the ordered infinite-volume null exclusion, and the inverse-5/2 moment remain unproved.",
+    "The atom is finite-volume and exact-mesh precursor lies on the spacelike side."
   ],
-  "next_step": "Referee the positive orthogonality and Vandermonde steps in the consolidated Paper II proof, preserving original-space collision hypotheses; return next cycle to the actual normalized Wilson infrared source.",
+  "next_step": "Seek a source-weighted estimate with the prescribed coupling and size order that bounds or separates the surviving ordinary zero-spatial block and the interacting neutral part; do not optimize the fixed-box coefficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-GROWING-CHORD-STRIP-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-growing-chord-strip.mjs"
+    "continuation/2026-12-13-wilson-toron-zero-spatial-line.md",
+    "continuation/verify-wilson-toron-zero-spatial-line.mjs"
   ]
 }
