@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T15:45:21Z",
-  "finished_utc": "2026-12-13T15:50:17Z",
-  "base_commit": "57b2c7dd387620791af2f199d2dab9878ffd2774",
+  "started_utc": "2026-12-13T16:00:41Z",
+  "finished_utc": "2026-12-13T16:06:30Z",
+  "base_commit": "d099a358e7bf944616fa1a859352f0cf191d163b",
   "disposition": "advance",
-  "priority": "Track A C/D1 — second-order mixed zero-first-order Wilson sector",
-  "summary": "Proved exact blocks of size at most three in every original homogeneous monomer shell. Rational reconstruction gives polynomial separation for distinct roots and an inverse-5/2 physical-frequency debit after two exact spectral continuations. Repeated-root groups are not relabeled as separated.",
-  "verification": "Complete two-step arithmetic and reflection proof, algebraic-integer norm separation and source-weighted Riesz comparison. Checked 3013 occupied shells, 28271 monomers, 115492 actual intermediate paths and 50 Wigner products; exact genuine coupled 468 and mixed-parity 504 matrices.",
+  "priority": "Track B2 — actual adjacent eleven-cut quarter rank and manuscript priority",
+  "summary": "Proved the exact limiting adjacent eleven-cut survivor fraction 1117/1536 for the inclusive quarter cutoff in all residue classes, with an exact growing finite range and an explicit quadratic rank deficit outside it.",
+  "verification": "Opposite triangular strip proof at the powered P0 component; original generic-triple injection and cutoff monotonicity check. Verified 18679492 integer strips and 1992 exact minors; directly assembled the 10920 unproved-weight columns of 35 selected finite specializations. Previously proved P1 and invariant pre-central ranges reused.",
   "blockers": [
-    "Repeated second-order root groups and the ultrasoft high thermal remainder remain open at fixed coupling.",
-    "Finite ordered homogeneous graph and weak magnetic ratio are not a native connected stress bound or physical continuum mass gap."
+    "Exact finite rank across all five offset classes is not proved, though selected complete slices agree.",
+    "This result does not cover all 25 cuts, physical energies, the open continuum mass gap, worldwide originality or external referee clearance."
   ],
-  "next_step": "Resolve an actual repeated-root group or a connected counterpart at native parameters rather than another isolated coefficient.",
+  "next_step": "Consolidate Paper II's central exact formulas and compare their theorem-level hypotheses with the closest moving degree/powered-cut literature; pursue a new exact finite strip argument only if it materially changes the standalone theorem.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-zero-slope-three-blocks.md",
-    "continuation/verify-wilson-zero-slope-three-blocks.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-QUARTER-EXTREMES-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-quarter-extremes-2026-12-13.mjs"
   ]
 }
