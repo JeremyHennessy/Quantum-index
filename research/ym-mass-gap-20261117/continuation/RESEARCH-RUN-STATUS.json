@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T02:15:54Z",
-  "finished_utc": "2026-12-13T02:18:47Z",
-  "base_commit": "e801c7898543347465d1f637d03d56f482986c15",
+  "started_utc": "2026-12-13T02:29:34Z",
+  "finished_utc": "2026-12-13T02:32:33Z",
+  "base_commit": "193a0b93425a1fbe1a963e7ecfb0dbd81bf3c9d2",
   "disposition": "advance",
-  "priority": "Track B B2 — actual eight-spoke intersection below the stable rank threshold",
-  "summary": "Proved that any surplus two-star overlap requires all eight physical spokes, and bounded its dimension through one injective divided-column map. The cubic leading eight-spoke rank is exact at n=5q+O(1).",
-  "verification": "Reviewed the characteristic-zero pole bookkeeping, original slot divisibility and fusion count; 4,186 exact six-slot multiplicities, 12,831 support margins and 7,280 finite derivative cases. No external referee.",
+  "priority": "Track A C/D1 — complete mixed signed bare time-cycle innovations at the original isotropic step",
+  "summary": "Controlled one- and two-site magnetic/temporal conditional pairings exponentially across the original time ring, proved a low-momentum waveform floor and a genuine high-difference magnetic lower using the same-period Nyquist mark.",
+  "verification": "Verified exact conditional factorization and cluster-switch involution, thermal orientation and original normalization; 239,616 incidence, 44,076 signed Fourier, 15 exact two-site replica, and 198 finite-ring Nyquist checks. No external referee.",
   "blockers": [
-    "Exact surplus and comparison of injective leaf images at n=5q+3 are unresolved.",
-    "Does not give the localized-overload, larger cut, frame or energy ranks. Manuscript originality unresolved, readiness B; no change to mass gap."
+    "The retained exterior-mean covariance survives; no homogeneous ambient physical decay or low-frequency upper.",
+    "The specified signed bare mark is not yet the full calibrated stress; inverse-5/2 moment and common gap remain open."
   ],
-  "next_step": "Compare actual leaf images at n=5q+3 by their joint diagonals and X/Y symmetry; continue Track A homogeneous two-marker magnetic propagation.",
+  "next_step": "Pay the actual covariance of both exterior-conditioned means for the calibrated source rather than refining the already exponentially small separated innovation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-DOUBLE-STAR-DEFECT-ENVELOPE-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-double-star-defect-envelope.mjs"
+    "continuation/2026-12-13-wilson-mixed-face-time-innovation.md",
+    "continuation/verify-wilson-mixed-face-time-innovation.mjs"
   ]
 }
