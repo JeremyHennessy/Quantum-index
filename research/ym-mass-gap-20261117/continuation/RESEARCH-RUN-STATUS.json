@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T21:30:08.207Z",
-  "finished_utc": "2026-12-13T21:34:29.545Z",
-  "base_commit": "6075aa73843d4aedee4aef0272a21b7d5de06774",
-  "disposition": "advance",
-  "priority": "Track B2: actual adjacent eleven-cut survivor rank with two varying labels",
-  "summary": "Proved the simultaneous two-label Euler count with the stated central debit and a genuine cubic wall in the two-variable quarter limit. Raising both labels by 10% gives 159089/209344, not the sum of the one-label corrections.",
-  "verification": "Original polynomial lift and two-prime detection; corrected the low-strip row for larger untouched lift. Exact four-sector bracket rank, independent triangle comparison, 87 primary and nine alternate coefficient matrices; theorem-level primary-source checks. Internal only.",
+  "started_utc": "2026-12-13T21:44:27.254Z",
+  "finished_utc": "2026-12-13T21:47:18.709Z",
+  "base_commit": "dd319ec64f5c74d45e0fab97c155b2f5b6670bda",
+  "disposition": "falsified",
+  "priority": "C/D1: full Wilson rest weight at small frequency after bridge reconnection",
+  "summary": "All three actual magnetic couplings stay equal and fixed, yet exact excited pairs on the three-face graph have gaps of order Λ^-3 and positive limiting original Gibbs rest weights. The old coefficients can stay fixed after the initial crossing. Angular-preserving source weight survives through mixing of actual states.",
+  "verification": "Old exact Gauss crossing and distinct magnetic slopes; independent normalized Haar tangent calculation; nested full and old-doublet Feshbach estimates with all-energy Gibbs dominated convergence. Eight radial checks in two truncations, 24 tuned and 120 fixed-old finite controls. Internal only.",
   "blockers": [
-    "Remaining debited grades and other unequal/original all-25 ranks are unresolved.",
-    "No physical low-energy control, complete independent manuscript review or worldwide scientific priority."
+    "The electric bridge ratio is unbounded. The counterexample does not cover uniformly comparable coefficients, simultaneous isotropic refinement or the complete calibrated annular stress.",
+    "No native inverse-5/2 moment, null exclusion, or dense-family continuum threshold."
   ],
-  "next_step": "Resume Track A source-weighted Wilson low-frequency analysis. For Track B, consolidate and adversarially review the simultaneous original two-chord argument as one proof packet.",
+  "next_step": "Pivot to a source-specific low-weight inequality at comparable electric coefficients, or find an actual comparable-coupling resonance that disproves it.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TWO-RAISED-LEAVES-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-two-raised-leaves-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2130.md"
+    "continuation/2026-12-13-wilson-heavy-bridge-fixed-magnetic-crossing.md",
+    "continuation/verify-wilson-heavy-bridge-fixed-magnetic-crossing-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2145.md"
   ]
 }
