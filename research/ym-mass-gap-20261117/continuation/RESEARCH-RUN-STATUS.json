@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T06:15:25Z",
-  "finished_utc": "2026-12-13T06:18:24Z",
-  "base_commit": "8fdd67b3c7b048e6098463eeac91a75940662e5c",
+  "started_utc": "2026-12-13T06:30:21Z",
+  "finished_utc": "2026-12-13T06:36:05Z",
+  "base_commit": "27ce8932f71a36808e992023138292541d436b98",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual raw winding-conditioned neutral source means at logarithmic coupling",
-  "summary": "Proved superpolynomial suppression of the exact covariance contribution of raw rooted winding data in the actual logarithmic compact Wilson law, including polynomially normalized original source packets. The weak-first raw-winding floor fails to transfer.",
-  "verification": "Checked 1147680 cubical incidences on 12 torus geometries, the full character series, 25 rare-event mixture cases and the inherited six-orientation contrast. Conditional source bound follows from pointwise density and Bayes, not a simulation.",
+  "priority": "Track B B2 — hereditary original chord syzygies and theorem-level priority audit",
+  "summary": "Proved exact ranks and signed survivor characters for each ten-cut subfamily missing any spoke or the chord at n at least 5q+4. All possible excess relations require the nine-edge chord core; the center cut adds none. Published algebra and abstract exactness theorems are credited and distinguished.",
+  "verification": "Reconstructed the actual local links, invariant and height-one descent assumptions. Checked all 1,024 subfamilies, 31,744 simplex incidences and 90 literal raising maps. Original-polynomial modular lower ranks independently matched both n=19 Ya-omission parity sectors, 1,041 and 1,021; the all-grade upper is analytic.",
   "blockers": [
-    "Other retained exterior means, genuinely coarse holonomies and the absolute original normalized low Bohr weight remain open.",
-    "No bound on the first inverse-5/2 moment or continuum threshold follows."
+    "The complete nine-edge core in the lower strip, full 25-cut linear quotient, external referee and scientific priority remain open.",
+    "No physical stress moment, spectral gap or common threshold follows."
   ],
-  "next_step": "Test the coupling of genuinely coarse coherent fields to the unchanged full normalized Wilson source. Do not widen raw winding screening or discard surviving scalar covariance.",
+  "next_step": "Keep Track A primary. For Paper II consolidate the integral-descent lemma and challenge the full nine-edge core rather than rechecking known subfamilies.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-raw-winding-mean-screen.md",
-    "continuation/verify-wilson-raw-winding-mean-screen.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-HEREDITARY-CHORD-SYZYGY-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-hereditary-chord.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-hereditary-parity.mjs"
   ]
 }
