@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T19:00:38.542Z",
-  "finished_utc": "2026-12-13T19:05:52.823Z",
-  "base_commit": "b1bcc96816e1e3bfb97e9951530c27b74a96e53d",
+  "started_utc": "2026-12-13T19:15:23.137Z",
+  "finished_utc": "2026-12-13T19:18:49.069Z",
+  "base_commit": "8bf2d82f8dd54e0264855339763e62847525224c",
   "disposition": "advance",
-  "priority": "Track B2: exact adjacent eleven-cut rank with one genuinely unequal spectator",
-  "summary": "Extended the original adjacent graph to five equal carriers and one taller untouched leaf: lifted the remaining unequal pole cancellation, paid both central primary components within the exact range, retained the finite-grade center-swap debit, and obtained a strictly increasing explicit quarter-ray survivor fraction.",
-  "verification": "Original polynomial descent and orientation proof. Separately checked 1,890 exact degree-margin cases, 608 triangle/composition checks, 546 original bracket columns in four characters, 17 specialized derivative matrices with 5,828 independent columns, and the rational derivative. Internal only; prior weighted invariant and determinant work credited.",
+  "priority": "Track A: original-period quantitative debit after reconnecting actual Wilson regions",
+  "summary": "Stitched exact regional charges to the full stopped Wilson charge. Proved an ambient connected commutator estimate with theta times square root of actual reconnecting face density, retaining all signed rest terms and both original thermal legs. A bounded box tiling supplies a density gain for the fully active torus at the same admitted exponential rate.",
+  "verification": "Verified domain, colored local support and original Gauss-connected covariance proof. Independently executed 168 rational coefficient identities, 54 nonzero residual cases, 42 vanishing cases, 36 concrete torus classifications, and 216 rescaled floor checks. Internal only.",
   "blockers": [
-    "Unequal shared chord endpoint, exact rank in all five debited finite quarter classes, and the full 25-cut system remain open.",
-    "No transfer-energy or physical source implication. Scientific priority and separate full referee remain open; readiness B and frozen manuscript unchanged."
+    "Positive bridge density still has a true inverse-frequency loss; the physical low-frequency power is not established.",
+    "The ordered strong-coupling rest regulator does not establish continuum trace normalization, inverse-5/2 moment, or the dense common gap."
   ],
-  "next_step": "Track A: test positive-band interference of genuine magnetic link overlaps in the original Gibbs law, or pivot from charge separation. Track B: test an unequal shared chord endpoint rather than another finite fit.",
+  "next_step": "Consider source weight below the density-weighted floor or pivot from the approximate-charge mechanism; do not optimize the exponential stopping constant. Advance Paper I priority comparison separately.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-ADJACENT-ELEVEN-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-unequal-adjacent-eleven-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1900.md"
+    "continuation/2026-12-13-wilson-defect-density-rest-band.md",
+    "continuation/verify-wilson-defect-density-rest-band-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1915.md"
   ]
 }
