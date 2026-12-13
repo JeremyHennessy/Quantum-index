@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: exact adjacent-cut characters and finite-grade debit
+
+[Four-sector companion](PAPER-II-ADJACENT-FOUR-SECTORS-2026-12-13.md) credits HMSV 0710.5916 §2.1 and 0909.3230 §2 for the signed ambient action and standard brackets. Earlier matching relation and full-cut equidistribution packets already pay the leading multiplicity. The present exact signed chain evaluates the selected moving-power rank within each character; the central-swap-equivariant specialization, not the unsigned ambient decomposition, proves the quadratic ordering through the debited residues. Do not promote this direct consequence to a separate priority claim.
+
 ### December 13: homogeneous two-site frequency comparison
 
 [Exact scope and hard-defect check](PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md) credits Birman–Solomyak and the pure-point Parseval proof of Bach–ter Elst–Rehberg Prop. 2.4. Draper–Gupta Eq. (47c) provides projector seam geometry; Liang–Qian Theorem 1 and Fang–Tong Theorems 1–2 are true high-flux low-state dynamical comparisons. The Dec 6 original-clock and Dec 9 full native-source hybrid are also earlier internal results. The direct balanced deduction has no standalone originality claim; the distinct question is the actual original-period repeated proper-color defect input. Hard-cut window and zero-atom controls delimit its applicability. Readiness B.

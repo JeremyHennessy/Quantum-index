@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T17:44:46.111Z",
-  "finished_utc": "2026-12-13T17:49:54.091Z",
-  "base_commit": "9496a1b3887cd4ded80757085d82a99c6ab2479a",
+  "started_utc": "2026-12-13T18:00:42.222Z",
+  "finished_utc": "2026-12-13T18:09:24.997Z",
+  "base_commit": "067751ea61c7ca892ab23f043b72d664f817bf28",
   "disposition": "advance",
-  "priority": "C/D1: complete signed connected Wilson rest band below quadratic crossover",
-  "summary": "A stopped all-order local charge with uniform factorial coefficient bounds and an explicit exponential-in-support actual Gauss Gibbs covariance cost extends the connected quartic signed rest band from a quadratic to an exponentially small frequency floor at fixed weak-magnetic regulator.",
-  "verification": "Exact finite commutator, scalar majorant and full exterior-covariance derivation; 50 block and 56 coefficient checks, 178 stopped identities in exact arithmetic, 50 independent product conjugations, 12720 binomial and 20 optimal-cutoff checks. Internal, no external referee or continuum inference.",
+  "priority": "Track B2: adjacent eleven-cut exact symmetry characters and scope audit",
+  "summary": "Computed all four exact carrier-swap survivor dimensions for the actual adjacent eleven-cut graph in its exact total-rank regime. An involution-preserving specialization splits the finite-grade debit and proves the parity reversal of the two middle symmetry sectors across every eventual quarter residue, without claiming exact finite rank in the debited range.",
+  "verification": "Analytic oriented matching complex and explicit SU(2) characters; 64 independent exact weight-trace tables, 1445 actual residue weight strips (5227467 monomial positions), 296 correction-dominated ordering checks, and four independent original-grade modular projected ranks at n=13 q=1. Internal only; published ambient tools credited; frozen manuscript and readiness B unchanged.",
   "blockers": [
-    "No frequency law or upper below the exponentially small floor.",
-    "Weak magnetic ordered fixed spatial regulator has not been bridged to logarithmic coupling, fixed physical separation or the calibrated complete stress.",
-    "Correlated physical exterior, inverse-5/2 moment and dense-family common threshold remain open."
+    "Actual full-25 moving rank and exact extra-central multiplicities in the five finite quarter offsets are unresolved.",
+    "No physical transfer or source overlap follows from the carrier symmetry ranks; worldwide priority is not established.",
+    "Primary normalized continuum stress inverse moment and dense-family threshold remain open."
   ],
-  "next_step": "Use source-specific control of the residual ultra-soft positive weight or transfer the signed local charge mechanism to a genuinely normalized physical-scale observable; do not optimize the tiny exponential constant or reuse short-score clipping.",
+  "next_step": "Track A: target the actual ultra-soft source weight below the previous exponential cutoff or an interacting signed normalized estimate at the physical scale. Track B: resolve additional genuine relation exhaustion or seek closer prior result, not another numerical sector table.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-connected-exponential-rest-band.md",
-    "continuation/verify-wilson-connected-exponential-rest-band-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1745.md"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-FOUR-SECTORS-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-four-sectors-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1800.md"
   ]
 }
