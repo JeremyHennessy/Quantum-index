@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T07:29:49Z",
-  "finished_utc": "2026-12-13T07:35:29Z",
-  "base_commit": "2b04db816b7f818842b055c4e4fb56ab39249b6b",
+  "started_utc": "2026-12-13T07:45:17Z",
+  "finished_utc": "2026-12-13T07:48:18Z",
+  "base_commit": "899399e943c0472fba18ccfcb141c94c31121d85",
   "disposition": "advance",
-  "priority": "Track B B2 — exact original-space chord descent with augmented collision projectors",
-  "summary": "Raised the merged-pole allowance by the unused dimensions of the actual star, using an integral extension of each external projector. Established a growing unequal family at the new cap and closed the previously arithmetic-only chord fixture in a general theorem.",
-  "verification": "Reconstructed the unit minor by binary apolarity and checked both projection-specific original reassignments. Verified 359 formal collision systems and their sharp next jets, 100 shifted grades, and original bracket ranks at two point sets for five cases.",
+  "priority": "Track A C/D1 — same-period two-slice signed coarse Wilson measurement",
+  "summary": "Derived the configuration-dependent leading electric withdrawal and finite ordering term for two actual gauge-aligned flowed slices. Proved that any positive Wilson flow produces a nonconstant contact and naive scalar centering diverges in a genuine bounded positive physical Bohr band. Corrected mark has a two-leg original-period fixed-graph bound.",
+  "verification": "Two independent operator/product-rule derivations, compact central-field Hessian trace comparison, and replay of 1,024 clock, 3,600 spherical ordering and five explicit nonflat contact tests.",
   "blockers": [
-    "Beyond the augmented cap, actual coefficients or a different method are required; the lower full chord core and all-cut linear range remain open.",
-    "This is an internal manuscript result, not external priority review or a physical mass-gap estimate."
+    "No fixed-physical spatial uniformity, original pinned stress substitution, or absolute near-null interacting upper follows.",
+    "The original exterior covariance, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Return to Track A: test an actual same-period gauge-covariant signed electric–magnetic source with physical time support. For Paper II consolidate the augmented criterion and prioritize the central original-range theorem over repeating isolated finite labels.",
+  "next_step": "Quantify the corrected joint mark's actual overlap with the original physically normalized Wilson stencil under fixed spatial refinement; preserve both thermal ends and use a Wilson source-specific covariance inequality.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-AUGMENTED-COLLISION-PROJECTORS-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-augmented-collision-projectors.mjs"
+    "continuation/2026-12-13-wilson-flowed-electric-contact.md",
+    "continuation/verify-wilson-flowed-electric-contact.mjs"
   ]
 }
