@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T11:15:38Z",
-  "finished_utc": "2026-12-13T11:18:34Z",
-  "base_commit": "b2257fedd30f246a79f955cdbdd588c98e031150",
+  "started_utc": "2026-12-13T11:30:52Z",
+  "finished_utc": "2026-12-13T11:34:31Z",
+  "base_commit": "7d0bd5dd77eac7fbb563f742831f64361f622d59",
   "disposition": "advance",
-  "priority": "Track A C/D1 — genuine shared-edge magnetic relative propagation",
-  "summary": "Computed all actual shared-edge fusion weights for the high balanced class inputs and proved that a low common-color window carries their original magnetic whole-step output despite rare incoming weight. Separate class projection retains only O(1/n) in norm at fixed couplings.",
-  "verification": "Actual Gauss-reduced Haar matrix orthogonality, coherent block comparison, and 10,201 dimension counts, 154 independent one-/two-step Haar radial quadratures, 35 sharp-ratio, 245 tail, 35 direct magnetic angular checks.",
+  "priority": "Track B1 — literal thermal-action insertions at original Wilson seams",
+  "summary": "Reconstructed the all-window mixed derivative and pressure dependencies and extended the bound to actual edited Wilson plaquette-action polynomials. Shared faces and asymmetric adjacent spatial endpoint charges are handled without substituting a different period or denominator. A frustrated compact fiber disproves a uniform conditional mark budget.",
+  "verification": "Ordered chord/score derivative and actual combined pressure proof; 126 independent shared-face Fourier comparisons, 6 coupling-slope checks, 6 exact-moment countercontrols, 13,878 chord-power checks and 144 exact asymmetric endpoint cycles.",
   "blockers": [
-    "Declared magnetically dressed high class trial inputs are not the calibrated scalar stress.",
-    "No source weight on the native physical Bohr window, original late covariance bound, inverse-5/2 moment, null exclusion or physical threshold."
+    "Finite-regulator absolute bound, not a spacetime-calibrated scalar stress or normalized marked ratio.",
+    "Independent full manuscript referee and scientific priority unresolved. Surviving interacting physical stress weight, inverse-5/2 moment and gap remain open."
   ],
-  "next_step": "Use the actual joint low shared-edge channel only if the complete normalized source can be represented and controlled there; otherwise pivot to the original exterior late covariance.",
+  "next_step": "Return to Track A's actual normalized source or unchanged retained late covariance. On the next manuscript audit compare the complete Paper II simultaneous ideal and polynomial descent, not another absolute seam variant.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-shared-edge-relative-propagation.md",
-    "continuation/verify-wilson-shared-edge-relative-propagation.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-THERMAL-MARKED-ORIGINAL-PERIOD-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-thermal-marked-original-period.mjs"
   ]
 }
