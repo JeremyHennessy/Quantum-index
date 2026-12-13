@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T11:30:52Z",
-  "finished_utc": "2026-12-13T11:34:31Z",
-  "base_commit": "7d0bd5dd77eac7fbb563f742831f64361f622d59",
-  "disposition": "advance",
-  "priority": "Track B1 — literal thermal-action insertions at original Wilson seams",
-  "summary": "Reconstructed the all-window mixed derivative and pressure dependencies and extended the bound to actual edited Wilson plaquette-action polynomials. Shared faces and asymmetric adjacent spatial endpoint charges are handled without substituting a different period or denominator. A frustrated compact fiber disproves a uniform conditional mark budget.",
-  "verification": "Ordered chord/score derivative and actual combined pressure proof; 126 independent shared-face Fourier comparisons, 6 coupling-slope checks, 6 exact-moment countercontrols, 13,878 chord-power checks and 144 exact asymmetric endpoint cycles.",
+  "started_utc": "2026-12-13T11:44:40Z",
+  "finished_utc": "2026-12-13T11:48:39Z",
+  "base_commit": "89ca29992f775f75a337fafc179ec1f5ff3cc74d",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — unchanged late scalar covariance in the true checkerboard Gaussian comparator",
+  "summary": "Exact Maxwell Schur elimination with the same retained geometry shows that auxiliary diffusion through the paid short-time scale leaves the entire separated normalized scalar in the late component, beyond any mesh power. Gauge, contact and flat-mode removal do not supply late decay.",
+  "verification": "Actual discrete coboundary and Gaussian quotient; exact semigroup/Wick and uniform spatial heat estimates; 432 original/Schur cross-block comparisons, 144 disjoint-line checks, 2 gauge-null checks, 2 independent heat actions.",
   "blockers": [
-    "Finite-regulator absolute bound, not a spacetime-calibrated scalar stress or normalized marked ratio.",
-    "Independent full manuscript referee and scientific priority unresolved. Surviving interacting physical stress weight, inverse-5/2 moment and gap remain open."
+    "This is a genuinely transverse Gaussian falsification, not an interacting compact Wilson estimate or identification with calibrated trace.",
+    "The absolute original interacting late covariance/physical Bohr source weight, inverse-5/2 moment, null exclusion and dense threshold are unpaid."
   ],
-  "next_step": "Return to Track A's actual normalized source or unchanged retained late covariance. On the next manuscript audit compare the complete Paper II simultaneous ideal and polynomial descent, not another absolute seam variant.",
+  "next_step": "Do not refine the locality-only auxiliary split. Attack a Wilson-specific signed/source-weighted physical inequality, or use the unchanged native two-marker covariance with explicitly non-Gaussian input. Next allocated manuscript pass: adversarial Paper II simultaneous ideal and polynomial descent.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-THERMAL-MARKED-ORIGINAL-PERIOD-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-thermal-marked-original-period.mjs"
+    "continuation/2026-12-13-maxwell-checkerboard-retained-late-stress.md",
+    "continuation/verify-maxwell-checkerboard-retained-late-stress.mjs"
   ]
 }
