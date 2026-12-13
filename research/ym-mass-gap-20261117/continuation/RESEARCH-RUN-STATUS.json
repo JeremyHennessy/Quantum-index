@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T12:14:59Z",
-  "finished_utc": "2026-12-13T12:17:55Z",
-  "base_commit": "929db6f2c9d6e9ef2aabe26f78430224fc25bbd8",
+  "started_utc": "2026-12-13T12:29:44Z",
+  "finished_utc": "2026-12-13T12:33:37Z",
+  "base_commit": "15342f80c332b6a3ed68934cbd3425781db66fd7",
   "disposition": "advance",
-  "priority": "Track A D1 — interacting weak-magnetic suppression of physical rest-source transitions",
-  "summary": "Proved a full original-Gibbs low-frequency weight bound of fourth order in the magnetic perturbation for the exact ordered Wilson rest cell across all common electric energies. A scalar first-order block gives sixth order; the virtual intercluster operator and genuine shared-edge resonance are identified.",
-  "verification": "Exact spectral subspace debit, uniform resolvent remainder with the unbounded kinetic operator handled on its domain, exact two-square Gauss/fusion fixtures, 120 finite diagonalizations and 480 Gibbs band checks.",
+  "priority": "Track B2 — physical two-chord overlap, localization and exact rank debit",
+  "summary": "Proved the common physical two-chord range injects modulo the eight spokes for n≥6q+4, gave an exact localized nonnegative eleven-cut debit, and certified four new exact physical ranks including 1,189 at (16,2). The ordinary disjoint collision carries no defect.",
+  "verification": "Actual invariant central divisibility, two independent local Smith decompositions, tensor rectangle contraction, 390 integer minors, 23,716 rectangles and four original polynomial lower certificates attaining the analytic upper.",
   "blockers": [
-    "Global magnetic norm small relative to electric spacing is volume-dependent and excludes the native interacting continuum limit.",
-    "Rest cell and unweighted sub-spacing band do not control the complete calibrated moving-cone stress, inverse-5/2 moment, null exclusion or common gap."
+    "The residual multigrade defect is controlled only away from the full leaf diagonal and affine zero-spinor supports, not abolished.",
+    "Adjacent chords, all-25 rank, full independent referee and originality open. No physical energy or mass-gap inference."
   ],
-  "next_step": "Try to localize the virtual cost at genuine physical coupling without comparing auxiliary kinetic labels with actual energies. Do not count derivatives or retiming as an upper on the unchanged normalized stress.",
+  "next_step": "For Paper II prove a physical multigrade or annihilator bound for the full-diagonal defect; stop repeating ordinary two-cluster tests. For Track A return to source-local physical virtual cost or unchanged interacting low-band weight.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-rest-kinetic-cluster-selection.md",
-    "continuation/verify-wilson-rest-kinetic-cluster-selection.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TWO-CHORD-PHYSICAL-DEFECT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-two-chord-physical-defect.mjs"
   ]
 }
