@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T03:14:23Z",
-  "finished_utc": "2026-12-13T03:18:29Z",
-  "base_commit": "b81bfaf07216e9d6f8762ac353cf729324117a83",
+  "started_utc": "2026-12-13T03:29:43Z",
+  "finished_utc": "2026-12-13T03:34:13Z",
+  "base_commit": "b0ac8d22ba8bcfe0742d1f463afa77da4f6a038f",
   "disposition": "advance",
-  "priority": "Track A C/D1 — explicit finite color source on the true retained exterior and positive spatial cut",
-  "summary": "Constructed a gauge-invariant normalized stress representative with logarithmically many exterior links per summand and quadratic-logarithmic color. Proved arbitrary mesh-precision preservation of the actual spatial-cut norm and all bounded original-period transfer windows in time and space.",
-  "verification": "Verified multi-trajectory free-halo error, local quantitative analyticity, uniform central filtering and reflected geometry; 456,192 incidence, 557 multiplier, 2,091 fusion and 448 thermal exponent fixture cases. No external referee.",
+  "priority": "Track B B2 — growing exact double-star rank and adjacent rational defect bound",
+  "summary": "Converted higher center jets to a rational shift equation and combined all three original leaf orders. Proved exact eight-cut ranks in a growing lower interval, completed both extra lines, and bounded adjacent rational-line defects.",
+  "verification": "13,654 exact shift identities, 1,712 overdetermined and 856 critical pencils, 126 rounding checks, full-rank finite necessary systems, and independent original ranks 540 and 1,280 at the bottom grades. No external referee.",
   "blockers": [
-    "The surviving spatial response of the retained color polynomial is not bounded at long physical distance.",
-    "No uncut inverse-5/2 moment, physical null exclusion, or dense common threshold follows."
+    "Outside the proved interval the actual defect, chord intersection and localized-overload rank remain open.",
+    "This is an original-cut rank theorem, not a physical spectral estimate; external priority and manuscript verification remain open."
   ],
-  "next_step": "Use the explicit finite-color support to test genuine magnetic evolution and source-weighted spatial propagation of retained neutral channels, without removing common hot legs.",
+  "next_step": "Test whether actual pair classes survive on q=3δ using the filtered residual dimension bound, or close a separately qualified central chord case.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-exterior-polylog-color.md",
-    "continuation/verify-wilson-exterior-polylog-color.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-HIGHER-CENTER-JET-RANGE-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-higher-center-jet-range.mjs"
   ]
 }
