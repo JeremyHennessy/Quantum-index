@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: exact short-time bridge obstacle and direct vacuum precedent
+
+[Connected-score audit](PAPER-I-SHORT-BRIDGE-SCORE-PRIORITY-2026-12-13.md) credits Fegan’s SU(2) theta kernel, the Nowak–Sjögren–Szarek sphere heat bound, and Draper–Gupta’s Eq. (47c) two-kernel seam. The qualitative ordered fixed-mesh vacuum gap at sufficiently weak magnetic ratio follows directly by grouping outgoing links and applying Yarotsky Thm. 1 on the full rotor space before gauge restriction. The complete original finite-period rest Bohr weight and the sharp normalized single-link score instability are distinct; the center-flip/positive-parity witness lives in the actual conditioned Wilson law and diagnoses the cost of a uniform bounded-operator approach. No general priority or continuum claim.
+
 ### December 13: ordinary versus separate edge powers
 
 [The exact nonimplication audit](PAPER-II-RANK-PRIORITY-ALL-CUT-BOUND-2026-12-13.md) checks Kumar–Sarkar Thm. 4.13 for the actual graph join, Ene–Herzog Thm. 3.3 for ordinary/symbolic comparisons, Ardila–Postnikov Props. 4.12–4.15/Thm. 4.17 for linear arrangement powers, and the known bracket/Cox presentations. The ordinary quotient kills the actual invariant grade; the distinct moving generator-power quotient does not. Classical binary minors and Frobenius can account for a restricted three-family characteristic drop, but no such theorem evaluates the overall characteristic-zero moving rank. The new full-family upper is a direct consequence of the selected graph, not another priority claim. Paper I's seam prerequisites remain established; the actual repeated original-period signed source comparison is separate. Readiness B.
