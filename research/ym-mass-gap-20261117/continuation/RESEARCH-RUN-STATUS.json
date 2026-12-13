@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T16:00:41Z",
-  "finished_utc": "2026-12-13T16:06:30Z",
-  "base_commit": "d099a358e7bf944616fa1a859352f0cf191d163b",
+  "started_utc": "2026-12-13T16:15:55Z",
+  "finished_utc": "2026-12-13T16:19:44Z",
+  "base_commit": "4dcd6591a6a068a6c218ab16cf61a8bde3bb1c72",
   "disposition": "advance",
-  "priority": "Track B2 — actual adjacent eleven-cut quarter rank and manuscript priority",
-  "summary": "Proved the exact limiting adjacent eleven-cut survivor fraction 1117/1536 for the inclusive quarter cutoff in all residue classes, with an exact growing finite range and an explicit quadratic rank deficit outside it.",
-  "verification": "Opposite triangular strip proof at the powered P0 component; original generic-triple injection and cutoff monotonicity check. Verified 18679492 integer strips and 1992 exact minors; directly assembled the 10920 unproved-weight columns of 35 selected finite specializations. Previously proved P1 and invariant pre-central ranges reused.",
+  "priority": "Track A C/D1 — true inverse-frequency weight of the zero-slope Wilson sector",
+  "summary": "Proved the actual separated zero-slope contribution has a strictly positive convergent linear coefficient at the original Gibbs period. Center parity removes it for same-parity pairs, giving cubic suppression. Exact catalogue found no same-reflection repeated root in the declared 7,792 shells.",
+  "verification": "Exact two polar frame reductions, uniform Gibbs domination, and parity-odd third coefficient with actual dimer debit. Compared 613964 scalar pairs and 20731 modular polynomial pairs with rational resolution. Nine independent Wigner products verify positive mixed-parity 504 witness and exact physical second-order frequency.",
   "blockers": [
-    "Exact finite rank across all five offset classes is not proved, though selected complete slices agree.",
-    "This result does not cover all 25 cuts, physical energies, the open continuum mass gap, worldwide originality or external referee clearance."
+    "Repeated groups, if present beyond the exact finite catalogue, and the hotter ultrasoft remainder are not controlled.",
+    "The finite two-square ordered weak-magnetism result is not a native physical-scale source estimate, continuum inverse moment or mass gap."
   ],
-  "next_step": "Consolidate Paper II's central exact formulas and compare their theorem-level hypotheses with the closest moving degree/powered-cut literature; pursue a new exact finite strip argument only if it materially changes the standalone theorem.",
+  "next_step": "Pivot from isolated weak-coupling coefficients to an actually connected Wilson source estimate at growing volume or fixed physical separation; preserve original thermal endpoint weights and normalized source.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-QUARTER-EXTREMES-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-quarter-extremes-2026-12-13.mjs"
+    "continuation/2026-12-13-wilson-zero-slope-leading-weight.md",
+    "continuation/verify-wilson-zero-slope-leading-weight-2026-12-13.mjs"
   ]
 }
