@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T14:14:34Z",
-  "finished_utc": "2026-12-13T14:18:03Z",
-  "base_commit": "23df839dede13a264c53202b3e9495a31e8b9873",
+  "started_utc": "2026-12-13T14:30:30Z",
+  "finished_utc": "2026-12-13T14:38:21Z",
+  "base_commit": "9bf6b30a8ad346631c7b52b506273c812f6ba14e",
   "disposition": "advance",
-  "priority": "Track A C/D1 — homogeneous compact-Wilson quartic rest weight, beyond the tuned boundary control",
-  "summary": "Proved a positive quartic-weight band for the complete original rest source with every electric weight equal and both magnetic faces equally coupled. Exact noncommuting signed virtual excursions saturate the previous bound in order on a true interacting reflection-even thermal line.",
-  "verification": "Whole SU(2) Casimir shell, signed rational virtual denominators and twenty normalized fundamental moves independently checked by a direct Wigner magnetic-number summation, plus domain-safe original spectral perturbation and normalization.",
+  "priority": "Track B2 — exact eleven-cut SU(2) rank through the quarter cutoff",
+  "summary": "Factored the original reverse arrows through their exact directional kernels, and used opposite orders to remove the degree-specific cohomology obstruction at n≥7q+6. The selected eleven-cut quarter-limit survivor fraction is exactly 559/768.",
+  "verification": "Independently reconstructed the single-arrow kernel, tensor kernel-sum and integer degree threshold. Original bracket minors over two primes agree at three endpoint grades, with extended rank 3756 at (27,3). Direct reverse matrices check 9534 columns, including the earlier off-range failure. Character counts and theorem-level Maakestad/Perkinson comparison completed.",
   "blockers": [
-    "Fixed spatial graph and weak common coupling; only a line at frequency of order g, not the ultra-soft or moving physical continuum source.",
-    "No claim about the inverse-5/2 target, light-cone exclusion, common gap or scientific priority."
+    "Only the selected eleven pair ranges; adjacent chords, all 25 cuts, projection angles and physical energies are not established.",
+    "Known one-center identity explicitly credited; worldwide originality and separate full independent referee review remain unresolved. Readiness B and the physical mass-gap problem are unchanged."
   ],
-  "next_step": "Seek a native connected spectral estimate or a frequency-sensitive family of coupled thermal shells that genuinely tests higher-order softness. Do not repeat an isolated quartic coefficient or the prior tuned unequal-coupling crossing.",
+  "next_step": "Consolidate an independent referee packet for the exact eleven-cut theorem, or test a genuinely different adjacent-chord geometry. Do not optimize this endpoint again without a new graph. The next Track A cycle returns to the original physical normalized source.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-homogeneous-quartic-rest.md",
-    "continuation/verify-wilson-homogeneous-quartic-rest.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FACTORIZED-REVERSE-JET-QUARTER-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-factorized-reverse-jet-quarter.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-factorized-reverse-jet-quarter-extended.mjs"
   ]
 }
