@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T02:00:28Z",
-  "finished_utc": "2026-12-13T02:04:12Z",
-  "base_commit": "8c0b91b79764e24508567caa891c238e6acd84d5",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — native two-marker ferromagnetic sign test",
-  "summary": "Constructed an embedded cubical projective plane carrying two same-orientation elementary magnetic probes with rigorously negative full connected covariance at arbitrary lattice delay, after restoring all positive ambient couplings with a quantified interface.",
-  "verification": "Explicit 25-move cap, signed incidence and vertex-link verification, analytic uniform Bessel derivative tail and original-law density comparison; five exact geometry fixtures. Starting Möbius band and abstract surface formula attributed to prior work; no external review.",
+  "started_utc": "2026-12-13T02:15:54Z",
+  "finished_utc": "2026-12-13T02:18:47Z",
+  "base_commit": "e801c7898543347465d1f637d03d56f482986c15",
+  "disposition": "advance",
+  "priority": "Track B B2 — actual eight-spoke intersection below the stable rank threshold",
+  "summary": "Proved that any surplus two-star overlap requires all eight physical spokes, and bounded its dimension through one injective divided-column map. The cubic leading eight-spoke rank is exact at n=5q+O(1).",
+  "verification": "Reviewed the characteristic-zero pole bookkeeping, original slot divisibility and fusion count; 4,186 exact six-slot multiplicities, 12,831 support margins and 7,280 finite derivative cases. No external referee.",
   "blockers": [
-    "Strict sign is for controlled nonuniform Wilson profiles; no homogeneous physical-scale propagation or inverse-5/2 result.",
-    "No uniform physical normalization, null exclusion, or dense common spectral threshold."
+    "Exact surplus and comparison of injective leaf images at n=5q+3 are unresolved.",
+    "Does not give the localized-overload, larger cut, frame or energy ranks. Manuscript originality unresolved, readiness B; no change to mass gap."
   ],
-  "next_step": "Seek a signed or absolute homogeneous two-marker estimate that pays the actual exterior covariance, without importing coefficientwise ferromagnetic positivity.",
+  "next_step": "Compare actual leaf images at n=5q+3 by their joint diagonals and X/Y symmetry; continue Track A homogeneous two-marker magnetic propagation.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-ambient-two-plaquette-crosscap.md",
-    "continuation/verify-wilson-ambient-two-plaquette-crosscap.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-DOUBLE-STAR-DEFECT-ENVELOPE-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-double-star-defect-envelope.mjs"
   ]
 }
