@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T13:29:37Z",
-  "finished_utc": "2026-12-13T13:40:01Z",
-  "base_commit": "0b8912507634993e96ee9722c10e9afd82226e28",
-  "disposition": "advance",
-  "priority": "Track B2 — exact original eleven-cut rank by global degree and bounded-pole descent",
-  "summary": "Proved the original two-chord defect vanishes for every n≥10q+7, closing exact eleven-cut rank in a linearly growing window. Reverse-arrow cohomology restores the individual leaf bounds and a separate use of both representatives rules out the residual pole and zero-spinor defects.",
-  "verification": "Bundle filtration and H¹ exactness, independently audited height-one reassignment, 29 directly constructed reverse-arrow weight slices and an exact four-column off-range failure. Independent original bracket lower ranks 70, 646, 2,278 meet the analytic upper; two smaller ranks crosschecked unsplit.",
+  "started_utc": "2026-12-13T13:45:32Z",
+  "finished_utc": "2026-12-13T13:48:33Z",
+  "base_commit": "7dce422d8e0373cf727d850f6e02b988ab71ae64",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — precise full-rest soft-weight falsifier by an exact protected crossing",
+  "summary": "Tuned an exact crossing of two Gauss color blocks in the actual compact coupled two-square Hamiltonian. Turning on a positive second-face interaction yields arbitrarily soft positive lines that retain finite complete signed rest-density weight at the original Gibbs period.",
+  "verification": "Exact charge conservation and detuning, compact resolvent perturbation and original heat trace, 135 signed Haar entries, full isolated-shell enumeration, sixteen compressed crossing and 48 Gibbs numerator checks.",
   "blockers": [
-    "The theorem covers limiting K/n below one fifth for the eleven selected cuts only; the quarter cutoff, adjacent chords, full 25-cut rank and physical energies are not settled.",
-    "External referee review and scientific priority have not been established; frozen paper and readiness B unchanged."
+    "Counterexample requires kinetic anisotropy and a spatial magnetic face approaching the boundary.",
+    "Does not establish or disprove the native isotropic trace moment, continuum weight, null exclusion or mass gap."
   ],
-  "next_step": "For B2, consolidate and adversarially review the new two-chord theorem and theorem-level priority before trying to sharpen the linear boundary; preserve the local counterexamples. Return Track A to the neutral virtual source at its assigned wake.",
+  "next_step": "Pivot from generic soft exclusion to an interacting covariant estimate that pays quantitative crossing transversality or source suppression under comparable native isotropic couplings and original normalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-GLOBAL-DESCENT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-eleven-cut-global-descent.mjs"
+    "continuation/2026-12-13-wilson-protected-crossing-soft-rest.md",
+    "continuation/verify-wilson-protected-crossing-soft-rest.mjs"
   ]
 }
