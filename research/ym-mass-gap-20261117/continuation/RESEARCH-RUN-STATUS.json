@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T03:29:43Z",
-  "finished_utc": "2026-12-13T03:34:13Z",
-  "base_commit": "b0ac8d22ba8bcfe0742d1f463afa77da4f6a038f",
+  "started_utc": "2026-12-13T03:45:23Z",
+  "finished_utc": "2026-12-13T03:48:51Z",
+  "base_commit": "cea21a77ed43c925fb00bdf67376a77d48f1b13d",
   "disposition": "advance",
-  "priority": "Track B B2 — growing exact double-star rank and adjacent rational defect bound",
-  "summary": "Converted higher center jets to a rational shift equation and combined all three original leaf orders. Proved exact eight-cut ranks in a growing lower interval, completed both extra lines, and bounded adjacent rational-line defects.",
-  "verification": "13,654 exact shift identities, 1,712 overdetermined and 856 critical pencils, 126 rounding checks, full-rank finite necessary systems, and independent original ranks 540 and 1,280 at the bottom grades. No external referee.",
+  "priority": "Track A C/D1 — actual spatial bridge, genuine positive-color attenuation versus undamped scalar propagation",
+  "summary": "Proved source-weighted full-law adjoint and positive-color screening across a genuine straight bridge at fixed physical separation. The exact singlet term retains original scalar covariance and appears in a literal first loop-deformation exit.",
+  "verification": "Checked actual plaquette-disjoint conditioning, ordered Schur transfer, Bessel bounds, and the signed link equation; 10,272 incidence, 168 ratio, 28 adjoint, 299 loop identity, 175 unitary tests. No external referee.",
   "blockers": [
-    "Outside the proved interval the actual defect, chord intersection and localized-overload rank remain open.",
-    "This is an original-cut rank theorem, not a physical spectral estimate; external priority and manuscript verification remain open."
+    "The scalar singlet coefficient is exactly one, and its connected ambient weight is still unbounded.",
+    "No full normalized stress long-distance upper, inverse-5/2 moment, physical null exclusion, or dense common threshold follows."
   ],
-  "next_step": "Test whether actual pair classes survive on q=3δ using the filtered residual dimension bound, or close a separately qualified central chord case.",
+  "next_step": "Estimate the original correlated scalar end product or an actual mixed singlet interaction; do not optimize already negligible adjoint attenuation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-HIGHER-CENTER-JET-RANGE-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-higher-center-jet-range.mjs"
+    "continuation/2026-12-13-wilson-spatial-bridge-channels.md",
+    "continuation/verify-wilson-spatial-bridge-channels.mjs"
   ]
 }
