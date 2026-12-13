@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T14:59:37Z",
-  "finished_utc": "2026-12-13T15:09:09Z",
-  "base_commit": "92b4d27c494f6014494fe313506d5494e938e67d",
+  "started_utc": "2026-12-13T15:14:32Z",
+  "finished_utc": "2026-12-13T15:18:53Z",
+  "base_commit": "f5d120638fba43f50c15db7ea4ee77750a646664",
   "disposition": "advance",
-  "priority": "Track B2 — adjacent leaf chords and their exact original central marginal",
-  "summary": "Paid both powered primary components for adjacent chord powers, including the extra zero-spinor locus, and proved the actual central increment R₂−2J₂ at n≥9q+8. Seven original full ranks meet the analytic upper, including 1,589 at the finite exact quarter cutoff. The remaining possible pre-central relation is supported at the untouched leaf's origin in the four-spoke quotient.",
-  "verification": "Exact nonintersecting path and Artinian moving-multiplier proof; 1530 integer Toeplitz minors, 3025 moving-row placements, direct local component matrices and seven original bracket certificates. Two unsplit cases reproduced over a different prime. Primary theorem comparison and true missing-component counterexample retained.",
+  "priority": "Track A C/D1 — actual homogeneous mixed-shell nonzero-slope inverse-frequency bound",
+  "summary": "Classified every genuine resonance as a reflection-paired dimer or monomer; proved all nonzero slope separations in the declared graph and a normalized inverse-5/2 bound on true coupled Bohr pairs involving those branches. Combined with a hot thermal tail down to any polynomial weak-coupling floor, the unpaid mixed zero-slope block is explicit.",
+  "verification": "Complete selection-rule and arithmetic proof, full-shell Riesz continuation, unequal-energy signed-source derivative and exact Gibbs comparison. 7,192 whole shells, 100,255 original triples, 612 actual dimer edges, rational gap tests and 20 independent Wigner sums. The mixed zero block at 504 and weakening spacing family are retained.",
   "blockers": [
-    "General adjacent pre-central overlap not proved zero, and the all-25-cut result and energy interpretation remain open.",
-    "Worldwide originality and separate independent referee review unresolved; readiness B and the frozen manuscript are unchanged."
+    "Fixed homogeneous two-square spatial graph and weak common coupling; no estimate inside the continued mixed zero-slope block.",
+    "Hot tail does not pay arbitrarily small frequencies at fixed coupling, and the ordered rest source is not the full physical calibrated stress; continuum inverse-5/2 and common gap open."
   ],
-  "next_step": "Test origin-supported torsion in the actual four-spoke degrees or develop a genuinely different mechanism for the adjacent image intersection. Return to the original physically normalized source for the next Track A cycle.",
+  "next_step": "Target the actual mixed zero-slope matrix or a native connected thermal comparison that survives volume and normalization, not another isolated dimer.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-PRIMARY-CENTRAL-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-primary-central-2026-12-13.mjs"
+    "continuation/2026-12-13-wilson-resonance-dimer-inverse-frequency.md",
+    "continuation/verify-wilson-resonance-dimer-inverse-frequency.mjs"
   ]
 }
