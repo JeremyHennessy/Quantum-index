@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: homogeneous two-site frequency comparison
+
+[Exact scope and hard-defect check](PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md) credits Birman–Solomyak and the pure-point Parseval proof of Bach–ter Elst–Rehberg Prop. 2.4. Draper–Gupta Eq. (47c) provides projector seam geometry; Liang–Qian Theorem 1 and Fang–Tong Theorems 1–2 are true high-flux low-state dynamical comparisons. The Dec 6 original-clock and Dec 9 full native-source hybrid are also earlier internal results. The direct balanced deduction has no standalone originality claim; the distinct question is the actual original-period repeated proper-color defect input. Hard-cut window and zero-atom controls delimit its applicability. Readiness B.
+
 ### December 13: exact short-time bridge obstacle and direct vacuum precedent
 
 [Connected-score audit](PAPER-I-SHORT-BRIDGE-SCORE-PRIORITY-2026-12-13.md) credits Fegan’s SU(2) theta kernel, the Nowak–Sjögren–Szarek sphere heat bound, and Draper–Gupta’s Eq. (47c) two-kernel seam. The qualitative ordered fixed-mesh vacuum gap at sufficiently weak magnetic ratio follows directly by grouping outgoing links and applying Yarotsky Thm. 1 on the full rotor space before gauge restriction. The complete original finite-period rest Bohr weight and the sharp normalized single-link score instability are distinct; the center-flip/positive-parity witness lives in the actual conditioned Wilson law and diagnoses the cost of a uniform bounded-operator approach. No general priority or continuum claim.

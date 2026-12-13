@@ -1,19 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T17:15:40Z",
-  "finished_utc": "2026-12-13T17:18:48Z",
-  "base_commit": "341f970cea424bbf8847f51226f6a7d0ffbc6704",
+  "started_utc": "2026-12-13T17:30:29.686Z",
+  "finished_utc": "2026-12-13T17:36:15.242Z",
+  "base_commit": "81fb3827fbee1263b630af7fc5201d0e7e69f716",
   "disposition": "advance",
-  "priority": "Track A C/D1 — falsify isolated rare-score control for the actual neutral Wilson source",
-  "summary": "The literal neutral U2 kernel is positive at opposite central holonomies on the compact Gauss square. Its exact original-period score has an exponentially concentrated rare mean and sharp r>1 moment. The zero-coupling Bohr test shows the score divergence alone has no spectral implication.",
-  "verification": "Exact Wilson character and signed denominator computation, Dirichlet Green conjugation, orbital class heat and two-corner asymptotic retaining the true period. Checked 65 original Haar inversions, 36 orbital heat comparisons, and 36 corner-rescaled heat and source checks.",
+  "priority": "Track B1: Wilson proper-color deletion, original-period signed-source scope and attribution",
+  "summary": "From the actual repeated low proper-color Wilson defect, proved an explicit guard-free balanced Gibbs frequency comparison for bounded site marks on two homogeneous pages at the original period. A hard-cut gapped control proves the necessity of frequency resolution cost and the discontinuity of zero-atom removal. Attributed the balanced Hilbert–Schmidt deduction to classical operator theory, not a new independent originality claim.",
+  "verification": "Exact trace/complex-power proof and theorem-level primary-source comparison; independent mixed-basis/trace evaluations in 1080 power and 3240 mark cases, 18 singular compressed matrices, 72 narrow-window/zero-atom controls. Internal only. Frozen manuscript and readiness B unchanged.",
   "blockers": [
-    "The theorem diagnoses the isolated short-score method, not the full connected stress or its spectral inverse moment.",
-    "Native physical scale, sub-crossover propagation and common mass gap remain open."
+    "Bounded site marks do not identify or budget the calibrated complete stress packet.",
+    "The actual fixed-scale infrared source weight, correlated exterior, inverse-5/2 moment and dense-family threshold remain open.",
+    "Priority of the original Wilson-specific repeated-defect theorem remains unresolved."
   ],
-  "next_step": "After the generic and source-specific failures, pivot to joint-source cancellation or direct spectral U2 control; preserve long-block connected theorem and all controls.",
+  "next_step": "Track A: pivot from failed short-block score bounds to a joint physically normalized source cancellation or direct connected neutral U2 estimate; Track B: audit the distinctive actual compact Wilson pressure and proper-color witness input, not the already classical balanced deduction.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-actual-virtual-short-score.md",
-    "continuation/verify-wilson-actual-virtual-short-score-2026-12-13.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-homogeneous-thermal-frequency-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1730.md"
   ]
 }
