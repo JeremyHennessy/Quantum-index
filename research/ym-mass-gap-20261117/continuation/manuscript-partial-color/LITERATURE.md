@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: exponential high-color tail on the original Wilson path
+
+[Exact quantitative optimization](PAPER-I-EXPONENTIAL-ORIGINAL-PATH-TAIL-2026-12-13.md): [Draper–Gupta §§3.2–3.3, (47c)–(48)](https://arxiv.org/html/2610.23681v1#S3) establishes split-site representation measurements and their occupation limits. [Tong et al., Theorems 6 and 12](https://arxiv.org/pdf/2110.06942#page=40) already establish real-time high-number truncation and isolated-state tails in their separate assumptions. [Bessel integral](https://dlmf.nist.gov/10.32.E3), elliptic counting and ordered product rule are classical. The demonstrated extension here is the explicit order-growth estimate for the **joint** compact Wilson rotation density, with neighboring faces, original bounded signed paths, separate finite-window saturation, and original unmarked normalization. This is not a new cutoff principle for every Hamiltonian or a claim of worldwide priority.
+
 ### December 13: actual unequal adjacent eleven
 
 [One-taller-leaf theorem](PAPER-II-UNEQUAL-ADJACENT-ELEVEN-2026-12-13.md) is a narrow, nontrivial extension of this project's original adjacent relation and central debit: unequal (d) changes the two (Zd) powers and cannot be replaced by equal slot dimensions. [HMSV §2](https://arxiv.org/pdf/0909.3230#page=6) supplies ordinary invariants and straightening, and [Gessel–Viennot](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2) supplies the binomial minor. They do not by themselves give the pole cancellation in the original unequal multigrade or the two primary-component debit; no novelty claim about the established tools, broader all-25 ranks, or worldwide priority. Separate full referee remains open.
