@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T08:29:35Z",
-  "finished_utc": "2026-12-13T08:35:08Z",
-  "base_commit": "ab5153b9124b613c41ff05b4aa72d30b928e2e9a",
-  "disposition": "advance",
-  "priority": "Track B B2 — actual unequal ten-cut rank and missing chord spin",
-  "summary": "Proved exact chord and central rank increments for balanced triangular unequal cluster lengths. Recovered an unbounded pronic family whose generic chord orbit omits a spin, by excluding the missing spin on the actual differentiated polynomial's leaf support.",
-  "verification": "Reconstructed both invariant coupling and torus-weight exclusion. Verified 1,728 exact central coefficients, eleven restricted orbit ranks, exact large-grade matching counts, and two independent exact finite-field bracket evaluations for each small original grade.",
+  "started_utc": "2026-12-13T08:45:26Z",
+  "finished_utc": "2026-12-13T08:48:43Z",
+  "base_commit": "dc7fe57d98c799945fd67643e5c6a072a58a334d",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — finite compact spatial flow and original thermal weights",
+  "summary": "On the fully Gauss-projected Wilson face, the correctly centered signed source has growing one-sided weight at escaping Bohr energies, but decaying fixed-band and balanced weight. Derived the complete scaled forward energy measure and showed scalar calibration cannot simultaneously retain a native fixed transition and a bounded global one-sided moment.",
+  "verification": "Exact radial Gauss quotient and nonlinear flow, Dirichlet blowup limit, full Gibbs domination, exact beta/Laplace normalization, five off-diagonal form checks and six sine-transform quadratures.",
   "blockers": [
-    "Shifted unequal-center central residue still needs higher jets or a genuinely new leaf-degree argument.",
-    "Scientific priority and separate full manuscript referee remain open; no improvement to the physical mass-gap estimate."
+    "The exact escape is a fixed-regulator benchmark, not a bulk logarithmic scaling result.",
+    "The unchanged physical normalized stress response, exterior covariance, inverse-5/2 moment and common mass threshold remain unpaid."
   ],
-  "next_step": "At Track B, test the shifted unbalanced central residue on its actual homogeneous leaf degrees; at Track A, address the unchanged normalized trace's absolute low-energy weight.",
+  "next_step": "Pursue direct ambient control of the unchanged scalar or a relative band-first comparison; do not use the global one-sided norm to extrapolate flow.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-THREE-CLUSTER-PRONIC-RECOVERY-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-three-cluster-pronic-recovery.mjs"
+    "continuation/2026-12-13-wilson-flowed-one-face-escape.md",
+    "continuation/verify-wilson-flowed-one-face-escape.mjs"
   ]
 }
