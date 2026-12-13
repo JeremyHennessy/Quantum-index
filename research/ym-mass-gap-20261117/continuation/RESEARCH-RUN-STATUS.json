@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T12:29:44Z",
-  "finished_utc": "2026-12-13T12:33:37Z",
-  "base_commit": "15342f80c332b6a3ed68934cbd3425781db66fd7",
+  "started_utc": "2026-12-13T12:44:57Z",
+  "finished_utc": "2026-12-13T12:47:45Z",
+  "base_commit": "c313a6b9f07380e2d371a88b19870a00b5e2d279",
   "disposition": "advance",
-  "priority": "Track B2 — physical two-chord overlap, localization and exact rank debit",
-  "summary": "Proved the common physical two-chord range injects modulo the eight spokes for n≥6q+4, gave an exact localized nonnegative eleven-cut debit, and certified four new exact physical ranks including 1,189 at (16,2). The ordinary disjoint collision carries no defect.",
-  "verification": "Actual invariant central divisibility, two independent local Smith decompositions, tensor rectangle contraction, 390 integer minors, 23,716 rectangles and four original polynomial lower certificates attaining the analytic upper.",
+  "priority": "Track A D1 — local nonzero-grade debit and true surviving neutral Wilson line",
+  "summary": "Bounded the actual low-frequency nonzero electric-grade source using only touching plaquettes, with the original interacting Gibbs law and every common energy. An anisotropic real compact shared-edge shell gives a positive order-g² neutral local counterline, so charge selection cannot control the complete source.",
+  "verification": "Exact domain-respecting charge and physical Bohr identity, vector Parseval, five independent Haar quadratures, exact three-state Gauss grading, 6,144 matrix identities and 384 normalized thermal checks.",
   "blockers": [
-    "The residual multigrade defect is controlled only away from the full leaf diagonal and affine zero-spinor supports, not abolished.",
-    "Adjacent chords, all-25 rank, full independent referee and originality open. No physical energy or mass-gap inference."
+    "Only nonzero kinetic grades are paid without extensive coupling; collective neutral signed part remains.",
+    "This does not bound the calibrated moving-cone trace, inverse-5/2 moment, null exclusion, late covariance or mass gap."
   ],
-  "next_step": "For Paper II prove a physical multigrade or annihilator bound for the full-diagonal defect; stop repeating ordinary two-cluster tests. For Track A return to source-local physical virtual cost or unchanged interacting low-band weight.",
+  "next_step": "Attack the actual collective neutral source or independently justified interacting connected cancellation. Do not optimize the already-paid local nonzero grades. Next Track B focus the residual full leaf diagonal or genuine proof precedence.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TWO-CHORD-PHYSICAL-DEFECT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-two-chord-physical-defect.mjs"
+    "continuation/2026-12-13-wilson-local-charge-low-band.md",
+    "continuation/verify-wilson-local-charge-low-band.mjs"
   ]
 }
