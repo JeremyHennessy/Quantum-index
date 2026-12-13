@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T07:14:44Z",
-  "finished_utc": "2026-12-13T07:17:09Z",
-  "base_commit": "28abc9ae2d1885458f06805c10c3af264436252f",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — original-period signed source versus scalar spatial magnetic flow",
-  "summary": "Ruled out scalar magnetic flow as a leading near-cone regression tool on the Maxwell control, even with arbitrary per-pair scalar weights. Found the exact finite-period and vacuum loss, a bounded longitudinal coefficient obstruction, and the nonlocal two-tensor reconstruction required in the free model.",
-  "verification": "Derived the polarization projector and retained the full original-period Bose weights under coarea. Cross-product reconstruction checked 349,664 exact entries and 87,416 projections; 48 independent quadratures checked the endpoint limits.",
+  "started_utc": "2026-12-13T07:29:49Z",
+  "finished_utc": "2026-12-13T07:35:29Z",
+  "base_commit": "2b04db816b7f818842b055c4e4fb56ab39249b6b",
+  "disposition": "advance",
+  "priority": "Track B B2 — exact original-space chord descent with augmented collision projectors",
+  "summary": "Raised the merged-pole allowance by the unused dimensions of the actual star, using an integral extension of each external projector. Established a growing unequal family at the new cap and closed the previously arithmetic-only chord fixture in a general theorem.",
+  "verification": "Reconstructed the unit minor by binary apolarity and checked both projection-specific original reassignments. Verified 359 formal collision systems and their sharp next jets, 100 shifted grades, and original bracket ranks at two point sets for five cases.",
   "blockers": [
-    "The frozen normalized Wilson low-Bohr weight, original exterior covariance and first inverse-5/2 moment remain unpaid.",
-    "The comparator does not cover arbitrary nonlinear bounded-box flows or provide an interacting free-field comparison."
+    "Beyond the augmented cap, actual coefficients or a different method are required; the lower full chord core and all-cut linear range remain open.",
+    "This is an internal manuscript result, not external priority review or a physical mass-gap estimate."
   ],
-  "next_step": "Stop scalar magnetic regression. Test a gauge-covariant two-slice signed electric–magnetic coarse pairing at the same Wilson period with physical source normalization and both thermal endpoints; demand an interacting estimate. Keep the next allocated manuscript batch active.",
+  "next_step": "Return to Track A: test an actual same-period gauge-covariant signed electric–magnetic source with physical time support. For Paper II consolidate the augmented criterion and prioritize the central original-range theorem over repeating isolated finite labels.",
   "evidence_paths": [
-    "continuation/2026-12-13-maxwell-coarse-magnetic-polarization.md",
-    "continuation/verify-maxwell-coarse-magnetic-polarization.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-AUGMENTED-COLLISION-PROJECTORS-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-augmented-collision-projectors.mjs"
   ]
 }
