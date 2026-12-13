@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T20:15:41.421Z",
-  "finished_utc": "2026-12-13T20:18:16.087Z",
-  "base_commit": "b458f1a8b2b64fa8d68a768ad7525a60c5ba2e05",
+  "started_utc": "2026-12-13T20:30:02.947Z",
+  "finished_utc": "2026-12-13T20:34:39.193Z",
+  "base_commit": "15cee3408ccb68c3a70093792ff4e1d359da6d10",
   "disposition": "advance",
-  "priority": "Track A: a fixed-coupling all-hot threshold for the actual additive signed Wilson source",
-  "summary": "Proved a positive nonstatic frequency threshold for the complete additive native action derivative on magnetic Wilson bouquets, uniformly over all petals, angular Gauss sectors and common thermal energies at fixed compact coupling range and original step.",
-  "verification": "Compact radial Jacobi exterior positivity, exact original transfer and spectator support checked; 75 compound graphs, 1017 determinant/path checks, 300 Bessel ratios, 30 high-mode thresholds and a 4096-pair support fixture. Cross-checked earlier actual mixed-mark hot counterexample and primary Jacobi/Bessel references. Internal only.",
+  "priority": "Track B2: exact adjacent eleven-cut rank with an unequal shared chord endpoint",
+  "summary": "Proved the original unequal eleven-cut dimension and character formula with central debit (8q+5−n−4δ)_+(q+1)^2. A shared endpoint lift δ≥2 eliminates the debit at every quarter residue in the admitted range. A 10 percent lift gives 149747/200192 surviving on the quarter ray.",
+  "verification": "Original two-stage chord lift, both powered primary components, edge-slot matching relations and exact signed characters checked. 1890 degree margins, 14160 quarter residue checks, 608 triangle counts, 37 derivative matrices (41179 columns), and actual four-sector bracket ranks from 440 columns. Primary precedents attributed; internal only.",
   "blockers": [
-    "Shared-edge magnetic dynamics do not preserve the unchanged-spectator selection; no extension to the connected native lattice.",
-    "No control as coupling escapes its compact range, no physical inverse-5/2 stress moment and no mass-gap claim."
+    "Smaller lifts or degrees outside the zero-debit region and genuinely multi-label patterns are not settled; the full 25-cut rank remains open.",
+    "No transfer energies, connected continuum stress bound, scientific priority or independent external referee clearance. Frozen manuscript readiness B."
   ],
-  "next_step": "Find a quantitative actual Wilson bound on mode changes across shared links; do not import the vertex-only threshold as an estimate for the connected theory or repeat global thermal-rank averaging.",
+  "next_step": "Track A: attack how shared-link magnetic couplings transmit a source change across cells at fixed coupling. Track B: review the exact shifted collision/debit proof before widening the manuscript theorem.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-bouquet-additive-source-threshold.md",
-    "continuation/verify-wilson-bouquet-additive-source-threshold-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2015.md"
+    "continuation/manuscript-partial-color/PAPER-II-TALLER-SHARED-ENDPOINT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-taller-shared-endpoint-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2030.md"
   ]
 }
