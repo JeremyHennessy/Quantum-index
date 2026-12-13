@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T05:59:24Z",
-  "finished_utc": "2026-12-13T06:05:12Z",
-  "base_commit": "ed031828b5a5efd6492eb49417eed0f9ae3bcaed",
+  "started_utc": "2026-12-13T06:15:25Z",
+  "finished_utc": "2026-12-13T06:18:24Z",
+  "base_commit": "8fdd67b3c7b048e6098463eeac91a75940662e5c",
   "disposition": "advance",
-  "priority": "Track B B2 — first coupled chord edge and scoped internal referee",
-  "summary": "Checked the previous joint-image proof and proved exact original ten-cut rank on q=3g, n=17g+4. Computed a subcritical physical defect envelope by keeping the two leaf carriers and using multiplicity one.",
-  "verification": "Analytic opposite-sign edge proof plus 153 modular edge blocks, 180 subcritical bounds and 5049 finite convolution checks. The fixtures are internal corroboration, not external peer review or a priority verdict.",
+  "priority": "Track A C/D1 — actual raw winding-conditioned neutral source means at logarithmic coupling",
+  "summary": "Proved superpolynomial suppression of the exact covariance contribution of raw rooted winding data in the actual logarithmic compact Wilson law, including polynomially normalized original source packets. The weak-first raw-winding floor fails to transfer.",
+  "verification": "Checked 1147680 cubical incidences on 12 torus geometries, the full character series, 25 rare-event mixture cases and the inherited six-orientation contrast. Conditional source bound follows from pointwise density and Bayes, not a simulation.",
   "blockers": [
-    "Exact ranks deeper than the new boundary and complete linear 25-cut rank remain open.",
-    "No uniform frame or relevance to the physical mass-gap threshold has been established."
+    "Other retained exterior means, genuinely coarse holonomies and the absolute original normalized low Bohr weight remain open.",
+    "No bound on the first inverse-5/2 moment or continuum threshold follows."
   ],
-  "next_step": "Return Track A to the actual normalized Wilson low neutral source; consolidate the existing Paper II dependency ledger before testing a further graph.",
+  "next_step": "Test the coupling of genuinely coarse coherent fields to the unchanged full normalized Wilson source. Do not widen raw winding screening or discard surviving scalar covariance.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-COUPLED-CHORD-EDGE-REFEREE-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-coupled-chord-edge.mjs"
+    "continuation/2026-12-13-wilson-raw-winding-mean-screen.md",
+    "continuation/verify-wilson-raw-winding-mean-screen.mjs"
   ]
 }
