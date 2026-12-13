@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T05:00:08Z",
-  "finished_utc": "2026-12-13T05:05:39Z",
-  "base_commit": "4eb25b624f5d1719e83f1c9e02c5e6cff760e54c",
-  "disposition": "advance",
-  "priority": "Track B B2 — exact original tenth-cut rank at the critical simultaneous leaf-endpoint boundary",
-  "summary": "Proved the original ten-cut rank on n=6q+4 for every q≥1: the second endpoint's image constraint rules out the local single-endpoint kernel. Certified three lower individual grades without extrapolation.",
-  "verification": "Reconstructed both transvectant image tests, actual integral descent margins, and the matching ledger. Literal finite joint maps tested with 9,803 columns; independent original bracket ranks meet the upper at (4,0), (10,1), (9,1). No external referee.",
+  "started_utc": "2026-12-13T05:15:24Z",
+  "finished_utc": "2026-12-13T05:19:39Z",
+  "base_commit": "c29896f724d2dceb83ebe2072a4d49f6abb5d7b3",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — exact conserved timelike trace and joint thermal cutoff order",
+  "summary": "Computed a genuine conserved-stress timelike thermal line in a fixed gapped theory; its original-period inverse-shell cost rules out simply exchanging exponential thermal suppression with unbounded low-frequency summation.",
+  "verification": "Verified exact tensor Ward/Källén identity on 462 integer samples, 72 coarea endpoints, 216 independent numerical integrals and the annular cutoff asymptotics. No external referee or Wilson simulation.",
   "blockers": [
-    "The entire next n=6q+3 line, further chords, all-cut and frame results are not established.",
-    "Manuscript originality and independent referee remain open; no physical energy or mass-gap conclusion."
+    "The mixed improvement is a conserved local comparator, not the native Wilson source; finite-period u is not vacuum sigma.",
+    "No actual Wilson upper on the surviving normalized trace contribution and no D1 inverse-5/2, null or dense threshold result."
   ],
-  "next_step": "At the next manuscript batch, test the one residual leaf coefficient on n=6q+3 or pursue a separate reviewed theorem dependency. Track A returns to native homogeneous interacting scalar weight, with no further first-order clock or path-screening work.",
+  "next_step": "Seek a genuine site-to-physical shell estimate for the original normalized Wilson magnetic scalar that handles finite-period common hot transitions without interchange of unbounded windows.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-JOINT-LEAF-CHORD-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-joint-leaf-chord.mjs"
+    "continuation/2026-12-13-conserved-stress-timelike-thermal-shell.md",
+    "continuation/verify-conserved-stress-timelike-thermal-shell.mjs"
   ]
 }
