@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: ordinary versus separate edge powers
+
+[The exact nonimplication audit](PAPER-II-RANK-PRIORITY-ALL-CUT-BOUND-2026-12-13.md) checks Kumar–Sarkar Thm. 4.13 for the actual graph join, Ene–Herzog Thm. 3.3 for ordinary/symbolic comparisons, Ardila–Postnikov Props. 4.12–4.15/Thm. 4.17 for linear arrangement powers, and the known bracket/Cox presentations. The ordinary quotient kills the actual invariant grade; the distinct moving generator-power quotient does not. Classical binary minors and Frobenius can account for a restricted three-family characteristic drop, but no such theorem evaluates the overall characteristic-zero moving rank. The new full-family upper is a direct consequence of the selected graph, not another priority claim. Paper I's seam prerequisites remain established; the actual repeated original-period signed source comparison is separate. Readiness B.
+
 ### December 13: exact adjacent quarter limit
 
 [Opposite extreme-strip theorem](PAPER-II-ADJACENT-QUARTER-EXTREMES-2026-12-13.md) uses classical binomial path positivity ([Gessel–Viennot, §§1–2](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Gessel.Viennot.1985.pdf#page=2)) and the ordinary bracket algebra ([HMSV, §2 and Theorem 1.2](https://arxiv.org/pdf/0909.3230#page=3)). Neither identifies the powered adjacent central marginal: the specialized opposite-strip minors and the original invariant generic-triple injection yield the new scoped O(q²) deficit and exact large-weight quarter fraction. Classify this as a nontrivial extension against the named antecedents; no worldwide priority or external review established. Readiness B preserved.

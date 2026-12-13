@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T16:15:55Z",
-  "finished_utc": "2026-12-13T16:19:44Z",
-  "base_commit": "4dcd6591a6a068a6c218ab16cf61a8bde3bb1c72",
+  "started_utc": "2026-12-13T16:30:13Z",
+  "finished_utc": "2026-12-13T16:37:07Z",
+  "base_commit": "39af3e1bb51843dcbd24cf1a00e30a632847aac5",
   "disposition": "advance",
-  "priority": "Track A C/D1 — true inverse-frequency weight of the zero-slope Wilson sector",
-  "summary": "Proved the actual separated zero-slope contribution has a strictly positive convergent linear coefficient at the original Gibbs period. Center parity removes it for same-parity pairs, giving cubic suppression. Exact catalogue found no same-reflection repeated root in the declared 7,792 shells.",
-  "verification": "Exact two polar frame reductions, uniform Gibbs domination, and parity-odd third coefficient with actual dimer debit. Compared 613964 scalar pairs and 20731 modular polynomial pairs with rational resolution. Nine independent Wigner products verify positive mixed-parity 504 witness and exact physical second-order frequency.",
+  "priority": "Track B2/B3 — exact rank originality audit and whole-family consequence",
+  "summary": "Strengthened the equal-label all-25-test quarter survivor upper to 1117/1536. At the same invariant grade, ordinary edge powers give zero quotient, and a genuine Frobenius family loses Dq directions relative to characteristic zero.",
+  "verification": "Checked primary graph-join, symbolic-power, arrangement-power and invariant-basis theorems. Proved the full-cut bound by one nested subgraph and an original multigrade characteristic test. Exact sparse coefficients for seven grade/prime-power families, 15246 total original cut columns across both characteristics; reconstructed 22 disjoint pair incidences and four matchings.",
   "blockers": [
-    "Repeated groups, if present beyond the exact finite catalogue, and the hotter ultrasoft remainder are not controlled.",
-    "The finite two-square ordered weak-magnetism result is not a native physical-scale source estimate, continuum inverse moment or mass gap."
+    "Exact all-25-cut rank, angles and unequal-label ceiling remain open.",
+    "The scoped algebraic result is not a physical-energy theorem; worldwide originality and external referee review remain open."
   ],
-  "next_step": "Pivot from isolated weak-coupling coefficients to an actually connected Wilson source estimate at growing volume or fixed physical separation; preserve original thermal endpoint weights and normalized source.",
+  "next_step": "Consolidate the selected rank theorem and its characteristic-zero dependencies into the review packet; pivot primary work to a native connected Wilson stress or neutral-sector estimate.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-zero-slope-leading-weight.md",
-    "continuation/verify-wilson-zero-slope-leading-weight-2026-12-13.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-RANK-PRIORITY-ALL-CUT-BOUND-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-rank-priority-bound-2026-12-13.mjs"
   ]
 }
