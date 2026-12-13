@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T02:29:34Z",
-  "finished_utc": "2026-12-13T02:32:33Z",
-  "base_commit": "193a0b93425a1fbe1a963e7ecfb0dbd81bf3c9d2",
+  "started_utc": "2026-12-13T02:45:48Z",
+  "finished_utc": "2026-12-13T02:48:12Z",
+  "base_commit": "52a19754b16971031216f505bbba5138eeeda080",
   "disposition": "advance",
-  "priority": "Track A C/D1 — complete mixed signed bare time-cycle innovations at the original isotropic step",
-  "summary": "Controlled one- and two-site magnetic/temporal conditional pairings exponentially across the original time ring, proved a low-momentum waveform floor and a genuine high-difference magnetic lower using the same-period Nyquist mark.",
-  "verification": "Verified exact conditional factorization and cluster-switch involution, thermal orientation and original normalization; 239,616 incidence, 44,076 signed Fourier, 15 exact two-site replica, and 198 finite-ring Nyquist checks. No external referee.",
+  "priority": "Track A C/D1 — actual exterior halo for the complete calibrated scalar",
+  "summary": "Localized the actual full stress predictor using two genuine Wilson marginals, removed the exp(4 beta) endpoint law price, and proved arbitrarily precise original-period bounded physical Bohr-band source preservation.",
+  "verification": "Rechecked Wilson incidence and marked-action marginals, conditional swap involution, forward/symmetric thermal weights; ran 512 marginal, 32 signed mean, 180,224 swap and 1,179 transfer checks. No external referee.",
   "blockers": [
-    "The retained exterior-mean covariance survives; no homogeneous ambient physical decay or low-frequency upper.",
-    "The specified signed bare mark is not yet the full calibrated stress; inverse-5/2 moment and common gap remain open."
+    "Actual interacting low positive weight and the physical covariance of the localized retained predictors remain unbounded.",
+    "Bounded-band variation does not control the uncut inverse-5/2 moment, physical null exclusion, or a dense common threshold."
   ],
-  "next_step": "Pay the actual covariance of both exterior-conditioned means for the calibrated source rather than refining the already exponentially small separated innovation.",
+  "next_step": "Investigate spatial profiles of the actual interacting retained predictors with their bounded-band matched source weights, not another conditional-time improvement.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-mixed-face-time-innovation.md",
-    "continuation/verify-wilson-mixed-face-time-innovation.mjs"
+    "continuation/2026-12-13-wilson-same-law-stress-halo.md",
+    "continuation/verify-wilson-same-law-stress-halo.mjs"
   ]
 }
