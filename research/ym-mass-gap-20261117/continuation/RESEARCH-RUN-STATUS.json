@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T19:30:38.396Z",
-  "finished_utc": "2026-12-13T19:34:44.868Z",
-  "base_commit": "a684da0b8d6f13cb5417438091ef1966acacd229",
+  "started_utc": "2026-12-13T19:44:48.750Z",
+  "finished_utc": "2026-12-13T19:48:20.634Z",
+  "base_commit": "2220d44c62c83d7e56d32887e89d701d6d9ad53e",
   "disposition": "advance",
-  "priority": "Track B1: original signed Wilson path cutoff and exact published-scope comparison",
-  "summary": "Made the jointly twisted compact Wilson derivative constants uniform in order, obtaining a per-tail exponential exp(-c r^2/(beta+r)) at the original period and retaining independent saturation on the other seams.",
-  "verification": "Internal derivative, slot-partition and true original normalization proof. Independent fixture checked 32,095 exact mixed-block inequalities, 71,279 slot partitions, 15 optimizations, 48 interacting coefficients and 28 correlated shared-face cases. Re-read Draper–Gupta split-site transfer, Tong et al. truncations and the Bessel control; no novelty claimed for those inputs.",
+  "priority": "Track A: curvature mechanism for true arbitrarily small positive Bohr differences",
+  "summary": "Bounded the first inverse Bohr moment averaged over the ordinary common magnetic coupling in the original full Wilson rest Gibbs spectrum, using positive concavity of energy prefixes. Almost every coupling has o(Omega) weight at fixed finite regulator.",
+  "verification": "Reviewed compact domains, persistent degeneracies, positive Stieltjes accounting and exact original normalizers. Independently checked 26 curvature cancellations, 335 two-leg payments, 20 rank budgets, five avoided crossing scales and nine exact product-rank cases. Internal; classical variational and perturbation inputs credited.",
   "blockers": [
-    "Bound is absolute in the unmarked original partition, for a bounded original path mark, not arbitrary twist lifts or physically amplified stress.",
-    "No low-frequency spectral moment, full physical gap, worldwide priority or external referee clearance."
+    "Only almost-every-coupling finite-regulator estimate, not a fixed chosen coupling bound; actual gapped compact products show the rank cost can grow exponentially.",
+    "No physical trace normalization, inverse-5/2 bound or dense common continuum gap."
   ],
-  "next_step": "Track A: seek genuine positive-band weight control below the charged defect floor, not another auxiliary cutoff. Track B: challenge the optimized mixed derivative bound and compare exact assumptions to non-Abelian analytic estimates.",
+  "next_step": "Seek a source-weighted local curvature or separated Wilson mechanism at fixed coupling; do not tune a global rank or a small positive cutoff. Continue additive Track B priority independently.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-EXPONENTIAL-ORIGINAL-PATH-TAIL-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-exponential-original-path-tail-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1930.md"
+    "continuation/2026-12-13-wilson-coupling-averaged-first-bohr.md",
+    "continuation/verify-wilson-coupling-averaged-first-bohr-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-1945.md"
   ]
 }
