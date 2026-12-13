@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T08:45:26Z",
-  "finished_utc": "2026-12-13T08:48:43Z",
-  "base_commit": "dc7fe57d98c799945fd67643e5c6a072a58a334d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — finite compact spatial flow and original thermal weights",
-  "summary": "On the fully Gauss-projected Wilson face, the correctly centered signed source has growing one-sided weight at escaping Bohr energies, but decaying fixed-band and balanced weight. Derived the complete scaled forward energy measure and showed scalar calibration cannot simultaneously retain a native fixed transition and a bounded global one-sided moment.",
-  "verification": "Exact radial Gauss quotient and nonlinear flow, Dirichlet blowup limit, full Gibbs domination, exact beta/Laplace normalization, five off-diagonal form checks and six sine-transform quadratures.",
+  "started_utc": "2026-12-13T09:00:50Z",
+  "finished_utc": "2026-12-13T09:07:02Z",
+  "base_commit": "259fc114024afb3d299a2628f16cbdff28f74ab0",
+  "disposition": "advance",
+  "priority": "Track B B2 — true unequal chord filtration and original central-rank bound",
+  "summary": "Recovered the original first 10j−1 chord orders for the shifted ten-cut central overlap, and bounded the complete original excess by 2(4j+1)^2. At j=1 exact modular coefficient tests tighten excess to at most 30.",
+  "verification": "Proved weighted pivot exponents by exact minors, derivative-sweep vanishing and global homogeneous fusion count. Replayed 440 nonzero pivots, 27 literal directional ranks, 50 fusion counts, and a rank-142 lower certificate in 177 original residual invariants.",
   "blockers": [
-    "The exact escape is a fixed-regulator benchmark, not a bulk logarithmic scaling result.",
-    "The unchanged physical normalized stress response, exterior covariance, inverse-5/2 moment and common mass threshold remain unpaid."
+    "A passing high-order coefficient test does not construct or exclude a genuine remaining original polynomial relation.",
+    "Full ten-cut rank at this shifted boundary, wider cuts, external priority and complete separate referee are unresolved; no physical gap claim."
   ],
-  "next_step": "Pursue direct ambient control of the unchanged scalar or a relative band-first comparison; do not use the global one-sided norm to extrapolate flow.",
+  "next_step": "Pay higher-order compatibility of surviving residues in the actual polynomial decomposition rather than reusing saturated charts alone; Track A returns to the unchanged ambient normalized stress.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-flowed-one-face-escape.md",
-    "continuation/verify-wilson-flowed-one-face-escape.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-SHIFTED-CENTRAL-CHORD-FILTRATION-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-shifted-central-chord-filtration.mjs"
   ]
 }
