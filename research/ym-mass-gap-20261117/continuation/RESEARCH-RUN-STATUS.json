@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T15:14:32Z",
-  "finished_utc": "2026-12-13T15:18:53Z",
-  "base_commit": "f5d120638fba43f50c15db7ea4ee77750a646664",
+  "started_utc": "2026-12-13T15:30:30Z",
+  "finished_utc": "2026-12-13T15:37:18Z",
+  "base_commit": "31b7789bcabe3e167978ca02a40e124321d93879",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual homogeneous mixed-shell nonzero-slope inverse-frequency bound",
-  "summary": "Classified every genuine resonance as a reflection-paired dimer or monomer; proved all nonzero slope separations in the declared graph and a normalized inverse-5/2 bound on true coupled Bohr pairs involving those branches. Combined with a hot thermal tail down to any polynomial weak-coupling floor, the unpaid mixed zero-slope block is explicit.",
-  "verification": "Complete selection-rule and arithmetic proof, full-shell Riesz continuation, unequal-energy signed-source derivative and exact Gibbs comparison. 7,192 whole shells, 100,255 original triples, 612 actual dimer edges, rational gap tests and 20 independent Wigner sums. The mixed zero block at 504 and weakening spacing family are retained.",
+  "priority": "Track B2 — close the actual adjacent-chord overlap by bounded-degree matching lift",
+  "summary": "The four-spoke relations on the specialized bracket divisor are precisely the two matching duplicates at the allowed degree. Their polynomial lifts justify cancellation in the original space, proving the exact ten-cut adjacent rank for n≥6q+4 and exact eleven-cut rank with the prior center theorem for n≥9q+8.",
+  "verification": "Direct exact polynomial and primitive-bracket proof, 25 independent monomial slices (5,620 columns and 42 matching relations), 36,465 checked polarizations, explicit true same-leaf high-degree adverse case, two new original rank certificates and an independent unsplit second-prime cross-check.",
   "blockers": [
-    "Fixed homogeneous two-square spatial graph and weak common coupling; no estimate inside the continued mixed zero-slope block.",
-    "Hot tail does not pay arbitrarily small frequencies at fixed coupling, and the ordered rest source is not the full physical calibrated stress; continuum inverse-5/2 and common gap open."
+    "The adjacent eleven-cut growing quarter case still lacks the central increment below n≥9q+8; all 25 cuts and physical energy are outside the conclusion.",
+    "Known polarization and ordinary graph-ideal mathematics credited. Worldwide priority and complete separate independent referee review remain unresolved; readiness B unchanged."
   ],
-  "next_step": "Target the actual mixed zero-slope matrix or a native connected thermal comparison that survives volume and normalization, not another isolated dimer.",
+  "next_step": "The next genuinely distinct Track B issue is the central increment in the remaining adjacent quarter range, or full independent referee assembly. Continue Track A on genuine normalized physical spectral weight.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-resonance-dimer-inverse-frequency.md",
-    "continuation/verify-wilson-resonance-dimer-inverse-frequency.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-MATCHING-LIFT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-adjacent-matching-lift-2026-12-13.mjs"
   ]
 }
