@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper II exact original quarter cutoff, December 13:** [Zero central deficit](PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md) recovers every admitted eleven-cut quarter grade and parity. The actual powered strip polynomials prove a uniform result; only the explicitly listed 42 finite blocks require exact modular certificates. No other cut families, energy interpretation, external priority or publication claim. Readiness B.
+
 - **Paper I SU(2) normalization, December 13:** [Original partition without the finite-size price](PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md) gives an exact affected-plaquette product and pays the existing fundamental-SU(2) exposed witness at constant weakening. The separate arbitrary-compact and conditional Fourier results remain scoped. Readiness B.
 
 - **Paper II central boundary, December 13:** [Quarter-cut debit](PAPER-II-CENTRAL-BOUNDARY-DEBIT-2026-12-13.md) bounds the remaining native eleven-cut dimension deficit by fourteen at most, with exact specified center parities and a small residual complement. The zero opposite lift supplies a nested row test for all larger lifts. Full uniform rank, broader scope and independent priority review remain open.

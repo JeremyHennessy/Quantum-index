@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T23:14:46.686Z",
-  "finished_utc": "2026-12-13T23:17:56.996Z",
-  "base_commit": "1c093dd62a0d1e1a27c6ec6e9f55a7ab843dbbe3",
+  "started_utc": "2026-12-13T23:30:16.597Z",
+  "finished_utc": "2026-12-13T23:33:25.812Z",
+  "base_commit": "bbf1991b7e540e6d52731f03b54aba885c790c62",
   "disposition": "advance",
-  "priority": "Track A: genuine rare temporal face source bounds and guard threshold",
-  "summary": "Pays arbitrary physical source legs for the analytic multi-face excess at one original Wilson step. Hard clipping is unbounded in both signs despite pointwise domination. For the full auxiliary kinetic guard, the threshold at fixed coupling is exactly alpha>1/4; a true split-color Gauss network fails at equality.",
-  "verification": "Exact one-link Bessel asymptotics, endpoint Fourier coefficient, true trivalent split-singlet construction, volume-uniform local compensation inequality, and exact analytic transfer order. Numerical checks cover 540 hard coefficients, 9,660 analytic norms, 30 critical split rates and 16 neighboring path controls. Internal only.",
+  "priority": "Track B2: exact common-kernel dimension at the admitted quarter cutoff",
+  "summary": "Closed the last at-most-fourteen-dimensional central defect for every admitted literal-quarter grade on the actual eleven-cut graph. Transformed the powered strip to corner moment polynomials and used a root multiplicity argument; 42 exact blocks cover the finite exception set.",
+  "verification": "Exact row rectangles, factorial and sign identity, binomial-difference leading coefficients, characteristic-zero sparse Vandermonde and complete finite modular rank. Verified 2,993 residual columns over 20,402 rows, 14,176 coefficient cross-checks and 2,594 strip checks. Internal only.",
   "blockers": [
-    "No comparison equating the auxiliary kinetic guard with full interacting physical time, nor uniformity in logarithmic coupling.",
-    "No physically normalized stress bound, inverse-5/2 moment, dense-family gap or external review."
+    "Other grades and all-25 rank, external manuscript-level inspection and scientific priority remain open.",
+    "No actual Wilson stress measure, physical spectrum or continuum claim."
   ],
-  "next_step": "Use actual interacting temporal propagation and source weights to test whether a physical guard can pay the necessary hard-face suppression, or stay with the analytic source-compatible bound where it can be justified. Do not redo the same relative-hard-order inference.",
+  "next_step": "Resume primary physical source work; for Paper II perform a hostile unified proof review with the new exact scoped theorem and compare only substantively relevant precedents before claiming originality.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-kinetic-guard-hard-face-threshold.md",
-    "continuation/verify-wilson-kinetic-guard-hard-face-threshold-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2315.md"
+    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-central-quarter-exact-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2330.md"
   ]
 }

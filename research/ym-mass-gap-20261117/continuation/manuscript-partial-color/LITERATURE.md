@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 13: exact literal-quarter powered rank
+
+[Quarter exactness](PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md) uses classical finite differences and a monomial-exponent Vandermonde argument after identifying the actual residual center rows. The older cited binomial-minor and invariant-presentation results do not by themselves compute the last powered kernel for this eleven-cut graph. The precise exact scope is now stronger; classify as an internal nontrivial refinement, with precedence and manuscript-level independent review unresolved.
+
 ### December 13: an exact product for the original SU(2) plaquette cost
 
 [Transfer normalization](PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md) compares the actual one-link Bessel spectra with an exact vacuum factor, before organizing choices by their time direction. The classical Bessel ratios, character expansion, operator ordering and Schatten inequalities are inputs. Faria da Veiga–O’Carroll (71)–(78) concern factorized lattice stability, and Biskup–Chayes–Starr Theorem 2.4 disseminates reflected events; neither comparison identifies the same affected-face original normalization product. Classify as a quantitative refinement with priority unresolved.
