@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T19:59:48.345Z",
-  "finished_utc": "2026-12-13T20:02:18.377Z",
-  "base_commit": "1e45ec3ba4ea4ea1cde553cfaf3b977de426086e",
+  "started_utc": "2026-12-13T20:15:41.421Z",
+  "finished_utc": "2026-12-13T20:18:16.087Z",
+  "base_commit": "b458f1a8b2b64fa8d68a768ad7525a60c5ba2e05",
   "disposition": "advance",
-  "priority": "Track B1: independent high-color seam radii in the actual signed Wilson path",
-  "summary": "Proved a mixed Wilson derivative bound with independent orders, and thus separate exponential color-tail factors for arbitrarily unequal cutoffs on neighboring seams, in the exact original path and normalization.",
-  "verification": "Internal proof reconstruction and falsification: 662337 partitions, 1050 exact block payments, 43328 local-ratio comparisons, 1088 graph budgets, 12 cutoff optimizations and 12 independent shared-rotor Fourier checks. Prior split-seam and real-time truncation theorems explicitly compared.",
+  "priority": "Track A: a fixed-coupling all-hot threshold for the actual additive signed Wilson source",
+  "summary": "Proved a positive nonstatic frequency threshold for the complete additive native action derivative on magnetic Wilson bouquets, uniformly over all petals, angular Gauss sectors and common thermal energies at fixed compact coupling range and original step.",
+  "verification": "Compact radial Jacobi exterior positivity, exact original transfer and spectator support checked; 75 compound graphs, 1017 determinant/path checks, 300 Bessel ratios, 30 high-mode thresholds and a 4096-pair support fixture. Cross-checked earlier actual mixed-mark hot counterexample and primary Jacobi/Bessel references. Internal only.",
   "blockers": [
-    "Requires the admitted exposed-cube geometry and bounded original-field marks; no arbitrary h-dependent lifted mark or normalized physical stress bound.",
-    "No weighted inverse-5/2 moment, physical gap or claim of priority. Manuscript readiness B, frozen bytes unchanged."
+    "Shared-edge magnetic dynamics do not preserve the unchanged-spectator selection; no extension to the connected native lattice.",
+    "No control as coupling escapes its compact range, no physical inverse-5/2 stress moment and no mass-gap claim."
   ],
-  "next_step": "Track A: attack the fixed-coupling local curvature or another source-local magnetic mechanism without the extensive ordered-rank debit. Track B: adversarial proof review of exact center/transfer and normalization; no need to optimize common radii again.",
+  "next_step": "Find a quantitative actual Wilson bound on mode changes across shared links; do not import the vertex-only threshold as an estimate for the connected theory or repeat global thermal-rank averaging.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-HETEROGENEOUS-ORIGINAL-PATH-TAIL-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-i-heterogeneous-original-path-tail-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2000.md"
+    "continuation/2026-12-13-wilson-bouquet-additive-source-threshold.md",
+    "continuation/verify-wilson-bouquet-additive-source-threshold-2026-12-13.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2015.md"
   ]
 }
