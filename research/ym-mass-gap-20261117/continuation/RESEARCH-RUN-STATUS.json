@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-12T23:44:45Z",
-  "finished_utc": "2026-12-12T23:47:55Z",
-  "base_commit": "fd6f5dfb0f81c4a056636514a0d7f621a369822c",
+  "started_utc": "2026-12-12T23:59:31Z",
+  "finished_utc": "2026-12-13T00:03:40Z",
+  "base_commit": "a4df381ca3176d526240e192be8a12ece121ecb2",
   "disposition": "advance",
-  "priority": "Track B B2 — physical degree descent for the first two-dimensional residue overlap kernel",
-  "summary": "The bounded-degree double-collision module and its one-dimensional higher-bracket submodule prove exact pair-overlap rank at n=3q for all subfamilies and all q>=2, with the q=2 endpoint verified in original bracket coordinates. q=1 has four additional pair-overlap relations. This does not assert cut-sum exactness.",
-  "verification": "Characteristic-zero analytical descent for q>=3, exact 102-column integer elimination at q=1, exact upper plus modular lower for q=2, independent weight-module and 6,426 residue coefficient checks. Classical related methods attributed, comprehensive priority and external referee open.",
+  "priority": "Track A C/D1 — exact-resonant Wilson magnetic dynamics and a signed resummation obstruction",
+  "summary": "A negative six-face cycle survives projection onto one exact electric Casimir, all even lifts, and exact adiabatic identification of the whole interacting compact-cube cluster at uniformly small magnetic strength. This rules out rephasing to nonnegative entries solely by dropping nonresonant electric transitions.",
+  "verification": "Closed spinor factors including the local slot permutation signs, 156 independent forward/reverse Wigner entries, 102 exact energy and Gauss checks, large-lift asymptote and norm-convergent contour perturbation. Internal check only.",
   "blockers": [
-    "The full physical cut-sum rank for growing cutoffs and originality readiness remain open.",
-    "Track A owes the actual Wilson-specific, normalized slow exterior response and complete physical gap."
+    "No normalized scalar stress source overlap or continuum fixed-scale estimate follows from a fixed magnetic cycle.",
+    "The actual low and static original-period exterior response, inverse-5/2 moment and dense common mass threshold remain open."
   ],
-  "next_step": "Return to the actual Wilson magnetic/exterior source in Track A; on the manuscript track pursue genuine augmented cut relations rather than claiming pair-overlap exactness is full rank.",
+  "next_step": "Use original-period magnetic dynamics in a true signed resummation or connected source-weighted upper; do not infer payoff solely from an exact kinetic projection or refine more finite cycles without this bridge.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TWO-RESIDUE-PHYSICAL-DESCENT-2026-12-12.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-two-residue-physical-descent.mjs"
+    "continuation/2026-12-13-wilson-casimir-resonant-magnetic-sign.md",
+    "continuation/verify-wilson-casimir-resonant-magnetic-sign.mjs"
   ]
 }
