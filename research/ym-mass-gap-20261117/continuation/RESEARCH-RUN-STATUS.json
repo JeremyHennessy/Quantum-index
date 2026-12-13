@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T01:30:37Z",
-  "finished_utc": "2026-12-13T01:33:25Z",
-  "base_commit": "d286bef66fb56e2a9d7ca70ae05d7212c0a10ee9",
-  "disposition": "advance",
-  "priority": "Track B B2 — original four-/five-spoke addition rank and moving leaf caps",
-  "summary": "Proved actual star directness through a linearly growing interval beyond generic binary rank saturation. A rectangular Schur unit at each leaf collision enforces a numerator factor incompatible with the original cap, with explicit unequal conditions.",
-  "verification": "Separate rational residue, height-one inversion and infinity argument; 4,554 exact Schur minors, 270 binary ranks, 5,448 residue/jet recoveries, 2,310 collision gauges and 800 boundary checks.",
+  "started_utc": "2026-12-13T01:45:27Z",
+  "finished_utc": "2026-12-13T01:47:45Z",
+  "base_commit": "192c03b311245a836531d0deaf3e60096a11e735",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — true Wilson rest-stress kinetic debit",
+  "summary": "Proved a quantitative complementary-band cost for kinetic-preserving cancellations in the original Gibbs law and across every physical energy threshold. Ruled out an exact Haar-volume-preserving first-order rest-source primitive even modulo an arbitrary conserved block.",
+  "verification": "Cross-checked opposed energy orientations, full equal-energy blocks, horizontal compact geodesics and actual nonzero Wilson magnetic commutator; 1,584 exact divided-difference/trace cases and 17,616 positive pair checks. No external referee.",
   "blockers": [
-    "Need the actual two-center span intersection and full cut-sum relation space, not add one-center rank totals.",
-    "Full originality and independent referee remain unresolved; readiness B. No change to Track A spectral gap."
+    "No original moving near-null weight, exterior-mean bound or inverse-5/2 moment established.",
+    "No identification of this ordered Hamiltonian rest source with the complete physically normalized isotropic trace."
   ],
-  "next_step": "Determine when two genuinely direct physical star spans can still intersect beyond their known pair overlaps; continue primary original-law separated magnetic covariance investigation.",
+  "next_step": "Pivot from exact local current removal to the directly calibrated two-marker magnetic propagation at fixed physical separation with both common energy legs, or pay a source-weighted nonzero kinetic debit.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MULTIPLE-RESIDUE-STAR-DIRECTNESS-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-multiple-residue-star-directness.mjs"
+    "continuation/2026-12-13-wilson-rest-stress-current-debit.md",
+    "continuation/verify-wilson-rest-stress-current-debit.mjs"
   ]
 }
