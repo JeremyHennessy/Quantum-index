@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T09:14:31Z",
-  "finished_utc": "2026-12-13T09:18:26Z",
-  "base_commit": "304fcd2a7317919eadd716a0d166e5cf7c3de8cf",
+  "started_utc": "2026-12-13T09:30:47Z",
+  "finished_utc": "2026-12-13T09:35:10Z",
+  "base_commit": "218a1d8ae41665f388631a7911985e364dc25fc9",
   "disposition": "advance",
-  "priority": "Track A C/D1 — effective action of the unchanged retained Wilson law",
-  "summary": "Proved coupling-uniform summable temporal Hessian tails in original exterior Gibbs L^p and the normalized retained source derivative tails. Resolved the distinction from pointwise control with an explicit actual compact cycle at a zero-side-staple exterior.",
-  "verification": "Original-law two-copy absolute covariance and three-marker diameter split; actual Wilson √action force bounds; exact compact conditional transfer lower. Replayed 256 quotient identities, 89,964 cyclic splits, signed staple layout and six convolution quadratures.",
+  "priority": "Track B B1 — compact whole-step Wilson deletion theorem and priority",
+  "summary": "Reconstructed the operator defect from the scaled same-period compact Wilson moment and derived actual ordered vacuum-relative levels, real-time logarithmic evolution on the original full low band, and guarded signed words without a positive kinetic-root kernel.",
+  "verification": "Exact spectral and source placement proof with bounded-clock Sylvester leakage and Fourier functional calculus; 128 noncommuting band checks, 32 nonzero leakage cases, 128 signed word controls and five same-period guard budgets. Reviewed current primary Draper–Gupta, Tong et al., Liang–Qian and Fang–Tong locators.",
   "blockers": [
-    "Controlling higher current moments and the original neutral ambient covariance is still required; summable interactions do not imply decay.",
-    "No original physical near-null weight, inverse-5/2 moment or mass threshold established."
+    "Whole-step witness geometry stays binding; no arbitrary signed lower or full normalized stress estimate.",
+    "Separate complete referee and originality determination remain open; no continuum or mass-gap claim."
   ],
-  "next_step": "Use the weighted exterior Hessian with a separately verified moment bound for the evolved original source currents, or derive a direct signed ambient cancellation.",
+  "next_step": "Use the narrower compact site theorem in the consolidated Paper I draft and independently challenge the witness hypotheses; return Track A to the unchanged ambient low-energy source.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-retained-hessian-tail.md",
-    "continuation/verify-wilson-retained-hessian-tail.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-COMPACT-SITE-DYNAMICS-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-i-compact-site-dynamics.mjs"
   ]
 }
