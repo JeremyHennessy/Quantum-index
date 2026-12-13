@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T12:44:57Z",
-  "finished_utc": "2026-12-13T12:47:45Z",
-  "base_commit": "c313a6b9f07380e2d371a88b19870a00b5e2d279",
+  "started_utc": "2026-12-13T12:59:38Z",
+  "finished_utc": "2026-12-13T13:05:54Z",
+  "base_commit": "45feffd4c0f1c740effeb9915d1f9aa2586210a8",
   "disposition": "advance",
-  "priority": "Track A D1 — local nonzero-grade debit and true surviving neutral Wilson line",
-  "summary": "Bounded the actual low-frequency nonzero electric-grade source using only touching plaquettes, with the original interacting Gibbs law and every common energy. An anisotropic real compact shared-edge shell gives a positive order-g² neutral local counterline, so charge selection cannot control the complete source.",
-  "verification": "Exact domain-respecting charge and physical Bohr identity, vector Parseval, five independent Haar quadratures, exact three-state Gauss grading, 6,144 matrix identities and 384 normalized thermal checks.",
+  "priority": "Track B2 — original two-chord defect via exact one-center and full-diagonal jet comparison",
+  "summary": "Proved the original one-center mixed-image identity, a fixed-size tensor chart reduction and uniform cross-divisor annihilator. An exact nonzero chart defect at the original torus weight with zero physical debit disproves a local-weight-only descent argument.",
+  "verification": "Direct determinant-divisibility descent, CRT and independent DVR minor proof, 78 exact integer confluent minors, seven exact rational and modular chart rank comparisons, separate original 71-row bracket evaluation reproducing physical rank 48.",
   "blockers": [
-    "Only nonzero kinetic grades are paid without extensive coupling; collective neutral signed part remains.",
-    "This does not bound the calibrated moving-cone trace, inverse-5/2 moment, null exclusion, late covariance or mass gap."
+    "The four original leaf degree ceilings and two-center affine zero-spinor torsion remain unpaid.",
+    "No general eleven-cut equality, complete external referee, novelty certification, physical-energy or mass-gap conclusion."
   ],
-  "next_step": "Attack the actual collective neutral source or independently justified interacting connected cancellation. Do not optimize the already-paid local nonzero grades. Next Track B focus the residual full leaf diagonal or genuine proof precedence.",
+  "next_step": "For B2, enforce all original individual leaf degrees in the fixed-size jet recovery before computing the physical debit. Return Track A to actual neutral interacting physical-source weight at the next assigned wake.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-local-charge-low-band.md",
-    "continuation/verify-wilson-local-charge-low-band.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FULL-DIAGONAL-JET-DEFECT-2026-12-13.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-full-diagonal-jet-defect.mjs"
   ]
 }
