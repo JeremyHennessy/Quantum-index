@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T04:30:25Z",
-  "finished_utc": "2026-12-13T04:35:27Z",
-  "base_commit": "2bf81ce39542c6628493c39c4d389f28b58af234",
-  "disposition": "advance",
-  "priority": "Track B B2 — exact growing original nine-cut rank from mixed collision torsion",
-  "summary": "Proved central cut independence for 4n>17q+12, hence exact original nine-cut rank on the entire prior analytic eight-cut range and both lower boundary lines. The rank at (16,3) is 1650.",
-  "verification": "Checked the simultaneous integral two-variable quotient, strip induction and center degree reduction. Literal coefficient fixtures and 9,047 positive integer minors agree; an independent reduced original grade test reaches rank 6 on 36 forbidden Taylor rows. No external referee.",
+  "started_utc": "2026-12-13T04:45:39Z",
+  "finished_utc": "2026-12-13T04:51:09Z",
+  "base_commit": "a63f8c4eb8a8a75f76d6e5beecffc109cbc8e3e9",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — exact first-order clock calibration and virtual magnetic source at physical soft frequency",
+  "summary": "In a genuine compact Wilson comparator with exactly matched fundamental log clock, virtual magnetic states give a nonzero normalized interband weight of order frequency squared on the original thermal period. Inverse-frequency orders above two diverge despite uniformly bounded guarded forward moments.",
+  "verification": "Checked the full-cluster second-order transfer formula, actual shared-edge Haar weights, 42 strip placements and the exact virtual diagonal difference -19/420. No external referee.",
   "blockers": [
-    "Separate leaf–leaf chord and the full cut system remain unresolved.",
-    "This is a manuscript result only; priority, referee and physical spectral bounds remain open."
+    "The comparator has a fixed spatial graph and weak anisotropic magnetic ray, not the native homogeneous physically normalized scalar stress.",
+    "The absolute original near-null sigma inverse-5/2 moment, physical null exclusion and dense common threshold remain open."
   ],
-  "next_step": "Apply an original polynomial overlap test to the genuinely separate leaf chord; return Track A to the unchanged interacting magnetic scalar covariance, not transport screening.",
+  "next_step": "Test whether the complete original homogeneous source has a genuine second-order magnetic cancellation or connected upper bound; do not infer it from exact first-order calibration or optimize the paid path screening.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-GROWING-NINTH-CUT-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-growing-ninth-cut.mjs"
+    "continuation/2026-12-13-wilson-matched-clock-virtual-response.md",
+    "continuation/verify-wilson-matched-clock-virtual-response.mjs"
   ]
 }
