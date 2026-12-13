@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T00:45:08Z",
-  "finished_utc": "2026-12-13T00:48:12Z",
-  "base_commit": "4e21ec96a132a6df65996478fd30d83e6d7d269a",
+  "started_utc": "2026-12-13T01:00:13Z",
+  "finished_utc": "2026-12-13T01:04:20Z",
+  "base_commit": "3f710359c1f95afe15ee52d0e0870d9aac3db23c",
   "disposition": "advance",
-  "priority": "Track B — precise attribution and analytic physical capped symmetry for the two-residue SU(2) overlap",
-  "summary": "An exact Vandermonde map identifies the uncapped two-residue collision module with published A2 multiplicity-three braid multiderivations modulo translation. The physical degree caps give a fully analytic joint SL2 and S3 character; the three partner-raising lines span its two-dimensional invariant part.",
-  "verification": "Primary Terao Theorem 1.1 and Suyama–Yoshinaga Eq. (2.1), Prop. 2.1 and Cor. 2.2 checked; independent symbolic generator determinant, 36 exact cap/trace/partner rank systems, 5,040 signed residue permutations and 504 raised-order checks. Internal only.",
+  "priority": "Track A C/D1 — whole-grid repeated-source innovation and retained nonlinear variance",
+  "summary": "Original compact one-link generator and joint action moments give simultaneous-page square-summed log errors O(beta^-2) for radial stars and O(beta^-1) for signed stars, with an indispensable fluctuating transverse statistic. Exact repeated separated innovation response reduces to the latter's retained covariance.",
+  "verification": "All-angle conditional identities, rare masks without independence and original private-link variance proof; internal fixture includes 1,760 good-field tilt, 300 all-angle tilt, 440 variance and 28 correlated-mask checks plus exact fourth-moment control.",
   "blockers": [
-    "Uncapped freeness and explicit generators are prior art. Priority of the original capped and physical transfer statements is not established by this identification.",
-    "Full actual cut-sum rank at growing cutoff, unified referee review and the mass-gap obligations remain open."
+    "Bare innovation error does not pay the original complete physically normalized stress or the connected retained covariance; no assumed independence of exterior fields.",
+    "Unchanged weak-coupling low positive Bohr weight, inverse-5/2 moment, null exclusion and dense common threshold still open."
   ],
-  "next_step": "Return next to Track A actual simultaneous-mesh source control; in the next manuscript batch attack full growing-grade relations or the precise surviving original Wilson transfer claim, not the already established uncapped module.",
+  "next_step": "Test an original-law cancellation or a physical-shell upper on the retained signed variance/mean, not another refinement of the already paid single-link generator.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-BRAID-MULTIDERIVATION-PRIORITY-2026-12-13.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-braid-multiderivation.mjs"
+    "continuation/2026-12-13-wilson-signed-innovation-generator.md",
+    "continuation/verify-wilson-signed-innovation-generator.mjs"
   ]
 }
