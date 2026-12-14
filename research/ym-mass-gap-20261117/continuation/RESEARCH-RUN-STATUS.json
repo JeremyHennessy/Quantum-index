@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T11:45:18.925Z",
-  "finished_utc": "2026-12-14T11:48:16.923Z",
-  "base_commit": "19971add8e61c71de84daf09f26deac695f603e7",
+  "started_utc": "2026-12-14T11:59:59.441Z",
+  "finished_utc": "2026-12-14T12:05:47.016Z",
+  "base_commit": "357e3609b63695db7a1ed49ae27254338a992bea",
   "disposition": "advance",
-  "priority": "B1: pay unchanged-geometry thermal action marks through the original Wilson seam with unequal end factors.",
-  "summary": "In the isotropic fundamental SU(2) exposed-witness geometry the original thermal action, including across an edited face, now has an absolute tilt bound with cost depending on total tilt mass, not the source support size or a bare-coupling supremum. The original unmarked Wilson partition, period, heterogeneous finite masks and factorial-scale tails are retained.",
-  "verification": "Exact reverse chord, surviving cube witness and separate positive repeated half-factor normalization; 2048 cube, 4096 reverse-chord, 2048 source-debit, 540 asymmetric factor and 120 complete-word checks. Theorem-level comparison with periodic plaquette moment, compact contour and split-site results; no external review.",
+  "priority": "C/D1: separate the electric exterior mean and genuinely residual magnetic sector of the original signed static Wilson response.",
+  "summary": "In a fixed-torus small-electric ordered limit of the original-period signed compact Wilson susceptibility at fixed nonzero magnetic interaction, the complete conditioned electric mean is exactly a lattice Laplacian of a uniformly L2 bounded link potential; the complementary electric covariance decays on the lattice. An actual interacting center-sign variance survives arbitrary adjoint-measurable electric cancellation. This is a static result, not positive-frequency decay.",
+  "verification": "Complex heat-kernel domination and analytic derivative passage; exact projection identity, source-weighted rare weak-axis moments, and finite-energy center-sign coloring. Internal independent checks: 280 vertex, 45096 edge-block, 840 projection row, nine Hessian, 840 edge-support and sixteen exhaustive cube sign controls.",
   "blockers": [
-    "No bound on the calibrated connected stress, ambient neutral means, inverse-5/2 moment or dense threshold. Complete manuscript referee review and priority audit remain open."
+    "Complete magnetic exterior covariance, physically normalized positive-frequency signed stress, simultaneous refinement, the inverse-5/2 and dense threshold remain open."
   ],
-  "next_step": "Return to Track A: test whether the unchanged normalized stress combination has a signed connected cancellation at fixed interaction with both neutral exterior means retained, rather than using the new absolute thermal bound as infrared decay.",
+  "next_step": "Use the actual magnetic sector in the signed original transfer to distinguish center-sign susceptibility from genuinely separated positive Bohr contribution; retain the adjoint exterior means and keep the exact source calibration.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-ACTION-MARKS-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-original-action-marks-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1145.md"
+    "continuation/2026-12-14-wilson-static-stress-leverage.md",
+    "continuation/verify-wilson-static-stress-leverage-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1200.md"
   ]
 }
