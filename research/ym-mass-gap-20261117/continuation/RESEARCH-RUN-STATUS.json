@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T14:00:43.722Z",
-  "finished_utc": "2026-12-14T14:06:01.803Z",
-  "base_commit": "3c96421c0c87cc64e1c2716325e1d843783238e8",
+  "started_utc": "2026-12-14T14:15:18.793Z",
+  "finished_utc": "2026-12-14T14:18:44.312Z",
+  "base_commit": "3655b3f3f0f14f6ff749e4b48ba7beb8e4c1f0fb",
   "disposition": "advance",
-  "priority": "A1 C/D1: distinguish the genuine moving thermal low band from the exact energy plateau and the calibrated continuum target.",
-  "summary": "The actual full Gauss Wilson source has a volume-uniform combined elastic and inelastic lower in a shrinking band of physical width D_beta g d(k), at fixed cold electric period and small fixed positive magnetic coupling. An explicit free-electric variance lower transfers by uniform interacting continuity. Exactly at rest the strictly positive piece has a distinct O(g^2) total upper.",
-  "verification": "Reconstructed exact free spin-network weights, bounded positive connected components, isolated-loop conditional variance, no-cut interacting current Gram and full endpoint/midpoint budget. Independent finite arithmetic, charge multiplicity, Fock trace and spectral-budget controls pass. No independent referee release.",
+  "priority": "A1/D1: resolve whether the usual linear thermal calibration also removes the actual true equal-energy plateau.",
+  "summary": "At a fixed spatial graph in the original-period hot Wilson regime, every fixed-degree Hamiltonian polynomial subtraction leaves an exact quantum equal-energy lower. The true Gauss-reduced magnetic-energy posterior is nonconstant and bounded, with a leading z^4 energy-only weight controlled by an exact Gamma/Laguerre tail. Positive-frequency matrix elements are unchanged.",
+  "verification": "Used the actual equivariant one-mark heat trace with the original denominator and finite quantum conservation projections (not weak convergence of zero atoms). Independently replayed 847 exact Gram pairs, 91 inverse-energy pairings, 98 tail identities, 64 quadratic moment and 16 posterior quadrature controls. No independent referee or physics-normalized continuum verification.",
   "blockers": [
-    "Cannot separate the exact moving elastic block from the inelastic branch in actual Wilson or extrapolate the cold/weak-magnetic bound to physical normalization and the prescribed continuum.",
-    "Inverse-5/2, null exclusion and the dense-family common threshold remain open."
+    "Fixed graph and ordered limits only; no quantitative thermodynamic or continuum persistence after physical normalization.",
+    "No positive inelastic upper, inverse-5/2, null exclusion, or dense common threshold."
   ],
-  "next_step": "Test the actual calibrated physical energy overlap in the prescribed order of limits or resolve the full moving equal-energy projection; do not delete moving stress transitions by hand.",
+  "next_step": "Bound the thermodynamic nonlinear energy-only projection in physical units and account for the full orthogonal dephasing and positive transition sectors without modifying the moving source.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-moving-thermal-energy.md",
-    "continuation/verify-wilson-moving-thermal-energy-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1400.md"
+    "continuation/2026-12-14-wilson-hot-nonlinear-plateau.md",
+    "continuation/verify-wilson-hot-nonlinear-plateau-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1415.md"
   ]
 }
