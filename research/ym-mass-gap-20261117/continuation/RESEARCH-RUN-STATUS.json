@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T19:00:32.997Z",
-  "finished_utc": "2026-12-14T19:04:28.162Z",
-  "base_commit": "9318719efc47195dbb1aaec44b84be609211c853",
+  "started_utc": "2026-12-14T19:15:24.454Z",
+  "finished_utc": "2026-12-14T19:19:46.224Z",
+  "base_commit": "a0e48c8e1e28311ebd72742b0b37663f1911a67a",
   "disposition": "advance",
-  "priority": "Track A C/D1 A2 fixed-coupling pressure subsequences and retained radial obstruction",
-  "summary": "The full signed localized hot correlation bound holds without coupling averaging at almost every fixed coupling along suitable subsequences, uniformly over probes. All weak singular susceptibility concentration at weak coupling is in the radial-mean part. Actual radius-conditioned Wilson sectors give a pressure-compatible order-volume spike at any prescribed sufficiently small fixed coupling in an artificial mixture.",
-  "verification": "Susceptibility selection, outer variance decomposition and separate bounded conditional cumulant proof. Exact tests passed 6912 periodic parity/support cases and 9 axial integrals; 6 surrogate variance, 18 copied pressure and 30 derivative formula checks verify comparator algebra.",
+  "priority": "Track A C/D1 A1 interacting hot low-band comparison via two Gauss cycles",
+  "summary": "Two outside Gauss cycles and the actual thermal angular law pay an O(delta) local free resonance probability. A finite-time primitive and Wilson force bound give an actual hot local magnetic low-band upper O(ell^(1/3)+z^(1/5)) before the magnetic strength, with the signed source controlled on a timelike momentum-averaged mask in the unchanged law.",
+  "verification": "Analytic Gaussian slice and inverse-angle debit, Fourier cutoff and actual generator identities; 13440 geometry choices, 500 Gauss closures, 250 projected Jacobians, 972 harmonic, 100 annulus and 225 balancing checks.",
   "blockers": [
-    "The full unconditioned Wilson radial marginal has not been controlled pointwise in the coupling or along all sizes. The artificial mixture is not evidence for an actual transition.",
-    "The ordered hot static result does not pay physical calibration, physical Bohr shells, inverse-5/2 or a common gap."
+    "Weak-magnetic remainder does not vanish at a nominated fixed z when frequency tends to zero.",
+    "Moving slow sector and individual interacting momentum are not controlled; ordered hot scaling does not pay the physical inverse-5/2 moment or common threshold."
   ],
-  "next_step": "Use a Wilson-specific bound for the retained radial susceptibility rather than more conditional estimates, or pivot to an actual dynamical comparison if an all-size pressure route remains blocked.",
+  "next_step": "Seek an actual interacting long-time/corrector bound instead of further optimizing the free time cutoff, or use the paid free resonance measure to identify and test the first repeated resonant interaction.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-fixed-coupling-subsequence-pressure.md",
-    "continuation/verify-wilson-fixed-coupling-subsequence-pressure-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-two-cycle-resonance.md",
+    "continuation/verify-wilson-hot-two-cycle-resonance-2026-12-14.mjs"
   ]
 }
