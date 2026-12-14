@@ -276,3 +276,8 @@ The [winding-commutator doubling proof](PERIODIC-WINDING-COMMUTATOR-DOUBLING-202
 ## December 11: compact-group reflected lower comparison
 
 The [compact-group audit](COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-11.md) attributes the tensor decomposition, multiplicity/Weyl count and seamed operator geometry to established mathematics and lattice-gauge literature. It isolates the quadratic noncommuting matrix inversion budget and source-relative original-period lower comparison; SU(3) is not novel simply as a group choice (Draper–Gupta already treat its seamed representation measurements). This is a nontrivial extension of the project's SU(2) lower theorem; priority unconfirmed. No comparable general-group upper theorem, signed-stress estimate or mass-gap inference is claimed.
+
+
+### 2026-12-14: weighted merged-jet reconstruction (Paper II)
+
+[The internal proof](PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.md) uses the Emsalem–Iarrobino inverse-system statement in [Migliore–Miró-Roig–Nagel, Theorem 3.3](https://academicweb.nd.edu/~jmiglior/MMN3.pdf#page=7) only for the binary annihilator. That theorem does not give the (t^v e_v) congruence modulo the sum of two colliding jet widths in the original two-center leaf ring, nor the ensuing physical-multigrade saturation after conditional projection. Conversely this graph-specific result proves no general weak Lefschetz theorem. The exact fixture tests a regime not reached by the earlier single-anchor criterion; classification: nontrivial extension of that sufficient criterion using classical algebra, publication priority unresolved. No external referee or readiness change.

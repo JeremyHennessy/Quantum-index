@@ -250,3 +250,8 @@ See [current readiness](READINESS.md) and the [controlling operating plan](../UN
 - **Next:** decide what the interaction of the moving collision ideals contributes to the mixed degree-wise rank, and continue seeking closer quantitative proper-subset transfer precedents; no frozen text changes. See [unified referee](UNIFIED-REFEREE-2026-12-03.md) and [open issues](OPEN-ISSUES.md).
 
 [Prior progress history](PROGRESS-ARCHIVE-2026-12-03-1113UTC.md).
+
+
+## 2026-12-14 01:30 UTC: noncentral original-degree referee check
+
+The [merged-jet reconstruction](PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.md) verifies the original two-raised noncentral descent at every height-one collision and each true shifted bracket cancellation. The refined collision estimate allows the sum of the two transverse lengths, rather than a single anchor. This strictly enlarges the unequal one-chord sufficient regime (original ranks 240/323/403 in the new fixture). Together with the separate exact central audit this pays the named internal dependencies of the scoped eleven-cut packet, but not external priority, all-25 rank or physical energy. Next B2 step: consolidate the independent derivations into one self-contained packet and recheck theorem-by-theorem precedents. Readiness B unchanged.
