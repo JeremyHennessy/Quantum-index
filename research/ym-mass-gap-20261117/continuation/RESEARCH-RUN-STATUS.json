@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T18:46:14.498Z",
-  "finished_utc": "2026-12-14T18:49:00.218Z",
-  "base_commit": "f4603109f48db652a95f5d1efe1229b491144032",
+  "started_utc": "2026-12-14T19:00:32.997Z",
+  "finished_utc": "2026-12-14T19:04:28.162Z",
+  "base_commit": "9318719efc47195dbb1aaec44b84be609211c853",
   "disposition": "advance",
-  "priority": "Track B2 quantitative stability boundary for hereditary eleven-cut decomposition",
-  "summary": "At least c n^2 actual principal cosines converge exponentially to one between Xb and Xc even though these tested ranges have zero intersection. The estimate holds throughout the allowed two-raised-label family at the literal quarter cutoff, so no uniformly conditioned orthogonalizing matching coordinates exist.",
-  "verification": "Classical extreme-weight Clebsch coefficients, conditioned actual triple-spin sectors, invariant spectator multiplicities and singular-value min-max. Exact independent fixtures passed 1398 Casimir moments, 914 spectator counts, 94 pair-tail sums and 98 degree cases.",
+  "priority": "Track A C/D1 A2 fixed-coupling pressure subsequences and retained radial obstruction",
+  "summary": "The full signed localized hot correlation bound holds without coupling averaging at almost every fixed coupling along suitable subsequences, uniformly over probes. All weak singular susceptibility concentration at weak coupling is in the radial-mean part. Actual radius-conditioned Wilson sectors give a pressure-compatible order-volume spike at any prescribed sufficiently small fixed coupling in an artificial mixture.",
+  "verification": "Susceptibility selection, outer variance decomposition and separate bounded conditional cumulant proof. Exact tests passed 6912 periodic parity/support cases and 9 axial integrals; 6 surrogate variance, 18 copied pressure and 30 derivative formula checks verify comparator algebra.",
   "blockers": [
-    "No conclusion about the full eleven-projector frame, the physical energies, or transfer weights.",
-    "Exact rank is unchanged; full referee and scientific priority remain open. No mass-gap threshold follows."
+    "The full unconditioned Wilson radial marginal has not been controlled pointwise in the coupling or along all sizes. The artificial mixture is not evidence for an actual transition.",
+    "The ordered hot static result does not pay physical calibration, physical Bohr shells, inverse-5/2 or a common gap."
   ],
-  "next_step": "Return to Track A fixed-coupling stress pressure or a calibrated physical-time comparison; in Paper II keep the algebraic ranks distinct from stable orthogonal selection and continue the noncentral/powered referee.",
+  "next_step": "Use a Wilson-specific bound for the retained radial susceptibility rather than more conditional estimates, or pivot to an actual dynamical comparison if an all-size pressure route remains blocked.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXTENSIVE-ANGLE-OBSTRUCTION-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-extensive-angle-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-fixed-coupling-subsequence-pressure.md",
+    "continuation/verify-wilson-fixed-coupling-subsequence-pressure-2026-12-14.mjs"
   ]
 }
