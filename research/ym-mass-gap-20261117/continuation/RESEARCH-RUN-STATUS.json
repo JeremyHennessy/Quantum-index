@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T17:30:35.000Z",
-  "finished_utc": "2026-12-14T17:37:28.408Z",
-  "base_commit": "fe71c60cfcfdd0a62f07dff53f473b7ac85eaa07",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 A2 actual worst-exterior normalized link and plaquette response",
-  "summary": "Constructed genuine periodic SU(2) seams and a localized two-link modification. Exact ratio, normalized TV and original face-action response have positive inverse-square tails for a coherent exterior, ruling out uniformly summable one-link deterministic influence. Ambient and signed physical stress are unproved.",
-  "verification": "Exact rank-local Schur and normalized Haar covariance arguments; 18 full scalar matrix comparisons, four coupled noncommuting pairs, 84 dense scattering checks, five source quadratures and independent Fourier diagnostics. Canceled z=0 center-odd response and finite torus special reflection cancellations explicitly checked.",
+  "started_utc": "2026-12-14T17:45:27.000Z",
+  "finished_utc": "2026-12-14T17:50:39.141Z",
+  "base_commit": "ea7afc1e17a6e3bfe422db604f5c86044a207f3e",
+  "disposition": "advance",
+  "priority": "Track A C/D1 A2 native signed cell joint conditional screening",
+  "summary": "The true sampled exterior supports a multiplicative whole-hole kernel comparison and relative real generating-function bounds for the literal signed electric-minus-magnetic cells. Their mixed conditional covariance decays exponentially in lattice collar radius after averaging, including exterior reweighting of bounded moment. No bounds on the covariance of exterior means or calibrated physical spectrum.",
+  "verification": "Full block determinant and relative Green comparison preserve the genuine degenerate Gaussian Gauss projector. Independent fixture: four compact configurations, 1600 Schur comparisons, four normalized ratio checks, 49 signed tilts, two mixed-covariance computations and a latent-mean falsifier.",
   "blockers": [
-    "Worst-exterior result does not control the probability of coherent regions or mean transmission through typical configurations.",
-    "Does not pay the full signed positive spectrum, inverse-5/2 or dense continuum mass-gap obligations."
+    "Covariance of exterior means remains unbounded; product of conditional cell calculations alone cannot establish ambient decay.",
+    "Ordered hot lattice scale and literal equal-time normalization do not pay positive Bohr shells, inverse-5/2 or the dense continuum gap."
   ],
-  "next_step": "Use source-weighted spatial block interactions in the actual retained law, not another worst-case metric. Distinguish summable one-link averaged influence from the correlated product needed along a chain.",
+  "next_step": "Estimate the explicit exterior-dependent Dirichlet signed means in the original joint law or find a calibrated cancellation. Do not repeat refinements of already-paid conditional covariance.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-coherent-two-link-influence.md",
-    "continuation/verify-wilson-coherent-two-link-influence-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-signed-sparse-block-screen.md",
+    "continuation/verify-wilson-signed-sparse-block-screen-2026-12-14.mjs"
   ]
 }
