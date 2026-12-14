@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T21:33:43Z",
-  "finished_utc": "2026-12-14T21:36:16Z",
-  "base_commit": "6c6efcf70e1d842267d7733d365b168c630cfd35",
+  "started_utc": "2026-12-14T21:44:53Z",
+  "finished_utc": "2026-12-14T21:47:41Z",
+  "base_commit": "dfec0f5586a2989d4812be665db01247f636f612",
   "disposition": "advance",
-  "priority": "Track A C/D1, actual drift of the nonresonant center-even Wilson force",
-  "summary": "Used a second local thermal correction to separate an exact derivative from the retained nonresonant magnetic response. The regular corrected neutral force drifts only at O(z^(5/4)) in thermal norm and contributes O(z^(7/4)) after the derivative on the weak hot resonance band. Its uncorrected actual magnetic derivative is nonzero, so it is not just an invariant offset.",
-  "verification": "Reconstructed exact sign conditional expansion, double-harmonic division and finite-time corrector with actual Gauss small balls; tested 80 doubled frequencies, real periodic shared-face geometry, five derivative comparisons and six exponent balances.",
+  "priority": "Track A C/D1, volume-uniform long-distance conditional momentum covariance",
+  "summary": "The actual Gauss projection has a spatially averaged squared tail bounded by R^-3. Even Gaussian covariance gains a square, yielding an absolute shift tail for the conditional momentum part of the full equal-time signed stress and the regular neutral marks. The continuous position means have explicit finite-radius approximations, but their covariance has not been paid.",
+  "verification": "Reconstructed the nonflat covariant heat path bound, finite-range positive Fejer approximation, and singular-Gaussian interpolation. Executed 21 noncommuting return-path checks, 16032 Fejer checks, scalar spectral sums on four tori and 84 Gaussian even covariance controls.",
   "blockers": [
-    "No spatial square-sum bound for retained continuous-field correlations; no fixed-coupling physical decay, exact zero-atom exclusion, inverse-5/2 moment or common gap."
+    "Actual correlation of continuous position means; fixed-coupling time-resolved stress, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Target the actual spatial covariance of corrected neutral fields with a continuous-field conditional mechanism; distinguish genuinely positive slow weight from the atom and do not tune another fixed local window alone.",
+  "next_step": "Bound the actual retained configuration covariance of the localized position means without losing the signed cancellation or replacing the true joint law by a product.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-neutral-adiabatic.md",
-    "continuation/verify-wilson-hot-neutral-adiabatic-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-gauss-momentum-tail.md",
+    "continuation/verify-wilson-hot-gauss-momentum-tail-2026-12-14.mjs"
   ]
 }
