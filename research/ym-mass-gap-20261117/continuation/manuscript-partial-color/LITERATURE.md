@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: full genuine pair-family obstruction, not the ambient presentation
+
+[All-fifteen pair proof](PAPER-II-ALL-PAIR-SIGN-2026-12-14.md) establishes growing signed first homology of the powered bracket complex even after the five spectator cuts and their matching boundaries are added. [HMSV Theorem 1.2 and §2.1](https://arxiv.org/pdf/0909.3230#page=3) supplies the underlying invariant presentation; [Bernal Guillén–Maclagan Theorem 1.1](https://arxiv.org/pdf/1712.08193#page=2) supplies the ambient Cox presentation; [Maszczyk Theorem 1](https://arxiv.org/pdf/0811.3997#page=3) gives the classical distributivity criterion. None of these cited results explicitly evaluates the moving powered singlet degree and its alternating defect. A nontrivial finite-regulator extension with priority unresolved, not a new ambient presentation, a triple-cut theorem, or a result at the literal quarter.
+
 ## December 14: exact one-seam slot, bounded spectral comparison and nonimplications
 
 [Correct-slot audit](PAPER-I-ONE-SEAM-BALANCED-2026-12-14.md) reconstructs [Draper–Gupta Eqs. (39), (42), (47c)–(48), (49)–(54)](https://arxiv.org/html/2610.23681v1#S3) as site projector measurements; a polar identification also transforms the projector and cannot be omitted. [Tong et al., Theorems 6 and 12](https://arxiv.org/pdf/2110.06942#page=25) require bounded initial local quantum numbers or a simple isolated eigenstate in their distinct comparisons. Our explicit same-period bounded-word use of a rigorous correct-slot occupation follows by classical trace Jensen, Schatten convexity and Hilbert–Schmidt calculus; it is not a new abstract operator theorem. Uniform low-band preservation still needs the actual repeated Wilson defect. The candidate Wilson-specific interacting proper-color estimate is not implied by these references; global priority is unresolved.
