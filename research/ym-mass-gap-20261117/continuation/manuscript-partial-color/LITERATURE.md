@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+## December 14: exact one-seam slot, bounded spectral comparison and nonimplications
+
+[Correct-slot audit](PAPER-I-ONE-SEAM-BALANCED-2026-12-14.md) reconstructs [Draper–Gupta Eqs. (39), (42), (47c)–(48), (49)–(54)](https://arxiv.org/html/2610.23681v1#S3) as site projector measurements; a polar identification also transforms the projector and cannot be omitted. [Tong et al., Theorems 6 and 12](https://arxiv.org/pdf/2110.06942#page=25) require bounded initial local quantum numbers or a simple isolated eigenstate in their distinct comparisons. Our explicit same-period bounded-word use of a rigorous correct-slot occupation follows by classical trace Jensen, Schatten convexity and Hilbert–Schmidt calculus; it is not a new abstract operator theorem. Uniform low-band preservation still needs the actual repeated Wilson defect. The candidate Wilson-specific interacting proper-color estimate is not implied by these references; global priority is unresolved.
+
 ### December 14: exact eleven-cut arrangement versus abstract distributive criterion
 
 [Maszczyk, Theorem 1 and Corollary 1](https://arxiv.org/pdf/0811.3997#page=3) provide the exact intersection-complex conclusion for an already distributive lattice and an equivalence quantified over all of that lattice. The [new two-chord eleven-cut link proof](PAPER-II-ELEVEN-HEREDITARY-DECOMPOSITION-2026-12-14.md) establishes the missing distributivity for the original powered invariant subspaces, including the literal finite onset, by actual bracket divisibility and a two-leaf central minor. Earlier one-chord splitting does not treat the two-chord spoke link or the extra central partner in a chord link. Classify as a graph- and degree-specific structural extension using prior abstract machinery, not a general homological theorem or confirmed priority. A full Euler rank alone does not imply hereditary exactness.

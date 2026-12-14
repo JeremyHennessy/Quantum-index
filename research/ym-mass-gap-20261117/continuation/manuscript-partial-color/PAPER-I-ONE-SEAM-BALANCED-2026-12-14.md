@@ -1,0 +1,56 @@
+# Paper I: one exact seam can certify a bounded balanced word, not a physical low band
+
+December 14, 2026 UTC · Track B1 with a Track A scope test · exact base 73716ba4dc7d0c1e8cd0afb2f8a75b0338cd67b7. Additive internal work only.
+
+**Result.** A rigorous upper bound on the **correct** one-seam occupation can control a repeated removal at the original thermal period without a repeated-seam norm estimate, for bounded balanced two-source words only. It pays a square-root error in the accumulated occupation. The prior method of measuring a split-site projector and the Paper I kinetic-midpoint removal live in different slots. Their occupations can differ even if the projector commutes with the kinetic transfer. The one-seam route cannot replace the repeated defect for uniform preservation of the light physical band.
+
+## 1. Actual Wilson application and exact statement
+
+On the physical Gauss Hilbert space take the original regulator, action and common scale of the [compact site theorem](PAPER-I-COMPACT-SITE-DYNAMICS-2026-12-13.md). Here \(A=S^*S\) is the positive site transfer and \(J=SS^*\) is the kinetic-midpoint transfer; \(S=K^{1/2}M/\sqrt{\Lambda}\) in the notation of that theorem. Fix the same physical orthogonal deletion \(P\) in each of \(N=2n\ge2\) original steps. Use \(C=S^*(I-P)S\), \(Z_X=\operatorname{Tr}X^N\), and
+\[
+ p=\frac{\operatorname{Tr}(PJ^N)}{Z_A}
+   =\frac{\operatorname{Tr}((A-C)A^{N-1})}{Z_A},
+ \qquad d=1-Z_C/Z_A .
+\]
+The exact trace identity uses \(SA^{N-1}S^*=J^N\), not a site/midpoint replacement. The one-period comparison here requires no extra geometry **if** the correct \(p\) is known and \(Z_C>0\). Instantiating it with a Wilson-derived \(p\) bound still inherits that bound's geometry and coupling assumptions; in particular the compact repeated-seam result gives \(p\le\delta=\|A-C\|_{S_N}/Z_A^{1/N}\le b_N(P)\) for its authorized geometry. One must not treat the lower occupation bounds as upper bounds.
+
+For bounded site operators \(F,G\) and \(u=t/a\), where \(a\) is the original step and \(B=Na\), use the original and edited positive transfer powers, with zero assigned to the positive-real-part powers at zero:
+\[
+ W_X(t;F,G)=Z_X^{-1}\operatorname{Tr}(X^{n+iu}F X^{n-iu}G),\quad X=A,C .
+\]
+For the same operators on the same site space,
+\[
+ p\le d\le Np,\quad
+ |W_A-W_C|\le 2\|F\|\|G\|
+ \min\left\{1,\sqrt{1+(2t/B)^2}\sqrt{2(1-\sqrt{1-d})}\right\}. \tag{1}
+\]
+If the two partitions are not both measured, \(d\) can be replaced on the right by \(\min\{1,Np\}\). \(Np<1\) certifies nonzero edited partition. This is a second route alongside the [linear repeated-norm estimate](PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md): use the better bound if both are available. The input \(p\le b_N\) alone does not generally improve that linear estimate. No low-energy truncation or extra temperature is introduced. Applying (1) to \(G=F^*\) and integrating a Fourier window with \(\int(1+|t|)|\widehat f(t)|\,dt<\infty\) controls the difference of the two entire normalized balanced Bohr measures against that window, not either measure's absolute infrared weight.
+
+## 2. Proof
+
+All operations are on positive compact transfers with finite \(S_N\) norm; all traces below exist by Schatten Hölder. Write \(Q=I-P\). \(C=(QS)^*(QS)\), hence its nonzero spectrum agrees with that of \(QJQ\) on \(\mathrm{Ran}(Q)\), with multiplicities. Scalar Jensen applied to the spectral measure of \(J\) at each eigenvector of this compression gives \(\operatorname{Tr}C^N\le\operatorname{Tr}(QJ^N)\). This proves the lower deficit bound. For the upper use convexity of \(\operatorname{Tr}(A-s(A-C))^N\) on \(0\le s\le1\), since it is the \(N\)-th power of a norm there. Its one-sided tangent at zero is \(-N\operatorname{Tr}(A^{N-1}(A-C))\): differentiate the integer product in \(S_1\) by Hölder and cycle the finite sum. Applying the tangent at \(s=1\) proves \(d\le Np\). Equivalently the upper is scalar convexity on overlapping spectral bases, so no operator-monotonicity of higher powers is used.
+
+Let \(v,w\) be eigenbases of \(A,C\), completed at the kernels. For each \(C\) eigenvector \(w_j\) with eigenvalue \(c_j\), scalar Jensen and \(A\ge C\) imply \(\langle w_j,A^n w_j\rangle\ge \langle w_j,A w_j\rangle^n\ge c_j^n\). Consequently \(\operatorname{Tr}(A^n C^n)\ge Z_C\), and the normalized Hilbert–Schmidt amplitudes \(L_X=X^n/\sqrt{Z_X}\) satisfy
+\[
+ \|L_A-L_C\|_2^2=2-2\frac{\operatorname{Tr}(A^n C^n)}{\sqrt{Z_A Z_C}}\le 2(1-\sqrt{1-d}) .
+\]
+For real \(\gamma=u/n\), the scalar function \(f_\gamma(x)=x^{1+i\gamma}\), with \(f_\gamma(0)=0\), is Lipschitz on \([0,\infty)\) with constant \(\sqrt{1+\gamma^2}\) by integration of its derivative. In the two eigenbases, the entries of the corresponding operator difference are \((f_\gamma(l_i)-f_\gamma(m_j))\langle v_i,w_j\rangle\). The squared-entry sum bounds \(\|f_\gamma(L_A)-f_\gamma(L_C)\|_2\) by \(\sqrt{1+\gamma^2}\|L_A-L_C\|_2\), without raising the generally nonpositive difference to a complex power. The scalar phase coming from \(\sqrt{Z_X}\) cancels between the two conjugate powers. Their individual Hilbert–Schmidt norms are one, so trace duality and two-term telescoping give (1). The trivial cap follows from the same duality. No sign choice of a position kernel enters.
+
+## 3. Exact comparison with closest prior art
+
+* [Draper–Gupta, arXiv:2610.23681v1, §§3.1–3.3](https://arxiv.org/html/2610.23681v1#S3), Eq. (39) defines their site transfer \(MKM\); Eq. (42) is its normalized site expectation with its cooling limit. Eq. (47c) places a link-irrep character between the **magnetic** halves and Eq. (48) gives the single-insertion ratio. Eqs. (49)–(51) project to a chosen complete site singlet and outer multiplicity for fixed incident irreps; Eqs. (52)–(54) similarly give a split-site singlet ratio. Their simulations in §5 target anisotropic SU(3) with Wilson or heat-kernel actions; these are not a uniform analytic upper for our rare proper-subset projector. The measurement law and split-site construction are prior. Neither parent cut under those assumptions is automatically our proper-subset input.
+* **Exact slot check.** Their split-site sandwich \(MP_{\rm site}M\), flanked by the full adjacent kinetic factors as in (47c)/(53c), gives \(\operatorname{Tr}(P_{\rm site}(MKM)^N)\) by cyclicity. We require \(\operatorname{Tr}(P( K^{1/2}M^2K^{1/2})^N)\) before the same common-scale normalization. The polar unitary of \(S\) maps the two transfers, but also conjugates the projector; the original named projection cannot be passed through it. Check \(M=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)\), \(K=\mathrm{diag}(1,1/4)\), \(P=P_{\rm site}=\mathrm{diag}(1,0)\), \(N=2\). Then \([P,K]=0\), the denominators coincide, and the two fractions are respectively \(389/553\) and \(464/553\). This is an operator control, not a Wilson probability measurement. Correctly normalized site data can instead control the **different** edit \(A^{1/2}(I-P_{\rm site})A^{1/2}\) by (1); no equality of these edits or their unrotated readouts is claimed.
+* [Tong et al., Theorem 6, (64)–(66)](https://arxiv.org/pdf/2110.06942#page=25) bounds real-time Hamiltonian truncation from bounded initial local commuting quantum numbers via banded number growth and a commutator budget. [Theorem 12](https://arxiv.org/pdf/2110.06942#page=40) bounds a high-number tail for a simple spectrally isolated eigenstate with finite first absolute moment. Neither is an original finite-period two-source trace comparison for specified **low** partial colors; conversely (1) does not bound the unweighted real-time action on their cylinder of initial states. Our earlier no-isolation low-band estimate needs the uniform repeated compact defect, not a numerically small site occupation.
+* [Birman–Solomyak's Hilbert–Schmidt calculus as in the earlier Paper I proof](PAPER-I-HOMOGENEOUS-THERMAL-FREQUENCY-2026-12-13.md) and ordinary Schatten convexity, trace Jensen and polar decomposition account for the operator algebra. Classify (1) as a direct, explicit comparison from established tools; do not assign it standalone novelty. The nontrivial Wilson theorem candidate is the genuine quantitative low proper-color repeated defect with its native normalization and exposed joint geometry. The nearest audited measurement and Hamiltonian theorems do not supply that input. This does not certify global scientific priority or change readiness B.
+
+## 4. Falsification and limits
+
+1. **Cannot charge a linear one-seam error for arbitrary signs.** Fix physical \(B\), take \(N\to\infty\) even, \(a=B/N\), \(\epsilon=2^{-N}\), \(A=\mathrm{diag}(1,1/2,4^{-1/N})\), and \(P=|v\rangle\langle v|\) with \(v=(\sqrt{\epsilon},\sqrt{1-\epsilon},0)\) and \(S=A^{1/2}\). Then \(p=\epsilon(2-\epsilon)/(1+1/4+\epsilon)\). The first two coordinates of \(C\) have eigenvalues \(c=1-\epsilon/2\) and zero. Set \(G=I\) and \(F=e_{12}+e_{21}\), a self-adjoint norm-one readout. \(W_A=0\), while
+\[
+ |W_C|=\frac{c^N}{c^N+1/4}\frac{\sqrt{2\epsilon(1-\epsilon)}}{c}\asymp\sqrt p.
+\]
+Both physical vacuum gaps stay positive and converge to \(\log(4)/B\); the effect is a noncommuting rotation of the retained eigenvector. This rules out \(O(N^k p)\) for any fixed \(k\) along the family, and any uniform power of \(Np\) strictly larger than \(1/2\). It does not show sharpness of the multiplicative \(\sqrt N\) in the upper bound. Here \(\delta\) stays bounded away from zero, so the usual \(N\delta\) estimate is eventually vacuous while (1) is informative. This is a finite-dimensional hard-cut control, not an actual Wilson counterexample.
+2. **One-seam dilution can hide a complete low state.** Keep \(N\) and \(B\) fixed, \(\lambda=2^{-1/N}\), and take spectrum \(1,\lambda,\lambda^2\) with multiplicity \(m\) on \(\lambda^2\). Delete the unique \(\lambda\)-state exactly (commuting hard cut). Then \(p=d=2/(6+m)\to0\), yet its entire physical level at \(\log(2)/B\) is lost. Its unweighted occupation is one. Thus the \(p\) route alone cannot justify low-band preservation, independent of rate at fixed \(N\). This is consistent with the all-volume thermal pressure control and the distinction between normalized Gibbs and vector-uniform estimates.
+3. **No mass-gap consequence.** A passive factor with arbitrarily small positive energies cancels exactly in (1) if both readouts and the cut act only on the tested factor. Thus the estimate cannot discard hidden states or massless transmission in a complementary sector. No bound on continuum stress normalization, contact subtraction, the actual correlated exterior covariance, low-energy pole or inverse-\(5/2\) moment follows. A measured occupation cannot be substituted for the two physically normalized source legs. The previous equal-coupling bounded-degree thermal correction and logarithmically soft gapless controls remain unchanged.
+
+[Fixture](verify-paper-i-one-seam-balanced-2026-12-14.mjs): 64 noncommuting spectral checks, 768 direct complex word comparisons, 5 hard-rotation checks, 6 dilution cases and an exact integer reconstruction of the two site/midpoint fractions. Proof checked separately by the mixed-basis identities; computational checks are finite controls, not external referee verification.

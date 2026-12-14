@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T05:45:10.837Z",
-  "finished_utc": "2026-12-14T05:49:16.240Z",
-  "base_commit": "812fffffde13d2f1fe4fa7981a8312c8c9230077",
+  "started_utc": "2026-12-14T06:00:14.380Z",
+  "finished_utc": "2026-12-14T06:02:54.366Z",
+  "base_commit": "73716ba4dc7d0c1e8cd0afb2f8a75b0338cd67b7",
   "disposition": "advance",
-  "priority": "Track A C/D1: check if a bounded-degree equal-coupling Wilson closure can still carry first-order thermal signal after physical Gauss projection.",
-  "summary": "A path of fully activated, equal-coupling compact Wilson square petals gives an exact retained holonomy transfer. With finite diffusion down the trunk, the genuine local connected lag difference has strictly positive first-order thermal correction; sufficiently large diffusion suppresses that first coefficient.",
-  "verification": "Exact compact temporal gauge and Markov-law factorization, character heat limit and fusion-positive Feynman–Kac bound, explicit marked oscillator contraction; 5 lattice graphs, 20 limit and positivity checks, 12 large-diffusion and 12 Fock checks.",
+  "priority": "Track B1 / C-D1 scope: compare exact one-seam measurements with repeated original-period Wilson deletion.",
+  "summary": "A correct-slot exact one-seam probability controls full-period balanced bounded-source words with square-root accumulated error. Exact matrix witnesses distinguish the prior split-site insertion and rule out using this probability alone to preserve the whole physical low band.",
+  "verification": "Trace convexity, compressed-eigenvector and independent mixed-spectrum proofs; 64 matrix checks, 768 direct signed words, five hard-rotation checks, six dilution cases and exact rational slot fingerprints. Primary sources checked at the displayed sections and theorems.",
   "blockers": [
-    "Bounded-degree spatial subcomplex is not a filled four-dimensional lattice. Source is a native local plaquette mark, not the complete normalized stress. Actual inverse-5/2 moment, null exclusion and common gap remain open."
+    "No complete normalized physical stress application or bound on retained exterior covariance, inverse-5/2 moment, null exclusion, or dense threshold. Paper I global priority and independent manuscript verification remain open; readiness B."
   ],
-  "next_step": "Look for a genuinely filled-lattice, source-weighted neutral seam estimate beyond separate Gauss projection; do not assume independent site holonomies or second-order thermal gain.",
+  "next_step": "Return to Track A: use actual magnetic coupling of retained exterior means in a filled regulator or bound absolute stress band weight; do not infer suppression from bounded signed comparison.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-bounded-degree-thermal-seam.md",
-    "continuation/verify-wilson-bounded-degree-thermal-seam-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0545.md"
+    "continuation/manuscript-partial-color/PAPER-I-ONE-SEAM-BALANCED-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-one-seam-balanced-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0600.md"
   ]
 }
