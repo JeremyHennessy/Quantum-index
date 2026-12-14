@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T09:00:41.049Z",
-  "finished_utc": "2026-12-14T09:05:57.354Z",
-  "base_commit": "710f83710898344b224656fd37ef280bea4fada8",
+  "started_utc": "2026-12-14T09:15:01.444Z",
+  "finished_utc": "2026-12-14T09:18:21.135Z",
+  "base_commit": "a23e47ee9a6d9cf34347e3cb4944e5f75a8a876c",
   "disposition": "advance",
-  "priority": "D1: original-period, all-thermal-energy signed rest weight below the previously bounded weak-magnetic frequency scales.",
-  "summary": "A convergent vertex polymer expansion gives exact compact Gauss-projected connected Gibbs variance for bounded local insertions in a specified dilute regime. The exact finite-order local charge gives a uniform quartic signed rest bound over each prescribed algebraic frequency window without KMS or volume loss.",
-  "verification": "Trace-Hölder bound on full hit-link heat trace, Haar vertex component factorization, pinned analytic cluster bound, 12,000 rational commutator entries, compact shared-vertex control and 30 exact projected noncommuting time-word checks.",
+  "priority": "D1: weaken the previous dilute-electric covariance condition without dropping thermally occupied states.",
+  "summary": "Resumming the full electric link traces and controlling the exact interacting vertex background extends the same all-energy rest window to u≤1/8, e.g. BΔ≥6/5, and weak βλ. In the actual free radial background the worst-case one-neighbor conditional influence tends to one at small electric period.",
+  "verification": "Exact fixed-gauge Duhamel normalization and marker derivative decomposition, pinned cluster smallness plus weighted Dobrushin comparison, analytic Poisson-image concentration proof, rational beta bound, 60 exact finite twisted traces and 64 separate image checks.",
   "blockers": [
-    "Not arbitrary temperature or isotropic physical scaling. No decay rate as frequency approaches zero at fixed coupling, complete calibrated nonzero-momentum source, inverse-5/2 moment or continuum gap."
+    "No extension to small β by one-site comparison, no frequency-decay rate or prescribed isotropic calibrated source, inverse-5/2 moment or continuum threshold."
   ],
-  "next_step": "Find a source-specific connected low-frequency rate or a physical-scale bridge beyond dilute electric links; do not only increase normal-form order.",
+  "next_step": "Test an actual typical-block or source-weighted bound that controls the two marked terms and is not limited by worst-case one-neighbor influence.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-gauss-heat-rest-window.md",
-    "continuation/verify-wilson-gauss-heat-rest-window-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0900.md"
+    "continuation/2026-12-14-wilson-electric-background-dobrushin.md",
+    "continuation/verify-wilson-electric-background-dobrushin-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0915.md"
   ]
 }
