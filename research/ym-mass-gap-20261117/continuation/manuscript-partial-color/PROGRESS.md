@@ -255,3 +255,8 @@ See [current readiness](READINESS.md) and the [controlling operating plan](../UN
 ## 2026-12-14 01:30 UTC: noncentral original-degree referee check
 
 The [merged-jet reconstruction](PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.md) verifies the original two-raised noncentral descent at every height-one collision and each true shifted bracket cancellation. The refined collision estimate allows the sum of the two transverse lengths, rather than a single anchor. This strictly enlarges the unequal one-chord sufficient regime (original ranks 240/323/403 in the new fixture). Together with the separate exact central audit this pays the named internal dependencies of the scoped eleven-cut packet, but not external priority, all-25 rank or physical energy. Next B2 step: consolidate the independent derivations into one self-contained packet and recheck theorem-by-theorem precedents. Readiness B unchanged.
+
+
+## 2026-12-14 02:15 UTC: consolidated exact eleven-cut packet
+
+[The manuscript theorem packet](PAPER-II-EXACT-ELEVEN-CUT-THEOREM-PACKET-2026-12-14.md) now gives the entire exact literal-quarter argument and a direct equivariant three-stage matching-complex proof. Directness of actual complementary cells is localized and proved before counting; the two chords enter together to retain the ordinary-leaf swap. The powered center detects both original primes, with all 42 remaining blocks independently certified. Independent character and boundary checks confirm the separate bracket-reversal sign. Frozen bytes and readiness B remain unchanged; full independent external review and priority are open.
