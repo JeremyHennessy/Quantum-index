@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T19:30:39.502917+00:00",
-  "finished_utc": "2026-12-14T19:34:32.112Z",
-  "base_commit": "24600ebdeac6c17f3b2c2f9652d5c3ca92fed485",
+  "started_utc": "2026-12-14T19:45:52.516890+00:00",
+  "finished_utc": "2026-12-14T19:48:54.099Z",
+  "base_commit": "9fe29e027aa1471ad2ba6528fea80b55229139f1",
   "disposition": "advance",
-  "priority": "Track A C/D1 A1 actual same-face hot neutral regeneration and sharp thermal force bound",
-  "summary": "The actual first Wilson correction to a free plaquette primitive is bounded by O(T^(3/2)) in thermal L2, with a matching fixed-torus lower from a Gauss-compatible resonance and its torus-neutral double pole. The local weak-magnetic remainder improves to z^(1/4); making a longer free primitive cannot pay this first regenerated sector.",
-  "verification": "Exact Hamiltonian torus weights, full Gauss-compatible local submersion, actual Gibbs small-ball estimates and cutoff derivative. Checked 6720 faces, 53760 outside cycles, 14 transform identities, 42 core and 63 off-core tests, 5 norm scalings, 196 balances and 160 non-self exclusions.",
+  "priority": "Track A C/D1 A1 retain a simple Wilson resonance and bound its actual local magnetic band",
+  "summary": "The actual compact interacting dynamics converges to one retained pendulum over bounded slow time. Its full local magnetic signal and a zero-mean filter give a matching positive hot-clock band of squared weight of order sqrt(z) at speeds of order sqrt(z), fixed-torus lower, with a volume-uniform local low-ball upper O(ell+sqrt(z)).",
+  "verification": "Exact canonical frequency identities, geometrical Gauss submersion, finite-time Gronwall and unchanged-law spectral filter costs; checked 3882 collar faces, 15456 outside-edge witnesses, six numerical resonance comparisons at two step sizes, 625 scaling balances, 25 tail bounds and six small-ball sums.",
   "blockers": [
-    "Nonintegrable neutral term prevents a repeated free inverse from closing the fixed-interaction estimate.",
-    "The auxiliary free torus average is not a physical spectral projection. Physical calibration, inverse-5/2 and common threshold remain open."
+    "Signed stress cancellation and overlapping resonance/collective sectors are not paid by a magnetic one-face estimate.",
+    "The hot-clock band collapses in physical units. Fixed-coupling infrared weight, calibrated inverse-5/2 and common threshold remain open."
   ],
-  "next_step": "Pivot to an interacting resonant normal form retaining the actual near-resonant core, or a nonperturbative interacting source bound; no further free cutoff tuning.",
+  "next_step": "Derive the signed kinetic/magnetic coefficient for the retained resonance, including actual endpoint/corner weights, or bound true overlapping resonant networks without erasing them.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-neutral-regeneration.md",
-    "continuation/verify-wilson-hot-neutral-regeneration-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-retained-pendulum.md",
+    "continuation/verify-wilson-hot-retained-pendulum-2026-12-14.mjs"
   ]
 }
