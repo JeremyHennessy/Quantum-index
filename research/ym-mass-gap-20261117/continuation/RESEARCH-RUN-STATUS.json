@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T12:14:55.062Z",
-  "finished_utc": "2026-12-14T12:19:22.423Z",
-  "base_commit": "71e497fc12bb2ed980280db8e2c3a5901015f3e8",
+  "started_utc": "2026-12-14T12:29:41.628Z",
+  "finished_utc": "2026-12-14T12:34:16.316Z",
+  "base_commit": "98e134853d388c51e29afa5055d82aa64c5f6960",
   "disposition": "advance",
-  "priority": "C/D1: test actual positive dynamics beyond the exact static magnetic susceptibility.",
-  "summary": "The actual full signed source at small spatial momenta has nonzero strict-positive forward Bohr weight below C sqrt(B Delta) in period units, uniformly in volume for the hot-electric fixed-magnetic regime. An actual local magnetic mark also has a two-sided annulus. It does not identify a static center-sign fraction with any dynamic band.",
-  "verification": "Original Gauss heat partition derivative, conditional positive Haar lower on a true force star, exact first/third thermal moment and conserved row-sum estimates. Independent compact-force, center averaging, detailed balance and soft weight fixtures passed.",
+  "priority": "D1: pay far original-period center excursions at fixed coupling and falsify removal of the entire shell complement.",
+  "summary": "An exact local center-pressure decomposition bounds far intermediate energies in the literal magnetic stress term with squared momentum-averaged original Gibbs cost O(g^4/R^2). A genuine homogeneous two-square soft line has its leading amplitude entirely outside the selected kinetic shell; one cannot drop opposite legs merely because the external difference is small.",
+  "verification": "Exact Gauss-invariant center identity, separated Sylvester upper, disjoint input-bin and Parseval readback. Deterministic independent checks: 128 block and tail cases, 9216 bin placements, 128 corner identities; exact compact two-square fourth path sum and squared-resolvent diagonal replay.",
   "blockers": [
-    "Fixed physical coupling and simultaneous spatial refinement are not within this hot benchmark. No calibrated connected stress upper, inverse-5/2, lower edge for broad packets or dense threshold."
+    "Still no bound on the finite-excursion connected signed middle sector, exact physical multiplier, physical inverse-5/2 or dense gap. The explicit soft-line test is fixed graph, not a continuum lower."
   ],
-  "next_step": "Seek an interacting fixed-coupling upper for the complete physically calibrated connected magnetic/stress source. Do not tighten the hot lower-band bounds without a route to that upper.",
+  "next_step": "Seek an actual fixed-coupling signed middle-core covariance estimate retaining energy-density terms and both exterior means; do not narrow the discarded far tail as a replacement.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-positive-stress-band.md",
-    "continuation/verify-wilson-hot-positive-band-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1215.md"
+    "continuation/2026-12-14-wilson-center-pressure-legs.md",
+    "continuation/verify-wilson-center-pressure-legs-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1230.md"
   ]
 }
