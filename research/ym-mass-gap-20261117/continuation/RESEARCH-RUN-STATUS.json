@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T13:15:09Z",
-  "finished_utc": "2026-12-14T13:18:32.371Z",
-  "base_commit": "9cbd0a4dd8f6205b5642055316841472f696db09",
+  "started_utc": "2026-12-14T13:29:47Z",
+  "finished_utc": "2026-12-14T13:36:41.606Z",
+  "base_commit": "616f8926e8585b60e3a749b7d2694fa4b421e3e5",
   "disposition": "advance",
-  "priority": "D1/C: test the genuine moving energy-current interference with the original magnetic pressure on positive physical shells.",
-  "summary": "Established a pointwise-momentum quadratic near-rest bound for the entire signed-cell correction on a fixed smooth positive shell. The unbounded original Wilson current is paid by local electric tails, ambient Gibbs clustering, a real-time thermal Gram, and transverse face-centered reflection. The interference's sign is not fixed by symmetry.",
-  "verification": "Exact face-centered Ward and Lehmann identities; symmetric original-current cap with no energy-state removal; interacting covariance for both retained terms; Bessel and Fourier control. Deterministic checks: 244 phases, 344 reflected sums, 48 sharpness/sign cases and 20 spatial/Bessel count controls.",
+  "priority": "C/D1: identify the genuine native finite-time response of the thermally occupied signed sector and force a two-sided positive window.",
+  "summary": "At fixed graph the true rescaled signed Wilson clock converges to the autocorrelation spectrum of zero-charge reduced Hamiltonian dynamics, paying both hot source legs. Separately, an original Gibbs pressure-curvature bound plus true Wilson sum rules gives volume-uniform two-sided positive annulus lower weight for at least half of any compatible weak magnetic coupling interval.",
+  "verification": "Equivariant semiclassical weighted trace, bounded-time Egorov, explicit two-source-endpoint thermal estimates, nonzero classical derivative and quantitative pressure-curvature cut. Independent 20 free and 20 interacting one-square clock readings with boundary and classical refinement checks, 96 divided-difference pairs and nine pressure slope controls.",
   "blockers": [
-    "The shell constant deteriorates as frequency goes to zero, the resummed guard does not cover the physical weak-electric ray, and no absolute temporal small-frequency power, inverse-5/2, common threshold or calibration is claimed."
+    "Fixed graph for clock convergence; good coupling set can vary with regulator for volume-uniform lower. No temporal upper at fixed physical coupling, calibrated inverse-5/2, null exclusion or dense threshold."
   ],
-  "next_step": "Use a Wilson-specific source dynamics estimate for the surviving positive pressure or time-dependent signed correlation, without further optimizing the rest-axis or ambient spatial envelope.",
+  "next_step": "Seek an actual long-time interacting source estimate uniformly in the necessary scale order; do not extrapolate finite classical time, assume reduced mixing, or replace the pointwise physical upper with a coupling-averaged lower.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-quadratic-current-interference.md",
-    "continuation/verify-wilson-quadratic-current-interference-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1315.md"
+    "continuation/2026-12-14-wilson-hot-gauss-dynamics.md",
+    "continuation/verify-wilson-hot-gauss-dynamics-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1330.md"
   ]
 }
