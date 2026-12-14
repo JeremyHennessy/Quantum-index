@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T14:59:29.441Z",
-  "finished_utc": "2026-12-14T15:03:51.126Z",
-  "base_commit": "de55f02641d93cc786b9ee60e3bdf7d1c56090d7",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: actual ambient retained magnetic mean",
-  "summary": "In the actual weak magnetic hot Wilson limit, independent conditional radial resampling proves a variance floor c z^2 N for the retained magnetic mean at rest and small lattice momenta, and a fluctuation of order z times square-root N with nonvanishing probability. Vanishing rest radial-mean concentration cannot pay the previous energy-only estimate. No positive-frequency or mass-gap claim.",
-  "verification": "Volume-uniform single-star analytic derivative and conditional product Bessel plus controlled fourth moments. Internal independent quartet reconstruction: 96 quaternion moments, 512 center flips, 19,008 periodic packing cases, 2,052,864 phases, seven radial integrals, 24 product projection tests, and three Gaussian controls. No external referee.",
+  "started_utc": "2026-12-14T15:15:54.141Z",
+  "finished_utc": "2026-12-14T15:20:31.569Z",
+  "base_commit": "7b9ae744575fa280e83dec053efd12a9e8f62341",
+  "disposition": "advance",
+  "priority": "Track B2: original physical multidegree versus prior graphic power algebras",
+  "summary": "An actual star and actual path among the eleven cuts have the same graphic matroid and isomorphic complete local power quotients but distinct literal-quarter original singlet ranks, differing by (7(q+1)^3+3(q+1))/2. Characteristic-zero varying-degree proof, exact small anchor and four primary precedent comparisons. No originality certification.",
+  "verification": "Separate binary-apolar rank and literal path Koszul proofs; independent exact source-polynomial ranks 165/134,185/154,705/606; census of 180 actual spanning trees and 120 weight-convolution cases. No external review.",
   "blockers": [
-    "Actual nonlinear posterior may still cancel; radial variance floor does not settle joint Gaussianity or signed observable cancellation.",
-    "Full calibrated signed source at fixed physical separation, complete quantum dephasing, and the positive low-frequency inverse-5/2 moment remain unpaid."
+    "Complete original twelve-dimensional spinor ring proof dependency and scientific precedence review still needed for the broader eleven-cut theorem.",
+    "No Track A physical spectral or mass-gap gate changed."
   ],
-  "next_step": "Do not pursue stronger concentration to zero. Test Wilson-specific signed cancellation or obtain the actual joint mean/variance limit; preserve the independent positive slow-transition objective.",
+  "next_step": "Keep the graphic/uncapped reduction excluded; consolidate exact degree and hereditary link conditions and test the remaining eleven-cut proof dependency. Continue Track A full signed positive-frequency or interacting calibrated cancellation work on the primary line.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-radial-mean-floor.md",
-    "continuation/verify-wilson-radial-mean-floor-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TREE-CAP-PRIORITY-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-tree-cap-obstruction-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/LITERATURE.md"
   ]
 }

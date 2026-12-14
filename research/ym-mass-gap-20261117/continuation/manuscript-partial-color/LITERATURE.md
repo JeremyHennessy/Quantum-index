@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: exact same-local-algebra and different-original-rank obstruction
+
+[Retained star and path comparison](PAPER-II-TREE-CAP-PRIORITY-2026-12-14.md) independently computes an exact cubic gap at the literal quarter despite the same graphic matroid and identical whole local power algebra. [Postnikov–Shapiro (3.1), Theorems 3.1 and 3.3](https://math.mit.edu/~apost/papers/monomial_journal.pdf#page=4) and [Holtz–Ron (8), Theorem 3.8](https://arxiv.org/pdf/0708.2632#page=18) use different directions and exponents and do not retain the six physical caps. [Nambi–Selvaraja Proposition 4.3 and Corollary 5.10](https://arxiv.org/pdf/2612.04627#page=15) credit the path regular sequence and separate whole-ideal powers from the actual non-ACI eleven-generator family. The comparison delimits earlier theorems, not scientific priority; the actual hereditary eleven-cut result remains a nontrivial extension with priority unresolved.
+
 ### December 14: full genuine pair-family obstruction, not the ambient presentation
 
 [All-fifteen pair proof](PAPER-II-ALL-PAIR-SIGN-2026-12-14.md) establishes growing signed first homology of the powered bracket complex even after the five spectator cuts and their matching boundaries are added. [HMSV Theorem 1.2 and §2.1](https://arxiv.org/pdf/0909.3230#page=3) supplies the underlying invariant presentation; [Bernal Guillén–Maclagan Theorem 1.1](https://arxiv.org/pdf/1712.08193#page=2) supplies the ambient Cox presentation; [Maszczyk Theorem 1](https://arxiv.org/pdf/0811.3997#page=3) gives the classical distributivity criterion. None of these cited results explicitly evaluates the moving powered singlet degree and its alternating defect. A nontrivial finite-regulator extension with priority unresolved, not a new ambient presentation, a triple-cut theorem, or a result at the literal quarter.
