@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T23:15:51Z",
-  "finished_utc": "2026-12-14T23:18:12Z",
-  "base_commit": "afdfbaccc702188ddd5c5e46decfe4324b459144",
+  "started_utc": "2026-12-14T23:30:02Z",
+  "finished_utc": "2026-12-14T23:32:29Z",
+  "base_commit": "8b126e8c80aa4cbccf2b3135d345e5969a1f579e",
   "disposition": "advance",
-  "priority": "Track A D1, actual fixed-coupling hot temporal band without susceptibility assumptions",
-  "summary": "Exact smooth sign-conditioned gradient has O(z) spatial operator bound. A horizontal Gibbs derivative and local force moment comparison exclude both the very low and high ends of the derivative spectrum. The unchanged signed rest and near-rest source has volume-free positive hot-band weight at each sufficiently small fixed z.",
-  "verification": "Reconstructed conditional sign derivative including normalizer, exact horizontal fiber integration and local bracket bound. Verified 24 normalized derivatives, 288 compact-star sign checks, 12 derivative spectral controls, and the rotor integration sign.",
+  "priority": "Track A D1, the unchanged hot Wilson local spectrum and retained magnetic force",
+  "summary": "Improved the actual fixed-regulator local low-band squared upper to O(a+sqrt(z)) and isolated the same-face center-even magnetic torque from conditional sign innovations in full packets.",
+  "verification": "Separate kernel finite differences, 168 parameter balances, 747 shared-face parity checks and 28 aligned diagonal checks, plus analytic domain, projection and normalization reconstruction. No external review.",
   "blockers": [
-    "The hot band collapses in physical time units; no uniform semiclassical/spatial interchange, no unweighted low-frequency upper, no inverse-5/2 or common threshold."
+    "At fixed positive z there is a residual weak-coupling floor; nominal wave-packet retained means and same-face torque remain unpaid. The hot scale collapses in physical time."
   ],
-  "next_step": "Test a noncircular dynamical estimate on the unweighted retained slow part at fixed physical normalization, without inferring it from the paid derivative moments.",
+  "next_step": "Test an interacting centered transport or magnetic-current cancellation of the surviving same-face torque and associated retained means rather than optimize another free primitive.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-pressure-free-annulus.md",
-    "continuation/verify-wilson-hot-pressure-free-annulus-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-primitive-parity.md",
+    "continuation/verify-wilson-hot-primitive-parity-2026-12-14.mjs"
   ]
 }
