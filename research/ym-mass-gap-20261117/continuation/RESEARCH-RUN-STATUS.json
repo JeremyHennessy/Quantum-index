@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T07:00:54.391Z",
-  "finished_utc": "2026-12-14T07:06:17.708Z",
-  "base_commit": "312d6206f0632b93e49468ddcffb588006876f3f",
+  "started_utc": "2026-12-14T07:15:00.491Z",
+  "finished_utc": "2026-12-14T07:17:32.370Z",
+  "base_commit": "6c4fd8a3b964dc2d22a4194e9573e7b4b357b330",
   "disposition": "advance",
-  "priority": "C/D1: real homogeneous Wilson rest-source weight below the first magnetic splitting, including the eight-link physical shell.",
-  "summary": "Finite linked kinetic normal form, same-slope cancellation, center parity and bounded eight-link resonance boxes give a no-lower-frequency-edge rest bound through physical continuations 6, 9, 12. It holds on any fixed algebraic weak-magnetic path without total magnetic norm smallness.",
-  "verification": "Analytic linked real-unitary remainder and graph-domain projection; 1,500 rational coefficient tests, 756 parity checks, 282 active parity motifs, 924 reversible resonant witness moves, and a nonzero cubic comparator.",
+  "priority": "C/D1: rigorously extend the actual sub-magnetic source estimate beyond eight links and identify where the first-order geometric mechanism fails.",
+  "summary": "Every actual kinetic shell below 33 has a fixed finite first-slope set, via separated-box invariance even for disconnected supports. An actual compact Wilson transition at 33 expands its box with squared norm 1/10. The original signed low-window upper extends through those shells; a distinct all-state estimate covers sufficiently cold algebraic paths only.",
+  "verification": "Analytic two-layer Gauss lower bound, rigorous lifted box covering and independent normalized Haar fusion. Replayed 48 label changes, 75 first-neighbor pairs, 34 transverse splits, 2,592 periodic corner masks, actual two gauge supports at energy 33, and the exact polynomial Casimir projector.",
   "blockers": [
-    "Higher common kinetic energies, calibrated physical continuum stress, null exclusion, a rate in the lower frequency edge, the actual inverse-5/2 moment and dense common threshold are unpaid."
+    "Repeated neutral propagation at and above 33, nontrivial common hot signal at fixed period, microscopic-to-physical source calibration, a frequency decay rate, continuum inverse-5/2 and the mass gap remain open."
   ],
-  "next_step": "Pay source-weighted states above the controlled electric shells or test a physical-scale interacting covariance mechanism; do not reopen the already verified order-g six-loop window.",
+  "next_step": "Test whether the verified expanding neutral transition can move a complete support persistently through the homogeneous lattice while preserving kinetic energy and exact intertwiner signs. Keep the signed source distinct from this first-order operator.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-submagnetic-low-shells.md",
-    "continuation/verify-wilson-submagnetic-low-shells-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0700.md"
+    "continuation/2026-12-14-wilson-sharp-resonance-box-threshold.md",
+    "continuation/verify-wilson-resonance-box-threshold-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0715.md"
   ]
 }
