@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I stationary-axis refinement, December 14:** [Fractional pressure](PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md) removes auxiliary tiling and size guards for covered layered SU(2) profiles and improves the homogeneous six-plane product. The physical reflected pair and genuine positive coefficients are still necessary. Known operator and U(1) adverse controls exclude stronger extrapolations; priority and external review unresolved. Readiness B.
+
 - **Paper II central referee replay, December 14:** [Scoped pass](PAPER-II-CENTRAL-QUARTER-REFEREE-2026-12-14.md) verifies the powered prime detection, guards the sparse-polynomial support count, and checks all 42 true exceptions with a different rank construction over 65521. Noncentral pole removal remains a separate full-proof review; no external referee or priority claim. Readiness B.
 
 - **Paper II exact original quarter cutoff, December 13:** [Zero central deficit](PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md) recovers every admitted eleven-cut quarter grade and parity. The actual powered strip polynomials prove a uniform result; only the explicitly listed 42 finite blocks require exact modular certificates. No other cut families, energy interpretation, external priority or publication claim. Readiness B.

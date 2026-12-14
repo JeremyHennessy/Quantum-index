@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T00:30:07.921560+00:00",
-  "finished_utc": "2026-12-14T00:34:00.991Z",
-  "base_commit": "a7b224c54e4da0f74768c7534734dd02e848f87b",
+  "started_utc": "2026-12-14T00:45:07.881Z",
+  "finished_utc": "2026-12-14T00:47:42.628Z",
+  "base_commit": "4f23cddd511d2cae14d22bedff0c26b5516310b8",
   "disposition": "advance",
-  "priority": "Track A: cyclic hard exceptional fields in the complete native normalized thermal stress source",
-  "summary": "Global finite-stencil SU(2) tree gauge gives an actual compact scalar action envelope. Original two-copy thermal gluing and real allocation interpolation pay product rarity for cyclic signed stress restrictions without changing period or deleting common hot energies.",
-  "verification": "Exact compact nonabelian tree/plaquette bound, true centered amplitude and original Gauss trace, integer positive-kernel majorant and log-convex spectral interpolation. 1,280 gauge, 640 loop, 1,350 integer and 3,240 interpolation checks; explicit fractional kernel counterexample. Internal only.",
+  "priority": "Track B1: determine which stationarity and reflection conditions the original normalized marked SU(2) upper really requires",
+  "summary": "A fractional cover of the actual affected plaquette planes by stationary transfer axes gives exact original-partition product bounds even for arbitrary allowed physical-time layering. It removes auxiliary reflection tiling and size guards for the covered reflected hard upper and improves the homogeneous all-plane weakening budget from less than one third to less than one half.",
+  "verification": "Original Gauss trace, separate-step min–max, exact source-relative denominator, fractional Hölder and convex splitting; 1,852 cover checks and 45 stationary transverse finite-transfer/path replays. Exact heterogeneous trace and compact U(1) overextension controls. Internal review, not peer review.",
   "blockers": [
-    "The named rare correction vanishes only if its actual number of marks and pole normalization satisfy the quantitative margin.",
-    "No interacting upper for the uncut collective stress, small unpaid closed circuits, or exterior means. No inverse-5/2 moment, null exclusion or mass gap."
+    "Effective source coefficients must stay positive with sufficient stationary-axis coverage of the charged faces. The physical half-histories must still be adjoints.",
+    "No arbitrary signed source, completely nonstationary profile, universal group exponent, original priority determination or infrared result."
   ],
-  "next_step": "Test a distinct signed mechanism on the ordinary retained neutral low-frequency sector, or pay the genuine rare-cluster size tail with the exact source factorization instead of trying to infer an uncut bound from clipping.",
+  "next_step": "In the manuscript keep the sharper covered SU(2) result separate from the compact whole-step, adjoint, and mean-over-submask statements. Return to the primary actual normalized collective stress and surviving neutral low-frequency weight.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-cyclic-rare-thermal-source.md",
-    "continuation/verify-wilson-cyclic-rare-thermal-source-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0030.md"
+    "continuation/manuscript-partial-color/PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-fractional-axis-pressure-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0045.md"
   ]
 }

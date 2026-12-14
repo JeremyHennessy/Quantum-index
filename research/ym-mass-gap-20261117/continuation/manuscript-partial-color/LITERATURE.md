@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: fractional cover of actual stationary axes
+
+[Scope analysis](PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md) credits Lüscher transfer, ordinary Hölder and the preceding one-link order. It supplies a product cost for the marked original partition that the reflected chessboard moment does not imply for non-tilable but covered source layers. The physical half-period adjoint remains. Nontrivial scope/constant refinement; no established external priority.
+
 ### December 14: independent exact certificate and narrowed dependency audit
 
 [Central audit](PAPER-II-CENTRAL-QUARTER-REFEREE-2026-12-14.md) separates the invariant presentation, reduced graph-prime classification and consecutive binomial minors from the two-lift powered map, for which it independently verifies all finite exceptions. Classical source tools do not alone imply the powered quarter statement; nontrivial extension, priority unresolved.
