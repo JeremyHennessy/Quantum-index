@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T16:00:50.540Z",
-  "finished_utc": "2026-12-14T16:03:58.146Z",
-  "base_commit": "7c46582fe95c6e8c02dd29ff103a33707aa995aa",
+  "started_utc": "2026-12-14T16:15:37.837Z",
+  "finished_utc": "2026-12-14T16:18:41.925Z",
+  "base_commit": "d4c9996886c6366ef925823b029f00869545937b",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual soft energy component and signed dynamical cancellation",
-  "summary": "Exact transported face cycles force order-one momentum-innovation weight of the original hot Wilson moving energy density in rescaled frequencies O(z a), including possible zero weight. A gapped harmonic comparator instead places O(1) strictly positive energy weight there while the complete signed source has only O(k^4).",
-  "verification": "Independent algebraic reconstruction plus 96 actual compact parallel-transport/co-closed cycle checks, 96 native packet Rayleigh identities, 2496 harmonic entries and eight nonzero wave families. No external referee.",
+  "priority": "Track B1 Paper I original-period affected-face normalization and independent scope review",
+  "summary": "A tridiagonal SO(3) fusion proof establishes the unnormalized positive convolution comparison and removes the finite-size pressure factor for the admitted signed path and original-action envelopes. The exact SU(2) dimension exponent and the mixed-action total-positivity inference both fail.",
+  "verification": "Analytic nearest-neighbor semigroup, local kernel and periodic trace proof. Internal separate checks: 200 coefficient comparisons, 12960 minors, 680 ratios, five periodic torus sums and four mixed-action negative minors. Primary coefficient and total-positivity results credited; no external referee.",
   "blockers": [
-    "The actual Wilson positive-versus-zero split and signed overlap at the calibrated physical coupling remain open.",
-    "No inverse-5/2, common positive threshold or continuum construction."
+    "Full Paper I integrated referee and priority determination remain open; readiness B.",
+    "No change to physical calibrated low-positive spectral weight, inverse-5/2 or the mass gap."
   ],
-  "next_step": "Test a genuine gauge-invariant source-specific dynamical cancellation with paid exceptional and physical errors, or seek an unweighted calibrated bound by another mechanism; do not extrapolate a global compact dilation.",
+  "next_step": "Return to Track A and test an actual source-specific dynamical cancellation or an absolute low-positive physical weight estimate; retain the compact exact-dilation and soft-energy obstructions.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-slow-density-innovation.md",
-    "continuation/verify-wilson-hot-slow-density-innovation-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SO3-AFFECTED-FACE-REFEREE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-so3-affected-face-2026-12-14.mjs"
   ]
 }
