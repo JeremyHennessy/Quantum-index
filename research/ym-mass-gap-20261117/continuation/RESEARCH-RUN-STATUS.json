@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T06:14:30.969Z",
-  "finished_utc": "2026-12-14T06:18:25.127Z",
-  "base_commit": "7aa3866edb7d11a491a33d455d5214622c1d161b",
+  "started_utc": "2026-12-14T06:29:56.273Z",
+  "finished_utc": "2026-12-14T06:32:53.620Z",
+  "base_commit": "201a95bf849e7df0ab761055be6d6e68c9ca297c",
   "disposition": "advance",
-  "priority": "Track A C/D1: test spatial symmetry on the next genuine neutral shell of the full homogeneous ordered compact Wilson regulator.",
-  "summary": "Same-symmetry extremal six-loop branches retain an unavoidable second-order magnetic harmonic and strictly positive timelike rest weight of the complete signed ordered cell at the original Gibbs period. The result is on a dilute strong-electric route, not the physical vacuum trace.",
-  "verification": "Exact Haar/reduced-resolvent hop and direct-rotation proof; 256 neighboring pairs, 4096 reduced Haar tuples, four momentum grids, full original normalization and unedited physical mode labels.",
+  "priority": "C/D1: retain the full physical Gibbs partition and pay all occupied-to-occupied levels in the genuine six-loop frequency band.",
+  "summary": "A local virtual commutator bound and resonant spin-support rank give a matched all-shell upper on the original signed timelike rest band at frequency near sqrt(3)g. Faster logarithmic cooling isolates the six-loop leading coefficient and yields distinct rest versus momentum-averaged diagnostic thresholds.",
+  "verification": "Analytic local Casimir and graph-domain bound, exact Gauss polymer counting and physical-cluster matching; 198 exact resolvent matrices, 464 low graph label checks, isolated face fusion and 25 cooling-factor checks.",
   "blockers": [
-    "No uniform fixed-physical-scale upper, common thermal shell summability, complete calibrated stress moment or mass gap. The result excludes symmetry-only deletion of this actual neutral contribution."
+    "Artificial strong-electric path and one window only; arbitrarily small frequency relative to g, physical source normalization, fixed-distance exterior covariance, actual vacuum inverse-5/2 moment and common dense threshold remain open."
   ],
-  "next_step": "Seek an interacting thermal comparison that prices higher-shell occupied-to-occupied source channels without importing first-shell spacelike kinematics or unverified period changes.",
+  "next_step": "Attack actual weight below the first magnetic scale using controlled source dynamics or return to physical-scale exterior control. Do not repeat generic hot-energy comparisons or assert a continuum result.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-six-loop-opposite-slope-rest.md",
-    "continuation/verify-wilson-six-loop-opposite-slope-rest-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0615.md"
+    "continuation/2026-12-14-wilson-all-shell-rest-cooling.md",
+    "continuation/verify-wilson-all-shell-rest-cooling-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0630.md"
   ]
 }
