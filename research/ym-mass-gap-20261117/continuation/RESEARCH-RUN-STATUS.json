@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T20:29:37Z",
-  "finished_utc": "2026-12-14T20:32:49Z",
-  "base_commit": "8f3104103aadab46385325460a27c1c94604a9db",
+  "started_utc": "2026-12-14T20:44:27Z",
+  "finished_utc": "2026-12-14T20:46:33Z",
+  "base_commit": "3f4f1ace7cea55d62f7ec09c63b8b2a1d3d9ae07",
   "disposition": "advance",
-  "priority": "Track A C/D1, original complete signed Wilson profile after the local spatial cancellation",
-  "summary": "On each admitted fixed torus the complete unchanged signed hot Wilson stress has matching positive-band weights of order z^(5/2) for a constant profile and z^(3/2) for the remaining nonstaggered profile. Proved the crossover uniformly in profiles and isolated all other face frequencies at each chosen chart; only the exact staggered site mark is null in this band.",
-  "verification": "Checked true two-defect Gauss regularity, finite all-face witness argument, independent time jets and a double-zero filter leakage bound. Executed 36,286 finite face cases on L=16,20, 3 exact resonance rows, 2 parity-component tests and 30 double-zero checks; finite fixtures are not external review.",
+  "priority": "Track A C/D1, joint resonances and source-weighted exceptional corridors in the actual hot Wilson clock",
+  "summary": "Disjoint pairs of genuine horizontal Gauss currents and annealed axis bounds pay a product of adjacent resonance windows, uniformly in the torus. Packed faces yield exponential suppression of long resonant-only paths at sufficiently weak z over actual slow-time trajectories. Local magnetic collision deletions cost O(z^3) in squared source norm.",
+  "verification": "Reconstructed exact folded and planar placements, Gaussian polynomial moments and product radial costs; executed 114048 exact adjacent pairs on three tori, 192 packing classes each and 3936 annular weight cases. Relative probability and corrected source norm are stated separately.",
   "blockers": [
-    "Whole-torus isolation has no volume-uniform probability. The band collapses in original units and cannot establish absolute physical infrared decay, inverse-5/2, null exclusion or a common gap."
+    "Typical nonresonant cells, ambient normalized signed cross-cell covariance, fixed physical-scale decay, inverse-5/2 and the common threshold are not controlled."
   ],
-  "next_step": "Replace the all-other-faces conditional event by actual local block innovations and bound the correlated signed exterior remainder at fixed physical separation; no further finite-volume exponent tuning.",
+  "next_step": "Test whether local temporal innovations suppress typical nonresonant transmission and retained exterior means; use a different interacting mechanism if rare corridors alone cannot pay that covariance.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-whole-profile.md",
-    "continuation/verify-wilson-hot-whole-profile-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-joint-resonance-corridors.md",
+    "continuation/verify-wilson-hot-joint-resonance-corridors-2026-12-14.mjs"
   ]
 }
