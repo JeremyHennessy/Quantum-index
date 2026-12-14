@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T19:45:52.516890+00:00",
-  "finished_utc": "2026-12-14T19:48:54.099Z",
-  "base_commit": "9fe29e027aa1471ad2ba6528fea80b55229139f1",
+  "started_utc": "2026-12-14T20:00:45.072353+00:00",
+  "finished_utc": "2026-12-14T20:03:31.592Z",
+  "base_commit": "c995e6a823db65b9b3bbfd2ce153658185c9f808",
   "disposition": "advance",
-  "priority": "Track A C/D1 A1 retain a simple Wilson resonance and bound its actual local magnetic band",
-  "summary": "The actual compact interacting dynamics converges to one retained pendulum over bounded slow time. Its full local magnetic signal and a zero-mean filter give a matching positive hot-clock band of squared weight of order sqrt(z) at speeds of order sqrt(z), fixed-torus lower, with a volume-uniform local low-ball upper O(ell+sqrt(z)).",
-  "verification": "Exact canonical frequency identities, geometrical Gauss submersion, finite-time Gronwall and unchanged-law spectral filter costs; checked 3882 collar faces, 15456 outside-edge witnesses, six numerical resonance comparisons at two step sizes, 625 scaling balances, 25 tail bounds and six small-ball sums.",
+  "priority": "Track A C/D1 A1 exact signed local Wilson stress in a retained interacting resonance",
+  "summary": "The actual original signed BH-unit site stress has a strictly positive band of squared weight order z^(3/2) in positive hot-clock frequencies of order sqrt(z) on each fixed torus. The magnetic contribution does not cancel the locally unequal kinetic weights. The leading term is a spatial difference exactly, and a weighted Gaussian argument pays a volume-uniform low-ball estimate on the divided derivative.",
+  "verification": "Exact Poisson brackets and Hamiltonian spectral derivative in unchanged law, weighted two-cycle and single-cycle estimates, Gauss pendulum overlap with frequency-localized filter. Fixture: 6859 affine cases, 30 two-mesh transfers, 210 annular cases, 625 cutoff balances, 48 spectral conversions and 25 tails.",
   "blockers": [
-    "Signed stress cancellation and overlapping resonance/collective sectors are not paid by a magnetic one-face estimate.",
-    "The hot-clock band collapses in physical units. Fixed-coupling infrared weight, calibrated inverse-5/2 and common threshold remain open."
+    "Uniform rest and smooth physical weights cancel or suppress the leading one-face coefficient; coherent contributions from many resonances are unpaid.",
+    "The band collapses in physical units; no fixed-coupling infrared estimate, inverse-5/2 or common threshold follows."
   ],
-  "next_step": "Derive the signed kinetic/magnetic coefficient for the retained resonance, including actual endpoint/corner weights, or bound true overlapping resonant networks without erasing them.",
+  "next_step": "Account for the spatial-difference coefficient in several interacting resonant faces or prove a source-weighted collective bound; separately advance independent Paper II proof checks under the existing Track B cadence.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-retained-pendulum.md",
-    "continuation/verify-wilson-hot-retained-pendulum-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-signed-retained-stress.md",
+    "continuation/verify-wilson-hot-signed-retained-stress-2026-12-14.mjs"
   ]
 }
