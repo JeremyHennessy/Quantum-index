@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T20:00:45.072353+00:00",
-  "finished_utc": "2026-12-14T20:03:31.592Z",
-  "base_commit": "c995e6a823db65b9b3bbfd2ce153658185c9f808",
+  "started_utc": "2026-12-14T20:15:41.447428+00:00",
+  "finished_utc": "2026-12-14T20:19:04.322Z",
+  "base_commit": "674f3d44294bce61d4a588725a791900c9f89b14",
   "disposition": "advance",
-  "priority": "Track A C/D1 A1 exact signed local Wilson stress in a retained interacting resonance",
-  "summary": "The actual original signed BH-unit site stress has a strictly positive band of squared weight order z^(3/2) in positive hot-clock frequencies of order sqrt(z) on each fixed torus. The magnetic contribution does not cancel the locally unequal kinetic weights. The leading term is a spatial difference exactly, and a weighted Gaussian argument pays a volume-uniform low-ball estimate on the divided derivative.",
-  "verification": "Exact Poisson brackets and Hamiltonian spectral derivative in unchanged law, weighted two-cycle and single-cycle estimates, Gauss pendulum overlap with frequency-localized filter. Fixture: 6859 affine cases, 30 two-mesh transfers, 210 annular cases, 625 cutoff balances, 48 spectral conversions and 25 tails.",
+  "priority": "Track B2 independent exact range of the powered rank-one invariant test",
+  "summary": "Every prescribed weight-row normal class in the eleven-cut powered rank-one localization admits a global invariant lift. A single determinant pole equals one binary raising kernel; correction by one discarded normal power is surjective by weight strings. Previous finite central test's larger candidate domain is exactly attained; full eleven-cut rank unchanged.",
+  "verification": "Exact covariant frame, collision Taylor expansion and weight-string proof; 164 tuples including the 37 missing onset inputs; counted 64398 normal monomials; verified 493 output rows from 5141 discarded-side columns in 75 positive-pole cases, an explicit bracket lift and an outside-degree counterexample.",
   "blockers": [
-    "Uniform rest and smooth physical weights cancel or suppress the leading one-face coefficient; coherent contributions from many resonances are unpaid.",
-    "The band collapses in physical units; no fixed-coupling infrared estimate, inverse-5/2 or common threshold follows."
+    "No claim of a new full central-rank proof, external peer review, scientific priority, or effect on the physical Yang–Mills mass gap."
   ],
-  "next_step": "Account for the spatial-difference coefficient in several interacting resonant faces or prove a source-weighted collective bound; separately advance independent Paper II proof checks under the existing Track B cadence.",
+  "next_step": "Use the exact input description to simplify the central proof and distinguish the nonzero-weight row from the failed unrestricted residue; primary physics returns to coherent signed response after gradients.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-signed-retained-stress.md",
-    "continuation/verify-wilson-hot-signed-retained-stress-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-EXACT-RANK-ONE-LIFTS-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-exact-rank-one-lifts-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-MANUSCRIPT-2026-12-14.md"
   ]
 }

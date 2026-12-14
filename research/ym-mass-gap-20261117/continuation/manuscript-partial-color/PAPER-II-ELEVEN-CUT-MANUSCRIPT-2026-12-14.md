@@ -197,7 +197,7 @@ The true invariant degree removes that obstruction: the coefficient of \(X_0^{q-
 \[
  r_{ij}=n+q+\delta-\varepsilon-i-j.
 \]
-Indeed diagonal \(SL_2\) weight zero fixes the number of second coordinates at \(2n+q+\delta+\varepsilon\), \(d=e_1\) contributes \(n+2\varepsilon\), and \(a=e_0\) contributes none. Every term of this degree is below the socle \(2P-2\) since \(n-3q+\delta+\varepsilon-2>0\). The remaining monomials in the chart, with each exponent \(<P\), bound actual admissible input from above; we need no assertion that every such monomial is a global invariant.
+Indeed diagonal \(SL_2\) weight zero fixes the number of second coordinates at \(2n+q+\delta+\varepsilon\), \(d=e_1\) contributes \(n+2\varepsilon\), and \(a=e_0\) contributes none. Every term of this degree is below the socle \(2P-2\) since \(n-3q+\delta+\varepsilon-2>0\). The remaining monomials in the chart, with each exponent \(<P\), bound actual admissible input from above; we need no assertion that every such monomial is a global invariant. An [independent exact chart companion](PAPER-II-EXACT-RANK-ONE-LIFTS-2026-12-14.md) nevertheless proves that each such class has a genuine global lift modulo the powered normal ideal: the frame pole is one explicit raising constraint, and the discarded first normal power supplies a correction. This identifies the tested domain exactly without changing or replacing the subsequent full-rank argument.
 
 ### B.3. Exact algebraic certificates in the weighted charts
 
