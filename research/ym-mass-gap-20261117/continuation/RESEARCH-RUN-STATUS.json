@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T03:14:41.599Z",
-  "finished_utc": "2026-12-14T03:19:31.922Z",
-  "base_commit": "98ea0120de9cb4ea121349422d67f3bce87ac01f",
+  "started_utc": "2026-12-14T03:29:40.100Z",
+  "finished_utc": "2026-12-14T03:36:23.065Z",
+  "base_commit": "e719b5e0cab52a72bc94021b896185f7ffe5ca58",
   "disposition": "advance",
-  "priority": "Track A: exactly uniform cubic Wilson dynamics and the source-carrying first physical cold-kinetic shell among all thermal energies.",
-  "summary": "The complete uniform rest mark has no positive Bohr weight involving the true lowest plaquette cluster below u²/(1050 L²) on all even cubic tori at u≤c L⁻⁷. Exact reflection and cubic symmetry remove crossings not controlled by spacing alone.",
-  "verification": "Full Gauss/Haar link calculation, exact cubic discriminant, Riesz remainder and all-thermal pair selection; 729 exact discriminants, 10,368 torus faces, 2,187 exact parity checks and 3,456 explicit Bloch fibers.",
+  "priority": "Track A: actual nonzero-momentum signed source, with volume and full thermal pressure retained rather than a fixed first-shell rest proxy.",
+  "summary": "A true first-shell spacelike transition has exact leading frequency and Gibbs weight for the actual signed corner stencil. Whole-shell momentum average has an explicit scaled limit with total coefficient (27/2)e^(−6b−3e^(−6b)) and no atom at zero; the sector carries no low-frequency timelike weight at nonzero transfer.",
+  "verification": "Actual compact Riesz expansion and full Gauss heat trace; 225 algebraic identities, 1296 literal momentum source/phase checks, 216 branch-patch and seven Fourier-square checks.",
   "blockers": [
-    "Only the first kinetic cluster, zero source momentum and genuinely weak total magnetic perturbation are controlled.",
-    "Full normalized continuum stress inverse-5/2, null exclusion and common threshold remain open."
+    "This uses a single kinetic cluster, weak common magnetic coupling u=L⁻⁸, fixed lattice spacing and logarithmic cooling.",
+    "The first-shell weight is exponentially small at fixed period on growing tori; higher thermal sectors and the calibrated positive timelike inverse-5/2 moment remain open."
   ],
-  "next_step": "Use the exact selection/small-denominator separation on higher interacting neutral shells or instead find a local/source-weighted bound removing the global weak-magnet restriction. Preserve nonzero near-cone and Maxwell controls.",
+  "next_step": "Treat actual many-excitation or higher kinetic shells with original source weighting at fixed period; do not infer all-hot or timelike bounds from this spacelike first-shell limit.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-even-torus-rest-window.md",
-    "continuation/verify-wilson-even-torus-rest-window-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0315.md"
+    "continuation/2026-12-14-wilson-first-shell-spacelike-stress-weight.md",
+    "continuation/verify-wilson-first-shell-spacelike-weight-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0330.md"
   ]
 }
