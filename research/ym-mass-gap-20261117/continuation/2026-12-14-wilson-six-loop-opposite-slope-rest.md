@@ -1,0 +1,67 @@
+# A homogeneous Wilson timelike rest signal survives in the six-loop shell
+
+December 14, 2026 UTC · Track A C/D1 · exact base 7aa3866edb7d11a491a33d455d5214622c1d161b. Actual ordered time-continuum compact SU(2) Hamiltonian on fully filled even cubic tori. Research only.
+
+**Result.** The original uniform signed Wilson cell has genuine **timelike** positive-frequency weight between the two extremal slope families of the second compact electric shell. They carry the same spatial symmetry, and a nonzero momentum harmonic in their second-order magnetic mixing cannot cancel against any on-cube shift. On the specified dilute, strong-electric route the complete balanced Gibbs weight of those pairs is bounded below by
+\[
+ (1-o(1))\,\frac{1}{13824}\,
+ \frac{g^4e^{-9B}}{Z'_B},\qquad \omega=(\sqrt3+o(1))g,\quad q=0 .
+\]
+Here \(q=0\) is the external source momentum; the lower bound sums the actual internal momenta. The source is the same full ordered signed Hamiltonian cell used in the earlier first-shell calculation. All face strengths and all link strengths are homogeneous, without a defect, enhancement or omitted face. This result is a falsification of universal neutral symmetry removal in the **native ordered cell**. It is not the renormalized scalar stress, a Lorentz-invariant spectral statement, or a result in the weak-electric continuum regime.
+
+## 1. Physical transfer and the two simple families
+
+Use the Hamiltonian convention of the [first compact shell](2026-12-14-wilson-even-torus-rest-window.md) on an even \(L^3\) periodic spatial lattice with \(L\ge8\), \(V=L^3\) and all \(3V\) spatial faces present:
+\[
+ K=-\tfrac12\sum_e\Delta_e,\qquad W=\tfrac12\sum_p\chi_1(U_p),
+ \qquad H=K+g(3V-W),\qquad S(f_0)=V^{-1/2}[K-g(3V-W)] .
+\]
+This is the exact spatially uniform corner/endpoint-averaged ordered signed source; \(f_0=V^{-1/2}\). Take \(H'=H-3gV=K-gW\) and \(Z'_B=\operatorname{Tr}_{\rm phys}e^{-BH'}\). Both positive Boltzmann legs are evaluated at the original period; the shift cancels from their normalized weight. Use the [ordered transfer identification](2026-12-12-wilson-electric-guard-light-front.md) of this Hamiltonian and mark before taking any large \(L\) limit, in the lattice Hamiltonian convention of [Kogut–Susskind](https://doi.org/10.1103/PhysRevD.11.395).
+
+The full \(K=9\) physical shell \(P\) consists of normalized fundamental length-six loop traces. Indeed every occupied support has minimum degree two and hence a cycle of length at least four. A highest weight 3 consumes \(15/2\) on one edge; adding three least-cost other occupied edges already exceeds the budget. A label at least 4 is too costly. If any label 2 occurs, \(8m+3l=18\), for \(m,l\) the numbers of labels 2 and 1, is impossible with \(m\ge1\). Hence exactly six fundamental edges occur, with even degree at every vertex; a split into two cycles would need at least eight. At \(L\ge8\) there are no six-edge winding cycles. The [exact geometry of six-loops](2026-11-30-full-six-loop-first-order-spectrum.md) applies periodically: an isolated planar rectangle or a loop in a unique unit cube. Per cube there are four hexagons omitting antipodal vertices and twelve chairs omitting adjacent vertices. Single-plaquette flips share an adjacent length-two path, act only inside each cube, and join the two classes with weight \(1/4\) in \(W\). The block's \(4\times12\) zero–one incidence \(C\) obeys \(CC^*=4I+2\mathbf1\mathbf1^\top\), checked here again in the two-cube hull. Let \(A\) and \(D\) be the normalized uniform vectors on the antipodal and chair types of one cube. Then \(v_+=(A-D)/\sqrt2\), \(v_-=(A+D)/\sqrt2\) have slopes \(+\sqrt3/2,-\sqrt3/2\) of \(M_1=-PWP\). Each is one line per cube. Both cube vectors transform identically under spatial rotations and reflections; neither is a nontrivial orientational component. Translation gives one \(v_\pm(k)\) per momentum and slope. All other first-order slopes, including planar rectangles, are \(0,\pm1/2\).
+
+At each fixed \(L\), use the Riesz projection of \(H'\) at the radius-\(1/4\) circle around 9 and the analytic canonical polar isometry \(\Omega(g)\) from \(P\). The complementary \(K\) denominators are at least \(1/2\) by the exact half-integer grid. The bounded perturbation \(\|W\|\le3V\) gives a disc \(c/V\) with uniformly controlled projection and centered compressed block. The compressed Hamiltonian has
+\[
+ D(g)=\Omega^*H'\Omega=9+gM_1+g^2 M_2+O(g^3V^3),\quad
+ M_2=P W(1-P)(9-K)^{-1}(1-P)WP,                                    \tag{1}
+\]
+where the inverse is only the reduced resolvent. This is the usual second-order direct rotation, derived either by the Riesz expansion or by \(\Omega(g)=P+g(1-P)(9-K)^{-1}(-W)P+O(g^2V^2)\) with its positive polar normalization. Derivative remainder \(O(g^2V^3)\) follows on a smaller disc, not by differentiating an unspecified error. The representation is equivariant under every actual torus symmetry. The true extremal branches \(v_\pm(g,k)\) in each fiber are simple for \(gV^2\) sufficiently small, with \(\|v_\pm(g,k)-v_\pm(k)\|\le CgV^2\) in aligned phase, by the fixed separation of the first-order slopes. Their true frequency is \(\omega_k=\sqrt3g+O(g^2V^2)\). No claim is needed about crossings between distinct state momenta.
+
+## 2. Cross-slope harmonic from the native interacting magnetic term
+
+The earlier [two-cube hop](2026-11-30-six-loop-second-order-cube-hopping.md) calculated the discrete log correction **within** either extremal slope. Here we need the off-diagonal matrix element of the ordered \(M_2\) **between** the slopes. Derive its neighbor terms directly from the reduced resolvent. If distinct cube loops are linked by two faces, their mod-2 symmetric difference has at most eight edges; they must share at least two edges and thus their cubes share a face. A face pair is determined within the two-cube hull: disjoint faces are entirely exposed in the difference; if they share a link each exposes three of its edges. Nonadjacent cubes cannot qualify. The torus case is the same calculation in a local lift; no short witness winds around \(L\ge8\).
+
+For adjacent cubes the exact unordered witnesses found by enumerating the hull have 16 chair-to-chair pairs, each with one unordered face pair, no antipodal entries. One order has the square intermediate (four fundamental links, \(K=6\)); the other has eight fundamental links for 12 pairs (\(K=12\)) and ten for four pairs (\(K=15\)). A possible spin-2 output on a shared product link must be shared by **both** sides of the matrix element, and the potentially shared links of the two products are disjoint. Thus no adjoint intermediate survives; any omitted terms in the reduced-resolvent selection would have to violate the mod-2 witness. All three admitted overlaps are \(1/16\) by the Haar contractions in the earlier hop note. In the ten-link case an independent cubature for the four independent collapsed paths \(a,b,c,e\) uses the signed coordinate-axis quaternions: the integral of \(\chi(ab^{-1})\chi(ce^{-1})\chi(ac^{-1})\chi(be^{-1})\) is \(1/4\), multiplied by the \(1/4\) from the two inserted faces. The shortcut is exact here because each path variable is present twice and the quadrature reproduces its Haar second moment.
+
+In (1) the square plus eight-link contribution cancels, \((1/16)(1/3-1/3)=0\); for the four surviving pairs the square plus ten cost \((1/16)(1/3-1/6)=1/96\). Multiplying by the opposite chair coefficients product \(-1/24\) gives the exact cross-slope nearest-neighbor coefficient \(-1/576\), **not** the positive coefficient within a slope. The two signs in \(v_\pm\) cannot be thrown away. Torus translation implies the complete cross-slope multiplier
+\[
+ m(k)=\langle v_+(k),M_2v_-(k)\rangle=d_0-\frac1{288}\sum_{i=1}^3\cos k_i.       \tag{2}
+\]
+The on-cube constant \(d_0\) is real and independent of \(L\ge8\). For diagonal entries, all face insertions disjoint in edge support give the same scalar contribution \((1/4)/(9-15)=-1/24\) per face; subtract the common scalar \(-3V/24\) from \(M_2\), which does not change (2). Only finitely many faces touching a named loop affect the remaining diagonal. For different loops in the same cube, the two-face exposure argument confines every witness to that cube. Lattice reflection of adjacent cubes gives equal \(+i,-i\) hop coefficients. The Fourier normalization is per state momentum, with no volume factor in \(m\).
+
+Now \(\mathbb E_k\sum_i\cos k_i=0\) and \(\mathbb E_k(\sum_i\cos k_i)^2=3/2\) on the full grid, so
+\[
+ \mathbb E_k |m(k)|^2=d_0^2+\frac{3}{2\cdot288^2}.
+\]
+In particular, whichever value the local coefficient takes, it cannot remove this source channel by symmetry. Even between \(k=0\) and \(k=(\pi,\pi,\pi)\), at least one \(|m|\) is at least \(3/288\); no assertion is made as to which without computing \(d_0\).
+
+## 3. Use the actual signed source on the true eigenvectors
+
+For distinct exact eigenvalues, the total signed mark has only the off-diagonal entry \(2gW=-2g\partial_g H'\), since its complementary \(H'\) term is diagonal. In the canonical compression, writing \(C_g=\Omega^*\Omega'\), the exact derivative is \(D'=\Omega^* (\partial_g H')\Omega+[D,C_g]\). \(C_g(0)=0\) (first derivative of the canonical isometry is off-block), \(\|C_g\|\le CgV^2\) on the small disc for real \(g\), and \(\|D-9\|\le CgV\). Hence the connection contribution after multiplication by \(g\) is \(O(g^3V^3)\). Subtract \(D-9I\) from \(gD'\) in the off-diagonal matrix element, leaving \(g^2M_2+O(g^3V^3)\), and then use the already verified change of vectors in the individual slope fibers. Uniformly over \(k\),
+\[
+ \langle +,g,k|S(f_0)|-,g,k\rangle
+   =-\frac{2g^2}{\sqrt V}\big(m(k)+O(gV^4)\big).                     \tag{3}
+\]
+This is a calculation with the electric and magnetic signs joined before discarding only the exact diagonal entry of \(H'\). A nonzero magnetic matrix element by itself would not establish (3). The slope separation in the true fibers keeps the chosen two endpoints unequal. This calculation does not substitute auxiliary energies for their frequencies.
+
+In the actual balanced positive Bohr measure keep these \(V\) selected oriented pairs with weights \(Z_B'^{-1}e^{-B(E_+'(k)+E_-'(k))/2}\lvert S_{+,-}\rvert^2\). The window \(I_g=[\sqrt3g/2,\,3\sqrt3g/2]\) contains all their lines for small \(gV^2\), regardless of other clusters' contributions. Take \(g=L^{-14}\), \(B=\tfrac12\log L+b\) with fixed \(b\). Then \(gV^4=o(1)\), and \(e^{-B(E_+'(k)+E_-'(k))/2}=e^{-9B}(1+o(1))\) uniformly. The exact Gibbs normalization satisfies \(Z'_B\to\exp(3e^{-6b})\) by the [full heat-readback argument](2026-12-14-wilson-first-shell-spacelike-stress-weight.md#4-exact-full-thermal-normalization-and-the-extensive-patch): compare to \(K\) by Weyl at cost \(B g\|W\|=o(1)\), retain the \(3V\) square components, and bound all larger connected occupied supports by the bounded-degree polymer sum starting at six edges, including the higher representations. Thus the **selected** original rest weight is
+\[
+ (4d_0^2+1/13824+o(1))\; \frac{g^4 e^{-9B}}{Z'_B}.                      \tag{4}
+\]
+All other pairs counted by the original measure are nonnegative. At \(q=0\) the invariant number \(s=\omega^2-q^2\) is strictly positive. The discrete positive inverse-\(5/2\) test against \(\omega^{-5}\) on \(I_g\) is at least \(c g^{-1}e^{-9B}/Z'_B\); even if the zero mode is included with the usual separate \(V^{-1}\) momentum averaging weight, this lower bound diverges along this deliberately deep strong-electric route. It is a regulator sequence for the **thermal ordered** observable, not the vacuum spectral measure in the physical mandate. At a fixed regulator the line disappears on cooling. No unweighted uniform estimate away from strong-electric dilution or at physical fixed separation is claimed.
+
+## 4. Exact scope and controls
+
+The [earlier first-shell result](2026-12-14-wilson-first-shell-spacelike-stress-weight.md) proved that shell's finite-momentum soft transitions are spacelike, and its rest selection is valid in the stated window. Neither extends to the next shell: both cross-slope families here have the same cubic transformation law, the energy transfer is genuinely positive at zero source momentum, and plateau/contact subtraction cannot remove the selected lines. An unperturbed single-species transport/Maxwell comparator can have no timelike one-to-one scattering; it cannot substitute for suppression of this interacting higher neutral shell. A large Gibbs gap above the vacuum can coexist with these small differences between thermally occupied states. The result is compatible with hidden-state, log-soft spectrum and coherent-curvature controls; there is no hypothesis that those channels are absent. The complete physically normalized isotropic stress, absolute physical low-band upper, true inverse moment in the prescribed limit order, and dense family threshold remain open. Next useful attack: control source-weighted grouped occupied-to-occupied contributions without excluding the same-symmetry channels.
+
+[Independent finite checker](verify-wilson-six-loop-opposite-slope-rest-2026-12-14.mjs) checks two cube incidence Grams, all 256 cross-cube pairs, exact surviving spin parities and face witnesses, 4096 reduced ten-link Haar tuples, and the harmonic variance on four full momentum grids. The analytic compression and source identities, not the finite fixtures, establish the actual spectral claim.
