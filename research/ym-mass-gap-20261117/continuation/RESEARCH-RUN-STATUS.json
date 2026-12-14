@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T11:00:25.333Z",
-  "finished_utc": "2026-12-14T11:04:05.640Z",
-  "base_commit": "9c8cb2c5cd6698f53b1f10e6b85e77c134780cc9",
+  "started_utc": "2026-12-14T11:15:07.340Z",
+  "finished_utc": "2026-12-14T11:17:57.766Z",
+  "base_commit": "6be6d2fd4d5889dd3beead97416392139479ed0f",
   "disposition": "advance",
-  "priority": "C/D1: actual two-axis neutral radial conditional screen and precise remaining link covariance.",
-  "summary": "The interacting original-period radial limit has exponentially decaying whole Gaussian fluctuations conditioned on retained spatial links. Moderate radii, weak holonomies and exceptional paths are paid. The even conditional means are approximated exponentially by actual local Dirichlet link observables, leaving the determinant-law covariance unpaid.",
-  "verification": "Exact conditional Gaussian and holonomy density bounds; relative form conjugation, Gaussian Hermite and Schur comparisons. Internally checked 256 holonomy controls, 64 form tests, 64 residual-checked inverse blocks, 16,380 path patterns, and a surviving even covariance counterexample.",
+  "priority": "C/D1: finite one-link normalized odds in the actual determinant-weighted marginal.",
+  "summary": "A polynomial holonomy tail plus a retained-good-collar form bound makes the full one-link conditional odds insensitive, in actual-law averaged supremum, to arbitrary simultaneous exterior replacements. The resulting exact Dirichlet link density comparison does not assume the altered exterior is typical.",
+  "verification": "Exact two-link Haar oscillation debit, disjoint source moments, convex finite connection interpolation, Schur and Jacobi comparison. 301 normalized-density cases, 16 exterior replacements, 640 Schur tests, and a common-axis singular control.",
   "blockers": [
-    "The remaining determinant-weighted link covariance, physically calibrated stress, inverse-5/2 moment, dense positive threshold and isotropic limit are not established."
+    "No contraction through retained neighbors, connected even link covariance, calibrated scalar stress, inverse-5/2, or physical threshold. Finite-range kernels can support phases."
   ],
-  "next_step": "Control actual determinant-weighted connected Dirichlet link predictors or a calibrated stress cancellation; investigate loop/response locality without assuming link mixing.",
+  "next_step": "Seek a source-restricted local influence sum or a fresh interacting magnetic/stress cancellation; no further far-collar tuning without a connection to ambient decay.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-two-axis-screen.md",
-    "continuation/verify-wilson-two-axis-screen-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1100.md"
+    "continuation/2026-12-14-wilson-retained-link-odds.md",
+    "continuation/verify-wilson-retained-link-odds-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1115.md"
   ]
 }
