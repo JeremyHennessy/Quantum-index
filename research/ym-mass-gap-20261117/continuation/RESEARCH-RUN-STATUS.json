@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T16:15:37.837Z",
-  "finished_utc": "2026-12-14T16:18:41.925Z",
-  "base_commit": "d4c9996886c6366ef925823b029f00869545937b",
+  "started_utc": "2026-12-14T16:30:35.135Z",
+  "finished_utc": "2026-12-14T16:33:50.553Z",
+  "base_commit": "5e18abd66fb009887297b93886f1e54b05a2b7ab",
   "disposition": "advance",
-  "priority": "Track B1 Paper I original-period affected-face normalization and independent scope review",
-  "summary": "A tridiagonal SO(3) fusion proof establishes the unnormalized positive convolution comparison and removes the finite-size pressure factor for the admitted signed path and original-action envelopes. The exact SU(2) dimension exponent and the mixed-action total-positivity inference both fail.",
-  "verification": "Analytic nearest-neighbor semigroup, local kernel and periodic trace proof. Internal separate checks: 200 coefficient comparisons, 12960 minors, 680 ratios, five periodic torus sums and four mixed-action negative minors. Primary coefficient and total-positivity results credited; no external referee.",
+  "priority": "Track A C/D1 actual compact dynamical cancellation test",
+  "summary": "An exact compact Wilson kinetic innovation gives an order-one signed-source overlap on hot-clock times of order 1/z and a residual lower for virial generators with norm small relative to 1/z. The harmonic norm scale cannot cancel this compact source without paying a moving-energy or larger derivative debit.",
+  "verification": "Analytic full-Gauss conditional and real-time boundary proof; 512 independent conditional and 512 time-bound finite skew-generator checks plus 72 harmonic identity/scale checks. No external referee.",
   "blockers": [
-    "Full Paper I integrated referee and priority determination remain open; readiness B.",
-    "No change to physical calibrated low-positive spectral weight, inverse-5/2 or the mass gap."
+    "These hot-clock overlaps can include the exact zero mode; the unweighted calibrated slow positive response remains open.",
+    "A moving-energy subtraction is not an established plateau removal. Inverse-5/2, common threshold and continuum construction are unpaid."
   ],
-  "next_step": "Return to Track A and test an actual source-specific dynamical cancellation or an absolute low-positive physical weight estimate; retain the compact exact-dilation and soft-energy obstructions.",
+  "next_step": "Stop trying small-norm ordinary virials; test a genuinely source-specific low-frequency collective mechanism or a paid large-norm corrector that retains the moving-energy contribution.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SO3-AFFECTED-FACE-REFEREE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-so3-affected-face-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-virial-innovation-obstruction.md",
+    "continuation/verify-wilson-hot-virial-innovation-obstruction-2026-12-14.mjs"
   ]
 }
