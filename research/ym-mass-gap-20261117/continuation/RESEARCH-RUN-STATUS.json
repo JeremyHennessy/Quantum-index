@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T18:00:14.902Z",
-  "finished_utc": "2026-12-14T18:04:49.701Z",
-  "base_commit": "e806a77da9d3fcefe2047afd4dedc8f4ef41c694",
+  "started_utc": "2026-12-14T18:14:51.232Z",
+  "finished_utc": "2026-12-14T18:20:45.946Z",
+  "base_commit": "567a4965c31f057d45f4675d96156a94efbcfd73",
   "disposition": "advance",
-  "priority": "Track B1 original-period Wilson source-dependent manuscript bound",
-  "summary": "A witness-scale relative density bound extends the principal unchanged-field signed Wilson cutoff theorem from bounded marks to a fixed finite original-law Lp norm in fundamental SU(2) and standard SO(3), with the original cutoff power. An actual single SU(2) seam gives exponential rare-field amplification ruling out unrestricted p < 2.",
-  "verification": "Independent finite controls: 69885 Fourier modes, 25 literal compact sign checks, 2048 noncommuting reverse-chord checks and 54 Gaussian norm controls. The analytic argument uses the genuine rotated Wilson weight, separately paid affected-face normalization and unequal transfer ends.",
+  "priority": "Track A C/D1 A2 ambient signed Wilson layer pressure",
+  "summary": "At separated layers the complete literal hot electric-minus-magnetic covariance equals that of the complementary positive-Gauss auxiliary source. Spatial transfer positivity and original magnetic pressure bound the full ambient result, including exterior means, by O(1/R) for transverse-constant smooth native profiles at fixed longitudinal physical separation, integrated over magnetic strengths.",
+  "verification": "Exact original torus transfer and complementary Wick identities plus 1270 spectral rows, 1152 projection comparisons, 2540 layer identities and 128 independent pressure-integral fixtures. Ordered hot limit precedes spatial refinement.",
   "blockers": [
-    "Optimal moment exponent and the compact endpoint p = 2 are not established.",
-    "No connected exterior-mean decay, physical-unit stress bound, inverse-5/2 moment, physical mass gap or external novelty/referee determination."
+    "The good coupling set may vary with the regulator; transverse localization and unaveraged fixed-coupling decay are not established.",
+    "No estimate on calibrated physical Bohr shells, inverse-5/2, or the dense common physical gap."
   ],
-  "next_step": "Return to Track A A2: test a source-weighted mechanism for the actual signed exterior means at fixed physical separation; do not treat the positive witness likelihood as an infrared estimate.",
+  "next_step": "Test whether the actual spatial transfer can control transverse momentum or the fixed-coupling susceptibility without losing original normalization or appealing to conditional corridor mixing.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-LP-REFEREE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-original-lp-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md"
+    "continuation/2026-12-14-wilson-ambient-signed-layer-pressure.md",
+    "continuation/verify-wilson-ambient-signed-layer-pressure-2026-12-14.mjs"
   ]
 }
