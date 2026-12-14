@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T00:59:57.170Z",
-  "finished_utc": "2026-12-14T01:03:51.392Z",
-  "base_commit": "b41843061477dc63f712214749c75819c9b5c81a",
+  "started_utc": "2026-12-14T01:14:36.765Z",
+  "finished_utc": "2026-12-14T01:17:23.254Z",
+  "base_commit": "06f8c3801a87593b50de66201c4fda03b45e8e85",
   "disposition": "advance",
-  "priority": "Track A: actual volume-free equilibrium spectral upper for the collective electrically neutral Wilson magnetic component",
-  "summary": "The original Gibbs first-moment debit for the actual neutral magnetic source is bounded by a squared spatial gradient plus a quartic rest term, uniformly in volume and hot energies. The all-band quartic power is attained on a genuine equal-coupling two-square Wilson graph.",
-  "verification": "Local integer kinetic inverse with graph domains, Jacobi and thermal stationarity, zero row and column spatial sums, local fourfold commutator budget, actual shared-edge Haar fusion and stable physical cluster pairing. 162 Gibbs identities and gradient checks plus 36 stationarity checks. Internal only.",
+  "priority": "Track A: local second-order neutral dressing and an unweighted true-Bohr band bound on the complete signed ordered cell",
+  "summary": "A second local corrector converts the neutral magnetic remainder to explicit squared-coupling amplitude in the original Gibbs momentum-averaged positive band down to g²/Delta at weak local magnetic strength and small momentum-to-frequency ratio. No volume-sized norm, no kinetic-pair substitution and no hot-state cutoff.",
+  "verification": "Exact grade-zero virtual bracket halves by Jacobi, two literal gradient currents, true-energy division and double Parseval plus per-volume kinetic moment. 12 graded and 12 current checks, 60 corrected identities, 15 rest and 602 phase checks. Internal only.",
   "blockers": [
-    "Weighted first moment of a specified ordered Hamiltonian subsource, not the complete normalized stress; the lower frequency debit is essential.",
-    "The physical coupling regime, collective exterior means, near-null density, inverse-5/2 moment and common threshold remain open."
+    "Positive lower band edge and small physical ratio are indispensable here; this is not a pointwise individual momentum estimate.",
+    "The ordered cell is not the full normalized scalar. Native coupling, near-null response, retained exterior covariance, inverse-5/2 and dense threshold remain open."
   ],
-  "next_step": "Seek a mechanism converting the surviving signed physical response to a near-null estimate without dividing the weighted neutral budget by uncontrolled soft frequencies. Check contact subtraction and retain both thermal legs.",
+  "next_step": "Test whether the real physical source supports a nondivisive low-window bound at the natural cone, rather than assuming the ordered low-momentum band or weak local parameter covers it.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-collective-neutral-gradient-debit.md",
-    "continuation/verify-wilson-collective-neutral-gradient-debit-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0100.md"
+    "continuation/2026-12-14-wilson-signed-cell-neutral-normal-form.md",
+    "continuation/verify-wilson-signed-cell-neutral-normal-form-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0115.md"
   ]
 }
