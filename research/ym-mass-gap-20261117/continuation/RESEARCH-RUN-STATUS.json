@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-13T23:44:32.873Z",
-  "finished_utc": "2026-12-13T23:47:10.650Z",
-  "base_commit": "472581842ba6e55b37033f952f96ec5492e6f02b",
+  "started_utc": "2026-12-14T00:00:05.694Z",
+  "finished_utc": "2026-12-14T00:03:43.016Z",
+  "base_commit": "de314a7c248133e423640dc52e33b4a9c9195719",
   "disposition": "advance",
-  "priority": "Track A: transfer the one-face hard cutoff to the actual physical fractional Wilson guard",
-  "summary": "Local symmetric pinning and operator concavity carry the exact fixed-coupling alpha>1/4 threshold to the full interacting transfer with no spatial-volume penalty. For alpha at least 280/289 the unmodified hard event inherits its one-link rare weight uniformly in coupling on both actual source legs.",
-  "verification": "Full positive Gauss top-eigenvalue identification, centered compact-pair pinning, local spin compensation and true operator Jensen in both directions; 2,048 Bessel, 3,360 compensation, 420 noncommutative form and 500 quaternion controls. Internal only.",
+  "priority": "Track A: actual multi-face rare-field propagation through one interacting Wilson step",
+  "summary": "The physical padding transition is the maximum marked nonbacktracking cycle mean. Closed marked loops defeat every positive transfer power, and fixed bypass colors force strict endpoints for the first one, two and three square sides. Bounded marked trees retain product rarity on both signed legs uniformly in coupling and component number.",
+  "verification": "Exact localized Gauss circulation with a finite collar, physical operator Jensen and local pinning, simultaneous hard Fourier recurrence, fixed-color endpoint counterexample and forest Bessel budget. Exact Karp and cycle potential on 384 arcs, 240 transport and 480 forest checks, actual half-angle numerical integrals. Internal only.",
   "blockers": [
-    "One temporal face, not the full stress observable. No bound transferring the physical padding to the absolute low-frequency source.",
-    "No inverse-5/2 moment, common threshold, continuum result or external review."
+    "All bounds concern marked faces of one actual step. Cyclic hard masks do not admit a positive full transfer power; the whole stress is not an acyclic mark.",
+    "The unchanged normalized collective/exterior signal, arbitrarily hot common legs, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Use the physical one-face estimate only with a true normalized source factorization; price overlapping temporal neighborhoods or the remaining source-local two-leg comparison. Do not use arbitrary-pointwise hard majorization on signed forms.",
+  "next_step": "Test an actual signed, normalized two-leg factorization for the remaining cyclic/exterior component, rather than widening the local forest proof or inferring a low Bohr window from a bound on individual leg energies.",
   "evidence_paths": [
-    "continuation/2026-12-13-wilson-local-physical-guard.md",
-    "continuation/verify-wilson-local-physical-guard-2026-12-13.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-13-2345.md"
+    "continuation/2026-12-14-wilson-multiface-physical-guard.md",
+    "continuation/verify-wilson-multiface-physical-guard-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0000.md"
   ]
 }
