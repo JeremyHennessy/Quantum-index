@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T11:29:27.104Z",
-  "finished_utc": "2026-12-14T11:32:56.565Z",
-  "base_commit": "e64ff435214054b2c2f80d8402fb26d03a6fcbc9",
+  "started_utc": "2026-12-14T11:45:18.925Z",
+  "finished_utc": "2026-12-14T11:48:16.923Z",
+  "base_commit": "19971add8e61c71de84daf09f26deac695f603e7",
   "disposition": "advance",
-  "priority": "C/D1: falsify uniform radial nearest-neighbor transport at actual magnetic coupling.",
-  "summary": "The exact interacting radial specification defeats every fixed single-power scalar transport cost in the stated class. Coherent amplification defeats linear, logarithmic, bounded and concave scales; unequal but comparable large radii defeat every power above one. The fully integrated magnetic weight leaves the decisive coefficients unchanged.",
-  "verification": "Exact SU(2) phase-balanced angular integral and derivative budget; independent 36 homogeneous, 16 heterogeneous and three original bounded-section tests plus six nonzero-z single-plaquette phase integrations.",
+  "priority": "B1: pay unchanged-geometry thermal action marks through the original Wilson seam with unequal end factors.",
+  "summary": "In the isotropic fundamental SU(2) exposed-witness geometry the original thermal action, including across an edited face, now has an absolute tilt bound with cost depending on total tilt mass, not the source support size or a bare-coupling supremum. The original unmarked Wilson partition, period, heterogeneous finite masks and factorial-scale tails are retained.",
+  "verification": "Exact reverse chord, surviving cube witness and separate positive repeated half-factor normalization; 2048 cube, 4096 reverse-chord, 2048 source-debit, 540 asymmetric factor and 120 complete-word checks. Theorem-level comparison with periodic plaquette moment, compact contour and split-site results; no external review.",
   "blockers": [
-    "No averaged contraction at moderate radii, connected even physical stress measure, inverse-5/2 or physical gap. The obstruction is fixed-torus worst-case, not an infrared lower bound."
+    "No bound on the calibrated connected stress, ambient neutral means, inverse-5/2 moment or dense threshold. Complete manuscript referee review and priority audit remain open."
   ],
-  "next_step": "Pivot away from deterministic single-power costs toward source-weighted block estimates or calibrated magnetic stress cancellation; preserve Track B and do not expand far-collar tuning.",
+  "next_step": "Return to Track A: test whether the unchanged normalized stress combination has a signed connected cancellation at fixed interaction with both neutral exterior means retained, rather than using the new absolute thermal bound as infrared decay.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-radial-cost-obstruction.md",
-    "continuation/verify-wilson-radial-cost-obstruction-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1130.md"
+    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-ACTION-MARKS-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-original-action-marks-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1145.md"
   ]
 }

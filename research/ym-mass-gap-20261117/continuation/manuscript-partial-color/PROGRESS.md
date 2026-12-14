@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I original-geometry action marks, December 14:** [Weighted witness and asymmetric balance](PAPER-I-ORIGINAL-ACTION-MARKS-2026-12-14.md) pay the actual unedited thermal mark through the edited face at the same Wilson period. The tilt budget is independent of support at fixed total weight. This does not prove a physical connected or calibrated spectral bound; readiness B and frozen text unchanged.
+
 - **Paper I actual Wilson slot separation, December 14:** [Two-square theorem](PAPER-I-ACTUAL-WILSON-SLOT-SIGN-2026-12-14.md) proves the same proper-subset singlet has strictly different site and midpoint probabilities at small spatial coupling. On the isotropic strong-coupling diagonal the corresponding complementary probabilities start at β²/8 and β⁶/512. This addresses the actual-Wilson identity question, not weak-coupling priority, a physical gap or external review. Readiness B.
 
 - **Paper I correct-slot one-seam comparison, December 14:** [Proof and theorem-level comparison](PAPER-I-ONE-SEAM-BALANCED-2026-12-14.md) controls repeated removal for bounded balanced original-period words from one rigorous midpoint occupation. A square-root signed hard-cut example and a complete light-state deletion show why this cannot replace the uniform repeated norm. Exact split-site and kinetic-midpoint fractions differ, even for a cut commuting with the kinetic operator. Generic proof tools credited; no new stress bound, priority conclusion, or readiness change.
