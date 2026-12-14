@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T15:30:40.070Z",
-  "finished_utc": "2026-12-14T15:34:28.974Z",
-  "base_commit": "fa9f5a0f6ba6d1a9ded3ee5349f3317a86aa28cf",
+  "started_utc": "2026-12-14T15:46:40.000Z",
+  "finished_utc": "2026-12-14T15:49:53.267Z",
+  "base_commit": "36b93fc0d4c4468cabfe96c18b995d42c71abd9b",
   "disposition": "advance",
-  "priority": "Track A C/D1 native signed source and hot Gauss kinetic identity",
-  "summary": "Exact projector identity makes the native centered kinetic conditional mean a spatial Laplacian, O(a^1/2) for fixed-size smooth physical profiles in the ordered hot regime. The actual magnetic radial floor therefore survives in the complete signed source on those profiles and quantitative low Fourier modes. Equal-time only; not a positive-frequency or mass-gap theorem.",
-  "verification": "Analytic edge-diagonal trace identity and actual multi-cube inverse moment; native four-corner magnetic response and conditional replicas. Independent numerical checks: 14 projector identities, 364 gauge checks, six profile scales, 18 face-phase identities. No external referee.",
+  "priority": "Track A C/D1 original hot Wilson kinetic representative and genuine positive band",
+  "summary": "The complete literal signed Wilson mark has a positive annulus at fixed weak magnetic coupling for admitted moving and rest packets in the ordered hot limit, without coupling averaging. The Gauss electric variance and true moving-energy current pay the lower edge; the physical band still shrinks.",
+  "verification": "Analytic proof with actual all-energy positive first/third moments and fixed-graph Gauss clock. Internal independent algebraic checks: 12 masks, 76,032 edge-star comparisons, 24 Gaussian quadratures and 96 spectral cut/falsifier cases; no external referee.",
   "blockers": [
-    "Actual physical coupling and normalized signed slow spectrum remain unpaid.",
-    "The auxiliary radii do not define a physical time projection; zero and positive soft weights cannot be separated by this equal-time bound."
+    "The low positive unweighted moving-energy contribution and absolute calibrated stress weight at the physical ray remain uncontrolled.",
+    "Inverse-5/2, common threshold and full continuum existence remain open."
   ],
-  "next_step": "Test a rigorously defined dynamical/contact projection in the original period and physical normalization. Do not assume bare static electric cancellation, uniform hot-to-physical interpolation, or a scalar threshold.",
+  "next_step": "Seek an absolute source-weighted physical bound on the original moving conserved-density sector; a current bound or another shrinking hot annulus is not sufficient.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-native-kinetic-divergence.md",
-    "continuation/verify-wilson-hot-native-kinetic-divergence-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-kinetic-annulus.md",
+    "continuation/verify-wilson-hot-kinetic-annulus-2026-12-14.mjs"
   ]
 }
