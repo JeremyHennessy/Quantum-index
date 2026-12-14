@@ -1,22 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T14:30:31.954Z",
-  "finished_utc": "2026-12-14T14:40:59.718Z",
-  "base_commit": "0d469e02e1f074ab82919b07883e0c333806ed19",
+  "started_utc": "2026-12-14T14:44:53.007Z",
+  "finished_utc": "2026-12-14T14:48:02.818Z",
+  "base_commit": "af07335fb92d4caaf79522f353596b1749781ff6",
   "disposition": "advance",
-  "priority": "B2: independently audit the actual eleven-cut mixed-divisor cancellation and weighted powered onset.",
-  "summary": "Reconstructed the genuine cancellation via the exact quotient of liftable specialized syzygies, calculated the open-center mixed-divisor kernel and exhibited invariant torsion outside the margins. The powered two-prime test has a sharp finite clearing exponent. An independent divided-power recurrence found full rank in all 37 remaining weighted onset cases.",
-  "verification": "Independent prime 32749; all 37 tuple counts match, 18043 origin chart and 19711 rank-one chart columns. 10240 literal mixed-divisor matrix checks, 441 diagonal restrictions, 14 invariant counterexamples, 1024 sharp socle and 316160 margin checks. Internal review only.",
+  "priority": "A1/A2 C/D1: test whether the nonlinear thermal energy-only contribution vanishes at growing spatial volume.",
+  "summary": "At fixed small nonzero magnetic tilt, in the actual Gauss-reduced hot Wilson law, uniformly bounded conditional connected cumulants and genuine kinetic Gamma smoothing make the energy regression linearly approximable at a power rate conditional on all radii. The ambient energy-only remainder is explicitly a posterior of the retained radial mean and variance.",
+  "verification": "Analytic linked expansion with arbitrary conditional tilted-Haar product background, exact Gamma characteristic and relative/tail regression estimates. Twelve independent finite convolution controls and 5184 face-incidence checks; a bounded variance-mixture control keeps nonzero ambient nonlinear weight. No external referee.",
   "blockers": [
-    "Consolidation across the analytic and small-grade scopes and theorem-level scientific originality audit remain incomplete. No all-25 result or external referee verdict.",
-    "The primary physical inverse-5/2 moment, null exclusion and dense common mass-gap threshold remain unpaid."
+    "Neither the conditioned magnetic mean nor its variance has the required ambient radial control. A conditional Gaussian limit cannot pay that missing term.",
+    "Ordered hot regime and energy-only component: no complete quantum plateau upper, physical positive spectrum, inverse-5/2 or common gap."
   ],
-  "next_step": "Resume Track A; in the next bounded Paper II batch consolidate the checked lemmas and distinguish exact prior results from the graph-specific new theorem.",
+  "next_step": "Bound or falsify concentration of actual radial conditional-pressure derivatives, focusing on correlated exterior terms not redoing bounded-conditional CLT.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-MIXED-DIVISOR-AUDIT-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-mixed-divisor-torsion-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/verify-paper-ii-divided-power-onset-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/paper-ii-divided-power-onset-confirmation-2026-12-14.json",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1430.md"
+    "continuation/2026-12-14-wilson-hot-radial-regression.md",
+    "continuation/verify-wilson-hot-radial-regression-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1445.md"
   ]
 }
