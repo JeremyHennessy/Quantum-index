@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T04:59:35.380Z",
-  "finished_utc": "2026-12-14T05:05:06.255Z",
-  "base_commit": "a10fc802b15e145b025ac26641f293090063fbb5",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test actual trace vertices for an algebraically protected zero at the timelike null boundary, beyond weak-magnetic shell estimates.",
-  "summary": "The known gauge-anomaly hard tree has a nonzero four-leg null vertex even after projecting both transverse SU(2) pairs to color singlets. The separately conserved standard single-species massive scalar stress also has a nonzero null Born form factor and a finite-period positive two-to-two cut down to s=0.",
-  "verification": "Primary color/helicity and anomaly inputs; exact six cyclic orders, 54 literal Pauli matrices, 80 rational scalar cases, 1600 direct Ward components, 320 improvement checks and 17 angular integrals. Explicit mass-gap and Born/window limitations.",
+  "started_utc": "2026-12-14T05:15:25.863Z",
+  "finished_utc": "2026-12-14T05:19:05.146Z",
+  "base_commit": "fad7a8476643c81ead2b7eff8e2af24765e1c242",
+  "disposition": "advance",
+  "priority": "Track B2: adversarially test the eleven-cut closure for hidden relations when individual cuts are removed.",
+  "summary": "A single compatible decomposition now works for every subfamily of the eleven physical pair cuts at literal quarter. The actual two-chord links and central link require separate coprime directional and binomial arguments; full rank alone was insufficient.",
+  "verification": "Original bracket proof of every link, prior full-rank assembly kept separate; 66 literal link ranks, 30 proper-subfamily ranks, 720 exact binomial minors and 66,240 row-admission checks. Primary distributive-lattice theorem compared.",
   "blockers": [
-    "Perturbative hard color singlets do not identify physical Gauss-invariant compact Wilson states or a matched full renormalized stress. Born cut calculations do not establish the interacting thermal spectrum.",
-    "No absolute bound for the actual low-energy trace, inverse-5/2 moment, null exclusion or dense common threshold."
+    "Originality and independent manuscript-level validation remain unresolved. No all-25 or higher-cutoff theorem, projection-angle estimate, or energy implication.",
+    "Track A inverse-5/2 moment, normalized Wilson low-energy neutral weight, null exclusion and dense common threshold remain open."
   ],
-  "next_step": "Use actual Wilson dynamics to suppress both-thermal neutral sectors, or justify a fixed-window vacuum extraction in the prescribed order of limits before an unbounded inverse-shell test. Do not use Ward or perturbative neutrality as a substitute. Next allocated manuscript pass: targeted independent assumption audit of the last eleven-cut finite margins.",
+  "next_step": "Return to Track A: attack actual both-thermal Wilson neutral stress dynamics or establish the justified fixed-window vacuum extraction. Next manuscript pass compare a fully scoped companion theorem with prior powered-invariant ideals without assuming distributivity of all cuts.",
   "evidence_paths": [
-    "continuation/2026-12-14-null-trace-color-neutral-born.md",
-    "continuation/verify-null-trace-color-neutral-born-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0500.md"
+    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-HEREDITARY-DECOMPOSITION-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-eleven-hereditary-decomposition-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0515.md"
   ]
 }

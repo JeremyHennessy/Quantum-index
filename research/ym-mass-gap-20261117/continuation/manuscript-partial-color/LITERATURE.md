@@ -1,5 +1,10 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: exact eleven-cut arrangement versus abstract distributive criterion
+
+[Maszczyk, Theorem 1 and Corollary 1](https://arxiv.org/pdf/0811.3997#page=3) provide the exact intersection-complex conclusion for an already distributive lattice and an equivalence quantified over all of that lattice. The [new two-chord eleven-cut link proof](PAPER-II-ELEVEN-HEREDITARY-DECOMPOSITION-2026-12-14.md) establishes the missing distributivity for the original powered invariant subspaces, including the literal finite onset, by actual bracket divisibility and a two-leaf central minor. Earlier one-chord splitting does not treat the two-chord spoke link or the extra central partner in a chord link. Classify as a graph- and degree-specific structural extension using prior abstract machinery, not a general homological theorem or confirmed priority. A full Euler rank alone does not imply hereditary exactness.
+
+
 ### December 14: the literal-quarter onset is closed
 
 [Weighted local closure](PAPER-II-POWERED-LOCAL-CLOSURE-2026-12-14.md) uses the known reduced edge-prime geometry from Herzog et al., ordinary powered complete-intersection detection, and prior invariant coordinates and noncrossing rows (Howard–Millson–Snowden–Vakil). The unrestricted powered local module can have a genuine socle kernel. Neither those classical inputs nor the reduced binomial minor supplies full rank after conditioning on the exact invariant total weight; the new result verifies that weight on every missing local input, and closes the eleven-cut quarter family using the existing polynomial descent. Classify as a substantive graph-specific completion, not an independent priority or readiness claim.
