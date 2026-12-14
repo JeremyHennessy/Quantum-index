@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T04:45:46.266Z",
-  "finished_utc": "2026-12-14T04:47:37.402Z",
-  "base_commit": "bf4c05db5eceabe03e2d7fe2565cf6ab006247a9",
-  "disposition": "advance",
-  "priority": "Track A C/D1: improve the actual electric-current budget and use it in timelike-reference shells of the full original signed Wilson cell.",
-  "summary": "A unitary local charge rotation and full Gauss pressure bound give quadratic weak-magnetic electric population plus a thermal tail. This gives cubic normalized upper weight for the complete signed momentum-averaged shell at frequencies of order g, with the specified reference cone, volume and cooling.",
-  "verification": "Exact original-domain conjugation, full positive physical pressure, opposite-edge contact and source accounting; 48 exact loop checks, 60 momentum boxes, 512 quaternion moments and the analytic ground coefficient.",
+  "started_utc": "2026-12-14T04:59:35.380Z",
+  "finished_utc": "2026-12-14T05:05:06.255Z",
+  "base_commit": "a10fc802b15e145b025ac26641f293090063fbb5",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test actual trace vertices for an algebraically protected zero at the timelike null boundary, beyond weak-magnetic shell estimates.",
+  "summary": "The known gauge-anomaly hard tree has a nonzero four-leg null vertex even after projecting both transverse SU(2) pairs to color singlets. The separately conserved standard single-species massive scalar stress also has a nonzero null Born form factor and a finite-period positive two-to-two cut down to s=0.",
+  "verification": "Primary color/helicity and anomaly inputs; exact six cyclic orders, 54 literal Pauli matrices, 80 rational scalar cases, 1600 direct Ward components, 320 improvement checks and 17 angular integrals. Explicit mass-gap and Born/window limitations.",
   "blockers": [
-    "Original Gibbs periods are cooled as g/Δ shrinks; no fixed-physical-period continuum application, calibrated stress multiplier or physical speed determination.",
-    "The first positive timelike inverse-5/2 moment, null exclusion and dense threshold remain open."
+    "Perturbative hard color singlets do not identify physical Gauss-invariant compact Wilson states or a matched full renormalized stress. Born cut calculations do not establish the interacting thermal spectrum.",
+    "No absolute bound for the actual low-energy trace, inverse-5/2 moment, null exclusion or dense common threshold."
   ],
-  "next_step": "Look for a genuine source-weighted interacting gain measured in timelike distance at fixed physical period and logarithmic coupling; the weak-magnetic/cooling estimate does not close the physical inverse moment.",
+  "next_step": "Use actual Wilson dynamics to suppress both-thermal neutral sectors, or justify a fixed-window vacuum extraction in the prescribed order of limits before an unbounded inverse-shell test. Do not use Ward or perturbative neutrality as a substitute. Next allocated manuscript pass: targeted independent assumption audit of the last eleven-cut finite margins.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-timelike-current-population.md",
-    "continuation/verify-wilson-timelike-current-population-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0445.md"
+    "continuation/2026-12-14-null-trace-color-neutral-born.md",
+    "continuation/verify-null-trace-color-neutral-born-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0500.md"
   ]
 }
