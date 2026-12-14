@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T12:29:41.628Z",
-  "finished_utc": "2026-12-14T12:34:16.316Z",
-  "base_commit": "98e134853d388c51e29afa5055d82aa64c5f6960",
+  "started_utc": "2026-12-14T12:45:57Z",
+  "finished_utc": "2026-12-14T12:48:57.412Z",
+  "base_commit": "cc58e493867b26495dd1b715c4ec3fd06007d5f4",
   "disposition": "advance",
-  "priority": "D1: pay far original-period center excursions at fixed coupling and falsify removal of the entire shell complement.",
-  "summary": "An exact local center-pressure decomposition bounds far intermediate energies in the literal magnetic stress term with squared momentum-averaged original Gibbs cost O(g^4/R^2). A genuine homogeneous two-square soft line has its leading amplitude entirely outside the selected kinetic shell; one cannot drop opposite legs merely because the external difference is small.",
-  "verification": "Exact Gauss-invariant center identity, separated Sylvester upper, disjoint input-bin and Parseval readback. Deterministic independent checks: 128 block and tail cases, 9216 bin placements, 128 corner identities; exact compact two-square fourth path sum and squared-resolvent diagonal replay.",
+  "priority": "B2: independently reconstruct the actual eleven-cut link relations and the inference to all subfamilies.",
+  "summary": "Reconstructed all literal-quarter local link relations with no two-leaf collision descent. A sharp rectangular rank formula proves the bracketed two-leaf central detector is injective exactly at m >= 2s. Combined with the established full-family rank, this independently supports the all-2048-subfamily decomposition.",
+  "verification": "Constructive derivative, primitive division, opposing-cell and translated path-minor proofs, plus 27,135 rectangular matrices, 11,250 literal derivative blocks, 1,410 sharp cases and two countermodels separating local and global hypotheses. Primary literature compared at theorem level. Internal review only.",
   "blockers": [
-    "Still no bound on the finite-excursion connected signed middle sector, exact physical multiplier, physical inverse-5/2 or dense gap. The explicit soft-line test is fixed graph, not a continuum lower."
+    "Full-graph noncentral mixed-divisor descent and weighted powered associated-prime proof still await separate comprehensive reconstruction. No all-cut, novelty, physical stress or mass-gap implication."
   ],
-  "next_step": "Seek an actual fixed-coupling signed middle-core covariance estimate retaining energy-density terms and both exterior means; do not narrow the discarded far tail as a replacement.",
+  "next_step": "Return to Track A fixed-coupling signed middle-core and complete source. Next B2 review the genuine noncentral mixed-divisor descent, not another link-rank grid.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-center-pressure-legs.md",
-    "continuation/verify-wilson-center-pressure-legs-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1230.md"
+    "continuation/manuscript-partial-color/PAPER-II-LINK-RANK-REFEREE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-link-referee-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1245.md"
   ]
 }
