@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T07:15:00.491Z",
-  "finished_utc": "2026-12-14T07:17:32.370Z",
-  "base_commit": "6c4fd8a3b964dc2d22a4194e9573e7b4b357b330",
+  "started_utc": "2026-12-14T07:30:03.416Z",
+  "finished_utc": "2026-12-14T07:34:36.691Z",
+  "base_commit": "0ed33c586fa9994e3303b0fdf066b3c60a066d5f",
   "disposition": "advance",
-  "priority": "C/D1: rigorously extend the actual sub-magnetic source estimate beyond eight links and identify where the first-order geometric mechanism fails.",
-  "summary": "Every actual kinetic shell below 33 has a fixed finite first-slope set, via separated-box invariance even for disconnected supports. An actual compact Wilson transition at 33 expands its box with squared norm 1/10. The original signed low-window upper extends through those shells; a distinct all-state estimate covers sufficiently cold algebraic paths only.",
-  "verification": "Analytic two-layer Gauss lower bound, rigorous lifted box covering and independent normalized Haar fusion. Replayed 48 label changes, 75 first-neighbor pairs, 34 transverse splits, 2,592 periodic corner masks, actual two gauge supports at energy 33, and the exact polynomial Casimir projector.",
+  "priority": "C/D1: decide whether the first genuine spatially expanding Wilson resonance sustains first-order transport at its physical common kinetic shell.",
+  "summary": "Complete expanding-state classification and exact candidate-graph closure show the first expanding shell is still confined to bounded effective boxes. The three terminal layouts are degree-one leaves and their actual expansion has squared normalized magnetic weight 1/10; recurring translations are excluded at first order. Actual bounded slope set and signed sub-g upper extend through common energy 33.",
+  "verification": "Analytic Gauss classification and Haar partial trace plus independent complete translated and absolute closures: 324 examined fan labels and 990 arcs per reconstruction, 40 terminal path candidates and three exact degree-one terminal supports.",
   "blockers": [
-    "Repeated neutral propagation at and above 33, nontrivial common hot signal at fixed period, microscopic-to-physical source calibration, a frequency decay rate, continuum inverse-5/2 and the mass gap remain open."
+    "No claim of confinement under the full Hamiltonian or at higher order; fixed-period high common weights, actual long-distance calibrated stress, frequency decay rate, inverse-5/2 moment and continuum threshold remain open."
   ],
-  "next_step": "Test whether the verified expanding neutral transition can move a complete support persistently through the homogeneous lattice while preserving kinetic energy and exact intertwiner signs. Keep the signed source distinct from this first-order operator.",
+  "next_step": "Test a true cross-box virtual magnetic contribution and its signed overlap, or pursue a distinct physical-scale absolute source bound. Maintain the second manuscript track without changing the frozen paper.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-sharp-resonance-box-threshold.md",
-    "continuation/verify-wilson-resonance-box-threshold-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0715.md"
+    "continuation/2026-12-14-wilson-first-order-confinement-at-33.md",
+    "continuation/verify-wilson-first-order-confinement-at-33-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0730.md"
   ]
 }
