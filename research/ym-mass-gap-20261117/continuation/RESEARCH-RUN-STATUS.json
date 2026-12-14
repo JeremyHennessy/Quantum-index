@@ -1,22 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T04:30:28.149Z",
-  "finished_utc": "2026-12-14T04:39:23.318Z",
-  "base_commit": "22a7e8bcf1d95c2da65b51e267455acc2b6197d0",
+  "started_utc": "2026-12-14T04:45:46.266Z",
+  "finished_utc": "2026-12-14T04:47:37.402Z",
+  "base_commit": "bf4c05db5eceabe03e2d7fe2565cf6ab006247a9",
   "disposition": "advance",
-  "priority": "Track B2: close the last omitted powered localizations with the actual invariant degree, and check literal matching boundaries independently.",
-  "summary": "The remaining 37 literal-quarter inputs have full exact two-chart rank. The eleven-cut theorem now covers all of its stated quarter-cutoff grades, without the extra onset margin. A free residue argument still fails; the actual invariant weight is essential.",
-  "verification": "Both characteristic-zero localizations follow from 19,711 P1 columns and 18,043 P0 columns in two primes; the existing noncentral hypotheses were checked at each tuple. Independent whole-chain checks agree for all 21 q=3 inputs and one q=4 endpoint.",
+  "priority": "Track A C/D1: improve the actual electric-current budget and use it in timelike-reference shells of the full original signed Wilson cell.",
+  "summary": "A unitary local charge rotation and full Gauss pressure bound give quadratic weak-magnetic electric population plus a thermal tail. This gives cubic normalized upper weight for the complete signed momentum-averaged shell at frequencies of order g, with the specified reference cone, volume and cooling.",
+  "verification": "Exact original-domain conjugation, full positive physical pressure, opposite-edge contact and source accounting; 48 exact loop checks, 60 momentum boxes, 512 quaternion moments and the analytic ground coefficient.",
   "blockers": [
-    "No all-25 or higher-cutoff theorem, original-priority declaration or external manuscript review.",
-    "No result for the physical mass gap; these are local invariant cut dimensions."
+    "Original Gibbs periods are cooled as g/Δ shrinks; no fixed-physical-period continuum application, calibrated stress multiplier or physical speed determination.",
+    "The first positive timelike inverse-5/2 moment, null exclusion and dense threshold remain open."
   ],
-  "next_step": "Adversarially review the strengthened invariant-local proof and its exact degree scope; do not extrapolate to all 25 cuts or higher cutoffs. Return to the calibrated timelike source on Track A.",
+  "next_step": "Look for a genuine source-weighted interacting gain measured in timelike distance at fixed physical period and logarithmic coupling; the weak-magnetic/cooling estimate does not close the physical inverse moment.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-LOCAL-CLOSURE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-local-closure-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/paper-ii-powered-local-closure-certificate-2026-12-14.json",
-    "continuation/manuscript-partial-color/verify-paper-ii-whole-chain-packed-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0430.md"
+    "continuation/2026-12-14-wilson-timelike-current-population.md",
+    "continuation/verify-wilson-timelike-current-population-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0445.md"
   ]
 }
