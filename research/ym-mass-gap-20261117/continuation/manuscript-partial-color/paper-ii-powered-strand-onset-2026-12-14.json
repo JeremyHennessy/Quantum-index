@@ -3,7 +3,7 @@
     10007,
     65521
   ],
-  "independently_reverse_checked": 16,
+  "independently_reverse_checked": 40,
   "method": [
     "forward noncrossing nesting",
     "reversed carrier nesting"

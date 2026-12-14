@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "started_utc": "2026-12-14T03:00:28.077Z",
-  "finished_utc": "2026-12-14T03:11:24.733Z",
+  "finished_utc": "2026-12-14T03:11:49.030Z",
   "base_commit": "0d0ff502fd71bf346d86530ee3cbf073f9d4d1a6",
   "disposition": "advance",
   "priority": "Track B: compare the exact eleven-cut theorem with published ideal and syzygy results, and verify its literal-quarter onset boundary.",
   "summary": "Identified the exact invariant generator-Koszul strand, verified all 40 omitted literal-quarter grades through q=2, and proved a cubic first-homology obstruction for an actual higher common-cutoff SU(2) family.",
-  "verification": "Literal bracket boundary matrices in 10007, reversed nesting in 65521 for 16 grades, independent Clebsch/weight characters, 192 Euler checks, 156 P1 residue rank blocks, and exact fraction-free higher-cutoff fixture.",
+  "verification": "Literal bracket boundary matrices in 10007, reversed nesting in 65521 for 40 grades, independent Clebsch/weight characters, 192 Euler checks, 156 P1 residue rank blocks, and exact fraction-free higher-cutoff fixture.",
   "blockers": [
     "The 37 remaining analytic-margin omissions are not certified here, and all-25 rank remains open.",
     "Priority and separate complete referee review are unresolved. No physical stress-trace or mass-gap estimate."
