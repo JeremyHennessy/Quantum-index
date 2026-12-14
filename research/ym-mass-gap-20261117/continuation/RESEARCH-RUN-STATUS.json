@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T23:30:02Z",
-  "finished_utc": "2026-12-14T23:32:29Z",
-  "base_commit": "8b126e8c80aa4cbccf2b3135d345e5969a1f579e",
+  "started_utc": "2026-12-14T23:45:06Z",
+  "finished_utc": "2026-12-14T23:51:48Z",
+  "base_commit": "d7ec3cd8a61f3c3fd8e26122ba0a07c91820cdcf",
   "disposition": "advance",
-  "priority": "Track A D1, the unchanged hot Wilson local spectrum and retained magnetic force",
-  "summary": "Improved the actual fixed-regulator local low-band squared upper to O(a+sqrt(z)) and isolated the same-face center-even magnetic torque from conditional sign innovations in full packets.",
-  "verification": "Separate kernel finite differences, 168 parameter balances, 747 shared-face parity checks and 28 aligned diagonal checks, plus analytic domain, projection and normalization reconstruction. No external review.",
+  "priority": "Track B2, independent powered central onset and priority audit",
+  "summary": "Verified both powered charts for all 37 later omitted cases with exact full ranks 18043 and 19711. Proved constant rank for transverse d and an explicit collinear failure.",
+  "verification": "Literal bracket multiplication and directional derivatives in prime 251, four sectors, plus independent q=3 unsplit; compared reduced graph geometry and Lefschetz multiplication. Internal review only.",
   "blockers": [
-    "At fixed positive z there is a residual weak-coupling floor; nominal wave-packet retained means and same-face torque remain unpaid. The hot scale collapses in physical time."
+    "Hereditary link-relation assembly and full scientific priority remain unresolved; frozen manuscript and readiness B unchanged."
   ],
-  "next_step": "Test an interacting centered transport or magnetic-current cancellation of the surviving same-face torque and associated retained means rather than optimize another free primitive.",
+  "next_step": "Independently reconstruct the hereditary local link identities and global assembly.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-primitive-parity.md",
-    "continuation/verify-wilson-hot-primitive-parity-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-LITERAL-POWERED-ONSET-REFEREE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-literal-powered-replay-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/paper-ii-literal-powered-replay-251-2026-12-14.json"
   ]
 }
