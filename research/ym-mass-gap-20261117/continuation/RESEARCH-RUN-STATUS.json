@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T14:44:53.007Z",
-  "finished_utc": "2026-12-14T14:48:02.818Z",
-  "base_commit": "af07335fb92d4caaf79522f353596b1749781ff6",
-  "disposition": "advance",
-  "priority": "A1/A2 C/D1: test whether the nonlinear thermal energy-only contribution vanishes at growing spatial volume.",
-  "summary": "At fixed small nonzero magnetic tilt, in the actual Gauss-reduced hot Wilson law, uniformly bounded conditional connected cumulants and genuine kinetic Gamma smoothing make the energy regression linearly approximable at a power rate conditional on all radii. The ambient energy-only remainder is explicitly a posterior of the retained radial mean and variance.",
-  "verification": "Analytic linked expansion with arbitrary conditional tilted-Haar product background, exact Gamma characteristic and relative/tail regression estimates. Twelve independent finite convolution controls and 5184 face-incidence checks; a bounded variance-mixture control keeps nonzero ambient nonlinear weight. No external referee.",
+  "started_utc": "2026-12-14T14:59:29.441Z",
+  "finished_utc": "2026-12-14T15:03:51.126Z",
+  "base_commit": "de55f02641d93cc786b9ee60e3bdf7d1c56090d7",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: actual ambient retained magnetic mean",
+  "summary": "In the actual weak magnetic hot Wilson limit, independent conditional radial resampling proves a variance floor c z^2 N for the retained magnetic mean at rest and small lattice momenta, and a fluctuation of order z times square-root N with nonvanishing probability. Vanishing rest radial-mean concentration cannot pay the previous energy-only estimate. No positive-frequency or mass-gap claim.",
+  "verification": "Volume-uniform single-star analytic derivative and conditional product Bessel plus controlled fourth moments. Internal independent quartet reconstruction: 96 quaternion moments, 512 center flips, 19,008 periodic packing cases, 2,052,864 phases, seven radial integrals, 24 product projection tests, and three Gaussian controls. No external referee.",
   "blockers": [
-    "Neither the conditioned magnetic mean nor its variance has the required ambient radial control. A conditional Gaussian limit cannot pay that missing term.",
-    "Ordered hot regime and energy-only component: no complete quantum plateau upper, physical positive spectrum, inverse-5/2 or common gap."
+    "Actual nonlinear posterior may still cancel; radial variance floor does not settle joint Gaussianity or signed observable cancellation.",
+    "Full calibrated signed source at fixed physical separation, complete quantum dephasing, and the positive low-frequency inverse-5/2 moment remain unpaid."
   ],
-  "next_step": "Bound or falsify concentration of actual radial conditional-pressure derivatives, focusing on correlated exterior terms not redoing bounded-conditional CLT.",
+  "next_step": "Do not pursue stronger concentration to zero. Test Wilson-specific signed cancellation or obtain the actual joint mean/variance limit; preserve the independent positive slow-transition objective.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-radial-regression.md",
-    "continuation/verify-wilson-hot-radial-regression-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1445.md"
+    "continuation/2026-12-14-wilson-radial-mean-floor.md",
+    "continuation/verify-wilson-radial-mean-floor-2026-12-14.mjs"
   ]
 }
