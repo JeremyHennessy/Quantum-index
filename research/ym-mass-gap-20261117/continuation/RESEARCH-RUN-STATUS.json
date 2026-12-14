@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T06:29:56.273Z",
-  "finished_utc": "2026-12-14T06:32:53.620Z",
-  "base_commit": "201a95bf849e7df0ab761055be6d6e68c9ca297c",
+  "started_utc": "2026-12-14T06:45:26.713Z",
+  "finished_utc": "2026-12-14T06:51:31.234Z",
+  "base_commit": "7171d8f0990d77352b7e34d9428504afcc0f3f97",
   "disposition": "advance",
-  "priority": "C/D1: retain the full physical Gibbs partition and pay all occupied-to-occupied levels in the genuine six-loop frequency band.",
-  "summary": "A local virtual commutator bound and resonant spin-support rank give a matched all-shell upper on the original signed timelike rest band at frequency near sqrt(3)g. Faster logarithmic cooling isolates the six-loop leading coefficient and yields distinct rest versus momentum-averaged diagnostic thresholds.",
-  "verification": "Analytic local Casimir and graph-domain bound, exact Gauss polymer counting and physical-cluster matching; 198 exact resolvent matrices, 464 low graph label checks, isolated face fusion and 25 cooling-factor checks.",
+  "priority": "B2: distinguish local link exactness from new global relations when extending the actual eleven pair cuts.",
+  "summary": "Polynomial donor elimination pays all fifteen local links at n≥5q+4. Exact characteristic-zero ranks show one ungenerated relation when the third leaf chord bc is added at equal n=8, while the other single additions are exact there. The full pair family has exactly five additional directions, with independently matched S6 character.",
+  "verification": "Original primitive-divisor and link-simplex proof; 60 characteristic-zero local ranks, 14 exact subfamilies, four exact full pair ranks, two modular reconstruction paths, and independent class-weighted S6 obstruction.",
   "blockers": [
-    "Artificial strong-electric path and one window only; arbitrarily small frequency relative to g, physical source normalization, fixed-distance exterior covariance, actual vacuum inverse-5/2 moment and common dense threshold remain open."
+    "Global first-homology quotient beyond the finite onset, mixed all-25 rank, manuscript-level independent referee and worldwide priority remain open.",
+    "The calibrated absolute low physical stress weight and mass gap remain open."
   ],
-  "next_step": "Attack actual weight below the first magnetic scale using controlled source dynamics or return to physical-scale exterior control. Do not repeat generic hot-energy comparisons or assert a continuum result.",
+  "next_step": "Return to Track A absolute source weight; next B2 step isolate the actual triangle-supported relation and test its dependence on grading rather than assume a global split.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-all-shell-rest-cooling.md",
-    "continuation/verify-wilson-all-shell-rest-cooling-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0630.md"
+    "continuation/manuscript-partial-color/PAPER-II-FIFTEEN-CUT-LINKS-AND-FIRST-DEFECT-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-fifteen-cut-links-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0645.md"
   ]
 }

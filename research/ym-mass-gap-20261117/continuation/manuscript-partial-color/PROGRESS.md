@@ -270,3 +270,8 @@ The [merged-jet reconstruction](PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.m
 ## 2026-12-14 02:15 UTC: consolidated exact eleven-cut packet
 
 [The manuscript theorem packet](PAPER-II-EXACT-ELEVEN-CUT-THEOREM-PACKET-2026-12-14.md) now gives the entire exact literal-quarter argument and a direct equivariant three-stage matching-complex proof. Directness of actual complementary cells is localized and proved before counting; the two chords enter together to retain the ordinary-leaf swap. The powered center detects both original primes, with all 42 remaining blocks independently certified. Independent character and boundary checks confirm the separate bracket-reversal sign. Frozen bytes and readiness B remain unchanged; full independent external review and priority are open.
+
+
+## 2026-12-14 06:45 UTC: distinguish local link exactness from true first relations
+
+[The fifteen-pair extension](PAPER-II-FIFTEEN-CUT-LINKS-AND-FIRST-DEFECT-2026-12-14.md) proves the improved local n≥5q+4 condition. At the equal n=8 onset, adding bc yields a one-dimensional first relation although each local link remains exact. The exact full pair defect is the five-dimensional sign-twisted standard S₆ representation. The other three individual additions are exact at this grade. The earlier all-25 and frozen manuscript claims stay separate; readiness B.
