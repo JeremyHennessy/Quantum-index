@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T02:15:35.341Z",
-  "finished_utc": "2026-12-14T02:19:20.508Z",
-  "base_commit": "c3fbd6732c20d59641c62bc9ab20c0caa7509d7b",
-  "disposition": "advance",
-  "priority": "Track B2: integrate the two referee reconstructions into a standalone eleven-cut chain-exactness theorem",
-  "summary": "The original literal-quarter count is now proved through an exact equivariant matching complex. A three-stage filtration avoids assuming universal partner independence and isolates each geometric and powered rank step.",
-  "verification": "Original polynomial multislot descent, unit-binomial and finite central certificates, actual connecting maps; 8,040 oriented boundaries, 1,140 independent Clebsch/weight checks and 36 omitted-bracket-sign negative controls. Internal only.",
+  "started_utc": "2026-12-14T02:29:43.738Z",
+  "finished_utc": "2026-12-14T02:33:04.736Z",
+  "base_commit": "a835529f27abb2c1c125000771139718efad9ab9",
+  "disposition": "falsified",
+  "priority": "Track A: can a fixed common positive magnetic weight rule out a surviving neutral near-resonance?",
+  "summary": "No under an unbounded electric hierarchy. The exact compact three-square graph with all equal fixed magnetic weights has an original-period signed-rest line of order Lambda^-3 and weight bounded below at a uniform vacuum gap.",
+  "verification": "Isolated actual two-petal Gauss sectors, unequal signed slope, nonzero alternating angular factors, two exact Schur eliminations and full Gibbs minmax. Independent radial coefficients, five two-cutoff crossings and twenty mixed-doublet checks.",
   "blockers": [
-    "Broader priority and a separate full-packet referee remain open; readiness B.",
-    "No energy, all-25 rank or mass-gap claim."
+    "Electric scale is unbounded and a bounded old kinetic parameter is tuned; native homogeneous Wilson and complete calibrated scalar remain untested by this counterexample.",
+    "No inverse-5/2 moment, physical null exclusion or common continuum gap."
   ],
-  "next_step": "Return to Track A’s actual original normalized source; for B2 compare exactness of this powered fixed-grade complex with more directly relevant syzygy work without reopening the completed finite rank.",
+  "next_step": "Investigate whether comparable native electric scales exclude or source-suppress this avoided-crossing mechanism; do not optimize the anisotropic local contrast as a substitute.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-ELEVEN-CUT-THEOREM-PACKET-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-eleven-cut-chain-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0215.md"
+    "continuation/2026-12-14-wilson-heavy-bridge-resonant-rest.md",
+    "continuation/verify-wilson-heavy-bridge-resonant-rest-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0230.md"
   ]
 }
