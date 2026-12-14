@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T17:45:27.000Z",
-  "finished_utc": "2026-12-14T17:50:39.141Z",
-  "base_commit": "ea7afc1e17a6e3bfe422db604f5c86044a207f3e",
+  "started_utc": "2026-12-14T18:00:14.902Z",
+  "finished_utc": "2026-12-14T18:04:49.701Z",
+  "base_commit": "e806a77da9d3fcefe2047afd4dedc8f4ef41c694",
   "disposition": "advance",
-  "priority": "Track A C/D1 A2 native signed cell joint conditional screening",
-  "summary": "The true sampled exterior supports a multiplicative whole-hole kernel comparison and relative real generating-function bounds for the literal signed electric-minus-magnetic cells. Their mixed conditional covariance decays exponentially in lattice collar radius after averaging, including exterior reweighting of bounded moment. No bounds on the covariance of exterior means or calibrated physical spectrum.",
-  "verification": "Full block determinant and relative Green comparison preserve the genuine degenerate Gaussian Gauss projector. Independent fixture: four compact configurations, 1600 Schur comparisons, four normalized ratio checks, 49 signed tilts, two mixed-covariance computations and a latent-mean falsifier.",
+  "priority": "Track B1 original-period Wilson source-dependent manuscript bound",
+  "summary": "A witness-scale relative density bound extends the principal unchanged-field signed Wilson cutoff theorem from bounded marks to a fixed finite original-law Lp norm in fundamental SU(2) and standard SO(3), with the original cutoff power. An actual single SU(2) seam gives exponential rare-field amplification ruling out unrestricted p < 2.",
+  "verification": "Independent finite controls: 69885 Fourier modes, 25 literal compact sign checks, 2048 noncommuting reverse-chord checks and 54 Gaussian norm controls. The analytic argument uses the genuine rotated Wilson weight, separately paid affected-face normalization and unequal transfer ends.",
   "blockers": [
-    "Covariance of exterior means remains unbounded; product of conditional cell calculations alone cannot establish ambient decay.",
-    "Ordered hot lattice scale and literal equal-time normalization do not pay positive Bohr shells, inverse-5/2 or the dense continuum gap."
+    "Optimal moment exponent and the compact endpoint p = 2 are not established.",
+    "No connected exterior-mean decay, physical-unit stress bound, inverse-5/2 moment, physical mass gap or external novelty/referee determination."
   ],
-  "next_step": "Estimate the explicit exterior-dependent Dirichlet signed means in the original joint law or find a calibrated cancellation. Do not repeat refinements of already-paid conditional covariance.",
+  "next_step": "Return to Track A A2: test a source-weighted mechanism for the actual signed exterior means at fixed physical separation; do not treat the positive witness likelihood as an infrared estimate.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-signed-sparse-block-screen.md",
-    "continuation/verify-wilson-signed-sparse-block-screen-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-LP-REFEREE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-original-lp-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md"
   ]
 }
