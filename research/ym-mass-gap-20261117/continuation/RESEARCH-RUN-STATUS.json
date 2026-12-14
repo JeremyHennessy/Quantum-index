@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T19:15:24.454Z",
-  "finished_utc": "2026-12-14T19:19:46.224Z",
-  "base_commit": "a0e48c8e1e28311ebd72742b0b37663f1911a67a",
+  "started_utc": "2026-12-14T19:30:39.502917+00:00",
+  "finished_utc": "2026-12-14T19:34:32.112Z",
+  "base_commit": "24600ebdeac6c17f3b2c2f9652d5c3ca92fed485",
   "disposition": "advance",
-  "priority": "Track A C/D1 A1 interacting hot low-band comparison via two Gauss cycles",
-  "summary": "Two outside Gauss cycles and the actual thermal angular law pay an O(delta) local free resonance probability. A finite-time primitive and Wilson force bound give an actual hot local magnetic low-band upper O(ell^(1/3)+z^(1/5)) before the magnetic strength, with the signed source controlled on a timelike momentum-averaged mask in the unchanged law.",
-  "verification": "Analytic Gaussian slice and inverse-angle debit, Fourier cutoff and actual generator identities; 13440 geometry choices, 500 Gauss closures, 250 projected Jacobians, 972 harmonic, 100 annulus and 225 balancing checks.",
+  "priority": "Track A C/D1 A1 actual same-face hot neutral regeneration and sharp thermal force bound",
+  "summary": "The actual first Wilson correction to a free plaquette primitive is bounded by O(T^(3/2)) in thermal L2, with a matching fixed-torus lower from a Gauss-compatible resonance and its torus-neutral double pole. The local weak-magnetic remainder improves to z^(1/4); making a longer free primitive cannot pay this first regenerated sector.",
+  "verification": "Exact Hamiltonian torus weights, full Gauss-compatible local submersion, actual Gibbs small-ball estimates and cutoff derivative. Checked 6720 faces, 53760 outside cycles, 14 transform identities, 42 core and 63 off-core tests, 5 norm scalings, 196 balances and 160 non-self exclusions.",
   "blockers": [
-    "Weak-magnetic remainder does not vanish at a nominated fixed z when frequency tends to zero.",
-    "Moving slow sector and individual interacting momentum are not controlled; ordered hot scaling does not pay the physical inverse-5/2 moment or common threshold."
+    "Nonintegrable neutral term prevents a repeated free inverse from closing the fixed-interaction estimate.",
+    "The auxiliary free torus average is not a physical spectral projection. Physical calibration, inverse-5/2 and common threshold remain open."
   ],
-  "next_step": "Seek an actual interacting long-time/corrector bound instead of further optimizing the free time cutoff, or use the paid free resonance measure to identify and test the first repeated resonant interaction.",
+  "next_step": "Pivot to an interacting resonant normal form retaining the actual near-resonant core, or a nonperturbative interacting source bound; no further free cutoff tuning.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-two-cycle-resonance.md",
-    "continuation/verify-wilson-hot-two-cycle-resonance-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-neutral-regeneration.md",
+    "continuation/verify-wilson-hot-neutral-regeneration-2026-12-14.mjs"
   ]
 }
