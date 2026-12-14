@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T21:59:58Z",
-  "finished_utc": "2026-12-14T22:02:11Z",
-  "base_commit": "03d9dcbadfd8ff90d3c4aade80eb826d564853f7",
+  "started_utc": "2026-12-14T22:14:21Z",
+  "finished_utc": "2026-12-14T22:17:13Z",
+  "base_commit": "87c2aafd685ecea7c9b28902c745f5b516b5cc3c",
   "disposition": "advance",
-  "priority": "Track A C/D1, continuous position mean of the true signed Wilson stress",
-  "summary": "The literal endpoint weighting turns the conditioned kinetic source into a constant and a second spatial difference plus a bounded spectral remainder. Smooth square-normalized packets have uniform O(a^1/2) centered means at fixed physical circumference in ordered hot units; at rest the position covariance is exactly magnetic almost surely.",
-  "verification": "Checked signed incidence identity and positive regularized spectral remainder in 36 profile fixtures including singular and fully noncommuting connections; independent column-space QR and scalar sums on five tori. Massless Maxwell passes this limited mechanism.",
+  "priority": "Track A C/D1, excluded spatial-profile cancellation of actual retained radial magnetic means",
+  "summary": "A local inverse-conditional-density contrast pairs diagonally with the exact first magnetic radial response. Rooted angular clusters make the error order z^3 in spatial operator norm and bound the dual Gram matrix. The actual retained magnetic mean covariance is at least c z^2 on all face weights at sufficiently small fixed z, so the native signed source retains an order-z^4 variance floor on smooth nonzero profiles in the ordered hot limit.",
+  "verification": "Adversarial reconstruction of local density minorization, normalization of mixed cluster log odds, zero overlap of proper-coordinate contrasts, and two Schur estimates. Verified 1,728 torus face identities, 1,726 contrast supports, nine tensor quadratures and sixteen exact density-cancellation cases.",
   "blockers": [
-    "Actual nonlinear connected magnetic covariance and mixed magnetic second-moment budget; time-resolved momentum innovations, fixed-coupling normalized inverse moment and dense common threshold remain open."
+    "This is static weight, not a positive-frequency lower or a connected upper. The actual ambient radial correlation, physical-time propagation, normalization at fixed physical coupling and inverse-5/2 moment remain unpaid."
   ],
-  "next_step": "Target the original magnetic position covariance, first seeking a uniform variance/connected estimate for its smooth profiles without deleting the retained coherent degree of freedom.",
+  "next_step": "Attack the propagation of the nonzero radial mean directly, or bound its actual separated connected covariance without inferring decay from the conditional angular expansion.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-kinetic-position-mean.md",
-    "continuation/verify-wilson-hot-kinetic-position-mean-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-radial-profile-floor.md",
+    "continuation/verify-wilson-hot-radial-profile-floor-2026-12-14.mjs"
   ]
 }
