@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T06:45:26.713Z",
-  "finished_utc": "2026-12-14T06:51:31.234Z",
-  "base_commit": "7171d8f0990d77352b7e34d9428504afcc0f3f97",
+  "started_utc": "2026-12-14T07:00:54.391Z",
+  "finished_utc": "2026-12-14T07:06:17.708Z",
+  "base_commit": "312d6206f0632b93e49468ddcffb588006876f3f",
   "disposition": "advance",
-  "priority": "B2: distinguish local link exactness from new global relations when extending the actual eleven pair cuts.",
-  "summary": "Polynomial donor elimination pays all fifteen local links at n≥5q+4. Exact characteristic-zero ranks show one ungenerated relation when the third leaf chord bc is added at equal n=8, while the other single additions are exact there. The full pair family has exactly five additional directions, with independently matched S6 character.",
-  "verification": "Original primitive-divisor and link-simplex proof; 60 characteristic-zero local ranks, 14 exact subfamilies, four exact full pair ranks, two modular reconstruction paths, and independent class-weighted S6 obstruction.",
+  "priority": "C/D1: real homogeneous Wilson rest-source weight below the first magnetic splitting, including the eight-link physical shell.",
+  "summary": "Finite linked kinetic normal form, same-slope cancellation, center parity and bounded eight-link resonance boxes give a no-lower-frequency-edge rest bound through physical continuations 6, 9, 12. It holds on any fixed algebraic weak-magnetic path without total magnetic norm smallness.",
+  "verification": "Analytic linked real-unitary remainder and graph-domain projection; 1,500 rational coefficient tests, 756 parity checks, 282 active parity motifs, 924 reversible resonant witness moves, and a nonzero cubic comparator.",
   "blockers": [
-    "Global first-homology quotient beyond the finite onset, mixed all-25 rank, manuscript-level independent referee and worldwide priority remain open.",
-    "The calibrated absolute low physical stress weight and mass gap remain open."
+    "Higher common kinetic energies, calibrated physical continuum stress, null exclusion, a rate in the lower frequency edge, the actual inverse-5/2 moment and dense common threshold are unpaid."
   ],
-  "next_step": "Return to Track A absolute source weight; next B2 step isolate the actual triangle-supported relation and test its dependence on grading rather than assume a global split.",
+  "next_step": "Pay source-weighted states above the controlled electric shells or test a physical-scale interacting covariance mechanism; do not reopen the already verified order-g six-loop window.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FIFTEEN-CUT-LINKS-AND-FIRST-DEFECT-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-fifteen-cut-links-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0645.md"
+    "continuation/2026-12-14-wilson-submagnetic-low-shells.md",
+    "continuation/verify-wilson-submagnetic-low-shells-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0700.md"
   ]
 }
