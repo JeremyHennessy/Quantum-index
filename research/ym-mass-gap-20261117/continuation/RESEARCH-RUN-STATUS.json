@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T02:29:43.738Z",
-  "finished_utc": "2026-12-14T02:33:04.736Z",
-  "base_commit": "a835529f27abb2c1c125000771139718efad9ab9",
+  "started_utc": "2026-12-14T02:44:31.880Z",
+  "finished_utc": "2026-12-14T02:47:48.765Z",
+  "base_commit": "08a9e186ab35ff410bca80d9766c31fa3521591a",
   "disposition": "falsified",
-  "priority": "Track A: can a fixed common positive magnetic weight rule out a surviving neutral near-resonance?",
-  "summary": "No under an unbounded electric hierarchy. The exact compact three-square graph with all equal fixed magnetic weights has an original-period signed-rest line of order Lambda^-3 and weight bounded below at a uniform vacuum gap.",
-  "verification": "Isolated actual two-petal Gauss sectors, unequal signed slope, nonzero alternating angular factors, two exact Schur eliminations and full Gibbs minmax. Independent radial coefficients, five two-cutoff crossings and twenty mixed-doublet checks.",
+  "priority": "Track A: do tightly comparable or nearly homogeneous electric weights exclude the fixed-magnetic rest resonance?",
+  "summary": "No in an open electric neighborhood. The genuine six-square reflection crossing has a full signed positive rest line shrinking to zero at a fixed nonzero common magnetic weight, with nonzero weight, uniform vacuum gap and arbitrarily tight electric proximity.",
+  "verification": "Literal Haar single-plaquette cluster, exact parity IFT and analytic original Gibbs doublet; 2,380 cycle candidates, 51 rational matrix equations, 72 reflection checks, 36 mixed line controls.",
   "blockers": [
-    "Electric scale is unbounded and a bounded old kinetic parameter is tuned; native homogeneous Wilson and complete calibrated scalar remain untested by this counterexample.",
-    "No inverse-5/2 moment, physical null exclusion or common continuum gap."
+    "Tuned near-homogeneous does not mean exactly homogeneous; the ordered source is not the complete calibrated four-dimensional stress.",
+    "No continuum moment, null exclusion or mass gap."
   ],
-  "next_step": "Investigate whether comparable native electric scales exclude or source-suppress this avoided-crossing mechanism; do not optimize the anisotropic local contrast as a substitute.",
+  "next_step": "Pivot from near-homogeneous resonance construction to an exact uniform parameter selection or an actual original-source estimate. B2’s internal packet and priority audit remain separate.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-heavy-bridge-resonant-rest.md",
-    "continuation/verify-wilson-heavy-bridge-resonant-rest-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0230.md"
+    "continuation/2026-12-14-wilson-near-homogeneous-electric-reflection-crossing.md",
+    "continuation/verify-wilson-near-homogeneous-electric-reflection-crossing-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0245.md"
   ]
 }
