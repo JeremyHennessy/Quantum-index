@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T00:45:07.881Z",
-  "finished_utc": "2026-12-14T00:47:42.628Z",
-  "base_commit": "4f23cddd511d2cae14d22bedff0c26b5516310b8",
+  "started_utc": "2026-12-14T00:59:57.170Z",
+  "finished_utc": "2026-12-14T01:03:51.392Z",
+  "base_commit": "b41843061477dc63f712214749c75819c9b5c81a",
   "disposition": "advance",
-  "priority": "Track B1: determine which stationarity and reflection conditions the original normalized marked SU(2) upper really requires",
-  "summary": "A fractional cover of the actual affected plaquette planes by stationary transfer axes gives exact original-partition product bounds even for arbitrary allowed physical-time layering. It removes auxiliary reflection tiling and size guards for the covered reflected hard upper and improves the homogeneous all-plane weakening budget from less than one third to less than one half.",
-  "verification": "Original Gauss trace, separate-step min–max, exact source-relative denominator, fractional Hölder and convex splitting; 1,852 cover checks and 45 stationary transverse finite-transfer/path replays. Exact heterogeneous trace and compact U(1) overextension controls. Internal review, not peer review.",
+  "priority": "Track A: actual volume-free equilibrium spectral upper for the collective electrically neutral Wilson magnetic component",
+  "summary": "The original Gibbs first-moment debit for the actual neutral magnetic source is bounded by a squared spatial gradient plus a quartic rest term, uniformly in volume and hot energies. The all-band quartic power is attained on a genuine equal-coupling two-square Wilson graph.",
+  "verification": "Local integer kinetic inverse with graph domains, Jacobi and thermal stationarity, zero row and column spatial sums, local fourfold commutator budget, actual shared-edge Haar fusion and stable physical cluster pairing. 162 Gibbs identities and gradient checks plus 36 stationarity checks. Internal only.",
   "blockers": [
-    "Effective source coefficients must stay positive with sufficient stationary-axis coverage of the charged faces. The physical half-histories must still be adjoints.",
-    "No arbitrary signed source, completely nonstationary profile, universal group exponent, original priority determination or infrared result."
+    "Weighted first moment of a specified ordered Hamiltonian subsource, not the complete normalized stress; the lower frequency debit is essential.",
+    "The physical coupling regime, collective exterior means, near-null density, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "In the manuscript keep the sharper covered SU(2) result separate from the compact whole-step, adjoint, and mean-over-submask statements. Return to the primary actual normalized collective stress and surviving neutral low-frequency weight.",
+  "next_step": "Seek a mechanism converting the surviving signed physical response to a near-null estimate without dividing the weighted neutral budget by uncontrolled soft frequencies. Check contact subtraction and retain both thermal legs.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-fractional-axis-pressure-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0045.md"
+    "continuation/2026-12-14-wilson-collective-neutral-gradient-debit.md",
+    "continuation/verify-wilson-collective-neutral-gradient-debit-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0100.md"
   ]
 }
