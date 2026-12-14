@@ -1,20 +1,22 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T04:14:51.016Z",
-  "finished_utc": "2026-12-14T04:17:17.142Z",
-  "base_commit": "bd8003d16ae52f2170806d3e6be137316f2b3777",
+  "started_utc": "2026-12-14T04:30:28.149Z",
+  "finished_utc": "2026-12-14T04:39:23.318Z",
+  "base_commit": "22a7e8bcf1d95c2da65b51e267455acc2b6197d0",
   "disposition": "advance",
-  "priority": "Track A C/D1: test whether the genuine all-hot signed Wilson rest cancellation extends to moving momentum without dropping the native current.",
-  "summary": "Two exact spatial gradients control the original moving magnetic sector. A separate kinetic current is necessary for the complete signed source: an actual homogeneous cubic compact SU(2) shell already yields a genuine moving spacelike block at order-g frequency.",
-  "verification": "Actual finite-graph Gauss/Peter–Weyl embedding, bounded cutoff-free charge algebra, same-period weak-magnetic Gibbs current budget and analytic full-shell continuation. 13420 exact operator entries and 16 literal edge-phase checks.",
+  "priority": "Track B2: close the last omitted powered localizations with the actual invariant degree, and check literal matching boundaries independently.",
+  "summary": "The remaining 37 literal-quarter inputs have full exact two-chart rank. The eleven-cut theorem now covers all of its stated quarter-cutoff grades, without the extra onset margin. A free residue argument still fails; the actual invariant weight is essential.",
+  "verification": "Both characteristic-zero localizations follow from 19,711 P1 columns and 18,043 P0 columns in two primes; the existing noncentral hypotheses were checked at each tuple. Independent whole-chain checks agree for all 21 q=3 inputs and one q=4 endpoint.",
   "blockers": [
-    "The moving adverse line is spacelike, not a positive timelike obstruction.",
-    "The full native near-null current, physical normalization and inverse-5/2 moment are unbounded by this estimate."
+    "No all-25 or higher-cutoff theorem, original-priority declaration or external manuscript review.",
+    "No result for the physical mass gap; these are local invariant cut dimensions."
   ],
-  "next_step": "Test actual timelike neutral propagation with the exact current retained and the source normalization paid; lowering a spacelike line or dropping it by grading does not supply the first inverse moment.",
+  "next_step": "Adversarially review the strengthened invariant-local proof and its exact degree scope; do not extrapolate to all 25 cuts or higher cutoffs. Return to the calibrated timelike source on Track A.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-moving-neutral-current.md",
-    "continuation/verify-wilson-moving-neutral-current-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0415.md"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-LOCAL-CLOSURE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-local-closure-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/paper-ii-powered-local-closure-certificate-2026-12-14.json",
+    "continuation/manuscript-partial-color/verify-paper-ii-whole-chain-packed-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0430.md"
   ]
 }

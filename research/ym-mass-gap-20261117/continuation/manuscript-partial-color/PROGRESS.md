@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper II literal-quarter coverage complete, December 14:** [Weighted powered-localization proof](PAPER-II-POWERED-LOCAL-CLOSURE-2026-12-14.md) closes all 37 onset omissions, with 19,711 P1 and 18,043 P0 columns checked across two primes and a separate literal chain replay through all q=3 omissions. The actual invariant degree defeats the free-module socle obstruction. No higher-cutoff extension, all-25 theorem or external priority; readiness B.
+
 - **Paper I uneven original-period clocks, December 14:** [Proof and obstruction](PAPER-I-UNEVEN-ORIGINAL-PERIOD-CLOCKS-2026-12-14.md) carry the true compact Wilson site defect to bounded multitime signed words with a fixed-period allocation. Fixed positive physical arcs pay O(Nδ), while shorter-than-step legs and the generic sharp one-step Schatten coefficient cannot be bypassed by positivity or hard polar deletion. The actual complete stress and manuscript priority remain unresolved; readiness B.
 
 - **Paper II original powered strand, December 14:** [Onset certificate and higher-cutoff obstruction](PAPER-II-POWERED-STRAND-ONSET-2026-12-14.md) pays all 40 omitted quarter grades through q=2 and proves cubic positive-degree homology in the actual six-equal higher-cutoff regime. Main theorem differs from ordinary ideal-power/Koszul-algebra statements. 37 finite omissions, broader priority and external review remain; readiness B.
