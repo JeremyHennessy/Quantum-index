@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T22:29:41Z",
-  "finished_utc": "2026-12-14T22:32:10Z",
-  "base_commit": "5cff4672139e5b967d3e1f59559afdcadbcb6067",
+  "started_utc": "2026-12-14T22:45:06Z",
+  "finished_utc": "2026-12-14T22:48:02Z",
+  "base_commit": "46a28bc50ff9c7e2a8ead35bb3fd63e25e8418f6",
   "disposition": "advance",
-  "priority": "Track B Paper II, independent noncentral collision and denominator-removal reconstruction",
-  "summary": "An integral split differential map proves merged residue-jet exactness and weighted attenuation without moving-column elimination. Applied to the actual mixed exterior cells and chart corner lifts, with a separate specialization-and-multiplication verification of repeated bracket cancellation.",
-  "verification": "Adversarial proof of local splitting, true primitive divisibility and polynomial reassignments; 29415 exact modular weighted monomials, 1428 leading witnesses, 463 residue directness checks, and 136864 corner/degree checks. Individual pole and small-characteristic witnesses delimit the result.",
+  "priority": "Track A C/D1, connected retained magnetic means with inverse coupling weight",
+  "summary": "Even conditional pressure gives a uniform dz/z rest radial susceptibility budget. Exact angular contact subtraction and cube sharing transfer it to original smooth magnetic position marks, with a separated absolute covariance bound for reflected packets in the ordered hot limit.",
+  "verification": "Reconstructed real normalized pressure derivatives, rooted even conditional covariance, cubical transfer, exact contact/gradient shares and reflected separated row mass. Checked 48 exact share cases, 423 transfer row inequalities, 45 two-sector integrations; fixed-coupling countermodel preserved.",
   "blockers": [
-    "Powered four-leaf central and later onset review, full manuscript referee review and scientific priority stay open; no physical conclusion."
+    "Coupling averaging, restricted spatial geometry, and ordered hot literal normalization; no fixed-coupling uniform physical-time upper, spectral inverse-5/2 moment or common threshold."
   ],
-  "next_step": "Return to the primary ambient magnetic propagation problem; for the next manuscript batch reconstruct the essential powered central-onset step without substituting a generic unrestricted residue module.",
+  "next_step": "Confront fixed-coupling concentration of the actual retained score or find an original-source physical-time estimate that does not require replacing it by an averaged coupling.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-INTEGRAL-COLLISION-RECONSTRUCTION-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-integral-collision-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-radial-weighted-pressure.md",
+    "continuation/verify-wilson-hot-radial-weighted-pressure-2026-12-14.mjs"
   ]
 }
