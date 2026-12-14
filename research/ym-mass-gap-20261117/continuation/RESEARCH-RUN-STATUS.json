@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T22:14:21Z",
-  "finished_utc": "2026-12-14T22:17:13Z",
-  "base_commit": "87c2aafd685ecea7c9b28902c745f5b516b5cc3c",
+  "started_utc": "2026-12-14T22:29:41Z",
+  "finished_utc": "2026-12-14T22:32:10Z",
+  "base_commit": "5cff4672139e5b967d3e1f59559afdcadbcb6067",
   "disposition": "advance",
-  "priority": "Track A C/D1, excluded spatial-profile cancellation of actual retained radial magnetic means",
-  "summary": "A local inverse-conditional-density contrast pairs diagonally with the exact first magnetic radial response. Rooted angular clusters make the error order z^3 in spatial operator norm and bound the dual Gram matrix. The actual retained magnetic mean covariance is at least c z^2 on all face weights at sufficiently small fixed z, so the native signed source retains an order-z^4 variance floor on smooth nonzero profiles in the ordered hot limit.",
-  "verification": "Adversarial reconstruction of local density minorization, normalization of mixed cluster log odds, zero overlap of proper-coordinate contrasts, and two Schur estimates. Verified 1,728 torus face identities, 1,726 contrast supports, nine tensor quadratures and sixteen exact density-cancellation cases.",
+  "priority": "Track B Paper II, independent noncentral collision and denominator-removal reconstruction",
+  "summary": "An integral split differential map proves merged residue-jet exactness and weighted attenuation without moving-column elimination. Applied to the actual mixed exterior cells and chart corner lifts, with a separate specialization-and-multiplication verification of repeated bracket cancellation.",
+  "verification": "Adversarial proof of local splitting, true primitive divisibility and polynomial reassignments; 29415 exact modular weighted monomials, 1428 leading witnesses, 463 residue directness checks, and 136864 corner/degree checks. Individual pole and small-characteristic witnesses delimit the result.",
   "blockers": [
-    "This is static weight, not a positive-frequency lower or a connected upper. The actual ambient radial correlation, physical-time propagation, normalization at fixed physical coupling and inverse-5/2 moment remain unpaid."
+    "Powered four-leaf central and later onset review, full manuscript referee review and scientific priority stay open; no physical conclusion."
   ],
-  "next_step": "Attack the propagation of the nonzero radial mean directly, or bound its actual separated connected covariance without inferring decay from the conditional angular expansion.",
+  "next_step": "Return to the primary ambient magnetic propagation problem; for the next manuscript batch reconstruct the essential powered central-onset step without substituting a generic unrestricted residue module.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-radial-profile-floor.md",
-    "continuation/verify-wilson-hot-radial-profile-floor-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-INTEGRAL-COLLISION-RECONSTRUCTION-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-integral-collision-2026-12-14.mjs"
   ]
 }
