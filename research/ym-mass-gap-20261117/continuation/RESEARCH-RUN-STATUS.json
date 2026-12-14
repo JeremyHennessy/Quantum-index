@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T23:00:51Z",
-  "finished_utc": "2026-12-14T23:03:42Z",
-  "base_commit": "7e273e25909219a0ce406002bf5467b93c0b8c2a",
+  "started_utc": "2026-12-14T23:15:51Z",
+  "finished_utc": "2026-12-14T23:18:12Z",
+  "base_commit": "afdfbaccc702188ddd5c5e46decfe4324b459144",
   "disposition": "advance",
-  "priority": "Track A C/D1, fixed-coupling concentration from surface-order true hot Wilson pressure",
-  "summary": "The actual determinant-weighted pressure converges with O(1/L) surface error. This rules out order-volume retained susceptibility at every fixed differentiable weak coupling along the whole sequence, and proves O(L^2) at locally quadratic pressure points. A bounded-score analytic-pressure comparator shows the remaining L^2 spike is not excluded by pressure control alone.",
-  "verification": "Used both actual endpoint Gaussian radial moments and log-det tangent bounds without interpolated inverse assumptions. Verified six exact wall ledgers, six numerical compact determinant-tangent comparisons and thirty analytic-pressure countermodel cases.",
+  "priority": "Track A D1, actual fixed-coupling hot temporal band without susceptibility assumptions",
+  "summary": "Exact smooth sign-conditioned gradient has O(z) spatial operator bound. A horizontal Gibbs derivative and local force moment comparison exclude both the very low and high ends of the derivative spectrum. The unchanged signed rest and near-rest source has volume-free positive hot-band weight at each sufficiently small fixed z.",
+  "verification": "Reconstructed conditional sign derivative including normalizer, exact horizontal fiber integration and local bracket bound. Verified 24 normalized derivatives, 288 compact-star sign checks, 12 derivative spectral controls, and the rotor integration sign.",
   "blockers": [
-    "Mesoscopic fixed-coupling fluctuations, complete normalized physical-time decay, spectral inverse-5/2 and dense common threshold remain open."
+    "The hot band collapses in physical time units; no uniform semiclassical/spatial interchange, no unweighted low-frequency upper, no inverse-5/2 or common threshold."
   ],
-  "next_step": "Seek a mesoscopic retained-source variance estimate or an actual dynamical route; do not infer bounded susceptibility from pressure accuracy or differentiability.",
+  "next_step": "Test a noncircular dynamical estimate on the unweighted retained slow part at fixed physical normalization, without inferring it from the paid derivative moments.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-pressure-surface.md",
-    "continuation/verify-wilson-hot-pressure-surface-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-pressure-free-annulus.md",
+    "continuation/verify-wilson-hot-pressure-free-annulus-2026-12-14.mjs"
   ]
 }
