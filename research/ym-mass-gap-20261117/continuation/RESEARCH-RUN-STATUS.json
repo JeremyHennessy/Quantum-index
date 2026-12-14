@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T20:44:27Z",
-  "finished_utc": "2026-12-14T20:46:33Z",
-  "base_commit": "3f4f1ace7cea55d62f7ec09c63b8b2a1d3d9ae07",
-  "disposition": "advance",
-  "priority": "Track A C/D1, joint resonances and source-weighted exceptional corridors in the actual hot Wilson clock",
-  "summary": "Disjoint pairs of genuine horizontal Gauss currents and annealed axis bounds pay a product of adjacent resonance windows, uniformly in the torus. Packed faces yield exponential suppression of long resonant-only paths at sufficiently weak z over actual slow-time trajectories. Local magnetic collision deletions cost O(z^3) in squared source norm.",
-  "verification": "Reconstructed exact folded and planar placements, Gaussian polynomial moments and product radial costs; executed 114048 exact adjacent pairs on three tori, 192 packing classes each and 3936 annular weight cases. Relative probability and corrected source norm are stated separately.",
+  "started_utc": "2026-12-14T20:59:27Z",
+  "finished_utc": "2026-12-14T21:02:07Z",
+  "base_commit": "9824a85a85392e5c12fb8940cb9a5f2c72d475ed",
+  "disposition": "falsified",
+  "priority": "Track B1, original-period Paper I L2 endpoint for arbitrary thermal marks",
+  "summary": "The general original-law L2 endpoint fails for two genuine consecutive Wilson seams. The full original-period column gives a stronger exclusion through p=1250/477 for fundamental SU(2) and standard SO(3), with a fixed gauge-invariant indicator and no change of period.",
+  "verification": "Checked exact seam cube guards, Fourier projection and strict rational moments, gauge-invariant fixed indicator and original-density exponent; independently replayed three tori and all 24576 plaquettes on the smallest torus, with decided small-amplitude and larger-amplitude controls.",
   "blockers": [
-    "Typical nonresonant cells, ambient normalized signed cross-cell covariance, fixed physical-scale decay, inverse-5/2 and the common threshold are not controlled."
+    "Isolated single-seam endpoint, optimal repeated-source exponent, relevant normalized physical-stress norm, full referee review and scientific priority remain open."
   ],
-  "next_step": "Test whether local temporal innovations suppress typical nonresonant transmission and retained exterior means; use a different interacting mechanism if rare corridors alone cannot pay that covariance.",
+  "next_step": "Keep the larger-p source hypothesis and focus on the actual normalized signed stress or a source-restricted comparison; do not try a universal L2 upgrade. Return next to ambient nonresonant stress propagation.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-joint-resonance-corridors.md",
-    "continuation/verify-wilson-hot-joint-resonance-corridors-2026-12-14.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ADJACENT-L2-OBSTRUCTION-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-adjacent-l2-obstruction-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md"
   ]
 }
