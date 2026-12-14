@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T04:00:11.024Z",
-  "finished_utc": "2026-12-14T04:03:46.163Z",
-  "base_commit": "2d7faeda971ebdf8f2daebddd89d9177fdadcd04",
+  "started_utc": "2026-12-14T04:14:51.016Z",
+  "finished_utc": "2026-12-14T04:17:17.142Z",
+  "base_commit": "bd8003d16ae52f2170806d3e6be137316f2b3777",
   "disposition": "advance",
-  "priority": "Track A C/D1: absolute signed rest-stress weight with genuine interacting dynamics and all common thermal energies.",
-  "summary": "A local neutral counterterm and two electric-grade correctors give an exact rest-source identity. The original Gibbs commutator bound yields a volume-uniform O((g/Δ)^3) upper in squared electric units at ω comparable to g at fixed BΔ, including growing tori with no globally small perturbation.",
-  "verification": "Bounded-domain Jacobi and independent normal-form coefficient signs, actual period KMS and established local evolution bound; 33348 exact coefficient entries and 54 original normalized product thermal controls.",
+  "priority": "Track A C/D1: test whether the genuine all-hot signed Wilson rest cancellation extends to moving momentum without dropping the native current.",
+  "summary": "Two exact spatial gradients control the original moving magnetic sector. A separate kinetic current is necessary for the complete signed source: an actual homogeneous cubic compact SU(2) shell already yields a genuine moving spacelike block at order-g frequency.",
+  "verification": "Actual finite-graph Gauss/Peter–Weyl embedding, bounded cutoff-free charge algebra, same-period weak-magnetic Gibbs current budget and analytic full-shell continuation. 13420 exact operator entries and 16 literal edge-phase checks.",
   "blockers": [
-    "The constant deteriorates in arbitrarily soft shells at fixed magnetic coupling; the complete calibrated source at nonzero spatial momentum is not paid.",
-    "This fixed-spacing, ordered weak magnetic result does not control the required continuum timelike inverse-5/2 moment or a dense-family gap."
+    "The moving adverse line is spacelike, not a positive timelike obstruction.",
+    "The full native near-null current, physical normalization and inverse-5/2 moment are unbounded by this estimate."
   ],
-  "next_step": "Replace the operator-norm light-cone volume by an actual connected source-weighted bound as η/g shrinks, or transport the neutral cancellation to the complete calibrated nonzero-momentum source with its current intact.",
+  "next_step": "Test actual timelike neutral propagation with the exact current retained and the source normalization paid; lowering a spacelike line or dropping it by grading does not supply the first inverse moment.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-volume-uniform-rest-shell.md",
-    "continuation/verify-wilson-rest-shell-local-normal-form-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0400.md"
+    "continuation/2026-12-14-wilson-moving-neutral-current.md",
+    "continuation/verify-wilson-moving-neutral-current-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0415.md"
   ]
 }
