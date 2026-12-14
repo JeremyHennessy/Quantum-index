@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T16:45:09.799Z",
-  "finished_utc": "2026-12-14T16:47:48.567Z",
-  "base_commit": "79a23f27bb1542ffda461d336ca8e1fe182d3e03",
+  "started_utc": "2026-12-14T16:59:51.143Z",
+  "finished_utc": "2026-12-14T17:03:12.456Z",
+  "base_commit": "81f9c0efa221ec23f8b9dfb7810f541028f789b7",
   "disposition": "advance",
-  "priority": "Track A C/D1 exact regulator invariance versus the moving-energy zero sector",
-  "summary": "At all positive finite-regulator couplings, fixed edge-diagonal quadratic kinetic weights plus any smooth static correction conserve only the actual Hamiltonian and constants, both quantum and classical. The two-face curl excludes exact moving-density invariance but not its full dephased component.",
-  "verification": "Analytic principal gauge approximation, commutator symbol and independent Abelian character isolation; finite checks cover 6144 face pairs, 107 curl differences, 2139 distinct mode comparisons and 3072 checkerboard nulls. No external referee.",
+  "priority": "Track A C/D1 exact cubic symmetry gate and source-weighted hot equal-energy estimate",
+  "summary": "Odd transfer parity has no ordinary cubic-orbit equal-energy pairs. Exact source-weighted hot momentum equidistribution makes the same-orbit share at other nonzero charges O(1/L) after the fixed-graph hot limit; the absolute electric diagnostic is bounded under its existing guard. Cross-orbit coincidences remain unpaid.",
+  "verification": "Analytic principal quotient localization, exact source normalization and counting; independent finite enumeration of 6292560 cubic momentum images, 131089 nonzero charges, 6276096 even parity checks, 32 weighted fractions and five cross-orbit falsifiers. No external referee.",
   "blockers": [
-    "Mixed-momentum and nonlocal invariants and the actual moving near-zero spectral weights are not bounded.",
-    "No calibrated inverse-5/2, common threshold or continuum result."
+    "The full cross-orbit equal-energy projection, near-resonances and calibrated physical slow weight are not bounded.",
+    "No inverse-5/2, dense common threshold or continuum construction."
   ],
-  "next_step": "Target the full equal-energy projection or an interacting calibrated positive-frequency bound; do not infer small overlap from local diagonal invariant rigidity.",
+  "next_step": "Test the cross-orbit contribution or a genuinely calibrated low-positive mechanism; do not repeat ordinary symmetry counting or assume genericity.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-diagonal-invariant-rigidity.md",
-    "continuation/verify-wilson-diagonal-invariant-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-momentum-orbit-gate.md",
+    "continuation/verify-wilson-hot-momentum-orbit-gate-2026-12-14.mjs"
   ]
 }
