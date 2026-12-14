@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T15:46:40.000Z",
-  "finished_utc": "2026-12-14T15:49:53.267Z",
-  "base_commit": "36b93fc0d4c4468cabfe96c18b995d42c71abd9b",
+  "started_utc": "2026-12-14T16:00:50.540Z",
+  "finished_utc": "2026-12-14T16:03:58.146Z",
+  "base_commit": "7c46582fe95c6e8c02dd29ff103a33707aa995aa",
   "disposition": "advance",
-  "priority": "Track A C/D1 original hot Wilson kinetic representative and genuine positive band",
-  "summary": "The complete literal signed Wilson mark has a positive annulus at fixed weak magnetic coupling for admitted moving and rest packets in the ordered hot limit, without coupling averaging. The Gauss electric variance and true moving-energy current pay the lower edge; the physical band still shrinks.",
-  "verification": "Analytic proof with actual all-energy positive first/third moments and fixed-graph Gauss clock. Internal independent algebraic checks: 12 masks, 76,032 edge-star comparisons, 24 Gaussian quadratures and 96 spectral cut/falsifier cases; no external referee.",
+  "priority": "Track A C/D1 actual soft energy component and signed dynamical cancellation",
+  "summary": "Exact transported face cycles force order-one momentum-innovation weight of the original hot Wilson moving energy density in rescaled frequencies O(z a), including possible zero weight. A gapped harmonic comparator instead places O(1) strictly positive energy weight there while the complete signed source has only O(k^4).",
+  "verification": "Independent algebraic reconstruction plus 96 actual compact parallel-transport/co-closed cycle checks, 96 native packet Rayleigh identities, 2496 harmonic entries and eight nonzero wave families. No external referee.",
   "blockers": [
-    "The low positive unweighted moving-energy contribution and absolute calibrated stress weight at the physical ray remain uncontrolled.",
-    "Inverse-5/2, common threshold and full continuum existence remain open."
+    "The actual Wilson positive-versus-zero split and signed overlap at the calibrated physical coupling remain open.",
+    "No inverse-5/2, common positive threshold or continuum construction."
   ],
-  "next_step": "Seek an absolute source-weighted physical bound on the original moving conserved-density sector; a current bound or another shrinking hot annulus is not sufficient.",
+  "next_step": "Test a genuine gauge-invariant source-specific dynamical cancellation with paid exceptional and physical errors, or seek an unweighted calibrated bound by another mechanism; do not extrapolate a global compact dilation.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-kinetic-annulus.md",
-    "continuation/verify-wilson-hot-kinetic-annulus-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-slow-density-innovation.md",
+    "continuation/verify-wilson-hot-slow-density-innovation-2026-12-14.mjs"
   ]
 }
