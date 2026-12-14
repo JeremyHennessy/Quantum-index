@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T08:30:48.554Z",
-  "finished_utc": "2026-12-14T08:35:40.262Z",
-  "base_commit": "4487812f2c9d24f39b9fd14f09928241b9aeb38c",
+  "started_utc": "2026-12-14T08:45:30.294Z",
+  "finished_utc": "2026-12-14T08:50:48.235Z",
+  "base_commit": "6b434d7f801e809d0e2841b27021d3fcf52aca59",
   "disposition": "advance",
-  "priority": "C/D1: check whether the true quadratic energy-33 bridge gives a signed rest line at the next order.",
-  "summary": "The actual energy-33 reflection contrast is rest-stress dark to all orders, despite different energy means. The complete canonical cubic includes the other-slope resolvent; its commutator with the quadratic block controls a genuine thermal second moment. Actual energy-9 zero-slope squared weight improves to g^8, with exact same-slope exclusions for other selected sectors.",
-  "verification": "Direct reflection and center symmetry on true continued bands; uniform linked coefficient and nested polar argument; rational coefficient replay and independent cube link-sign, incidence and exact momentum symmetry checks.",
+  "priority": "Track B2: determine whether actual ten-cut relations persist for growing spin labels without conflating cutoffs.",
+  "summary": "A characteristic-zero sign count forces growing K5 relation families at wider thresholds, including all n=3q+3 and 3q+5 with q≥1. At the literal quarter, 9≤n≤16 actually have exact K5 rank, while the sign Euler test forces a defect only at n=8.",
+  "verification": "Original-degree donor proof for injective matching boundary, exterior-power sign multiplicities, exact partition/count and quasi-polynomial positivity with independent weight reconstruction, and eight modular lower ranks equal to analytic upper ranks.",
   "blockers": [
-    "No calculation of the energy-33 same-reflection cubic commutator, all-hot fixed-period control, calibrated physical-scale stress, inverse-5/2 moment or continuum gap."
+    "Wider-cut classes are ten-cut only; larger literal-quarter actual ranks, full-family inclusion at the wider cutoff, originality and independent manuscript review remain open."
   ],
-  "next_step": "After three primary cycles, return to substantive manuscript work; then pursue a distinct absolute calibrated source bound or a nonzero energy-33 commutator in a single symmetry sector, not another reflected-trace variant.",
+  "next_step": "Return to the primary physical-scale stress target or test a genuine same-symmetry cubic commutator instead of additional reflection traces.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-same-slope-cubic-rest.md",
-    "continuation/verify-wilson-same-slope-cubic-rest-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0830.md"
+    "continuation/manuscript-partial-color/PAPER-II-GROWING-K5-SIGN-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-growing-k5-sign-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0845.md"
   ]
 }
