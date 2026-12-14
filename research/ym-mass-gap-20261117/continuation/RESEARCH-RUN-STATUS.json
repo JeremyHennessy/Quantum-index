@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T20:59:27Z",
-  "finished_utc": "2026-12-14T21:02:07Z",
-  "base_commit": "9824a85a85392e5c12fb8940cb9a5f2c72d475ed",
-  "disposition": "falsified",
-  "priority": "Track B1, original-period Paper I L2 endpoint for arbitrary thermal marks",
-  "summary": "The general original-law L2 endpoint fails for two genuine consecutive Wilson seams. The full original-period column gives a stronger exclusion through p=1250/477 for fundamental SU(2) and standard SO(3), with a fixed gauge-invariant indicator and no change of period.",
-  "verification": "Checked exact seam cube guards, Fourier projection and strict rational moments, gauge-invariant fixed indicator and original-density exponent; independently replayed three tori and all 24576 plaquettes on the smallest torus, with decided small-amplitude and larger-amplitude controls.",
+  "started_utc": "2026-12-14T21:15:23Z",
+  "finished_utc": "2026-12-14T21:18:12Z",
+  "base_commit": "0ac405e5fe59024060df998489fba24687eef236",
+  "disposition": "advance",
+  "priority": "Track A C/D1, all-profile center-sign innovations and the typical retained Wilson force",
+  "summary": "Kept the exact signed source and split its true hot-frequency projection. The center-sign innovation of the local free primitives and complete first magnetic force pays arbitrary spatial profiles in square norm. Different-face conditional means gain a factor z^2; the retained same-face force can be order one even with all target frequencies bounded away from zero.",
+  "verification": "Reconstructed the unchanged conditional Gibbs sign law, finite Dobrushin covariance budget with local thermal amplitudes, safe exact spectral split, and nonresonant Gauss chart. Executed 1536 plaquette parity, 1536 link incidence, 84 sign moment and five independent force derivative checks.",
   "blockers": [
-    "Isolated single-seam endpoint, optimal repeated-source exponent, relevant normalized physical-stress norm, full referee review and scientific priority remain open."
+    "The complete retained continuous-field means, fixed physical-frequency and separation estimates, inverse-5/2 and common threshold remain open. A local off-resonant mean is not an infrared lower."
   ],
-  "next_step": "Keep the larger-p source hypothesis and focus on the actual normalized signed stress or a source-restricted comparison; do not try a universal L2 upgrade. Return next to ambient nonresonant stress propagation.",
+  "next_step": "Change mechanism from rare and sign sectors to an interacting conditional-mean cancellation of the complete retained spectral expression, or an ambient covariance bound for its continuous fields.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ADJACENT-L2-OBSTRUCTION-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-adjacent-l2-obstruction-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/PAPER-I-ORIGINAL-PERIOD-CONSOLIDATED-2026-12-13.md"
+    "continuation/2026-12-14-wilson-hot-sign-innovation.md",
+    "continuation/verify-wilson-hot-sign-innovation-2026-12-14.mjs"
   ]
 }
