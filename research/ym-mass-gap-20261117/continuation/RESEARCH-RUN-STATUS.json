@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T11:15:07.340Z",
-  "finished_utc": "2026-12-14T11:17:57.766Z",
-  "base_commit": "6be6d2fd4d5889dd3beead97416392139479ed0f",
+  "started_utc": "2026-12-14T11:29:27.104Z",
+  "finished_utc": "2026-12-14T11:32:56.565Z",
+  "base_commit": "e64ff435214054b2c2f80d8402fb26d03a6fcbc9",
   "disposition": "advance",
-  "priority": "C/D1: finite one-link normalized odds in the actual determinant-weighted marginal.",
-  "summary": "A polynomial holonomy tail plus a retained-good-collar form bound makes the full one-link conditional odds insensitive, in actual-law averaged supremum, to arbitrary simultaneous exterior replacements. The resulting exact Dirichlet link density comparison does not assume the altered exterior is typical.",
-  "verification": "Exact two-link Haar oscillation debit, disjoint source moments, convex finite connection interpolation, Schur and Jacobi comparison. 301 normalized-density cases, 16 exterior replacements, 640 Schur tests, and a common-axis singular control.",
+  "priority": "C/D1: falsify uniform radial nearest-neighbor transport at actual magnetic coupling.",
+  "summary": "The exact interacting radial specification defeats every fixed single-power scalar transport cost in the stated class. Coherent amplification defeats linear, logarithmic, bounded and concave scales; unequal but comparable large radii defeat every power above one. The fully integrated magnetic weight leaves the decisive coefficients unchanged.",
+  "verification": "Exact SU(2) phase-balanced angular integral and derivative budget; independent 36 homogeneous, 16 heterogeneous and three original bounded-section tests plus six nonzero-z single-plaquette phase integrations.",
   "blockers": [
-    "No contraction through retained neighbors, connected even link covariance, calibrated scalar stress, inverse-5/2, or physical threshold. Finite-range kernels can support phases."
+    "No averaged contraction at moderate radii, connected even physical stress measure, inverse-5/2 or physical gap. The obstruction is fixed-torus worst-case, not an infrared lower bound."
   ],
-  "next_step": "Seek a source-restricted local influence sum or a fresh interacting magnetic/stress cancellation; no further far-collar tuning without a connection to ambient decay.",
+  "next_step": "Pivot away from deterministic single-power costs toward source-weighted block estimates or calibrated magnetic stress cancellation; preserve Track B and do not expand far-collar tuning.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-retained-link-odds.md",
-    "continuation/verify-wilson-retained-link-odds-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1115.md"
+    "continuation/2026-12-14-wilson-radial-cost-obstruction.md",
+    "continuation/verify-wilson-radial-cost-obstruction-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1130.md"
   ]
 }
