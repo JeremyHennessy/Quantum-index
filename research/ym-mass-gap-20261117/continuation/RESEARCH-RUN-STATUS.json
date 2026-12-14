@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T09:59:47.531Z",
-  "finished_utc": "2026-12-14T10:03:38.183Z",
-  "base_commit": "456226a91faa6b8009dc89cd8522d69a5543ddb0",
+  "started_utc": "2026-12-14T10:14:27.394Z",
+  "finished_utc": "2026-12-14T10:18:58.045Z",
+  "base_commit": "f1b19e3f56447067ec1273450892a2f271d97e92",
   "disposition": "advance",
-  "priority": "C/D1: typical periodic harmonic sector and surviving ambient neutral magnetic covariance.",
-  "summary": "At bounded original magnetic action the exact periodic Gauss integral concentrates at a common center in the proved growing-volume regime, with a coupled interacting joint limit at fixed volume. The leading separated plaquette covariance in that limit is a strictly positive quadratic coefficient wholly due to correlated radial means, not the common center sign or direct conditional response.",
-  "verification": "Positive original-period heat bridge, integrable global angular envelope, uniform torus resistance, exact center and adjoint identities, strict FKG path reconstruction. Executed 45 Haar-mean entries, 16 adjoint loop checks, 5,184 plaquette center parities, 225 TP2 minors and eight independent chain comparisons.",
+  "priority": "C/D1: actual volume-uniform unusual radial field charges and growing electric bridge.",
+  "summary": "Original-period spatial reflection positivity and a spanning-tree bound charge arbitrary large radial sites with polynomial weights, without conditioning on the exterior or shrinking volume. They also prove center-odd order at fixed small beta and full folded-radial electric comparison when beta L^3 tends to zero.",
+  "verification": "Native Trotter heat-kernel and character positivity; exact chessboard and common-coordinate integral, parity/Peierls and same-size density argument. Executed 512 character-word, 1,152 temporal-gauge, 19,008 tiling, 57,024 wall parity and 60 root-integral controls.",
   "blockers": [
-    "Fixed-torus magnetic coefficient; no volume-uniform distance decay or physically normalized signed stress, inverse-5/2 or gap. Growing center localization is not growing radial convergence."
+    "No moderate-radial magnetic decay, full finite-z growing radial comparison, normalized signed stress, inverse moment, or physical gap. Center order is odd under global center symmetry."
   ],
-  "next_step": "Obtain a usable upper bound for the actual coupled radial magnetic covariance or a verified cancellation for the calibrated stress rather than removing the center bit alone.",
+  "next_step": "Test gauge-aligned magnetic bridge error or a genuine moderate radial coupling/normalized-source comparison; do not infer neutral decay from rare high-radius suppression.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-periodic-center-neutral.md",
-    "continuation/verify-wilson-periodic-center-neutral-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1000.md"
+    "continuation/2026-12-14-wilson-radial-chessboard.md",
+    "continuation/verify-wilson-radial-chessboard-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1015.md"
   ]
 }
