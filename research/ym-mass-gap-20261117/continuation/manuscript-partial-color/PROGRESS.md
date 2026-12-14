@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I uneven original-period clocks, December 14:** [Proof and obstruction](PAPER-I-UNEVEN-ORIGINAL-PERIOD-CLOCKS-2026-12-14.md) carry the true compact Wilson site defect to bounded multitime signed words with a fixed-period allocation. Fixed positive physical arcs pay O(Nδ), while shorter-than-step legs and the generic sharp one-step Schatten coefficient cannot be bypassed by positivity or hard polar deletion. The actual complete stress and manuscript priority remain unresolved; readiness B.
+
 - **Paper II original powered strand, December 14:** [Onset certificate and higher-cutoff obstruction](PAPER-II-POWERED-STRAND-ONSET-2026-12-14.md) pays all 40 omitted quarter grades through q=2 and proves cubic positive-degree homology in the actual six-equal higher-cutoff regime. Main theorem differs from ordinary ideal-power/Koszul-algebra statements. 37 finite omissions, broader priority and external review remain; readiness B.
 
 - **Paper I stationary-axis refinement, December 14:** [Fractional pressure](PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md) removes auxiliary tiling and size guards for covered layered SU(2) profiles and improves the homogeneous six-plane product. The physical reflected pair and genuine positive coefficients are still necessary. Known operator and U(1) adverse controls exclude stronger extrapolations; priority and external review unresolved. Readiness B.

@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: uneven original-period clocks and short-leg controls
+
+[Proof and exact controls](PAPER-I-UNEVEN-ORIGINAL-PERIOD-CLOCKS-2026-12-14.md) credit [Caspers et al., Theorem 5.2 (5.11)](https://arxiv.org/pdf/1209.3948#page=16), [Aleksandrov–Peller, Theorem 5.8](https://arxiv.org/pdf/0908.3623#page=21) and [Calderón interpolation](https://doi.org/10.4064/sm-24-2-113-190) for the abstract bounds. Grouping real powers before applying the known theorem keeps fixed positive physical arcs at O(Nδ). The hard-polar divided-difference example separates the norm method from any better full Wilson source comparison. [Draper–Gupta §3.2 (47c)–(48)](https://arxiv.org/html/2610.23681v1#S3.SS2) supplies prior seam measurements, not the repeated interacting defect. This is a bounded application with no generic novelty, no external priority determination, and no change in readiness.
+
 ### December 14: fractional cover of actual stationary axes
 
 [Scope analysis](PAPER-I-FRACTIONAL-AXIS-PRESSURE-2026-12-14.md) credits Lüscher transfer, ordinary Hölder and the preceding one-link order. It supplies a product cost for the marked original partition that the reflected chessboard moment does not imply for non-tilable but covered source layers. The physical half-period adjoint remains. Nontrivial scope/constant refinement; no established external priority.

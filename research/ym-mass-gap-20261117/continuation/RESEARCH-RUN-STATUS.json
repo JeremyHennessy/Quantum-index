@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T03:29:40.100Z",
-  "finished_utc": "2026-12-14T03:36:23.065Z",
-  "base_commit": "e719b5e0cab52a72bc94021b896185f7ffe5ca58",
+  "started_utc": "2026-12-14T03:45:29.474Z",
+  "finished_utc": "2026-12-14T03:49:07.651Z",
+  "base_commit": "fa5879195d3df20d52c1a64fd3765e105fd22178",
   "disposition": "advance",
-  "priority": "Track A: actual nonzero-momentum signed source, with volume and full thermal pressure retained rather than a fixed first-shell rest proxy.",
-  "summary": "A true first-shell spacelike transition has exact leading frequency and Gibbs weight for the actual signed corner stencil. Whole-shell momentum average has an explicit scaled limit with total coefficient (27/2)e^(−6b−3e^(−6b)) and no atom at zero; the sector carries no low-frequency timelike weight at nonzero transfer.",
-  "verification": "Actual compact Riesz expansion and full Gauss heat trace; 225 algebraic identities, 1296 literal momentum source/phase checks, 216 branch-patch and seven Fourier-square checks.",
+  "priority": "Track B1: extend the genuine Wilson deletion comparison to uneven original-period clocks and check sharpness of its short-time input.",
+  "summary": "Bounded signed multitime words with fixed positive physical Euclidean spacings cost O(Nδ) at bounded real times. A hard-compression control proves the substep exponent is sharp for generic words and the one-step complex Schatten coefficient grows linearly in N for generic hard polar compression.",
+  "verification": "Analytical strip proof with exact original heat normalization, published primary Schatten estimates and hard-projector dilation; 9542 exact divided-difference entries, 16 harmonic identities, 25200 allocation checks and 180 scalar controls.",
   "blockers": [
-    "This uses a single kinetic cluster, weak common magnetic coupling u=L⁻⁸, fixed lattice spacing and logarithmic cooling.",
-    "The first-shell weight is exponentially small at fixed period on growing tori; higher thermal sectors and the calibrated positive timelike inverse-5/2 moment remain open."
+    "No theorem for the actual fully normalized stress word, source-dependent hot legs, or absolute physical infrared weight.",
+    "The new clock comparison is an application of prior functional calculus; the underlying interacting Wilson input needs its remaining originality/referee review."
   ],
-  "next_step": "Treat actual many-excitation or higher kinetic shells with original source weighting at fixed period; do not infer all-hot or timelike bounds from this spacelike first-shell limit.",
+  "next_step": "Test genuine joint normalized source words at fixed physical spacings, where a full-word estimate may avoid the adverse single-leg directions; return to Track A physical weight in the next research cycle.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-first-shell-spacelike-stress-weight.md",
-    "continuation/verify-wilson-first-shell-spacelike-weight-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0330.md"
+    "continuation/manuscript-partial-color/PAPER-I-UNEVEN-ORIGINAL-PERIOD-CLOCKS-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-uneven-clock-obstructions-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0345.md"
   ]
 }
