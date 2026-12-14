@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T13:45:33Z",
-  "finished_utc": "2026-12-14T13:48:56.796Z",
-  "base_commit": "06826f4ec0b6186bdc6c48c9f29caeda9df6b2ad",
+  "started_utc": "2026-12-14T14:00:43.722Z",
+  "finished_utc": "2026-12-14T14:06:01.803Z",
+  "base_commit": "3c96421c0c87cc64e1c2716325e1d843783238e8",
   "disposition": "advance",
-  "priority": "B1: referee original-period saturation and identify when genuinely edited bounded marks inherit it.",
-  "summary": "Classical bandlimited complex growth and the actual Wilson joint shift extend the original-partition saturation to edited marks of per-hit bandwidth O(sqrt(beta)). A uniformly real-bounded smooth trigonometric-polynomial lift on a genuine fixed Wilson circle path grows logarithmically outside the gate.",
-  "verification": "Reconstructed actual shared-face shift and original affected-face witness dependencies, dimension-free bandwidth-subtracted coefficient estimate and exact Fourier-window obstruction; 9 exact harmonic, 45 smooth lifted and 60 shared-face controls. Classical precedence credited.",
+  "priority": "A1 C/D1: distinguish the genuine moving thermal low band from the exact energy plateau and the calibrated continuum target.",
+  "summary": "The actual full Gauss Wilson source has a volume-uniform combined elastic and inelastic lower in a shrinking band of physical width D_beta g d(k), at fixed cold electric period and small fixed positive magnetic coupling. An explicit free-electric variance lower transfers by uniform interacting continuity. Exactly at rest the strictly positive piece has a distinct O(g^2) total upper.",
+  "verification": "Reconstructed exact free spin-network weights, bounded positive connected components, isolated-loop conditional variance, no-cut interacting current Gram and full endpoint/midpoint budget. Independent finite arithmetic, charge multiplicity, Fock trace and spectral-budget controls pass. No independent referee release.",
   "blockers": [
-    "Full Paper I marked/slot referee and originality review remain open. No arbitrary analytic lift, physical stress normalization or mass-gap conclusion."
+    "Cannot separate the exact moving elastic block from the inelastic branch in actual Wilson or extrapolate the cold/weak-magnetic bound to physical normalization and the prescribed continuum.",
+    "Inverse-5/2, null exclusion and the dense-family common threshold remain open."
   ],
-  "next_step": "Return to Track A long-time neutral spectral upper. In next B1 independently audit the complete marked transfer placement and lower-scope statements without expanding the frozen text.",
+  "next_step": "Test the actual calibrated physical energy overlap in the prescribed order of limits or resolve the full moving equal-energy projection; do not delete moving stress transitions by hand.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-TWIST-BANDWIDTH-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-i-twist-bandwidth-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1345.md"
+    "continuation/2026-12-14-wilson-moving-thermal-energy.md",
+    "continuation/verify-wilson-moving-thermal-energy-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1400.md"
   ]
 }
