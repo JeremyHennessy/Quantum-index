@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T12:45:57Z",
-  "finished_utc": "2026-12-14T12:48:57.412Z",
-  "base_commit": "cc58e493867b26495dd1b715c4ec3fd06007d5f4",
+  "started_utc": "2026-12-14T13:00:00Z",
+  "finished_utc": "2026-12-14T13:05:58.417Z",
+  "base_commit": "dd43841f5af9c4e6da2b1b99180cff7806f14972",
   "disposition": "advance",
-  "priority": "B2: independently reconstruct the actual eleven-cut link relations and the inference to all subfamilies.",
-  "summary": "Reconstructed all literal-quarter local link relations with no two-leaf collision descent. A sharp rectangular rank formula proves the bracketed two-leaf central detector is injective exactly at m >= 2s. Combined with the established full-family rank, this independently supports the all-2048-subfamily decomposition.",
-  "verification": "Constructive derivative, primitive division, opposing-cell and translated path-minor proofs, plus 27,135 rectangular matrices, 11,250 literal derivative blocks, 1,410 sharp cases and two countermodels separating local and global hypotheses. Primary literature compared at theorem level. Internal review only.",
+  "priority": "C/D1: an ambient bound on the actual interacting center-pressure middle, preserving the original clock and testing the temporal implication.",
+  "summary": "An exact bilateral finite-time center filter yields summable ambient covariance of the smooth magnetic middle in the resummed weak-magnetic Gibbs regime. The positive-band replacement error is uniform at each momentum, with all common energies and signed energy density retained. A fixed homogeneous center-pressure comparator with perfectly clustered spatial covariance still has no positive spectral power bound.",
+  "verification": "Strong operator identities, actual local dynamical and resummed Gauss-covariance control of both terms, spectral Schur bound and sharp comparator. Independent deterministic checks: 64 matrices/time integrals, 768 quadratic bounds, 64 positive bands, 64 common shifts and 72 center comparator cases.",
   "blockers": [
-    "Full-graph noncentral mixed-divisor descent and weighted powered associated-prime proof still await separate comprehensive reconstruction. No all-cut, novelty, physical stress or mass-gap implication."
+    "No temporal power for the actual retained neutral middle or energy-density cancellation, no calibrated weak-electric physical-scale bound, inverse-5/2, null exclusion or dense threshold. The ambient estimate is in the guarded ordered regime only."
   ],
-  "next_step": "Return to Track A fixed-coupling signed middle-core and complete source. Next B2 review the genuine noncentral mixed-divisor descent, not another link-rank grid.",
+  "next_step": "Pivot to a genuinely Wilson-specific temporal spectral estimate for the retained middle and its signed interplay with the energy density. Do not substitute a stronger locality or static covariance envelope.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-LINK-RANK-REFEREE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-link-referee-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1245.md"
+    "continuation/2026-12-14-wilson-ambient-center-middle.md",
+    "continuation/verify-wilson-ambient-center-middle-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1300.md"
   ]
 }
