@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T02:44:31.880Z",
-  "finished_utc": "2026-12-14T02:47:48.765Z",
-  "base_commit": "08a9e186ab35ff410bca80d9766c31fa3521591a",
-  "disposition": "falsified",
-  "priority": "Track A: do tightly comparable or nearly homogeneous electric weights exclude the fixed-magnetic rest resonance?",
-  "summary": "No in an open electric neighborhood. The genuine six-square reflection crossing has a full signed positive rest line shrinking to zero at a fixed nonzero common magnetic weight, with nonzero weight, uniform vacuum gap and arbitrarily tight electric proximity.",
-  "verification": "Literal Haar single-plaquette cluster, exact parity IFT and analytic original Gibbs doublet; 2,380 cycle candidates, 51 rational matrix equations, 72 reflection checks, 36 mixed line controls.",
+  "started_utc": "2026-12-14T03:00:28.077Z",
+  "finished_utc": "2026-12-14T03:11:24.733Z",
+  "base_commit": "0d0ff502fd71bf346d86530ee3cbf073f9d4d1a6",
+  "disposition": "advance",
+  "priority": "Track B: compare the exact eleven-cut theorem with published ideal and syzygy results, and verify its literal-quarter onset boundary.",
+  "summary": "Identified the exact invariant generator-Koszul strand, verified all 40 omitted literal-quarter grades through q=2, and proved a cubic first-homology obstruction for an actual higher common-cutoff SU(2) family.",
+  "verification": "Literal bracket boundary matrices in 10007, reversed nesting in 65521 for 16 grades, independent Clebsch/weight characters, 192 Euler checks, 156 P1 residue rank blocks, and exact fraction-free higher-cutoff fixture.",
   "blockers": [
-    "Tuned near-homogeneous does not mean exactly homogeneous; the ordered source is not the complete calibrated four-dimensional stress.",
-    "No continuum moment, null exclusion or mass gap."
+    "The 37 remaining analytic-margin omissions are not certified here, and all-25 rank remains open.",
+    "Priority and separate complete referee review are unresolved. No physical stress-trace or mass-gap estimate."
   ],
-  "next_step": "Pivot from near-homogeneous resonance construction to an exact uniform parameter selection or an actual original-source estimate. B2’s internal packet and priority audit remain separate.",
+  "next_step": "Track A: test the exactly homogeneous physical selection rule or a directly weighted original-source estimate. For Paper II, check the remaining 37 finite onset grades; no global resolution shortcut survives.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-near-homogeneous-electric-reflection-crossing.md",
-    "continuation/verify-wilson-near-homogeneous-electric-reflection-crossing-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0245.md"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-STRAND-ONSET-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-strand-onset-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/paper-ii-powered-strand-onset-2026-12-14.json",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0300.md"
   ]
 }
