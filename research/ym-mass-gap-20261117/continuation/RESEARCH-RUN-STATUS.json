@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T08:45:30.294Z",
-  "finished_utc": "2026-12-14T08:50:48.235Z",
-  "base_commit": "6b434d7f801e809d0e2841b27021d3fcf52aca59",
+  "started_utc": "2026-12-14T09:00:41.049Z",
+  "finished_utc": "2026-12-14T09:05:57.354Z",
+  "base_commit": "710f83710898344b224656fd37ef280bea4fada8",
   "disposition": "advance",
-  "priority": "Track B2: determine whether actual ten-cut relations persist for growing spin labels without conflating cutoffs.",
-  "summary": "A characteristic-zero sign count forces growing K5 relation families at wider thresholds, including all n=3q+3 and 3q+5 with q≥1. At the literal quarter, 9≤n≤16 actually have exact K5 rank, while the sign Euler test forces a defect only at n=8.",
-  "verification": "Original-degree donor proof for injective matching boundary, exterior-power sign multiplicities, exact partition/count and quasi-polynomial positivity with independent weight reconstruction, and eight modular lower ranks equal to analytic upper ranks.",
+  "priority": "D1: original-period, all-thermal-energy signed rest weight below the previously bounded weak-magnetic frequency scales.",
+  "summary": "A convergent vertex polymer expansion gives exact compact Gauss-projected connected Gibbs variance for bounded local insertions in a specified dilute regime. The exact finite-order local charge gives a uniform quartic signed rest bound over each prescribed algebraic frequency window without KMS or volume loss.",
+  "verification": "Trace-Hölder bound on full hit-link heat trace, Haar vertex component factorization, pinned analytic cluster bound, 12,000 rational commutator entries, compact shared-vertex control and 30 exact projected noncommuting time-word checks.",
   "blockers": [
-    "Wider-cut classes are ten-cut only; larger literal-quarter actual ranks, full-family inclusion at the wider cutoff, originality and independent manuscript review remain open."
+    "Not arbitrary temperature or isotropic physical scaling. No decay rate as frequency approaches zero at fixed coupling, complete calibrated nonzero-momentum source, inverse-5/2 moment or continuum gap."
   ],
-  "next_step": "Return to the primary physical-scale stress target or test a genuine same-symmetry cubic commutator instead of additional reflection traces.",
+  "next_step": "Find a source-specific connected low-frequency rate or a physical-scale bridge beyond dilute electric links; do not only increase normal-form order.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-GROWING-K5-SIGN-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-growing-k5-sign-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0845.md"
+    "continuation/2026-12-14-wilson-gauss-heat-rest-window.md",
+    "continuation/verify-wilson-gauss-heat-rest-window-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0900.md"
   ]
 }
