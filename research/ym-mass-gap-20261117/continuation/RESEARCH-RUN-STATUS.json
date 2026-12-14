@@ -1,20 +1,22 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T14:15:18.793Z",
-  "finished_utc": "2026-12-14T14:18:44.312Z",
-  "base_commit": "3655b3f3f0f14f6ff749e4b48ba7beb8e4c1f0fb",
+  "started_utc": "2026-12-14T14:30:31.954Z",
+  "finished_utc": "2026-12-14T14:40:59.718Z",
+  "base_commit": "0d469e02e1f074ab82919b07883e0c333806ed19",
   "disposition": "advance",
-  "priority": "A1/D1: resolve whether the usual linear thermal calibration also removes the actual true equal-energy plateau.",
-  "summary": "At a fixed spatial graph in the original-period hot Wilson regime, every fixed-degree Hamiltonian polynomial subtraction leaves an exact quantum equal-energy lower. The true Gauss-reduced magnetic-energy posterior is nonconstant and bounded, with a leading z^4 energy-only weight controlled by an exact Gamma/Laguerre tail. Positive-frequency matrix elements are unchanged.",
-  "verification": "Used the actual equivariant one-mark heat trace with the original denominator and finite quantum conservation projections (not weak convergence of zero atoms). Independently replayed 847 exact Gram pairs, 91 inverse-energy pairings, 98 tail identities, 64 quadratic moment and 16 posterior quadrature controls. No independent referee or physics-normalized continuum verification.",
+  "priority": "B2: independently audit the actual eleven-cut mixed-divisor cancellation and weighted powered onset.",
+  "summary": "Reconstructed the genuine cancellation via the exact quotient of liftable specialized syzygies, calculated the open-center mixed-divisor kernel and exhibited invariant torsion outside the margins. The powered two-prime test has a sharp finite clearing exponent. An independent divided-power recurrence found full rank in all 37 remaining weighted onset cases.",
+  "verification": "Independent prime 32749; all 37 tuple counts match, 18043 origin chart and 19711 rank-one chart columns. 10240 literal mixed-divisor matrix checks, 441 diagonal restrictions, 14 invariant counterexamples, 1024 sharp socle and 316160 margin checks. Internal review only.",
   "blockers": [
-    "Fixed graph and ordered limits only; no quantitative thermodynamic or continuum persistence after physical normalization.",
-    "No positive inelastic upper, inverse-5/2, null exclusion, or dense common threshold."
+    "Consolidation across the analytic and small-grade scopes and theorem-level scientific originality audit remain incomplete. No all-25 result or external referee verdict.",
+    "The primary physical inverse-5/2 moment, null exclusion and dense common mass-gap threshold remain unpaid."
   ],
-  "next_step": "Bound the thermodynamic nonlinear energy-only projection in physical units and account for the full orthogonal dephasing and positive transition sectors without modifying the moving source.",
+  "next_step": "Resume Track A; in the next bounded Paper II batch consolidate the checked lemmas and distinguish exact prior results from the graph-specific new theorem.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-nonlinear-plateau.md",
-    "continuation/verify-wilson-hot-nonlinear-plateau-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1415.md"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-MIXED-DIVISOR-AUDIT-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-mixed-divisor-torsion-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-divided-power-onset-2026-12-14.mjs",
+    "continuation/manuscript-partial-color/paper-ii-divided-power-onset-confirmation-2026-12-14.json",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1430.md"
   ]
 }
