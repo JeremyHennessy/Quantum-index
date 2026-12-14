@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T20:15:41.447428+00:00",
-  "finished_utc": "2026-12-14T20:19:04.322Z",
-  "base_commit": "674f3d44294bce61d4a588725a791900c9f89b14",
+  "started_utc": "2026-12-14T20:29:37Z",
+  "finished_utc": "2026-12-14T20:32:49Z",
+  "base_commit": "8f3104103aadab46385325460a27c1c94604a9db",
   "disposition": "advance",
-  "priority": "Track B2 independent exact range of the powered rank-one invariant test",
-  "summary": "Every prescribed weight-row normal class in the eleven-cut powered rank-one localization admits a global invariant lift. A single determinant pole equals one binary raising kernel; correction by one discarded normal power is surjective by weight strings. Previous finite central test's larger candidate domain is exactly attained; full eleven-cut rank unchanged.",
-  "verification": "Exact covariant frame, collision Taylor expansion and weight-string proof; 164 tuples including the 37 missing onset inputs; counted 64398 normal monomials; verified 493 output rows from 5141 discarded-side columns in 75 positive-pole cases, an explicit bracket lift and an outside-degree counterexample.",
+  "priority": "Track A C/D1, original complete signed Wilson profile after the local spatial cancellation",
+  "summary": "On each admitted fixed torus the complete unchanged signed hot Wilson stress has matching positive-band weights of order z^(5/2) for a constant profile and z^(3/2) for the remaining nonstaggered profile. Proved the crossover uniformly in profiles and isolated all other face frequencies at each chosen chart; only the exact staggered site mark is null in this band.",
+  "verification": "Checked true two-defect Gauss regularity, finite all-face witness argument, independent time jets and a double-zero filter leakage bound. Executed 36,286 finite face cases on L=16,20, 3 exact resonance rows, 2 parity-component tests and 30 double-zero checks; finite fixtures are not external review.",
   "blockers": [
-    "No claim of a new full central-rank proof, external peer review, scientific priority, or effect on the physical Yang–Mills mass gap."
+    "Whole-torus isolation has no volume-uniform probability. The band collapses in original units and cannot establish absolute physical infrared decay, inverse-5/2, null exclusion or a common gap."
   ],
-  "next_step": "Use the exact input description to simplify the central proof and distinguish the nonzero-weight row from the failed unrestricted residue; primary physics returns to coherent signed response after gradients.",
+  "next_step": "Replace the all-other-faces conditional event by actual local block innovations and bound the correlated signed exterior remainder at fixed physical separation; no further finite-volume exponent tuning.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-RANK-ONE-LIFTS-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-exact-rank-one-lifts-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-MANUSCRIPT-2026-12-14.md"
+    "continuation/2026-12-14-wilson-hot-whole-profile.md",
+    "continuation/verify-wilson-hot-whole-profile-2026-12-14.mjs"
   ]
 }
