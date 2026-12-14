@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T09:29:25.916Z",
-  "finished_utc": "2026-12-14T09:34:20.591Z",
-  "base_commit": "4231fa7d0b721a0a57d3a9c811148de7b10904a9",
+  "started_utc": "2026-12-14T09:45:15.916Z",
+  "finished_utc": "2026-12-14T09:48:16.004Z",
+  "base_commit": "284577ad4bcd8fb44d8c2df020c95f8c3e23dce7",
   "disposition": "advance",
-  "priority": "D1: determine whether worst-case growing blocks erase the actual electric radial boundary obstruction.",
-  "summary": "A controlled joint tilted Dirichlet Gaussian comparison for interior boundary angles proves that one exterior value still distinguishes the center at beta R^4 tending to zero, even after center folding. Endpoint-scale fixed blocks instead converge to a nonfactorizing coupled radial kernel.",
-  "verification": "Uniform analytic Poisson image bounds at the endpoints, killed-walk Green bounds, shifted Gaussian determinant/TV reasoning, exact rational Dirichlet checks and independent radial quadrature controls.",
+  "priority": "Track B1: distinguish actual Wilson split-site and midpoint insertions in the theorem-level priority comparison.",
+  "summary": "The true two-square SU(2) Wilson law with the same proper-subset singlet in each slot has a strictly negative site-minus-midpoint magnetic quadratic coefficient. On the isotropic strong-coupling diagonal complementary losses start at beta^2/8 and beta^6/512 for every fixed N>=2.",
+  "verification": "Exact transfer-word coefficient and independent Clebsch–Gordan reconstruction; executed 360 polynomial checks, 81 recoupling checks and 150 signed pair identities. Primary split-site source compared at equations (49)–(54).",
   "blockers": [
-    "Conditional worst case at zero magnetic strength, not typical periodic background or physical nondecay. Both actual marked terms, calibrated source, inverse moment and continuum gap remain open."
+    "No weak-coupling continuum or physical stress control follows. Prior site and recoupling tools credited; broader originality and external review remain unresolved. Manuscript readiness B."
   ],
-  "next_step": "Test the typically chosen center/radial regime of the actual periodic background, or a different source-specific bound rather than worst-case block tuning.",
+  "next_step": "Return to the actual periodic neutral sector and seek a normalized source-weighted bound rather than optimizing worst-case blocks.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-electric-block-harmonic.md",
-    "continuation/verify-wilson-electric-block-harmonic-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0930.md"
+    "continuation/manuscript-partial-color/PAPER-I-ACTUAL-WILSON-SLOT-SIGN-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-actual-slot-sign-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0945.md"
   ]
 }
