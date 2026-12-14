@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper I finite-bandwidth lifts, December 14:** [Proof and smooth obstruction](PAPER-I-TWIST-BANDWIDTH-2026-12-14.md) reconstruct the original-period saturation for actually edited bounded sources with admitted per-hit Fourier bandwidth. A bounded trigonometric-polynomial lift at growing bandwidth still breaks unrestricted saturation. No new harmonic-analysis principle, full-paper review, or readiness change.
+
 - **Paper II independent link referee, December 14:** [Replacement local proof](PAPER-II-LINK-RANK-REFEREE-2026-12-14.md) removes the two-leaf collision/descent dependency, proves the sharp central-link derivative cutoff, and reconstructs the role of full rank in all 2,048 subfamily ranks. The full powered mixed-divisor proof and priority remain on the referee queue; readiness B.
 
 - **Paper I original-geometry action marks, December 14:** [Weighted witness and asymmetric balance](PAPER-I-ORIGINAL-ACTION-MARKS-2026-12-14.md) pay the actual unedited thermal mark through the edited face at the same Wilson period. The tilt budget is independent of support at fixed total weight. This does not prove a physical connected or calibrated spectral bound; readiness B and frozen text unchanged.

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T13:29:47Z",
-  "finished_utc": "2026-12-14T13:36:41.606Z",
-  "base_commit": "616f8926e8585b60e3a749b7d2694fa4b421e3e5",
+  "started_utc": "2026-12-14T13:45:33Z",
+  "finished_utc": "2026-12-14T13:48:56.796Z",
+  "base_commit": "06826f4ec0b6186bdc6c48c9f29caeda9df6b2ad",
   "disposition": "advance",
-  "priority": "C/D1: identify the genuine native finite-time response of the thermally occupied signed sector and force a two-sided positive window.",
-  "summary": "At fixed graph the true rescaled signed Wilson clock converges to the autocorrelation spectrum of zero-charge reduced Hamiltonian dynamics, paying both hot source legs. Separately, an original Gibbs pressure-curvature bound plus true Wilson sum rules gives volume-uniform two-sided positive annulus lower weight for at least half of any compatible weak magnetic coupling interval.",
-  "verification": "Equivariant semiclassical weighted trace, bounded-time Egorov, explicit two-source-endpoint thermal estimates, nonzero classical derivative and quantitative pressure-curvature cut. Independent 20 free and 20 interacting one-square clock readings with boundary and classical refinement checks, 96 divided-difference pairs and nine pressure slope controls.",
+  "priority": "B1: referee original-period saturation and identify when genuinely edited bounded marks inherit it.",
+  "summary": "Classical bandlimited complex growth and the actual Wilson joint shift extend the original-partition saturation to edited marks of per-hit bandwidth O(sqrt(beta)). A uniformly real-bounded smooth trigonometric-polynomial lift on a genuine fixed Wilson circle path grows logarithmically outside the gate.",
+  "verification": "Reconstructed actual shared-face shift and original affected-face witness dependencies, dimension-free bandwidth-subtracted coefficient estimate and exact Fourier-window obstruction; 9 exact harmonic, 45 smooth lifted and 60 shared-face controls. Classical precedence credited.",
   "blockers": [
-    "Fixed graph for clock convergence; good coupling set can vary with regulator for volume-uniform lower. No temporal upper at fixed physical coupling, calibrated inverse-5/2, null exclusion or dense threshold."
+    "Full Paper I marked/slot referee and originality review remain open. No arbitrary analytic lift, physical stress normalization or mass-gap conclusion."
   ],
-  "next_step": "Seek an actual long-time interacting source estimate uniformly in the necessary scale order; do not extrapolate finite classical time, assume reduced mixing, or replace the pointwise physical upper with a coupling-averaged lower.",
+  "next_step": "Return to Track A long-time neutral spectral upper. In next B1 independently audit the complete marked transfer placement and lower-scope statements without expanding the frozen text.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-gauss-dynamics.md",
-    "continuation/verify-wilson-hot-gauss-dynamics-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1330.md"
+    "continuation/manuscript-partial-color/PAPER-I-TWIST-BANDWIDTH-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-i-twist-bandwidth-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1345.md"
   ]
 }
