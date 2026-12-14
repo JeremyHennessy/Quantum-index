@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 14: independent exact certificate and narrowed dependency audit
+
+[Central audit](PAPER-II-CENTRAL-QUARTER-REFEREE-2026-12-14.md) separates the invariant presentation, reduced graph-prime classification and consecutive binomial minors from the two-lift powered map, for which it independently verifies all finite exceptions. Classical source tools do not alone imply the powered quarter statement; nontrivial extension, priority unresolved.
+
 ### December 13: exact literal-quarter powered rank
 
 [Quarter exactness](PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md) uses classical finite differences and a monomial-exponent Vandermonde argument after identifying the actual residual center rows. The older cited binomial-minor and invariant-presentation results do not by themselves compute the last powered kernel for this eleven-cut graph. The precise exact scope is now stronger; classify as an internal nontrivial refinement, with precedence and manuscript-level independent review unresolved.

@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T00:00:05.694Z",
-  "finished_utc": "2026-12-14T00:03:43.016Z",
-  "base_commit": "de314a7c248133e423640dc52e33b4a9c9195719",
+  "started_utc": "2026-12-14T00:15:30.913Z",
+  "finished_utc": "2026-12-14T00:18:32.755Z",
+  "base_commit": "8252dbb2b0c246d782cbdab36e85411887e17fc0",
   "disposition": "advance",
-  "priority": "Track A: actual multi-face rare-field propagation through one interacting Wilson step",
-  "summary": "The physical padding transition is the maximum marked nonbacktracking cycle mean. Closed marked loops defeat every positive transfer power, and fixed bypass colors force strict endpoints for the first one, two and three square sides. Bounded marked trees retain product rarity on both signed legs uniformly in coupling and component number.",
-  "verification": "Exact localized Gauss circulation with a finite collar, physical operator Jensen and local pinning, simultaneous hard Fourier recurrence, fixed-color endpoint counterexample and forest Bessel budget. Exact Karp and cycle potential on 384 arcs, 240 transport and 480 forest checks, actual half-angle numerical integrals. Internal only.",
+  "priority": "Track B2: independent hostile review of the exact literal-quarter powered central closure",
+  "summary": "Both powered prime tests and the full polynomial-strip support count survive. The originally implicit a<=2A condition is proved from the existing degree margins. Independently reconstructed all 42 literal exceptional blocks by monomial directional updates; each has full rank at the second prime 65521.",
+  "verification": "Independent monomial translation, row-pivot witness minors, 2,993 columns, 20,402 rows, 2,021,089 matrix entries, 645,410 range checks; exact full-place characteristic-zero injection with a separate literature comparison. Internal scoped pass.",
   "blockers": [
-    "All bounds concern marked faces of one actual step. Cyclic hard masks do not admit a positive full transfer power; the whole stress is not an acyclic mark.",
-    "The unchanged normalized collective/exterior signal, arbitrarily hot common legs, inverse-5/2 moment and common threshold remain open."
+    "The noncentral mixed-divisor pole removal is an inherited dependence and still needs a self-contained full referee check.",
+    "Originality remains unresolved; readiness B, no external referee, arbitrary unequal/all-25 result, or mass-gap implication."
   ],
-  "next_step": "Test an actual signed, normalized two-leg factorization for the remaining cyclic/exterior component, rather than widening the local forest proof or inferring a low Bohr window from a bound on individual leg energies.",
+  "next_step": "For Paper II, attack the original unequal noncentral at-collision pole removal at the cd prime and then the mixed exterior divisors. Next primary cycle: return to the signed physical trace and cyclic/exterior source weight.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-multiface-physical-guard.md",
-    "continuation/verify-wilson-multiface-physical-guard-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0000.md"
+    "continuation/manuscript-partial-color/PAPER-II-CENTRAL-QUARTER-REFEREE-2026-12-14.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-central-quarter-referee-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0015.md"
   ]
 }

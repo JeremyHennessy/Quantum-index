@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+- **Paper II central referee replay, December 14:** [Scoped pass](PAPER-II-CENTRAL-QUARTER-REFEREE-2026-12-14.md) verifies the powered prime detection, guards the sparse-polynomial support count, and checks all 42 true exceptions with a different rank construction over 65521. Noncentral pole removal remains a separate full-proof review; no external referee or priority claim. Readiness B.
+
 - **Paper II exact original quarter cutoff, December 13:** [Zero central deficit](PAPER-II-CENTRAL-QUARTER-EXACT-2026-12-13.md) recovers every admitted eleven-cut quarter grade and parity. The actual powered strip polynomials prove a uniform result; only the explicitly listed 42 finite blocks require exact modular certificates. No other cut families, energy interpretation, external priority or publication claim. Readiness B.
 
 - **Paper I SU(2) normalization, December 13:** [Original partition without the finite-size price](PAPER-I-SU2-TRANSFER-NORMALIZATION-2026-12-13.md) gives an exact affected-plaquette product and pays the existing fundamental-SU(2) exposed witness at constant weakening. The separate arbitrary-compact and conditional Fourier results remain scoped. Readiness B.
