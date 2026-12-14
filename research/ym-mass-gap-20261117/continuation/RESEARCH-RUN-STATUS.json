@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T21:15:23Z",
-  "finished_utc": "2026-12-14T21:18:12Z",
-  "base_commit": "0ac405e5fe59024060df998489fba24687eef236",
+  "started_utc": "2026-12-14T21:33:43Z",
+  "finished_utc": "2026-12-14T21:36:16Z",
+  "base_commit": "6c6efcf70e1d842267d7733d365b168c630cfd35",
   "disposition": "advance",
-  "priority": "Track A C/D1, all-profile center-sign innovations and the typical retained Wilson force",
-  "summary": "Kept the exact signed source and split its true hot-frequency projection. The center-sign innovation of the local free primitives and complete first magnetic force pays arbitrary spatial profiles in square norm. Different-face conditional means gain a factor z^2; the retained same-face force can be order one even with all target frequencies bounded away from zero.",
-  "verification": "Reconstructed the unchanged conditional Gibbs sign law, finite Dobrushin covariance budget with local thermal amplitudes, safe exact spectral split, and nonresonant Gauss chart. Executed 1536 plaquette parity, 1536 link incidence, 84 sign moment and five independent force derivative checks.",
+  "priority": "Track A C/D1, actual drift of the nonresonant center-even Wilson force",
+  "summary": "Used a second local thermal correction to separate an exact derivative from the retained nonresonant magnetic response. The regular corrected neutral force drifts only at O(z^(5/4)) in thermal norm and contributes O(z^(7/4)) after the derivative on the weak hot resonance band. Its uncorrected actual magnetic derivative is nonzero, so it is not just an invariant offset.",
+  "verification": "Reconstructed exact sign conditional expansion, double-harmonic division and finite-time corrector with actual Gauss small balls; tested 80 doubled frequencies, real periodic shared-face geometry, five derivative comparisons and six exponent balances.",
   "blockers": [
-    "The complete retained continuous-field means, fixed physical-frequency and separation estimates, inverse-5/2 and common threshold remain open. A local off-resonant mean is not an infrared lower."
+    "No spatial square-sum bound for retained continuous-field correlations; no fixed-coupling physical decay, exact zero-atom exclusion, inverse-5/2 moment or common gap."
   ],
-  "next_step": "Change mechanism from rare and sign sectors to an interacting conditional-mean cancellation of the complete retained spectral expression, or an ambient covariance bound for its continuous fields.",
+  "next_step": "Target the actual spatial covariance of corrected neutral fields with a continuous-field conditional mechanism; distinguish genuinely positive slow weight from the atom and do not tune another fixed local window alone.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-sign-innovation.md",
-    "continuation/verify-wilson-hot-sign-innovation-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-hot-neutral-adiabatic.md",
+    "continuation/verify-wilson-hot-neutral-adiabatic-2026-12-14.mjs"
   ]
 }
