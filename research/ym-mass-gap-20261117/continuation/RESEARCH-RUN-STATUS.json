@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T10:14:27.394Z",
-  "finished_utc": "2026-12-14T10:18:58.045Z",
-  "base_commit": "f1b19e3f56447067ec1273450892a2f271d97e92",
+  "started_utc": "2026-12-14T10:30:34.793Z",
+  "finished_utc": "2026-12-14T10:33:48.920Z",
+  "base_commit": "c700e59f7f82eacbfab30650a1d40f159bc922ac",
   "disposition": "advance",
-  "priority": "C/D1: actual volume-uniform unusual radial field charges and growing electric bridge.",
-  "summary": "Original-period spatial reflection positivity and a spanning-tree bound charge arbitrary large radial sites with polynomial weights, without conditioning on the exterior or shrinking volume. They also prove center-odd order at fixed small beta and full folded-radial electric comparison when beta L^3 tends to zero.",
-  "verification": "Native Trotter heat-kernel and character positivity; exact chessboard and common-coordinate integral, parity/Peierls and same-size density argument. Executed 512 character-word, 1,152 temporal-gauge, 19,008 tiling, 57,024 wall parity and 60 root-integral controls.",
+  "priority": "C/D1: gauge-aligned nonlinear original-period bridge for interacting growing tori.",
+  "summary": "The first plaquette displacement is a pure gauge rotation. Uniform heat bridge bias, local coloring and joint radial moments give full coordinate-and-link total variation O(beta L^3) to the same-size interacting reference at bounded native magnetic action. Fixed-support smooth magnetic readouts on the entire original circle have volume-uniform O(beta) static replacement error.",
+  "verification": "Analytic local ambient bridge SDE with exit and reversed-time controls, exact gauge orbit, bounded face color pressure, two-sided normalized log comparison. Executed 60 mixed geometry checks, 15 gauge and adverse pair checks, 60 independent Poisson heat bridge quadratures and 32 normalization controls.",
   "blockers": [
-    "No moderate-radial magnetic decay, full finite-z growing radial comparison, normalized signed stress, inverse moment, or physical gap. Center order is odd under global center symmetry."
+    "Comparison is ordered regulator, absolute and bounded-source; no moderate-radial decay, calibrated stress, inverse-5/2 or common mass gap."
   ],
-  "next_step": "Test gauge-aligned magnetic bridge error or a genuine moderate radial coupling/normalized-source comparison; do not infer neutral decay from rare high-radius suppression.",
+  "next_step": "Seek an actual moderate-radial covariance upper or a calibrated source cancellation instead of optimizing the small-volume comparison.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-radial-chessboard.md",
-    "continuation/verify-wilson-radial-chessboard-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1015.md"
+    "continuation/2026-12-14-wilson-gauge-aligned-bridge.md",
+    "continuation/verify-wilson-gauge-aligned-bridge-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-1030.md"
   ]
 }
