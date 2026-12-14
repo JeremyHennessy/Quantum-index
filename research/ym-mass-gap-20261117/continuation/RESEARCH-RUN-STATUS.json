@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T16:30:35.135Z",
-  "finished_utc": "2026-12-14T16:33:50.553Z",
-  "base_commit": "5e18abd66fb009887297b93886f1e54b05a2b7ab",
+  "started_utc": "2026-12-14T16:45:09.799Z",
+  "finished_utc": "2026-12-14T16:47:48.567Z",
+  "base_commit": "79a23f27bb1542ffda461d336ca8e1fe182d3e03",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual compact dynamical cancellation test",
-  "summary": "An exact compact Wilson kinetic innovation gives an order-one signed-source overlap on hot-clock times of order 1/z and a residual lower for virial generators with norm small relative to 1/z. The harmonic norm scale cannot cancel this compact source without paying a moving-energy or larger derivative debit.",
-  "verification": "Analytic full-Gauss conditional and real-time boundary proof; 512 independent conditional and 512 time-bound finite skew-generator checks plus 72 harmonic identity/scale checks. No external referee.",
+  "priority": "Track A C/D1 exact regulator invariance versus the moving-energy zero sector",
+  "summary": "At all positive finite-regulator couplings, fixed edge-diagonal quadratic kinetic weights plus any smooth static correction conserve only the actual Hamiltonian and constants, both quantum and classical. The two-face curl excludes exact moving-density invariance but not its full dephased component.",
+  "verification": "Analytic principal gauge approximation, commutator symbol and independent Abelian character isolation; finite checks cover 6144 face pairs, 107 curl differences, 2139 distinct mode comparisons and 3072 checkerboard nulls. No external referee.",
   "blockers": [
-    "These hot-clock overlaps can include the exact zero mode; the unweighted calibrated slow positive response remains open.",
-    "A moving-energy subtraction is not an established plateau removal. Inverse-5/2, common threshold and continuum construction are unpaid."
+    "Mixed-momentum and nonlocal invariants and the actual moving near-zero spectral weights are not bounded.",
+    "No calibrated inverse-5/2, common threshold or continuum result."
   ],
-  "next_step": "Stop trying small-norm ordinary virials; test a genuinely source-specific low-frequency collective mechanism or a paid large-norm corrector that retains the moving-energy contribution.",
+  "next_step": "Target the full equal-energy projection or an interacting calibrated positive-frequency bound; do not infer small overlap from local diagonal invariant rigidity.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-hot-virial-innovation-obstruction.md",
-    "continuation/verify-wilson-hot-virial-innovation-obstruction-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-diagonal-invariant-rigidity.md",
+    "continuation/verify-wilson-diagonal-invariant-2026-12-14.mjs"
   ]
 }
