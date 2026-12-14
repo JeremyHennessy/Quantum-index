@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T01:45:37.007Z",
-  "finished_utc": "2026-12-14T01:47:47.307Z",
-  "base_commit": "ab82995026ed429272f43f27bfae2866bca46d66",
+  "started_utc": "2026-12-14T02:00:36.377Z",
+  "finished_utc": "2026-12-14T02:05:42.843Z",
+  "base_commit": "67c5de5a96863ec7a35818ac852b86d579731921",
   "disposition": "advance",
-  "priority": "Track A: exact Wilson near-null scalar-improvement debit and a sharp physical countercheck",
-  "summary": "At actual transfer energies, the local improvement stencil pays any fixed clock order; its inverse-weight debit requires independent cumulative shell control. A genuine gapped-vacuum hot source proves the finite-mesh crossover and invariance of its nonzero null trace under regular scalar improvements.",
-  "verification": "Original Gibbs pair multiplier, two positive dyadic sums, exact on-shell Ward linear algebra and full Bose coarea control; independent 24 exact coefficients, 288 literal translated moments and 75 cutoff fixtures, plus leading-defect checks.",
+  "priority": "Track A: contact-free fixed-window upper certificate for the unchanged normalized stress, with an exact information obstruction",
+  "summary": "A positive polynomial on true original-period pairs bounds a selected band from separated Euclidean samples without retiming the source or pruning common energies. The same gapped local Hamiltonian supports two bounded marks with all finite samples equal and only one arbitrarily close timelike line.",
+  "verification": "Exact paired transfer identity, Chebyshev majorant and separated tail envelope; 182 exact polynomial checks, 825 exact matched lag values, 144 Gibbs and 144 conditioning controls. Internal only.",
   "blockers": [
-    "No candidate scalar or actual full stress has been proved to satisfy the necessary physical shell budget in the native interacting law.",
-    "No near-null exclusion, inverse-5/2 moment or common mass gap."
+    "No actual Wilson covariance data prove a small near-null band; shrinking the tested window incurs the shown precision cost.",
+    "No inverse-5/2 moment, physical null exclusion or common continuum gap."
   ],
-  "next_step": "Target the non-improvement normalized trace component or an actual source-weighted shell estimate; stop increasing the stencil order as a substitute.",
+  "next_step": "Pursue an interacting source estimate for the nonstatic original mark instead of further clock approximations. On the next allocated B2 cycle consolidate the independently checked central/noncentral proof sections and revisit exact precedents.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-scalar-improvement-infrared-debit.md",
-    "continuation/verify-wilson-scalar-improvement-infrared-debit-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0145.md"
+    "continuation/2026-12-14-wilson-paired-euclidean-band-majorant.md",
+    "continuation/verify-wilson-paired-euclidean-band-majorant-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0200.md"
   ]
 }
