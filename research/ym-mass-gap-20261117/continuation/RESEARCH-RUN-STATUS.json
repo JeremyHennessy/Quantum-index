@@ -1,21 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T03:00:28.077Z",
-  "finished_utc": "2026-12-14T03:11:49.030Z",
-  "base_commit": "0d0ff502fd71bf346d86530ee3cbf073f9d4d1a6",
+  "started_utc": "2026-12-14T03:14:41.599Z",
+  "finished_utc": "2026-12-14T03:19:31.922Z",
+  "base_commit": "98ea0120de9cb4ea121349422d67f3bce87ac01f",
   "disposition": "advance",
-  "priority": "Track B: compare the exact eleven-cut theorem with published ideal and syzygy results, and verify its literal-quarter onset boundary.",
-  "summary": "Identified the exact invariant generator-Koszul strand, verified all 40 omitted literal-quarter grades through q=2, and proved a cubic first-homology obstruction for an actual higher common-cutoff SU(2) family.",
-  "verification": "Literal bracket boundary matrices in 10007, reversed nesting in 65521 for 40 grades, independent Clebsch/weight characters, 192 Euler checks, 156 P1 residue rank blocks, and exact fraction-free higher-cutoff fixture.",
+  "priority": "Track A: exactly uniform cubic Wilson dynamics and the source-carrying first physical cold-kinetic shell among all thermal energies.",
+  "summary": "The complete uniform rest mark has no positive Bohr weight involving the true lowest plaquette cluster below u²/(1050 L²) on all even cubic tori at u≤c L⁻⁷. Exact reflection and cubic symmetry remove crossings not controlled by spacing alone.",
+  "verification": "Full Gauss/Haar link calculation, exact cubic discriminant, Riesz remainder and all-thermal pair selection; 729 exact discriminants, 10,368 torus faces, 2,187 exact parity checks and 3,456 explicit Bloch fibers.",
   "blockers": [
-    "The 37 remaining analytic-margin omissions are not certified here, and all-25 rank remains open.",
-    "Priority and separate complete referee review are unresolved. No physical stress-trace or mass-gap estimate."
+    "Only the first kinetic cluster, zero source momentum and genuinely weak total magnetic perturbation are controlled.",
+    "Full normalized continuum stress inverse-5/2, null exclusion and common threshold remain open."
   ],
-  "next_step": "Track A: test the exactly homogeneous physical selection rule or a directly weighted original-source estimate. For Paper II, check the remaining 37 finite onset grades; no global resolution shortcut survives.",
+  "next_step": "Use the exact selection/small-denominator separation on higher interacting neutral shells or instead find a local/source-weighted bound removing the global weak-magnet restriction. Preserve nonzero near-cone and Maxwell controls.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-STRAND-ONSET-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-strand-onset-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/paper-ii-powered-strand-onset-2026-12-14.json",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0300.md"
+    "continuation/2026-12-14-wilson-even-torus-rest-window.md",
+    "continuation/verify-wilson-even-torus-rest-window-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0315.md"
   ]
 }
