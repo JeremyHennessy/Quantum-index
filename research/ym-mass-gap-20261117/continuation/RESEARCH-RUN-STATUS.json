@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T18:14:51.232Z",
-  "finished_utc": "2026-12-14T18:20:45.946Z",
-  "base_commit": "567a4965c31f057d45f4675d96156a94efbcfd73",
+  "started_utc": "2026-12-14T18:30:14.506Z",
+  "finished_utc": "2026-12-14T18:35:49.169Z",
+  "base_commit": "ba4fa940cd8e5e0eaf3f3620ee357fd8e8e0bce5",
   "disposition": "advance",
-  "priority": "Track A C/D1 A2 ambient signed Wilson layer pressure",
-  "summary": "At separated layers the complete literal hot electric-minus-magnetic covariance equals that of the complementary positive-Gauss auxiliary source. Spatial transfer positivity and original magnetic pressure bound the full ambient result, including exterior means, by O(1/R) for transverse-constant smooth native profiles at fixed longitudinal physical separation, integrated over magnetic strengths.",
-  "verification": "Exact original torus transfer and complementary Wick identities plus 1270 spectral rows, 1152 projection comparisons, 2540 layer identities and 128 independent pressure-integral fixtures. Ordered hot limit precedes spatial refinement.",
+  "priority": "Track A C/D1 A2 localized full signed Wilson pressure",
+  "summary": "Exact cubic source shares and a three-axis positive-transfer pressure comparison remove the transverse-constant assumption. The full ambient literal signed hot covariance, including exterior means, obeys the original O(1/R) coupling-averaged bound between coordinate-separated localized native profiles, and an absolute one-axis shift-sum budget. The all-mode static susceptibility is dominated by the true uniform pressure curvature.",
+  "verification": "Analytic homogeneous-pattern Hölder comparison with exact half-actions, complementary Gauss Wick contact and fixed-scale profile replacement. Independent fixtures passed 3456 incidence checks, 10368 whole-step splits, 96 tilted determinant comparisons, 1344 native affine tests and 188 cross-weight spectral checks.",
   "blockers": [
-    "The good coupling set may vary with the regulator; transverse localization and unaveraged fixed-coupling decay are not established.",
-    "No estimate on calibrated physical Bohr shells, inverse-5/2, or the dense common physical gap."
+    "The pressure susceptibility is not known uniformly at a specified fixed coupling. No three-dimensional absolute shift-sum result or simultaneous physical-coupling limit.",
+    "Original physical-time Bohr shells, calibrated source, inverse-5/2 and dense common gap remain open."
   ],
-  "next_step": "Test whether the actual spatial transfer can control transverse momentum or the fixed-coupling susceptibility without losing original normalization or appealing to conditional corridor mixing.",
+  "next_step": "Preserve the localized geometry and target fixed-coupling pressure or calibrated physical-time transfer rather than optimizing another spatial profile; continue the secondary manuscript referee queue in its next allotted batch.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-ambient-signed-layer-pressure.md",
-    "continuation/verify-wilson-ambient-signed-layer-pressure-2026-12-14.mjs"
+    "continuation/2026-12-14-wilson-localized-ambient-signed-pressure.md",
+    "continuation/verify-wilson-localized-ambient-signed-pressure-2026-12-14.mjs"
   ]
 }
