@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T09:15:01.444Z",
-  "finished_utc": "2026-12-14T09:18:21.135Z",
-  "base_commit": "a23e47ee9a6d9cf34347e3cb4944e5f75a8a876c",
+  "started_utc": "2026-12-14T09:29:25.916Z",
+  "finished_utc": "2026-12-14T09:34:20.591Z",
+  "base_commit": "4231fa7d0b721a0a57d3a9c811148de7b10904a9",
   "disposition": "advance",
-  "priority": "D1: weaken the previous dilute-electric covariance condition without dropping thermally occupied states.",
-  "summary": "Resumming the full electric link traces and controlling the exact interacting vertex background extends the same all-energy rest window to u≤1/8, e.g. BΔ≥6/5, and weak βλ. In the actual free radial background the worst-case one-neighbor conditional influence tends to one at small electric period.",
-  "verification": "Exact fixed-gauge Duhamel normalization and marker derivative decomposition, pinned cluster smallness plus weighted Dobrushin comparison, analytic Poisson-image concentration proof, rational beta bound, 60 exact finite twisted traces and 64 separate image checks.",
+  "priority": "D1: determine whether worst-case growing blocks erase the actual electric radial boundary obstruction.",
+  "summary": "A controlled joint tilted Dirichlet Gaussian comparison for interior boundary angles proves that one exterior value still distinguishes the center at beta R^4 tending to zero, even after center folding. Endpoint-scale fixed blocks instead converge to a nonfactorizing coupled radial kernel.",
+  "verification": "Uniform analytic Poisson image bounds at the endpoints, killed-walk Green bounds, shifted Gaussian determinant/TV reasoning, exact rational Dirichlet checks and independent radial quadrature controls.",
   "blockers": [
-    "No extension to small β by one-site comparison, no frequency-decay rate or prescribed isotropic calibrated source, inverse-5/2 moment or continuum threshold."
+    "Conditional worst case at zero magnetic strength, not typical periodic background or physical nondecay. Both actual marked terms, calibrated source, inverse moment and continuum gap remain open."
   ],
-  "next_step": "Test an actual typical-block or source-weighted bound that controls the two marked terms and is not limited by worst-case one-neighbor influence.",
+  "next_step": "Test the typically chosen center/radial regime of the actual periodic background, or a different source-specific bound rather than worst-case block tuning.",
   "evidence_paths": [
-    "continuation/2026-12-14-wilson-electric-background-dobrushin.md",
-    "continuation/verify-wilson-electric-background-dobrushin-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0915.md"
+    "continuation/2026-12-14-wilson-electric-block-harmonic.md",
+    "continuation/verify-wilson-electric-block-harmonic-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0930.md"
   ]
 }
