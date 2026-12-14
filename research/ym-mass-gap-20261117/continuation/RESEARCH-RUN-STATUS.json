@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T01:30:25.103Z",
-  "finished_utc": "2026-12-14T01:33:14.209Z",
-  "base_commit": "169a0f966e2781a66b94f828ba9e823514bc7cb5",
+  "started_utc": "2026-12-14T01:45:37.007Z",
+  "finished_utc": "2026-12-14T01:47:47.307Z",
+  "base_commit": "ab82995026ed429272f43f27bfae2866bca46d66",
   "disposition": "advance",
-  "priority": "Track B2: independent noncentral mixed-divisor and shifted original-degree saturation for the two-raised-leaf packet",
-  "summary": "The original unequal adjacent-chord proof passes the reconstructed noncentral check. A weighted merged-jet congruence raises the allowed projection pole budget from either single anchor to the sum of the two lengths, qualifying a new genuine rank fixture 240/323/403.",
-  "verification": "Internal analytic proof of weighted confluent normalization, every mixed height-one divisor, actual exterior diagonal budgets, and one-step original bracket saturation; 12,236 germs and two literal-bracket evaluation seeds with independent character counts. This is not external peer review.",
+  "priority": "Track A: exact Wilson near-null scalar-improvement debit and a sharp physical countercheck",
+  "summary": "At actual transfer energies, the local improvement stencil pays any fixed clock order; its inverse-weight debit requires independent cumulative shell control. A genuine gapped-vacuum hot source proves the finite-mesh crossover and invariance of its nonzero null trace under regular scalar improvements.",
+  "verification": "Original Gibbs pair multiplier, two positive dyadic sums, exact on-shell Ward linear algebra and full Bose coarea control; independent 24 exact coefficients, 288 literal translated moments and 75 cutoff fixtures, plus leading-defect checks.",
   "blockers": [
-    "External priority and integrated self-contained review remain open; readiness B.",
-    "No physical energy, normalized stress moment or common continuum gap follows."
+    "No candidate scalar or actual full stress has been proved to satisfy the necessary physical shell budget in the native interacting law.",
+    "No near-null exclusion, inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Return to Track A’s actual normalized low-band source. The next B2 batch should consolidate independently checked central and noncentral steps into a self-contained theorem packet and refine the closest literature comparison.",
+  "next_step": "Target the non-improvement normalized trace component or an actual source-weighted shell estimate; stop increasing the stencil order as a substitute.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-merged-jet-descent-2026-12-14.mjs",
-    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0130.md"
+    "continuation/2026-12-14-wilson-scalar-improvement-infrared-debit.md",
+    "continuation/verify-wilson-scalar-improvement-infrared-debit-2026-12-14.mjs",
+    "continuation/PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-14-0145.md"
   ]
 }
