@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T05:14:55.442Z",
-  "finished_utc": "2026-12-15T05:16:44.259Z",
-  "base_commit": "7e7f584051c885b73551ffe2f020c16745ef4389",
+  "started_utc": "2026-12-15T05:30:45.021Z",
+  "finished_utc": "2026-12-15T05:33:20.886Z",
+  "base_commit": "a6f7c268bbbf8c0b3b677ff8604bc9bc28048414",
   "disposition": "advance",
-  "priority": "Track A D1: complete original flat stress in an interacting weak-coupling hot window",
-  "summary": "Joint actual Gauss two-face resonance bounds pay the raw retained correction and both pieces of the complete normalized signed rest mark in a growing-volume window.",
-  "verification": "Orthogonal private-cycle pairs with true Haar/radial annealing, absolute envelope products, genuine finite-time transfer, seven volume balances and six derivative-envelope checks.",
+  "priority": "Track B: certify the exact characteristic-zero first enlargement and its symmetry",
+  "summary": "The first enlarged cutoff has exactly 22 total relation defects in the admissible tuple, with dimensions 1/5/6/10 in the four sectors; the alternative placement has 28.",
+  "verification": "Exact sparse fraction-free integer ranks, independent residual weight dimensions, characteristic-zero higher ranks, and signed symmetry trace comparison.",
   "blockers": [
-    "Fixed-coupling deep infrared, connected retained cross-cell terms, physical renormalization and the inverse-5/2 moment remain open."
+    "Degree-specific originality and full external review remain open. This does not affect the approved literal cutoff or physical mass-gap obligations."
   ],
-  "next_step": "Target the connected retained cross terms, not another optimization of absolute sum weights; keep the manuscript track active.",
+  "next_step": "Return to the exact original-source connected physical estimate; keep the finite first-cutoff limitation as a manuscript check, not a new research silo.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-full-rest-source-window.md",
-    "continuation/verify-wilson-hot-full-rest-source-window-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-EXACT-FIRST-ENLARGEMENT-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-exact-first-enlargement-2026-12-15.mjs"
   ]
 }

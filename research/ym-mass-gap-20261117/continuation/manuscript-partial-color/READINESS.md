@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 15 scope boundary
+
+The [exact first-enlargement audit](PAPER-II-EXACT-FIRST-ENLARGEMENT-2026-12-15.md) proves characteristic-zero defect dimensions at the next parity step and separates the four symmetry sectors. It does not alter the literal-quarter theorem, imply a physical gap, or settle originality. Readiness B remains.
+
 ## December 14 reconciliation: hereditary eleven-cut exactness and consolidated Wilson paper
 
 Reviewed worker checkpoint `d846a30c0419bed4039b2045104480cce701b370`. Readiness B and frozen original manuscript remain unchanged; no external peer review or certified originality.
