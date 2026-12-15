@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T01:44:28Z",
-  "finished_utc": "2026-12-15T01:46:02Z",
-  "base_commit": "d0205b4180118a049e9da2a15197d96c393c71de",
+  "started_utc": "2026-12-15T02:00:31Z",
+  "finished_utc": "2026-12-15T02:02:03Z",
+  "base_commit": "991d4a8727c2c602624dfa5312935af35e87350e",
   "disposition": "advance",
-  "priority": "Track A C/D1: volume-uniform localization at a fixed source footprint",
-  "summary": "Protected a genuine positive Wilson band of order z²/δ for fixed compact kinetic/signed profiles uniformly over spatial tori. Replaced the full-volume Gibbs-tilt comparison by an exact local angular orbit comparison preserving Gauss law.",
-  "verification": "Analytic local orbit, Gibbs ratio, actual volume-uniform Gauss chart and two-resolvent transfer; 19008 incidences, 225 footprints, 1024 character checks and 48 quaternion transport checks.",
+  "priority": "Track A C/D1: joint positive-band pairing for sparse Wilson probe families",
+  "summary": "Established a lattice-size independent positive spectral lower for arbitrary combinations of widely separated source translates. Controlled actual cross terms with finite-time sign influence and retained-law conditioning rather than independence.",
+  "verification": "Analytic mixed spectral pairing, actual trajectory cone and Schur; 22573 packing, 29 nonsymmetric Schur, 29 rank-one adverse and 239 time-split checks.",
   "blockers": [
-    "Growing-profile cross terms and coherent center-even source weight remain uncontrolled; no fixed-z sub-sqrt(z), continuum normalized stress, or inverse moment result."
+    "Density/separation and one δ loss; no upper on full retained coherent sector, no fixed-z sub-sqrt(z) or physical inverse-moment closure."
   ],
-  "next_step": "Test sparse independent local-orbit block Gram bounds versus genuine correlated exterior means, retaining center-even magnetic contributions.",
+  "next_step": "Pivot Track A toward a physical/source-weighted upper on retained center-even bridge response; next Track B cycle audit primary moving-degree hereditary rank antecedents.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-local-orbit-annulus.md",
-    "continuation/verify-wilson-hot-local-orbit-annulus-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-sparse-actual-annulus.md",
+    "continuation/verify-wilson-hot-sparse-actual-annulus-2026-12-15.mjs"
   ]
 }
