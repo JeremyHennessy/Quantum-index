@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T15:31:06.302Z",
-  "finished_utc": "2026-12-15T15:33:54.171Z",
-  "base_commit": "f26c3d7032412e9fc820fb97bf3bb05981dd951e",
+  "started_utc": "2026-12-15T15:45:41.242Z",
+  "finished_utc": "2026-12-15T15:47:56.688Z",
+  "base_commit": "adb62a21721bff8bb0c9d71a1729a4dd841fba88",
   "disposition": "advance",
-  "priority": "Track A D1: quantitative finite-deformation shell certificate on the actual Wilson quantum transfer",
-  "summary": "Bounded positive true oriented Wilson shell weights by a concrete bandpassed difference of original-period heat amplitudes, with all hot energies and an explicit finite-perturbation error.",
-  "verification": "Analytic Schatten/Duhamel proof, exact shell lower and time support; 100 thermal weight, 400 symmetric difference, 1001 filter, and 20 exact scale checks.",
+  "priority": "Track A D1: native Wilson half-period measurement and all-frequency alias control",
+  "summary": "Carried the finite magnetic shell certificate to native slice-action perturbations and a finite original-transfer real-time polynomial. Proved and sharply tested the order-h alias debit without excluding hot energies.",
+  "verification": "Exact product, Schatten and Fourier periodization proofs; 392 alias-filter, 144 quadrature, 216 finite-matrix and four sharp-alias controls.",
   "blockers": [
-    "The bandpassed response still needs an interacting bound at growing physical times.",
-    "Bounded rest magnetic source does not identify the full moving electric/magnetic continuum stress or dense physical gap."
+    "No interacting decay bound for true low frequency response.",
+    "Native magnetic deformation is not the full finite-mesh signed electric-plus-magnetic stress."
   ],
-  "next_step": "Bound the genuine bandpassed response or supply a sourced obstruction; do not repeat hot crossing grids.",
+  "next_step": "Seek signed marked-body propagation or an obstruction using the interacting neutral sector, rather than another filter refinement.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-half-heat-shell-certificate.md",
-    "continuation/verify-wilson-half-heat-shell-certificate-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-native-step-shell-certificate.md",
+    "continuation/verify-wilson-native-step-shell-2026-12-15.mjs"
   ]
 }
