@@ -1,18 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T19:14:29.336Z",
-  "finished_utc": "2026-12-15T19:17:29.078Z",
-  "base_commit": "da8b18a0530ccbf02e107b148f1f0eb428237759",
+  "started_utc": "2026-12-15T19:29:33.815Z",
+  "finished_utc": "2026-12-15T19:35:44.501Z",
+  "base_commit": "9ba35b66ec230e81b138d45c58dae8b20be786ee",
   "disposition": "advance",
-  "priority": "C/D1 / uniform signed rest-shell weight in the ordered compact Wilson Hamiltonian",
-  "summary": "Proved a volume- and period-uniform upper bound Cg^5/eta for the full normalized signed positive commutator shell at rest, g^2<=eta<=g, with no cutoff on common physical energies or electric labels.",
-  "verification": "Analytic locality, signed cohomology and exact positive spectral comparison; 31 exact finite matrix reconstructions with retained-block and sign controls and 11 exponent checks.",
+  "priority": "Track B / Paper II exact weighted rank-one finite exceptions",
+  "summary": "Independently assembled and reproduced all 37 enlarged powered rank-one cases with 19,711 columns in 148 actual character blocks. Closed the incomplete split replay while preserving analytic and priority limitations.",
+  "verification": "Literal derivative recurrence mod 65521 and independent closed-binomial coefficients mod 32749 agree case by case; independent fixed-point trace formulas certify all 148 domain dimensions. Wrong center character kills the image in 28 odd cases, involving 15,378 columns.",
   "blockers": [
-    "The bound concerns the ordered strong-electric Wilson regime at rest and loses at fixed g below the admitted window; physical normalization and the required continuum inverse moment remain open."
+    "Assembled independent proof referee and priority remain open. Frozen manuscript, readiness B and the physical mass-gap status are unchanged."
   ],
-  "next_step": "Seek a Wilson-specific frequency estimate on the surviving electric-diagonal source J before frequency division; do not simply increase the order of the normal form.",
+  "next_step": "Reconcile the analytic hereditary and powered-cut interfaces in one internally refereed standalone draft; do not enlarge cutoff. Resume direct signed Wilson source bound on the primary track.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-uncut-submagnetic-rest-bound.md",
-    "continuation/verify-wilson-uncut-submagnetic-rest-bound-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FINITE-EXCEPTION-REFEREE-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-closed-weighted-onset-2026-12-15.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-weighted-character-census-2026-12-15.mjs",
+    "continuation/manuscript-partial-color/FINITE-EXCEPTION-REFEREE-RESULTS-2026-12-15.json"
   ]
 }
