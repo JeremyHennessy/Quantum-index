@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T11:30:37.271Z",
-  "finished_utc": "2026-12-15T11:33:19.310Z",
-  "base_commit": "a25f78093effcd45f7e03503f282759c2486fef9",
+  "started_utc": "2026-12-15T11:44:34.921Z",
+  "finished_utc": "2026-12-15T11:46:17.282Z",
+  "base_commit": "55c9377fe55c060486b4a25dced31e00b46ef404",
   "disposition": "advance",
-  "priority": "Track B1: exact compact SU(2) L^8 full repeated-class endpoint exclusion",
-  "summary": "At the same two-link proper-subset cuts, exact first variation cancels and a quartic-width tube gives a beta^(7/32) normalized L^(8/7) likelihood loss up to log^(7/8), refuting the claimed-scale L^8 endpoint for arbitrary norm-dual original-field marks.",
-  "verification": "Exact periodic Haar coordinate partition upper, global compact commutator reduction, noncommuting transverse tube and norm duality. 279,531 finite adjoint, action-ratio and quaternion checks. No external referee or certified priority.",
+  "priority": "Track A C/D1: time-ordered resonant relays and exact recurrence limitation",
+  "summary": "The actual compact all-force evolution maps any possibly asynchronous visits in a deterministic interval to enlarged detunings at one reference time. This gives a volume-uniform exponential rooted spatial relay tail beyond pendulum times, while actual same-face persistence refutes an independent cost for repeated samples.",
+  "verification": "Analytic heterogeneous separated charge, deterministic full-force Lipschitz widening, rooted spatial count, stationary signed-source Hölder and true Gauss-chart lower; 8,387 finite relay and recurrence controls. No external referee.",
   "blockers": [
-    "Sharp admissible p above 8, fixed-mark endpoint failure, SO(3) endpoint extension, independent manuscript review and physical normalized stress remain open."
+    "No estimate for the nonresonant complement, times of order 1/z or longer, full physical source normalization or the inverse-5/2 moment."
   ],
-  "next_step": "Adversarially review the rank-four holonomy partition bound and compact tube against alternate flat strata; return Track A to time-ordered neutral resonance visits.",
+  "next_step": "Pivot to a signed/current estimate or justified interacting block decomposition on the complement of the paid resonant trails.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-TWO-LINK-ENDPOINT-TUBE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-i-two-link-endpoint-tube-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-time-union-relays.md",
+    "continuation/verify-wilson-hot-time-union-relays-2026-12-15.mjs"
   ]
 }
