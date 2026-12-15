@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T10:15:51.562Z",
-  "finished_utc": "2026-12-15T10:18:14.278Z",
-  "base_commit": "33dba8f54b41d90f30ba6770895ea595856facc1",
+  "started_utc": "2026-12-15T10:30:31.112Z",
+  "finished_utc": "2026-12-15T10:32:33.481Z",
+  "base_commit": "f7ce13129d22d2bf34ddf0869d0b517d4ca356f1",
   "disposition": "advance",
-  "priority": "Track A C/D1: test true interacting spectral visibility of complementary pressure feedback",
-  "summary": "Paired the real magnetic resonance and its complementary force in the same regular Gauss chart. Proved a lower in a narrowing positive interacting frequency band for the force and retained pressure, not only its free auxiliary clock.",
-  "verification": "Two exact paired modular amplitudes and shifted grids, noncollinear Gauss chart, and two-stage nonbounded tail estimate under actual stationary flow. No external referee.",
+  "priority": "Track B1: decide the L6 endpoint for the full admitted Wilson seam class",
+  "summary": "The full repeated class fails at p=6 and every p<8 when one common native rotation marks two links with a singly exposed witness cube. The restricted one-link endpoint remains distinct.",
+  "verification": "Exact compact curls, common-angle action, fixed gauge-invariant indicator, folded Fourier ceiling and all-amplitude witness control; 664,282 finite assertions plus theorem-level literature comparison. No external refereeing.",
   "blockers": [
-    "Band lies above u∼z at fixed torus; interference of the complete source at lower frequencies and common mass gap unresolved."
+    "Full p=8 and restricted one-link endpoints, broad originality, and physical stress applicability remain open. Readiness B."
   ],
-  "next_step": "Move from single-rotation averaging to coupled neutral resonances or an original-source time-correlation estimate; retain the now-demonstrated physical-band feedback.",
+  "next_step": "Return to Track A genuine resonant neutral dynamics. For Paper I consolidate the endpoint change instead of tuning more nondecisive geometry variants.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-full-feedback-band.md",
-    "continuation/verify-wilson-hot-full-feedback-band-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-TWO-LINK-SOURCE-OBSTRUCTION-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-i-two-link-source-obstruction-2026-12-15.mjs"
   ]
 }
