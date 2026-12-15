@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T09:30:01.435Z",
-  "finished_utc": "2026-12-15T09:32:00.585Z",
-  "base_commit": "e3a74f39b149c824d31f72c19c445cd2c3bd79b2",
+  "started_utc": "2026-12-15T09:45:25.028Z",
+  "finished_utc": "2026-12-15T09:49:03.681Z",
+  "base_commit": "8aa0e5665c11e71f7602752ab4591ebcb7a4c270",
   "disposition": "advance",
-  "priority": "Track A C/D1: genuinely narrowing Wilson overlap against the complete signed rest source",
-  "summary": "Controlled the growing slow-time interval and near-separatrix slab. Found signed weight at frequency √z/(log(1/√z))^α for any fixed 0<α<1, not just fixed positive ratios, at fixed torus.",
-  "verification": "Explicit uniform period, Fourier coefficient, exact Gibbs chart slab and Gronwall/tail bounds; 168 independent quadrature and exponent checks. No external review.",
+  "priority": "Track A C/D1: test true nonlinear retained magnetic pressure dynamics",
+  "summary": "Derived the exact first retained order-z^5 endpoint-spin bracket. It is nonzero on two compact periodic Gauss fixtures, while the entire exact retained drift vanishes on locally coplanar endpoint shapes.",
+  "verification": "Canonical gauge-endpoint bracket, fourth Haar cumulant, 14 independent angular quadratures, two nonzero exact modular evaluations and a coplanar exact control. No external referee.",
   "blockers": [
-    "Band remains above u∼z and fixed-volume; no conclusion about fixed-coupling infrared, continuum stress normalization, inverse-5/2 moment or common gap."
+    "Exact compressed current does not control complementary angle feedback, physical infrared weight, inverse-5/2 moment or common mass gap."
   ],
-  "next_step": "Pivot from finite-time near-separatrix averaging to longer-time neutral dynamics or a new signed correlation bound before the physical spectral inverse.",
+  "next_step": "Test the actual complementary angular feedback on the complete retained current rather than optimize pendulum averaging or assume compressed autonomy.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-log-shrinking-resonance.md",
-    "continuation/verify-wilson-hot-log-shrinking-resonance-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-endpoint-spin-drift.md",
+    "continuation/verify-wilson-hot-endpoint-spin-drift-2026-12-15.mjs"
   ]
 }
