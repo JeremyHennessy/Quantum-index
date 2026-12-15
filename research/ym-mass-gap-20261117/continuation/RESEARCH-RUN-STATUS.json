@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T09:45:25.028Z",
-  "finished_utc": "2026-12-15T09:49:03.681Z",
-  "base_commit": "8aa0e5665c11e71f7602752ab4591ebcb7a4c270",
-  "disposition": "advance",
-  "priority": "Track A C/D1: test true nonlinear retained magnetic pressure dynamics",
-  "summary": "Derived the exact first retained order-z^5 endpoint-spin bracket. It is nonzero on two compact periodic Gauss fixtures, while the entire exact retained drift vanishes on locally coplanar endpoint shapes.",
-  "verification": "Canonical gauge-endpoint bracket, fourth Haar cumulant, 14 independent angular quadratures, two nonzero exact modular evaluations and a coplanar exact control. No external referee.",
+  "started_utc": "2026-12-15T10:00:39.673Z",
+  "finished_utc": "2026-12-15T10:03:11.107Z",
+  "base_commit": "e1fa9893b090fbee9deeaf1287722b74d2c33d92",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test whether exact angular feedback permits an L² free correction",
+  "summary": "The actual leading complementary order-z² magnetic force is nonzero on a true free resonance and has a divergent free inverse. This falsifies the global free corrector despite exact zero angular mean.",
+  "verification": "Gauge-invariant derivative derivation, two exact modular coefficients, collinear control, shifted quadrature and positive regular Gauss chart resolvent lower. No external referee.",
   "blockers": [
-    "Exact compressed current does not control complementary angle feedback, physical infrared weight, inverse-5/2 moment or common mass gap."
+    "The truly interacting low-frequency weights and submagnetic angular feedback remain unpaid; no gaplessness or mass-gap inference."
   ],
-  "next_step": "Test the actual complementary angular feedback on the complete retained current rather than optimize pendulum averaging or assume compressed autonomy.",
+  "next_step": "Retain interacting resonant sectors explicitly or develop a genuine signed source bound without a free small-denominator inverse.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-endpoint-spin-drift.md",
-    "continuation/verify-wilson-hot-endpoint-spin-drift-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-retained-feedback-resonance.md",
+    "continuation/verify-wilson-hot-retained-feedback-resonance-2026-12-15.mjs"
   ]
 }
