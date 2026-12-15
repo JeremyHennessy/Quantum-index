@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T05:00:37.727Z",
-  "finished_utc": "2026-12-15T05:02:40.646Z",
-  "base_commit": "d7f9162456a01db63e6f6a5e8c9c6e896ef36bfa",
+  "started_utc": "2026-12-15T05:14:55.442Z",
+  "finished_utc": "2026-12-15T05:16:44.259Z",
+  "base_commit": "7e7f584051c885b73551ffe2f020c16745ef4389",
   "disposition": "advance",
-  "priority": "Track A C/D1: genuine retained flat-source pressure in a growing hot-volume window",
-  "summary": "The full actual derivative of the original retained pressure is controlled with a growing-volume debit; the retained flat-stress band contribution costs O(z^(5/2)) in the stated weak-coupling volume window.",
-  "verification": "Rooted all-order pressure locality, exact Poisson cancellation, actual conditional momentum reversal and Gaussian cutoff estimates; three exponent balances and 315 bracket checks.",
+  "priority": "Track A D1: complete original flat stress in an interacting weak-coupling hot window",
+  "summary": "Joint actual Gauss two-face resonance bounds pay the raw retained correction and both pieces of the complete normalized signed rest mark in a growing-volume window.",
+  "verification": "Orthogonal private-cycle pairs with true Haar/radial annealing, absolute envelope products, genuine finite-time transfer, seven volume balances and six derivative-envelope checks.",
   "blockers": [
-    "The unbounded-volume compressed drift, direct flat-source innovation on this band, the distinct paired-resolvent mean and the inverse-5/2 budget are not paid."
+    "Fixed-coupling deep infrared, connected retained cross-cell terms, physical renormalization and the inverse-5/2 moment remain open."
   ],
-  "next_step": "Check whether the direct angular rest-source innovation admits a compatible interacting bound or whether the odd singular root bracket has a volume-uniform estimate.",
+  "next_step": "Target the connected retained cross terms, not another optimization of absolute sum weights; keep the manuscript track active.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-retained-pressure-window.md",
-    "continuation/verify-wilson-hot-retained-pressure-window-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-full-rest-source-window.md",
+    "continuation/verify-wilson-hot-full-rest-source-window-2026-12-15.mjs"
   ]
 }
