@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T22:15:00.007Z",
-  "finished_utc": "2026-12-15T22:16:33.403Z",
-  "base_commit": "cee0d3a934e15a10f8234711527c6d4195e6726d",
-  "disposition": "falsified",
-  "priority": "Track B / literal-quarter geometric stability beyond the exact rank theorem",
-  "summary": "An explicit collinear compact SU(2) singlet makes two adjacent literal-quarter projection ranges exponentially close despite their exactly zero intersection. This falsifies uniform pair-subfamily coercivity from hereditary rank, without changing the rank theorem.",
-  "verification": "Exact singlet normalization, Legendre factorial tail, independent Casimir ladder moments (1,034), and complementary-spin normalization and tail checks in 93 literal-quarter cases; internal review, not an external priority verdict.",
+  "started_utc": "2026-12-15T22:30:19.343Z",
+  "finished_utc": "2026-12-15T22:32:02.166Z",
+  "base_commit": "206844e2d231168a1cee3dd5419a45dcdd05c2e1",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / actual compact Wilson total magnetic current torque",
+  "summary": "Exact covariant summation by parts and the multiplicative cube relation bound the entire zero-momentum magnetic torque by C b times the sum of cubed plaquette defects, with a local gauge-invariant representative and arbitrary absolute source weights, no small-link assumption.",
+  "verification": "Literal link gradients, transported cube products, rough and pure-gauge fields and a noncommuting witness matched the compact formula in 440,892 scalar checks across 68 fields.",
   "blockers": [
-    "No estimate for the full eleven-projector sum follows from the pair obstruction. Proof assembly and broader originality remain unresolved.",
-    "This is auxiliary representation geometry, not Wilson physical energy or inverse stress-trace control."
+    "A local cubic pointwise bound does not furnish a connected Gibbs or calibrated infrared estimate. The kinetic commutator and nonzero-momentum divergence term are not bounded here."
   ],
-  "next_step": "Return to Track A source-weighted control of the actual Wilson current torque. For Track B, distinguish exact rank from geometric stability and audit full-family coercivity separately if physically needed.",
+  "next_step": "Test whether actual source-weighted correlations of the compact cubic representative at separated scales can be paid; keep coherent and exceptional fields and the derivative-on-test term.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-LITERAL-QUARTER-ADJACENT-FRAME-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-quarter-adjacent-frame-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-covariant-cubic-torque.md",
+    "continuation/verify-wilson-covariant-cubic-torque-2026-12-15.mjs"
   ]
 }
