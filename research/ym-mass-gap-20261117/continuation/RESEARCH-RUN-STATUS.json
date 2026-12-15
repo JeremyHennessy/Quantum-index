@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T06:30:49.039Z",
-  "finished_utc": "2026-12-15T06:34:01.459Z",
-  "base_commit": "8ac539724eb015484163827c34c77e92098df711",
+  "started_utc": "2026-12-15T06:45:42.647Z",
+  "finished_utc": "2026-12-15T06:48:26.703Z",
+  "base_commit": "ab58612fee013bb3c145396d1afcbb4d428a3050",
   "disposition": "advance",
-  "priority": "Track A D1/C: bound the actual compact configuration residual outside the radial posterior channel",
-  "summary": "Conditional link mixing, summable covariance increments and the fifth inverse-radius moment reduce the full original hot-band signed stress to one precise radial posterior response at arbitrary volume.",
-  "verification": "Actual Dobrushin conditional link ratios, Fejer positive-spectrum dyadic increments including near-null modes, independent arithmetic and 8,000 mask checks.",
+  "priority": "Track A C/D1: test moderate-radius mixing in the surviving exact radial channel",
+  "summary": "Actual magnetic radial blocks are strongly log-concave and spatially mixing under the stated finite cap; a product upper bound on capped sites rules out extending this by globally imposing the cap.",
+  "verification": "Exact radial Hessian and weighted vector inverse, full magnetic rooted cluster derivative, one-site stochastic domination and 40,000 independent kernel checks.",
   "blockers": [
-    "The signed radial posterior contribution, fixed-coupling physically normalized infrared, inverse-5/2 moment and common threshold remain open."
+    "The actual uncapped signed radial posterior and fixed-coupling physical infrared remain open. A global cap fails exponentially in volume."
   ],
-  "next_step": "Test the actual radial retained signed response, or a noncircular cancellation in it; do not repeat conditional link or momentum fluctuation estimates.",
+  "next_step": "Next decisive A work must pay mixed moderate/uncapped blocks or a signed radial cancellation; take a bounded Track B referee/consolidation batch on the exact eleven-cut paper rather than optimizing the cap.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-radial-posterior-reduction.md",
-    "continuation/verify-wilson-hot-radial-posterior-reduction-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-bounded-radial-block.md",
+    "continuation/verify-wilson-hot-bounded-radial-block-2026-12-15.mjs"
   ]
 }
