@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T04:15:45.209Z",
-  "finished_utc": "2026-12-15T04:18:25.348Z",
-  "base_commit": "656449d4219a6b889880f523ad0343fb43cd5d3c",
+  "started_utc": "2026-12-15T04:30:39.905Z",
+  "finished_utc": "2026-12-15T04:32:28.058Z",
+  "base_commit": "f524f0d1f21556b9990c02417209ba5fe94d13c5",
   "disposition": "advance",
-  "priority": "Track B: test the full original eleven-cut complex beyond the literal quarter",
-  "summary": "The old slice witness is filled by the spectator cone. The full complex nevertheless has at least 20 defects at the first enlarged cutoff and exactly 110 at cutoff 6 on an actual manuscript label tuple.",
-  "verification": "Characteristic-zero dimension constraints close certified modular ranks; exact bracket columns, independent weight counts, all eleven cuts and the explicit sliced relation replayed.",
+  "priority": "Track A C/D1: actual dense near-resonance source group without real-frequency division",
+  "summary": "The original signed angular-innovation group is paid in the true interacting band for dense spatial profiles; half-turn parity makes the auxiliary conditional covariance error quadratic in magnetic strength.",
+  "verification": "Actual orbit conditional Gibbs law; small-ball and Schur bounds; 1,536 faces and 2,256,384 first-order charge tests. Exact nonforced readback.",
   "blockers": [
-    "Exact first rank at cutoff 4 lies in the stated interval; manuscript priority and external verification remain open. No implication for the mass-gap track."
+    "Paired angular means, stronger normalized small-positive-frequency bounds, and the inverse-5/2 moment remain open."
   ],
-  "next_step": "Return to the primary physical near-resonance source-group estimate; the literal-quarter manuscript and its exact scope remain frozen.",
+  "next_step": "Estimate the paired conditional mean under the exact interacting source projector; retain both terms and avoid a repeat of separate static-norm attempts.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FULL-ENLARGED-CUT-HOMOLOGY-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-full-enlarged-cut-homology-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-dense-angular-covariance.md",
+    "continuation/verify-wilson-hot-dense-angular-covariance-2026-12-15.mjs"
   ]
 }
