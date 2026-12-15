@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T10:00:39.673Z",
-  "finished_utc": "2026-12-15T10:03:11.107Z",
-  "base_commit": "e1fa9893b090fbee9deeaf1287722b74d2c33d92",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test whether exact angular feedback permits an L² free correction",
-  "summary": "The actual leading complementary order-z² magnetic force is nonzero on a true free resonance and has a divergent free inverse. This falsifies the global free corrector despite exact zero angular mean.",
-  "verification": "Gauge-invariant derivative derivation, two exact modular coefficients, collinear control, shifted quadrature and positive regular Gauss chart resolvent lower. No external referee.",
+  "started_utc": "2026-12-15T10:15:51.562Z",
+  "finished_utc": "2026-12-15T10:18:14.278Z",
+  "base_commit": "33dba8f54b41d90f30ba6770895ea595856facc1",
+  "disposition": "advance",
+  "priority": "Track A C/D1: test true interacting spectral visibility of complementary pressure feedback",
+  "summary": "Paired the real magnetic resonance and its complementary force in the same regular Gauss chart. Proved a lower in a narrowing positive interacting frequency band for the force and retained pressure, not only its free auxiliary clock.",
+  "verification": "Two exact paired modular amplitudes and shifted grids, noncollinear Gauss chart, and two-stage nonbounded tail estimate under actual stationary flow. No external referee.",
   "blockers": [
-    "The truly interacting low-frequency weights and submagnetic angular feedback remain unpaid; no gaplessness or mass-gap inference."
+    "Band lies above u∼z at fixed torus; interference of the complete source at lower frequencies and common mass gap unresolved."
   ],
-  "next_step": "Retain interacting resonant sectors explicitly or develop a genuine signed source bound without a free small-denominator inverse.",
+  "next_step": "Move from single-rotation averaging to coupled neutral resonances or an original-source time-correlation estimate; retain the now-demonstrated physical-band feedback.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-retained-feedback-resonance.md",
-    "continuation/verify-wilson-hot-retained-feedback-resonance-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-full-feedback-band.md",
+    "continuation/verify-wilson-hot-full-feedback-band-2026-12-15.mjs"
   ]
 }
