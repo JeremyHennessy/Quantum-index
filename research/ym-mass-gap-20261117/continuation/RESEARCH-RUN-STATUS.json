@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T23:15:09.513Z",
-  "finished_utc": "2026-12-15T23:16:48.148Z",
-  "base_commit": "2339751ba4deb677e1aa3937445064442287551c",
+  "started_utc": "2026-12-15T23:30:39.604Z",
+  "finished_utc": "2026-12-15T23:32:20.373Z",
+  "base_commit": "0e51d4de245e4c81a839f639a6ceaca37da1ab4f",
   "disposition": "advance",
-  "priority": "Track B / actual eleven-cut geometry beyond adjacent-subfamily conditioning",
-  "summary": "A noncollinear normalized compact singlet is exponentially concentrated in the two chosen adjacent cut ranges and outside all nine others. The full eleven-projector sum has eigenvalues exponentially near 2 in both X–Y symmetry signs with even leaf swap.",
-  "verification": "Direct closure and Hessian calculation, antipodal Clebsch–Gordan tail, independent nonantipodal spin-axis concentration, exact S³ Haar arithmetic at ten grades and a completion counterexample. Internal, not external review.",
+  "priority": "Track A C/D1 / actual one-sided physical torque density",
+  "summary": "The exact Gauss-horizontal local form and a new curvature-weighted Hessian budget give the full homogeneous Wilson torque a gauge-invariant stencil density with both true one-sided thermal norms O(b^-1/2). The momentum-averaged forward spectral mass is O(b^-1) without discarding any common thermal energies.",
+  "verification": "Product-sphere integration by parts twice, commuting link Casimirs, odd/even endpoint comparison, plus 1,584 exact weighted Fourier checks, 1,584 Casimir checks, and cold endpoint controls.",
   "blockers": [
-    "Near-2 concentration does not bound the lowest positive full-family eigenvalue; scientific priority and full proof assembly remain unresolved."
+    "No individual momentum, moving-current equality, physical stress normalization or inverse-5/2 estimate follows. The momentum-averaged commutator low-shell factor at fixed period is only detailed balance."
   ],
-  "next_step": "Return to primary physical infrared research; preserve the explicit distinction between auxiliary frame geometry and physical Wilson dynamics.",
+  "next_step": "Seek a volume-uniform separated or prescribed-momentum estimate with fixed physical normalization, utilizing actual source cancellation rather than the momentum-average alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-CONICAL-ELEVEN-CUT-ISOLATION-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-conical-isolation-2026-12-15.cjs"
+    "continuation/2026-12-15-wilson-torque-forward-norm.md",
+    "continuation/verify-wilson-torque-forward-norm-2026-12-15.mjs"
   ]
 }
