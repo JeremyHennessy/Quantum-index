@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "started_utc": "2026-12-15T19:29:33.815Z",
-  "finished_utc": "2026-12-15T19:35:44.501Z",
+  "finished_utc": "2026-12-15T19:43:36.778Z",
   "base_commit": "9ba35b66ec230e81b138d45c58dae8b20be786ee",
   "disposition": "advance",
   "priority": "Track B / Paper II exact weighted rank-one finite exceptions",
   "summary": "Independently assembled and reproduced all 37 enlarged powered rank-one cases with 19,711 columns in 148 actual character blocks. Closed the incomplete split replay while preserving analytic and priority limitations.",
-  "verification": "Literal derivative recurrence mod 65521 and independent closed-binomial coefficients mod 32749 agree case by case; independent fixed-point trace formulas certify all 148 domain dimensions. Wrong center character kills the image in 28 odd cases, involving 15,378 columns.",
+  "verification": "Literal derivative recurrence mod 65521 and independent closed-binomial coefficients mod 32749 agree case by case; independent fixed-point trace formulas certify all 148 domain dimensions. Wrong center character kills the image in 28 odd cases, involving 15,378 columns. Alternate chart independently reproduced all 40 small chains (16+24), including the out-of-scope higher-cutoff modular obstruction.",
   "blockers": [
     "Assembled independent proof referee and priority remain open. Frozen manuscript, readiness B and the physical mass-gap status are unchanged."
   ],
@@ -15,6 +15,9 @@
     "continuation/manuscript-partial-color/PAPER-II-FINITE-EXCEPTION-REFEREE-2026-12-15.md",
     "continuation/manuscript-partial-color/verify-paper-ii-closed-weighted-onset-2026-12-15.mjs",
     "continuation/manuscript-partial-color/verify-paper-ii-weighted-character-census-2026-12-15.mjs",
-    "continuation/manuscript-partial-color/FINITE-EXCEPTION-REFEREE-RESULTS-2026-12-15.json"
+    "continuation/manuscript-partial-color/FINITE-EXCEPTION-REFEREE-RESULTS-2026-12-15.json",
+    "continuation/manuscript-partial-color/PAPER-II-ALTERNATE-SMALL-CHAIN-REFEREE-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-alternate-chain-chart-2026-12-15.mjs",
+    "continuation/manuscript-partial-color/ALTERNATE-SMALL-CHAIN-RESULTS-2026-12-15.json"
   ]
 }
