@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T03:00:21Z",
-  "finished_utc": "2026-12-15T03:02:03Z",
-  "base_commit": "11408589b81bf39072cfb79c111b963b9ed986cc",
+  "started_utc": "2026-12-15T03:14:56Z",
+  "finished_utc": "2026-12-15T03:16:29Z",
+  "base_commit": "12858958a0cd1795f456051af2fb2480444ab3b1",
   "disposition": "advance",
-  "priority": "Track A C/D1: replace the absolute spatial gradient cost of the full retained signed derivative",
-  "summary": "Obtained a volume-uniform mixed spatial gradient bound on the full retained odd derivative under the actual hot Wilson law; normalized smooth spatial profiles now yield O(a^(1/4)) in these derivative units.",
-  "verification": "Gauss plaquette flux, conditional scalar Gaussian small-ball bounds, analytic rooted locality with axis derivatives, and conditional Poincaré; 260 deterministic geometric/scaling controls.",
+  "priority": "Track B2: exact unequal-label failure of capped cut-complex heredity outside the admitted window",
+  "summary": "Computed unequal spectator-slice cut homology and proved its split injection into the actual six-carrier complex for spectator-avoiding cuts; found an explicit three-cut raised-label threshold witness.",
+  "verification": "Bracket divisibility, classical binary apolarity, nested relative chain contraction, spectator projection, 1,017 label tuples, 48,117 channel checks and 8,272 independent finite rank cases.",
   "blockers": [
-    "Physical normalization, true low-frequency dynamics, the separate even same-face torque and the inverse-5/2 moment remain unproved."
+    "Full eleven-cut homology above the admitted cutoff and scientific priority remain unresolved. No physical energy result."
   ],
-  "next_step": "Use true dynamic propagation for the controlled odd component and independently target the even retained torque; allocate a bounded Track B proof or originality review.",
+  "next_step": "Return to Track A; use the actual hot propagation comparison for the retained odd derivative or target the distinct center-even magnetic torque. Keep the manuscript fixed.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-retained-gaussian-gradient.md",
-    "continuation/verify-wilson-hot-retained-gaussian-gradient-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-SPECTATOR-CUT-HOMOLOGY-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-unequal-spectator-cut-homology-2026-12-15.mjs"
   ]
 }
