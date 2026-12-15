@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T22:45:41.905Z",
-  "finished_utc": "2026-12-15T22:47:09.673Z",
-  "base_commit": "d11ce0f71f7dc52c912a02ad247dccf70c854ca3",
+  "started_utc": "2026-12-15T22:59:55.495Z",
+  "finished_utc": "2026-12-15T23:02:10.380Z",
+  "base_commit": "12d0bbcb0dfd60737ab730e5692f08c6d4ab4096",
   "disposition": "advance",
-  "priority": "Track A C/D1 / actual magnetic-current torque oscillator strength",
-  "summary": "The magnetic Wilson torque of an arbitrary real spatial packet has a volume-uniform first positive Bohr moment bounded by C(b^-1||f||²+||∂f||²) in the unchanged Gauss Gibbs law. This includes exact nonhomogeneous quadratic derivative-on-test terms and improves the extensive bound.",
-  "verification": "Exact compact factorization derivative, original thermal endpoint moments, double-commutator expansion; 120 independent nonconstant packet comparisons among 259,488 scalar controls across four periodic sizes.",
+  "priority": "Track A C/D1 / full Wilson torque and exact Gauss-horizontal cancellation",
+  "summary": "The actual total-current kinetic deformation vanishes on the physical horizontal tangent space of every flat compact background; a local curvature remainder gives a same-period thermal-sandwich trace norm per volume O(b^-1/2) for the full kinetic-plus-magnetic torque.",
+  "verification": "Exact covariant variation, polarized Gauss form and Gibbs Hilbert–Schmidt factorization; 2,013 independent arithmetic checks across 14 compact fields and 18 flat holonomy controls.",
   "blockers": [
-    "Positive f-sum controls the high rather than very low positive spectrum. It does not pay the kinetic commutator, physical source calibration, or the inverse-5/2 moment."
+    "Sandwiched suppression cannot pay one-sided spectral matrix elements and even vanishes in a vacuum line control. Source-weighted physical-distance response and the inverse moment remain unresolved."
   ],
-  "next_step": "Pivot from positive moments of the torque to actual low-frequency neutral response or a source-specific imaginary-time mechanism; do not infer an infrared gain from the new f-sum.",
+  "next_step": "Pivot from sandwich and positive torque moments to an actual forward/Duhamel estimate on the paired scalar source; require retained exterior control.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-weighted-torque-fsum.md",
-    "continuation/verify-wilson-weighted-torque-fsum-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-horizontal-kinetic-deformation.md",
+    "continuation/verify-wilson-horizontal-kinetic-deformation-2026-12-15.mjs"
   ]
 }
