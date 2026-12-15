@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T17:00:15.522Z",
-  "finished_utc": "2026-12-15T17:06:02.284Z",
-  "base_commit": "487a75dee0e5afa89554b0d8c4bbfe2371d3356c",
+  "started_utc": "2026-12-15T17:15:11.658Z",
+  "finished_utc": "2026-12-15T17:17:45.110Z",
+  "base_commit": "c44f183810c6c6baf4da99f344c9ba5658f54327",
   "disposition": "advance",
-  "priority": "Track B2: powered central onset on the literal eleven-cut family",
-  "summary": "Reconstructed detection in the two powered local rings and the analytic middle-strip binomial inversion. A parity argument proves the antisymmetric sector one row earlier, covering 410 columns across 11 boundary cases analytically.",
-  "verification": "Characteristic-zero argument; independent 42-block parity-split check of 2,993 columns modulo 32749 and 6,690 interval checks. Separate finite weighted-onset and small-chain assembly remains to review.",
+  "priority": "D1: full spatially modulated signed native Wilson source, original-period comparison",
+  "summary": "A one-link logarithmic kinetic bound, local conjugation and ordered spectral weights give O(a) forward positive-frequency amplitude error for the complete signed Wilson source relative to the corresponding site cell. Fixed stencils or momentum average avoid the previous volume cost.",
+  "verification": "Compact operator and exact finite-step orientation proof; 7,992 independent continued-fraction tests and 48 ordered thermal fixtures. Internal only.",
   "blockers": [
-    "No external priority adjudication; manuscript readiness remains B.",
-    "The larger cutoffs and common mass threshold are not covered."
+    "No physical-scale upper on the unchanged normalized low-energy cell or its exterior covariance.",
+    "Comparison uses the actual finite-step spectrum at fixed spatial parameters; physical inverse moment and common gap open."
   ],
-  "next_step": "Compare the literal filtered complex against the closest primary theorem on bracket-ideal exactness; separately reconcile the weighted 37 cases and small full-chain assembly.",
+  "next_step": "Use the source comparison without dropping the signed moving magnetic and current parts, and bound their actual normalized low-band response.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-CENTRAL-PARITY-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-central-parity-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-local-native-source-same-period-bound.md",
+    "continuation/verify-wilson-local-native-source-same-period-bound-2026-12-15.mjs"
   ]
 }
