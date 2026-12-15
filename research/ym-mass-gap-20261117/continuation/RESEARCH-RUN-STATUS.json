@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T20:30:04.563Z",
-  "finished_utc": "2026-12-15T20:32:41.070Z",
-  "base_commit": "63a31ff437f778743e24337baf3c694dfe320226",
-  "disposition": "advance",
-  "priority": "C/D1 / preserve the boundary charge while physically lowering a genuine Wilson source term",
-  "summary": "Computed the nonzero connected coefficient 1/96 for two charged detours, independent of exterior winding length. A boundary-charge-preserving physical lowering operator exponentially cools its dressed source contribution with explicit bare replacement error.",
-  "verification": "Exact SU(2) Schur intertwiners, unique two-face parity, native Casimir denominators and full Gauss Fourier/KMS inequality; 512 short and 4096 long Haar tuples, six face geometries, 9216 mate tests and 61 winding lengths.",
+  "started_utc": "2026-12-15T20:45:34.907Z",
+  "finished_utc": "2026-12-15T20:50:00.942Z",
+  "base_commit": "3aba5497c282e98424c6b55fe11504579855f5fb",
+  "disposition": "falsified",
+  "priority": "C/D1 / minimal charged Wilson routes and retained exterior coupling",
+  "summary": "Falsified a stationary shortest-route mechanism with full-shell [D1,D2] coefficient -137/10752 for two genuine minimal charged routes. Its exterior-connected contribution forces true positive signed rest weight on g=L^-2 without freezing the exterior.",
+  "verification": "Exact native Casimir and Haar channels, full parity and overlap inventory on three tori, 512 Haar moment checks, exact scalar coefficient and uniformly separated physical source comparison.",
   "blockers": [
-    "Shortest charged paths, other neutral collective modes and high local grades remain unaccounted for. This does not calibrate the continuum stress or establish the inverse moment."
+    "A fixed-regulator higher-shell thermal lower does not quantify continuum stress or the physical inverse moment. Actual retained exterior dynamics remain to be controlled."
   ],
-  "next_step": "Test the minimal charged-route restriction of the actual signed source, where no shorter local route exists.",
+  "next_step": "Seek a source-weighted estimate of the retained exterior interaction, not another local route-shortening bound.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-charged-staple-lowering.md",
-    "continuation/verify-wilson-charged-staple-lowering-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-shortest-route-commutator.md",
+    "continuation/verify-wilson-shortest-route-commutator-2026-12-15.mjs"
   ]
 }
