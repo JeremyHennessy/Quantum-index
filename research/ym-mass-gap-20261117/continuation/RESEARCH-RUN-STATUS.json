@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T08:29:47.301Z",
-  "finished_utc": "2026-12-15T08:31:53.936Z",
-  "base_commit": "68674361fc4d53c9436524f8c99756a5aaeec766",
+  "started_utc": "2026-12-15T08:45:33.873Z",
+  "finished_utc": "2026-12-15T08:47:59.880Z",
+  "base_commit": "b305cdcc153837f705eaf4d65747343aa1c7fa91",
   "disposition": "advance",
-  "priority": "Track A C/D1: remove the ultrasoft auxiliary derivative against arbitrary actual sharp low-band tests",
-  "summary": "The true signed retained source yields an L² force debit O(zT²/√L) when the ultrasoft auxiliary score columns are removed; no smoothness or L¹² test assumption. Resolved the actual hot generator domain on the positive chart.",
-  "verification": "Exact conditional Gaussian covariance and full-source uniform local mark envelopes; stationary pin small-ball argument avoids the singular chart along complete finite intervals. 1,508 arithmetic checks. No external referee.",
+  "priority": "Track A C/D1: absolute full flat Wilson stress in genuine intermediate hot frequency bands",
+  "summary": "Paid the surviving hard-column force by the actual pre-averaging radial innovation. Established an absolute O(z(z/eta)^(1/9)) normalized hot-band stress estimate at arbitrary spatial volume above the magnetic scale.",
+  "verification": "Exact conditional orthogonal projection and native Wilson generator estimates, with 514 independent projection and exponent checks. No external review.",
   "blockers": [
-    "The hard-column force and small positive physical frequency inverse remain unpaid; neither inverse-5/2 moment nor scalar or dense-family threshold follows."
+    "No soft magnetic interval below eta=z, fixed-coupling inverse-5/2 moment, continuum physical normalization or common mass-gap threshold."
   ],
-  "next_step": "Use genuine magnetic interaction or an exact signed source cancellation on the surviving hard-column force, keeping the actual normalized stress and band.",
+  "next_step": "Look for actual submagnetic signed cancellation before inversion; alternate with the manuscript theorem audit.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-sharp-auxiliary-score.md",
-    "continuation/verify-wilson-hot-sharp-auxiliary-score-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-intermediate-rest-band.md",
+    "continuation/verify-wilson-hot-intermediate-rest-band-2026-12-15.mjs"
   ]
 }
