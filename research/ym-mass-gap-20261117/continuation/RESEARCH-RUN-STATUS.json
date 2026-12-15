@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T18:15:32.219Z",
-  "finished_utc": "2026-12-15T18:17:49.076Z",
-  "base_commit": "8f8074531cf11e1375c5b171b9d805a70a1f2ed5",
+  "started_utc": "2026-12-15T18:29:52.133Z",
+  "finished_utc": "2026-12-15T18:32:22.746Z",
+  "base_commit": "48f54820953859865c7693ca7907b238f18ebd52",
   "disposition": "advance",
-  "priority": "D1 / exact interacting moving signed-shell cross response",
-  "summary": "Proved an individual-momentum quadratic signed-versus-magnetic commutator weight debit in the actual time-refined compact Wilson model at fixed smooth positive cell-frequency windows, uniform in spatial volume. The signed mixed term uses true energy conservation, inversion and state-weighted real-time localization with all common energies retained.",
-  "verification": "Internal cross-checks: 93 periodic inversion/subtraction kernels, 2448 oriented finite-ring transition identities and 40 truncation balances. Wilson bound is analytical on the specified regulator, not simulated or externally reviewed.",
+  "priority": "D1 / actual compact Wilson magnetic-shell finite-ball localization",
+  "summary": "Proved a volume-uniform, exponentially accurate finite-ball estimator for a positive majorant of the actual Wilson magnetic commutator shell, using a compact-time filter and genuine original-period Gibbs marginal with all common energies. Isolated the precise source-specific accuracy needed for a conditional vacuum comparison.",
+  "verification": "Internal independent numerical time-kernel quadrature (85), leakage/floor checks and 44 exhaustive product-state trace distances. Analytical regulator estimate; no simulation or external review of actual Wilson low-energy spectrum.",
   "blockers": [
-    "The surviving magnetic weight, shrinking-shell time budget, ambient exterior covariance and physical inverse-5/2 moment remain open."
+    "Absolute magnetic shell weight and normalized ambient exterior covariance are not bounded; the actual finite-ball source function and prescribed continuum normalization remain unpaid."
   ],
-  "next_step": "Seek an actual connected long-time estimate for the surviving magnetic term or show a source-weighted obstruction using the same original-period Wilson state.",
+  "next_step": "Bound the original-period finite-ball magnetic commutator functional using interacting Wilson structure, rather than assuming closeness to the vacuum or another reference state.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-quadratic-moving-shell-debit.md",
-    "continuation/verify-wilson-quadratic-moving-shell-debit-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-finite-ball-magnetic-shell.md",
+    "continuation/verify-wilson-finite-ball-magnetic-shell-2026-12-15.mjs"
   ]
 }
