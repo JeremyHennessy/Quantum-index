@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T18:45:04.920Z",
-  "finished_utc": "2026-12-15T18:50:22.678Z",
-  "base_commit": "fe9cd4a5c4227307a7f244cf0406c9d668829d07",
-  "disposition": "advance",
-  "priority": "Track B / Paper II weighted onset rank and specialization referee",
-  "summary": "Proved exact origin-chart rank transport across axes and nonaxial directions, and verified the weighted rank-one symmetry signs and row conservation without changing the domains.",
-  "verification": "37 P0 cases / 18,043 full columns; seven unsplit P1 cases / 3,371 full columns; 10,579 transport entries and 22,735 determinant coefficients. All 40 small literal chains replayed. Internal checking only.",
+  "started_utc": "2026-12-15T18:59:30.003Z",
+  "finished_utc": "2026-12-15T19:02:45.984Z",
+  "base_commit": "d0b95038fdecea4f2594df02f69c3f1d39528942",
+  "disposition": "falsified",
+  "priority": "D1 / unsubtracted moving Wilson magnetic soft-shell mechanism",
+  "summary": "Computed the actual connected Wilson magnetic vertex on the intact first physical shell and an explicit nonzero soft thermal line. Uniform inverse-fifth control of the unsubtracted magnetic signal fails on the stated homogeneous strong-electric sequence; the line is spacelike, so this does not rule out a timelike or physical-limit bound.",
+  "verification": "Analytical Haar/Casimir, exact polar parity and normalized Gibbs argument; independent degree-four Haar cubature (576 crossed probes), 273 lattice incidences, 504 local denominator checks and 142 phase/fiber checks.",
   "blockers": [
-    "The audit does not establish external priority, all-cut rank, or any physical gap."
+    "The actual calibrated timelike low-energy Wilson stress, continuum normalization and inverse-5/2 moment remain unpaid. A restricted magnetic counterexample is not a physical spectral threshold."
   ],
-  "next_step": "Finish the independent whole 37-case P1 weighted replay, especially the untested rank-one cases.",
+  "next_step": "Use the true signed source and restrict to timelike windows before attempting a bound; do not demand the known unsubtracted spacelike thermal background vanish.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-WEIGHTED-ONSET-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-weighted-onset-referee-2026-12-15.mjs",
-    "continuation/manuscript-partial-color/WEIGHTED-ONSET-REFEREE-RESULTS-2026-12-15.json"
+    "continuation/2026-12-15-wilson-magnetic-connected-soft-line.md",
+    "continuation/verify-wilson-magnetic-connected-soft-line-2026-12-15.mjs"
   ]
 }
