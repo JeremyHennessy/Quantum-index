@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T02:00:31Z",
-  "finished_utc": "2026-12-15T02:02:03Z",
-  "base_commit": "991d4a8727c2c602624dfa5312935af35e87350e",
+  "started_utc": "2026-12-15T02:15:32Z",
+  "finished_utc": "2026-12-15T02:17:07Z",
+  "base_commit": "19cc0886af60cc401bdb979324e2e645349adc7b",
   "disposition": "advance",
-  "priority": "Track A C/D1: joint positive-band pairing for sparse Wilson probe families",
-  "summary": "Established a lattice-size independent positive spectral lower for arbitrary combinations of widely separated source translates. Controlled actual cross terms with finite-time sign influence and retained-law conditioning rather than independence.",
-  "verification": "Analytic mixed spectral pairing, actual trajectory cone and Schur; 22573 packing, 29 nonsymmetric Schur, 29 rank-one adverse and 239 time-split checks.",
+  "priority": "Track B2: originality boundaries and actual capped invariant lift",
+  "summary": "Lifted the first larger-cut two-axis failure to actual six-slot singlets in a spectator slice; found a nontrivial relation with all pair intersections zero and compared exact published invariant/factorization premises.",
+  "verification": "Characteristic-zero four-slot apolarity and Clebsch–Gordan proof; 420 exact matrix cases, 48 threshold cases, 121 literal identity controls, checked primary theorem scope.",
   "blockers": [
-    "Density/separation and one δ loss; no upper on full retained coherent sector, no fixed-z sub-sqrt(z) or physical inverse-moment closure."
+    "Literal-quarter hereditary result is a supported nontrivial extension relative to tested sources, not a certified scientific priority; no full-graph high-cut rank or physical spectral claim."
   ],
-  "next_step": "Pivot Track A toward a physical/source-weighted upper on retained center-even bridge response; next Track B cycle audit primary moving-degree hereditary rank antecedents.",
+  "next_step": "Return to Track A and test an upper for retained center-even source weight; Track B finish standalone description without broadening frozen paper.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-sparse-actual-annulus.md",
-    "continuation/verify-wilson-hot-sparse-actual-annulus-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-CAPPED-LINK-THRESHOLD-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-capped-link-threshold-2026-12-15.mjs"
   ]
 }
