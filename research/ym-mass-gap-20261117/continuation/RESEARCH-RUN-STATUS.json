@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T08:45:33.873Z",
-  "finished_utc": "2026-12-15T08:47:59.880Z",
-  "base_commit": "b305cdcc153837f705eaf4d65747343aa1c7fa91",
+  "started_utc": "2026-12-15T09:00:43.346Z",
+  "finished_utc": "2026-12-15T09:03:26.624Z",
+  "base_commit": "b30bea758901435091182b39b2b8364406b8240a",
   "disposition": "advance",
-  "priority": "Track A C/D1: absolute full flat Wilson stress in genuine intermediate hot frequency bands",
-  "summary": "Paid the surviving hard-column force by the actual pre-averaging radial innovation. Established an absolute O(z(z/eta)^(1/9)) normalized hot-band stress estimate at arbitrary spatial volume above the magnetic scale.",
-  "verification": "Exact conditional orthogonal projection and native Wilson generator estimates, with 514 independent projection and exponent checks. No external review.",
+  "priority": "Track B1: actual compact Wilson obstruction for arbitrary original-path source norms",
+  "summary": "A dense admitted face-disjoint Wilson array has exact quadratic curl maximum 5/6 and an explicit compact path, strengthening the arbitrary-original-mark obstruction to every 1≤p<6 without changing period.",
+  "verification": "Original cube guard and explicit compact action proof, fixed gauge-invariant indicator; 662,286 arithmetic assertions over complete periodic layouts, Fourier and compact endpoint controls. Compared to published reflection positivity and Draper–Gupta insertion identities. No external review.",
   "blockers": [
-    "No soft magnetic interval below eta=z, fixed-coupling inverse-5/2 moment, continuum physical normalization or common mass-gap threshold."
+    "p=6 for the full class, isolated one-hit endpoint, optimal upper exponent, priority and physical stress source unanswered; readiness B."
   ],
-  "next_step": "Look for actual submagnetic signed cancellation before inversion; alternate with the manuscript theorem audit.",
+  "next_step": "Return to Track A submagnetic neutral cancellation; in Paper I avoid further geometry variants unless they close the actual endpoint or complete the theorem/referee packet.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-intermediate-rest-band.md",
-    "continuation/verify-wilson-hot-intermediate-rest-band-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-HALF-PLANE-SOURCE-OBSTRUCTION-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-i-half-plane-source-obstruction-2026-12-15.mjs"
   ]
 }
