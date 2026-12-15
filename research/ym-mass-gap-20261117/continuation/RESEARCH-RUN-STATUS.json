@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T21:14:33.924Z",
-  "finished_utc": "2026-12-15T21:17:44.371Z",
-  "base_commit": "c631bd0cf597f2f30d0a2d1775830cc3a8da80b7",
+  "started_utc": "2026-12-15T21:29:50.109Z",
+  "finished_utc": "2026-12-15T21:32:35.935Z",
+  "base_commit": "31fcfcd5539936d491a8ab97286168fddb53dce4",
   "disposition": "advance",
-  "priority": "Track A C/D1 / exact source-weighted cooling without virtual occupation",
-  "summary": "Uses exact gauge-invariant product-phase vacuum dressing and local frequency filtering to remove the finite-order virtual floor. The actual normalized signed rest commutator shell is bounded by Cg² exp(−κB)(1+g/η)³ at fixed sufficiently small g and κ<6, without global vacuum dominance.",
-  "verification": "Exact domain and vacuum-projection identities; finite relative-form, Gauss-pressure and full original shell comparison. 900 nested compressions, 225 telescopes, 70 exact spectral rotations, 576 cooling-exponent checks and 41 ball counts.",
+  "priority": "Track A C/D1 / actual weak-coupling inverse-first rest response without a gap",
+  "summary": "Proved an original-period, volume-uniform inverse-first signed rest commutator bound averaged over a fixed log-coupling interval in the actual weak-coupling Wilson Hamiltonian. In this average the shell costs O(eta). A positive two-level obstruction rules out promoting this pressure budget to any uniformly higher inverse moment.",
+  "verification": "All common energies retained; exact Duhamel/endpoint inequality plus the interacting local energy guards. Separate 504 orientation, 6072 transition-determinant, 319 oscillator-series and 47 discrete-subannulus checks.",
   "blockers": [
-    "Relies on a separately known strong-electric fixed-mesh product-phase gap. Fixed-period forward infrared decay, physical source normalization, dense threshold and continuum remain open."
+    "Coupling-average control cannot select the prescribed coupling path or yield the physical inverse-5/2 moment; gapless Maxwell and hidden low states remain compatible."
   ],
-  "next_step": "Seek a source-selective replacement for gap-based local annihilation in the actual retained exterior at non-small g and physical normalization.",
+  "next_step": "Find Wilson-specific control of concentration along the prescribed physical coupling path or a source-specific mechanism beyond the pressure curvature budget.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-dressed-vacuum-cooling.md",
-    "continuation/verify-wilson-dressed-vacuum-cooling-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-coupling-average-rest-response.md",
+    "continuation/verify-wilson-coupling-average-rest-response-2026-12-15.mjs"
   ]
 }
