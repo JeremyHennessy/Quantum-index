@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T10:30:31.112Z",
-  "finished_utc": "2026-12-15T10:32:33.481Z",
-  "base_commit": "f7ce13129d22d2bf34ddf0869d0b517d4ca356f1",
+  "started_utc": "2026-12-15T10:45:20.623Z",
+  "finished_utc": "2026-12-15T10:47:28.800Z",
+  "base_commit": "31869a735b249bc512d45d41b3fdf17d7318c5fb",
   "disposition": "advance",
-  "priority": "Track B1: decide the L6 endpoint for the full admitted Wilson seam class",
-  "summary": "The full repeated class fails at p=6 and every p<8 when one common native rotation marks two links with a singly exposed witness cube. The restricted one-link endpoint remains distinct.",
-  "verification": "Exact compact curls, common-angle action, fixed gauge-invariant indicator, folded Fourier ceiling and all-amplitude witness control; 664,282 finite assertions plus theorem-level literature comparison. No external refereeing.",
+  "priority": "Track A C/D1: coupled shared-link resonances under the genuine compact Gauss flow",
+  "summary": "Established a rank-two resonance chart with probability comparable to z, its full coupled pendulum limit, and order-one slow-time single-face energy exchange. Two collective modes can be filtered from the complete signed rest source at fixed torus.",
+  "verification": "Exact loop support and transverse real Gauss chart; all actual forces retained in finite-time comparison. 6,747 geometry, mode and exchange fixture checks. No external review.",
   "blockers": [
-    "Full p=8 and restricted one-link endpoints, broad originality, and physical stress applicability remain open. Readiness B."
+    "No uniform growing-network or submagnetic estimate, nor physical continuum inverse moment or common mass gap."
   ],
-  "next_step": "Return to Track A genuine resonant neutral dynamics. For Paper I consolidate the endpoint change instead of tuning more nondecisive geometry variants.",
+  "next_step": "Test formation or suppression of larger resonant networks in the actual measure rather than diagonalizing an isolated face again.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-TWO-LINK-SOURCE-OBSTRUCTION-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-i-two-link-source-obstruction-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-coupled-two-face-resonance.md",
+    "continuation/verify-wilson-hot-coupled-two-face-resonance-2026-12-15.mjs"
   ]
 }
