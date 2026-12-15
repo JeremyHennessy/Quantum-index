@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T01:22:00Z",
-  "finished_utc": "2026-12-15T01:24:26Z",
-  "base_commit": "264eedf29d95f58512594f12d2cb9fc30bc1db83",
+  "started_utc": "2026-12-15T01:30:01Z",
+  "finished_utc": "2026-12-15T01:31:59Z",
+  "base_commit": "f0f6f93ef7e97527d41832039c304e97b51a1a29",
   "disposition": "advance",
-  "priority": "Track B2: independent hereditary link and global assembly review",
-  "summary": "Reconstructed all three local-link types and global all-subfamily splitting. Proved a sharp rectangular two-axis link rank, including failure below n=3q+2 for the unrestricted leaf-field test.",
-  "verification": "Analytic degree, path and assembly reconstruction with exact BigInt checks: 3091 rectangular intervals, 360 onset cases, 22 pairs and four triples.",
+  "priority": "Track A D1: actual positive-frequency localization of the native Wilson mark",
+  "summary": "Proved sharp order z²/δ of actual fixed-graph signed/kinetic mass in (δ,2δ) for non-rest/non-checkerboard profiles and z≤c_f δ²; isolated the strict positive band by debiting every tail including zero.",
+  "verification": "Original Gibbs source-resolvent identity, weighted Gaussian domain checks, narrow vs broad Poisson control; 2616 outside-window, 860 derivative conversion, 60 scale and 12 zero-atom arithmetic fixtures.",
   "blockers": [
-    "Manuscript originality and full referee readiness remain unresolved. No claim of invariant failure below the leaf-field threshold or any physical spectral estimate."
+    "No volume-uniform original-law comparison at the moving-band scale, fixed-coupling sub-sqrt(z) or physically normalized stress bound."
   ],
-  "next_step": "Resume Track A absolute original-source bound. For Track B close primary-literature comparisons on specific moving-degree hereditary rank.",
+  "next_step": "Replace the global Gibbs pairing with source-weighted local covariance and identify the center-even remainder of the resolvent derivative.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-LINK-ASSEMBLY-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-link-referee-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-resolvent-annulus.md",
+    "continuation/verify-wilson-hot-resolvent-annulus-2026-12-15.mjs"
   ]
 }
