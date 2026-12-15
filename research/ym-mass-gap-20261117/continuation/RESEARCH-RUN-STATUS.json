@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T06:45:42.647Z",
-  "finished_utc": "2026-12-15T06:48:26.703Z",
-  "base_commit": "ab58612fee013bb3c145396d1afcbb4d428a3050",
+  "started_utc": "2026-12-15T07:00:26.115Z",
+  "finished_utc": "2026-12-15T07:02:56.715Z",
+  "base_commit": "0a7220fe71eb03365846041007af0c15dc543e2b",
   "disposition": "advance",
-  "priority": "Track A C/D1: test moderate-radius mixing in the surviving exact radial channel",
-  "summary": "Actual magnetic radial blocks are strongly log-concave and spatially mixing under the stated finite cap; a product upper bound on capped sites rules out extending this by globally imposing the cap.",
-  "verification": "Exact radial Hessian and weighted vector inverse, full magnetic rooted cluster derivative, one-site stochastic domination and 40,000 independent kernel checks.",
+  "priority": "Track B2: reconstruct the exact integral coefficient obstruction at a genuine shared-leaf collision",
+  "summary": "Determined all generic common-scale clustered-jet Smith factors for unequal osculation lengths and the actual two-center congruences in the eleven-cut shared-leaf chart.",
+  "verification": "Characteristic-zero determinantal divisors and leading slope coefficient without cancellation; independent 288 truncated original-map rank checks and 252 literal-quarter length families.",
   "blockers": [
-    "The actual uncapped signed radial posterior and fixed-coupling physical infrared remain open. A global cap fails exponentially in volume."
+    "Nongeneric slopes and varying valuation charts require separate proof; manuscript originality and external review remain unresolved. No change to mass-gap obligations."
   ],
-  "next_step": "Next decisive A work must pay mixed moderate/uncapped blocks or a signed radial cancellation; take a bounded Track B referee/consolidation batch on the exact eleven-cut paper rather than optimizing the cap.",
+  "next_step": "Return to Track A for the uncapped actual radial stress response; keep the clustered-chart result as an additive manuscript diagnostic.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-bounded-radial-block.md",
-    "continuation/verify-wilson-hot-bounded-radial-block-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-CLUSTERED-JET-SMITH-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-clustered-jet-smith-2026-12-15.mjs"
   ]
 }

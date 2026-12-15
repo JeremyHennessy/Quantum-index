@@ -1,5 +1,7 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+**December 15, 07:00 cycle.** [Generic clustered jet factors](PAPER-II-CLUSTERED-JET-SMITH-2026-12-15.md) independently recover the older two-direction odd factors and determine the actual three-leaf shared-chord coefficients at generic common-scale slopes with unequal jet lengths. The result controls true DVR congruences but does not certify exceptional directions, a larger cutoff, new physical results, or originality. Readiness B; the frozen manuscript and the literal-quarter eleven-cut theorem are unchanged.
+
 ## December 15 scope boundary
 
 The [exact first-enlargement audit](PAPER-II-EXACT-FIRST-ENLARGEMENT-2026-12-15.md) proves characteristic-zero defect dimensions at the next parity step and separates the four symmetry sectors. It does not alter the literal-quarter theorem, imply a physical gap, or settle originality. Readiness B remains.
