@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T20:45:34.907Z",
-  "finished_utc": "2026-12-15T20:50:00.942Z",
-  "base_commit": "3aba5497c282e98424c6b55fe11504579855f5fb",
-  "disposition": "falsified",
-  "priority": "C/D1 / minimal charged Wilson routes and retained exterior coupling",
-  "summary": "Falsified a stationary shortest-route mechanism with full-shell [D1,D2] coefficient -137/10752 for two genuine minimal charged routes. Its exterior-connected contribution forces true positive signed rest weight on g=L^-2 without freezing the exterior.",
-  "verification": "Exact native Casimir and Haar channels, full parity and overlap inventory on three tori, 512 Haar moment checks, exact scalar coefficient and uniformly separated physical source comparison.",
+  "started_utc": "2026-12-15T20:59:33.803Z",
+  "finished_utc": "2026-12-15T21:02:09.747Z",
+  "base_commit": "5ed83ebea30d78ea4dd4a6ce8fa976db61ffeca6",
+  "disposition": "advance",
+  "priority": "Track B2 / exact finite comparison in the literal eleven-cut family",
+  "summary": "Proved finite-label strict increase of the actual common-kernel fraction in each raise, and strict preference for the larger raise at the shared chord leaf, for every admitted n and both quarter cutoffs.",
+  "verification": "Exact integer Bernstein coefficient positivity over six chambers and eight residue classes with an unbounded nonnegative size parameter; independent SU(2) fusion across 16,416 matching terms and 83,200 finite neighboring comparisons.",
   "blockers": [
-    "A fixed-regulator higher-shell thermal lower does not quantify continuum stress or the physical inverse moment. Actual retained exterior dynamics remain to be controlled."
+    "This uses the scoped hereditary eleven-cut rank theorem. Full analytic assembly and scientific priority review remain open; no physical-energy or mass-gap claim."
   ],
-  "next_step": "Seek a source-weighted estimate of the retained exterior interaction, not another local route-shortening bound.",
+  "next_step": "Return Track A to source-weighted control of the actual retained exterior interaction; on Track B consolidate the full analytic rank and priority comparison.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-shortest-route-commutator.md",
-    "continuation/verify-wilson-shortest-route-commutator-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FINITE-RAISE-MONOTONICITY-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-finite-raise-monotonicity-2026-12-15.mjs"
   ]
 }

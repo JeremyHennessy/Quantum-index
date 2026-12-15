@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**December 15, 21:00 cycle — exact finite comparison.** [Finite raising theorem](PAPER-II-FINITE-RAISE-MONOTONICITY-2026-12-15.md) upgrades the manuscript’s limiting statement: for every admitted finite literal-quarter size, the survivor fraction strictly increases under each raise and is larger when the larger raise is at the shared chord leaf. The coefficient test is uniform on the unbounded size parameter, separately checked by exact fusion and finite differences. Rank inputs, proof assembly, external priority, readiness B and frozen manuscript keep their prior scope.
+
 **Later same-cycle chain verification.** [Alternate frame](PAPER-II-ALTERNATE-SMALL-CHAIN-REFEREE-2026-12-15.md) certifies all 40 small exceptions independently of the two inherited center chart runs. Together with the powered rank-one replay this closes the remaining arithmetic replays, not the complete assembled proof or originality gate.
 
 **December 15, 19:30 cycle — weighted onset replay complete.** [Finite-exception referee](PAPER-II-FINITE-EXCEPTION-REFEREE-2026-12-15.md) reproduces all 37 powered rank-one cases (19,711 columns, 148 exact character blocks) at two primes with two coefficient assemblies. This resolves the unfinished split replay in the previous report. The small-chain inherited complementary path, analytic hereditary assembly and external priority remain separately scoped; readiness B.
