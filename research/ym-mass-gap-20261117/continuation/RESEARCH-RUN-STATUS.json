@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T21:29:50.109Z",
-  "finished_utc": "2026-12-15T21:32:35.935Z",
-  "base_commit": "31fcfcd5539936d491a8ab97286168fddb53dce4",
+  "started_utc": "2026-12-15T21:44:42.096Z",
+  "finished_utc": "2026-12-15T21:46:55.385Z",
+  "base_commit": "b80e473215a969848cf6f5f2c90bee42ff3dac3e",
   "disposition": "advance",
-  "priority": "Track A C/D1 / actual weak-coupling inverse-first rest response without a gap",
-  "summary": "Proved an original-period, volume-uniform inverse-first signed rest commutator bound averaged over a fixed log-coupling interval in the actual weak-coupling Wilson Hamiltonian. In this average the shell costs O(eta). A positive two-level obstruction rules out promoting this pressure budget to any uniformly higher inverse moment.",
-  "verification": "All common energies retained; exact Duhamel/endpoint inequality plus the interacting local energy guards. Separate 504 orientation, 6072 transition-determinant, 319 oscillator-series and 47 discrete-subannulus checks.",
+  "priority": "Track A C/D1 / same-source weak Wilson nonzero-momentum response",
+  "summary": "Extended the actual coupling-averaged O(eta) commutator-shell bound to a nonzero cell cone |k|≲b_plus^(-5/2) eta³ without changing the homogeneous interacting Gibbs state or using a gap. Two-probe Gibbs bounds and parity compare complete S(k) directly with complete S(0).",
+  "verification": "Original local fourth moments, full finite-regulator commutator and quadratic phase comparison. Independent 663 two-probe cutoff, 676 torus count, 32 exact parity and 2697 rational cone checks.",
   "blockers": [
-    "Coupling-average control cannot select the prescribed coupling path or yield the physical inverse-5/2 moment; gapless Maxwell and hidden low states remain compatible."
+    "The cone collapses relative to physical timelike momenta and in fixed physical volume may contain no nonzero spatial lattice mode. Coupling-trajectory concentration, source calibration and continuum inverse moment remain open."
   ],
-  "next_step": "Find Wilson-specific control of concentration along the prescribed physical coupling path or a source-specific mechanism beyond the pressure curvature budget.",
+  "next_step": "Seek an interacting, stress-specific improvement to the space-time sum that reaches physical momenta, not a cosmetic refinement of the collapsing cell cone.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-coupling-average-rest-response.md",
-    "continuation/verify-wilson-coupling-average-rest-response-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-weak-moving-coupling-average.md",
+    "continuation/verify-wilson-weak-moving-coupling-average-2026-12-15.mjs"
   ]
 }
