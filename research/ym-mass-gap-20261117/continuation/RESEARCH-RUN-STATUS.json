@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T17:30:38.229Z",
-  "finished_utc": "2026-12-15T17:33:03.301Z",
-  "base_commit": "10dfefed15e8e2fafa91b4f6a53e76b1c954c8d9",
-  "disposition": "advance",
-  "priority": "D1: original-period connected two-insertion comparison",
-  "summary": "A uniform two-term electric kinetic score and exact endpoint skew cancellation give O(a^2) error comparing two literal signed Wilson insertions to corrected site cells at fixed positive time clearance. The same-period means, equal-energy block and all common thermal states are retained.",
-  "verification": "Analytic compact transfer argument, 7,992 Bessel continued-fraction tests, 36 two-point and mean fixtures and 27 refinement comparisons.",
+  "started_utc": "2026-12-15T17:45:04.574Z",
+  "finished_utc": "2026-12-15T17:46:57.074Z",
+  "base_commit": "6e48b1de8d3b370dbe254fea376cd5571da74816",
+  "disposition": "falsified",
+  "priority": "D1 / moving finite-period thermal spectral weight",
+  "summary": "Exact strictly positive-frequency scattering densities give linear forward and quadratic commutator shell mass in signed transverse Maxwell and massive relativistic controls at fixed nonzero momentum. Their explicit Boltzmann coefficient gives sharp logarithmic cooling thresholds for the inverse-weighted comparator. This does not settle the fixed-period Wilson source or identify the physical trace spectral measure.",
+  "verification": "Internal independent threshold bisection (60), thermal quadrature (180), zero-frequency limits (180), and transverse-polarization contractions (40) passed. Exact compact Wilson bounds and external review not claimed.",
   "blockers": [
-    "The unchanged physical stress covariance, spatial exterior decay and inverse-5/2 moment are unpaid.",
-    "Fixed spatial parameters and positive temporal clearance only; no common gap inference."
+    "Actual normalized Wilson excited-to-excited low-frequency weight, correlated exterior means, and the inverse-5/2 moment remain unpaid."
   ],
-  "next_step": "Estimate the actual connected moving magnetic/current contribution at fixed physical separation instead of further discretization improvements.",
+  "next_step": "Attempt a Wilson-specific, local source-weighted bound on the doubly excited spectral term at fixed physical momentum without using a globally small thermal trace or changing the period.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-two-source-separated-native-rate.md",
-    "continuation/verify-wilson-two-source-separated-native-rate-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-moving-thermal-soft-floor.md",
+    "continuation/verify-wilson-moving-thermal-soft-floor-2026-12-15.mjs"
   ]
 }
