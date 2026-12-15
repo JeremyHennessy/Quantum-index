@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T14:45:45.324Z",
-  "finished_utc": "2026-12-15T14:47:44.704Z",
-  "base_commit": "30186d1f87cbb6d5ef690edc0f7ba177356fe211",
+  "started_utc": "2026-12-15T15:00:25.943Z",
+  "finished_utc": "2026-12-15T15:02:31.218Z",
+  "base_commit": "ab79acf80c59473f8e014f04735d57901e3e31d9",
   "disposition": "advance",
-  "priority": "Track A C/D1: remove outer primary crossing guards without deleting mixed Wilson dynamics",
-  "summary": "Constructed an exact compact core-only first generator and full mixed second correction, preserving cubic marked drift and sheet rarity through outer primary zero crossings.",
-  "verification": "Analytic support and invariant cutoff proof; original Gibbs transport; 179712 exact face-character checks and an independent two-rotor obstruction to dropping the mixed bracket.",
+  "priority": "Track A C/D1: stopped first-hit estimate with arbitrary secondary resonances",
+  "summary": "Regularized the Wilson mixed response in one marked observable and used actual joint Gibbs occupation to improve the pre-core-failure cubic-clock first-hit bound from O(z^(1/2)) to O(z).",
+  "verification": "Exact first chart and fixed-time joint bound; analytic marked ramp flux; 12,880 dyadic summations, 160 scale identities and 4,913 variation fixtures.",
   "blockers": [
-    "Secondary exterior-leg crossings, bad starts, length exits and returns remain unpaid.",
-    "No inference to the physical inverse-5/2 moment or dense threshold."
+    "Cubic-width O(z^(3/2)) first hit is not paid without the full second-order guard.",
+    "Physical trace measure, exterior correlations and dense common threshold not bounded."
   ],
-  "next_step": "Charge secondary crossings with exterior legs using the actual signed source, or pivot to the calibrated quantum source on repeated obstruction.",
+  "next_step": "Test a genuinely signed original-source cancellation or pivot to calibrated original-period quantum dynamics; do not optimize this absolute flux bound.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-core-only-guard.md",
-    "continuation/verify-wilson-hot-core-only-guard-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-soft-crossing-occupation.md",
+    "continuation/verify-wilson-hot-soft-crossing-occupation-2026-12-15.mjs"
   ]
 }
