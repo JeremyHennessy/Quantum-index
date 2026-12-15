@@ -26,7 +26,31 @@ test('test-only Euclid study projection is searchable and uses original paper li
   }
   await expect(page.locator('#programmeDetail')).toContainText('DR1 Complete and higher-level weak-lensing/galaxy-clustering products remain expected mid-2027');
   expect(await page.locator('html').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBeTruthy();
-  await page.locator('#programmeDetail .study-card').filter({hasText:'ECLIPSE'}).scrollIntoViewIfNeeded();
+  // Preserve the original immediate capture as an A/B control: run 49380619345
+  // had a mostly blank Chromium 390px viewport despite green DOM assertions.
+  // Hypothesis (not a runtime fix): smooth scrolling / paint has not settled.
+  const target=page.locator('#programmeDetail .study-card').filter({hasText:'ECLIPSE'});
+  await target.scrollIntoViewIfNeeded();
+  const immediate=info.outputPath('euclid-study-immediate-'+width+'.png');
+  await page.screenshot({path:immediate,fullPage:false});
+  await info.attach('euclid-study-immediate-'+width,{path:immediate,contentType:'image/png'});
+  const sample=()=>target.evaluate(async card=>{
+   const read=()=>{
+    const r=card.getBoundingClientRect(), header=document.querySelector('.site-header').getBoundingClientRect();
+    const x=r.left+r.width/2,y=r.top+r.height/2;
+    return {top:r.top,bottom:r.bottom,headerBottom:header.bottom,viewportHeight:innerHeight,
+      scrollY,hit:card.contains(document.elementFromPoint(x,y))};
+   };
+   const first=read();
+   for(let i=0;i<3;i++) await new Promise(resolve=>requestAnimationFrame(resolve));
+   const last=read();
+   return {first,last,settled:Math.abs(first.top-last.top)<1&&Math.abs(first.scrollY-last.scrollY)<1,
+    visible:last.top>=last.headerBottom&&last.bottom<=last.viewportHeight&&last.hit};
+  });
+  // No runtime style override. Fail rather than accept an offscreen capture.
+  await expect.poll(async()=>{const m=await sample();return m.settled&&m.visible;},
+   {timeout:10000,message:'ECLIPSE study card must be stable and unobscured in the viewport'}).toBe(true);
+  await info.attach('euclid-study-viewport-metrics-'+width,{body:JSON.stringify(await sample()),contentType:'application/json'});
   const shot=info.outputPath('euclid-study-discovery-'+width+'.png');
   await page.screenshot({path:shot,fullPage:false});
   await info.attach('euclid-study-discovery-'+width,{path:shot,contentType:'image/png'});
