@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T04:30:39.905Z",
-  "finished_utc": "2026-12-15T04:32:28.058Z",
-  "base_commit": "f524f0d1f21556b9990c02417209ba5fe94d13c5",
+  "started_utc": "2026-12-15T04:44:36.214Z",
+  "finished_utc": "2026-12-15T04:46:15.225Z",
+  "base_commit": "da46adfbdd6bec6b0bb48d754ad1f83d1b55edf8",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual dense near-resonance source group without real-frequency division",
-  "summary": "The original signed angular-innovation group is paid in the true interacting band for dense spatial profiles; half-turn parity makes the auxiliary conditional covariance error quadratic in magnetic strength.",
-  "verification": "Actual orbit conditional Gibbs law; small-ball and Schur bounds; 1,536 faces and 2,256,384 first-order charge tests. Exact nonforced readback.",
+  "priority": "Track A C/D1: actual center-even retained Gibbs free energy and pressure derivative",
+  "summary": "The actual retained angular free-energy field is slow with a volume-uniform normalized band bound, while an exact comparator shows why the required pressure derivative cannot be inferred from it.",
+  "verification": "Poisson equivariance on true Gauss orbits, local tilted derivatives, angular innovations and true inverse-radius moments; 289 exact dyadic comparator checks.",
   "blockers": [
-    "Paired angular means, stronger normalized small-positive-frequency bounds, and the inverse-5/2 moment remain open."
+    "Original-pressure derivative, paired retained mean, physical normalization and inverse-5/2 moment remain open."
   ],
-  "next_step": "Estimate the paired conditional mean under the exact interacting source projector; retain both terms and avoid a repeat of separate static-norm attempts.",
+  "next_step": "Test the actual Wilson bracket of the angular free energy with its pressure derivative, retaining nonlocal exterior effects and the original physical source.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-dense-angular-covariance.md",
-    "continuation/verify-wilson-hot-dense-angular-covariance-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-retained-free-energy.md",
+    "continuation/verify-wilson-hot-retained-free-energy-2026-12-15.mjs"
   ]
 }
