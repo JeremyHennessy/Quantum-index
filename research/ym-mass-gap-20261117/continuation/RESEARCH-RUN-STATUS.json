@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T22:59:55.495Z",
-  "finished_utc": "2026-12-15T23:02:10.380Z",
-  "base_commit": "12d0bbcb0dfd60737ab730e5692f08c6d4ab4096",
+  "started_utc": "2026-12-15T23:15:09.513Z",
+  "finished_utc": "2026-12-15T23:16:48.148Z",
+  "base_commit": "2339751ba4deb677e1aa3937445064442287551c",
   "disposition": "advance",
-  "priority": "Track A C/D1 / full Wilson torque and exact Gauss-horizontal cancellation",
-  "summary": "The actual total-current kinetic deformation vanishes on the physical horizontal tangent space of every flat compact background; a local curvature remainder gives a same-period thermal-sandwich trace norm per volume O(b^-1/2) for the full kinetic-plus-magnetic torque.",
-  "verification": "Exact covariant variation, polarized Gauss form and Gibbs Hilbert–Schmidt factorization; 2,013 independent arithmetic checks across 14 compact fields and 18 flat holonomy controls.",
+  "priority": "Track B / actual eleven-cut geometry beyond adjacent-subfamily conditioning",
+  "summary": "A noncollinear normalized compact singlet is exponentially concentrated in the two chosen adjacent cut ranges and outside all nine others. The full eleven-projector sum has eigenvalues exponentially near 2 in both X–Y symmetry signs with even leaf swap.",
+  "verification": "Direct closure and Hessian calculation, antipodal Clebsch–Gordan tail, independent nonantipodal spin-axis concentration, exact S³ Haar arithmetic at ten grades and a completion counterexample. Internal, not external review.",
   "blockers": [
-    "Sandwiched suppression cannot pay one-sided spectral matrix elements and even vanishes in a vacuum line control. Source-weighted physical-distance response and the inverse moment remain unresolved."
+    "Near-2 concentration does not bound the lowest positive full-family eigenvalue; scientific priority and full proof assembly remain unresolved."
   ],
-  "next_step": "Pivot from sandwich and positive torque moments to an actual forward/Duhamel estimate on the paired scalar source; require retained exterior control.",
+  "next_step": "Return to primary physical infrared research; preserve the explicit distinction between auxiliary frame geometry and physical Wilson dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-horizontal-kinetic-deformation.md",
-    "continuation/verify-wilson-horizontal-kinetic-deformation-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-CONICAL-ELEVEN-CUT-ISOLATION-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-conical-isolation-2026-12-15.cjs"
   ]
 }
