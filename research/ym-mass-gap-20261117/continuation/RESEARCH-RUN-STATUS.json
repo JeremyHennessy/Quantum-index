@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T22:30:19.343Z",
-  "finished_utc": "2026-12-15T22:32:02.166Z",
-  "base_commit": "206844e2d231168a1cee3dd5419a45dcdd05c2e1",
+  "started_utc": "2026-12-15T22:45:41.905Z",
+  "finished_utc": "2026-12-15T22:47:09.673Z",
+  "base_commit": "d11ce0f71f7dc52c912a02ad247dccf70c854ca3",
   "disposition": "advance",
-  "priority": "Track A C/D1 / actual compact Wilson total magnetic current torque",
-  "summary": "Exact covariant summation by parts and the multiplicative cube relation bound the entire zero-momentum magnetic torque by C b times the sum of cubed plaquette defects, with a local gauge-invariant representative and arbitrary absolute source weights, no small-link assumption.",
-  "verification": "Literal link gradients, transported cube products, rough and pure-gauge fields and a noncommuting witness matched the compact formula in 440,892 scalar checks across 68 fields.",
+  "priority": "Track A C/D1 / actual magnetic-current torque oscillator strength",
+  "summary": "The magnetic Wilson torque of an arbitrary real spatial packet has a volume-uniform first positive Bohr moment bounded by C(b^-1||f||²+||∂f||²) in the unchanged Gauss Gibbs law. This includes exact nonhomogeneous quadratic derivative-on-test terms and improves the extensive bound.",
+  "verification": "Exact compact factorization derivative, original thermal endpoint moments, double-commutator expansion; 120 independent nonconstant packet comparisons among 259,488 scalar controls across four periodic sizes.",
   "blockers": [
-    "A local cubic pointwise bound does not furnish a connected Gibbs or calibrated infrared estimate. The kinetic commutator and nonzero-momentum divergence term are not bounded here."
+    "Positive f-sum controls the high rather than very low positive spectrum. It does not pay the kinetic commutator, physical source calibration, or the inverse-5/2 moment."
   ],
-  "next_step": "Test whether actual source-weighted correlations of the compact cubic representative at separated scales can be paid; keep coherent and exceptional fields and the derivative-on-test term.",
+  "next_step": "Pivot from positive moments of the torque to actual low-frequency neutral response or a source-specific imaginary-time mechanism; do not infer an infrared gain from the new f-sum.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-covariant-cubic-torque.md",
-    "continuation/verify-wilson-covariant-cubic-torque-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-weighted-torque-fsum.md",
+    "continuation/verify-wilson-weighted-torque-fsum-2026-12-15.mjs"
   ]
 }
