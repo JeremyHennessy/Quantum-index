@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T13:15:41.620Z",
-  "finished_utc": "2026-12-15T13:17:45.936Z",
-  "base_commit": "32b158132127acd1a06add47edb3746a6fb229b8",
+  "started_utc": "2026-12-15T13:30:40.977Z",
+  "finished_utc": "2026-12-15T13:32:40.877Z",
+  "base_commit": "bd5889d22610cb3788ddf050bdbbc4599cf8f921",
   "disposition": "advance",
-  "priority": "Track A C/D1: genuine full signed interacting cubic Wilson spectral window",
-  "summary": "Proved ≥ c z^(15/2) squared signed hot weight in every fixed positive [b1 z^(3/2),b2 z^(3/2)] on L=8. Retained all forced cubic contributions and paid the actual second-order zero harmonic and lower-order signed tails.",
-  "verification": "Independent exact half-power bookkeeping, 512 integer oriented-cycle checks and 12 tail budgets; analytic true-window proof, no external referee.",
+  "priority": "Track A C/D1: actual shared-link cubic Wilson dynamics and two collective windows",
+  "summary": "Verified two cubic strips couple at z^(-3/2) with distinct collective windows, finite exchange and squared full signed spectral weights at least c z⁹ on the fixed torus; all lower detunings guarded.",
+  "verification": "2,777,088 lower-order integer signatures, 625 exact norm checks, independent rank, Gram and stable-mode calculations; analytic signed tail and true spectral proof. No external referee.",
   "blockers": [
-    "No volume-uniform overlap or absolute physical weight bound, inverse-5/2 moment, or dense positive threshold."
+    "No volume-uniform cubic-network upper, physical inverse-5/2 moment, or dense mass threshold."
   ],
-  "next_step": "Test gauge-compatible common guards and resonant coupling of multiple cubic strips. Keep physical upper, continuum and spectral-support obligations separate.",
+  "next_step": "Price actual overlapping cubic detuning networks via Gaussian Gauss witnesses, and examine structurally dependent composite supports. A fixed finite network is not an infrared upper.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-cubic-signed-window.md",
-    "continuation/verify-wilson-hot-cubic-signed-window-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-coupled-cubic-strips.md",
+    "continuation/verify-wilson-hot-coupled-cubic-strips-2026-12-15.mjs"
   ]
 }
