@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T05:59:43.687Z",
-  "finished_utc": "2026-12-15T06:01:46.650Z",
-  "base_commit": "b1fff8e8f12e5c3af059fbecd9ecae70128ed7e3",
+  "started_utc": "2026-12-15T06:14:50.684Z",
+  "finished_utc": "2026-12-15T06:17:00.108Z",
+  "base_commit": "6d1d84d353932bd79f5af41749455f78aae620ff",
   "disposition": "advance",
-  "priority": "Track A C/D1: convert the odd linear bound into full retained pressure control",
-  "summary": "Separated private Gauss witnesses, Gaussian interpolation and a cross-covariance-dependent cutoff yield summable higher-odd covariance and a full volume-uniform Wilson pressure-drift norm.",
-  "verification": "Exact four-witness conditional moments and covariance domination at both interpolation endpoints; independent arithmetic, shifted Gaussian and linear-subtracted Hermite controls.",
+  "priority": "Track A D1/C: isolate the actual even position response from the full original hot rest-stress mark",
+  "summary": "All angle and momentum fluctuations outside one exact configuration-only response have a volume-uniform z^(8/7) strict hot-band source bound.",
+  "verification": "Reversible free primitive, true compact angle Gibbs derivative, conditional Gaussian Poincare, actual inverse-radius annealing and independent multiplier/coupling checks.",
   "blockers": [
-    "Equal-time retained force is not the full time-dependent stress. The even retained response, physical normalization, fixed-coupling inverse-5/2 and common threshold remain open."
+    "The actual configuration-only residual, complete absolute normalized infrared and inverse-5/2 moment are open; no physical mass gap follows."
   ],
-  "next_step": "Test the corresponding even retained source; its conditional momentum part and exterior position means must be paid separately, and the latter cannot be disposed of by oddness.",
+  "next_step": "Work on the signed covariance or genuine spectral cancellation of M_z,T under the unchanged compact position marginal; do not repeat conditional momentum estimates.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-retained-pressure-uniform.md",
-    "continuation/verify-wilson-hot-retained-pressure-uniform-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-rest-configuration-remainder.md",
+    "continuation/verify-wilson-hot-rest-configuration-remainder-2026-12-15.mjs"
   ]
 }
