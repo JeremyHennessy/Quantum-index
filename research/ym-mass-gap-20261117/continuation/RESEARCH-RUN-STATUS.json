@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T04:44:36.214Z",
-  "finished_utc": "2026-12-15T04:46:15.225Z",
-  "base_commit": "da46adfbdd6bec6b0bb48d754ad1f83d1b55edf8",
+  "started_utc": "2026-12-15T05:00:37.727Z",
+  "finished_utc": "2026-12-15T05:02:40.646Z",
+  "base_commit": "d7f9162456a01db63e6f6a5e8c9c6e896ef36bfa",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual center-even retained Gibbs free energy and pressure derivative",
-  "summary": "The actual retained angular free-energy field is slow with a volume-uniform normalized band bound, while an exact comparator shows why the required pressure derivative cannot be inferred from it.",
-  "verification": "Poisson equivariance on true Gauss orbits, local tilted derivatives, angular innovations and true inverse-radius moments; 289 exact dyadic comparator checks.",
+  "priority": "Track A C/D1: genuine retained flat-source pressure in a growing hot-volume window",
+  "summary": "The full actual derivative of the original retained pressure is controlled with a growing-volume debit; the retained flat-stress band contribution costs O(z^(5/2)) in the stated weak-coupling volume window.",
+  "verification": "Rooted all-order pressure locality, exact Poisson cancellation, actual conditional momentum reversal and Gaussian cutoff estimates; three exponent balances and 315 bracket checks.",
   "blockers": [
-    "Original-pressure derivative, paired retained mean, physical normalization and inverse-5/2 moment remain open."
+    "The unbounded-volume compressed drift, direct flat-source innovation on this band, the distinct paired-resolvent mean and the inverse-5/2 budget are not paid."
   ],
-  "next_step": "Test the actual Wilson bracket of the angular free energy with its pressure derivative, retaining nonlocal exterior effects and the original physical source.",
+  "next_step": "Check whether the direct angular rest-source innovation admits a compatible interacting bound or whether the odd singular root bracket has a volume-uniform estimate.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-retained-free-energy.md",
-    "continuation/verify-wilson-hot-retained-free-energy-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-retained-pressure-window.md",
+    "continuation/verify-wilson-hot-retained-pressure-window-2026-12-15.mjs"
   ]
 }
