@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T18:29:52.133Z",
-  "finished_utc": "2026-12-15T18:32:22.746Z",
-  "base_commit": "48f54820953859865c7693ca7907b238f18ebd52",
+  "started_utc": "2026-12-15T18:45:04.920Z",
+  "finished_utc": "2026-12-15T18:50:22.678Z",
+  "base_commit": "fe9cd4a5c4227307a7f244cf0406c9d668829d07",
   "disposition": "advance",
-  "priority": "D1 / actual compact Wilson magnetic-shell finite-ball localization",
-  "summary": "Proved a volume-uniform, exponentially accurate finite-ball estimator for a positive majorant of the actual Wilson magnetic commutator shell, using a compact-time filter and genuine original-period Gibbs marginal with all common energies. Isolated the precise source-specific accuracy needed for a conditional vacuum comparison.",
-  "verification": "Internal independent numerical time-kernel quadrature (85), leakage/floor checks and 44 exhaustive product-state trace distances. Analytical regulator estimate; no simulation or external review of actual Wilson low-energy spectrum.",
+  "priority": "Track B / Paper II weighted onset rank and specialization referee",
+  "summary": "Proved exact origin-chart rank transport across axes and nonaxial directions, and verified the weighted rank-one symmetry signs and row conservation without changing the domains.",
+  "verification": "37 P0 cases / 18,043 full columns; seven unsplit P1 cases / 3,371 full columns; 10,579 transport entries and 22,735 determinant coefficients. All 40 small literal chains replayed. Internal checking only.",
   "blockers": [
-    "Absolute magnetic shell weight and normalized ambient exterior covariance are not bounded; the actual finite-ball source function and prescribed continuum normalization remain unpaid."
+    "The audit does not establish external priority, all-cut rank, or any physical gap."
   ],
-  "next_step": "Bound the original-period finite-ball magnetic commutator functional using interacting Wilson structure, rather than assuming closeness to the vacuum or another reference state.",
+  "next_step": "Finish the independent whole 37-case P1 weighted replay, especially the untested rank-one cases.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-finite-ball-magnetic-shell.md",
-    "continuation/verify-wilson-finite-ball-magnetic-shell-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-WEIGHTED-ONSET-REFEREE-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-weighted-onset-referee-2026-12-15.mjs",
+    "continuation/manuscript-partial-color/WEIGHTED-ONSET-REFEREE-RESULTS-2026-12-15.json"
   ]
 }

@@ -309,3 +309,8 @@ The [merged-jet reconstruction](PAPER-II-MERGED-JET-DESCENT-REFEREE-2026-12-14.m
 ## 2026-12-14 06:45 UTC: distinguish local link exactness from true first relations
 
 [The fifteen-pair extension](PAPER-II-FIFTEEN-CUT-LINKS-AND-FIRST-DEFECT-2026-12-14.md) proves the improved local n≥5q+4 condition. At the equal n=8 onset, adding bc yields a one-dimensional first relation although each local link remains exact. The exact full pair defect is the five-dimensional sign-twisted standard S₆ representation. The other three individual additions are exact at this grade. The earlier all-25 and frozen manuscript claims stay separate; readiness B.
+
+
+## 2026-12-15 18:45 UTC cycle: weighted onset chart referee
+
+[The weighted-onset referee](PAPER-II-WEIGHTED-ONSET-REFEREE-2026-12-15.md) proves exact axis/non-axis transport at the origin chart and rechecks all 37 origin cases and seven unsplit powered rank-one cases. All 40 small literal chains replayed on the complementary reversed path. No change to frozen manuscript, physical claims or readiness B. Next: Finish the independent whole 37-case P1 weighted replay, especially the untested rank-one cases.
