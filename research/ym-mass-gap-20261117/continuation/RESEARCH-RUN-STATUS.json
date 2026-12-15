@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T10:59:26.736Z",
-  "finished_utc": "2026-12-15T11:01:43.249Z",
-  "base_commit": "1b2c34142708e8d9882c69adad4acecb929a415c",
+  "started_utc": "2026-12-15T11:15:53.504Z",
+  "finished_utc": "2026-12-15T11:17:57.511Z",
+  "base_commit": "25689cbac12e47ea34a8a9b7fe58046382f98e3c",
   "disposition": "advance",
-  "priority": "Track A C/D1: winding resonance constraints and full signed collective band",
-  "summary": "On a genuine fixed-torus compact Gauss chart, a complete wrapping sheet has exactly L²−1 independent detunings and exhibits a corresponding Gibbs small-ball layer. The full interacting flow and signed rest source detect a collective hot band of order sqrt(z)/L in that layer.",
-  "verification": "Analytic incidence minor, exact compact loop witnesses, all-force finite-time comparison, and nonlinear energy/filter proof. Independent finite geometry and effective-flow fixture: 22,265 checks across L=8,12,16. No external referee.",
+  "priority": "Track A C/D1: spatial-volume-uniform tail for actual hot resonance clusters",
+  "summary": "Proved an actual interacting joint linear small-ball bound for separated resonance blocks and consequently an exponential rooted simultaneous cluster-size tail through bounded slow times, with a local absolute source-weighted debit.",
+  "verification": "Exact compact loops and full Gaussian covariance; actual normalized selected-link conditional and product radial moments, then deterministic all-force Lipschitz control and rooted animal count. Reproduced 62,752 finite geometry and inequality checks. No external referee.",
   "blockers": [
-    "No volume-uniform layer or source bound, fixed-interaction physical infrared estimate, inverse-5/2 moment, or common threshold."
+    "No bound on recurrent serial transfer among small resonant clusters, correlated exterior means, the full physical inverse-5/2 moment or a common gap."
   ],
-  "next_step": "Test a shape-uniform source-weighted upper bound for finite nonwrapping networks, or pivot to signed many-link cancellation if local rank cannot control actual joint density.",
+  "next_step": "Test time-ordered resonant visits including returns, for an actual source-weighted expansion rather than interpreting simultaneous-cluster rarity as mixing.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-wrapping-sheet.md",
-    "continuation/verify-wilson-hot-wrapping-sheet-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-resonance-cluster-tail.md",
+    "continuation/verify-wilson-hot-resonance-cluster-tail-2026-12-15.mjs"
   ]
 }
