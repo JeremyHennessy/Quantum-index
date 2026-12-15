@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T02:45:08Z",
-  "finished_utc": "2026-12-15T02:46:24Z",
-  "base_commit": "e97752125fa1cb80d466e94f4018341476438d66",
+  "started_utc": "2026-12-15T03:00:21Z",
+  "finished_utc": "2026-12-15T03:02:03Z",
+  "base_commit": "11408589b81bf39072cfb79c111b963b9ed986cc",
   "disposition": "advance",
-  "priority": "Track A C/D1: identify the first surviving magnetic component of the angularly retained signed stress derivative",
-  "summary": "Identified an exact cubic skew pair current with volume-uniform fifth-order remainder; gave a nonzero adjacent-face coefficient on an explicit compact SU(2) Gauss orbit.",
-  "verification": "Product-angle parity, connected rooted expansion, source-gradient cancellation, and 32 direct independent compact quaternion averages with skew-pair controls.",
+  "priority": "Track A C/D1: replace the absolute spatial gradient cost of the full retained signed derivative",
+  "summary": "Obtained a volume-uniform mixed spatial gradient bound on the full retained odd derivative under the actual hot Wilson law; normalized smooth spatial profiles now yield O(a^(1/4)) in these derivative units.",
+  "verification": "Gauss plaquette flux, conditional scalar Gaussian small-ball bounds, analytic rooted locality with axis derivatives, and conditional Poincaré; 260 deterministic geometric/scaling controls.",
   "blockers": [
-    "Covariance and physical time propagation of the retained current, the distinct same-face torque, full stress normalization and the inverse-5/2 estimate remain open."
+    "Physical normalization, true low-frequency dynamics, the separate even same-face torque and the inverse-5/2 moment remain unproved."
   ],
-  "next_step": "Test connected retained pair-current covariance under the actual Wilson stationary law or compare rigorously to the true source-resolved dynamical current; do not continue a Taylor-order ladder.",
+  "next_step": "Use true dynamic propagation for the controlled odd component and independently target the even retained torque; allocate a bounded Track B proof or originality review.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-cubic-retained-pair-current.md",
-    "continuation/verify-wilson-hot-cubic-retained-pair-current-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-retained-gaussian-gradient.md",
+    "continuation/verify-wilson-hot-retained-gaussian-gradient-2026-12-15.mjs"
   ]
 }
