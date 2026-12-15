@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T19:59:50.401Z",
-  "finished_utc": "2026-12-15T20:02:41.077Z",
-  "base_commit": "f84b34cdcb012e1900cf920cb757517b47b6ea68",
+  "started_utc": "2026-12-15T20:14:56.908Z",
+  "finished_utc": "2026-12-15T20:18:38.597Z",
+  "base_commit": "982cf2aef1b2a5cced496ba769aa79055bdf3bbb",
   "disposition": "advance",
-  "priority": "C/D1 / source-selective cooling in the full strong-electric Wilson Gibbs law",
-  "summary": "Bounded the actual rotated Gauss kinetic density by a quadratic virtual floor g^12 plus a cooling term, with no small Bg restriction. Combining with source vacuum annihilation and stationarity, the true J shell is O(g^13) and full signed shell O(g^7) at eta=g^2 after logarithmic cooling.",
-  "verification": "Exact block form, relative entropy, full bare Gauss heat upper, stationary local Cauchy-Schwarz and compact-time shell test. 12,870 block completions, 22 two-level fixtures, 648 plaquettes, 101 exponent checks and 197 rare-doublet controls.",
+  "priority": "C/D1 / true original-period cooling versus virtual occupation in the closed-singlet mark",
+  "summary": "Dressed the actual closed-loop part of the electric-diagonal source by strictly physical energy-lowering operators. It retains the bare K=9 compression and has all-period exponentially cooled dressed shell weight with explicit bare replacement error.",
+  "verification": "Fourier/KMS identity on the true Gauss spectrum and quasi-local cohomology comparison; independently counted 11,264 six-loops, 317 collar pairs, 262 boundary-charge controls, and 720 exact rational thermal trace identities.",
   "blockers": [
-    "The virtual kinetic floor is not known to suppress actual arbitrarily soft frequencies at fixed interaction. Physical calibration, continuum inverse moment and dense gap remain open."
+    "The local closed-singlet block is not the full source. Charged boundary pieces and high local grades are unaccounted for; continuum calibration and the inverse moment are open."
   ],
-  "next_step": "Separate virtual electric occupation from genuine low-frequency physical source weight, or derive a stronger connected real-time estimate.",
+  "next_step": "Test whether gauge-neutral boundary transport provides a local physical lowering operation while preserving the actual retained exterior response.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-source-selective-cooling.md",
-    "continuation/verify-wilson-source-selective-cooling-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-closed-loop-physical-lowering.md",
+    "continuation/verify-wilson-closed-loop-physical-lowering-2026-12-15.mjs"
   ]
 }
