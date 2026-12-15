@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T05:44:58.104Z",
-  "finished_utc": "2026-12-15T05:46:31.779Z",
-  "base_commit": "f4af229362c72d2779f5a50c8512b6b8e0b71fb1",
+  "started_utc": "2026-12-15T05:59:43.687Z",
+  "finished_utc": "2026-12-15T06:01:46.650Z",
+  "base_commit": "b1fff8e8f12e5c3af059fbecd9ecae70128ed7e3",
   "disposition": "advance",
-  "priority": "Track A C/D1: remove the volume debit from the first Gaussian chaos of the actual retained Wilson force",
-  "summary": "Four actual Gauss loops and conditional Gaussian differentiation bound the first retained odd chaos by C|z|^5 per square-root volume, uniformly in volume in the ordered hot regulator.",
-  "verification": "Exact return-loop projection and Haar domination; 1,536 edge stars, determinant-moment and endpoint controls, independent Gaussian projection identities, preserved true interacting frequency identity.",
+  "priority": "Track A C/D1: convert the odd linear bound into full retained pressure control",
+  "summary": "Separated private Gauss witnesses, Gaussian interpolation and a cross-covariance-dependent cutoff yield summable higher-odd covariance and a full volume-uniform Wilson pressure-drift norm.",
+  "verification": "Exact four-witness conditional moments and covariance domination at both interpolation endpoints; independent arithmetic, shifted Gaussian and linear-subtracted Hermite controls.",
   "blockers": [
-    "Higher odd chaoses, the even retained response, fixed-interaction normalized infrared and inverse-5/2 moment remain open."
+    "Equal-time retained force is not the full time-dependent stress. The even retained response, physical normalization, fixed-coupling inverse-5/2 and common threshold remain open."
   ],
-  "next_step": "Test an actual connected bound for the residual odd force or use a source-specific cancellation; do not infer it from the paid first chaos.",
+  "next_step": "Test the corresponding even retained source; its conditional momentum part and exterior position means must be paid separately, and the latter cannot be disposed of by oddness.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-odd-linear-chaos.md",
-    "continuation/verify-wilson-hot-odd-linear-chaos-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-retained-pressure-uniform.md",
+    "continuation/verify-wilson-hot-retained-pressure-uniform-2026-12-15.mjs"
   ]
 }
