@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T03:44:23.330Z",
-  "finished_utc": "2026-12-15T03:45:54.758Z",
-  "base_commit": "960155959e4e6cbcee90374cec1569d1df96301e",
+  "started_utc": "2026-12-15T04:04:03.798Z",
+  "finished_utc": "2026-12-15T04:05:17.339Z",
+  "base_commit": "b6de6ad73b70c786f75a6a7144128b456213eb2e",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual even torque and noncircular cancellation",
-  "summary": "The genuine regular second-order angular drift is a spatial pair flux plus an exact resonance-excision defect; flat weights cancel the first term.",
-  "verification": "Actual Gauss Poisson brackets and harmonic supports; Jacobi checked by 64 exact dyadic cutoff/profile combinations with a noncommuting slow pair.",
+  "priority": "Track A C/D1: actual near-resonance falsification of separate static torque bounds",
+  "summary": "A real simple Wilson resonance forces the centered even torque norm to grow as epsilon^(-3/2) on each fixed torus; the upper is volume-uniform.",
+  "verification": "Exact Gauss chart with noncommuting exterior, opposite-harmonic Poisson coefficients, unchanged Gibbs strip mass and annealed upper; 81 integer checks and six rescaled strips.",
   "blockers": [
-    "The true near-resonance defects, correlated position means, source normalization and inverse-5/2 moment remain open."
+    "Actual interacting spectral groups, physical normalization, correlated exterior means and the inverse-5/2 moment remain open."
   ],
-  "next_step": "Control the defect inside the original signed spectral projection, without discarding near resonances.",
+  "next_step": "Do not try further singular static cutoff removal. Seek an exact source-group resonance estimate in the actual generator, before cohomology division; keep Track B active.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-even-torque-pair-flux.md",
-    "continuation/verify-wilson-hot-even-torque-pair-flux-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-centered-torque-resonance.md",
+    "continuation/verify-wilson-hot-centered-torque-resonance-2026-12-15.mjs"
   ]
 }
