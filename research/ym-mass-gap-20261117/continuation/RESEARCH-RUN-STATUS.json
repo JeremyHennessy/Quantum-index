@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T04:04:03.798Z",
-  "finished_utc": "2026-12-15T04:05:17.339Z",
-  "base_commit": "b6de6ad73b70c786f75a6a7144128b456213eb2e",
+  "started_utc": "2026-12-15T04:15:45.209Z",
+  "finished_utc": "2026-12-15T04:18:25.348Z",
+  "base_commit": "656449d4219a6b889880f523ad0343fb43cd5d3c",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual near-resonance falsification of separate static torque bounds",
-  "summary": "A real simple Wilson resonance forces the centered even torque norm to grow as epsilon^(-3/2) on each fixed torus; the upper is volume-uniform.",
-  "verification": "Exact Gauss chart with noncommuting exterior, opposite-harmonic Poisson coefficients, unchanged Gibbs strip mass and annealed upper; 81 integer checks and six rescaled strips.",
+  "priority": "Track B: test the full original eleven-cut complex beyond the literal quarter",
+  "summary": "The old slice witness is filled by the spectator cone. The full complex nevertheless has at least 20 defects at the first enlarged cutoff and exactly 110 at cutoff 6 on an actual manuscript label tuple.",
+  "verification": "Characteristic-zero dimension constraints close certified modular ranks; exact bracket columns, independent weight counts, all eleven cuts and the explicit sliced relation replayed.",
   "blockers": [
-    "Actual interacting spectral groups, physical normalization, correlated exterior means and the inverse-5/2 moment remain open."
+    "Exact first rank at cutoff 4 lies in the stated interval; manuscript priority and external verification remain open. No implication for the mass-gap track."
   ],
-  "next_step": "Do not try further singular static cutoff removal. Seek an exact source-group resonance estimate in the actual generator, before cohomology division; keep Track B active.",
+  "next_step": "Return to the primary physical near-resonance source-group estimate; the literal-quarter manuscript and its exact scope remain frozen.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-centered-torque-resonance.md",
-    "continuation/verify-wilson-hot-centered-torque-resonance-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FULL-ENLARGED-CUT-HOMOLOGY-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-full-enlarged-cut-homology-2026-12-15.mjs"
   ]
 }
