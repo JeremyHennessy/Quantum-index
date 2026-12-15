@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T12:15:21.344Z",
-  "finished_utc": "2026-12-15T12:19:03.481Z",
-  "base_commit": "cb64295970bfcd34b626106bd99704204778554e",
+  "started_utc": "2026-12-15T12:29:40.813Z",
+  "finished_utc": "2026-12-15T12:31:24.085Z",
+  "base_commit": "041250b71aeaad453c02cc729e9a4cb0331963a9",
   "disposition": "advance",
-  "priority": "Track A C/D1: true signed secondary Wilson hot band",
-  "summary": "On a fixed regular compact Wilson Gauss chart, isolated the generated two-face rectangle, proved actual O(z) slow shadow error and at least cδ z⁵ squared weight in the complete signed interacting hot band [z^(1+δ),z^(1−δ)].",
-  "verification": "2,777,088 exact integer character checks; internal proof by canonical two-stage averaging, conserved-energy subtraction and time-compact multiplier with independently checked out-of-band budget. No external referee.",
+  "priority": "Track A C/D1: fixed-multiple secondary Wilson windows and guarded complement",
+  "summary": "Proved the complete signed compact Wilson hot source carries at least c z⁵ squared weight in every fixed positive [b1 z,b2 z] at L=8. Also proved local matching O(z⁵) and an O(z³) pointwise filter bound on fully nonresonant compact charts.",
+  "verification": "Exact growing guard, two fast primitives, bounded-window pendulum shadow, true tail and transverse coarea. 169 exact scale-debit checks and 39 independent rotation quadrature checks; no external referee.",
   "blockers": [
-    "No uniform ambient upper, physical continuum spectral comparison, inverse-5/2 moment or dense mass threshold."
+    "No uniform interacting upper across overlapping resonances, continuum trace spectral comparison, inverse-5/2 moment or mass gap."
   ],
-  "next_step": "Test a genuine complement upper using finite-time primitives; account for possible higher-order neutral resonances before claiming any physical-scale upper.",
+  "next_step": "Check higher-order collective coincidences that can defeat complement estimates. Give substantive parallel referee attention to the manuscript’s compact endpoint partition normalization and author attribution.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-secondary-band.md",
-    "continuation/verify-wilson-hot-secondary-band-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-secondary-exact-window.md",
+    "continuation/verify-wilson-hot-secondary-exact-window-2026-12-15.mjs"
   ]
 }
