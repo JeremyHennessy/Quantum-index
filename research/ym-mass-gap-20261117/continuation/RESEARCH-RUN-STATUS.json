@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T12:59:36.719Z",
-  "finished_utc": "2026-12-15T13:02:11.746Z",
-  "base_commit": "1625bcfe0b8bd646f8be983dbb2e9fabc1d1b3c1",
+  "started_utc": "2026-12-15T13:15:41.620Z",
+  "finished_utc": "2026-12-15T13:17:45.936Z",
+  "base_commit": "32b158132127acd1a06add47edb3746a6fb229b8",
   "disposition": "advance",
-  "priority": "Track A C/D1: true compact cubic strip on the complete primary/secondary-gap complement",
-  "summary": "Three fast adjacent Wilson faces have a nonzero cubic compact Hamiltonian and signed rest coefficient even where every nonzero primary and second-order frequency is guarded. The third free L² correction fails on a true Gauss chart.",
-  "verification": "2,777,088 lower-order integer checks, 100,864 connected triple geometry checks, 552 rational coefficient checks; two-stage canonical source and noncommuting continuation verified internally.",
+  "priority": "Track A C/D1: genuine full signed interacting cubic Wilson spectral window",
+  "summary": "Proved ≥ c z^(15/2) squared signed hot weight in every fixed positive [b1 z^(3/2),b2 z^(3/2)] on L=8. Retained all forced cubic contributions and paid the actual second-order zero harmonic and lower-order signed tails.",
+  "verification": "Independent exact half-power bookkeeping, 512 integer oriented-cycle checks and 12 tail budgets; analytic true-window proof, no external referee.",
   "blockers": [
-    "No cubic interacting spectral window, uniform ambient upper, physical inverse-5/2 moment, or dense mass threshold."
+    "No volume-uniform overlap or absolute physical weight bound, inverse-5/2 moment, or dense positive threshold."
   ],
-  "next_step": "Classify cubic coincidences on the strip resonance hyperplane, then test cubic slow dynamics including the nonzero zero-mode normal form and all signed fast terms.",
+  "next_step": "Test gauge-compatible common guards and resonant coupling of multiple cubic strips. Keep physical upper, continuum and spectral-support obligations separate.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-third-order-strip.md",
-    "continuation/verify-wilson-hot-third-order-strip-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-cubic-signed-window.md",
+    "continuation/verify-wilson-hot-cubic-signed-window-2026-12-15.mjs"
   ]
 }
