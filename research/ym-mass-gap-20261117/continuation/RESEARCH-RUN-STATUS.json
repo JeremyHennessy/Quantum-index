@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T19:44:43.584Z",
-  "finished_utc": "2026-12-15T19:47:58.565Z",
-  "base_commit": "6412f7b4ccbc26ad2a288114f59f0ea79f860269",
+  "started_utc": "2026-12-15T19:59:50.401Z",
+  "finished_utc": "2026-12-15T20:02:41.077Z",
+  "base_commit": "f84b34cdcb012e1900cf920cb757517b47b6ea68",
   "disposition": "advance",
-  "priority": "C/D1 / actual Gauss thermal connected signed rest source",
-  "summary": "Proved a volume-uniform direct bound Cg^4 min(1,B eta) for the surviving original Wilson rest mark J and for the full signed source on g^5<=eta<=g, through the actual Gauss Gibbs variance and detailed balance in the dilute strong-electric region.",
-  "verification": "Schatten and vertex-Haar factorization, absolute marked cluster expansion and exact original-period spectral weights; 128 finite selected traces, 2178 exact defect-level identities, vertex/time adverse controls and 41 power checks.",
+  "priority": "C/D1 / source-selective cooling in the full strong-electric Wilson Gibbs law",
+  "summary": "Bounded the actual rotated Gauss kinetic density by a quadratic virtual floor g^12 plus a cooling term, with no small Bg restriction. Combining with source vacuum annihilation and stationarity, the true J shell is O(g^13) and full signed shell O(g^7) at eta=g^2 after logarithmic cooling.",
+  "verification": "Exact block form, relative entropy, full bare Gauss heat upper, stationary local Cauchy-Schwarz and compact-time shell test. 12,870 block completions, 22 two-level fixtures, 648 plaquettes, 101 exponent checks and 197 rare-doublet controls.",
   "blockers": [
-    "The result requires small Bg and large B; its linear commutator decay does not pay the prescribed inverse moment, forward shrinking-shell decay, fixed-g cooling or continuum normalization."
+    "The virtual kinetic floor is not known to suppress actual arbitrarily soft frequencies at fixed interaction. Physical calibration, continuum inverse moment and dense gap remain open."
   ],
-  "next_step": "Seek a source-selective original-Gauss cooling or stronger real-time estimate that no longer relies on detailed balance alone.",
+  "next_step": "Separate virtual electric occupation from genuine low-frequency physical source weight, or derive a stronger connected real-time estimate.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-gauss-polymer-source-shell.md",
-    "continuation/verify-wilson-gauss-polymer-source-shell-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-source-selective-cooling.md",
+    "continuation/verify-wilson-source-selective-cooling-2026-12-15.mjs"
   ]
 }
