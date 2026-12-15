@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T02:30:06Z",
-  "finished_utc": "2026-12-15T02:32:09Z",
-  "base_commit": "f2af32534effd919b15233e8425a11f82ebe141c",
+  "started_utc": "2026-12-15T02:45:08Z",
+  "finished_utc": "2026-12-15T02:46:24Z",
+  "base_commit": "e97752125fa1cb80d466e94f4018341476438d66",
   "disposition": "advance",
-  "priority": "Track A C/D1: upper on the retained part of the original Wilson divided derivative",
-  "summary": "Derived exact kinetic axial-orbit cancellation and local conditional Hessian covariance; reduced the signed retained derivative to a cubic magnetic coupling times its spatial gradient, preserving the actual Gibbs law.",
-  "verification": "Gauss-compatible torus disintegration, two exact periodic integrations by parts, exact sign covariance control, and 6720 edge/face parity counts, 26880 stencil terms and 12 integration identities.",
+  "priority": "Track A C/D1: identify the first surviving magnetic component of the angularly retained signed stress derivative",
+  "summary": "Identified an exact cubic skew pair current with volume-uniform fifth-order remainder; gave a nonzero adjacent-face coefficient on an explicit compact SU(2) Gauss orbit.",
+  "verification": "Product-angle parity, connected rooted expansion, source-gradient cancellation, and 32 direct independent compact quaternion averages with skew-pair controls.",
   "blockers": [
-    "Angle-zero same-face magnetic resolvent torque survives, signed retained gradient has only ell-1 control, and no physical-scale decay or inverse-5/2 closure."
+    "Covariance and physical time propagation of the retained current, the distinct same-face torque, full stress normalization and the inverse-5/2 estimate remain open."
   ],
-  "next_step": "Compute the leading connected angle-zero magnetic covariance or build a source-weighted dynamical estimate, retaining its genuine nonzero mean.",
+  "next_step": "Test connected retained pair-current covariance under the actual Wilson stationary law or compare rigorously to the true source-resolved dynamical current; do not continue a Taylor-order ladder.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-axial-derivative-screen.md",
-    "continuation/verify-wilson-hot-axial-derivative-screen-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-cubic-retained-pair-current.md",
+    "continuation/verify-wilson-hot-cubic-retained-pair-current-2026-12-15.mjs"
   ]
 }
