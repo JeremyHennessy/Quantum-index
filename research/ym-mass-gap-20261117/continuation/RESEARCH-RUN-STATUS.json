@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T17:59:28.612Z",
-  "finished_utc": "2026-12-15T18:01:34.948Z",
-  "base_commit": "c2a3255d14bcfd8da615cc53da11d57eefea3f2c",
+  "started_utc": "2026-12-15T18:15:32.219Z",
+  "finished_utc": "2026-12-15T18:17:49.076Z",
+  "base_commit": "8f8074531cf11e1375c5b171b9d805a70a1f2ed5",
   "disposition": "advance",
-  "priority": "Track B / Paper II theorem-level priority",
-  "summary": "Separated the known distributive resolution and classical binary inverse system from the asserted literal eleven-cut splitting. Proved the radical, graph and ambient multidegree cannot establish that splitting: a genuine same-radical star has exact first-relation defect 2 versus 0 under two exponent choices.",
-  "verification": "Primary theorem comparison and independent exact BigInt elimination in 22,148 binary strands; no external review, no worldwide priority claim, and no new reconstruction of the weighted or small full chains.",
+  "priority": "D1 / exact interacting moving signed-shell cross response",
+  "summary": "Proved an individual-momentum quadratic signed-versus-magnetic commutator weight debit in the actual time-refined compact Wilson model at fixed smooth positive cell-frequency windows, uniform in spatial volume. The signed mixed term uses true energy conservation, inversion and state-weighted real-time localization with all common energies retained.",
+  "verification": "Internal cross-checks: 93 periodic inversion/subtraction kernels, 2448 oriented finite-ring transition identities and 40 truncation balances. Wilson bound is analytical on the specified regulator, not simulated or externally reviewed.",
   "blockers": [
-    "The manuscript's 37 weighted onset and 40 small literal full-chain verification and wider priority audit remain open. Readiness B."
+    "The surviving magnetic weight, shrinking-shell time budget, ambient exterior covariance and physical inverse-5/2 moment remain open."
   ],
-  "next_step": "Independently reconstruct and replay the actual link/corner maps in the 37 weighted onset cases using the original literal powers.",
+  "next_step": "Seek an actual connected long-time estimate for the surviving magnetic term or show a source-weighted obstruction using the same original-period Wilson state.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-IDEAL-PRIORITY-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-priority-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-quadratic-moving-shell-debit.md",
+    "continuation/verify-wilson-quadratic-moving-shell-debit-2026-12-15.mjs"
   ]
 }
