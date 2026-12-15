@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T16:00:55.482Z",
-  "finished_utc": "2026-12-15T16:04:25.254Z",
-  "base_commit": "e989b564e61e4baaa4989267e62235f13282c01c",
-  "disposition": "advance",
-  "priority": "Track B Paper II: actual shifted four-spoke reassignment and noncentral chord independence",
-  "summary": "Personally reconstructed corner lifting, integral merged residue projection and polynomial descent of mixed cells. With the previously verified bracket cancellation this proves independence of the two chord images; powered central onset is separate.",
-  "verification": "Characteristic-zero proof; exact grade/corner/shift checks, 1,798 determinant and residue tests, 5,298 merged jets and 78 negative split-pole controls.",
+  "started_utc": "2026-12-15T16:16:11.434Z",
+  "finished_utc": "2026-12-15T16:18:39.863Z",
+  "base_commit": "40c7cbb3cbd5d5c442f4489c04e5ed566a71fa63",
+  "disposition": "falsified",
+  "priority": "C/D1: exact finite-regulator test of universal electric/magnetic cancellation by diagonal retiming",
+  "summary": "In the entire physical Hilbert space of an open SU(2) Wilson square, for every positive temporal and nonzero spatial coupling, a nonzero combination of the complete action derivatives has nonzero strict positive-frequency weight at its original period. An energy-diagonal correction cannot cancel it. No physical-scale suppression is established.",
+  "verification": "Exact bounded commutator and Bessel asymptotics; independent numerical Haar quadrature, 600 congruence entries, 72 asymptotic checks and 12 zero-coupling controls.",
   "blockers": [
-    "Independent reconstruction of powered central onset and complete theorem/priority audit.",
-    "No physical mass-gap inference."
+    "The result concerns exact finite-regulator stationarity, not compact physical-scale infrared control.",
+    "Absolute low-band weight of the complete calibrated observable, exterior covariance and inverse-5/2 moment remain open."
   ],
-  "next_step": "On Track B referee the powered central onset with the full caps; Track A prioritizes the real low-energy signed Wilson response.",
+  "next_step": "Pivot away from global diagonal retiming to a source-specific absolute bound or genuinely low-band cancellation for the full marked body at fixed physical separation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SHIFTED-FOUR-SPOKE-REASSIGNMENT-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-shifted-reassignment-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-one-plaquette-retiming-obstruction.md",
+    "continuation/verify-wilson-one-plaquette-retiming-2026-12-15.mjs"
   ]
 }
