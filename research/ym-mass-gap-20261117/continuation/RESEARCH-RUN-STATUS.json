@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T15:15:26.462Z",
-  "finished_utc": "2026-12-15T15:17:50.123Z",
-  "base_commit": "0f9f498266908b117e366d92c38ca78d4e469bb9",
+  "started_utc": "2026-12-15T15:31:06.302Z",
+  "finished_utc": "2026-12-15T15:33:54.171Z",
+  "base_commit": "f26c3d7032412e9fc820fb97bf3bb05981dd951e",
   "disposition": "advance",
-  "priority": "Track B2: independently reconstruct Paper II's real mixed-divisor cancellation",
-  "summary": "Verified the final bounded-grade contraction of the actual four powered brackets, via exact polynomial relation lifting; exhibited explicit invariant torsion outside the admitted caps.",
-  "verification": "Canonical field jets plus degree-proof lifting and exact evaluation kernel; 100224 grades, 1208768 shifted cases and exact non-saturation witnesses. Compared reduced edge ideal and distributivity precedents.",
+  "priority": "Track A D1: quantitative finite-deformation shell certificate on the actual Wilson quantum transfer",
+  "summary": "Bounded positive true oriented Wilson shell weights by a concrete bandpassed difference of original-period heat amplitudes, with all hot energies and an explicit finite-perturbation error.",
+  "verification": "Analytic Schatten/Duhamel proof, exact shell lower and time support; 100 thermal weight, 400 symmetric difference, 1001 filter, and 20 exact scale checks.",
   "blockers": [
-    "Preceding shifted four-spoke reassignment and full central onset still require complete separate review.",
-    "Originality and external review not established; readiness B."
+    "The bandpassed response still needs an interacting bound at growing physical times.",
+    "Bounded rest magnetic source does not identify the full moving electric/magnetic continuum stress or dense physical gap."
   ],
-  "next_step": "Return to the calibrated physical source on Track A; next Paper II pass reconstruct the preceding shifted reassignment.",
+  "next_step": "Bound the genuine bandpassed response or supply a sourced obstruction; do not repeat hot crossing grids.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MIXED-DIVISOR-CANCELLATION-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-mixed-divisor-cancellation-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-half-heat-shell-certificate.md",
+    "continuation/verify-wilson-half-heat-shell-certificate-2026-12-15.mjs"
   ]
 }
