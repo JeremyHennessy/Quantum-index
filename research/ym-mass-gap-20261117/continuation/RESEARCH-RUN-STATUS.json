@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T14:30:55.910Z",
-  "finished_utc": "2026-12-15T14:33:17.726Z",
-  "base_commit": "4aac3f143d3dc833a0696f19920a9cc3c944e454",
+  "started_utc": "2026-12-15T14:45:45.324Z",
+  "finished_utc": "2026-12-15T14:47:44.704Z",
+  "base_commit": "30186d1f87cbb6d5ef690edc0f7ba177356fe211",
   "disposition": "advance",
-  "priority": "Track A C/D1: mixed local resonance anti-concentration and first interior exit",
-  "summary": "Established an actual common-normal-form O(hg) bound for overlapping cubic and lower-order detunings, and O(z²) first interior guard exit while marked on the cubic clock.",
-  "verification": "1,922 exact shape checks including failed opposite-only geometry and successful nonplanar corner witnesses; analytical joint Gauss Gaussian, Liouville transport, and one-sided time-grid checks.",
+  "priority": "Track A C/D1: remove outer primary crossing guards without deleting mixed Wilson dynamics",
+  "summary": "Constructed an exact compact core-only first generator and full mixed second correction, preserving cubic marked drift and sheet rarity through outer primary zero crossings.",
+  "verification": "Analytic support and invariant cutoff proof; original Gibbs transport; 179712 exact face-character checks and an independent two-rotor obstruction to dropping the mixed bracket.",
   "blockers": [
-    "No bound on outer-collar exits, unguarded initial trajectories, migration, absolute physical inverse moment or mass gap."
+    "Secondary exterior-leg crossings, bad starts, length exits and returns remain unpaid.",
+    "No inference to the physical inverse-5/2 moment or dense threshold."
   ],
-  "next_step": "Account for transport through the unguarded outer collar without expanding the guard indefinitely. Seek a source-weighted exterior estimate that survives an actual lower-mode interaction.",
+  "next_step": "Charge secondary crossings with exterior legs using the actual signed source, or pivot to the calibrated quantum source on repeated obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-mixed-guard-crossings.md",
-    "continuation/verify-wilson-hot-mixed-guard-crossings-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-core-only-guard.md",
+    "continuation/verify-wilson-hot-core-only-guard-2026-12-15.mjs"
   ]
 }
