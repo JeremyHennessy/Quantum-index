@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T18:59:30.003Z",
-  "finished_utc": "2026-12-15T19:02:45.984Z",
-  "base_commit": "d0b95038fdecea4f2594df02f69c3f1d39528942",
-  "disposition": "falsified",
-  "priority": "D1 / unsubtracted moving Wilson magnetic soft-shell mechanism",
-  "summary": "Computed the actual connected Wilson magnetic vertex on the intact first physical shell and an explicit nonzero soft thermal line. Uniform inverse-fifth control of the unsubtracted magnetic signal fails on the stated homogeneous strong-electric sequence; the line is spacelike, so this does not rule out a timelike or physical-limit bound.",
-  "verification": "Analytical Haar/Casimir, exact polar parity and normalized Gibbs argument; independent degree-four Haar cubature (576 crossed probes), 273 lattice incidences, 504 local denominator checks and 142 phase/fiber checks.",
+  "started_utc": "2026-12-15T19:14:29.336Z",
+  "finished_utc": "2026-12-15T19:17:29.078Z",
+  "base_commit": "da8b18a0530ccbf02e107b148f1f0eb428237759",
+  "disposition": "advance",
+  "priority": "C/D1 / uniform signed rest-shell weight in the ordered compact Wilson Hamiltonian",
+  "summary": "Proved a volume- and period-uniform upper bound Cg^5/eta for the full normalized signed positive commutator shell at rest, g^2<=eta<=g, with no cutoff on common physical energies or electric labels.",
+  "verification": "Analytic locality, signed cohomology and exact positive spectral comparison; 31 exact finite matrix reconstructions with retained-block and sign controls and 11 exponent checks.",
   "blockers": [
-    "The actual calibrated timelike low-energy Wilson stress, continuum normalization and inverse-5/2 moment remain unpaid. A restricted magnetic counterexample is not a physical spectral threshold."
+    "The bound concerns the ordered strong-electric Wilson regime at rest and loses at fixed g below the admitted window; physical normalization and the required continuum inverse moment remain open."
   ],
-  "next_step": "Use the true signed source and restrict to timelike windows before attempting a bound; do not demand the known unsubtracted spacelike thermal background vanish.",
+  "next_step": "Seek a Wilson-specific frequency estimate on the surviving electric-diagonal source J before frequency division; do not simply increase the order of the normal form.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-magnetic-connected-soft-line.md",
-    "continuation/verify-wilson-magnetic-connected-soft-line-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-uncut-submagnetic-rest-bound.md",
+    "continuation/verify-wilson-uncut-submagnetic-rest-bound-2026-12-15.mjs"
   ]
 }
