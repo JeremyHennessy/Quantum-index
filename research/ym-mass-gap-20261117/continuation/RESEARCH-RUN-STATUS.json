@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T05:30:45.021Z",
-  "finished_utc": "2026-12-15T05:33:20.886Z",
-  "base_commit": "a6f7c268bbbf8c0b3b677ff8604bc9bc28048414",
+  "started_utc": "2026-12-15T05:44:58.104Z",
+  "finished_utc": "2026-12-15T05:46:31.779Z",
+  "base_commit": "f4af229362c72d2779f5a50c8512b6b8e0b71fb1",
   "disposition": "advance",
-  "priority": "Track B: certify the exact characteristic-zero first enlargement and its symmetry",
-  "summary": "The first enlarged cutoff has exactly 22 total relation defects in the admissible tuple, with dimensions 1/5/6/10 in the four sectors; the alternative placement has 28.",
-  "verification": "Exact sparse fraction-free integer ranks, independent residual weight dimensions, characteristic-zero higher ranks, and signed symmetry trace comparison.",
+  "priority": "Track A C/D1: remove the volume debit from the first Gaussian chaos of the actual retained Wilson force",
+  "summary": "Four actual Gauss loops and conditional Gaussian differentiation bound the first retained odd chaos by C|z|^5 per square-root volume, uniformly in volume in the ordered hot regulator.",
+  "verification": "Exact return-loop projection and Haar domination; 1,536 edge stars, determinant-moment and endpoint controls, independent Gaussian projection identities, preserved true interacting frequency identity.",
   "blockers": [
-    "Degree-specific originality and full external review remain open. This does not affect the approved literal cutoff or physical mass-gap obligations."
+    "Higher odd chaoses, the even retained response, fixed-interaction normalized infrared and inverse-5/2 moment remain open."
   ],
-  "next_step": "Return to the exact original-source connected physical estimate; keep the finite first-cutoff limitation as a manuscript check, not a new research silo.",
+  "next_step": "Test an actual connected bound for the residual odd force or use a source-specific cancellation; do not infer it from the paid first chaos.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-FIRST-ENLARGEMENT-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-exact-first-enlargement-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-odd-linear-chaos.md",
+    "continuation/verify-wilson-hot-odd-linear-chaos-2026-12-15.mjs"
   ]
 }
