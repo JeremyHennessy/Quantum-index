@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T07:45:41.388Z",
-  "finished_utc": "2026-12-15T07:47:31.279Z",
-  "base_commit": "7982c28f9a8ab2eb83b75a894c206162b54f657c",
+  "started_utc": "2026-12-15T07:59:57.771Z",
+  "finished_utc": "2026-12-15T08:01:47.484Z",
+  "base_commit": "6fe2b7316e336a3d709fdaa82396cd198b7240ef",
   "disposition": "advance",
-  "priority": "Track A C/D1: quantitative control of the exact coherent posterior obstruction",
-  "summary": "Paid actual compact radial draw, full Gauss rank loss, and small momentum-axis events, obtaining a logarithmic directional derivative upper instead of the possible inverse-linear score on the fixed-torus coherent ray.",
-  "verification": "Quantified subspace/conditional Gaussian estimates and eight independent loop small-ball bounds; 180 edge couplings, 551 rate scaling checks and 16 scalar integrals.",
+  "priority": "Track B2: resolve the exceptional slopes and unequal collision orders of the actual shared-leaf manuscript chart",
+  "summary": "Proved exact weighted determinantal divisors with adaptive Hermite pivots, covering all genuine three-leaf DVR collisions with a separated fourth line; found an exact failure of a fixed maximal-order tie choice.",
+  "verification": "Characteristic-zero or sufficiently large residue characteristic proof via layerwise row assignment and Hermite nullspace duality; 344 independent truncated-map tests in 24 full layouts. No external referee.",
   "blockers": [
-    "Volume-dependent bound for a particular coherent ray; no fixed-physical-scale dual, absolute low-Bohr estimate or inverse-5/2 moment."
+    "No powered-ideal contraction in the ambient ring, larger rank range, or originality certification; Track A mass-gap obligations unchanged."
   ],
-  "next_step": "Transfer source-sensitive axis and charged projector control to a genuinely local physical dual test; a further fixed-ray optimization alone is not useful.",
+  "next_step": "Return to Track A on the actual local physical dual bound; retain the valued factors as a Paper II chart certificate, not an ambient conclusion.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-coherent-tail-rate.md",
-    "continuation/verify-wilson-hot-coherent-tail-rate-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-VALUED-JET-SMITH-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-valued-jet-smith-2026-12-15.mjs"
   ]
 }
