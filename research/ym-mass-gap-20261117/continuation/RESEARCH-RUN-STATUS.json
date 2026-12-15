@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-14T23:45:06Z",
-  "finished_utc": "2026-12-14T23:51:48Z",
-  "base_commit": "d7ec3cd8a61f3c3fd8e26122ba0a07c91820cdcf",
+  "started_utc": "2026-12-15T00:00:38Z",
+  "finished_utc": "2026-12-15T00:03:25Z",
+  "base_commit": "07e55358c31e9a9400e1effcb3d9148f0da2718c",
   "disposition": "advance",
-  "priority": "Track B2, independent powered central onset and priority audit",
-  "summary": "Verified both powered charts for all 37 later omitted cases with exact full ranks 18043 and 19711. Proved constant rank for transverse d and an explicit collinear failure.",
-  "verification": "Literal bracket multiplication and directional derivatives in prime 251, four sectors, plus independent q=3 unsplit; compared reduced graph geometry and Lefschetz multiplication. Internal review only.",
+  "priority": "Track A D1, unweighted complete signed moving packets in the actual hot clock",
+  "summary": "Proved an order-one zero-inclusive shrinking-window lower on an L^(3/4)-dimensional nonzero-momentum space on a common good coupling set. The lower survives removing static configuration fields. A fixed z outside a quantitative exceptional set works along a subsequence.",
+  "verification": "Checked periodic orthogonal cycle packing, 141 independent Fourier stencil comparisons, exact pressure and spectral cut controls, and original-source current and phase normalization. No empirical or external review claim.",
   "blockers": [
-    "Hereditary link-relation assembly and full scientific priority remain unresolved; frozen manuscript and readiness B unchanged."
+    "The whole moving time-invariant block is not controlled; hot frequencies collapse physically and the theorem is not a positive Bohr lower or inverse moment."
   ],
-  "next_step": "Independently reconstruct the hereditary local link identities and global assembly.",
+  "next_step": "Separate genuine moving zero modes from positive Bohr weight using the original current and a calibrated signed observable, without an ergodicity assumption.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-LITERAL-POWERED-ONSET-REFEREE-2026-12-14.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-literal-powered-replay-2026-12-14.mjs",
-    "continuation/manuscript-partial-color/paper-ii-literal-powered-replay-251-2026-12-14.json"
+    "continuation/2026-12-15-wilson-hot-moving-signed-window.md",
+    "continuation/verify-wilson-hot-moving-signed-window-2026-12-15.mjs"
   ]
 }
