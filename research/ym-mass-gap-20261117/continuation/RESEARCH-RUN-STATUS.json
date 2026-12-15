@@ -1,23 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T19:29:33.815Z",
-  "finished_utc": "2026-12-15T19:43:36.778Z",
-  "base_commit": "9ba35b66ec230e81b138d45c58dae8b20be786ee",
+  "started_utc": "2026-12-15T19:44:43.584Z",
+  "finished_utc": "2026-12-15T19:47:58.565Z",
+  "base_commit": "6412f7b4ccbc26ad2a288114f59f0ea79f860269",
   "disposition": "advance",
-  "priority": "Track B / Paper II exact weighted rank-one finite exceptions",
-  "summary": "Independently assembled and reproduced all 37 enlarged powered rank-one cases with 19,711 columns in 148 actual character blocks. Closed the incomplete split replay while preserving analytic and priority limitations.",
-  "verification": "Literal derivative recurrence mod 65521 and independent closed-binomial coefficients mod 32749 agree case by case; independent fixed-point trace formulas certify all 148 domain dimensions. Wrong center character kills the image in 28 odd cases, involving 15,378 columns. Alternate chart independently reproduced all 40 small chains (16+24), including the out-of-scope higher-cutoff modular obstruction.",
+  "priority": "C/D1 / actual Gauss thermal connected signed rest source",
+  "summary": "Proved a volume-uniform direct bound Cg^4 min(1,B eta) for the surviving original Wilson rest mark J and for the full signed source on g^5<=eta<=g, through the actual Gauss Gibbs variance and detailed balance in the dilute strong-electric region.",
+  "verification": "Schatten and vertex-Haar factorization, absolute marked cluster expansion and exact original-period spectral weights; 128 finite selected traces, 2178 exact defect-level identities, vertex/time adverse controls and 41 power checks.",
   "blockers": [
-    "Assembled independent proof referee and priority remain open. Frozen manuscript, readiness B and the physical mass-gap status are unchanged."
+    "The result requires small Bg and large B; its linear commutator decay does not pay the prescribed inverse moment, forward shrinking-shell decay, fixed-g cooling or continuum normalization."
   ],
-  "next_step": "Reconcile the analytic hereditary and powered-cut interfaces in one internally refereed standalone draft; do not enlarge cutoff. Resume direct signed Wilson source bound on the primary track.",
+  "next_step": "Seek a source-selective original-Gauss cooling or stronger real-time estimate that no longer relies on detailed balance alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FINITE-EXCEPTION-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-closed-weighted-onset-2026-12-15.mjs",
-    "continuation/manuscript-partial-color/verify-paper-ii-weighted-character-census-2026-12-15.mjs",
-    "continuation/manuscript-partial-color/FINITE-EXCEPTION-REFEREE-RESULTS-2026-12-15.json",
-    "continuation/manuscript-partial-color/PAPER-II-ALTERNATE-SMALL-CHAIN-REFEREE-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-alternate-chain-chart-2026-12-15.mjs",
-    "continuation/manuscript-partial-color/ALTERNATE-SMALL-CHAIN-RESULTS-2026-12-15.json"
+    "continuation/2026-12-15-wilson-gauss-polymer-source-shell.md",
+    "continuation/verify-wilson-gauss-polymer-source-shell-2026-12-15.mjs"
   ]
 }
