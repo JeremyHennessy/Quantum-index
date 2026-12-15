@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T08:14:54.484Z",
-  "finished_utc": "2026-12-15T08:17:03.207Z",
-  "base_commit": "0bdadcf6f74ec0901993c815e96e20afa405a34d",
+  "started_utc": "2026-12-15T08:29:47.301Z",
+  "finished_utc": "2026-12-15T08:31:53.936Z",
+  "base_commit": "68674361fc4d53c9436524f8c99756a5aaeec766",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual local compact plaquette suppression of the ultrasoft auxiliary posterior score",
-  "summary": "Four true rooted plaquette pins improve the auxiliary integrated low count by a factor d^3 and bound the expected ultrasoft posterior inverse cost by O(L^-7) per endpoint; the hard physical-current pairing is uniform in volume.",
-  "verification": "Independent compact-path telescoping, thermal return-count and Stieltjes arithmetic checks: 1,326 passed. Actual Wilson witness domination and rare configurations retained. No external refereeing.",
+  "priority": "Track A C/D1: remove the ultrasoft auxiliary derivative against arbitrary actual sharp low-band tests",
+  "summary": "The true signed retained source yields an L² force debit O(zT²/√L) when the ultrasoft auxiliary score columns are removed; no smoothness or L¹² test assumption. Resolved the actual hot generator domain on the positive chart.",
+  "verification": "Exact conditional Gaussian covariance and full-source uniform local mark envelopes; stationary pin small-ball argument avoids the singular chart along complete finite intervals. 1,508 arithmetic checks. No external referee.",
   "blockers": [
-    "Auxiliary frequencies are not physical Bohr energies; no arbitrary L2 physical low-band estimate, fixed-physical-scale source decay or inverse-5/2 moment established."
+    "The hard-column force and small positive physical frequency inverse remain unpaid; neither inverse-5/2 moment nor scalar or dense-family threshold follows."
   ],
-  "next_step": "Control the actual low physical spectral test in the new score split or use a genuine source-specific cancellation; do not tune the auxiliary exponent.",
+  "next_step": "Use genuine magnetic interaction or an exact signed source cancellation on the surviving hard-column force, keeping the actual normalized stress and band.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-auxiliary-ultrasoft.md",
-    "continuation/verify-wilson-hot-auxiliary-ultrasoft-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-sharp-auxiliary-score.md",
+    "continuation/verify-wilson-hot-sharp-auxiliary-score-2026-12-15.mjs"
   ]
 }
