@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T09:14:43.935Z",
-  "finished_utc": "2026-12-15T09:17:24.995Z",
-  "base_commit": "a6398457982c8f261678700bba3b02a12844f432",
+  "started_utc": "2026-12-15T09:30:01.435Z",
+  "finished_utc": "2026-12-15T09:32:00.585Z",
+  "base_commit": "e3a74f39b149c824d31f72c19c445cd2c3bd79b2",
   "disposition": "advance",
-  "priority": "Track A C/D1: test actual signed cancellation on precisely chosen hot resonance bands",
-  "summary": "Extended the simple-resonance Gauss chart to the entire fixed torus and used a compactly supported frequency test. The complete signed rest stress has matching squared weight z^(5/2) in every fixed positive pendulum-scale window; cancellation cannot eliminate it there.",
-  "verification": "Exact loop supports, true regular Gauss law, rotating Fourier positivity and original signed conservation identity; 26,906 independent geometry and scale checks. No external review.",
+  "priority": "Track A C/D1: genuinely narrowing Wilson overlap against the complete signed rest source",
+  "summary": "Controlled the growing slow-time interval and near-separatrix slab. Found signed weight at frequency √z/(log(1/√z))^α for any fixed 0<α<1, not just fixed positive ratios, at fixed torus.",
+  "verification": "Explicit uniform period, Fourier coefficient, exact Gibbs chart slab and Gronwall/tail bounds; 168 independent quadrature and exponent checks. No external review.",
   "blockers": [
-    "Not uniform as the band ratio tends to zero or lattice grows; does not enter u≲z or pay physical normalization and inverse-5/2 moment."
+    "Band remains above u∼z and fixed-volume; no conclusion about fixed-coupling infrared, continuum stress normalization, inverse-5/2 moment or common gap."
   ],
-  "next_step": "Test a mechanism for longer-lived neutral motion or genuinely interacting signed suppression below the pendulum scale, without extrapolating finite-time averaging.",
+  "next_step": "Pivot from finite-time near-separatrix averaging to longer-time neutral dynamics or a new signed correlation bound before the physical spectral inverse.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-flat-resonance-localization.md",
-    "continuation/verify-wilson-hot-flat-resonance-localization-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-log-shrinking-resonance.md",
+    "continuation/verify-wilson-hot-log-shrinking-resonance-2026-12-15.mjs"
   ]
 }
