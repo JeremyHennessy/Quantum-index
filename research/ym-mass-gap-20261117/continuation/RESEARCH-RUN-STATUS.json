@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T16:44:32.353Z",
-  "finished_utc": "2026-12-15T16:47:03.247Z",
-  "base_commit": "64e12c9cc48f2353804c29e960cbdabd819c59cf",
+  "started_utc": "2026-12-15T17:00:15.522Z",
+  "finished_utc": "2026-12-15T17:06:02.284Z",
+  "base_commit": "487a75dee0e5afa89554b0d8c4bbfe2371d3356c",
   "disposition": "advance",
-  "priority": "D1: multi-link interacting Wilson global retiming source",
-  "summary": "Extended the full signed finite-step retiming bound to the actual gauge-invariant interacting lattice, paying amplitude O(a M^2) for aM bounded. The joint electric product has a volume-independent quadratic defect, and the thermal argument uses only a bounded relative trace shift.",
-  "verification": "Complete compact-transfer proof; 130 product enumerations, six collective product contrasts, and 12 exact noncommuting algebra checks; no external referee.",
+  "priority": "Track B2: powered central onset on the literal eleven-cut family",
+  "summary": "Reconstructed detection in the two powered local rings and the analytic middle-strip binomial inversion. A parity argument proves the antisymmetric sector one row earlier, covering 410 columns across 11 boundary cases analytically.",
+  "verification": "Characteristic-zero argument; independent 42-block parity-split check of 2,993 columns modulo 32749 and 6,690 interval checks. Separate finite weighted-onset and small-chain assembly remains to review.",
   "blockers": [
-    "Global conserved clock is not the calibrated spatial stress trace.",
-    "Spatial refinement, normalized exterior covariance, inverse-5/2 moment and common threshold remain unpaid."
+    "No external priority adjudication; manuscript readiness remains B.",
+    "The larger cutoffs and common mass threshold are not covered."
   ],
-  "next_step": "Use the real Wilson local energy current to test the spatially modulated retiming component while retaining the unbalanced normalized scalar response.",
+  "next_step": "Compare the literal filtered complex against the closest primary theorem on bracket-ideal exactness; separately reconcile the weighted 37 cases and small full-chain assembly.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-interacting-lattice-balanced-clock.md",
-    "continuation/verify-wilson-interacting-lattice-balanced-clock-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-CENTRAL-PARITY-REFEREE-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-central-parity-2026-12-15.mjs"
   ]
 }
