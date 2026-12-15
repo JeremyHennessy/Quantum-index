@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T00:00:38Z",
-  "finished_utc": "2026-12-15T00:03:25Z",
-  "base_commit": "07e55358c31e9a9400e1effcb3d9148f0da2718c",
+  "started_utc": "2026-12-15T00:15:28Z",
+  "finished_utc": "2026-12-15T00:18:27Z",
+  "base_commit": "8ebf5c2d1028c8a4751eda180c3654df899bccd2",
   "disposition": "advance",
-  "priority": "Track A D1, unweighted complete signed moving packets in the actual hot clock",
-  "summary": "Proved an order-one zero-inclusive shrinking-window lower on an L^(3/4)-dimensional nonzero-momentum space on a common good coupling set. The lower survives removing static configuration fields. A fixed z outside a quantitative exceptional set works along a subsequence.",
-  "verification": "Checked periodic orthogonal cycle packing, 141 independent Fourier stencil comparisons, exact pressure and spectral cut controls, and original-source current and phase normalization. No empirical or external review claim.",
+  "priority": "Track A D1, genuinely positive broad signed Wilson frequency band",
+  "summary": "Constructed actual witness axes, an exact conditional sign dual, and volume-uniform full-flow sign-influence bounds proving nonzero original magnetic and broad signed positive-band mass when z is below order delta^(5/2).",
+  "verification": "432 periodic private-edge checks, 8 simple resonance slices, 21 right-inverse controls, 60 sign Gibbs dual identities and 8 influence sums; analytically reconstructed both actual law and spectral comparison.",
   "blockers": [
-    "The whole moving time-invariant block is not controlled; hot frequencies collapse physically and the theorem is not a positive Bohr lower or inverse moment."
+    "The band misses the deep fixed-positive-z moving window, does not upper-bound the plateau, and collapses in physical time. No physical inverse moment or common threshold."
   ],
-  "next_step": "Separate genuine moving zero modes from positive Bohr weight using the original current and a calibrated signed observable, without an ergodicity assumption.",
+  "next_step": "Test whether a fixed-positive-z correlated magnetic argument can distinguish genuine inelastic soft weight from the full moving plateau.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-moving-signed-window.md",
-    "continuation/verify-wilson-hot-moving-signed-window-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-positive-penumbra.md",
+    "continuation/verify-wilson-hot-positive-penumbra-2026-12-15.mjs"
   ]
 }
