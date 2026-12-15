@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T14:16:27.369Z",
-  "finished_utc": "2026-12-15T14:18:28.709Z",
-  "base_commit": "ed68b3cf8dbd2591ad8c4e664a25d6764e4b834d",
+  "started_utc": "2026-12-15T14:30:55.910Z",
+  "finished_utc": "2026-12-15T14:33:17.726Z",
+  "base_commit": "4aac3f143d3dc833a0696f19920a9cc3c944e454",
   "disposition": "advance",
-  "priority": "Track B Paper I: one fixed smooth original-field L8 counterexample",
-  "summary": "Constructed one bounded smooth gauge-invariant mark that retains the full known p=8 endpoint loss along a coupling sequence. Paid transfer between moving Gibbs measures using annular support, subexponential own norm and exponential prior norms.",
-  "verification": "576 future-tail checks, 324 smoothness weight checks, and three exact exponent-volume fixtures; analytic diagonal proof and prior art comparison. No external review.",
+  "priority": "Track A C/D1: mixed local resonance anti-concentration and first interior exit",
+  "summary": "Established an actual common-normal-form O(hg) bound for overlapping cubic and lower-order detunings, and O(z²) first interior guard exit while marked on the cubic clock.",
+  "verification": "1,922 exact shape checks including failed opposite-only geometry and successful nonplanar corner witnesses; analytical joint Gauss Gaussian, Liouville transport, and one-sided time-grid checks.",
   "blockers": [
-    "Fixed indicator or simple local mark at the endpoint, optimal p above 8, volume-uniformity, scientific priority and mass gap remain open."
+    "No bound on outer-collar exits, unguarded initial trajectories, migration, absolute physical inverse moment or mass gap."
   ],
-  "next_step": "Return to Track A guard-crossing dynamics and corrected-network source weights. On Track B independently examine the fixed smooth obstruction and compare precise norm hypotheses against prior truncation literature.",
+  "next_step": "Account for transport through the unguarded outer collar without expanding the guard indefinitely. Seek a source-weighted exterior estimate that survives an actual lower-mode interaction.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-FIXED-SMOOTH-ENDPOINT-MARK-2026-12-15.md",
-    "continuation/manuscript-partial-color/verify-paper-i-fixed-smooth-endpoint-mark-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-mixed-guard-crossings.md",
+    "continuation/verify-wilson-hot-mixed-guard-crossings-2026-12-15.mjs"
   ]
 }
