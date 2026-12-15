@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T03:29:26Z",
-  "finished_utc": "2026-12-15T03:30:55Z",
-  "base_commit": "8c571fa345d3ed1815d3b3e85d336f2d294566cc",
+  "started_utc": "2026-12-15T03:44:23.330Z",
+  "finished_utc": "2026-12-15T03:45:54.758Z",
+  "base_commit": "960155959e4e6cbcee90374cec1569d1df96301e",
   "disposition": "advance",
-  "priority": "Track A C/D1: sharpen angular gradient cost and pay the retained odd contribution of the actual source identity",
-  "summary": "Three compact Gauss loops give averaged inverse length moments below order three. This removes the cutoff and absolute-gradient loss for the full retained odd derivative and bounds its contribution on an actual strict interacting frequency band.",
-  "verification": "Exact Gauss spans and Gaussian inequalities, real conditional compact Haar comparison and six radial endpoints, all-orders rooted expansion, 1536 link stars, 256 determinant checks and the third-axis integral.",
+  "priority": "Track A C/D1: actual even torque and noncircular cancellation",
+  "summary": "The genuine regular second-order angular drift is a spatial pair flux plus an exact resonance-excision defect; flat weights cancel the first term.",
+  "verification": "Actual Gauss Poisson brackets and harmonic supports; Jacobi checked by 64 exact dyadic cutoff/profile combinations with a noncommuting slow pair.",
   "blockers": [
-    "Even magnetic torque, exterior position covariance, physical normalization, fixed-coupling near-zero dynamics and the inverse-5/2 moment remain open."
+    "The true near-resonance defects, correlated position means, source normalization and inverse-5/2 moment remain open."
   ],
-  "next_step": "Target the even same-face magnetic resolvent contribution or a real normalized source cancellation; no further odd static optimization.",
+  "next_step": "Control the defect inside the original signed spectral projection, without discarding near resonances.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-three-cycle-angular-gradient.md",
-    "continuation/verify-wilson-hot-three-cycle-angular-gradient-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-even-torque-pair-flux.md",
+    "continuation/verify-wilson-hot-even-torque-pair-flux-2026-12-15.mjs"
   ]
 }
