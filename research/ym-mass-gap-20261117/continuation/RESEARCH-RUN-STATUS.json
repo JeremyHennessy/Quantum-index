@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T11:15:53.504Z",
-  "finished_utc": "2026-12-15T11:17:57.511Z",
-  "base_commit": "25689cbac12e47ea34a8a9b7fe58046382f98e3c",
+  "started_utc": "2026-12-15T11:30:37.271Z",
+  "finished_utc": "2026-12-15T11:33:19.310Z",
+  "base_commit": "a25f78093effcd45f7e03503f282759c2486fef9",
   "disposition": "advance",
-  "priority": "Track A C/D1: spatial-volume-uniform tail for actual hot resonance clusters",
-  "summary": "Proved an actual interacting joint linear small-ball bound for separated resonance blocks and consequently an exponential rooted simultaneous cluster-size tail through bounded slow times, with a local absolute source-weighted debit.",
-  "verification": "Exact compact loops and full Gaussian covariance; actual normalized selected-link conditional and product radial moments, then deterministic all-force Lipschitz control and rooted animal count. Reproduced 62,752 finite geometry and inequality checks. No external referee.",
+  "priority": "Track B1: exact compact SU(2) L^8 full repeated-class endpoint exclusion",
+  "summary": "At the same two-link proper-subset cuts, exact first variation cancels and a quartic-width tube gives a beta^(7/32) normalized L^(8/7) likelihood loss up to log^(7/8), refuting the claimed-scale L^8 endpoint for arbitrary norm-dual original-field marks.",
+  "verification": "Exact periodic Haar coordinate partition upper, global compact commutator reduction, noncommuting transverse tube and norm duality. 279,531 finite adjoint, action-ratio and quaternion checks. No external referee or certified priority.",
   "blockers": [
-    "No bound on recurrent serial transfer among small resonant clusters, correlated exterior means, the full physical inverse-5/2 moment or a common gap."
+    "Sharp admissible p above 8, fixed-mark endpoint failure, SO(3) endpoint extension, independent manuscript review and physical normalized stress remain open."
   ],
-  "next_step": "Test time-ordered resonant visits including returns, for an actual source-weighted expansion rather than interpreting simultaneous-cluster rarity as mixing.",
+  "next_step": "Adversarially review the rank-four holonomy partition bound and compact tube against alternate flat strata; return Track A to time-ordered neutral resonance visits.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-resonance-cluster-tail.md",
-    "continuation/verify-wilson-hot-resonance-cluster-tail-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-TWO-LINK-ENDPOINT-TUBE-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-i-two-link-endpoint-tube-2026-12-15.mjs"
   ]
 }
