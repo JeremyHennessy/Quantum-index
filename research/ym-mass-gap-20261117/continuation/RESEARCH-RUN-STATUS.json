@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T13:30:40.977Z",
-  "finished_utc": "2026-12-15T13:32:40.877Z",
-  "base_commit": "bd5889d22610cb3788ddf050bdbbc4599cf8f921",
+  "started_utc": "2026-12-15T13:44:32.634Z",
+  "finished_utc": "2026-12-15T13:47:32.683Z",
+  "base_commit": "412f7529e2d762d9ea1587b73caf6466390de4f7",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual shared-link cubic Wilson dynamics and two collective windows",
-  "summary": "Verified two cubic strips couple at z^(-3/2) with distinct collective windows, finite exchange and squared full signed spectral weights at least c z⁹ on the fixed torus; all lower detunings guarded.",
-  "verification": "2,777,088 lower-order integer signatures, 625 exact norm checks, independent rank, Gram and stable-mode calculations; analytic signed tail and true spectral proof. No external referee.",
+  "priority": "Track A C/D1: volume-uniform actual Gaussian Gauss price for overlapping cubic sheets",
+  "summary": "Proved a near-one-width per strip bound for densely overlapping bare cubic detunings in one oriented plane, with correlated witnesses and a true rooted time-grid tail. No separated-mode independence is needed.",
+  "verification": "125,312 exact triangular edge checks, 235,382 shared incidences, 180 cut selections, and four wrapped degree checks; conditional Gaussian and magnetic/radial angular proof.",
   "blockers": [
-    "No volume-uniform cubic-network upper, physical inverse-5/2 moment, or dense mass threshold."
+    "No controlled pushforward for corrected detunings, multi-orientation network upper, physical inverse-5/2 moment or gap."
   ],
-  "next_step": "Price actual overlapping cubic detuning networks via Gaussian Gauss witnesses, and examine structurally dependent composite supports. A fixed finite network is not an infrared upper.",
+  "next_step": "Test a volume-local canonical pushforward or a quantitative density theorem for the corrected detunings; the O(z) shift cannot be ignored on cubic-width events.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-coupled-cubic-strips.md",
-    "continuation/verify-wilson-hot-coupled-cubic-strips-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-cubic-sheet-tail.md",
+    "continuation/verify-wilson-hot-cubic-sheet-tail-2026-12-15.mjs"
   ]
 }
