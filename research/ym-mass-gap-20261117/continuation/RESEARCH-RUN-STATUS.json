@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T21:44:42.096Z",
-  "finished_utc": "2026-12-15T21:46:55.385Z",
-  "base_commit": "b80e473215a969848cf6f5f2c90bee42ff3dac3e",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / same-source weak Wilson nonzero-momentum response",
-  "summary": "Extended the actual coupling-averaged O(eta) commutator-shell bound to a nonzero cell cone |k|≲b_plus^(-5/2) eta³ without changing the homogeneous interacting Gibbs state or using a gap. Two-probe Gibbs bounds and parity compare complete S(k) directly with complete S(0).",
-  "verification": "Original local fourth moments, full finite-regulator commutator and quadratic phase comparison. Independent 663 two-probe cutoff, 676 torus count, 32 exact parity and 2697 rational cone checks.",
+  "started_utc": "2026-12-15T22:00:16.425Z",
+  "finished_utc": "2026-12-15T22:03:38.032Z",
+  "base_commit": "dfa5c29e3fad323476db27a561ab83702be6e582",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / full Wilson energy-current conservation obstruction",
+  "summary": "The summed Wilson energy current's magnetic torque cancels identically at quadratic tangent order, but is nonzero at cubic order on a three-link physical configuration; exact value 2b sin³(t)(cos(t)-sin(t)). Thus linearized cancellation cannot supply exact current conservation on a wider physical cone.",
+  "verification": "True opposite-edge decomposition, Fourier tangent cancellation, full compact polynomial at four torus sizes, independent cubic jet, and 816 separate tangent arithmetic controls.",
   "blockers": [
-    "The cone collapses relative to physical timelike momenta and in fixed physical volume may contain no nonzero spatial lattice mode. Coupling-trajectory concentration, source calibration and continuum inverse moment remain open."
+    "The cubic witness proves operator nonconservation, not a thermal spectral floor or physical scaling bound. Actual separated source-weighted torque remains unpaid."
   ],
-  "next_step": "Seek an interacting, stress-specific improvement to the space-time sum that reaches physical momenta, not a cosmetic refinement of the collapsing cell cone.",
+  "next_step": "Pivot from a second exact continuity identity to gauge-covariant control of the surviving torque or actual magnetic response, including coherent and exceptional fields.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-weak-moving-coupling-average.md",
-    "continuation/verify-wilson-weak-moving-coupling-average-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-total-current-torque.md",
+    "continuation/verify-wilson-total-current-torque-2026-12-15.mjs"
   ]
 }
