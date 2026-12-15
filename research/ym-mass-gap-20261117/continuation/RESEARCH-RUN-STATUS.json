@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T07:14:49.264Z",
-  "finished_utc": "2026-12-15T07:16:35.449Z",
-  "base_commit": "412793af7d4363312a9415f31f196d9ec70c1f90",
+  "started_utc": "2026-12-15T07:29:36.262Z",
+  "finished_utc": "2026-12-15T07:31:29.811Z",
+  "base_commit": "ec4c8c139e95cfa0fbb9acb19b69839e069112cd",
   "disposition": "advance",
-  "priority": "Track A C/D1: uncapped joint link response of the actual posterior retained signed stress",
-  "summary": "Proved a volume-uniform all-link weighted score estimate for the retained posterior and falsified its general unweighted pointwise replacement on coherent actual compact Wilson links.",
-  "verification": "Conditional Gaussian fourth moment and simultaneous gradient duality; actual joint radial moments; coherent Fourier-block counterexample; 192 score/frame and 15 compact constant-mode checks.",
+  "priority": "Track A C/D1: actual signed stress on the coherent posterior-score obstruction",
+  "summary": "Proved the actual retained stress has a common-radius limit with the correct rank-one Gauss correction; its conditional variance vanishes and the scaled score cancels on the coherent three-axis ray.",
+  "verification": "Exact compact link radius density and independent charged incidence rank reconstruction; six periodic charts, twelve nonflat projection checks and five radial draws. No external referee.",
   "blockers": [
-    "No estimate on the complete low physical projection or inverse-5/2 moment; the signed source-specific overlap with the coherent score is not yet controlled."
+    "No quantitative rate, volume uniformity, full low physical projection, or inverse-5/2 moment."
   ],
-  "next_step": "Test cancellation of the actual signed Gaussian second-chaos coefficients in the coherent directions or construct an actual physical dual test in the weighted norm.",
+  "next_step": "Try a quantitative source-sensitive uniform bound near reducible regions or identify the obstruction beyond the constant ray; retain the charged rank loss and the physical dual test.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-posterior-score.md",
-    "continuation/verify-wilson-hot-posterior-score-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-coherent-tail-cancellation.md",
+    "continuation/verify-wilson-hot-coherent-tail-2026-12-15.mjs"
   ]
 }
