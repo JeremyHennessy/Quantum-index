@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T17:45:04.574Z",
-  "finished_utc": "2026-12-15T17:46:57.074Z",
-  "base_commit": "6e48b1de8d3b370dbe254fea376cd5571da74816",
-  "disposition": "falsified",
-  "priority": "D1 / moving finite-period thermal spectral weight",
-  "summary": "Exact strictly positive-frequency scattering densities give linear forward and quadratic commutator shell mass in signed transverse Maxwell and massive relativistic controls at fixed nonzero momentum. Their explicit Boltzmann coefficient gives sharp logarithmic cooling thresholds for the inverse-weighted comparator. This does not settle the fixed-period Wilson source or identify the physical trace spectral measure.",
-  "verification": "Internal independent threshold bisection (60), thermal quadrature (180), zero-frequency limits (180), and transverse-polarization contractions (40) passed. Exact compact Wilson bounds and external review not claimed.",
+  "started_utc": "2026-12-15T17:59:28.612Z",
+  "finished_utc": "2026-12-15T18:01:34.948Z",
+  "base_commit": "c2a3255d14bcfd8da615cc53da11d57eefea3f2c",
+  "disposition": "advance",
+  "priority": "Track B / Paper II theorem-level priority",
+  "summary": "Separated the known distributive resolution and classical binary inverse system from the asserted literal eleven-cut splitting. Proved the radical, graph and ambient multidegree cannot establish that splitting: a genuine same-radical star has exact first-relation defect 2 versus 0 under two exponent choices.",
+  "verification": "Primary theorem comparison and independent exact BigInt elimination in 22,148 binary strands; no external review, no worldwide priority claim, and no new reconstruction of the weighted or small full chains.",
   "blockers": [
-    "Actual normalized Wilson excited-to-excited low-frequency weight, correlated exterior means, and the inverse-5/2 moment remain unpaid."
+    "The manuscript's 37 weighted onset and 40 small literal full-chain verification and wider priority audit remain open. Readiness B."
   ],
-  "next_step": "Attempt a Wilson-specific, local source-weighted bound on the doubly excited spectral term at fixed physical momentum without using a globally small thermal trace or changing the period.",
+  "next_step": "Independently reconstruct and replay the actual link/corner maps in the 37 weighted onset cases using the original literal powers.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-moving-thermal-soft-floor.md",
-    "continuation/verify-wilson-moving-thermal-soft-floor-2026-12-15.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-IDEAL-PRIORITY-2026-12-15.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-priority-2026-12-15.mjs"
   ]
 }
