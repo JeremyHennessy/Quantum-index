@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T16:29:44.957Z",
-  "finished_utc": "2026-12-15T16:33:26.350Z",
-  "base_commit": "ccebdcd9c77b80bba967a8069e809319214ac3dc",
+  "started_utc": "2026-12-15T16:44:32.353Z",
+  "finished_utc": "2026-12-15T16:47:03.247Z",
+  "base_commit": "64e12c9cc48f2353804c29e960cbdabd819c59cf",
   "disposition": "advance",
-  "priority": "D1: source-specific finite-time-mesh cancellation for the genuine balanced Wilson rotor",
-  "summary": "A representation-uniform quadratic temporal defect and a relative shift bound give O(a) original-period Gibbs error for the full balanced electric-plus-magnetic mark against the exact energy-diagonal comparison. Strict nonstatic covariance costs O(a²) at all physical time separations on this fixed anisotropic rotor.",
-  "verification": "All-representation analytic proof; 1,254 quadratic defects, 1,254 shift checks, and 12 whole-source refinements with two truncations and a nonzero mismatch control. Internal verification only.",
+  "priority": "D1: multi-link interacting Wilson global retiming source",
+  "summary": "Extended the full signed finite-step retiming bound to the actual gauge-invariant interacting lattice, paying amplitude O(a M^2) for aM bounded. The joint electric product has a volume-independent quadratic defect, and the thermal argument uses only a bounded relative trace shift.",
+  "verification": "Complete compact-transfer proof; 130 product enumerations, six collective product contrasts, and 12 exact noncommuting algebra checks; no external referee.",
   "blockers": [
-    "Actual isotropic continuously refined source, physically normalized exterior means and inverse-5/2 moment remain open.",
-    "No volume-uniform estimate or common positive mass threshold."
+    "Global conserved clock is not the calibrated spatial stress trace.",
+    "Spatial refinement, normalized exterior covariance, inverse-5/2 moment and common threshold remain unpaid."
   ],
-  "next_step": "Identify any real retiming component of the calibrated distributed Wilson stress; keep the unbalanced remainder and exterior covariance before attacking the positive low-energy band.",
+  "next_step": "Use the real Wilson local energy current to test the spatially modulated retiming component while retaining the unbalanced normalized scalar response.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-rotor-balanced-native-rate.md",
-    "continuation/verify-wilson-rotor-balanced-native-rate-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-interacting-lattice-balanced-clock.md",
+    "continuation/verify-wilson-interacting-lattice-balanced-clock-2026-12-15.mjs"
   ]
 }
