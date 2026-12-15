@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T13:44:32.634Z",
-  "finished_utc": "2026-12-15T13:47:32.683Z",
-  "base_commit": "412f7529e2d762d9ea1587b73caf6466390de4f7",
+  "started_utc": "2026-12-15T14:00:17.888Z",
+  "finished_utc": "2026-12-15T14:02:13.248Z",
+  "base_commit": "dae4989adfb2d9fa095147eedba9ddccfca9e7d2",
   "disposition": "advance",
-  "priority": "Track A C/D1: volume-uniform actual Gaussian Gauss price for overlapping cubic sheets",
-  "summary": "Proved a near-one-width per strip bound for densely overlapping bare cubic detunings in one oriented plane, with correlated witnesses and a true rooted time-grid tail. No separated-mode independence is needed.",
-  "verification": "125,312 exact triangular edge checks, 235,382 shared incidences, 180 cut selections, and four wrapped degree checks; conditional Gaussian and magnetic/radial angular proof.",
+  "priority": "Track A C/D1: exact corrected-detuning Gibbs transport and cubic guard time scale",
+  "summary": "A joint local Hamiltonian correction preserves the planar near-product width budget with density factor exp(Cmz), without broadening to O(z). Guarded corrected detunings drift at O(z³), giving a bounded grid factor on the cubic horizon.",
+  "verification": "228,096 collar incidences, 41,580 pair checks, 63 finite Jacobian-bound checks, 20 exact time debits. Analytical symplectic Gibbs and uniform componentwise remainder checks; no external review.",
   "blockers": [
-    "No controlled pushforward for corrected detunings, multi-orientation network upper, physical inverse-5/2 moment or gap."
+    "No volume-uniform control of guard failures, path migration between set-dependent coordinates, or ambient physical trace upper, inverse-5/2 moment or common gap."
   ],
-  "next_step": "Test a volume-local canonical pushforward or a quantitative density theorem for the corrected detunings; the O(z) shift cannot be ignored on cubic-width events.",
+  "next_step": "Test guard loss caused by first/second-scale crossings and actual coordinate changes between overlapping marked families; do not infer an evolving cluster theorem from a prescribed-family bound.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-hot-cubic-sheet-tail.md",
-    "continuation/verify-wilson-hot-cubic-sheet-tail-2026-12-15.mjs"
+    "continuation/2026-12-15-wilson-hot-corrected-sheet-tail.md",
+    "continuation/verify-wilson-hot-corrected-sheet-tail-2026-12-15.mjs"
   ]
 }
