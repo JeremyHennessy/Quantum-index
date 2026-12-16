@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T19:30:56.366Z",
-  "finished_utc": "2026-12-16T19:33:07.788Z",
-  "base_commit": "80a0bd44c3348334e7a2c82818367b1244419ad5",
-  "disposition": "advance",
-  "priority": "Track A D1 / original marked heatbath quantile and coherent-block debit",
-  "summary": "Proved quadratic axial/transverse SU(2) heatbath coupling rates and exact tensorization of centered marked errors, retaining the coherent signed exterior term separately.",
-  "verification": "Analytic Stein velocity, endpoint bounds and Gamma sharpness; 148,814 numerical kernel checks, 66 quantile pairs and 175 exact tensorization controls. No external referee.",
+  "started_utc": "2026-12-16T19:45:12.000Z",
+  "finished_utc": "2026-12-16T19:46:56.534Z",
+  "base_commit": "7f5f6e8acd2a07e92748aaa9682d8367f4719bca",
+  "disposition": "falsified",
+  "priority": "Track A D1 / exact finite-period sampled transfer ambiguity",
+  "summary": "Positive gapped and soft comparators match every sampled off-contact native time with no stationary mass; the soft member has a weaker inverse moment but fails inverse-5/2 in squared frequency.",
+  "verification": "Exact interpolation and Vandermonde proof; 55 rational moment and 55 positive transfer-trace checks. No external referee.",
   "blockers": [
-    "Conditional transport does not control the ambient coherent mean covariance in the original Wilson measure.",
-    "Normalized inverse-5/2 moment, continuum and common spectral threshold remain open."
+    "Positive finite-grid data alone do not supply a Wilson interacting upper bound.",
+    "Physical inverse-5/2 moment, continuum and common gap remain open."
   ],
-  "next_step": "Pivot from further local conditional refinement to original-period correlated mean dynamics or a controlled physical spectral estimate.",
+  "next_step": "Seek a uniform Wilson-specific signed two-region source bound before singular frequency division.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-marked-heatbath-transport.md",
-    "continuation/verify-wilson-marked-heatbath-transport-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-finite-grid-ambiguity.md",
+    "continuation/verify-wilson-finite-grid-ambiguity-2026-12-16.mjs"
   ]
 }
