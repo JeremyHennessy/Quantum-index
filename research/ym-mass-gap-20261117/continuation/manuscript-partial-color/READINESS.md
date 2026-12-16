@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 — exact agreement is stricter than approximate agreement
+
+[Exact common-range threshold](PAPER-II-EXACT-COMMON-RANGE-2026-12-16.md) distinguishes the q≥ceil(4n/5) finite-label onset of eigenvalue 11 from the earlier asymptotic norm-11 onset at ratios greater than √(2/5). It also gives exact onset multiplicities, the first ten-fold common range and a quantitative positive finite-size deficit at the upper critical ratio's floor. The exact threshold is a graph-specific direct consequence of classical bracket divisibility and Clebsch–Gordan; it does not establish standalone priority or settle the critical limit. Readiness remains B; frozen text unchanged.
+
 ## December 16 — two strict upper-spectrum cutoff regimes
 
 [Cutoff transition](PAPER-II-CUTOFF-SPECTRAL-TRANSITION-2026-12-16.md) obtains matching all-vector bounds and closed singlet witnesses: the top eigenvalue jumps from 8 to 10 across the spin-to-label ratio 1/2 in the proved open intervals. The underlying closed coherent-intertwiner saddle is known; graph-specific matching results are promising, worldwide priority unconfirmed. No critical-ratio, lower spectral edge, physical energy or external review claim. Frozen manuscript unchanged.

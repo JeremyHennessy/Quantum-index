@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T02:29:56.028Z",
-  "finished_utc": "2026-12-16T02:32:10.460Z",
-  "base_commit": "4549d090f7ebf86259b78a287ed55371fb8d484c",
+  "started_utc": "2026-12-16T02:45:32.641Z",
+  "finished_utc": "2026-12-16T02:48:29.872Z",
+  "base_commit": "159c52b9f2bc8835a595f4f59e142fa585ecc13f",
   "disposition": "advance",
-  "priority": "Track A D1 / exact Wilson body-diagonal first-band selection",
-  "summary": "The actual signed source has no rest nonstatic line from body-diagonal momenta in the first Wilson electric band. At nonzero body-diagonal transfer all allowed transitions in that sector lie below O(g²)|k| on algebraic strongly electric paths, uniformly at every original period.",
-  "verification": "Exact cubic group intertwiners, finite-volume linked-block control, uniform finite-range symbol Lipschitz bound and cutoff-independent comparison of true branch energies; 5116 nearest-stencil corroboration checks.",
+  "priority": "Track B Paper II / exact simultaneous ranges versus the asymptotic edge",
+  "summary": "All eleven soft cuts have a nonzero exact common range iff q≥ceil(4n/5), distinct from the known asymptotic edge at sqrt(2/5). At the upper critical floor the norm has explicit positive finite-size deficit; the limiting value remains open.",
+  "verification": "Multiplicity-free bracket injection, polynomial divisibility, exact integer residual multiplicity formula, and singlet star Casimir. 148024 exact small-label and independently assembled socket or spin fixtures.",
   "blockers": [
-    "Only first electric band and protected momenta. Generic momenta, higher common energies, weak physical coupling, normalized exterior response and inverse-5/2 moment remain unpaid."
+    "Critical limiting norm and least positive edge remain open. Graph-specific results follow from classical ingredients; no priority or change to readiness B."
   ],
-  "next_step": "Test actual multiplicity-bearing sectors with a source-weighted thermal bound; do not add more symmetry lines without larger coverage.",
+  "next_step": "Return primary work to the Wilson normalized thermal discrepancy; manuscript follow-up requires the noncommuting threshold-width window, not further strict-margin fixtures.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-body-diagonal-first-band.md",
-    "continuation/verify-wilson-body-diagonal-first-band-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-EXACT-COMMON-RANGE-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-II-exact-common-range-2026-12-16.mjs"
   ]
 }
