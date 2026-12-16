@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T02:45:32.641Z",
-  "finished_utc": "2026-12-16T02:48:29.872Z",
-  "base_commit": "159c52b9f2bc8835a595f4f59e142fa585ecc13f",
-  "disposition": "advance",
-  "priority": "Track B Paper II / exact simultaneous ranges versus the asymptotic edge",
-  "summary": "All eleven soft cuts have a nonzero exact common range iff q≥ceil(4n/5), distinct from the known asymptotic edge at sqrt(2/5). At the upper critical floor the norm has explicit positive finite-size deficit; the limiting value remains open.",
-  "verification": "Multiplicity-free bracket injection, polynomial divisibility, exact integer residual multiplicity formula, and singlet star Casimir. 148024 exact small-label and independently assembled socket or spin fixtures.",
+  "started_utc": "2026-12-16T03:00:13.051Z",
+  "finished_utc": "2026-12-16T03:02:01.634Z",
+  "base_commit": "8342f169aae757d003924cf736aa76637ea74e1c",
+  "disposition": "falsified",
+  "priority": "Track A D1 / actual timelike axial interbranch source",
+  "summary": "Exact axial interbranch transition in the first Wilson electric band has nonzero full signed source ∼sqrt(2)|k|²/(6sqrt(V)) and true frequency ∼g²/14, strictly timelike on g=L^-gamma with gamma below 1/2.",
+  "verification": "Exact Wilson incidence and corner source, direct coefficient and determinant comparisons, linked graph-norm local source expansion, symmetry-protected small-momentum derivative and original Gibbs normalization. 39 corroboration fixtures.",
   "blockers": [
-    "Critical limiting norm and least positive edge remain open. Graph-specific results follow from classical ingredients; no priority or change to readiness B."
+    "Single restricted strong-electric line, not a uniform thermal weight lower bound or continuum stress result. Higher multiplicities, source-weighted discrepancy and physical inverse-5/2 moment remain open."
   ],
-  "next_step": "Return primary work to the Wilson normalized thermal discrepancy; manuscript follow-up requires the noncommuting threshold-width window, not further strict-margin fixtures.",
+  "next_step": "Pivot from exact line exclusions to source-weighted multiplicity-bearing thermal control; do not reinterpret this finite-volume line as a mass-gap result.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-COMMON-RANGE-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-II-exact-common-range-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-axis-first-band-timelike.md",
+    "continuation/verify-wilson-axis-first-band-timelike-2026-12-16.mjs"
   ]
 }
