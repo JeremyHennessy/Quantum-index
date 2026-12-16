@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T09:00:45.730Z",
-  "finished_utc": "2026-12-16T09:04:21.863Z",
-  "base_commit": "f9a7172aae616b74cf3f746f34c6021111dd602b",
+  "started_utc": "2026-12-16T09:16:37.375Z",
+  "finished_utc": "2026-12-16T09:18:45.947Z",
+  "base_commit": "c6c8ea5d924447f05be4ba414f63be35c67d710a",
   "disposition": "advance",
-  "priority": "Track A C/D1 / coherent two-hop ambient Wilson propagation in the E=48 shell",
-  "summary": "Computed the exact full-shell second and fourth carrier moments, including the constructive interference of both orders for 46 double detours. The supported slope spectrum differs quantitatively from the isolated dimer.",
-  "verification": "Analytic compact CG projections and two-step exclusion; independent 432 exact integer incidence, admissibility, path multiplicity and moment assertions.",
+  "priority": "Track A C/D1 / full cubic E=48 signed-source insertion",
+  "summary": "Proved a nonzero lower bound on the actual virtual-source commutator in the complete cubic Gauss electric shell. It forces a fixed-box true thermal line at order-g frequency and order-g² signed amplitude.",
+  "verification": "Parity, connected electric grades, complete Gauss intermediates, norm bounds without sign assumptions, analytic physical spectral projection, and 85 independently enumerated incidence/energy/exact arithmetic assertions.",
   "blockers": [
-    "First-order carrier measure is not the signed physical stress measure.",
-    "Full connected shell after virtual-source insertion, continuum inverse-5/2 moment and dense common threshold are open."
+    "No uniform upper bound at finer physical frequencies or physical-scale source normalization.",
+    "Inverse-5/2 moment and dense positive common threshold remain open."
   ],
-  "next_step": "Measure the projected virtual-source vector on the actual resonant component; do not extrapolate or accumulate higher unsourced carrier moments.",
+  "next_step": "Pivot to a source-weighted upper bound below the fixed shell slopes rather than another finite-block lower example; keep Track B manuscript comparison active.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cubic-two-hop-moments.md",
-    "continuation/verify-wilson-cubic-two-hop-moments-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-e48-virtual-source.md",
+    "continuation/verify-wilson-e48-virtual-source-2026-12-16.mjs"
   ]
 }
