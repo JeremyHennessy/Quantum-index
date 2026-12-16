@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T18:00:00.976Z",
-  "finished_utc": "2026-12-16T18:01:31.590Z",
-  "base_commit": "02c51529f6e4ad838201a5a33c1cc3e35e3f2baf",
+  "started_utc": "2026-12-16T18:14:27.922Z",
+  "finished_utc": "2026-12-16T18:17:02.113Z",
+  "base_commit": "37fc0bfda24ba6469d90730f6ad3fabe9adbc345",
   "disposition": "advance",
-  "priority": "Track A D1 / source-relative exterior contribution under original Wilson cut law",
-  "summary": "Derived conditional source-weighted control of the omitted endpoint retention, including a local proxy debit and a sharp counterexample to using unweighted entropy as relative precision.",
-  "verification": "Conditional analytic proof and 4,680 finite arithmetic checks. No new Wilson correlation decay or external referee.",
+  "priority": "Track A D1 / direct actual-Wilson exterior rotation control",
+  "summary": "Proved a quadratic relative entropy bound, linear in original Wilson plaquette couplings, for specified exterior rotations; derived the exact one-link force law and a source-weighted prediction debit on the common boundary marginal.",
+  "verification": "Analytic product-Haar rotation and exact SU(2) one-link calculation; 3,990 fixture checks. No external referee.",
   "blockers": [
-    "A real Wilson bound on the relative conditional exterior cost and the coarse retained weight is still missing.",
-    "No physical inverse-5/2 moment, continuum existence, or common mass gap."
+    "No justified source-relative coupling of actual far exteriors or complete bridge contrast estimate.",
+    "No physical inverse-5/2 moment, continuum or common gap."
   ],
-  "next_step": "Seek one Wilson-specific local marked ratio or curvature estimate on the original two-cut law rather than additional equivalent criteria.",
+  "next_step": "Test an actual gauge-aligned relative coupling rather than another unweighted perturbation equivalence; retain the source overlap and rare-field cost.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-coarse-bridge-exterior-information.md",
-    "continuation/verify-wilson-coarse-bridge-exterior-information-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-exterior-rotation-entropy.md",
+    "continuation/verify-wilson-exterior-rotation-entropy-2026-12-16.mjs"
   ]
 }
