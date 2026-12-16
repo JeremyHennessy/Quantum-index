@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T06:30:43.679Z",
-  "finished_utc": "2026-12-16T06:32:21.846Z",
-  "base_commit": "cb4cb9daf9dd88a5e7cf06c3eb164a86bb45b511",
+  "started_utc": "2026-12-16T06:45:13.475Z",
+  "finished_utc": "2026-12-16T06:46:41.242Z",
+  "base_commit": "8132ac23a2f659e48d9755566581c64bf4989936",
   "disposition": "advance",
-  "priority": "Track A C/D1 / cold actual signed Wilson common-block shell",
-  "summary": "Proved a volume-uniform cold rest-shell bound by exact rotated electric excitation density and local vacuum annihilation, retaining all common thermal energies.",
-  "verification": "Support-local electric averaging and vacuum projection, Gibbs entropy using product heat trace per site only, exact commutator first moment, original signed errors, and 11,326 fixture assertions.",
+  "priority": "Track A C/D1 / exact cold signed rest bound below the prior cutoff",
+  "summary": "Extended the actual cold signed Wilson rest bound from g² down to g^(5/2) by paying the diagonal magnetic block directly and its centered local remainder.",
+  "verification": "Exact positive-transition source replacement; centered local-vacuum estimates, Gibbs entropy, bounded remainder comparisons and 19,332 exact fixture checks.",
   "blockers": [
-    "The bound remains restricted to the strong-electric band g² through g.",
-    "Fixed-coupling infrared, calibrated inverse-5/2 moment, and dense physical gap not paid."
+    "The g^15/eta³ bounded signed-remainder debit remains unpaid below the new window.",
+    "No fixed-coupling physical threshold or calibrated inverse-5/2 moment."
   ],
-  "next_step": "Test an original-Hamiltonian low-frequency comparison below g² without extrapolating the cold shell bound or increasing normal-form order.",
+  "next_step": "Estimate the original bounded remainder's connected spectral weight directly; include a scoped Track B manuscript review in the next research window.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cold-excitation-rest.md",
-    "continuation/verify-wilson-cold-excitation-rest-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cold-subquadratic-rest.md",
+    "continuation/verify-wilson-cold-subquadratic-rest-2026-12-16.mjs"
   ]
 }
