@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T19:14:40.958Z",
-  "finished_utc": "2026-12-16T19:16:46.778Z",
-  "base_commit": "971c63e1fb201bd6da40fdebd54c5e2b364c0701",
+  "started_utc": "2026-12-16T19:30:56.366Z",
+  "finished_utc": "2026-12-16T19:33:07.788Z",
+  "base_commit": "80a0bd44c3348334e7a2c82818367b1244419ad5",
   "disposition": "advance",
-  "priority": "Track A D1 / original signed Wilson staple predictor",
-  "summary": "Derived exact signed conditional plaquette prediction and source-weighted radial approximation, with enhanced total-action derivative; identical actual conditional laws can retain unequal signed exterior predictions.",
-  "verification": "Analytic quaternion and covariance derivation, realizable six-staple sign switch, 2,659 deterministic arithmetic/quadrature checks. No external referee.",
+  "priority": "Track A D1 / original marked heatbath quantile and coherent-block debit",
+  "summary": "Proved quadratic axial/transverse SU(2) heatbath coupling rates and exact tensorization of centered marked errors, retaining the coherent signed exterior term separately.",
+  "verification": "Analytic Stein velocity, endpoint bounds and Gamma sharpness; 148,814 numerical kernel checks, 66 quantile pairs and 175 exact tensorization controls. No external referee.",
   "blockers": [
-    "Original signed exterior covariance at fixed physical separation remains uncontrolled.",
-    "Full normalized inverse-5/2 moment, continuum construction and common threshold remain open."
+    "Conditional transport does not control the ambient coherent mean covariance in the original Wilson measure.",
+    "Normalized inverse-5/2 moment, continuum and common spectral threshold remain open."
   ],
-  "next_step": "Treat the directional signed deficit covariance in the actual exterior law, or switch to a full original-period spectral estimate; do not use zero aligned radial cost as evidence of decay.",
+  "next_step": "Pivot from further local conditional refinement to original-period correlated mean dynamics or a controlled physical spectral estimate.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-signed-staple-prediction.md",
-    "continuation/verify-wilson-signed-staple-prediction-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-marked-heatbath-transport.md",
+    "continuation/verify-wilson-marked-heatbath-transport-2026-12-16.mjs"
   ]
 }
