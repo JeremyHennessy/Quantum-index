@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T17:00:49.398Z",
-  "finished_utc": "2026-12-16T17:02:10.872Z",
-  "base_commit": "41a2290f3a6b9a4d212dd53827339655a58e8983",
+  "started_utc": "2026-12-16T17:15:03.367Z",
+  "finished_utc": "2026-12-16T17:17:03.593Z",
+  "base_commit": "fa8e8ecdabe4fc6b84639175a44a56906cb84607",
   "disposition": "advance",
-  "priority": "Track B / exact collision invariant and adversarial Appendix A.2 audit",
-  "summary": "Determined the exact split-jet DVR elementary divisors a-b+1 through a+b-1 and checked the merged projection, mixed-cell reassignment and literal graded divisor cancellation at their actual interfaces.",
-  "verification": "Characteristic-zero minor valuation proof; 145,800 exact integer minors and 2,292 assertion checks. Separate internal review only.",
+  "priority": "Track A D1 / controlled long-bridge loss of retained neutral means",
+  "summary": "Bounded the original Wilson long cut-bridge endpoint retention by an explicit source-marked Hilbert–Schmidt/mixing estimate, yielding two-sided recovery of the doubly retained residual when the criterion holds.",
+  "verification": "Original-kernel analytic proof with strictly positive normalization; 2,139 finite path and matrix checks. No external referee.",
   "blockers": [
-    "Powered-center interpolation and whole-proof originality remain open (readiness B).",
-    "The physical infrared moment and common continuum gap remain open."
+    "No refinement- or volume-uniform bridge criterion or physical-scale contrast upper bound.",
+    "No physical inverse-5/2 stress moment, continuum or common gap."
   ],
-  "next_step": "Review the powered-center interpolation at its tight boundary grades; return to Track A actual low physical stress weight rather than further optimizing lattice prefactors.",
+  "next_step": "Test source-relative local control of the bridge constants or upper bound the contrast at a useful length; do not reuse fixed short-cycle probes.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-COLLISION-SMITH-AUDIT-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-collision-smith-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-long-bridge-conditional-loss.md",
+    "continuation/verify-wilson-long-bridge-conditional-loss-2026-12-16.mjs"
   ]
 }
