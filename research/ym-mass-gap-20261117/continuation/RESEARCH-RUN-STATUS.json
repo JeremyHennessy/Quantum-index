@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T01:44:59.861Z",
-  "finished_utc": "2026-12-16T01:46:30.199Z",
-  "base_commit": "74ad8ea5cc9e5ee5c66df0d4097cde7e71227101",
+  "started_utc": "2026-12-16T01:59:56.907Z",
+  "finished_utc": "2026-12-16T02:01:49.796Z",
+  "base_commit": "7d2af8901c081806ea55dc8b73851803d4131206",
   "disposition": "advance",
-  "priority": "Track B / exact singlet threshold for eleven simultaneous partial-color cuts",
-  "summary": "Extended the 10 plateau through fixed cutoff ratios below sqrt(2/5), and proved exponential approach to 11 above that threshold; the unrestricted tensor onset is only 1/sqrt(3).",
-  "verification": "Exact degree-five hub geometry, singlet total-spin concentration in operator norm, closed Haar saddle and averaged pair-spin rejection; 2174 exact Gram, symmetry, graph, and rational-margin checks passed.",
+  "priority": "Track A D1 / cooled actual Wilson first spectral moment",
+  "summary": "Bounded, volume-uniform first moment of the original positive low-band Wilson magnetic source at each momentum and complete signed rest source. New shell upper O(g^3 eta^-1 exp(-d_g B)(1+B)^6) in the known strongly electric phase.",
+  "verification": "Bare half-integer selection, bounded perturbation Duhamel, local vacuum annihilation, spatial commutator tail and exact two-orientation first-moment identity; 4766 exact-structure and numerical consistency checks passed.",
   "blockers": [
-    "Exact critical ratios and smallest positive eigenvalue unresolved; no Wilson transfer or physical-gap conclusion. Manuscript priority unresolved."
+    "Known strong-electric gap only. Full moving scalar, fixed-period infrared decay and weak-coupling physical inverse-5/2 moment remain open."
   ],
-  "next_step": "Return to the original normalized Wilson source in Track A; the next allocated Paper II batch can address critical ratios.",
+  "next_step": "Return to the original weak-coupling normalized neutral weight. Do not optimize positive-frequency powers as a substitute for an inverse budget.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-CLOSED-ELEVEN-EDGE-THRESHOLD-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-closed-eleven-edge-threshold-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cooled-soft-source-fsum.md",
+    "continuation/verify-wilson-cooled-soft-source-fsum-2026-12-16.mjs"
   ]
 }
