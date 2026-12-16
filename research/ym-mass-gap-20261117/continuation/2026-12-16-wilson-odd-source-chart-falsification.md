@@ -1,0 +1,33 @@
+# First Wilson source correction: an odd-interaction attribution fails a gauge-chart test
+
+2026-12-16 UTC · Track A / C · fixed finite open complex and weak coupling. This rejects a shortcut for the interacting infrared comparison, not the physical comparison itself.
+
+**Result.** On the same two adjacent open SU(2) cubes, compare the original isotropic Wilson partition function to its coordinatewise inversion-averaged *action* in a maximal-tree chart. Keep both original anisotropic source vectors, split the common spatial plaquette by halves, and differentiate the two resulting log partition functions. The order-beta-inverse difference of their signed connected source covariances is **negative** in one exact tree chart (\(-458907/85750\)), and **positive** in another (\(1175043/85750\)). Both describe the very same original compact model and the same original source. Inversion averaging is not a physical gauge-independent comparison Hamiltonian. In particular the isolated omitted-orientation debit cannot be treated as a sign-definite suppression of the physical connected source.
+
+## 1. Exact comparator and the relevant mixed response
+
+Use the rectangular two-cube prism with integer vertices \(0\le x\le2,\ 0\le y,z\le1\). Treat \(x\) as the time axis. Each distinct plaquette has weight \(t_f=1+u a_f+v b_f\); for each of the left/right source coefficient vectors set +1 on its four temporal side faces, -1 on its outer spatial face, -1/2 on the common spatial face, and zero elsewhere. Then \(\partial_u\partial_v\log Z_\beta(t)\) is exactly the covariance of the two original signed marks, each defined as beta times its weighted deficit sum. This prescription keeps the common plaquette once in the base action.
+
+In any fixed maximal-tree chart the remaining nine link holonomies \(q_i\) have independent Haar measure before tilting. For \(S=\sum_f t_f(1-\Re U_f(q))\), split \(S_0=(S(q)+S(q^{-1}))/2\) and \(S_o=(S(q)-S(q^{-1}))/2\), where the inverse is applied to each chord, not to the entire word. The comparator \(Z_\beta^0\) uses \(S_0\). It defines its own differentiated source. Haar inversion gives the exact ratio \(Z_\beta/Z_\beta^0=\mathbb E_0\cosh(\beta S_o)\). This compares *both* differentiated responses under their own source weights, not the same function evaluated in two measures.
+
+For \((u,v)\) near zero the compact original action has a unique zero in tree gauge, and the averaged action does also. Their common Hessian is positive definite. In vector quaternion coordinates \(q_i=(\sqrt{1-|x_i|^2},x_i)\) at identity, write \(L_f\) for the row of signed chord exponents in the oriented face, and \(Q(t)=\sum_f t_f L_f^\top L_f\) for the Hessian in each of three colors. The inversion-odd part begins at order three. For a face word whose chord letters in order are \((i,s)\) with signs \(s=\pm1\), its cubic deficit is the sum over strict triples of letters of \(s_i s_j s_k\det(x_i,x_j,x_k)\). This is direct quaternion multiplication: the trace of an ordered product of three pure vectors contributes minus their triple product, while scalar-coordinate corrections contribute only to even trace orders. Let \(T_t\) be the weighted sum of these cubic terms.
+
+Finite-dimensional compact Laplace expansion gives
+\[
+ \log(Z_\beta/Z_\beta^0)=\frac{1}{2\beta}\mathbb E_{Q(t)}[T_t^2]+O(\beta^{-2}).
+\]
+At scaled coordinates \(\beta S_o=\beta^{-1/2}T_t+O(\beta^{-3/2})\), and the rescaled even law has these Gaussian moments with order-beta-inverse corrections. To justify termwise expansion with two source derivatives, localize to a ball of scaled radius \(\beta^\epsilon\) with fixed small positive \(\epsilon\), apply Taylor with Gaussian polynomial domination, and estimate the remainder outside by original and symmetrized coercivity. In the ratio identity the absolute cosh tail is bounded by the sum of original and reflected Boltzmann weights, so this is not a Gaussian replacement in the tail. Source derivatives multiply by at most quadratic-order scaled deficits near zero and \(O(\beta)\) off chart; compact tails remain negligible. Equivalently the expansions are locally uniform for complex sources with positive real plaquette weights, and the leading nonzero Gaussian partitions permit the logarithm and Cauchy differentiation. This is a finite-action perturbative computation, in the spirit of the conventional [lattice diagrammatic expansion](https://arxiv.org/pdf/hep-ph/9405311#page=5), not a physical-scale uniform expansion.
+
+## 2. Independent exact coefficient and opposite signs
+
+For triples \(I,J\) of chord indices, color-row independence gives
+\(\mathbb E[\det X_I\det X_J]=6\det (Q^{-1}_{I,J})\) by expanding each determinant; the contraction repeats the same permutation after each color pairing and sums the six row permutations. Thus the coefficient inside the source derivatives is \(3\sum_{I,J}a_I(t)a_J(t)\det(Q^{-1}_{I,J})\), with signed \(a_I(t)\) assembled from the literal face cycles (triples may be repeated as summed terms). No fitted extrapolation in beta is needed.
+
+The [exact rational fixture](verify-wilson-odd-source-chart-exact-2026-12-16.mjs) assembles all eleven face words from oriented geometric edges, checks the complement of each chord list is a tree, computes \(Q^{-1}\) over the ring \(\mathbb{Q}[u,v]/(u^2,v^2)\), and performs all determinant contractions there. The labels xyz:d mean the positive edge from vertex xyz in direction d, with d=0,1,2 for x,y,z. The two ordered chord lists are:
+
+* A: 100:2, 001:1, 100:1, 100:0, 111:0, 110:0, 011:0, 200:2, 110:2.
+* B: 001:1, 101:1, 210:2, 200:2, 200:1, 201:1, 011:0, 100:1, 100:2.
+
+The four rational output coefficients \((1,u,v,uv)\) are \((348/35,-13851/1225,7779/1225,-458907/85750)\) and \((438/35,-11316/1225,-27906/1225,1175043/85750)\), respectively. The [separate floating check](verify-wilson-odd-source-chart-2026-12-16.mjs) compares mixed finite differences to the analytic jets in 128 reconstructed trees. Both examples have positive zero-source partition debits, as required by cosh, but their mixed source derivatives have opposite signs. This is consistent with exact physical tree-gauge independence because the averaging defines a different *comparator* in each chart.
+
+**Decision.** Treat the entire marked correction, including the even terms and the gauge-invariant normalization, as one object; a sign argument about only the odd orientation factor cannot be used to pay the slow-source tail. This computation neither signs the entire interacting correction nor bounds it uniformly under transverse refinement. No physical inverse-5/2 moment, mass gap or publication priority is claimed.

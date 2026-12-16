@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T21:45:23.000Z",
-  "finished_utc": "2026-12-16T21:46:40.000Z",
-  "base_commit": "5f824afd650d4081e2e35d4a42a3d3f1039e1588",
+  "started_utc": "2026-12-16T22:00:24.000Z",
+  "finished_utc": "2026-12-16T22:02:16.000Z",
+  "base_commit": "3c229e20f82448f68d1a8e1051b23ac1a2758e30",
   "disposition": "falsified",
-  "priority": "Track A / C — growing transverse aperture, actual signed tangent source",
-  "summary": "Falsified a width-uniform longitudinal exponential inferred from weak-first tangent confinement. Proved the positive source's aperture-scale and thermodynamic octic laws with explicit constants.",
-  "verification": "Compact fixed-size Laplace proof, exact tangent incidence and projected full signed label, Wick and dominated limits; 140 mode checks and independent finite quadratures. Internal only.",
+  "priority": "Track A / C — gauge sensitivity of the first odd interacting correction to the complete signed source",
+  "summary": "Falsified sign-definite physical suppression from isolating the odd orientation factor: two legitimate tree charts give opposite mixed-source deviations from their inversion-averaged actions.",
+  "verification": "Compact Laplace expansion of original-versus-averaged marked partition ratio, exact rational hyperdual cumulants in two charts and 128 centered finite-difference reconstructions. Internal only.",
   "blockers": [
-    "The ordered weak-first law is gapless and does not bound full interacting transverse refinement.",
-    "Physical inverse-5/2, continuum and common mass gap remain open."
+    "Does not sign the full interacting correction or control width-uniform errors.",
+    "Physically normalized bulk inverse-5/2 moment, continuum and gap remain open."
   ],
-  "next_step": "Do not enumerate more apertures. Pivot to a Wilson-specific physical thermal-source or exterior covariance estimate.",
+  "next_step": "Use full gauge-invariant marked correction or actual bulk physical thermal spectral bounds; do not reuse a sign argument for isolated odd orientation.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-growing-aperture-tangent.md",
-    "continuation/verify-wilson-growing-aperture-tangent-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-odd-source-chart-falsification.md",
+    "continuation/verify-wilson-odd-source-chart-2026-12-16.mjs",
+    "continuation/verify-wilson-odd-source-chart-exact-2026-12-16.mjs"
   ]
 }
