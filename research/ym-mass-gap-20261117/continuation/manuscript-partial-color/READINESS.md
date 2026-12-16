@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 17:00 UTC — A.2 collision and cancellation audit
+
+[Exact collision audit](PAPER-II-B2-COLLISION-SMITH-AUDIT-2026-12-16.md) determines all split-jet elementary divisors and verifies why the merged lattice and graded saturation must be paid separately. Independent exact integer replay checked 145,800 minors. A.2 held under its stated degree caps in this pass; whole-proof and originality decisions remain open.
+
 ## December 16 16:15 UTC — Exact-rank audit
 
 [Internal rank audit](PAPER-II-B2-EXACT-RANK-INTERNAL-AUDIT-2026-12-16.md) found no rank-lifting defect under the stated scope, with 51,571 exact checks. The complete proof is not yet signed off; A.2 and the interpolation margins remain for this pass.
