@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T18:30:30.104Z",
-  "finished_utc": "2026-12-16T18:31:58.336Z",
-  "base_commit": "49c6f6868525e89d60061a2e99c976fa4fabdf3c",
+  "started_utc": "2026-12-16T18:45:14.959Z",
+  "finished_utc": "2026-12-16T18:46:51.341Z",
+  "base_commit": "fd29780ee40c558fd6beff9ce43cb5e10900f19d",
   "disposition": "advance",
-  "priority": "Track A D1 / exact gauge-corner cost for actual Wilson exterior alignment",
-  "summary": "Computed exact symmetric relative entropy for deterministic left/right half-edge rotations directly in the interacting Wilson law. Gauge or flat center coherence pays zero, while marked comparison still requires the confirmed common marginal and source moments.",
-  "verification": "Gauge averaging and exact change-of-variables proof; 4,305 fixture checks including 30,720 conjugate quaternion words. No external referee.",
+  "priority": "Track A D1 / actual adaptive Wilson staple coupling",
+  "summary": "Proved exact Hellinger affinity after exterior-dependent orientation alignment in face-separated Wilson conditionals, with a relative radial mismatch estimate and valid Haar-preserving adaptive maps.",
+  "verification": "Analytic SU(2) heatbath and conditional product derivation; 6,544 finite arithmetic checks. No external referee.",
   "blockers": [
-    "A valid coupled random exterior alignment with source-relative small corner cost has not been proved.",
+    "No source-weighted control of real physical exterior staple-length mismatches or transformed mark.",
     "No normalized inverse-5/2 moment, continuum or common mass gap."
   ],
-  "next_step": "Find a Wilson-specific law-level coupling rather than more deterministic angle formulas; advance the manuscript review on the next Track B pass.",
+  "next_step": "Seek a Wilson bound on surviving radial means at physical separation, not another angular certificate; keep Track B proof and originality work active.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-gauge-corner-entropy.md",
-    "continuation/verify-wilson-gauge-corner-entropy-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-adaptive-staple-alignment.md",
+    "continuation/verify-wilson-adaptive-staple-alignment-2026-12-16.mjs"
   ]
 }
