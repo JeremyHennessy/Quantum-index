@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T11:44:50.355Z",
-  "finished_utc": "2026-12-16T11:46:37.132Z",
-  "base_commit": "322b096051d25c5ad4ed1702aaf33498bfb44543",
-  "disposition": "advance",
-  "priority": "Track A D1 / full dilute boundary and sharp spectator obstruction",
-  "summary": "The nine-unit local rate reaches the full dilute volume boundary when gB grows at most on a small logarithmic scale. An independent gapped array shows the global-energy replacement cannot reach that boundary with a fixed cutoff.",
-  "verification": "A volume-matched factorial tail with both volume branches, a matching binomial lower control, and 1,602 small-cell trace, limiting and exponent checks.",
+  "started_utc": "2026-12-16T12:00:32.582Z",
+  "finished_utc": "2026-12-16T12:02:11.946Z",
+  "base_commit": "68e377cb546768c5b4b3b4f857f89cc32f126219",
+  "disposition": "falsified",
+  "priority": "Track A D1 / local imaginary-time operator route to the high thermal tail",
+  "summary": "Exact compact one-face dynamics falsifies bare inverse-heat smoothing and gives a sharp exponential penalty for a local imaginary-time shift with small heat slack. A paired thermal trace must retain genuinely positive heat on both arcs.",
+  "verification": "Full-link Peter–Weyl shift bound, actual Gauss character ladder, sign-positive local Dyson lower bound, and 2,642 separate exponent and path assertions.",
   "blockers": [
-    "Need a marked local estimate for the complete high thermal spectrum at fixed coupling and original period.",
-    "No physical inverse-5/2 moment, continuum limit or mass-gap claim."
+    "Need a paired source-weighted estimate in the actual multi-face interacting Gibbs trace.",
+    "No physical low-state threshold, inverse-5/2 moment or dense-family mass-gap result."
   ],
-  "next_step": "Pivot from global cutoffs to local insertion or interacting linked-removal estimates which preserve the exact dressed mark.",
+  "next_step": "Prove a two-arc local weighted inequality keeping original heat intervals and complete source normalization, without moving either mark through bare inverse heat.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-factorial-spectator-tail.md",
-    "continuation/verify-wilson-factorial-spectator-tail-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-local-imaginary-heat-obstruction.md",
+    "continuation/verify-wilson-local-imaginary-heat-obstruction-2026-12-16.mjs"
   ]
 }
