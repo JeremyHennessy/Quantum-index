@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T16:00:34.639Z",
-  "finished_utc": "2026-12-16T16:02:36.426Z",
-  "base_commit": "f6d0dbdfbcaa65fd8d8dada3a28c26bc49e5bd73",
+  "started_utc": "2026-12-16T16:15:56.274Z",
+  "finished_utc": "2026-12-16T16:17:25.624Z",
+  "base_commit": "a75dfc5852c5f8f47fa4f45daee1c0945d97b132",
   "disposition": "advance",
-  "priority": "Track A D1 / full moving signed source cooling on the original Wilson law",
-  "summary": "Original-law high-label control pays the unbounded kinetic mark's discarded proof tail; exact soft filtering and dressed vacuum compression give the volume-uniform full signed Fourier-mean forward bound C(1+B)^4 exp(-d_g B) and detailed-balance commutator gain in the known strong-electric phase.",
-  "verification": "One-link thermal tail, kinetic insertion control, exact spectral weights and Parseval. 233,939 arithmetic assertions; tolerance only for numerical Fourier verification. No external referee.",
+  "priority": "Track B / adversarial exact-rank audit of Paper II B.2",
+  "summary": "Reconstructed the powered local-to-global and characteristic-zero rank interfaces; independently verified the rectangle rank and reported residue losses by integer elimination, with explicit modular false-negative controls.",
+  "verification": "51571 exact checks and a separate analytic audit; not a full boundary replay or external referee review.",
   "blockers": [
-    "No volume-uniform estimate at an individual moving momentum; proof uses an established strong-electric lattice gap.",
-    "No physical inverse-5/2 moment, weak physical coupling, continuum construction or common physical mass gap."
+    "Whole-proof review and scientific originality remain open (readiness B).",
+    "Track A's absolute normalized inverse-5/2 moment and continuum/common gap remain open."
   ],
-  "next_step": "Address the fixed-mode kinetic mark without replacing it by the Fourier mean; next Track B pass is whole-proof adversarial review of Paper II B.2.",
+  "next_step": "Test literal A.2 mixed-cell reassignment and shifted divisor cancellation end-to-end; continue Track A fixed-momentum source control without assuming a physical gap.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-full-signed-moving-cooling.md",
-    "continuation/verify-wilson-full-signed-moving-cooling-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-EXACT-RANK-INTERNAL-AUDIT-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-rank-audit-2026-12-16.mjs"
   ]
 }
