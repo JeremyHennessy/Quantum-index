@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T15:45:05.714Z",
-  "finished_utc": "2026-12-16T15:47:19.887Z",
-  "base_commit": "8433e758acc92174fe8524b06c15893d8339e414",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / actual two-cut residual versus short bridge cycles",
-  "summary": "The original Wilson residual has an exact paired-bridge martingale identity. A strictly positive four-step transfer comparator with bounded literal mark and stable auxiliary gap has residual squared order epsilon^2 but four-edge probe squared O(epsilon^4); a longer bridge detects the missed component.",
-  "verification": "Analytic reversible bridge variance, symmetric commutator construction, auxiliary gap continuity, and weighted winding lower bound; 6,595 exact integer/modular fixture assertions. No independent external referee.",
+  "started_utc": "2026-12-16T16:00:34.639Z",
+  "finished_utc": "2026-12-16T16:02:36.426Z",
+  "base_commit": "f6d0dbdfbcaa65fd8d8dada3a28c26bc49e5bd73",
+  "disposition": "advance",
+  "priority": "Track A D1 / full moving signed source cooling on the original Wilson law",
+  "summary": "Original-law high-label control pays the unbounded kinetic mark's discarded proof tail; exact soft filtering and dressed vacuum compression give the volume-uniform full signed Fourier-mean forward bound C(1+B)^4 exp(-d_g B) and detailed-balance commutator gain in the known strong-electric phase.",
+  "verification": "One-link thermal tail, kinetic insertion control, exact spectral weights and Parseval. 233,939 arithmetic assertions; tolerance only for numerical Fourier verification. No external referee.",
   "blockers": [
-    "No Wilson-specific interacting upper bound on endpoint-retained signed source circulation or full low-energy stress measure.",
-    "No inverse-5/2 moment, continuum construction or common mass gap."
+    "No volume-uniform estimate at an individual moving momentum; proof uses an established strong-electric lattice gap.",
+    "No physical inverse-5/2 moment, weak physical coupling, continuum construction or common physical mass gap."
   ],
-  "next_step": "Pivot from generic cut diagnostics to common-energy/source-weighted control in the unchanged Wilson law; preserve two-cut residual. Track B assembled draft still needs a whole-proof referee pass.",
+  "next_step": "Address the fixed-mode kinetic mark without replacing it by the Fourier mean; next Track B pass is whole-proof adversarial review of Paper II B.2.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cut-short-cycle.md",
-    "continuation/verify-wilson-cut-short-cycle-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-full-signed-moving-cooling.md",
+    "continuation/verify-wilson-full-signed-moving-cooling-2026-12-16.mjs"
   ]
 }
