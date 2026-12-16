@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T12:45:05.532Z",
-  "finished_utc": "2026-12-16T12:47:14.980Z",
-  "base_commit": "008b144f393c6d3fe88abd23fdbff11c4081c704",
-  "disposition": "advanced",
-  "priority": "Track A B/C/D1 / joint full-law Wilson exceptional-label control",
-  "summary": "Obtained joint high-label suppression on face-separated marked links in the complete Wilson thermal law, a dense-event bound by coloring, and two-positive-arc marked control. A single face rules out a naive product bound across adjacent marks.",
-  "verification": "Exact Gauss-twisted positivity, multi-count closed walks, Schatten Hölder, and 7,287 independent permutation/path/entropy assertions.",
+  "started_utc": "2026-12-16T13:00:07.729Z",
+  "finished_utc": "2026-12-16T13:01:57.282Z",
+  "base_commit": "fb18e709492f6af3edf58907cfa1a221aa7dab00",
+  "disposition": "falsified",
+  "priority": "Track A D1 / low neutral Wilson labels versus signed physical transitions",
+  "summary": "Actual equal-magnetic-coupling two-face Wilson family has a signed rest thermal line at frequency order g² under an electric detuning order g², with forward weight order g⁴ and a stable vacuum gap. It rules out deriving rest suppression from low labels or an approximately homogeneous electric law alone.",
+  "verification": "Exact Haar channels and Casimirs, analytic true-band isolation, signed source rotation, and 4,869 independent assertions.",
   "blockers": [
-    "No upper bound on low-label coherent neutral transmission or the full physically normalized signed source.",
-    "The physical inverse-5/2 moment and dense common threshold remain open."
+    "Exact homogeneous low-frequency signed neutral response still requires an interacting estimate.",
+    "No physical inverse-5/2 moment, dense common threshold or continuum gap proof."
   ],
-  "next_step": "Pivot from representation tails to an interaction estimate on low-label neutral propagation; retain the exact distinction between bare label and physical frequency.",
+  "next_step": "Use exact homogeneous symmetry to test the next interacting neutral sector; neither a local cutoff nor approximate symmetry can pay the physical low transition alone.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-joint-positive-arc-tail.md",
-    "continuation/verify-wilson-joint-positive-arc-tail-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-detuned-rest-doublet.md",
+    "continuation/verify-wilson-detuned-rest-doublet-2026-12-16.mjs"
   ]
 }
