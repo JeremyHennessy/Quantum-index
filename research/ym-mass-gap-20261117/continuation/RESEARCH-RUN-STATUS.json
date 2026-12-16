@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T07:30:08.099Z",
-  "finished_utc": "2026-12-16T07:31:47.671Z",
-  "base_commit": "803b10582b330036eca9ac37b97afc0b327ea7d3",
+  "started_utc": "2026-12-16T07:45:16.712Z",
+  "finished_utc": "2026-12-16T07:46:51.863Z",
+  "base_commit": "9ad8904bbcd59f5ec81d17ce22c5f87f39623457",
   "disposition": "advance",
-  "priority": "Track A C/D1 / actual light signed rest remainder split",
-  "summary": "Bounded the assembled remainder’s light physical transitions separately and moved the exact cold strong-electric shell cutoff from g^(7/2) to g^(9/2).",
-  "verification": "Exact termwise electric split, supported inverse on the actual source, thermodynamic local form estimates and 12,232 finite matrix/scale fixture assertions.",
+  "priority": "Track A C/D1 / light magnetic observable at unchanged Wilson Hamiltonian",
+  "summary": "Improved the actual magnetic shell contribution and moved the cold strong-electric band down to g^(11/2), without modifying the exact Hamiltonian.",
+  "verification": "Exact supported observable commutator identity, local vacuum and cold occupation bounds, exact source correction on true transitions and 19,001 fixture assertions.",
   "blockers": [
-    "The diagonal magnetic block’s full first moment now sets the cutoff.",
-    "No fixed-coupling physical infrared, inverse-5/2 stress moment, or common mass gap."
+    "Magnetic and assembled remainder first-moment debits are now both g^16/eta; no fixed-coupling behavior below this band.",
+    "No continuum inverse-5/2 physical stress moment or dense common gap."
   ],
-  "next_step": "Separate the light matrix elements of the actual diagonal magnetic block D from its high-frequency moment instead of adding more remainder inversions.",
+  "next_step": "Pivot from extending perturbative powers to an original-period physical-frequency comparison of the retained near-degenerate magnetic signal; continue scoped Track B audits.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-remainder-light-split.md",
-    "continuation/verify-wilson-remainder-light-split-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-magnetic-observable-dress.md",
+    "continuation/verify-wilson-magnetic-observable-dress-2026-12-16.mjs"
   ]
 }
