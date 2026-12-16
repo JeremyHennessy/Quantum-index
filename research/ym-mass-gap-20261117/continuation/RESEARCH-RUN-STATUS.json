@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T21:15:34.000Z",
-  "finished_utc": "2026-12-16T21:16:55.000Z",
-  "base_commit": "e94d7e1e34175cc2d3d7e91d76b1b32e1108be03",
+  "started_utc": "2026-12-16T21:30:42.000Z",
+  "finished_utc": "2026-12-16T21:31:53.000Z",
+  "base_commit": "f798e942adb7b731f4307cf8f4265c3b2534ed3d",
   "disposition": "advance",
-  "priority": "Track A / C — exact interacting open-tube propagation of the complete signed local mark",
-  "summary": "Proved coupling-uniform longitudinal exponential decay for the full compact Wilson signed mark in a one-plaquette-wide tube, including the shared-boundary component and the sharp fixed-lag Gaussian limit.",
-  "verification": "Exact temporal-gauge central convolution and marked transfer; global Hilbert–Schmidt limit and radial spectral estimate; 768 quaternion and 12 independent tridiagonal Wick checks. Internal only.",
+  "priority": "Track A / C — shared transverse propagation under exact compact Wilson law",
+  "summary": "Proved sharp weak-coupling-uniform exponential rate in the interacting two-square tube; the signed mark sees the slower relative mode, falsifying reuse of the one-square rate.",
+  "verification": "Exact quaternion transfer with shared increment; global Hilbert–Schmidt limit, invariant spectral ratios and source overlap; 1024 reconstructions and 32 tridiagonal Wick checks. Internal only.",
   "blockers": [
-    "Open tube omits lateral exterior coupling by geometry and has shrinking transverse support.",
-    "Physically normalized bulk stress inverse-5/2 moment and common mass gap remain open."
+    "Two-square geometry has no growing transverse exterior.",
+    "Physically normalized bulk inverse-5/2 moment, continuum and common mass gap remain open."
   ],
-  "next_step": "Determine whether exterior-conditioned source comparison can control lateral exterior covariance without removing transverse modes, or pivot to physical thermal source weight.",
+  "next_step": "Pivot away from enumerating narrow widths; test a transverse exterior source estimate or the actual physical thermal window.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-tube-signed-propagation.md",
-    "continuation/verify-wilson-tube-signed-propagation-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-two-square-signed-tube.md",
+    "continuation/verify-wilson-two-square-signed-tube-2026-12-16.mjs"
   ]
 }
