@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 16: rectangular powered detector
+
+[Independent Appendix C.3 audit](PAPER-II-RECTANGULAR-DETECTOR-REFEREE-2026-12-16.md) credits Gessel–Viennot Theorem 1 for the positive binomial minors. The sharp unequal-degree criterion is a direct weight-interval consequence, not a substantive priority claim. It verifies the central detector for a local link only, not the full actual powered four-leaf quotient.
+
 ### December 16: exact mixed-loop angular overlap, crossed-cut nonimplication
 
 [Exact operator audit](PAPER-I-MIXED-ANGULAR-SITE-DENSITY-PRIORITY-2026-12-16.md) credits D’Andrea et al. (84) and Appendix A for the conjugation-angular projector of a single based loop. The crossed proper-pair projector has an explicit order-one obstruction to approximation by commuting loop-angle cutoffs. Balaji et al. §2.2 site electric-density truncation is scalar on fixed link-label fibers and so does not resolve this projector. Neither supplies the interacting original signed Wilson estimates; priority remains unresolved.
