@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T08:45:10.187Z",
-  "finished_utc": "2026-12-16T08:46:53.749Z",
-  "base_commit": "ca25c5f604974fe520a8fb2049256e7c4f68607b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / actual cubic Wilson embedding of the first open neutral dimer",
-  "summary": "The actual cubic exterior couples both embedded dimer states at first order; no linear combination remains isolated. The second-order difference survives spectator subtraction but is not the open stress line.",
-  "verification": "Exact Gauss carrier norm from Haar and Clebsch–Gordan traces, full-shell link-parity argument, and 4,039 exact rational or incidence assertions on two torus sizes.",
+  "started_utc": "2026-12-16T09:00:45.730Z",
+  "finished_utc": "2026-12-16T09:04:21.863Z",
+  "base_commit": "f9a7172aae616b74cf3f746f34c6021111dd602b",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / coherent two-hop ambient Wilson propagation in the E=48 shell",
+  "summary": "Computed the exact full-shell second and fourth carrier moments, including the constructive interference of both orders for 46 double detours. The supported slope spectrum differs quantitatively from the isolated dimer.",
+  "verification": "Analytic compact CG projections and two-step exclusion; independent 432 exact integer incidence, admissibility, path multiplicity and moment assertions.",
   "blockers": [
-    "The full (E=48) resonant component and its signed pair weights are not yet controlled.",
-    "No fixed-coupling soft estimate, physical continuum inverse-5/2 moment, or common dense threshold."
+    "First-order carrier measure is not the signed physical stress measure.",
+    "Full connected shell after virtual-source insertion, continuum inverse-5/2 moment and dense common threshold are open."
   ],
-  "next_step": "Classify or compress the actual coupled Gauss resonant component before estimating off-diagonal signed source weight; retain neighboring exterior faces and thermal weights.",
+  "next_step": "Measure the projected virtual-source vector on the actual resonant component; do not extrapolate or accumulate higher unsourced carrier moments.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-dimer-exterior-leakage.md",
-    "continuation/verify-wilson-dimer-exterior-leakage-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cubic-two-hop-moments.md",
+    "continuation/verify-wilson-cubic-two-hop-moments-2026-12-16.mjs"
   ]
 }
