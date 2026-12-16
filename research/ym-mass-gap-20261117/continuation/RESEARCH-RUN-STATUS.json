@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T13:15:22.156Z",
-  "finished_utc": "2026-12-16T13:17:48.663Z",
-  "base_commit": "2c54f601731e7e90c3523f54ab1b880ea2c24214",
+  "started_utc": "2026-12-16T13:30:51.980Z",
+  "finished_utc": "2026-12-16T13:33:33.507Z",
+  "base_commit": "5d69687ef9de04e3f8fc577337098de9fb2ba373",
   "disposition": "advanced",
-  "priority": "Track A D1 / exact equal-coupling six-link singlet rest selection",
-  "summary": "Reduced the actual homogeneous zero-momentum, zero-first-slope six-link rest response to a single cubic irreducible type of multiplicity three and proved an O(g³) signed amplitude bound within this true band at fixed lattice size.",
-  "verification": "Exact cube/rectangle loop geometry, full 48-element cubic representation argument, equivariant spectral transport and signed second-order cancellation; 187 independent geometric and character assertions.",
+  "priority": "Track A D1 / complete zero-momentum zero-slope six-link quadratic block",
+  "summary": "Computed the real compact Wilson rectangle–cube mixing coefficient, separated all three roots of the remaining multiplicity block, and proved an exact rest-source exclusion below order g² within this actual excited group on a controlled strong-electric path.",
+  "verification": "22 exact parity witnesses, analytic Haar contractions, aligned group projection, bounded scalar-subtracted coefficient, actual spectral transport and 401 independent arrowhead checks.",
   "blockers": [
-    "The 3×3 multiplicity dynamics and physically normalized all-sector low response remain open.",
-    "No physical inverse-5/2 moment, common threshold or continuum proof."
+    "Restricted Γ excited group only: all other momenta, full neutral spectrum and physical normalization remain untreated.",
+    "No physical inverse-5/2 moment, dense common threshold or continuum proof."
   ],
-  "next_step": "Test the actual homogeneous Wilson reduced cubic multiplicity matrix and its signed source, not a stronger geometric extrapolation from the multiplicity-free cube.",
+  "next_step": "Test nonzero input crystal-momentum fibers: retain the exact rest source and check whether any uniform separation or source cancellation survives there.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-six-link-rest-isotypes.md",
-    "continuation/verify-wilson-six-link-rest-isotypes-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-six-link-rest-block.md",
+    "continuation/verify-wilson-six-link-rest-block-2026-12-16.mjs"
   ]
 }
