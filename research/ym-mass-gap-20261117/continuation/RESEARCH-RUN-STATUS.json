@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T00:44:39.878Z",
-  "finished_utc": "2026-12-16T00:46:02.531Z",
-  "base_commit": "8487868845402b8cb68f68cc85f1a49b0a066158",
+  "started_utc": "2026-12-16T01:00:10.989Z",
+  "finished_utc": "2026-12-16T01:01:45.944Z",
+  "base_commit": "2a0d8101dc2c76f1a47888812ecba322e0d8005f",
   "disposition": "advance",
-  "priority": "Track A C/D1 / separated Wilson angular drift and coherent obstruction",
-  "summary": "The centered two-staple angular innovations do not propagate across disjoint stars under the stated bare conditioning; their signed exterior-force means do. Uniform RMS is O(beta^-1), and an actual coherent small-face field prevents any uniform pointwise smaller-order bound.",
-  "verification": "Exact tilted-sphere product and analytic susceptibility, joint original Wilson face moments, coherent native-link countertest; 197 independent quadrature, coherent-limit and mixture checks (numerical fixtures only).",
+  "priority": "Track B / sharp finite-coordinate cutoff transition",
+  "summary": "The actual eleven-projector top edge tends exponentially to 8 below pair-spin ratio 1/2 and to 10 between 1/2 and 1/sqrt(3); both values attained in ++.",
+  "verification": "Exact triangle/clique mask bounds, SU(2) axis average, closed trine Haar saddle and 9,282 graph/coefficient fixtures; known coherent-state normalization attributed to Livine–Speziale.",
   "blockers": [
-    "No decay of the retained exterior means with distance, no complete physically normalized stress-source estimate, and no inverse-5/2 spectral moment."
+    "Critical cutoff, lower spectral edge, priority and physical source control remain open."
   ],
-  "next_step": "Pivot from static angular elimination to an actual calibrated transfer-source bound; retain all thermal energies and unresolved exterior covariance.",
+  "next_step": "Return to Track A calibrated physical transfer and surviving low-energy source weight; keep Track B boundary and priority audit open.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-angular-drift-covariance.md",
-    "continuation/verify-wilson-angular-drift-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-CUTOFF-SPECTRAL-TRANSITION-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-cutoff-transition-2026-12-16.mjs"
   ]
 }

@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 — two strict upper-spectrum cutoff regimes
+
+[Cutoff transition](PAPER-II-CUTOFF-SPECTRAL-TRANSITION-2026-12-16.md) obtains matching all-vector bounds and closed singlet witnesses: the top eigenvalue jumps from 8 to 10 across the spin-to-label ratio 1/2 in the proved open intervals. The underlying closed coherent-intertwiner saddle is known; graph-specific matching results are promising, worldwide priority unconfirmed. No critical-ratio, lower spectral edge, physical energy or external review claim. Frozen manuscript unchanged.
+
 ## December 15 afternoon reconciliation — proof dependencies and quantum submagnetic band
 
 Reviewed worker checkpoint `a9f3185d07c65365672dbfda7618eb4fbbf98ef8`, recorded completion 19:17:29 UTC. Both manuscripts remain **readiness B**, with frozen original and standalone draft unchanged. No external review, worldwide priority or release.
