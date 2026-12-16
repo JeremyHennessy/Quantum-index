@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 17:45 UTC — Powered-center interpolation audit
+
+[Pascal inversion audit](PAPER-II-B2-INTERPOLATION-PASCAL-AUDIT-2026-12-16.md) verifies the analytic A.3 middle-strip closure by a distinct exact determinant argument, reconstructs the 42 exceptional grades and checks more than 415,000 exact identities. No whole-proof or originality sign-off.
+
 ## December 16 17:00 UTC — A.2 collision and cancellation audit
 
 [Exact collision audit](PAPER-II-B2-COLLISION-SMITH-AUDIT-2026-12-16.md) determines all split-jet elementary divisors and verifies why the merged lattice and graded saturation must be paid separately. Independent exact integer replay checked 145,800 minors. A.2 held under its stated degree caps in this pass; whole-proof and originality decisions remain open.
