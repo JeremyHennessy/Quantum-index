@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T22:44:52.000Z",
-  "finished_utc": "2026-12-16T22:45:54.000Z",
-  "base_commit": "670a61eef93497d492027e1ade7dfe7329104a38",
+  "started_utc": "2026-12-16T22:59:40.000Z",
+  "finished_utc": "2026-12-16T23:00:39.000Z",
+  "base_commit": "ff01505c3abc8c997118fa4527f31959ee3b86f0",
   "disposition": "advance",
-  "priority": "Track A / D1 — sharp native high-common-energy attenuation and conditioning",
-  "summary": "Obtain the optimal positive degree-bounded common initial energy filter on the actual signed Wilson mark, not on transition frequency, and make its precision, low-common and volume liabilities exact.",
-  "verification": "Literal transfer trace proof, Chebyshev alternation/minimax, sharp coefficient-norm calculation and product spectators. 120 exact polynomial and 480 direct trace checks.",
+  "priority": "Track A / D1 — source-local Wilson vacuum comparison without a gap assumption",
+  "summary": "Established fixed-momentum spectral shell comparison from original Wilson commutator locality and one causal-ball state discrepancy, eliminating full-volume vacuum fidelity from this conditional transfer.",
+  "verification": "Exact Lehmann comparison, norm-summed light cone, local trace duality, Schwartz tail; 96 exact Fock-space checks, including 12 nonzero transitions. Internal only.",
   "blockers": [
-    "Only the high initial energy part is paid; actual near-vacuum thermal source weight and local normalization remain open.",
-    "No physical trace inverse-5/2 moment, continuum or gap."
+    "Actual source-normalized local discrepancy, unbounded source debit and suppression of surviving low spectral weights remain open.",
+    "No inverse-5/2 moment, continuum or common gap."
   ],
-  "next_step": "Seek source-local initial excitation comparison on the actual Wilson ground or exterior. Do not raise the order of a global temperature fit.",
+  "next_step": "Audit a Wilson-specific estimate of source-local Gibbs/vacuum discrepancy, and return to Track B on the next manuscript-priority cycle.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-native-common-energy-filter.md",
-    "continuation/verify-wilson-native-common-energy-filter-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-local-commutator-vacuum-comparison.md",
+    "continuation/verify-wilson-local-commutator-comparison-2026-12-16.mjs"
   ]
 }
