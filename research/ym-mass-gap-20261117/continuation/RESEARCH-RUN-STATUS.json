@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T14:00:53.783Z",
-  "finished_utc": "2026-12-16T14:02:49.097Z",
-  "base_commit": "8eddf9dae28570e1a8bcdc304244fd919ee2a99f",
+  "started_utc": "2026-12-16T14:15:19.145Z",
+  "finished_utc": "2026-12-16T14:17:08.562Z",
+  "base_commit": "acec8e8e5fd6c24705686f4d8b9a5fa92625f677",
   "disposition": "advanced",
-  "priority": "Track A D1 / exact corner momentum exclusion of positive signed rest lines",
-  "summary": "Computed the exact Bloch-twisted cubic action and proved all five irreducibles in the actual fourteen-dimensional six-link corner zero-slope group are inequivalent. This rules out signed rest transitions without needing higher-order energy separation.",
-  "verification": "Analytic little-group decomposition and exact equivariant spectral transport; 203,929 independent signed-action, group-law and character checks.",
+  "priority": "Track B / normalized split coherent intertwiner and finite Gram law",
+  "summary": "Derived exact finite-n Haar amplitudes and the normalized Bessel crossover when one carrier on each side is independently tilted. Proved strict finite-list Gram positivity; a one-sided tilt remains rank one.",
+  "verification": "Highest-weight proof, dominated full-coordinate convergence, and 13,648 exact independent Casimir and normalization checks plus 45 signed real limit checks.",
   "blockers": [
-    "Generic input momenta and transitions to other physical bands remain unpaid.",
-    "No physical inverse-5/2 moment, dense common threshold or continuum proof."
+    "Crossed-pair projector off-diagonals, growing-list conditioning and originality remain open.",
+    "No change to D1 stress moment, continuum or dense mass-gap obligations."
   ],
-  "next_step": "Leave the exactly protected corner and test generic momentum or an isolated symmetry line, where surviving neutral multiplicity has genuine signed dynamics.",
+  "next_step": "Return to Track A generic neutral momentum and absolute physical response; for Track B compute crossed-cut interference in the split spin channels.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-six-link-corner-selection.md",
-    "continuation/verify-wilson-six-link-corner-selection-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-SPLIT-HAAR-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-split-haar-2026-12-16.mjs"
   ]
 }
