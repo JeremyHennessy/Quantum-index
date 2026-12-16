@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T03:29:45.604Z",
-  "finished_utc": "2026-12-16T03:31:57.849Z",
-  "base_commit": "d45063e82c60563650533051291356b44933a173",
+  "started_utc": "2026-12-16T03:45:47.697Z",
+  "finished_utc": "2026-12-16T03:47:56.365Z",
+  "base_commit": "1a0c05801bbfca4c6452c2081a26fc4d6ca51afa",
   "disposition": "advance",
-  "priority": "Track A D1 / full signed native two-time soft-shell comparison",
-  "summary": "An exact positive two-separation original Wilson test cancels all static blocks with no aliases. Keeping filters on the actual spectral pairs yields O(a^2) soft-shell amplitude debit for the complete signed mark at fixed stencil or full momentum average, without a shrinking-frequency penalty in the debit.",
-  "verification": "Exact native three-power gluing and KMS reverse pairing, true spectral projection of the skew correction and both endpoint norm errors, finite Parseval, 1,762 executable algebra and shell visibility checks.",
+  "priority": "Track B / actual full eleven-cut smallest positive edge",
+  "summary": "All eleven literal-quarter soft pair projections have strictly positive exponentially small eigenvalues, in both b↔c-odd symmetry sectors. Exact degree-one relations and a commuting common-axis envelope rule out geometric repair by the other nine cuts.",
+  "verification": "Degree-one null coordinate restriction via the proved exact matching complex; independent common-axis enclosure using true pair spin weights, original singlet projection and positive singular-value min–max; 9,662 graph and exact-tail fixture checks.",
   "blockers": [
-    "Same exact finite-time Hamiltonian only, at fixed spatial parameters. Actual two-time signal/exterior covariance, calibrated continuum limit and inverse-5/2 moment remain open."
+    "Uses the existing literal-quarter full degree-one proof; no extension to raised cutoff, no sharp lower-edge asymptotics, no Hamiltonian energy claim. Independent nearest-prior comparison and manuscript assembly remain open."
   ],
-  "next_step": "Return to Paper II proof assembly on the next bounded secondary batch; for Track A use the paid mark debit only with a genuine interacting bound of the two-time readout or other source-weighted absolute shell test.",
+  "next_step": "Return to Track A: use the actual native signed two-time readout or a source-weighted thermal-to-vacuum comparison; no further static marginal tests as a proposed proof.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-signed-two-time-soft-shell.md",
-    "continuation/verify-wilson-signed-two-time-soft-shell-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-FULL-ELEVEN-CUT-LOWER-EDGE-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-full-eleven-cut-lower-edge-2026-12-16.mjs"
   ]
 }
