@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T09:59:52.742Z",
-  "finished_utc": "2026-12-16T10:02:34.737Z",
-  "base_commit": "2598aa4b911f0f45d65800bfd5d419f6f729178d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / test spacing-free grouping against the exact signed rest source",
-  "summary": "Proved a spacing-free g^4 forward budget in one whole true bare Wilson shell. An exact affine comparator disproves generic recovery of isolated-slope suppression after merging: order-g^4 true frequency retains order-g^4 squared mark.",
-  "verification": "Horizontal source compression, exact analytic Schur pencil and source reconstruction, distinct partial- versus path-derivative test, and 85 independent numerical residual/scale checks.",
+  "started_utc": "2026-12-16T10:15:41.520Z",
+  "finished_utc": "2026-12-16T10:18:50.285Z",
+  "base_commit": "a1b5845f64b6629e45f0edd80596815f40481f23",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / local Gauss exclusion in the original-period signed source",
+  "summary": "Proved the Wilson plaquette zero-grade mark annihilates the full local kinetic event below 9 and is sharp on a hexagon. Paid exact low-frequency dressing error and reduced the leading source budget to an actual local Gibbs high-occupation event, whose bare exponent is exactly 9.",
+  "verification": "Analytic Gauss graph/parity exclusion, Haar convolution, compact bounded-locality/dressing and positive polymer sum proofs; 1,095 independently enumerated integer checks.",
   "blockers": [
-    "A Wilson-specific near-resonance/source estimate is still absent; the affine example is not a Wilson lower bound.",
-    "Physical inverse-5/2 moment and dense physical threshold remain open."
+    "No interacting exponent improvement for the local threshold event yet; bare reference is not the actual Gibbs law.",
+    "The physical weak-coupling inverse-5/2 moment and dense positive threshold remain open."
   ],
-  "next_step": "Pivot to an original-source local estimate or source-selective thermal-to-vacuum comparison instead of additional separated-cluster derivatives.",
+  "next_step": "Test a Wilson-specific Gibbs upper on the local above-9 event after exact dressing; do not transfer the bare exponent via a scalar form inequality.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-crowded-rest-source.md",
-    "continuation/verify-wilson-crowded-rest-source-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-local-active-threshold.md",
+    "continuation/verify-wilson-local-active-threshold-2026-12-16.mjs"
   ]
 }
