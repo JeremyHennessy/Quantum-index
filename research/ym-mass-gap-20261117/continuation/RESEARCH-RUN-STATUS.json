@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T04:00:11.647Z",
-  "finished_utc": "2026-12-16T04:03:27.911Z",
-  "base_commit": "5d7b7c50adfebe0e5c059751920f816ad0475d3d",
-  "disposition": "falsified",
-  "priority": "Track A D1 / actual compact Wilson momentum-zero domination",
-  "summary": "A full, all-common-energy compact Wilson shell has rest/moving commutator mass ratio at most L^(-8+o(1)) on the same homogeneous original-period Gibbs trace. Absolute spatial positivity of this filtered kernel fails.",
-  "verification": "Independent cubic and Rayleigh quartic coefficients, actual electric cell Fourier amplitude and graph-norm Riesz errors, entire first-band rest exclusion, exact high-energy sum at a declared cooling period; 953 fixture checks.",
+  "started_utc": "2026-12-16T04:15:25.915Z",
+  "finished_utc": "2026-12-16T04:17:53.526Z",
+  "base_commit": "888b64540d147ea626a838d0f45587af7443b76e",
+  "disposition": "advance",
+  "priority": "Track A D1 / direct textured moving-pattern susceptibility",
+  "summary": "Real opposite electric and magnetic Wilson modulation gives a volume- and wavevector-uniform inverse-first average at periods above logarithmic cooling. Translation-even analytic pressure does not by itself imply homogeneous pointwise control.",
+  "verification": "Compact bump upstairs and positive gauge-invariant ground, exact representation heat trace, convex energy estimate and Gibbs susceptibility with contact and static block, staggered extensive comparator and 168 fixtures.",
   "blockers": [
-    "The moving line is spacelike in cell units and mildly reported only on an explicitly strong-electric shrinking g path; no physical timelike, unchanged two-time or calibrated SU(2) bound follows."
+    "Different textured laws in the average; no bound at prescribed homogeneous coupling, no calibrated timelike or inverse-5/2 estimate."
   ],
-  "next_step": "Do not pursue extra strong-electric momentum line variants. Test an interacting estimate on actual normalized two-time timelike response that has no global rest-domination premise.",
+  "next_step": "Do not shrink an unqualified modulation interval. Next bounded manuscript review may test independent precedents; the primary next test remains an actual homogeneous source estimate.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-rest-domination-counterexample.md",
-    "continuation/verify-wilson-rest-domination-counterexample-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-textured-pressure.md",
+    "continuation/verify-wilson-textured-pressure-2026-12-16.mjs"
   ]
 }
