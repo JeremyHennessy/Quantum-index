@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T03:15:28.092Z",
-  "finished_utc": "2026-12-16T03:17:33.228Z",
-  "base_commit": "f84e6078c6b4cb3037c64e5dc7f08ca9eb569b46",
-  "disposition": "falsified",
-  "priority": "Track A D1 / source-weighted thermal-to-vacuum comparison",
-  "summary": "Exact Gibbs/vacuum agreement of all equal-time configuration observables in a native compact U(1) Wilson control coexists with a true soft thermal source line. Even complete local quantum cooling O(exp(-2B)) at B=c log(1/epsilon) does not bound its inverse-fifth dyadic weight for c<=2.",
-  "verification": "Exact Gauss character transfer, full Gibbs normalization, trace limit with summable contour bound, independent integer/character cross-check (1,852,920 assertions), uniform high-current shell remainder.",
+  "started_utc": "2026-12-16T03:29:45.604Z",
+  "finished_utc": "2026-12-16T03:31:57.849Z",
+  "base_commit": "d45063e82c60563650533051291356b44933a173",
+  "disposition": "advance",
+  "priority": "Track A D1 / full signed native two-time soft-shell comparison",
+  "summary": "An exact positive two-separation original Wilson test cancels all static blocks with no aliases. Keeping filters on the actual spectral pairs yields O(a^2) soft-shell amplitude debit for the complete signed mark at fixed stencil or full momentum average, without a shrinking-frequency penalty in the debit.",
+  "verification": "Exact native three-power gluing and KMS reverse pairing, true spectral projection of the skew correction and both endpoint norm errors, finite Parseval, 1,762 executable algebra and shell visibility checks.",
   "blockers": [
-    "Anisotropic Abelian comparator without spatial magnetic potential, not the calibrated SU(2) stress or a continuum claim. Neither the target inverse-5/2 moment nor a physical threshold is paid."
+    "Same exact finite-time Hamiltonian only, at fixed spatial parameters. Actual two-time signal/exterior covariance, calibrated continuum limit and inverse-5/2 moment remain open."
   ],
-  "next_step": "Use the already localized dynamical test on the unchanged signed compact source, paying off-diagonal two-time and high common-energy contributions; do not repeat static comparison or refine symmetry exclusions.",
+  "next_step": "Return to Paper II proof assembly on the next bounded secondary batch; for Track A use the paid mark debit only with a genuine interacting bound of the two-time readout or other source-weighted absolute shell test.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-configuration-blind-cooling.md",
-    "continuation/verify-wilson-configuration-blind-cooling-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-signed-two-time-soft-shell.md",
+    "continuation/verify-wilson-signed-two-time-soft-shell-2026-12-16.mjs"
   ]
 }
