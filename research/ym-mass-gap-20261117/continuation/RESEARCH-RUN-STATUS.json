@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T11:00:40.897Z",
-  "finished_utc": "2026-12-16T11:03:16.559Z",
-  "base_commit": "6c8e364bfa2e0a47f6daa1dc2ecf7d8fb63690f3",
-  "disposition": "falsified",
-  "priority": "Track A D1 / native connected local Wilson threshold under cooling",
-  "summary": "The true bare local active-threshold probability has a volume-uniform quartic vacuum floor from a connected Wilson rectangle. Cancelling unmarked distant thermal histories cannot remove it. Exact dressing is necessary for this cooling route.",
-  "verification": "Explicit two-face Gauss selection and Haar convolution, 85 separate geometry/exact second-moment assertions, and a volume-uniform local-operator Taylor remainder from fixed-order spectral-flow differentiation.",
+  "started_utc": "2026-12-16T11:14:43.605Z",
+  "finished_utc": "2026-12-16T11:16:58.461Z",
+  "base_commit": "06635758268dd11664cac000aadd8764f0877815",
+  "disposition": "advance",
+  "priority": "Track B / literal pair-angle tail used in Paper II",
+  "summary": "An exact pair-spin distribution yields a two-sided rejection estimate, a Bessel crossover at overlap of order 1/n and a sharp linear moderate-tilt cost. Improving the unprojected pair cost to quadratic cannot enlarge the prior cap.",
+  "verification": "Highest-weight norm and lowering calculation, exact Legendre expansion and two-sided integral bound; 2,646 independent coefficient, recurrence and numerical profile checks.",
   "blockers": [
-    "Actual dressed marked thermal ratio needs a local bound with the original period at fixed coupling; the size-weighted small-Bg expansion does not supply it.",
-    "No change to the physical inverse-5/2 moment or dense threshold."
+    "Joint Haar-projected rejected Gram and sharp full-frame edge remain open.",
+    "Classical inputs are credited; full theorem priority remains unresolved. No physical stress or mass-gap inference."
   ],
-  "next_step": "Test direct cancellation or localization of the first wrapped marked contour in the exactly vacuum-subtracted/dressed ratio, with comparable source normalization.",
+  "next_step": "Return to Track A and test Wilson dressed thermal occupation using local band or wrapped contour cancellation, not the bare projector floor.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-bare-threshold-virtual-floor.md",
-    "continuation/verify-wilson-bare-threshold-virtual-floor-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-EXACT-ANGULAR-TAIL-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-exact-angular-tail-2026-12-16.mjs"
   ]
 }
