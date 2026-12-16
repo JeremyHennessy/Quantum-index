@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T06:00:55.347Z",
-  "finished_utc": "2026-12-16T06:02:44.826Z",
-  "base_commit": "1bc069a492235eb43e8a6a996c5d987cd854d43d",
+  "started_utc": "2026-12-16T06:15:18.426Z",
+  "finished_utc": "2026-12-16T06:17:17.214Z",
+  "base_commit": "431251972315f5d9e43863f7f00c2303ec1e2772",
   "disposition": "advance",
-  "priority": "Track A C/D1 / exact signed joint Wilson curvature response",
-  "summary": "Proved simultaneous weighted source response control for the full signed quadratic family, retaining the cross-cut Gram and identifying the unpaid common mode.",
-  "verification": "Pointwise compact derivative incidence, symmetric Gram diagonalization and Frobenius duality, 181,992 algebraic fixtures, and exact periodic transverse common-mode falsification.",
+  "priority": "Track A C/D1 / local center parity and actual signed common-block shell",
+  "summary": "Improved the actual normalized Wilson rest-shell bound by a bounded-period coupling power using a local center flip of the signed common-block double commutator.",
+  "verification": "Exact even-period plaquette sign identity, finite-support parity, trace-class Duhamel response, full upper-error recombination and two-level crossover control; 5,806 exact fixture assertions.",
   "blockers": [
-    "The actual normalized stress predictor's common-mode projection and physical limit are unpaid.",
-    "Weighted inverse-5/2 target and dense physical threshold remain open."
+    "No extra gain at large Bg, fixed-coupling infrared, or limit calibration.",
+    "The inverse-5/2 normalized stress target and dense physical spectrum threshold remain open."
   ],
-  "next_step": "Pivot from contrast filtering to a Wilson-specific original same-period signed source estimate for the surviving common block.",
+  "next_step": "Test the interacting large-Bg local sign-patch susceptibility or an independent signed common-block mechanism; retain full original period.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-joint-curvature-gram.md",
-    "continuation/verify-wilson-joint-curvature-gram-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-local-center-flip-rest.md",
+    "continuation/verify-wilson-local-center-flip-rest-2026-12-16.mjs"
   ]
 }
