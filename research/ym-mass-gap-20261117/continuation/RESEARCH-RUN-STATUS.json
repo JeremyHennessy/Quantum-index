@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T23:30:54.000Z",
-  "finished_utc": "2026-12-16T23:31:57.000Z",
-  "base_commit": "dd22a83491d1afd8836f02104178a0e62e2ed0ed",
-  "disposition": "advance",
-  "priority": "Track A / D1 — actual local Gibbs/vacuum distance with linear excitation density",
-  "summary": "Paid the original local thermal-to-vacuum trace norm at the strong-electric endpoint without square-root loss, and derived its cubic box coefficient in the actual bare Gauss spectrum.",
-  "verification": "Exact stationarity and fixed gap filter on arbitrary bounded local tests, dyadic vacuum compression and pressure bound; 9720 exact four-cycle reconstructions and 27 incidence checks.",
+  "started_utc": "2026-12-16T23:45:16.000Z",
+  "finished_utc": "2026-12-16T23:46:15.000Z",
+  "base_commit": "3d07af334ef2bd285c52560c863bbf8a5d05fac5",
+  "disposition": "falsified",
+  "priority": "Track A / D1 — test gap-free linear cooling from diagonal occupation",
+  "summary": "Constructed genuine local equilibrium with exact product vacuum in which trace discrepancy scales as the square root of local occupation. This rules out a gap-free stationarity/occupation substitution.",
+  "verification": "Exact local parent kernel, normalized Gibbs perturbation bound and block mixture calculation; 35 finite rank and 92 independent reduced projector checks. Internal only.",
   "blockers": [
-    "Uses the already known upstairs strong-electric gap; gives no weak physical or continuum estimate.",
-    "Full normalized signed-source bound, inverse-5/2 moment and common gap remain open."
+    "Comparator is not Wilson; actual Wilson neutral coherent leakage remains unpaid.",
+    "Physical inverse-5/2 moment, continuum and common gap remain open."
   ],
-  "next_step": "Test whether a source-restricted substitute for the upstairs gap can force two-sided localization in the actual Wilson law; do not carry the known-gap input into the target regime.",
+  "next_step": "Pivot from scalar occupation to actual source-specific suppression, e.g. a spatially local neutral coherence test of the Wilson bridge; do not reuse the gap-free linear inference.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-local-thermal-vacuum-trace-rate.md",
-    "continuation/verify-wilson-local-vacuum-plaquette-coefficient-2026-12-16.mjs"
+    "continuation/2026-12-16-local-coherent-thermal-square-root.md",
+    "continuation/verify-local-coherent-thermal-square-root-2026-12-16.mjs"
   ]
 }
