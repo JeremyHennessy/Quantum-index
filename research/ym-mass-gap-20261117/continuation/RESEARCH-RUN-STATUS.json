@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T16:15:56.274Z",
-  "finished_utc": "2026-12-16T16:17:25.624Z",
-  "base_commit": "a75dfc5852c5f8f47fa4f45daee1c0945d97b132",
+  "started_utc": "2026-12-16T16:30:46.672Z",
+  "finished_utc": "2026-12-16T16:32:24.792Z",
+  "base_commit": "8e7dbd04e49fd003105584f016b12b8f9c2c3202",
   "disposition": "advance",
-  "priority": "Track B / adversarial exact-rank audit of Paper II B.2",
-  "summary": "Reconstructed the powered local-to-global and characteristic-zero rank interfaces; independently verified the rectangle rank and reported residue losses by integer elimination, with explicit modular false-negative controls.",
-  "verification": "51571 exact checks and a separate analytic audit; not a full boundary replay or external referee review.",
+  "priority": "Track A D1 / volume-uniform complete signed fixed-momentum shell",
+  "summary": "Exact positive compact-time testing and per-label spatial commutators extend the bounded-source endpoint method to the full moving signed mark at each momentum, without a volume factor or a thermal cut.",
+  "verification": "Analytic original-law tail plus endpoint dressing, exact Bohr-frequency testing and spatial locality; 2,500 arithmetic checks. No external referee.",
   "blockers": [
-    "Whole-proof review and scientific originality remain open (readiness B).",
-    "Track A's absolute normalized inverse-5/2 moment and continuum/common gap remain open."
+    "Requires known fixed-spatial-mesh strong-electric gap; pays a cone loss at small frequency.",
+    "Absolute physical inverse-5/2 moment, continuum and common gap remain open."
   ],
-  "next_step": "Test literal A.2 mixed-cell reassignment and shifted divisor cancellation end-to-end; continue Track A fixed-momentum source control without assuming a physical gap.",
+  "next_step": "Investigate a source-weighted forward estimate without the growing time cone, or a weak physical-scale replacement for the endpoint density.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-EXACT-RANK-INTERNAL-AUDIT-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-rank-audit-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-full-signed-fixed-momentum-cooling.md",
+    "continuation/verify-wilson-full-signed-fixed-momentum-cooling-2026-12-16.mjs"
   ]
 }
