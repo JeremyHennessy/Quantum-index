@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T15:00:47.409Z",
-  "finished_utc": "2026-12-16T15:02:38.738Z",
-  "base_commit": "d6c05609190416fceb138a806b6487b8baf832e7",
-  "disposition": "advanced",
-  "priority": "Track A D1 / all fixed fibers quadratic-dark signed cancellation",
-  "summary": "Center parity holds fiberwise on the exact Gauss space. The whole true quadratic-dark group has no cubic splitting, and the moving-isometry source identity cancels quartic intra-group amplitudes, leaving O(g⁶).",
-  "verification": "Three analytic equivariant transports, exact signed source connection, original partition function, 53,300 independent seam/gauge/cycle/algebra checks.",
+  "started_utc": "2026-12-16T15:14:38.480Z",
+  "finished_utc": "2026-12-16T15:17:01.108Z",
+  "base_commit": "3c689fa2ed82b0760bc5c2c3dcba6c962ae2b038",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / one-cut closure of the actual signed two-time soft readout",
+  "summary": "Original finite Wilson stress readout splits exactly into the one-cut lift and an orthogonal two-cut residual. A positive four-state literal edge model has zero on both one-cut projections but a nonzero positive physical line, including arbitrarily small line energies.",
+  "verification": "Finite compact transfer factorization and projection algebra; 7,776 exact integer checks of literal traces, both conditional projections and physical line weight. No external referee.",
   "blockers": [
-    "No uniform radius over momentum or spatial refinement, and no estimate for intervals between different quadratic bands.",
-    "No inverse-5/2 moment, continuum theory or common mass gap."
+    "No interacting bound on the actual full normalized Wilson joint-cut residual or its low-neutral exterior contribution.",
+    "No inverse-5/2 moment, common threshold or continuum claim."
   ],
-  "next_step": "Pivot away from finite symmetry bands to actual original-law connected neutral response or source-selective common-energy control. No further higher-order counting by itself.",
+  "next_step": "Develop a Wilson-specific joint-cut source approximation with a paid residual; do not infer it from a one-cut inverse. Resume standalone Paper II assembly in the next Track B batch.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-six-link-dark-parity-source.md",
-    "continuation/verify-wilson-six-link-dark-parity-source-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-two-cut-residual.md",
+    "continuation/verify-wilson-two-cut-residual-2026-12-16.mjs"
   ]
 }
