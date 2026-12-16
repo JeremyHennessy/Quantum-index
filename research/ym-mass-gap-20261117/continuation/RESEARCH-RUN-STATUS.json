@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T13:30:51.980Z",
-  "finished_utc": "2026-12-16T13:33:33.507Z",
-  "base_commit": "5d69687ef9de04e3f8fc577337098de9fb2ba373",
+  "started_utc": "2026-12-16T13:45:37.776Z",
+  "finished_utc": "2026-12-16T13:47:58.632Z",
+  "base_commit": "a7c33f2241e03f25819060cda4c3fb724f604ff6",
   "disposition": "advanced",
-  "priority": "Track A D1 / complete zero-momentum zero-slope six-link quadratic block",
-  "summary": "Computed the real compact Wilson rectangle–cube mixing coefficient, separated all three roots of the remaining multiplicity block, and proved an exact rest-source exclusion below order g² within this actual excited group on a controlled strong-electric path.",
-  "verification": "22 exact parity witnesses, analytic Haar contractions, aligned group projection, bounded scalar-subtracted coefficient, actual spectral transport and 401 independent arrowhead checks.",
+  "priority": "Track A D1 / exact Wilson low-label Bloch countertest to uniform mixing",
+  "summary": "Computed the actual momentum-dependent quadratic rectangle–cube mixing, including an exact zero at the cubic corner and three unmixed rectangle combinations at every input momentum. This identifies the higher-order sectors that a global rest-line argument must handle.",
+  "verification": "Exact four-path coordinates and incidence projection; 19,395 Bloch phase/parity/Gram assertions plus six rank controls.",
   "blockers": [
-    "Restricted Γ excited group only: all other momenta, full neutral spectrum and physical normalization remain untreated.",
+    "Higher-order splitting and signed source matrix elements of the unmixed sectors are unknown.",
     "No physical inverse-5/2 moment, dense common threshold or continuum proof."
   ],
-  "next_step": "Test nonzero input crystal-momentum fibers: retain the exact rest source and check whether any uniform separation or source cancellation survives there.",
+  "next_step": "Check the actual little-group selection and first higher-order signed source on the unmixed rectangle sector instead of assuming uniform quadratic separation.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-six-link-rest-block.md",
-    "continuation/verify-wilson-six-link-rest-block-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-six-link-bloch-mixing.md",
+    "continuation/verify-wilson-six-link-bloch-mixing-2026-12-16.mjs"
   ]
 }
