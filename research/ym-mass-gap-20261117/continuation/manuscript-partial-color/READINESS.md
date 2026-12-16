@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 — exact sharp-cut priority audit
+
+[Theorem-level comparison and exact obstructions](PAPER-II-SHARP-CUT-ASYMPTOTICS-AUDIT-2026-12-16.md) checks Borthwick–Paul–Uribe’s algebraic Weyl window and Deleporte’s analytic localization and tunneling results. Smooth approximations do not uniformly realize even one of the literal adjacent spin cuts on the singlets. Exact intersection/rank information and identical complete formal symbols do not determine an exponential positive eigenvalue count. Existing techniques receive attribution; the actual eleven-cut theorem is a nontrivial extension with priority unresolved. Readiness stays B. No frozen-text change.
+
 ## December 16 — exact agreement is stricter than approximate agreement
 
 [Exact common-range threshold](PAPER-II-EXACT-COMMON-RANGE-2026-12-16.md) distinguishes the q≥ceil(4n/5) finite-label onset of eigenvalue 11 from the earlier asymptotic norm-11 onset at ratios greater than √(2/5). It also gives exact onset multiplicities, the first ten-fold common range and a quantitative positive finite-size deficit at the upper critical ratio's floor. The exact threshold is a graph-specific direct consequence of classical bracket divisibility and Clebsch–Gordan; it does not establish standalone priority or settle the critical limit. Readiness remains B; frozen text unchanged.
