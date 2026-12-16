@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T04:30:13.483Z",
-  "finished_utc": "2026-12-16T04:31:51.885Z",
-  "base_commit": "fac4f4cf2aa6cd03b5029e7349b0c1d006576136",
-  "disposition": "advance",
-  "priority": "Track B / unequal-label full lower edge and scalar-weight conditioning",
-  "summary": "Extended the full eleven-cut exponentially small positive eigenvalues uniformly to both allowed label raises. Arbitrary positive scalar weights cannot fix relative conditioning. Primary precedent comparison isolates the scoped result.",
-  "verification": "Analytic compact nondegenerate weighted triangle, uniform exact Haar normalization, common-axis tail envelope, matching-exactness null coordinate test, character-preserving min–max, 117,282 fixture assertions and primary precedent audit.",
+  "started_utc": "2026-12-16T04:44:43.540Z",
+  "finished_utc": "2026-12-16T04:46:47.331Z",
+  "base_commit": "4187fc2157cce0adbc2770c8479d4a94d96fe09e",
+  "disposition": "falsified",
+  "priority": "Track A D1/C / fixed-period pointwise extraction from pressure",
+  "summary": "Constructed an interacting finite-range collective counterexample at fixed B: no exact stationary source block, uniform textured pressure average, inverse-first response growing like volume in a strictly positive shrinking window, and vanishing absolute plateau-subtracted two-time difference.",
+  "verification": "Primary finite-torus infrared bound and Parseval; explicit positive stencil; parity resultant with large-field witness; exact original Gibbs commutator tail and detailed balance; 53,492 fixture assertions.",
   "blockers": [
-    "Originality beyond checked primary references is unresolved, no sharp lower rate or raised-cutoff result, no statement about physical energies or Yang–Mills gap."
+    "No actual Wilson pointwise estimate, physical inverse-5/2 moment or dense threshold.",
+    "The spin countertest uses a transverse coefficient tending to zero and is not a physical timelike result."
   ],
-  "next_step": "Return to primary Track A actual homogeneous two-time response. Preserve new lower-edge result additively for internal Paper II manuscript review.",
+  "next_step": "Pivot from generic homogeneous pressure extraction to a frequency-matched bound on retained neutral covariance for both exact normalized Wilson source insertions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-FULL-FRAME-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-unequal-full-frame-2026-12-16.mjs"
+    "continuation/2026-12-16-fixed-period-collective-pressure.md",
+    "continuation/verify-fixed-period-collective-pressure-2026-12-16.mjs"
   ]
 }
