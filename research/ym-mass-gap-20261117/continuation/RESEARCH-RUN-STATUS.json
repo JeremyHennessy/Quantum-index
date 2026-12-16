@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T20:15:25.000Z",
-  "finished_utc": "2026-12-16T20:17:48.359Z",
-  "base_commit": "6ec8c369f53acf8981e9dac3aa28f84d75c825c9",
+  "started_utc": "2026-12-16T20:30:08.000Z",
+  "finished_utc": "2026-12-16T20:32:10.570Z",
+  "base_commit": "97a8b5c2563ee24852b20efe175e36daa2d6b6ec",
   "disposition": "advance",
-  "priority": "Track A C/D1 / shared-anchor bound on actual doubly retained stress",
-  "summary": "Bounded the actual original-period residual by common signed cycles and source-weighted unmatched tails, with explicit loss for coarse projections; disproved the need for global full-cut overlap.",
-  "verification": "Conditional coupling and reversible pairing proofs; 216 weighted currents and 192 gapped spectator comparisons; no external referee.",
+  "priority": "Track A nonlinear/source dictionary / exact open compact Wilson omitted orientation",
+  "summary": "Proved the sharp 3/beta discarded signed-source variance in an unrestricted Wilson cube for constituent scalars and pairwise Gram summaries.",
+  "verification": "Exact maximal-tree words, Haar inversion and original conditional weights, Laplace theorem plus Hessian constant; 512 gauge reconstructions and 36 Gaussian contractions; no external referee.",
   "blockers": [
-    "Wilson-specific physical-scale bounds on the signed cycles, unmatched tails and normalized projection error remain unpaid.",
-    "One-cut inverse term, inverse-5/2 moment and common continuum threshold remain open."
+    "Cell-scale source loss is not a two-cut physical residual bound or physically normalized refinement estimate.",
+    "Physical inverse-5/2 moment, continuum and common mass gap remain open."
   ],
-  "next_step": "Test a genuinely two-cut local channel with a proved normalized approximation rather than full-cut agreement.",
+  "next_step": "Retain an ordered mixed trace with actual source weight in a composed block, or prove stability of its discarded contribution.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-two-cut-common-anchor.md",
-    "continuation/verify-wilson-two-cut-common-anchor-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cube-ordered-orientation.md",
+    "continuation/verify-wilson-cube-ordered-orientation-2026-12-16.mjs"
   ]
 }
