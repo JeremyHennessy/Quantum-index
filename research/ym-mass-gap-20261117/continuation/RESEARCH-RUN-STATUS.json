@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T19:59:38.000Z",
-  "finished_utc": "2026-12-16T20:02:40.020Z",
-  "base_commit": "61ff02da9e2c225595a640a79d28b5438087730f",
+  "started_utc": "2026-12-16T20:15:25.000Z",
+  "finished_utc": "2026-12-16T20:17:48.359Z",
+  "base_commit": "6ec8c369f53acf8981e9dac3aa28f84d75c825c9",
   "disposition": "advance",
-  "priority": "Track B Paper I / mixed angular and site-density truncation originality audit",
-  "summary": "Identified the exact prior loop-angular projector and proved that a crossed proper-pair cut cannot be approximated by scalar link or commuting loop-angular cutoffs at the requested asymptotic ratio.",
-  "verification": "Compared four primary sources; gauge-fixed Haar identification, explicit singlet-product norm proof, and 312 grouped exact Casimir checks. No external referee.",
+  "priority": "Track A C/D1 / shared-anchor bound on actual doubly retained stress",
+  "summary": "Bounded the actual original-period residual by common signed cycles and source-weighted unmatched tails, with explicit loss for coarse projections; disproved the need for global full-cut overlap.",
+  "verification": "Conditional coupling and reversible pairing proofs; 216 weighted currents and 192 gapped spectator comparisons; no external referee.",
   "blockers": [
-    "Original interacting Wilson theorem priority unresolved; frozen manuscript readiness B.",
-    "Physical inverse-5/2 moment and common continuum threshold remain open."
+    "Wilson-specific physical-scale bounds on the signed cycles, unmatched tails and normalized projection error remain unpaid.",
+    "One-cut inverse term, inverse-5/2 moment and common continuum threshold remain open."
   ],
-  "next_step": "Resume Track A on an interacting, source-specific low-neutral bound; continue exact recoupling/weak-Wilson priority comparison in Track B.",
+  "next_step": "Test a genuinely two-cut local channel with a proved normalized approximation rather than full-cut agreement.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-MIXED-ANGULAR-SITE-DENSITY-PRIORITY-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-i-crossed-angular-priority-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-two-cut-common-anchor.md",
+    "continuation/verify-wilson-two-cut-common-anchor-2026-12-16.mjs"
   ]
 }
