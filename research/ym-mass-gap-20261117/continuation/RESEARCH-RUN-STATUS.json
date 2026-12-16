@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T07:00:29.400Z",
-  "finished_utc": "2026-12-16T07:02:59.370Z",
-  "base_commit": "2f4bdae46253d33eceb1648dc81c9ade07176f78",
+  "started_utc": "2026-12-16T07:15:54.184Z",
+  "finished_utc": "2026-12-16T07:17:30.439Z",
+  "base_commit": "d86773fe5ed1b387894f63c41af071dc836cfe58",
   "disposition": "advance",
-  "priority": "Track B / original eleven-cut lower-edge multiplicity and literature audit",
-  "summary": "Proved a positive dimensional fraction of exponentially small strictly positive frame eigenvalues in each stated isotype via an open cap and six-shape packing, without merging the sharper prior endpoint claim.",
-  "verification": "Exact angular-momentum band selection and propagator tail, closed six-coordinate chart, uniform Haar bound, swapped-shape separation and actual kernel-complement min–max; 7,239 geometric and scale fixture assertions; primary coherent/frame comparison.",
+  "priority": "Track A C/D1 / local energy form of actual signed Wilson remainder",
+  "summary": "Extended the cold signed Wilson shell window down to g^(7/2) using linked local first energy forms for the exact bounded remainders, rather than long-time volume or extra normal-form orders.",
+  "verification": "Compact first-derivative form algebra, linked support/domain proof, thermal spectral identity and 1,709 exact fixture assertions.",
   "blockers": [
-    "Sharp endpoint rate at positive fractional multiplicity is open; exact literal-quarter relation remains an inherited dependency.",
-    "No external scientific priority, independently reviewed manuscript readiness, or physical transfer implication."
+    "The remainder's full first moment is paid; its actual lighter spectral part below g^(7/2) is not.",
+    "No fixed-coupling infrared, physical inverse-5/2 moment, or common threshold."
   ],
-  "next_step": "Return to Track A: estimate the bounded signed Wilson remainder controlling frequencies below g^(5/2). Preserve Track B readiness B.",
+  "next_step": "Isolate actual light matrix elements of the off-electric remainder without identifying auxiliary energy labels with physical energies.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POSITIVE-FRACTION-LOWER-EDGE-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-positive-fraction-lower-edge-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-remainder-form-rest.md",
+    "continuation/verify-wilson-remainder-form-rest-2026-12-16.mjs"
   ]
 }
