@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T16:30:46.672Z",
-  "finished_utc": "2026-12-16T16:32:24.792Z",
-  "base_commit": "8e7dbd04e49fd003105584f016b12b8f9c2c3202",
+  "started_utc": "2026-12-16T16:44:40.595Z",
+  "finished_utc": "2026-12-16T16:46:21.504Z",
+  "base_commit": "981d64827a3aed1708e451610b451e65bdc1f8ce",
   "disposition": "advance",
-  "priority": "Track A D1 / volume-uniform complete signed fixed-momentum shell",
-  "summary": "Exact positive compact-time testing and per-label spatial commutators extend the bounded-source endpoint method to the full moving signed mark at each momentum, without a volume factor or a thermal cut.",
-  "verification": "Analytic original-law tail plus endpoint dressing, exact Bohr-frequency testing and spatial locality; 2,500 arithmetic checks. No external referee.",
+  "priority": "Track A D1 / remove artificial temperature radius in complete signed fixed-mode shell",
+  "summary": "Exact product-vacuum compression after original-frame propagation gives a thermal factor on each connected support overlap. It removes B² from the spatial radius of the complete signed fixed-momentum bound.",
+  "verification": "Stationary thermal core plus localized weighted tails; 22,841 separate finite checks. No external referee.",
   "blockers": [
-    "Requires known fixed-spatial-mesh strong-electric gap; pays a cone loss at small frequency.",
-    "Absolute physical inverse-5/2 moment, continuum and common gap remain open."
+    "Known strong-electric gap and fixed regulator still required.",
+    "Soft cone, normalized physical inverse-5/2 moment and continuum/common mass gap remain open."
   ],
-  "next_step": "Investigate a source-weighted forward estimate without the growing time cone, or a weak physical-scale replacement for the endpoint density.",
+  "next_step": "Seek source-specific absolute soft suppression instead of relaxing the cone via further polynomial optimization; run Paper II A.2 adversarial audit in the next Track B batch.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-full-signed-fixed-momentum-cooling.md",
-    "continuation/verify-wilson-full-signed-fixed-momentum-cooling-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-vacuum-compressed-light-cone.md",
+    "continuation/verify-wilson-vacuum-compressed-light-cone-2026-12-16.mjs"
   ]
 }
