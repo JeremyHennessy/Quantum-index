@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T05:00:42.346Z",
-  "finished_utc": "2026-12-16T05:02:53.125Z",
-  "base_commit": "e55ffcc01f5b1c2eafac0ac5883dfabd80acfc4b",
+  "started_utc": "2026-12-16T05:15:50.655Z",
+  "finished_utc": "2026-12-16T05:17:28.583Z",
+  "base_commit": "e1017d9a10ac276251a4d40d27e0c752495225ab",
   "disposition": "advance",
-  "priority": "Track A C/D1 / original-law collective cut test",
-  "summary": "Established a cut-area-free bound on joint overlaps of the actual signed Wilson collar predictor with all tangential gauge-invariant marginal plaquette divergences, charged to the exact one-rung information loss.",
-  "verification": "Exact original-law marginal differentiation and collar regression, conditional L2 orthogonality, compact weighted Bochner identity, bounded plaquette incidence and original bare face moments; 5,275 compact and Gaussian fixture checks.",
+  "priority": "Track A C/D1 / missing cross-cut channel and actual Wilson transported tests",
+  "summary": "Identified an exact half-squared-norm residual of the single-cut test mechanism in the transverse Maxwell comparator, and extended the true Wilson collar estimate to matched cross-cut gauge-invariant probes with no path-length or path-overlap debit.",
+  "verification": "Exact Gaussian chaos and OU algebra, partial conditional Bochner with spectator coordinates frozen only during differentiation, compact color transport and face moments; 4,688 fixture checks.",
   "blockers": [
-    "No approximation of the complete second stress predictor by this test span with frequency-matched coefficient and residual budgets.",
-    "No physical transfer comparison, inverse-5/2 moment, or common threshold."
+    "No physical-scale approximation of the full stress predictor by these joint probes and no true transfer-source spectral bound.",
+    "The matching does not span arbitrary bilocal pairs at bounded coefficient cost; typical transport overlap remains unproved."
   ],
-  "next_step": "Prove a paid approximation of the actual retained stress predictor or isolate a genuine neutral direction outside this span. Maintain the distinct scoped manuscript work.",
+  "next_step": "Audit actual physical-scale coefficient and residual costs for the joint test family; next Track B batch independently challenge and consolidate Paper II's full-frame mechanism without touching the frozen manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cut-bochner.md",
-    "continuation/verify-wilson-cut-bochner-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cross-cut-probes.md",
+    "continuation/verify-wilson-cross-cut-probes-2026-12-16.mjs"
   ]
 }
