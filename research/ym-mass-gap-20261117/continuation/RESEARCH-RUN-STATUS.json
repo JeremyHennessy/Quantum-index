@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T10:30:13.231Z",
-  "finished_utc": "2026-12-16T10:32:46.640Z",
-  "base_commit": "7223d459ceacdf3b07e6811c96d8dabfaaa31dff",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / actual interacting occupation of the local Wilson active threshold",
-  "summary": "One exact dressed flow transports the full first two nontrivial physical Gauss bands. The local rank threshold cannot be fed by the first band, and its genuine Gibbs probability has the 9-unit comparison rate in dilute growing boxes.",
-  "verification": "Analytic min–max spectral gap and transport proof, endpoint Gibbs trace inequalities and positive Gauss polymer bound; 1,938 independent numerical checks of margins, orientation and window arithmetic.",
+  "started_utc": "2026-12-16T10:45:45.565Z",
+  "finished_utc": "2026-12-16T10:47:30.259Z",
+  "base_commit": "b56e9c716380651ea2c6dda2b2ca5e4c6b093694",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / remove global volume via form and isolated bands",
+  "summary": "A translation-invariant Gauss-space comparator with exact first two physical bands and the same energy form has an enhanced original-period local threshold probability in the thermodynamic limit. The shortcut through total excitation bounds alone fails.",
+  "verification": "Full spin-network embedding, entropy bounds at fixed original thermal period, large-volume Gibbs proof, and 7,644 independent enumeration and inequality checks. Nonlocal comparator, not Wilson dynamics.",
   "blockers": [
-    "The multi-component term carries volume outside the dilute window; an interacting local two-excitation estimate is needed.",
-    "No fixed-period thermodynamic or calibrated physical inverse-5/2 moment or dense positive threshold."
+    "Actual Wilson locality and magnetic cancellations must be used to pay the nearby activity term.",
+    "No inverse-5/2 moment, dense-family gap or continuum result."
   ],
-  "next_step": "Test whether the original interacting Gibbs law pays a local two-component event, replacing the V prefactor without imposing a globally small heat trace.",
+  "next_step": "Test linked Duhamel cancellation for the actual Wilson ratio with one anchored active mark, including thermal winding and vacuum dressing.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-local-threshold-dilute.md",
-    "continuation/verify-wilson-local-threshold-dilute-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-local-threshold-volume-control.md",
+    "continuation/verify-wilson-local-threshold-volume-control-2026-12-16.mjs"
   ]
 }
