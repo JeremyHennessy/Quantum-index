@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T07:45:16.712Z",
-  "finished_utc": "2026-12-16T07:46:51.863Z",
-  "base_commit": "9ad8904bbcd59f5ec81d17ce22c5f87f39623457",
+  "started_utc": "2026-12-16T08:00:16.633Z",
+  "finished_utc": "2026-12-16T08:02:38.416Z",
+  "base_commit": "c0a10fe22e124332d662e3ed7ba70b4b5018555e",
   "disposition": "advance",
-  "priority": "Track A C/D1 / light magnetic observable at unchanged Wilson Hamiltonian",
-  "summary": "Improved the actual magnetic shell contribution and moved the cold strong-electric band down to g^(11/2), without modifying the exact Hamiltonian.",
-  "verification": "Exact supported observable commutator identity, local vacuum and cold occupation bounds, exact source correction on true transitions and 19,001 fixture assertions.",
+  "priority": "Track B Paper II / quantitative rate versus multiplicity; Track A thermal detailed-balance scope check",
+  "summary": "Proved positive-fraction multiplicity at every fixed exponential rate strictly below the exact antipodal rate; a shrinking-cap estimate trades multiplicity against rate. No new physical stress bound.",
+  "verification": "Weighted band-one rotation inequality, convex global spin-tail estimate, literal-coordinate repair and symmetry audit, 3019 fixture assertions; exact integer Casimir and antipodal tests plus numerical size checks.",
   "blockers": [
-    "Magnetic and assembled remainder first-moment debits are now both g^16/eta; no fixed-coupling behavior below this band.",
-    "No continuum inverse-5/2 physical stress moment or dense common gap."
+    "Certified external priority and separate verification of manuscript assembly remain unresolved (readiness B).",
+    "Detailed balance does not distinguish near-degenerate hot pairs from slow low-energy pairs; the normalized physical stress inverse-5/2 moment and common dense gap remain open."
   ],
-  "next_step": "Pivot from extending perturbative powers to an original-period physical-frequency comparison of the retained near-degenerate magnetic signal; continue scoped Track B audits.",
+  "next_step": "Return to Track A and test common-energy-selective source control at the unchanged Wilson thermal period, without using auxiliary spin frequencies or a global heat-trace bound.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-magnetic-observable-dress.md",
-    "continuation/verify-wilson-magnetic-observable-dress-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-NEAR-SHARP-MULTIPLICITY-RATE-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-near-sharp-multiplicity-rate-2026-12-16.mjs"
   ]
 }
