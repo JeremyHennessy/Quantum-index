@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-15T23:45:58.655Z",
-  "finished_utc": "2026-12-15T23:46:59.212Z",
-  "base_commit": "9e50c52d04acb3753d1fb2d77e5020bd1d69293e",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / prescribed-momentum full torque sum rule",
-  "summary": "An extra local Wilson Hamiltonian commutator is one-sided O(b^-1/2). The overlap-local double commutator bounds the full torque density's first positive commutator moment by C/b at each momentum, uniformly in admitted volume and period, without clustering or thermal cuts.",
-  "verification": "Compact frame expansion and same-period weighted moments; 192 exact spectral matrix and 86 overlap checks; independent scalar weights and soft-line controls.",
+  "started_utc": "2026-12-16T00:00:07.983Z",
+  "finished_utc": "2026-12-16T00:01:29.597Z",
+  "base_commit": "6a4c61e9ebc316bfd09557dc5ef876dbe36fa897",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / nonstatic shared seam response",
+  "summary": "A fixed-physical Gaussian ring has uniform conditional Dirichlet gaps and zero conditional cross correlation, yet actual shared seam histories carry a positive separated soft Bohr line after exact plateau subtraction.",
+  "verification": "Original-period Schur identity, oscillator occupation and residue derivations; 8,880 cross-identity, 62 constant-extension and 185 residue fixtures.",
   "blockers": [
-    "A positive moment is not an inverse moment. The moving current identity, calibrated connected scalar source and physical-limit inverse-5/2 bound remain open."
+    "This is not a bound for interacting Wilson stress. The true physically calibrated shared-innovation projection and inverse-5/2 stress moment are still open."
   ],
-  "next_step": "Pivot from higher commutators to an interacting bound on the unchanged connected scalar source or its retained exterior means.",
+  "next_step": "Test an actual compact-source overlap or shared-innovation damping under the original law; avoid strengthening interior-only contraction as a substitute.",
   "evidence_paths": [
-    "continuation/2026-12-15-wilson-full-torque-local-fsum.md",
-    "continuation/verify-wilson-full-torque-local-fsum-2026-12-15.mjs"
+    "continuation/2026-12-16-dynamic-seam-dirichlet-countertest.md",
+    "continuation/verify-dynamic-seam-dirichlet-2026-12-16.mjs"
   ]
 }
