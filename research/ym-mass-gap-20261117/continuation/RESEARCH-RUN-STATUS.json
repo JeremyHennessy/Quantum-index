@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T19:00:36.750930Z",
-  "finished_utc": "2026-12-16T19:03:02.371Z",
-  "base_commit": "cea0afab358b6167c18691f25728d11ac49b322e",
+  "started_utc": "2026-12-16T19:14:40.958Z",
+  "finished_utc": "2026-12-16T19:16:46.778Z",
+  "base_commit": "971c63e1fb201bd6da40fdebd54c5e2b364c0701",
   "disposition": "advance",
-  "priority": "Track B / B.2 actual eleven-cut heredity and rank adjudication",
-  "summary": "Reconstructed the filtration, all link types and direct-sum assembly; proved the exact deletion rank defect equals excess link relations, reducing the independent heredity test to four actual deletion ranks after full exactness.",
-  "verification": "Internal analytic reconstruction; 34,650 rectangular rank, 182 sharp detector, 884,736 dimension-cube and 4,752 facet checks; three-lines/plane counterexample. Dimension checks do not independently assemble large cut matrices.",
+  "priority": "Track A D1 / original signed Wilson staple predictor",
+  "summary": "Derived exact signed conditional plaquette prediction and source-weighted radial approximation, with enhanced total-action derivative; identical actual conditional laws can retain unequal signed exterior predictions.",
+  "verification": "Analytic quaternion and covariance derivation, realizable six-staple sign switch, 2,659 deterministic arithmetic/quadrature checks. No external referee.",
   "blockers": [
-    "Paper II priority and consolidated referee verdict remain open (readiness B).",
-    "No normalized inverse-5/2 stress moment, continuum theory or common mass gap established."
+    "Original signed exterior covariance at fixed physical separation remains uncontrolled.",
+    "Full normalized inverse-5/2 moment, continuum construction and common threshold remain open."
   ],
-  "next_step": "Return to Track A: control source-weighted radial staple mismatch or its correlated exterior mean at fixed physical separation without replacing the actual normalized mark.",
+  "next_step": "Treat the directional signed deficit covariance in the actual exterior law, or switch to a full original-period spectral estimate; do not use zero aligned radial cost as evidence of decay.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-HEREDITY-ADJUDICATION-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-heredity-adjudication-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-signed-staple-prediction.md",
+    "continuation/verify-wilson-signed-staple-prediction-2026-12-16.mjs"
   ]
 }
