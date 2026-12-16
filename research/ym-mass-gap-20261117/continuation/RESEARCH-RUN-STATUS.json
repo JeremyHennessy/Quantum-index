@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T20:30:08.000Z",
-  "finished_utc": "2026-12-16T20:32:10.570Z",
-  "base_commit": "97a8b5c2563ee24852b20efe175e36daa2d6b6ec",
+  "started_utc": "2026-12-16T20:45:22.000Z",
+  "finished_utc": "2026-12-16T20:46:44.000Z",
+  "base_commit": "3accfe39e0e2c91cd0e1cb96bddccd69e6b8f090",
   "disposition": "advance",
-  "priority": "Track A nonlinear/source dictionary / exact open compact Wilson omitted orientation",
-  "summary": "Proved the sharp 3/beta discarded signed-source variance in an unrestricted Wilson cube for constituent scalars and pairwise Gram summaries.",
-  "verification": "Exact maximal-tree words, Haar inversion and original conditional weights, Laplace theorem plus Hessian constant; 512 gauge reconstructions and 36 Gaussian contractions; no external referee.",
+  "priority": "Track A / C — actual signed retained exterior response",
+  "summary": "Isolated all signed bare covariance in the seam-conditioned mean on the full open double cube. It survives removing the shared plaquette from both marks.",
+  "verification": "Exact conditional independence and gauge reduction; compact Laplace proof and independently assembled edge curl/Wick calculation in 192 gauge choices/orientations. Internal verification only.",
   "blockers": [
-    "Cell-scale source loss is not a two-cut physical residual bound or physically normalized refinement estimate.",
-    "Physical inverse-5/2 moment, continuum and common mass gap remain open."
+    "Adjacent bare sources, not normalized physical-separation control; Gaussian comparator shares the mechanism.",
+    "The normalized stress inverse-5/2 moment, continuum and common threshold are open."
   ],
-  "next_step": "Retain an ordered mixed trace with actual source weight in a composed block, or prove stability of its discarded contribution.",
+  "next_step": "Seek an actual propagating strip or physical thermal-source bound; do not infer suppression from conditional contraction.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cube-ordered-orientation.md",
-    "continuation/verify-wilson-cube-ordered-orientation-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-two-cube-seam.md",
+    "continuation/verify-wilson-two-cube-seam-2026-12-16.mjs"
   ]
 }
