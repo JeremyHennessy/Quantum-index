@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T08:15:42.493Z",
-  "finished_utc": "2026-12-16T08:17:43.851Z",
-  "base_commit": "f58c14100c2fe1cc1696530efcbb9279f01c3728",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / fixed-period cold rest control and total common-energy cut",
-  "summary": "An interacting compact Gauss comparator with a gapped vacuum and arbitrarily cold electric density violates every strictly superlinear signed shell power at rest. Extensive common energy can be carried by spectators without suppressing the actual line.",
-  "verification": "Exact physical split, one-cell conditioned Gibbs weights, and spectator domination; 117 fixture assertions with exact dyadic block algebra and numerical finite-trace checks.",
+  "started_utc": "2026-12-16T08:29:47.742Z",
+  "finished_utc": "2026-12-16T08:32:10.605Z",
+  "base_commit": "f187c6e8aee193a6a82c58d76e3115c6c69da6aa",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / actual Wilson neutral resonant blocks and exact signed rest mark",
+  "summary": "Classified all first-order resonant dimers of the true two-square compact Wilson Hamiltonian and found a nonzero physical rest line whose source overlap starts one power of g below the bare splitting.",
+  "verification": "Gauss path compression, analytic Clebsch–Gordan transfer and fixed graph-norm perturbation; 8,809 exact integer Racah, matching and self-energy assertions.",
   "blockers": [
-    "This compact comparator is not the Wilson magnetic action.",
-    "Need a source-preserving relation between the actual Wilson split and the stress matrix element inside near-degenerate retained neutral bands."
+    "The exact line is on a fixed open graph at scale g; no fixed-g soft-shell or physical-limit bound.",
+    "Retained exterior and larger coupled neutral resonance blocks are uncontrolled; inverse-5/2 and common dense gap open."
   ],
-  "next_step": "Test the actual Wilson face-multiplication paths in the first multi-loop degenerate neutral bands, preserving all positive transition weights while distinguishing spectator and active energies.",
+  "next_step": "Determine whether local virtual self-energy differences admit a source-weighted bound under coupling of nearby resonances and the actual exterior; retain all thermal pairs. Keep manuscript attribution/assembly separate.",
   "evidence_paths": [
-    "continuation/2026-12-16-compact-cold-rest-countertest.md",
-    "continuation/verify-compact-cold-rest-countertest-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-theta-resonant-dimers.md",
+    "continuation/verify-wilson-theta-resonant-dimers-2026-12-16.mjs"
   ]
 }
