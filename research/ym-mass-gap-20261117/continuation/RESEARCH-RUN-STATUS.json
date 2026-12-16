@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T19:45:12.000Z",
-  "finished_utc": "2026-12-16T19:46:56.534Z",
-  "base_commit": "7f5f6e8acd2a07e92748aaa9682d8367f4719bca",
-  "disposition": "falsified",
-  "priority": "Track A D1 / exact finite-period sampled transfer ambiguity",
-  "summary": "Positive gapped and soft comparators match every sampled off-contact native time with no stationary mass; the soft member has a weaker inverse moment but fails inverse-5/2 in squared frequency.",
-  "verification": "Exact interpolation and Vandermonde proof; 55 rational moment and 55 positive transfer-trace checks. No external referee.",
+  "started_utc": "2026-12-16T19:59:38.000Z",
+  "finished_utc": "2026-12-16T20:02:40.020Z",
+  "base_commit": "61ff02da9e2c225595a640a79d28b5438087730f",
+  "disposition": "advance",
+  "priority": "Track B Paper I / mixed angular and site-density truncation originality audit",
+  "summary": "Identified the exact prior loop-angular projector and proved that a crossed proper-pair cut cannot be approximated by scalar link or commuting loop-angular cutoffs at the requested asymptotic ratio.",
+  "verification": "Compared four primary sources; gauge-fixed Haar identification, explicit singlet-product norm proof, and 312 grouped exact Casimir checks. No external referee.",
   "blockers": [
-    "Positive finite-grid data alone do not supply a Wilson interacting upper bound.",
-    "Physical inverse-5/2 moment, continuum and common gap remain open."
+    "Original interacting Wilson theorem priority unresolved; frozen manuscript readiness B.",
+    "Physical inverse-5/2 moment and common continuum threshold remain open."
   ],
-  "next_step": "Seek a uniform Wilson-specific signed two-region source bound before singular frequency division.",
+  "next_step": "Resume Track A on an interacting, source-specific low-neutral bound; continue exact recoupling/weak-Wilson priority comparison in Track B.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-finite-grid-ambiguity.md",
-    "continuation/verify-wilson-finite-grid-ambiguity-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-MIXED-ANGULAR-SITE-DENSITY-PRIORITY-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-i-crossed-angular-priority-2026-12-16.mjs"
   ]
 }

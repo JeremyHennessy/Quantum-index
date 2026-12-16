@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 16: exact mixed-loop angular overlap, crossed-cut nonimplication
+
+[Exact operator audit](PAPER-I-MIXED-ANGULAR-SITE-DENSITY-PRIORITY-2026-12-16.md) credits D’Andrea et al. (84) and Appendix A for the conjugation-angular projector of a single based loop. The crossed proper-pair projector has an explicit order-one obstruction to approximation by commuting loop-angle cutoffs. Balaji et al. §2.2 site electric-density truncation is scalar on fixed link-label fibers and so does not resolve this projector. Neither supplies the interacting original signed Wilson estimates; priority remains unresolved.
+
 ### December 14: exact same-local-algebra and different-original-rank obstruction
 
 [Retained star and path comparison](PAPER-II-TREE-CAP-PRIORITY-2026-12-14.md) independently computes an exact cubic gap at the literal quarter despite the same graphic matroid and identical whole local power algebra. [Postnikov–Shapiro (3.1), Theorems 3.1 and 3.3](https://math.mit.edu/~apost/papers/monomial_journal.pdf#page=4) and [Holtz–Ron (8), Theorem 3.8](https://arxiv.org/pdf/0708.2632#page=18) use different directions and exponents and do not retain the six physical caps. [Nambi–Selvaraja Proposition 4.3 and Corollary 5.10](https://arxiv.org/pdf/2612.04627#page=15) credit the path regular sequence and separate whole-ideal powers from the actual non-ACI eleven-generator family. The comparison delimits earlier theorems, not scientific priority; the actual hereditary eleven-cut result remains a nontrivial extension with priority unresolved.
