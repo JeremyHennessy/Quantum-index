@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T01:14:45.652Z",
-  "finished_utc": "2026-12-16T01:15:55.946Z",
-  "base_commit": "991f7b9edd44d80f2ff82b464e53fec86f6dfd3c",
-  "disposition": "falsified",
-  "priority": "Track A D1 / fixed-coupling pressure sharpening countertest",
-  "summary": "A single extensive exact-derivative model has smoothly bounded thermodynamic pressure at all fixed orders and pointwise inverse-first control, but insufficient higher signed-frequency moments at every coupling in an interval.",
-  "verification": "Exact two-level energy and off-diagonal derivative, additive original-period spectrum, smooth-convolution derivative transfer, matching shell powers; 2,623 independent band/tail/thermal checks.",
+  "started_utc": "2026-12-16T01:29:32.226Z",
+  "finished_utc": "2026-12-16T01:31:37.354Z",
+  "base_commit": "5ee4f3da598f265e23fbd353be906e7af6199b0f",
+  "disposition": "advance",
+  "priority": "Track A D1 / actual Wilson source-selective original-period cooling",
+  "summary": "Recovered the endpoint comparison rate for the true signed rest shell at strong electric coupling and a no-cone-cost forward momentum average for the actual filtered magnetic component.",
+  "verification": "Shrinking Gibbs pressure tilt, exact soft plateau, Gevrey locality and Gibbs Parseval; 328 pressure/Fourier/balance/spatial-envelope fixtures.",
   "blockers": [
-    "Wilson-specific normalized source overlap and surviving physical soft transition weight remain unpaid. Frequency moment here is not the actual invariant mass variable."
+    "Known strong-electric phase only; fixed-period absolute full signed signal, moving stress calibration and the physical inverse-5/2 moment remain open."
   ],
-  "next_step": "Seek a Wilson-specific source matrix-element cancellation or actual low-transition weight suppression, rather than further scalar pressure derivatives.",
+  "next_step": "Seek actual source-selective weak-coupling suppression without the regulator gap; do not substitute the magnetic average for the full physical stress.",
   "evidence_paths": [
-    "continuation/2026-12-16-smooth-pressure-soft-line-countertest.md",
-    "continuation/verify-smooth-pressure-soft-lines-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-endpoint-cooling-momentum-budget.md",
+    "continuation/verify-wilson-endpoint-cooling-2026-12-16.mjs"
   ]
 }
