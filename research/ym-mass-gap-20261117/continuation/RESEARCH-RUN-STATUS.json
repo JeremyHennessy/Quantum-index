@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T08:29:47.742Z",
-  "finished_utc": "2026-12-16T08:32:10.605Z",
-  "base_commit": "f187c6e8aee193a6a82c58d76e3115c6c69da6aa",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / actual Wilson neutral resonant blocks and exact signed rest mark",
-  "summary": "Classified all first-order resonant dimers of the true two-square compact Wilson Hamiltonian and found a nonzero physical rest line whose source overlap starts one power of g below the bare splitting.",
-  "verification": "Gauss path compression, analytic Clebsch–Gordan transfer and fixed graph-norm perturbation; 8,809 exact integer Racah, matching and self-energy assertions.",
+  "started_utc": "2026-12-16T08:45:10.187Z",
+  "finished_utc": "2026-12-16T08:46:53.749Z",
+  "base_commit": "ca25c5f604974fe520a8fb2049256e7c4f68607b",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / actual cubic Wilson embedding of the first open neutral dimer",
+  "summary": "The actual cubic exterior couples both embedded dimer states at first order; no linear combination remains isolated. The second-order difference survives spectator subtraction but is not the open stress line.",
+  "verification": "Exact Gauss carrier norm from Haar and Clebsch–Gordan traces, full-shell link-parity argument, and 4,039 exact rational or incidence assertions on two torus sizes.",
   "blockers": [
-    "The exact line is on a fixed open graph at scale g; no fixed-g soft-shell or physical-limit bound.",
-    "Retained exterior and larger coupled neutral resonance blocks are uncontrolled; inverse-5/2 and common dense gap open."
+    "The full (E=48) resonant component and its signed pair weights are not yet controlled.",
+    "No fixed-coupling soft estimate, physical continuum inverse-5/2 moment, or common dense threshold."
   ],
-  "next_step": "Determine whether local virtual self-energy differences admit a source-weighted bound under coupling of nearby resonances and the actual exterior; retain all thermal pairs. Keep manuscript attribution/assembly separate.",
+  "next_step": "Classify or compress the actual coupled Gauss resonant component before estimating off-diagonal signed source weight; retain neighboring exterior faces and thermal weights.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-theta-resonant-dimers.md",
-    "continuation/verify-wilson-theta-resonant-dimers-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-dimer-exterior-leakage.md",
+    "continuation/verify-wilson-dimer-exterior-leakage-2026-12-16.mjs"
   ]
 }
