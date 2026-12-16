@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T05:30:01.598Z",
-  "finished_utc": "2026-12-16T05:32:02.653Z",
-  "base_commit": "ebf6414adf3defb4843f2aa9cb6e54170fea89ca",
+  "started_utc": "2026-12-16T05:45:39.627Z",
+  "finished_utc": "2026-12-16T05:46:49.256Z",
+  "base_commit": "9f1cd4195ab013470214fd89b9d36e079b6c7fcd",
   "disposition": "advance",
-  "priority": "Track B / positive lower-edge multiplicity and removal of polynomial loss",
-  "summary": "Proved linearly many strictly positive small projection eigenvalues in each specified symmetry sector, uniformly in both raises, with an endpoint improved from C*n^(3/2)*f to C*f.",
-  "verification": "Two-parameter uniform coherent closure; rotation sublevel volume and rejected Gram estimates; actual disjoint-coordinate repair exclusion and kernel-complement min–max; 29,729 fixture assertions and primary-method comparison.",
+  "priority": "Track A C/D1 / dense exact Wilson cross-cut tests",
+  "summary": "Derived dense cross-cut overlap control using matrix and transported curvature second moments, avoiding pairing degree for high-stable-rank coefficients.",
+  "verification": "Separate exact mixed and same-cut differentiation; factored spectator rotations; coherent negative control and 22,141 matrix fixture checks.",
   "blockers": [
-    "Literature priority and independent manuscript readiness remain unresolved; result uses literal-quarter exactness and says nothing about physical transfer energies.",
-    "No matching lower endpoint or enlarged-cutoff result."
+    "Coherent Gram directions and approximation of the physically normalized predictor remain unbounded in the required limit.",
+    "Weighted inverse spectral moment and dense common physical threshold remain open."
   ],
-  "next_step": "Return to Track A: test actual joint Wilson predictor coefficients and physical-scale approximation residual. Keep Track B scoped and additively refereed.",
+  "next_step": "Isolate actual normalized source weight in low-stable-rank coherent directions or a Wilson-specific signed cancellation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MULTIPLICITY-LOWER-EDGE-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-multiplicity-lower-edge-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-dense-cut-operator-budget.md",
+    "continuation/verify-wilson-dense-cut-operator-budget-2026-12-16.mjs"
   ]
 }

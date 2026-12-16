@@ -1,0 +1,32 @@
+# Dense cross-cut Wilson tests: an operator budget, not a degree budget
+
+December 16 UTC · Track A C/D1 · base 9f1cd4195ab013470214fd89b9d36e079b6c7fcd.
+
+**Result.** In the actual finite compact SU(2) Wilson measure, arbitrary dense bilocal coefficients have a collar information estimate with a mixed derivative cost given by their Frobenius norm and a coherent cost given by actual transported curvature second moments. For paths factored through a common retained root, the coherent cost has an unconditional operator-norm upper bound. Dense high-stable-rank coefficients therefore have a cut-area-independent estimate even though each plaquette can meet every plaquette on the opposite cut. This does not establish that the normalized physical source is approximable by those coefficients.
+
+## Exact selected-link estimate
+
+Use the two disjoint stored tangential cuts, selected links b, retained spectators z, actual full and marginal partial generators, and normalized source h_j and information loss D_j from the [previous cross-cut proof](2026-12-16-wilson-cross-cut-probes.md). Let P,Q be any sets of distinct oriented tangential plaquettes (one orientation per geometric face) on the two cuts. For deterministic real rectangular A and admissible fixed paths in z, set phi = sum A_pq Im(U_p) dot Ad(W_pq) Im(U_q). Put x_p=Im(U_p), y_q=Im(U_q) and K(z)_pq = A_pq Ad(W_pq), a block matrix on Euclidean three-vectors. Then
+
+    |<h_j,L_nu^b phi>|²
+      <= C D_j [ ||A||_F² + beta E( ||K(z)y||² + ||K(z)^T x||² ) ], beta >= 1.
+
+Here C depends only on bounded local incidence and the group metric, not path length, cut width, degree of the pairing, volume, beta or the conditioned spectators. The covariance and expectations are always in the original law before any limit, with no conditioning away of the collective field.
+
+To prove it, differentiate only selected links holding z fixed. Every first derivative in the first cut is a sum of terms of the form d x_p dot (Ky)_p, with a bounded number of incident p. The derivatives of the SU(2) plaquette imaginary part are uniformly bounded in product left orthonormal frames. The product Riemannian second derivative is likewise bounded and vanishes when a differentiated coordinate is outside the face. Thus the squared gradient and same-cut Hessian cost at most a constant times the sum of the two coherent energies in parentheses, pointwise. A mixed ordered link pair meets boundedly many pairs of faces; the terms involve one bounded derivative at each end and an orthogonal Ad(W). Block Cauchy–Schwarz and summation over link pairs charge each A_pq² at most a constant number of times. This bounds the mixed Hessian by C||A||_F², not by the row or column degree. Insert these estimates in the original conditional Bochner inequality, drop its nonpositive marginal norm, and absorb constants using beta >= 1. The variance and source have not been renormalized.
+
+## Factored paths: noncircular dense bound
+
+Suppose the retained spectator graph joins all selected roots to one fixed root (for example via outward normal edges and a retained tangential layer on a nondegenerate exterior). Choose fixed paths there, so each W_pq is a root-to-root walk via the common root. For this family, K(z) = R_P(z)^T (A tensor I_3) R_Q(z) for block orthogonal rotations R. This identity holds pointwise for the actual Wilson field regardless of path extent, repeated links or accumulated curvature. It is a construction of a particular probe family, not an identification of transport along arbitrary paths. Then
+
+    |<h_j,L_nu^b phi>|² <= C D_j [ ||A||_F² + (|P|+|Q|)||A||_op² ].
+
+Indeed the original bare face moment implies beta E||x||² <= C|P| and beta E||y||² <= C|Q|. No factorization of the Gibbs law or averaging over artificially randomized rotations was used. Take N equal-size cuts and A=H/N for a Sylvester Hadamard H of side N=2^d. Then each row/column has N nonzero coefficients, ||A||_F=1, ||A||_op²=1/N, and the entire test costs O(D_j). The same bound applies to any real matrix with stable rank comparable to |P|+|Q|. Neither fact prevents rank-one collective choices from costing O(N D_j).
+
+## Coherent falsification and next decisive test
+
+With factored paths let X=R_P x and Y=R_Q y. Define the actual positive second moment G_Q(q,r)=E[Y_q dot Y_r] and likewise G_P. The exact coherent energies in the first bound are Tr(A G_Q A^T)+Tr(A^T G_P A). They are uncentered; subtracting a shared exterior mean would discard part of the unpaid mode. For a selected rank-one A=uv^T the first term is ||u||² v^T G_Q v. A beta^-1 entrywise diagonal scale alone allows beta v^T G_Q v = N with ||v||=1 (coherent Y_q=+/- beta^-1/2 e with one common symmetric random sign, including fixed signs per q as desired). Changing the common sign does not diminish its quadratic cost. Such curvature directions can be realized configuration-wise on link-disjoint faces with identity spectator paths and independently set selected links; the coherent stochastic example is not asserted to be the actual Wilson law, nor an obstruction to a sharper Wilson-specific inequality. It proves that substituting the bare face budget for the actual relevant Gram direction cannot pay a rank-one spatial mode, even with zero mean. The orthogonal argument does not identify any auxiliary generator eigenvalue with physical energy. It is compatible with a massless Gaussian bridge, e.g. the domain-Markov transverse-mode example in the previous note (classical Gaussian background in [Sheffield, §2.6](https://arxiv.org/abs/math/0312099)), and says nothing about log-soft or source-invisible states. No absolute error is interpreted as relative stress accuracy.
+
+**Next:** identify a candidate actual normalized low-neutral predictor and measure its weight on low-stable-rank coherent directions, retaining the true second moments or finding a Wilson-specific signed cancellation. High-rank directions need not be discarded simply for being dense. The projected-source residual, near-degenerate physically normalized weight, inverse-5/2 target and dense positive physical gap are all open.
+
+**Verification:** [integer fixture](verify-wilson-dense-cut-operator-budget-2026-12-16.mjs) independently validates the matrix identities, coherent saturated cost and Hadamard costs in 22,141 exact-integer/dyadic checks. Mixed and diagonal derivative supports were checked separately in the proof; fixtures are not a physical numerical experiment or external peer review.
