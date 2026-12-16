@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T11:14:43.605Z",
-  "finished_utc": "2026-12-16T11:16:58.461Z",
-  "base_commit": "06635758268dd11664cac000aadd8764f0877815",
+  "started_utc": "2026-12-16T11:30:51.638Z",
+  "finished_utc": "2026-12-16T11:32:37.830Z",
+  "base_commit": "3e0864f4129ad7434ddc37c8d53949f494bc1b9e",
   "disposition": "advance",
-  "priority": "Track B / literal pair-angle tail used in Paper II",
-  "summary": "An exact pair-spin distribution yields a two-sided rejection estimate, a Bessel crossover at overlap of order 1/n and a sharp linear moderate-tilt cost. Improving the unprojected pair cost to quadratic cannot enlarge the prior cap.",
-  "verification": "Highest-weight norm and lowering calculation, exact Legendre expansion and two-sided integral bound; 2,646 independent coefficient, recurrence and numerical profile checks.",
+  "priority": "Track A D1 / actual dressed Wilson local thermal threshold in larger volumes",
+  "summary": "The nine-unit local cooling rate now holds over every fixed subcritical dilute volume window, not just the earlier half-size exponent. Exact transport of several full Gauss bands retains spatial anchoring; higher energies are separately paid.",
+  "verification": "Uniform band contour separation, local marked heat bound, and a volume-matched high-spectrum trace estimate; 804 independent band, exponent and multinomial control assertions.",
   "blockers": [
-    "Joint Haar-projected rejected Gram and sharp full-frame edge remain open.",
-    "Classical inputs are credited; full theorem priority remains unresolved. No physical stress or mass-gap inference."
+    "At the full dilute boundary, the untransported sector still allows a rate-6 estimate; at fixed original period the thermodynamic local tail is unpaid.",
+    "No weak-coupling calibrated stress inverse-5/2 moment or dense threshold."
   ],
-  "next_step": "Return to Track A and test Wilson dressed thermal occupation using local band or wrapped contour cancellation, not the bare projector floor.",
+  "next_step": "Localize high common-energy contributions by controlling actual neighboring components rather than increasing the global transported cutoff.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-EXACT-ANGULAR-TAIL-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-exact-angular-tail-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-nearfull-dilute-window.md",
+    "continuation/verify-wilson-nearfull-dilute-window-2026-12-16.mjs"
   ]
 }
