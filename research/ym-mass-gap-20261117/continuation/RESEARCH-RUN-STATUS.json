@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T06:45:13.475Z",
-  "finished_utc": "2026-12-16T06:46:41.242Z",
-  "base_commit": "8132ac23a2f659e48d9755566581c64bf4989936",
+  "started_utc": "2026-12-16T07:00:29.400Z",
+  "finished_utc": "2026-12-16T07:02:59.370Z",
+  "base_commit": "2f4bdae46253d33eceb1648dc81c9ade07176f78",
   "disposition": "advance",
-  "priority": "Track A C/D1 / exact cold signed rest bound below the prior cutoff",
-  "summary": "Extended the actual cold signed Wilson rest bound from g² down to g^(5/2) by paying the diagonal magnetic block directly and its centered local remainder.",
-  "verification": "Exact positive-transition source replacement; centered local-vacuum estimates, Gibbs entropy, bounded remainder comparisons and 19,332 exact fixture checks.",
+  "priority": "Track B / original eleven-cut lower-edge multiplicity and literature audit",
+  "summary": "Proved a positive dimensional fraction of exponentially small strictly positive frame eigenvalues in each stated isotype via an open cap and six-shape packing, without merging the sharper prior endpoint claim.",
+  "verification": "Exact angular-momentum band selection and propagator tail, closed six-coordinate chart, uniform Haar bound, swapped-shape separation and actual kernel-complement min–max; 7,239 geometric and scale fixture assertions; primary coherent/frame comparison.",
   "blockers": [
-    "The g^15/eta³ bounded signed-remainder debit remains unpaid below the new window.",
-    "No fixed-coupling physical threshold or calibrated inverse-5/2 moment."
+    "Sharp endpoint rate at positive fractional multiplicity is open; exact literal-quarter relation remains an inherited dependency.",
+    "No external scientific priority, independently reviewed manuscript readiness, or physical transfer implication."
   ],
-  "next_step": "Estimate the original bounded remainder's connected spectral weight directly; include a scoped Track B manuscript review in the next research window.",
+  "next_step": "Return to Track A: estimate the bounded signed Wilson remainder controlling frequencies below g^(5/2). Preserve Track B readiness B.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cold-subquadratic-rest.md",
-    "continuation/verify-wilson-cold-subquadratic-rest-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-POSITIVE-FRACTION-LOWER-EDGE-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-positive-fraction-lower-edge-2026-12-16.mjs"
   ]
 }
