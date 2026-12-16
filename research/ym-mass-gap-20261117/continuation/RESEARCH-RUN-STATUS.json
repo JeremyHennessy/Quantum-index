@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T21:30:42.000Z",
-  "finished_utc": "2026-12-16T21:31:53.000Z",
-  "base_commit": "f798e942adb7b731f4307cf8f4265c3b2534ed3d",
-  "disposition": "advance",
-  "priority": "Track A / C — shared transverse propagation under exact compact Wilson law",
-  "summary": "Proved sharp weak-coupling-uniform exponential rate in the interacting two-square tube; the signed mark sees the slower relative mode, falsifying reuse of the one-square rate.",
-  "verification": "Exact quaternion transfer with shared increment; global Hilbert–Schmidt limit, invariant spectral ratios and source overlap; 1024 reconstructions and 32 tridiagonal Wick checks. Internal only.",
+  "started_utc": "2026-12-16T21:45:23.000Z",
+  "finished_utc": "2026-12-16T21:46:40.000Z",
+  "base_commit": "5f824afd650d4081e2e35d4a42a3d3f1039e1588",
+  "disposition": "falsified",
+  "priority": "Track A / C — growing transverse aperture, actual signed tangent source",
+  "summary": "Falsified a width-uniform longitudinal exponential inferred from weak-first tangent confinement. Proved the positive source's aperture-scale and thermodynamic octic laws with explicit constants.",
+  "verification": "Compact fixed-size Laplace proof, exact tangent incidence and projected full signed label, Wick and dominated limits; 140 mode checks and independent finite quadratures. Internal only.",
   "blockers": [
-    "Two-square geometry has no growing transverse exterior.",
-    "Physically normalized bulk inverse-5/2 moment, continuum and common mass gap remain open."
+    "The ordered weak-first law is gapless and does not bound full interacting transverse refinement.",
+    "Physical inverse-5/2, continuum and common mass gap remain open."
   ],
-  "next_step": "Pivot away from enumerating narrow widths; test a transverse exterior source estimate or the actual physical thermal window.",
+  "next_step": "Do not enumerate more apertures. Pivot to a Wilson-specific physical thermal-source or exterior covariance estimate.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-two-square-signed-tube.md",
-    "continuation/verify-wilson-two-square-signed-tube-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-growing-aperture-tangent.md",
+    "continuation/verify-wilson-growing-aperture-tangent-2026-12-16.mjs"
   ]
 }
