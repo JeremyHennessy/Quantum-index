@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T00:30:36.573Z",
-  "finished_utc": "2026-12-16T00:32:12.328Z",
-  "base_commit": "89228d9f8b6c3d480542dc7b72d5bad0dad10a90",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / actual Wilson signed retained angular component",
-  "summary": "An original Wilson two-staple angular fiber has positive thermal-scale residual for a literal unequal-weight retained score even conditioned on the full original heat-bath vector. It rules out resultant-only calibration of that score.",
-  "verification": "Exact Haar sphere conditional and bounded Boltzmann tilt, original face moments and explicit two-cap event; 4,698 algebra identities, 783 swap witnesses and 15 incidence comparisons.",
+  "started_utc": "2026-12-16T00:44:39.878Z",
+  "finished_utc": "2026-12-16T00:46:02.531Z",
+  "base_commit": "8487868845402b8cb68f68cc85f1a49b0a066158",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / separated Wilson angular drift and coherent obstruction",
+  "summary": "The centered two-staple angular innovations do not propagate across disjoint stars under the stated bare conditioning; their signed exterior-force means do. Uniform RMS is O(beta^-1), and an actual coherent small-face field prevents any uniform pointwise smaller-order bound.",
+  "verification": "Exact tilted-sphere product and analytic susceptibility, joint original Wilson face moments, coherent native-link countertest; 197 independent quadrature, coherent-limit and mixture checks (numerical fixtures only).",
   "blockers": [
-    "The local lower bound does not estimate separated covariance or the complete physically normalized scalar source; the inverse-5/2 criterion remains open."
+    "No decay of the retained exterior means with distance, no complete physically normalized stress-source estimate, and no inverse-5/2 spectral moment."
   ],
-  "next_step": "Check cancellation or transmission of this distinct angular component in the full original scalar pair; no additional radial-only reductions.",
+  "next_step": "Pivot from static angular elimination to an actual calibrated transfer-source bound; retain all thermal energies and unresolved exterior covariance.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-two-staple-angular-fiber.md",
-    "continuation/verify-wilson-two-staple-angular-fiber-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-angular-drift-covariance.md",
+    "continuation/verify-wilson-angular-drift-2026-12-16.mjs"
   ]
 }
