@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T18:45:14.959Z",
-  "finished_utc": "2026-12-16T18:46:51.341Z",
-  "base_commit": "fd29780ee40c558fd6beff9ce43cb5e10900f19d",
+  "started_utc": "2026-12-16T19:00:36.750930Z",
+  "finished_utc": "2026-12-16T19:03:02.371Z",
+  "base_commit": "cea0afab358b6167c18691f25728d11ac49b322e",
   "disposition": "advance",
-  "priority": "Track A D1 / actual adaptive Wilson staple coupling",
-  "summary": "Proved exact Hellinger affinity after exterior-dependent orientation alignment in face-separated Wilson conditionals, with a relative radial mismatch estimate and valid Haar-preserving adaptive maps.",
-  "verification": "Analytic SU(2) heatbath and conditional product derivation; 6,544 finite arithmetic checks. No external referee.",
+  "priority": "Track B / B.2 actual eleven-cut heredity and rank adjudication",
+  "summary": "Reconstructed the filtration, all link types and direct-sum assembly; proved the exact deletion rank defect equals excess link relations, reducing the independent heredity test to four actual deletion ranks after full exactness.",
+  "verification": "Internal analytic reconstruction; 34,650 rectangular rank, 182 sharp detector, 884,736 dimension-cube and 4,752 facet checks; three-lines/plane counterexample. Dimension checks do not independently assemble large cut matrices.",
   "blockers": [
-    "No source-weighted control of real physical exterior staple-length mismatches or transformed mark.",
-    "No normalized inverse-5/2 moment, continuum or common mass gap."
+    "Paper II priority and consolidated referee verdict remain open (readiness B).",
+    "No normalized inverse-5/2 stress moment, continuum theory or common mass gap established."
   ],
-  "next_step": "Seek a Wilson bound on surviving radial means at physical separation, not another angular certificate; keep Track B proof and originality work active.",
+  "next_step": "Return to Track A: control source-weighted radial staple mismatch or its correlated exterior mean at fixed physical separation without replacing the actual normalized mark.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-adaptive-staple-alignment.md",
-    "continuation/verify-wilson-adaptive-staple-alignment-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-HEREDITY-ADJUDICATION-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-heredity-adjudication-2026-12-16.mjs"
   ]
 }
