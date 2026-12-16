@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T06:15:18.426Z",
-  "finished_utc": "2026-12-16T06:17:17.214Z",
-  "base_commit": "431251972315f5d9e43863f7f00c2303ec1e2772",
+  "started_utc": "2026-12-16T06:30:43.679Z",
+  "finished_utc": "2026-12-16T06:32:21.846Z",
+  "base_commit": "cb4cb9daf9dd88a5e7cf06c3eb164a86bb45b511",
   "disposition": "advance",
-  "priority": "Track A C/D1 / local center parity and actual signed common-block shell",
-  "summary": "Improved the actual normalized Wilson rest-shell bound by a bounded-period coupling power using a local center flip of the signed common-block double commutator.",
-  "verification": "Exact even-period plaquette sign identity, finite-support parity, trace-class Duhamel response, full upper-error recombination and two-level crossover control; 5,806 exact fixture assertions.",
+  "priority": "Track A C/D1 / cold actual signed Wilson common-block shell",
+  "summary": "Proved a volume-uniform cold rest-shell bound by exact rotated electric excitation density and local vacuum annihilation, retaining all common thermal energies.",
+  "verification": "Support-local electric averaging and vacuum projection, Gibbs entropy using product heat trace per site only, exact commutator first moment, original signed errors, and 11,326 fixture assertions.",
   "blockers": [
-    "No extra gain at large Bg, fixed-coupling infrared, or limit calibration.",
-    "The inverse-5/2 normalized stress target and dense physical spectrum threshold remain open."
+    "The bound remains restricted to the strong-electric band g² through g.",
+    "Fixed-coupling infrared, calibrated inverse-5/2 moment, and dense physical gap not paid."
   ],
-  "next_step": "Test the interacting large-Bg local sign-patch susceptibility or an independent signed common-block mechanism; retain full original period.",
+  "next_step": "Test an original-Hamiltonian low-frequency comparison below g² without extrapolating the cold shell bound or increasing normal-form order.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-local-center-flip-rest.md",
-    "continuation/verify-wilson-local-center-flip-rest-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cold-excitation-rest.md",
+    "continuation/verify-wilson-cold-excitation-rest-2026-12-16.mjs"
   ]
 }
