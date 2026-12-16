@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T01:59:56.907Z",
-  "finished_utc": "2026-12-16T02:01:49.796Z",
-  "base_commit": "7d2af8901c081806ea55dc8b73851803d4131206",
-  "disposition": "advance",
-  "priority": "Track A D1 / cooled actual Wilson first spectral moment",
-  "summary": "Bounded, volume-uniform first moment of the original positive low-band Wilson magnetic source at each momentum and complete signed rest source. New shell upper O(g^3 eta^-1 exp(-d_g B)(1+B)^6) in the known strongly electric phase.",
-  "verification": "Bare half-integer selection, bounded perturbation Duhamel, local vacuum annihilation, spatial commutator tail and exact two-orientation first-moment identity; 4766 exact-structure and numerical consistency checks passed.",
+  "started_utc": "2026-12-16T02:15:52.330Z",
+  "finished_utc": "2026-12-16T02:17:33.139Z",
+  "base_commit": "2efe96f8bfe5122a364130883b38e9f00bcaa16b",
+  "disposition": "falsified",
+  "priority": "Track A D1 / timelike thermal-to-vacuum separation",
+  "summary": "A fixed gapped relativistic comparator has positive timelike two-pair weight at rest and in closed strict timelike subcones after exact static removal; a generic timelike cutoff alone cannot pay the thermal infrared moment.",
+  "verification": "Distinct-species Lehmann reconstruction, exact invariant phase space, uniform two-sided Laplace bound for the selected channel; 822 invariant and quadrature consistency checks.",
   "blockers": [
-    "Known strong-electric gap only. Full moving scalar, fixed-period infrared decay and weak-coupling physical inverse-5/2 moment remain open."
+    "No Wilson result or identification with the calibrated stress measure. Missing source-specific thermal bound and physical inverse-5/2 moment remain open."
   ],
-  "next_step": "Return to the original weak-coupling normalized neutral weight. Do not optimize positive-frequency powers as a substitute for an inverse budget.",
+  "next_step": "Bound the actual Wilson signed source's timelike/rest thermal discrepancy in the prescribed limit or prove a Wilson-specific cancellation of near-elastic multiparticle terms.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-cooled-soft-source-fsum.md",
-    "continuation/verify-wilson-cooled-soft-source-fsum-2026-12-16.mjs"
+    "continuation/2026-12-16-timelike-two-pair-thermal-soft-floor.md",
+    "continuation/verify-timelike-two-pair-thermal-soft-floor-2026-12-16.mjs"
   ]
 }
