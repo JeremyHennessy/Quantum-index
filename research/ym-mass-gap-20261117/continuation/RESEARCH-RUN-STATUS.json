@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T09:45:19.150Z",
-  "finished_utc": "2026-12-16T09:47:48.289Z",
-  "base_commit": "3ff352b81f2faf1580b4b7dc3356b194828db2ed",
-  "disposition": "advance",
-  "priority": "Track A C/D1 / exact signed within-slope positive-frequency upper bound",
-  "summary": "A double parallel-transport identity yields the exact g³ signed mark within any isolated first-order cluster of the true Wilson Hamiltonian and a Gibbs-weighted g⁶ forward bound with explicit slope costs. A six-state affine counterexample shows the generic inverse slope-gap coefficient is necessary.",
-  "verification": "Analytic Riesz transport and exact pair argument; independently evaluated 272 finite numerical residual, scaled frequency and exact mark checks for the inverse-spacing comparator.",
+  "started_utc": "2026-12-16T09:59:52.742Z",
+  "finished_utc": "2026-12-16T10:02:34.737Z",
+  "base_commit": "2598aa4b911f0f45d65800bfd5d419f6f729178d",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / test spacing-free grouping against the exact signed rest source",
+  "summary": "Proved a spacing-free g^4 forward budget in one whole true bare Wilson shell. An exact affine comparator disproves generic recovery of isolated-slope suppression after merging: order-g^4 true frequency retains order-g^4 squared mark.",
+  "verification": "Horizontal source compression, exact analytic Schur pencil and source reconstruction, distinct partial- versus path-derivative test, and 85 independent numerical residual/scale checks.",
   "blockers": [
-    "No dimension-free first-slope separation or fixed-interaction physical frequency upper bound.",
-    "Physical inverse-5/2 moment and dense common threshold remain open."
+    "A Wilson-specific near-resonance/source estimate is still absent; the affine example is not a Wilson lower bound.",
+    "Physical inverse-5/2 moment and dense physical threshold remain open."
   ],
-  "next_step": "Test a Wilson-specific local source-and-resonance estimate to replace global slope spacing; do not add another isolated finite-box derivative layer.",
+  "next_step": "Pivot to an original-source local estimate or source-selective thermal-to-vacuum comparison instead of additional separated-cluster derivatives.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-intraslope-rest-source.md",
-    "continuation/verify-wilson-intraslope-rest-source-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-crowded-rest-source.md",
+    "continuation/verify-wilson-crowded-rest-source-2026-12-16.mjs"
   ]
 }
