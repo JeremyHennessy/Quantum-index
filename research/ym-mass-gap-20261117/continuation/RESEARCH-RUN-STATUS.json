@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T17:15:03.367Z",
-  "finished_utc": "2026-12-16T17:17:03.593Z",
-  "base_commit": "fa8e8ecdabe4fc6b84639175a44a56906cb84607",
+  "started_utc": "2026-12-16T17:30:32.340Z",
+  "finished_utc": "2026-12-16T17:31:50.009Z",
+  "base_commit": "d3b45f4ec36928ee7ef1ef37d8903de8cb61379e",
   "disposition": "advance",
-  "priority": "Track A D1 / controlled long-bridge loss of retained neutral means",
-  "summary": "Bounded the original Wilson long cut-bridge endpoint retention by an explicit source-marked Hilbert–Schmidt/mixing estimate, yielding two-sided recovery of the doubly retained residual when the criterion holds.",
-  "verification": "Original-kernel analytic proof with strictly positive normalization; 2,139 finite path and matrix checks. No external referee.",
+  "priority": "Track A D1 / remove worst-endpoint density from retained-source comparison",
+  "summary": "Proved a source-relative bridge recovery criterion using an exact marked norm and fourth-moment payment for rare endpoints; a product control shows why a global endpoint-only Hilbert–Schmidt estimate is not source-local.",
+  "verification": "Analytic stationary-martingale and bridge estimate; 3,060 finite checks including zero-density endpoints. No external referee.",
   "blockers": [
-    "No refinement- or volume-uniform bridge criterion or physical-scale contrast upper bound.",
-    "No physical inverse-5/2 stress moment, continuum or common gap."
+    "No interacting localization of the marked ratio or physical-scale upper bound on the contrast.",
+    "No physical inverse-5/2 moment, continuum or common mass gap."
   ],
-  "next_step": "Test source-relative local control of the bridge constants or upper bound the contrast at a useful length; do not reuse fixed short-cycle probes.",
+  "next_step": "Pivot to a localized original-law contrast or ratio argument rather than further global bridge reparametrization; continue Paper II powered-center review.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-long-bridge-conditional-loss.md",
-    "continuation/verify-wilson-long-bridge-conditional-loss-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-bridge-retention-without-minorization.md",
+    "continuation/verify-wilson-bridge-retention-without-minorization-2026-12-16.mjs"
   ]
 }
