@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T13:00:07.729Z",
-  "finished_utc": "2026-12-16T13:01:57.282Z",
-  "base_commit": "fb18e709492f6af3edf58907cfa1a221aa7dab00",
-  "disposition": "falsified",
-  "priority": "Track A D1 / low neutral Wilson labels versus signed physical transitions",
-  "summary": "Actual equal-magnetic-coupling two-face Wilson family has a signed rest thermal line at frequency order g² under an electric detuning order g², with forward weight order g⁴ and a stable vacuum gap. It rules out deriving rest suppression from low labels or an approximately homogeneous electric law alone.",
-  "verification": "Exact Haar channels and Casimirs, analytic true-band isolation, signed source rotation, and 4,869 independent assertions.",
+  "started_utc": "2026-12-16T13:15:22.156Z",
+  "finished_utc": "2026-12-16T13:17:48.663Z",
+  "base_commit": "2c54f601731e7e90c3523f54ab1b880ea2c24214",
+  "disposition": "advanced",
+  "priority": "Track A D1 / exact equal-coupling six-link singlet rest selection",
+  "summary": "Reduced the actual homogeneous zero-momentum, zero-first-slope six-link rest response to a single cubic irreducible type of multiplicity three and proved an O(g³) signed amplitude bound within this true band at fixed lattice size.",
+  "verification": "Exact cube/rectangle loop geometry, full 48-element cubic representation argument, equivariant spectral transport and signed second-order cancellation; 187 independent geometric and character assertions.",
   "blockers": [
-    "Exact homogeneous low-frequency signed neutral response still requires an interacting estimate.",
-    "No physical inverse-5/2 moment, dense common threshold or continuum gap proof."
+    "The 3×3 multiplicity dynamics and physically normalized all-sector low response remain open.",
+    "No physical inverse-5/2 moment, common threshold or continuum proof."
   ],
-  "next_step": "Use exact homogeneous symmetry to test the next interacting neutral sector; neither a local cutoff nor approximate symmetry can pay the physical low transition alone.",
+  "next_step": "Test the actual homogeneous Wilson reduced cubic multiplicity matrix and its signed source, not a stronger geometric extrapolation from the multiplicity-free cube.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-detuned-rest-doublet.md",
-    "continuation/verify-wilson-detuned-rest-doublet-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-six-link-rest-isotypes.md",
+    "continuation/verify-wilson-six-link-rest-isotypes-2026-12-16.mjs"
   ]
 }
