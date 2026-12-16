@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T10:45:45.565Z",
-  "finished_utc": "2026-12-16T10:47:30.259Z",
-  "base_commit": "b56e9c716380651ea2c6dda2b2ca5e4c6b093694",
+  "started_utc": "2026-12-16T11:00:40.897Z",
+  "finished_utc": "2026-12-16T11:03:16.559Z",
+  "base_commit": "6c8e364bfa2e0a47f6daa1dc2ecf7d8fb63690f3",
   "disposition": "falsified",
-  "priority": "Track A C/D1 / remove global volume via form and isolated bands",
-  "summary": "A translation-invariant Gauss-space comparator with exact first two physical bands and the same energy form has an enhanced original-period local threshold probability in the thermodynamic limit. The shortcut through total excitation bounds alone fails.",
-  "verification": "Full spin-network embedding, entropy bounds at fixed original thermal period, large-volume Gibbs proof, and 7,644 independent enumeration and inequality checks. Nonlocal comparator, not Wilson dynamics.",
+  "priority": "Track A D1 / native connected local Wilson threshold under cooling",
+  "summary": "The true bare local active-threshold probability has a volume-uniform quartic vacuum floor from a connected Wilson rectangle. Cancelling unmarked distant thermal histories cannot remove it. Exact dressing is necessary for this cooling route.",
+  "verification": "Explicit two-face Gauss selection and Haar convolution, 85 separate geometry/exact second-moment assertions, and a volume-uniform local-operator Taylor remainder from fixed-order spectral-flow differentiation.",
   "blockers": [
-    "Actual Wilson locality and magnetic cancellations must be used to pay the nearby activity term.",
-    "No inverse-5/2 moment, dense-family gap or continuum result."
+    "Actual dressed marked thermal ratio needs a local bound with the original period at fixed coupling; the size-weighted small-Bg expansion does not supply it.",
+    "No change to the physical inverse-5/2 moment or dense threshold."
   ],
-  "next_step": "Test linked Duhamel cancellation for the actual Wilson ratio with one anchored active mark, including thermal winding and vacuum dressing.",
+  "next_step": "Test direct cancellation or localization of the first wrapped marked contour in the exactly vacuum-subtracted/dressed ratio, with comparable source normalization.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-local-threshold-volume-control.md",
-    "continuation/verify-wilson-local-threshold-volume-control-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-bare-threshold-virtual-floor.md",
+    "continuation/verify-wilson-bare-threshold-virtual-floor-2026-12-16.mjs"
   ]
 }
