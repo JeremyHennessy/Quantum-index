@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T03:45:47.697Z",
-  "finished_utc": "2026-12-16T03:47:56.365Z",
-  "base_commit": "1a0c05801bbfca4c6452c2081a26fc4d6ca51afa",
-  "disposition": "advance",
-  "priority": "Track B / actual full eleven-cut smallest positive edge",
-  "summary": "All eleven literal-quarter soft pair projections have strictly positive exponentially small eigenvalues, in both b↔c-odd symmetry sectors. Exact degree-one relations and a commuting common-axis envelope rule out geometric repair by the other nine cuts.",
-  "verification": "Degree-one null coordinate restriction via the proved exact matching complex; independent common-axis enclosure using true pair spin weights, original singlet projection and positive singular-value min–max; 9,662 graph and exact-tail fixture checks.",
+  "started_utc": "2026-12-16T04:00:11.647Z",
+  "finished_utc": "2026-12-16T04:03:27.911Z",
+  "base_commit": "5d7b7c50adfebe0e5c059751920f816ad0475d3d",
+  "disposition": "falsified",
+  "priority": "Track A D1 / actual compact Wilson momentum-zero domination",
+  "summary": "A full, all-common-energy compact Wilson shell has rest/moving commutator mass ratio at most L^(-8+o(1)) on the same homogeneous original-period Gibbs trace. Absolute spatial positivity of this filtered kernel fails.",
+  "verification": "Independent cubic and Rayleigh quartic coefficients, actual electric cell Fourier amplitude and graph-norm Riesz errors, entire first-band rest exclusion, exact high-energy sum at a declared cooling period; 953 fixture checks.",
   "blockers": [
-    "Uses the existing literal-quarter full degree-one proof; no extension to raised cutoff, no sharp lower-edge asymptotics, no Hamiltonian energy claim. Independent nearest-prior comparison and manuscript assembly remain open."
+    "The moving line is spacelike in cell units and mildly reported only on an explicitly strong-electric shrinking g path; no physical timelike, unchanged two-time or calibrated SU(2) bound follows."
   ],
-  "next_step": "Return to Track A: use the actual native signed two-time readout or a source-weighted thermal-to-vacuum comparison; no further static marginal tests as a proposed proof.",
+  "next_step": "Do not pursue extra strong-electric momentum line variants. Test an interacting estimate on actual normalized two-time timelike response that has no global rest-domination premise.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FULL-ELEVEN-CUT-LOWER-EDGE-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-full-eleven-cut-lower-edge-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-rest-domination-counterexample.md",
+    "continuation/verify-wilson-rest-domination-counterexample-2026-12-16.mjs"
   ]
 }
