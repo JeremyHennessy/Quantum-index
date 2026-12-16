@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T09:29:49.305Z",
-  "finished_utc": "2026-12-16T09:32:23.169Z",
-  "base_commit": "c117a0c2f32eceb80688b18e861cb91d2bfb804f",
+  "started_utc": "2026-12-16T09:45:19.150Z",
+  "finished_utc": "2026-12-16T09:47:48.289Z",
+  "base_commit": "3ff352b81f2faf1580b4b7dc3356b194828db2ed",
   "disposition": "advance",
-  "priority": "Track B / theorem-level audit of the literal sharp-cut positive spectral edge",
-  "summary": "Proved a uniform per-cut smooth approximation obstruction on actual SU(2) singlets and constructed eleven equal-rank projections with identical formal expansions, intersections and nullity but different exponential-window counts. Audited the specific Weyl, analytic localization and WKB precedents.",
-  "verification": "Checked named sections of three full primary papers, derived the Gauss adjacency/enforced-strip and exact rank-preserving projection example, and verified 12,368 exact representation and arithmetic assertions.",
+  "priority": "Track A C/D1 / exact signed within-slope positive-frequency upper bound",
+  "summary": "A double parallel-transport identity yields the exact g³ signed mark within any isolated first-order cluster of the true Wilson Hamiltonian and a Gibbs-weighted g⁶ forward bound with explicit slope costs. A six-state affine counterexample shows the generic inverse slope-gap coefficient is necessary.",
+  "verification": "Analytic Riesz transport and exact pair argument; independently evaluated 272 finite numerical residual, scaled frequency and exact mark checks for the inverse-spacing comparator.",
   "blockers": [
-    "No established worldwide priority or independent manuscript review; readiness B.",
-    "Track A physical normalized low-frequency source and inverse-5/2 moment remain open."
+    "No dimension-free first-slope separation or fixed-interaction physical frequency upper bound.",
+    "Physical inverse-5/2 moment and dense common threshold remain open."
   ],
-  "next_step": "Return to the primary source-weighted low-physical-frequency upper estimate; for Track B target literature on several exponentially precise sharp cuts, not another smooth expansion.",
+  "next_step": "Test a Wilson-specific local source-and-resonance estimate to replace global slope spacing; do not add another isolated finite-box derivative layer.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-SHARP-CUT-ASYMPTOTICS-AUDIT-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-sharp-cut-audit-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-intraslope-rest-source.md",
+    "continuation/verify-wilson-intraslope-rest-source-2026-12-16.mjs"
   ]
 }
