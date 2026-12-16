@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T22:15:03.000Z",
-  "finished_utc": "2026-12-16T22:15:54.000Z",
-  "base_commit": "63bebeaab1fb891a5ecfab8a210dd668fc20e11c",
-  "disposition": "advance",
-  "priority": "Track B — actual powered four-leaf theorem and integral-distributivity priority",
-  "summary": "Determined exact collision torsion at a genuine leaf divisor and verified failure of the closest base-change shortcut on its required free pair-sum condition.",
-  "verification": "All-degree determinantal-divisor proof; exact 9062 integer minors and 1153 independent truncated local ranks across 161 jet pairs. Primary book Propositions 7.1–7.2 reviewed. Internal verification only.",
+  "started_utc": "2026-12-16T22:29:24.000Z",
+  "finished_utc": "2026-12-16T22:30:22.000Z",
+  "base_commit": "2b27e336969ae18cc598b49caabec8bdbc7455b9",
+  "disposition": "falsified",
+  "priority": "Track A / D1 — finite-temperature vacuum separation",
+  "summary": "Falsified generic vacuum extraction from any finite list of original thermal periods, even full two-point functions and temperature jets: exact matching on one Hamiltonian hides a strictly positive vacuum line.",
+  "verification": "Exact direct trace and polynomial-nullspace proof, 155 rational root patterns, 1087 derivative checks and 1860 direct trace comparisons. Internal only.",
   "blockers": [
-    "Full eleven-cut priority remains unresolved; local collision torsion is a direct calculation, not a novelty claim.",
-    "No physical inverse-5/2 moment, continuum construction or mass gap."
+    "Local neutral product comparator is not Wilson; direct actual common-energy estimate remains open.",
+    "Inverse-5/2 moment, continuum and common gap remain open."
   ],
-  "next_step": "Return to Track A: investigate actual normalized signed thermal source via clean vacuum-subtracted comparison, without reusing isolated odd-chart sign or fixed-aperture decay.",
+  "next_step": "Distinguish common initial energies or directly control neutral exterior covariance in the actual Wilson source, rather than comparing more thermal periods without an interacting estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-COLLISION-TORSION-PRIORITY-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-collision-torsion-2026-12-16.mjs"
+    "continuation/2026-12-16-finite-temperature-vacuum-identifiability.md",
+    "continuation/verify-temperature-vacuum-identifiability-2026-12-16.mjs"
   ]
 }
