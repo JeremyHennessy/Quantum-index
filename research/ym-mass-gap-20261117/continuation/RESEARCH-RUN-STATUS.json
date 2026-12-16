@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T04:44:43.540Z",
-  "finished_utc": "2026-12-16T04:46:47.331Z",
-  "base_commit": "4187fc2157cce0adbc2770c8479d4a94d96fe09e",
-  "disposition": "falsified",
-  "priority": "Track A D1/C / fixed-period pointwise extraction from pressure",
-  "summary": "Constructed an interacting finite-range collective counterexample at fixed B: no exact stationary source block, uniform textured pressure average, inverse-first response growing like volume in a strictly positive shrinking window, and vanishing absolute plateau-subtracted two-time difference.",
-  "verification": "Primary finite-torus infrared bound and Parseval; explicit positive stencil; parity resultant with large-field witness; exact original Gibbs commutator tail and detailed balance; 53,492 fixture assertions.",
+  "started_utc": "2026-12-16T05:00:42.346Z",
+  "finished_utc": "2026-12-16T05:02:53.125Z",
+  "base_commit": "e55ffcc01f5b1c2eafac0ac5883dfabd80acfc4b",
+  "disposition": "advance",
+  "priority": "Track A C/D1 / original-law collective cut test",
+  "summary": "Established a cut-area-free bound on joint overlaps of the actual signed Wilson collar predictor with all tangential gauge-invariant marginal plaquette divergences, charged to the exact one-rung information loss.",
+  "verification": "Exact original-law marginal differentiation and collar regression, conditional L2 orthogonality, compact weighted Bochner identity, bounded plaquette incidence and original bare face moments; 5,275 compact and Gaussian fixture checks.",
   "blockers": [
-    "No actual Wilson pointwise estimate, physical inverse-5/2 moment or dense threshold.",
-    "The spin countertest uses a transverse coefficient tending to zero and is not a physical timelike result."
+    "No approximation of the complete second stress predictor by this test span with frequency-matched coefficient and residual budgets.",
+    "No physical transfer comparison, inverse-5/2 moment, or common threshold."
   ],
-  "next_step": "Pivot from generic homogeneous pressure extraction to a frequency-matched bound on retained neutral covariance for both exact normalized Wilson source insertions.",
+  "next_step": "Prove a paid approximation of the actual retained stress predictor or isolate a genuine neutral direction outside this span. Maintain the distinct scoped manuscript work.",
   "evidence_paths": [
-    "continuation/2026-12-16-fixed-period-collective-pressure.md",
-    "continuation/verify-fixed-period-collective-pressure-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-cut-bochner.md",
+    "continuation/verify-wilson-cut-bochner-2026-12-16.mjs"
   ]
 }
