@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T15:31:51.478Z",
-  "finished_utc": "2026-12-16T15:34:17.674Z",
-  "base_commit": "dfc1bd9938b17d0218f43c674bb26656ea33ac7f",
-  "disposition": "advance",
-  "priority": "Track B / standalone Paper II eleven-cut proof assembly",
-  "summary": "Revision B.2 assembles the original-ring chord and powered central proofs, independent weighted and small-chain certificates, link exactness and symmetry trace interfaces within the literal-quarter eleven-cut theorem.",
-  "verification": "7,506,201 exact assertions including 17,472 alternate orientation-versus-Möbius character checks; independently reconstructed 77 onset exceptions, 42 middle blocks and 410-column parity saving. Local modules and full finite matrices use linked earlier proof receipts; assembled whole not yet independently refereed.",
+  "started_utc": "2026-12-16T15:45:05.714Z",
+  "finished_utc": "2026-12-16T15:47:19.887Z",
+  "base_commit": "8433e758acc92174fe8524b06c15893d8339e414",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 / actual two-cut residual versus short bridge cycles",
+  "summary": "The original Wilson residual has an exact paired-bridge martingale identity. A strictly positive four-step transfer comparator with bounded literal mark and stable auxiliary gap has residual squared order epsilon^2 but four-edge probe squared O(epsilon^4); a longer bridge detects the missed component.",
+  "verification": "Analytic reversible bridge variance, symmetric commutator construction, auxiliary gap continuity, and weighted winding lower bound; 6,595 exact integer/modular fixture assertions. No independent external referee.",
   "blockers": [
-    "End-to-end adversarial review of revision B.2 and theorem-level priority determination remain open; readiness B.",
-    "Eleven specified cuts only, no enlarged-cutoff extension, physical spectral threshold or mass-gap claim."
+    "No Wilson-specific interacting upper bound on endpoint-retained signed source circulation or full low-energy stress measure.",
+    "No inverse-5/2 moment, continuum construction or common mass gap."
   ],
-  "next_step": "Resume Track A original-law two-cut residual; next Track B pass adversarially reviews the complete B.2 proof without adding new claims.",
+  "next_step": "Pivot from generic cut diagnostics to common-energy/source-weighted control in the unchanged Wilson law; preserve two-cut residual. Track B assembled draft still needs a whole-proof referee pass.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-ASSEMBLED-B2-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-assembled-interfaces-2026-12-16.mjs",
-    "continuation/manuscript-partial-color/READINESS.md"
+    "continuation/2026-12-16-wilson-cut-short-cycle.md",
+    "continuation/verify-wilson-cut-short-cycle-2026-12-16.mjs"
   ]
 }
