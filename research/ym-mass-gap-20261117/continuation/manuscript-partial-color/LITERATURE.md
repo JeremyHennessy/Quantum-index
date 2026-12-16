@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 16: exact leaf-collision torsion and integral distributivity
+
+[Collision torsion audit](PAPER-II-COLLISION-TORSION-PRIORITY-2026-12-16.md) obtains all Smith factors of the literal two-jet sum. Polishchuk–Positselski, Chapter 6 §7, Proposition 7.2 requires free pair-sum quotients, disproved here by torsion of length \(rs\). Its hypotheses apply only after a change that would lose the literal descent problem. The local calculation is elementary; full theorem priority is unresolved.
+
 ### December 16: rectangular powered detector
 
 [Independent Appendix C.3 audit](PAPER-II-RECTANGULAR-DETECTOR-REFEREE-2026-12-16.md) credits Gessel–Viennot Theorem 1 for the positive binomial minors. The sharp unequal-degree criterion is a direct weight-interval consequence, not a substantive priority claim. It verifies the central detector for a local link only, not the full actual powered four-leaf quotient.

@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T22:00:24.000Z",
-  "finished_utc": "2026-12-16T22:02:16.000Z",
-  "base_commit": "3c229e20f82448f68d1a8e1051b23ac1a2758e30",
-  "disposition": "falsified",
-  "priority": "Track A / C — gauge sensitivity of the first odd interacting correction to the complete signed source",
-  "summary": "Falsified sign-definite physical suppression from isolating the odd orientation factor: two legitimate tree charts give opposite mixed-source deviations from their inversion-averaged actions.",
-  "verification": "Compact Laplace expansion of original-versus-averaged marked partition ratio, exact rational hyperdual cumulants in two charts and 128 centered finite-difference reconstructions. Internal only.",
+  "started_utc": "2026-12-16T22:15:03.000Z",
+  "finished_utc": "2026-12-16T22:15:54.000Z",
+  "base_commit": "63bebeaab1fb891a5ecfab8a210dd668fc20e11c",
+  "disposition": "advance",
+  "priority": "Track B — actual powered four-leaf theorem and integral-distributivity priority",
+  "summary": "Determined exact collision torsion at a genuine leaf divisor and verified failure of the closest base-change shortcut on its required free pair-sum condition.",
+  "verification": "All-degree determinantal-divisor proof; exact 9062 integer minors and 1153 independent truncated local ranks across 161 jet pairs. Primary book Propositions 7.1–7.2 reviewed. Internal verification only.",
   "blockers": [
-    "Does not sign the full interacting correction or control width-uniform errors.",
-    "Physically normalized bulk inverse-5/2 moment, continuum and gap remain open."
+    "Full eleven-cut priority remains unresolved; local collision torsion is a direct calculation, not a novelty claim.",
+    "No physical inverse-5/2 moment, continuum construction or mass gap."
   ],
-  "next_step": "Use full gauge-invariant marked correction or actual bulk physical thermal spectral bounds; do not reuse a sign argument for isolated odd orientation.",
+  "next_step": "Return to Track A: investigate actual normalized signed thermal source via clean vacuum-subtracted comparison, without reusing isolated odd-chart sign or fixed-aperture decay.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-odd-source-chart-falsification.md",
-    "continuation/verify-wilson-odd-source-chart-2026-12-16.mjs",
-    "continuation/verify-wilson-odd-source-chart-exact-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-COLLISION-TORSION-PRIORITY-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-collision-torsion-2026-12-16.mjs"
   ]
 }
