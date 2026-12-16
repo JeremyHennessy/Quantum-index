@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T22:29:24.000Z",
-  "finished_utc": "2026-12-16T22:30:22.000Z",
-  "base_commit": "2b27e336969ae18cc598b49caabec8bdbc7455b9",
-  "disposition": "falsified",
-  "priority": "Track A / D1 — finite-temperature vacuum separation",
-  "summary": "Falsified generic vacuum extraction from any finite list of original thermal periods, even full two-point functions and temperature jets: exact matching on one Hamiltonian hides a strictly positive vacuum line.",
-  "verification": "Exact direct trace and polynomial-nullspace proof, 155 rational root patterns, 1087 derivative checks and 1860 direct trace comparisons. Internal only.",
+  "started_utc": "2026-12-16T22:44:52.000Z",
+  "finished_utc": "2026-12-16T22:45:54.000Z",
+  "base_commit": "670a61eef93497d492027e1ade7dfe7329104a38",
+  "disposition": "advance",
+  "priority": "Track A / D1 — sharp native high-common-energy attenuation and conditioning",
+  "summary": "Obtain the optimal positive degree-bounded common initial energy filter on the actual signed Wilson mark, not on transition frequency, and make its precision, low-common and volume liabilities exact.",
+  "verification": "Literal transfer trace proof, Chebyshev alternation/minimax, sharp coefficient-norm calculation and product spectators. 120 exact polynomial and 480 direct trace checks.",
   "blockers": [
-    "Local neutral product comparator is not Wilson; direct actual common-energy estimate remains open.",
-    "Inverse-5/2 moment, continuum and common gap remain open."
+    "Only the high initial energy part is paid; actual near-vacuum thermal source weight and local normalization remain open.",
+    "No physical trace inverse-5/2 moment, continuum or gap."
   ],
-  "next_step": "Distinguish common initial energies or directly control neutral exterior covariance in the actual Wilson source, rather than comparing more thermal periods without an interacting estimate.",
+  "next_step": "Seek source-local initial excitation comparison on the actual Wilson ground or exterior. Do not raise the order of a global temperature fit.",
   "evidence_paths": [
-    "continuation/2026-12-16-finite-temperature-vacuum-identifiability.md",
-    "continuation/verify-temperature-vacuum-identifiability-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-native-common-energy-filter.md",
+    "continuation/verify-wilson-native-common-energy-filter-2026-12-16.mjs"
   ]
 }
