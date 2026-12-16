@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T04:15:25.915Z",
-  "finished_utc": "2026-12-16T04:17:53.526Z",
-  "base_commit": "888b64540d147ea626a838d0f45587af7443b76e",
+  "started_utc": "2026-12-16T04:30:13.483Z",
+  "finished_utc": "2026-12-16T04:31:51.885Z",
+  "base_commit": "fac4f4cf2aa6cd03b5029e7349b0c1d006576136",
   "disposition": "advance",
-  "priority": "Track A D1 / direct textured moving-pattern susceptibility",
-  "summary": "Real opposite electric and magnetic Wilson modulation gives a volume- and wavevector-uniform inverse-first average at periods above logarithmic cooling. Translation-even analytic pressure does not by itself imply homogeneous pointwise control.",
-  "verification": "Compact bump upstairs and positive gauge-invariant ground, exact representation heat trace, convex energy estimate and Gibbs susceptibility with contact and static block, staggered extensive comparator and 168 fixtures.",
+  "priority": "Track B / unequal-label full lower edge and scalar-weight conditioning",
+  "summary": "Extended the full eleven-cut exponentially small positive eigenvalues uniformly to both allowed label raises. Arbitrary positive scalar weights cannot fix relative conditioning. Primary precedent comparison isolates the scoped result.",
+  "verification": "Analytic compact nondegenerate weighted triangle, uniform exact Haar normalization, common-axis tail envelope, matching-exactness null coordinate test, character-preserving min–max, 117,282 fixture assertions and primary precedent audit.",
   "blockers": [
-    "Different textured laws in the average; no bound at prescribed homogeneous coupling, no calibrated timelike or inverse-5/2 estimate."
+    "Originality beyond checked primary references is unresolved, no sharp lower rate or raised-cutoff result, no statement about physical energies or Yang–Mills gap."
   ],
-  "next_step": "Do not shrink an unqualified modulation interval. Next bounded manuscript review may test independent precedents; the primary next test remains an actual homogeneous source estimate.",
+  "next_step": "Return to primary Track A actual homogeneous two-time response. Preserve new lower-edge result additively for internal Paper II manuscript review.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-textured-pressure.md",
-    "continuation/verify-wilson-textured-pressure-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-UNEQUAL-FULL-FRAME-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-unequal-full-frame-2026-12-16.mjs"
   ]
 }
