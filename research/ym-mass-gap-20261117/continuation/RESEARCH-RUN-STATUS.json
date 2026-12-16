@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T22:59:40.000Z",
-  "finished_utc": "2026-12-16T23:00:39.000Z",
-  "base_commit": "ff01505c3abc8c997118fa4527f31959ee3b86f0",
+  "started_utc": "2026-12-16T23:15:45.000Z",
+  "finished_utc": "2026-12-16T23:17:06.000Z",
+  "base_commit": "ae59f10d422c4932cd47d3cd0bee3aef90f6ba61",
   "disposition": "advance",
-  "priority": "Track A / D1 — source-local Wilson vacuum comparison without a gap assumption",
-  "summary": "Established fixed-momentum spectral shell comparison from original Wilson commutator locality and one causal-ball state discrepancy, eliminating full-volume vacuum fidelity from this conditional transfer.",
-  "verification": "Exact Lehmann comparison, norm-summed light cone, local trace duality, Schwartz tail; 96 exact Fock-space checks, including 12 nonzero transitions. Internal only.",
+  "priority": "Track B — exact Paper II toric-degeneration priority nonimplication",
+  "summary": "Proved a nonvanishing cubic intersection created by every monomial-free prime binomial weight degeneration of two adjacent genuine cut ranges; original intersection is zero.",
+  "verification": "Classical Plücker quartet and domain-product proof; 1050 tree-quartet checks, all 720 coordinate orders and 64 exact residual counts. Internal only.",
   "blockers": [
-    "Actual source-normalized local discrepancy, unbounded source debit and suppression of surviving low spectral weights remain open.",
-    "No inverse-5/2 moment, continuum or common gap."
+    "This obstructs individual-range degeneration, not every resolution of the full sum. Full theorem priority remains unresolved.",
+    "No physical trace inverse moment or mass gap."
   ],
-  "next_step": "Audit a Wilson-specific estimate of source-local Gibbs/vacuum discrepancy, and return to Track B on the next manuscript-priority cycle.",
+  "next_step": "Return to Track A: bound the source-weighted local Gibbs/vacuum discrepancy or test its scaling in actual Wilson; keep physical high common energies and normalization.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-local-commutator-vacuum-comparison.md",
-    "continuation/verify-wilson-local-commutator-comparison-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TORIC-INTERSECTION-PRIORITY-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-toric-intersection-2026-12-16.mjs"
   ]
 }

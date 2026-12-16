@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 16: prime toric cut-intersection obstruction
+
+[Priority audit](PAPER-II-TORIC-INTERSECTION-PRIORITY-2026-12-16.md) credits Speyer–Sturmfels for the tree/quartet binomials and determines a cubic spurious intersection of literal-quarter cut ranges in every prime toric weight initial. Ambient flatness does not justify summing separately degenerated physical ranges. The whole theorem's priority is unresolved.
+
 ### December 16: exact leaf-collision torsion and integral distributivity
 
 [Collision torsion audit](PAPER-II-COLLISION-TORSION-PRIORITY-2026-12-16.md) obtains all Smith factors of the literal two-jet sum. Polishchuk–Positselski, Chapter 6 §7, Proposition 7.2 requires free pair-sum quotients, disproved here by torsion of length \(rs\). Its hypotheses apply only after a change that would lose the literal descent problem. The local calculation is elementary; full theorem priority is unresolved.
