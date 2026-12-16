@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T18:14:27.922Z",
-  "finished_utc": "2026-12-16T18:17:02.113Z",
-  "base_commit": "37fc0bfda24ba6469d90730f6ad3fabe9adbc345",
+  "started_utc": "2026-12-16T18:30:30.104Z",
+  "finished_utc": "2026-12-16T18:31:58.336Z",
+  "base_commit": "49c6f6868525e89d60061a2e99c976fa4fabdf3c",
   "disposition": "advance",
-  "priority": "Track A D1 / direct actual-Wilson exterior rotation control",
-  "summary": "Proved a quadratic relative entropy bound, linear in original Wilson plaquette couplings, for specified exterior rotations; derived the exact one-link force law and a source-weighted prediction debit on the common boundary marginal.",
-  "verification": "Analytic product-Haar rotation and exact SU(2) one-link calculation; 3,990 fixture checks. No external referee.",
+  "priority": "Track A D1 / exact gauge-corner cost for actual Wilson exterior alignment",
+  "summary": "Computed exact symmetric relative entropy for deterministic left/right half-edge rotations directly in the interacting Wilson law. Gauge or flat center coherence pays zero, while marked comparison still requires the confirmed common marginal and source moments.",
+  "verification": "Gauge averaging and exact change-of-variables proof; 4,305 fixture checks including 30,720 conjugate quaternion words. No external referee.",
   "blockers": [
-    "No justified source-relative coupling of actual far exteriors or complete bridge contrast estimate.",
-    "No physical inverse-5/2 moment, continuum or common gap."
+    "A valid coupled random exterior alignment with source-relative small corner cost has not been proved.",
+    "No normalized inverse-5/2 moment, continuum or common mass gap."
   ],
-  "next_step": "Test an actual gauge-aligned relative coupling rather than another unweighted perturbation equivalence; retain the source overlap and rare-field cost.",
+  "next_step": "Find a Wilson-specific law-level coupling rather than more deterministic angle formulas; advance the manuscript review on the next Track B pass.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-exterior-rotation-entropy.md",
-    "continuation/verify-wilson-exterior-rotation-entropy-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-gauge-corner-entropy.md",
+    "continuation/verify-wilson-gauge-corner-entropy-2026-12-16.mjs"
   ]
 }

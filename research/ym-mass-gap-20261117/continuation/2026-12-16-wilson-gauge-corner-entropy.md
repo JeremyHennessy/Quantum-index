@@ -1,0 +1,30 @@
+# Exact gauge-corner entropy for exterior changes in the Wilson law
+
+December 16 UTC · Track A C/D1 · actual original finite periodic compact SU(2) Wilson path law. Base 49c6f6868525e89d60061a2e99c976fa4fabdf3c. This strengthens the [deterministic exterior rotation budget](2026-12-16-wilson-exterior-rotation-entropy.md) by removing pure gauge changes from the cost exactly rather than bounding their absolute edge angles.
+
+**Result.** Prescribe an SU(2) frame at each endpoint of each oriented link (not necessarily coherent between two links meeting at a vertex). For a plaquette \(p\) denote the angles of the four adjacent-frame mismatches by \(\theta_{p,i}\in[0,\pi]\). As long as the plaquette has four distinct vertices, Wilson and its image under the associated link rotation have **equal forward and reverse relative entropies**, given exactly by
+\[
+  D(P_\Phi\Vert P)=D(P\Vert P_\Phi)
+    =\sum_p \beta_p\,\langle W_p\rangle_P
+      \left(1-\prod_{i=1}^4\cos\theta_{p,i}\right)
+    \le \tfrac12\sum_p\beta_p\sum_{i=1}^4\theta_{p,i}^2.
+\]
+This is a precise finite-lattice gauge quotient cost for deterministic transformations, not a quantitative coupling between the actual random exterior configurations.
+
+## 1. Gauge averaging closes the actual entropy exactly
+
+Orient the plaquette cyclically and write its link rotations as \(U_i\mapsto A_i U_i B_i^{-1}\), with \(A_i,B_i\) interchanged on reversing a stored edge. By cyclicity of trace the transformed mark is the normalized trace of \(U_1 C_1 U_2 C_2 U_3 C_3 U_4 C_4\), \(C_i=B_i^{-1}A_{i+1}\). This transformation preserves product Haar, so, for \(L=\sum_p\beta_p W_p\), \(D(P_\Phi\Vert P)=\mathbb E_P[L(U)-L(\Phi U)]\). The reverse entropy has \(\Phi^{-1}\) in place of \(\Phi\).
+
+The original law is invariant under the independent site gauge changes \(U_i\mapsto g_i U_i g_{i+1}^{-1}\). The corner matrix becomes \(g_{i+1}^{-1}C_i g_{i+1}\) in the traced, gauged expression after canceling the outer \(g\) factors. The four site variables are independent in this averaging integral. Schur's lemma replaces each matrix by \(\tfrac12\operatorname{tr}(C_i)I=\cos\theta_{p,i}\,I\); Fubini gives the formula without factoring any joint law of links or staples. The inverse link transformation has corners \(B_i A_{i+1}^{-1}\) whose normalized traces agree by cyclicity and inversion, so the entropies are equal. No sign assumption on a separate \(\langle W_p\rangle_P\) is needed for the upper bound: \(1-\prod \cos\theta_i\ge0\) and \(\langle W_p\rangle_P\le1\). Moreover \(1-\prod c_i\le\sum_i(1-c_i)\) for \(c_i\in[-1,1]\), by telescoping with preceding products at most one, and \(1-\cos\theta\le\theta^2/2\). Gauge averaging is used plaquette by plaquette in a finite sum, so overlapping plaquettes cause no artificial independence. On a degenerate lattice where a plaquette repeats a vertex, those two conjugation variables are not independent and the exact factorization is not claimed.
+
+For small fixed corner angles the Hessian at zero is the sum of \(\beta_p\langle W_p\rangle_P\,\theta_{p,i}^2/2\), with no mixed corner term at second order. This refers to the deterministic deformation of the law and does not identify the physical stress spectrum.
+
+## 2. Nontrivial zero-cost controls and the legitimate source application
+
+* **Coherent frame alignment.** Set each half-edge frame to the same site value at its incident vertex, including on both sides of a cut. All \(C_i=I\) even for rotations of order one on every link. The complete path law is unchanged. A gauge-invariant, center-neutral local plaquette insertion is unchanged as well. The previous bare-edge angle cost would have overcharged this case.
+* **Center twists.** A closed center twist of the links across one wrapping section of a periodic torus flips zero or two edges in every plaquette. The product of the four center corner traces is one, so the law and plaquette marks are unchanged although a fundamental loop winding through that section changes sign. This is the familiar center one-form symmetry (see [Gaiotto et al.](https://arxiv.org/abs/1412.5148)), not a gauge equivalence proved by the entropy estimate and not evidence of gap generation. In particular zero relative entropy does not tell us that two coupled configurations agree on every observable.
+* **Normalized marked prediction.** If the deterministic transformation applies only to the exterior variables or acts by a genuine gauge rotation on every link in the local mark, that same original observable is unchanged as a function of the transported configuration. The [previous conditional entropy chain rule](2026-12-16-wilson-exterior-rotation-entropy.md) and common-boundary-marginal fourth-moment bound then use the exact corner entropy on their right hand side. No rare marginal is treated as a normal sample. A signed mark involving transformed nongauge plaquettes needs its extra explicit source difference, and the original unnormalized absolute theory cannot be promoted by rescaling after the comparison.
+
+For a random alignment selected from a pair of sampled boundary configurations, the deterministic Haar-Jacobian argument does not automatically apply to its joint law. In particular, small bare link separations or an arbitrary optimal matching of observed samples do not certify either the required transport mapping or its entropy. What is still missing is a valid coupling of the actual exterior distribution for which the corner budget and conditional marked precision survive refinement at fixed physical separation. The exact formula neither proves the exterior covariance small, nor excludes Maxwell, logarithmically improved gaplessness, neutral collective modes or hidden low spectral weight. No inverse-\(5/2\) estimate, continuum construction or mass-gap proof.
+
+[Independent arithmetic fixture](verify-wilson-gauge-corner-entropy-2026-12-16.mjs): 4,305 checks, including 120 exact gauge averages over 30,720 quaternion words, inverse-corner traces, the angle bound, and center-twist controls. Quadratic angle checks use numerical tolerance; the Wilson entropy calculation is analytic. No external referee.
