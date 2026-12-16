@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T12:30:18.444Z",
-  "finished_utc": "2026-12-16T12:32:02.056Z",
-  "base_commit": "e93d6007fd47f07089fb3a7261f80665ae46bf3f",
+  "started_utc": "2026-12-16T12:45:05.532Z",
+  "finished_utc": "2026-12-16T12:47:14.980Z",
+  "base_commit": "008b144f393c6d3fe88abd23fdbff11c4081c704",
   "disposition": "advanced",
-  "priority": "Track B Paper II / exact normalized Haar-projected paired cut",
-  "summary": "Computed the exact crossed-pair spectrum after Gauss projection in the two-cluster coherent family. Normalization erases all input-angle dependence and contributes an extra factorial cost even in the antipodal input case.",
-  "verification": "Standard zero-total-spin recoupling and a single Racah summand; 9,486 independent recursion and Dicke-Casimir assertions.",
+  "priority": "Track A B/C/D1 / joint full-law Wilson exceptional-label control",
+  "summary": "Obtained joint high-label suppression on face-separated marked links in the complete Wilson thermal law, a dense-event bound by coloring, and two-positive-arc marked control. A single face rules out a naive product bound across adjacent marks.",
+  "verification": "Exact Gauss-twisted positivity, multi-count closed walks, Schatten Hölder, and 7,287 independent permutation/path/entropy assertions.",
   "blockers": [
-    "Need genuinely distinct directions and full invariant Gram control, with independent priority verification.",
-    "Track A retained physical signed response, inverse-5/2 moment and dense-family mass gap remain open."
+    "No upper bound on low-label coherent neutral transmission or the full physically normalized signed source.",
+    "The physical inverse-5/2 moment and dense common threshold remain open."
   ],
-  "next_step": "Return Track A to the surviving physical neutral sector. Next Track B case: split directions at fixed intra-cluster scale, not a rank-one normalization proxy.",
+  "next_step": "Pivot from representation tails to an interaction estimate on low-label neutral propagation; retain the exact distinction between bare label and physical frequency.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-GAUSS-PROJECTED-PAIR-TAIL-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-gauss-projected-pair-tail-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-joint-positive-arc-tail.md",
+    "continuation/verify-wilson-joint-positive-arc-tail-2026-12-16.mjs"
   ]
 }
