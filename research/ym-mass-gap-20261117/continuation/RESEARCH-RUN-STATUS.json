@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T15:14:38.480Z",
-  "finished_utc": "2026-12-16T15:17:01.108Z",
-  "base_commit": "3c689fa2ed82b0760bc5c2c3dcba6c962ae2b038",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 / one-cut closure of the actual signed two-time soft readout",
-  "summary": "Original finite Wilson stress readout splits exactly into the one-cut lift and an orthogonal two-cut residual. A positive four-state literal edge model has zero on both one-cut projections but a nonzero positive physical line, including arbitrarily small line energies.",
-  "verification": "Finite compact transfer factorization and projection algebra; 7,776 exact integer checks of literal traces, both conditional projections and physical line weight. No external referee.",
+  "started_utc": "2026-12-16T15:31:51.478Z",
+  "finished_utc": "2026-12-16T15:34:17.674Z",
+  "base_commit": "dfc1bd9938b17d0218f43c674bb26656ea33ac7f",
+  "disposition": "advance",
+  "priority": "Track B / standalone Paper II eleven-cut proof assembly",
+  "summary": "Revision B.2 assembles the original-ring chord and powered central proofs, independent weighted and small-chain certificates, link exactness and symmetry trace interfaces within the literal-quarter eleven-cut theorem.",
+  "verification": "7,506,201 exact assertions including 17,472 alternate orientation-versus-Möbius character checks; independently reconstructed 77 onset exceptions, 42 middle blocks and 410-column parity saving. Local modules and full finite matrices use linked earlier proof receipts; assembled whole not yet independently refereed.",
   "blockers": [
-    "No interacting bound on the actual full normalized Wilson joint-cut residual or its low-neutral exterior contribution.",
-    "No inverse-5/2 moment, common threshold or continuum claim."
+    "End-to-end adversarial review of revision B.2 and theorem-level priority determination remain open; readiness B.",
+    "Eleven specified cuts only, no enlarged-cutoff extension, physical spectral threshold or mass-gap claim."
   ],
-  "next_step": "Develop a Wilson-specific joint-cut source approximation with a paid residual; do not infer it from a one-cut inverse. Resume standalone Paper II assembly in the next Track B batch.",
+  "next_step": "Resume Track A original-law two-cut residual; next Track B pass adversarially reviews the complete B.2 proof without adding new claims.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-two-cut-residual.md",
-    "continuation/verify-wilson-two-cut-residual-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-ASSEMBLED-B2-2026-12-16.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-assembled-interfaces-2026-12-16.mjs",
+    "continuation/manuscript-partial-color/READINESS.md"
   ]
 }

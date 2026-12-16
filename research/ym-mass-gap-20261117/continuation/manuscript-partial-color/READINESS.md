@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 16 15:30 UTC — Standalone Paper II revision B.2
+
+[Revision B.2](PAPER-II-ELEVEN-CUT-ASSEMBLED-B2-2026-12-16.md) consolidates the existing core eleven-cut rank proof with the local colliding-jet argument, analytic noncentral margins, all exact finite inventories, link exactness and orientation-versus-physical-character compatibility. The [interface verifier](verify-paper-ii-assembled-interfaces-2026-12-16.mjs) checked 7,506,201 exact assertions, including 17,472 character cross-checks; it did not replay every full boundary matrix. Keep the December 14 version and frozen Paper I unchanged. The supported scope is the literal 11-edge graph, labels and cutoff in the theorem; the enlarged-cutoff failure remains binding. **Readiness B is unchanged**: the revision is assembled for end-to-end internal adversarial review, not yet independently signed off as a whole; priority is unresolved. No publication or physical gap claim.
+
 ## December 16 morning reconciliation — arithmetic closure and new full-frame theorem
 
 Reviewed worker checkpoint `2a744b9b2a29ab10e053bae5d616b80becf6562f`; recorded cycle finished 14:32:29 UTC. **Both papers remain readiness B.** Frozen original and Paper II standalone draft preserved. No external peer review, certified originality or release.
