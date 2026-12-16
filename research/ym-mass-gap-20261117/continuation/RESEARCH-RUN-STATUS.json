@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T14:45:30.611Z",
-  "finished_utc": "2026-12-16T14:48:33.737Z",
-  "base_commit": "6933c0f9f7693df32004456f3053f6eb5b76f3f1",
+  "started_utc": "2026-12-16T15:00:47.409Z",
+  "finished_utc": "2026-12-16T15:02:38.738Z",
+  "base_commit": "d6c05609190416fceb138a806b6487b8baf832e7",
   "disposition": "advanced",
-  "priority": "Track A D1 / full open-edge genuine Wilson exclusion",
-  "summary": "Calculated onsite cube mixing 1/12 and cube–rectangle offset 27/448. The last four-copy isotype has separated quadratic roots, completing source exclusion in the full fourteen-state group on the open edge.",
-  "verification": "Exact local Haar cubature, spin-subset Möbius audit, finite spectral calculation and equivariant true-band Weyl bound; rebuilt the 48 cross-axis slot pairs and 48 ordered same-axis comparisons, plus incident-face diagonals.",
+  "priority": "Track A D1 / all fixed fibers quadratic-dark signed cancellation",
+  "summary": "Center parity holds fiberwise on the exact Gauss space. The whole true quadratic-dark group has no cubic splitting, and the moving-isometry source identity cancels quartic intra-group amplitudes, leaving O(g⁶).",
+  "verification": "Three analytic equivariant transports, exact signed source connection, original partition function, 53,300 independent seam/gauge/cycle/algebra checks.",
   "blockers": [
-    "Only one input-momentum line and one isolated finite-regulator band; no generic or fixed-physical-scale bound.",
+    "No uniform radius over momentum or spatial refinement, and no estimate for intervals between different quadratic bands.",
     "No inverse-5/2 moment, continuum theory or common mass gap."
   ],
-  "next_step": "Leave the resolved edge. Probe the generic dark rectangle group or pivot to a source estimate not tied to individual fibers.",
+  "next_step": "Pivot away from finite symmetry bands to actual original-law connected neutral response or source-selective common-energy control. No further higher-order counting by itself.",
   "evidence_paths": [
-    "continuation/2026-12-16-wilson-six-link-edge-complete.md",
-    "continuation/verify-wilson-six-link-edge-complete-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-six-link-dark-parity-source.md",
+    "continuation/verify-wilson-six-link-dark-parity-source-2026-12-16.mjs"
   ]
 }
