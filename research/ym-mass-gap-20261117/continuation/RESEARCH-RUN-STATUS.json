@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T20:59:51.000Z",
-  "finished_utc": "2026-12-16T21:01:15.257Z",
-  "base_commit": "eabd2aaf413ad5076c6f04968a15a897d466ea45",
+  "started_utc": "2026-12-16T21:15:34.000Z",
+  "finished_utc": "2026-12-16T21:16:55.000Z",
+  "base_commit": "e94d7e1e34175cc2d3d7e91d76b1b32e1108be03",
   "disposition": "advance",
-  "priority": "Track B — independent Paper II Appendix C.3 detector audit",
-  "summary": "Confirmed sharp actual local-link threshold and proved the exact general rectangular derivative budgets and symmetric first-failure nullities.",
-  "verification": "Characteristic-zero signed binomial elimination, interval proof with classical positive minors, 24576 independent literal derivative cases and 135 nullity checks. Internal peer check only.",
+  "priority": "Track A / C — exact interacting open-tube propagation of the complete signed local mark",
+  "summary": "Proved coupling-uniform longitudinal exponential decay for the full compact Wilson signed mark in a one-plaquette-wide tube, including the shared-boundary component and the sharp fixed-lag Gaussian limit.",
+  "verification": "Exact temporal-gauge central convolution and marked transfer; global Hilbert–Schmidt limit and radial spectral estimate; 768 quaternion and 12 independent tridiagonal Wick checks. Internal only.",
   "blockers": [
-    "Does not pay Appendix A four-leaf central quotient or replace finite closure.",
-    "Manuscript readiness B and physical mass gap unresolved."
+    "Open tube omits lateral exterior coupling by geometry and has shrinking transverse support.",
+    "Physically normalized bulk stress inverse-5/2 moment and common mass gap remain open."
   ],
-  "next_step": "Return to Track A source propagation; on the next manuscript pass audit the remaining four-leaf assumptions separately from the two-leaf link.",
+  "next_step": "Determine whether exterior-conditioned source comparison can control lateral exterior covariance without removing transverse modes, or pivot to physical thermal source weight.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-RECTANGULAR-DETECTOR-REFEREE-2026-12-16.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-bracket-threshold-2026-12-16.mjs"
+    "continuation/2026-12-16-wilson-tube-signed-propagation.md",
+    "continuation/verify-wilson-tube-signed-propagation-2026-12-16.mjs"
   ]
 }
