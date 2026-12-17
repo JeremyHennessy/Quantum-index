@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T16:14:53.020751Z",
-  "finished_utc": "2026-12-17T16:17:24.779Z",
-  "base_commit": "10e5afad2806806f65600fe1ae51366cc3a7f550",
-  "disposition": "falsified",
-  "priority": "Track B B.2: theorem-level priority against standard toric straightening",
-  "summary": "For each standard trivalent tree or spinor monomial order, two actual zero-overlap cuts acquire at least binom(q+3,3) common initial dimensions. Separate initial-space counting overestimates the hereditary survivor count.",
-  "verification": "Quartet path weights and literal powers; exact fusion and independently extracted weights; 2,044 assertions covering all 105 trees, 24 orders and 390 residual dimensions. Ambient degeneration is classical; full theorem priority remains unresolved.",
+  "started_utc": "2026-12-17T16:30:23.604424Z",
+  "finished_utc": "2026-12-17T16:32:25.577Z",
+  "base_commit": "dbc00b98dc4f0d014ebcb0f2b1e493e57153ecd0",
+  "disposition": "advance",
+  "priority": "Track A A2/D1: fixed-frequency comparison with the actual weak-Wilson force clock",
+  "summary": "For the original normalized homogeneous positive-frequency source, a local compact truncation gives a box-independent weak-coupling propagation speed and the original first moment pays the real-time tail without a causal-ball volume factor.",
+  "verification": "Bounded Duhamel with the common all-spin Casimir, explicit kernel integration, 5,704 exact checks; Maxwell and gapless spectral controls preserved.",
   "blockers": [
-    "A flat simultaneous sum degeneration needs additional cancellation strata.",
-    "The missing physical low-energy moment and mass gap are unchanged."
+    "The physical reduced-state discrepancy and absolute low-frequency weight remain unbounded.",
+    "No finite-step isotropic transfer calibration, inverse-5/2 moment, or dense physical gap."
   ],
-  "next_step": "Return to the original normalized low physical spectral share in Track A. For the next Track B batch, examine specialized filtered powered-diagonal resolutions rather than repeating the ambient toric test.",
+  "next_step": "Target the actual normalized local discrepancy at fixed resolution or a Wilson-specific upper bound on low positive-frequency weight; do not continue improving the proven deterministic time cutoff by itself.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-INITIAL-RANGE-OBSTRUCTION-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-initial-range-obstruction-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-force-cone-rest-cooling.md",
+    "continuation/verify-wilson-force-cone-rest-cooling-2026-12-17.mjs"
   ]
 }
