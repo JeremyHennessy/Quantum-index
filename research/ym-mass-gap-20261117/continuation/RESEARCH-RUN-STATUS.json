@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T15:59:55.288947+00:00",
-  "finished_utc": "2026-12-17T16:02:07.065Z",
-  "base_commit": "e246bc9d662e26e39d54a3bd154b3de2f1568ed3",
-  "disposition": "advance",
-  "priority": "Track A A2/C: electric endpoints of the actual continuous-time signed Wilson source",
-  "summary": "Applied opposite invariant electric rotations to close all-distance elementary commutators. The actual full signed Hamiltonian density has a retarded spacelike bound in stationary states, including quadratic electric endpoints, with an explicit energy prefactor and no spin/thermal cutoff.",
-  "verification": "Bounded-force form argument in exact eigenstates, Jensen for original Gibbs states, and 47,940 exact quaternion and noncommutative checks. Maxwell comparator still has a causal cone.",
+  "started_utc": "2026-12-17T16:14:53.020751Z",
+  "finished_utc": "2026-12-17T16:17:24.779Z",
+  "base_commit": "10e5afad2806806f65600fe1ae51366cc3a7f550",
+  "disposition": "falsified",
+  "priority": "Track B B.2: theorem-level priority against standard toric straightening",
+  "summary": "For each standard trivalent tree or spinor monomial order, two actual zero-overlap cuts acquire at least binom(q+3,3) common initial dimensions. Separate initial-space counting overestimates the hereditary survivor count.",
+  "verification": "Quartet path weights and literal powers; exact fusion and independently extracted weights; 2,044 assertions covering all 105 trees, 24 orders and 390 residual dimensions. Ambient degeneration is classical; full theorem priority remains unresolved.",
   "blockers": [
-    "The prefactor is extensive; fixed-clock spacelike control does not bound ordinary ambient covariance.",
-    "Isotropic transfer calibration, normalized inverse-5/2 moment, null exclusion and dense common threshold remain open."
+    "A flat simultaneous sum degeneration needs additional cancellation strata.",
+    "The missing physical low-energy moment and mass gap are unchanged."
   ],
-  "next_step": "Use the finished cone only for the actual resolution-calibrated spectral comparison; next allocated batch is Track B whole-proof/priority on literal mixed powers.",
+  "next_step": "Return to the original normalized low physical spectral share in Track A. For the next Track B batch, examine specialized filtered powered-diagonal resolutions rather than repeating the ambient toric test.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-electric-endpoint-retarded-cone.md",
-    "continuation/verify-wilson-electric-endpoint-retarded-cone-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-INITIAL-RANGE-OBSTRUCTION-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-initial-range-obstruction-2026-12-17.mjs"
   ]
 }
