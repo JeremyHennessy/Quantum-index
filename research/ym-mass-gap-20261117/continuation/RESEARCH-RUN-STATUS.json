@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T11:15:25.335026+00:00",
-  "finished_utc": "2026-12-17T11:17:15.581Z",
-  "base_commit": "11a14ce08767ef6cd7321ff26e8c8d55cf5037eb",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — dense fixed-label cut extrapolation",
-  "summary": "An exactly gapped compact Wilson plaquette array disproves extending the fixed-cut separation/overlap mechanism to a global fixed-label exclusion. The discarded block approaches the actual vacuum while a normalized physical source line persists.",
-  "verification": "Exact SU(2) open-plaquette Jacobi law, analytic tail and tensor identities; 2852 independent executable Jacobi and tensor-enumeration assertions. Internal only.",
+  "started_utc": "2026-12-17T11:29:48.728115+00:00",
+  "finished_utc": "2026-12-17T11:34:10.897Z",
+  "base_commit": "8ab540ae1ac400049474f67a4bd3c44182b16468",
+  "disposition": "advance",
+  "priority": "Track B — full equivariant four-spoke characters in the manuscript margin",
+  "summary": "Evaluated the literal global nonreduced character of all three Segre terms in the one-sided manuscript margin. The asymmetric polynomial slice gives a separate proof of the symmetric obstruction and exposes an exact out-of-margin invariant discrepancy.",
+  "verification": "Direct equivariant polynomial resolution; 13207 raw weight ranks in 1986 grades, exact integer controls and 5330 larger character cancellations; 18546 checks. Internal only.",
   "blockers": [
-    "This is a disjoint open control, not connected periodic Wilson. The coherent surviving neutral source, continuum normalization and inverse-5/2 moment remain open."
+    "Arbitrary nonreduced grades, the complete B.2 referee/priority audit and the primary physical Yang–Mills estimate remain open."
   ],
-  "next_step": "Pivot to a connected original-law estimate or a source-local relative insertion retaining the high sectors, not a denser global fixed cut.",
+  "next_step": "Resume the primary connected source problem; use the formula as a bounded independent B.2 audit and keep the frozen manuscripts unchanged.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-dense-cut-gapped-array.md",
-    "continuation/verify-wilson-dense-cut-gapped-array-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-GLOBAL-FOUR-SPOKE-CHARACTERS-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-global-four-spoke-characters-2026-12-17.mjs"
   ]
 }

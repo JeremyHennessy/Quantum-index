@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 17 11:30 UTC — Global powered characters in the one-sided margin
+
+[Full four-spoke characters](PAPER-II-B2-GLOBAL-FOUR-SPOKE-CHARACTERS-2026-12-17.md) evaluate the literal three Segre terms using an exact three-syzygy polynomial slice, including zero centers and unequal powers. The covariant character independently recovers the known symmetric obstruction and identifies the unweighted singlet difference in the extended margin. Exact boundary controls rule out generalization to arbitrary grades. Readiness B; whole-proof review and priority incomplete. Frozen Paper I and assembled B.2 unchanged.
+
 ## December 17 10:30 UTC — Exact middle chart and literal global cokernel
 
 [Middle mixed-chord comparison](PAPER-II-B2-MIDDLE-CHORD-SEGRE-2026-12-17.md) computes the chart kernel in every first-leaf torsion thickness and identifies when it is nonzero. A base-independent Segre cokernel reduces global invariant descent to three nonreduced four-spoke characters. Those characters, whole-proof review and scientific priority remain open. Readiness B; frozen Paper I and assembled B.2 unchanged.
