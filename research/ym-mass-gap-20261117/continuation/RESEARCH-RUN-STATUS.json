@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T02:29:53.671Z",
-  "finished_utc": "2026-12-17T02:31:34.985Z",
-  "base_commit": "07a3cd0544b3dcd62f289c87bf1cbecbf01f2ae8",
+  "started_utc": "2026-12-17T02:45:40.596Z",
+  "finished_utc": "2026-12-17T02:47:07.755Z",
+  "base_commit": "a941d739ac71da5653a4c709f6c7b88155382a01",
   "disposition": "advance",
-  "priority": "Track A — nonlinear finite transverse response of the actual coherent Wilson marginal",
-  "summary": "Established uniform relative nonlinear radial bounds, finite positive mixed log-odds proportional to beta times line length times squared angle, and an exact signed pair-coherence mark without a Taylor truncation.",
-  "verification": "Exact compact Haar cylinder estimates and relative four-corner analytic argument; independently checked 26047 quaternion stars, 1024 four-corner identities, 682 signed cases and six bounded compact quadratures. Internal only.",
+  "priority": "Track A — static transverse mixed response on actual fluctuating Wilson exteriors",
+  "summary": "Proved an order-beta color-traced mixed response across neighboring retained columns on typical original exteriors, paying the signed score difference with actual plaquette moments and retaining the exact line conditional law.",
+  "verification": "Compact Haar conditional covariance and polarization with unchanged-law weighted moments; 12288 quaternion traces, 6144 signed score differences, 100 shared-line geometries and six Haar quadratures checked. Internal only.",
   "blockers": [
-    "The compact coherent slice is not a control of typical retained exterior fluctuations or long-distance connected response.",
-    "Full stress moment, physical gap and continuum construction remain open."
+    "Local static stiffness does not bound connected physical-scale transfer, the complete normalized stress trace or its inverse moment.",
+    "No common positive threshold or continuum existence proved."
   ],
-  "next_step": "Stop coherent radial refinements; target typical transverse fluctuation laws or true physical magnetic dynamics.",
+  "next_step": "Pivot past all local transverse stiffness refinements to a connected interacting estimate or true magnetic spectral mechanism; manuscript priority audit can proceed separately.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-finite-transverse-coherent-exchange.md",
-    "continuation/verify-wilson-finite-transverse-coherent-exchange-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-ambient-transverse-mixed-hessian.md",
+    "continuation/verify-wilson-ambient-transverse-mixed-hessian-2026-12-17.mjs"
   ]
 }
