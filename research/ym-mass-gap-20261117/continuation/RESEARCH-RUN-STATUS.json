@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T08:30:03.991716+00:00",
-  "finished_utc": "2026-12-17T08:31:58.317Z",
-  "base_commit": "e6d5b73b58bf9cf92528caf4241e7a01759c5083",
+  "started_utc": "2026-12-17T08:45:31.615935+00:00",
+  "finished_utc": "2026-12-17T08:47:03.526Z",
+  "base_commit": "7b78aa2c257980c1d57ed600ef54766e734d399d",
   "disposition": "advance",
-  "priority": "Track A C/D1 — actual local exterior-relative Wilson field suppression",
-  "summary": "The gauge-invariant exterior floor costs O(κ^(1/3)) independently of volume and yields exponential operator-norm screening of large one-link misalignment in the original low band.",
-  "verification": "Analytic normalized conditional trial, exact form/heat factorization; 241 Haar, 16,400 derivative and 250 rate checks.",
+  "priority": "Track A C/D1 — collective Wilson exceptional screening and coherent remainder",
+  "summary": "A bounded-overlap quantum exterior-floor argument excludes dense link misalignment on the whole low band with a block-size exponent; exact uniform compact flux can evade all the local excess tests.",
+  "verification": "26743 checks: periodic conflict geometry, Abelian flux, collective clip and heat exponent; internal form/heat proof and actual flux countercheck.",
   "blockers": [
-    "Correlated exterior minima and neutral modes remain; local source estimates cannot be summed coherently without new input.",
-    "No continuum infrared threshold or stress inverse moment."
+    "Correlated conditional optima are not controlled, even when all link misalignments are zero.",
+    "No absolute normalized low-frequency stress bound or continuum mass gap."
   ],
-  "next_step": "Target the retained conditional-optimum contribution or a joint multi-link source estimate without an independent-link assumption.",
+  "next_step": "Pivot from excess-only screening to estimating the retained exact conditional optimum or its signed source propagation.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-exterior-floor-local-exceptional.md",
-    "continuation/verify-wilson-exterior-floor-local-exceptional-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-collective-exceptional-screen.md",
+    "continuation/verify-wilson-collective-exceptional-screen-2026-12-17.mjs"
   ]
 }
