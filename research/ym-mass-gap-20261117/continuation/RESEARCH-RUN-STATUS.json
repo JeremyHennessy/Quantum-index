@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T10:29:48.164815+00:00",
-  "finished_utc": "2026-12-17T10:32:58.779Z",
-  "base_commit": "559508841f715db7f2003a31c0418e798047b809",
+  "started_utc": "2026-12-17T10:45:06.566131+00:00",
+  "finished_utc": "2026-12-17T10:47:43.388Z",
+  "base_commit": "c1a6b3065187775a68c10c10008ffc2773394a23",
   "disposition": "advance",
-  "priority": "Track B — exact middle mixed chord and global equivariant cokernel",
-  "summary": "Computed the actual middle chart kernel length, graded Hilbert function and torsion threshold; established a literal global equivariant cokernel reducing the prescribed invariant problem to three four-spoke characters.",
-  "verification": "Proof through classical diagonal straightening and the compatible row basis; 1120 raw modular graded ranks, 2241 checks and 52 characteristic-two falsification cases. Internal only.",
+  "priority": "Track A C/D1 — commuting Wilson source after a high electric-label cut",
+  "summary": "An exact pair-dependent overlap correction and volume-local two-tail kinetic remainder for a remote normalized plaquette on true physical low-band pairs; an exact spectator control falsifies absolute suppression from elimination alone.",
+  "verification": "Original Wilson form floor and exact Schur source algebra; 1260 modular matrix cases and 5044 assertions, including nonzero, commuting, equal-energy and independent spectator controls. Internal verification only.",
   "blockers": [
-    "The global nonreduced characters at prescribed center degrees and whole manuscript priority remain unresolved; readiness B."
+    "Absolute coherent overlap-completed neutral weight, all common thermal energies, physical normalization and the inverse-5/2 moment remain open."
   ],
-  "next_step": "Evaluate the three global four-spoke characters in the relevant invariant degrees and independently check the dimension difference.",
+  "next_step": "Seek the connected bound for the coherent overlap-completed source with the exact neutral exterior retained; do not optimize the cutoff.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-MIDDLE-CHORD-SEGRE-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-middle-chord-segre-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-cut-remote-source-overlap.md",
+    "continuation/verify-wilson-cut-remote-source-overlap-2026-12-17.mjs"
   ]
 }
