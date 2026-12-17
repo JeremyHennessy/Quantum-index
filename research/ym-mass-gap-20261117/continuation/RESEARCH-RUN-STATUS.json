@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T17:45:10.030393Z",
-  "finished_utc": "2026-12-17T17:46:53.939Z",
-  "base_commit": "0195dee99d02106982d79b22b6f01b3e489c2a5b",
-  "disposition": "falsified",
-  "priority": "Track A A1/D1: test raw local ground-energy chord as the small-frequency payment",
-  "summary": "Local Haar and twice-commuted forms give a bounded-window signal for every raw Wilson magnetic packet. It forces each of the four positive raw chord costs to be at least order of the target frequency, regardless of step size. The true source shell may be much smaller.",
-  "verification": "Actual original-vacuum mask estimates and variational resolvent; 27,993 exact support and inequality checks. Does not use a toy-model failure as the actual Wilson premise.",
+  "started_utc": "2026-12-17T18:00:43.522318Z",
+  "finished_utc": "2026-12-17T18:03:15.760Z",
+  "base_commit": "8a3772546b75384db2728f3ae6d30b23630a1a7d",
+  "disposition": "advance",
+  "priority": "Track B B.2: adversarial onset check in the true literal multidegree",
+  "summary": "For every prime characteristic, prime-power cut exponents yield independent first-homology classes that survive in the full eleven-cut complex at the recomputed literal quarter cutoff. The balanced defect is at least q.",
+  "verification": "Frobenius Plücker cycles, literal full boundary chart, unit Pascal minor and 569,634 exact checks over 22 prime powers.",
   "blockers": [
-    "The raw local chord route cannot supply inverse-fifth summability through its positive majorant.",
-    "A directly source-selective packet bound and physical transfer calibration remain open."
+    "No characteristic-zero defect; exhaustive originality work remains open.",
+    "No claim about physical transfer energies, threshold, or mass gap."
   ],
-  "next_step": "Keep the compact-time four-packet bridge and work on an actual frequency-selective perturbation or independently paid signed dynamical term. Preserve Track B review schedule.",
+  "next_step": "Keep the proof's characteristic-zero and finite-minor scopes explicit. Return to the physical source-selective estimate; next Track B review should consolidate the proved interfaces rather than extending the cutoff.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-raw-local-chord-floor.md",
-    "continuation/verify-wilson-raw-local-chord-floor-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-LITERAL-ONSET-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-frobenius-literal-onset-2026-12-17.mjs"
   ]
 }
