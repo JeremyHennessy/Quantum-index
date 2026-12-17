@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T08:00:20.826481+00:00",
-  "finished_utc": "2026-12-17T08:02:19.032Z",
-  "base_commit": "a4505eec29648c7485ae8487e4e2c2c37b711c38",
+  "started_utc": "2026-12-17T08:14:47.536308+00:00",
+  "finished_utc": "2026-12-17T08:16:27.885Z",
+  "base_commit": "c8b27f04429e412d1330093a6e3b6cf8ca748b2b",
   "disposition": "advance",
-  "priority": "Track B — theorem-level priority of literal powered-colon descent",
-  "summary": "Established the reduced precedent, sharp pure-power identity exponent, and a gauge-invariant counterexample to recovering literal graded multiplication from the nondegenerate-center chart.",
-  "verification": "Four primary theorem comparisons; analytic identity and invariant family; 31,395 coefficient checks, 360 witness evaluations, 8,464 character comparisons.",
+  "priority": "Track A C/D1 — source-weighted actual Wilson exceptional high-density fields",
+  "summary": "A time-dependent weighted heat estimate gives exponential operator-norm suppression of high magnetic-energy fields in the complete physical low band and an absolute original rest-source debit.",
+  "verification": "Analytic compact heat identity and projector/thermal factorization; 18,015 rational, 5,915 optimal rate, 181 local scalar checks; gapless and spectator controls.",
   "blockers": [
-    "Broader priority and external review remain open.",
-    "The example does not contradict the manuscript's original literal-quarter grade."
+    "Ordinary low-neutral contribution, local exceptional fields, physical normalization and infrared weighted summability remain open."
   ],
-  "next_step": "Compare against literal powered-minor resolutions; redirect next primary pass to actual low-frequency stress weight.",
+  "next_step": "Seek a local exterior-relative energy bound or an independent estimate on ordinary surviving neutral fields.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-COLON-CHART-PRIORITY-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-colon-chart-priority-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-exceptional-source-band.md",
+    "continuation/verify-wilson-exceptional-source-band-2026-12-17.mjs"
   ]
 }
