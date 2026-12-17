@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T00:30:16.615Z",
-  "finished_utc": "2026-12-17T00:32:08.351Z",
-  "base_commit": "e6ce49330cd01ea488e9f3e4e32c622c7fd130cc",
-  "disposition": "advance",
-  "priority": "Track A / C — finite original-law loop representation of the ordinary signed exterior field",
-  "summary": "Positive geometric tails at the exact rotor poles give an original-law polynomial representation of the surviving signed exterior predictor with exponentially small integrated error at degree proportional to beta, retaining actual signs and rare configurations.",
-  "verification": "Bessel product, Haar variance, exact geometric tails and original-law exponential moments; 99 independent Taylor coefficient, 486 direct Haar quadrature tail and 1458 signed-factor comparisons. Internal only.",
+  "started_utc": "2026-12-17T00:44:54.976Z",
+  "finished_utc": "2026-12-17T00:46:46.948Z",
+  "base_commit": "99521a7c1c24244f9c05871666ad177275721b43",
+  "disposition": "falsified",
+  "priority": "Track A / C — Maxwell control of the original signed loop predictor",
+  "summary": "Exact quotient projection and axial curl covariance show a nonzero R^-8 tail for every nontrivial pair-even coefficient vector of the signed staple source; pair-odd contrast gains two powers in a massless field.",
+  "verification": "Fourier incidence, Gaussian independence, controlled symbol remainder and Wick proof; 72 finite incidence checks, 108 cross-covariance checks and independent axial quadrature. Internal only.",
   "blockers": [
-    "Neither typical signed loop covariance nor the complete kinetic-normalized stress trace is paid.",
-    "Exponent only buys a quantified mesh power; no inverse-5/2 moment or physical threshold."
+    "Maxwell is a comparator, not an interacting Wilson estimate or a lower bound.",
+    "The full signed and kinetic physical operator, inverse-5/2 moment and common threshold remain open."
   ],
-  "next_step": "Test connected covariance of the full finite exterior polynomials after keeping the signed factors together; avoid interpreting power-series positivity as positivity of separated physical transmission.",
+  "next_step": "Change mechanism: calculate actual interacting connected exterior transmission with the full signed source; do not optimize scalar polynomial precision or use pair-odd filtering as a gap argument.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-positive-staple-loop-polynomial.md",
-    "continuation/verify-wilson-positive-staple-loop-polynomial-2026-12-17.mjs"
+    "continuation/2026-12-17-maxwell-signed-staple-neutral-tail.md",
+    "continuation/verify-maxwell-signed-staple-neutral-tail-2026-12-17.mjs"
   ]
 }
