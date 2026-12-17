@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 17: exact triangle channels are a classical consequence
+
+[Exact triangle channels](PAPER-II-B2-TRIANGLE-EXACT-CHANNELS-2026-12-17.md) reduces three cuts to a single four-point Plücker relation and one monomial complete intersection per spin channel. All characteristic-zero channel homologies follow from classical straightening and Stanley–Watanabe Lefschetz. This independently proves the literal quarter triangle and finds exact fixed-power failure already at multiplier two, including at equal raises; the full eleven-cut theorem still requires mixed-channel ranks. The three-cut result should not be claimed as Paper II novelty. Readiness B unchanged.
+
 ### December 17: actual stable triangle versus the fixed invariant strand
 
 [Stable-quotient triangle audit](PAPER-II-B2-STABLE-TRIANGLE-TWIST-2026-12-17.md) uses HMSV §1 weighted GIT, classical Lefschetz (Cook Theorem 1.1) and Serre vanishing. The genuine three individual powers have generic stable-locus H1 length ceil(3m²/4) and eventual invariant multiplicity growing with slope (δ+ε) ceil(3m²/4) at fixed powers; the physical quarter grade remains exact. Nambi–Selvaraja’s d-ordering applies to the unpowered triangle but ordinary or symbolic powers cannot give that slope or the quarter-grade distinction. This does not certify worldwide priority or change readiness.

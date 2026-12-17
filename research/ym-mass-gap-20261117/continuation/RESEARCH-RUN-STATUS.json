@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T14:59:57.468750+00:00",
-  "finished_utc": "2026-12-17T15:01:38.019Z",
-  "base_commit": "82c3d807b49c6254297e3aa267a0685b3868b28d",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: symmetric coherent magnetic lowering versus electric form",
-  "summary": "Any smooth gauge- and translation-equivariant flat-fixed compact deformation with symmetric coherent-frequency magnetic ratio m has symmetric direct/inverse electric cost at least 1/m on Gauss-singlet test functions. Nonlocality and Jacobian correction cannot buy uniformly inexpensive lowering.",
-  "verification": "Original Wilson Hessian plus invariant high-phase Gauss-singlet probes, weighted pullback and reciprocal matrix identity; 73,435 exact checks including 478 nonnormal lowering configurations. Maxwell control; internal only.",
+  "started_utc": "2026-12-17T15:15:06.959574+00:00",
+  "finished_utc": "2026-12-17T15:17:20.392Z",
+  "base_commit": "afc9b0aee21c1268e31e06f5d5afd54384a27f70",
+  "disposition": "advance",
+  "priority": "Track B: theorem-level attribution and literal triangle channel rank",
+  "summary": "Plücker–Lefschetz determines all triangle Koszul homology channels. An independent proof gives first-grade physical quarter exactness and first fixed-power twist failure at multiplier two, even on the equal-raise wall. The triangle rank is a direct classical consequence, not the standalone novelty.",
+  "verification": "Literal four-point relation and Koszul exact sequence; 11,030 bounded checks including direct six-variable enumeration and two-prime matrices, and exact spectator multiplicities. No external referee.",
   "blockers": [
-    "No control on the actual low transfer band or ambient exterior means.",
-    "Inverse-fifth frequency spectral moment, scalar threshold and common mass gap remain open."
+    "Whole eleven-cut priority and readiness B remain unresolved.",
+    "Track A absolute physical low-frequency weight remains open."
   ],
-  "next_step": "Pivot from uniform deterministic virial shortcuts to unchanged connected magnetic dynamics or a low-band source-weighted bound; next preserve Track B priority review.",
+  "next_step": "Return to Track A's unchanged interacting connected magnetic source. In the next Track B batch compare the genuinely cross-channel part to actual powered relations, not the now-attributed triangle.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-reciprocal-virial-debit.md",
-    "continuation/verify-wilson-reciprocal-virial-debit-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-TRIANGLE-EXACT-CHANNELS-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-triangle-exact-channels-2026-12-17.mjs"
   ]
 }
