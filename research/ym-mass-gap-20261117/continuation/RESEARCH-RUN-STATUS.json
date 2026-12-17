@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T03:29:53.696Z",
-  "finished_utc": "2026-12-17T03:34:23.557Z",
-  "base_commit": "8eb7f2de3d72c20ec7b1accc95ec501b681f9267",
-  "disposition": "advance",
-  "priority": "Track A — actual physical magnetic dynamics of the remaining six-link edge multiplicity",
-  "summary": "Computed the missing four-copy quadratic block with exact compact Haar overlaps and per-link Casimir costs, completing the positive internal signed frequency exclusion in the genuine controlled edge group.",
-  "verification": "Exact finite SU(2) angular quadrature for 22 on-site witnesses, contact counts, determinant and cofactor separation, 1023 phase checks and existing true-band polar remainder. Internal only.",
+  "started_utc": "2026-12-17T03:44:26Z",
+  "finished_utc": "2026-12-17T03:46:45.158Z",
+  "base_commit": "17f32035ccec495765bb3e3465958a4e224ad16e",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — test whether exact static textured Wilson-type pressure can supply a dynamical infrared upper bound",
+  "summary": "Constructed a local interacting positive-split comparator with identical full spectrum under all static textures and different vacuum line thresholds and inverse fifth moments. No Wilson upper bound follows.",
+  "verification": "Analytic determinant and flag-sector trace identity; 27720 exact single-pencil and 384 coupled-sector BigInt trace-power checks; 8256 rational allocations and 262143 dyadic checks. Internal only.",
   "blockers": [
-    "The exclusion is restricted to one true band, edge momenta and controlled strongly electric couplings.",
-    "Complete normalized low physical source weight, inverse-5/2 moment, common gap and continuum limit remain open."
+    "Complete normalized physical trace and retained exterior covariance remain uncontrolled.",
+    "Comparator does not match time-resolved source data and is not the compact Wilson model; inverse-5/2, common threshold and continuum limits remain open."
   ],
-  "next_step": "Use this exact physical edge result as a control and return to a momentum-uniform or source-weighted physical estimate, not more isolated edge coefficients.",
+  "next_step": "Track B next for the independent whole-proof/priority review, then return to the original Wilson frequency-resolved retained neutral covariance; do not add more static-pressure certificates.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-six-link-full-edge-exclusion.md",
-    "continuation/verify-wilson-six-link-full-edge-exclusion-2026-12-17.mjs"
+    "continuation/2026-12-17-isospectral-textured-pressure-countertest.md",
+    "continuation/verify-isospectral-textured-pressure-2026-12-17.mjs"
   ]
 }
