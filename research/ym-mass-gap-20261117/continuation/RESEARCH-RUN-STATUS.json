@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T05:44:44.223189+00:00",
-  "finished_utc": "2026-12-17T05:46:43.899Z",
-  "base_commit": "1dd874dfd33e3b104ff5379fd595538bc0de8c39",
+  "started_utc": "2026-12-17T06:01:04.872370+00:00",
+  "finished_utc": "2026-12-17T06:03:17.190Z",
+  "base_commit": "4c887853705b733fa16cf82b73671a0b8eef8b7a",
   "disposition": "falsified",
-  "priority": "Track A C/D1 — Original-period exterior spectral sign",
-  "summary": "Two gapped, local reflection-positive comparators with the same source yield opposite signs for the retained self and separated cross components under the genuine full spatial exterior; both signs survive the low-frequency limit.",
-  "verification": "Exact Schur decomposition and independent A^-3 computation; 932 exact-rational and native cosine-grid checks. No physical Wilson upper bound claimed.",
+  "priority": "Track A D1 — Full-source Wilson virial subtraction",
+  "summary": "Actual compact SU(2) Gauss traces at high and low temperature exclude representing the normalized rest source as a regular commutator plus a global energy polynomial with uniformly bounded residual in volume.",
+  "verification": "Exact center-flip and Gibbs derivative, two-state plaquette product variational bound, quantitative diagonal comparison; 239,126 exact arithmetic/packing checks.",
   "blockers": [
-    "No signed exterior upper estimate on the interacting weak physical path.",
-    "The normalized inverse-5/2 stress moment, common threshold and continuum construction remain open."
+    "True stationary projection and the complete strictly positive-frequency Wilson estimate still require separate treatment.",
+    "No inverse-5/2 moment or mass gap follows."
   ],
-  "next_step": "Pivot away from separate exterior positivity; seek a Wilson-specific bound on retained signed increments or directly on the full positive source estimator. Track B powered-global manuscript-input check remains queued.",
+  "next_step": "Do not retry polynomial global stationarity. Work directly with the stationary-free physical source for A; next available B batch audits the actual analytic powered graph-assembly input.",
   "evidence_paths": [
-    "continuation/2026-12-17-exterior-harmonic-sign-counterexample.md",
-    "continuation/verify-exterior-harmonic-sign-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-polynomial-virial-obstruction.md",
+    "continuation/verify-wilson-polynomial-virial-2026-12-17.mjs"
   ]
 }
