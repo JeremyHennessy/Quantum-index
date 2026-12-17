@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T06:01:04.872370+00:00",
-  "finished_utc": "2026-12-17T06:03:17.190Z",
-  "base_commit": "4c887853705b733fa16cf82b73671a0b8eef8b7a",
-  "disposition": "falsified",
-  "priority": "Track A D1 — Full-source Wilson virial subtraction",
-  "summary": "Actual compact SU(2) Gauss traces at high and low temperature exclude representing the normalized rest source as a regular commutator plus a global energy polynomial with uniformly bounded residual in volume.",
-  "verification": "Exact center-flip and Gibbs derivative, two-state plaquette product variational bound, quantitative diagonal comparison; 239,126 exact arithmetic/packing checks.",
+  "started_utc": "2026-12-17T06:15:57.256898+00:00",
+  "finished_utc": "2026-12-17T06:20:45.834Z",
+  "base_commit": "852820b9ce8caf31b0e24f1a088d10bef24d23cc",
+  "disposition": "advance",
+  "priority": "Track B2 — A.3 literal powered-origin middle coefficient transfer",
+  "summary": "Verified actual weighted derivative rows and Newton transport; the known box determinant gives prime-uniform full rank and split injectivity over Z[1/n!] for the admitted specialized middle block.",
+  "verification": "Exact coefficient and determinant proof, five full modular block eliminations and 54,912 literal coefficient comparisons across 968 rows.",
   "blockers": [
-    "True stationary projection and the complete strictly positive-frequency Wilson estimate still require separate treatment.",
-    "No inverse-5/2 moment or mass gap follows."
+    "Remaining A.2 chord divisor descent and manuscript-wide originality evaluation stay separate; readiness B.",
+    "This is not a result on the physical Yang–Mills spectral gap."
   ],
-  "next_step": "Do not retry polynomial global stationarity. Work directly with the stationary-free physical source for A; next available B batch audits the actual analytic powered graph-assembly input.",
+  "next_step": "Resume primary D1 work on the actual strictly positive-frequency Wilson source; next manuscript pass audit shifted exterior-divisor cancellation without repeating binomial determinants.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-polynomial-virial-obstruction.md",
-    "continuation/verify-wilson-polynomial-virial-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-POWERED-MIDDLE-COEFFICIENT-REFEREE-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-middle-coefficients-2026-12-17.mjs"
   ]
 }
