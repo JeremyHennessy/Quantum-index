@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T00:44:54.976Z",
-  "finished_utc": "2026-12-17T00:46:46.948Z",
-  "base_commit": "99521a7c1c24244f9c05871666ad177275721b43",
-  "disposition": "falsified",
-  "priority": "Track A / C — Maxwell control of the original signed loop predictor",
-  "summary": "Exact quotient projection and axial curl covariance show a nonzero R^-8 tail for every nontrivial pair-even coefficient vector of the signed staple source; pair-odd contrast gains two powers in a massless field.",
-  "verification": "Fourier incidence, Gaussian independence, controlled symbol remainder and Wick proof; 72 finite incidence checks, 108 cross-covariance checks and independent axial quadrature. Internal only.",
+  "started_utc": "2026-12-17T01:03:41.997Z",
+  "finished_utc": "2026-12-17T01:05:56.412Z",
+  "base_commit": "efdd9a908739b06800fc68cba129345c315cf1d5",
+  "disposition": "advance",
+  "priority": "Track B — lower conditioning bound for the adjacent physical intertwiner pair",
+  "summary": "Proved that the squared least singular value of the two-range sum map cannot be smaller than exponential in spin, matching the previous witness at the exponential class, and derived intersection dimensions from the same endpoint Racah basis.",
+  "verification": "One-term factorial Racah weight and discrete cardinal interpolation proofs. Independently checked 630 fibers, 6419 normalized weights, 6419 polynomial rows, and 3045 high-tail minors exactly modulo 65521. Internal only.",
   "blockers": [
-    "Maxwell is a comparator, not an interacting Wilson estimate or a lower bound.",
-    "The full signed and kinetic physical operator, inverse-5/2 moment and common threshold remain open."
+    "Sharp exponent and stable bounds for the complete eleven-cut relation complex remain open; no external review or certified priority.",
+    "No implication for physical spectral weight, the inverse moment or continuum mass gap."
   ],
-  "next_step": "Change mechanism: calculate actual interacting connected exterior transmission with the full signed source; do not optimize scalar polynomial precision or use pair-odd filtering as a gap argument.",
+  "next_step": "Return to Track A and test actual interacting neutral transmission; use the Racah conditioning estimate only for appropriately scoped exact numerical tolerance.",
   "evidence_paths": [
-    "continuation/2026-12-17-maxwell-signed-staple-neutral-tail.md",
-    "continuation/verify-maxwell-signed-staple-neutral-tail-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-CUT-TWO-SIDED-CONDITIONING-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-adjacent-cut-two-sided-conditioning-2026-12-17.mjs"
   ]
 }
