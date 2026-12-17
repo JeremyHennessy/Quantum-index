@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T20:15:43Z",
-  "finished_utc": "2026-12-17T20:18:17.617Z",
-  "base_commit": "706ccaa872a38ec72bc6b70ce44ba378365610cf",
+  "started_utc": "2026-12-17T20:29:38Z",
+  "finished_utc": "2026-12-17T20:31:45.366Z",
+  "base_commit": "c4d92ae810cf8a0db47be5153326daa2089788b4",
   "disposition": "advance",
-  "priority": "B2: independent first-onset central quotient and singular-center priority comparison",
-  "summary": "At n=8 the literal ten-cut chart loses exactly 90 invariant classes. Multiplication by the center determinant first kills all of that loss at power five, and none of the 90 classes is killed by adding the actual central cut. The full literal survivor dimension is independently 118. A general analytic degree-bound controls clearing the chart denominator.",
-  "verification": "Two independently enumerated cyclic noncrossing orders, exact integer eliminations and weight inventory, invariant lift of chart expressions; no use of B.2 exactness for the measured ranks.",
+  "priority": "C/D1: genuine spectral balance of local exceptional Wilson vacuum transitions",
+  "summary": "A Dirichlet construction above the original interacting exterior floor gives an inverse-fifth bound for a separately identified compensated exceptional component. Explicit collar corrections track the missing signed transition of the unmodified source.",
+  "verification": "Exact Wilson floor, third localized product identity, compact elliptic form argument, real physical spectral theorem, and 47,836 independent commutator/inverse-power checks.",
   "blockers": [
-    "Uniform sharp torsion and comparison with full separately powered resolutions remain open; readiness B.",
-    "The interacting gain over Maxwell, physical calibration and common threshold remain open."
+    "Leading collar and ordinary retained source are not known to cancel or decay, even after patch calibration.",
+    "No full stress moment, finite-step isotropic transfer estimate or dense physical threshold."
   ],
-  "next_step": "Return to Track A and seek an actual Wilson gain over the sharp Maxwell local-to-rest comparison or a connected signed cancellation.",
+  "next_step": "Analyze the leading collar paired with the ordinary retained source; test connected sign cancellation directly rather than expanding the number of compensation powers.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-EXACT-LITERAL-TORSION-ONSET-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-exact-literal-torsion-onset-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-exceptional-vacuum-collar-compensation.md",
+    "continuation/verify-wilson-exceptional-vacuum-collar-compensation-2026-12-17.mjs"
   ]
 }
