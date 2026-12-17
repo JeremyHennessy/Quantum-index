@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T04:14:56.030Z",
-  "finished_utc": "2026-12-17T04:16:39.208Z",
-  "base_commit": "d2aee2f7fc095c9d25263e4439ab785d55bc54ff",
+  "started_utc": "2026-12-17T04:29:45.233Z",
+  "finished_utc": "2026-12-17T04:31:07.400Z",
+  "base_commit": "a7420dc02bfa6a807843d389862bc9676948ea9d",
   "disposition": "advance",
-  "priority": "Track A — Complete original-period inverse-fifth readout and precision stress test",
-  "summary": "Obtained a positive inverse-fifth upper certificate from three nonzero thermal harmonics with all common energies retained. A same-Hamiltonian coupled comparator shows exact static equality and arbitrarily close sub-fourth-order dynamics do not bound the missing moment.",
-  "verification": "Direct strict-energy pairing, positive kernel algebra, thermal flag-sector proof, and BigInt checks: 2451 rational filter cases, 22680 ordered-weight comparisons, 32766 exact dyadic terms. Internal verification, not external review.",
+  "priority": "Track A — Native signed Wilson estimator and exact exterior split",
+  "summary": "Extended the positive inverse-fifth certificate to literal separated native Wilson cells with no coincident product; controlled midpoint high-difference enhancement with the original normalized source norm and isolated the exact unpaid exterior component.",
+  "verification": "Analytic finite-period geometric and divided-difference proof, 1971 transform checks, 657 sign/contact/tail fixtures, 15180 exact rational tests. Internal only.",
   "blockers": [
-    "No uniform fourth-order bound on the actual Wilson normalized source and exterior covariance.",
-    "No Wilson thermal-to-physical measure comparison on the requisite path, inverse moment, or gap."
+    "No physical-scale bound on the signed combined exterior covariance or full normalized estimator.",
+    "No physical inverse moment, vacuum measure comparison, dense-family threshold or continuum proof."
   ],
-  "next_step": "Pivot from generic data closeness to an original-law bound on the complete signed harmonic combination or an explicitly source-selective dynamical estimate.",
+  "next_step": "Next bounded Track B batch: assemble and adversarially check Paper II exact B.2 relation-kernel proof and theorem-level precedents; then return to Track A retained original-law low-frequency covariance, not a higher stencil order.",
   "evidence_paths": [
-    "continuation/2026-12-17-three-nonzero-harmonic-precision.md",
-    "continuation/verify-three-nonzero-harmonic-precision-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-native-three-harmonic-stencil.md",
+    "continuation/verify-wilson-native-three-harmonic-stencil-2026-12-17.mjs"
   ]
 }
