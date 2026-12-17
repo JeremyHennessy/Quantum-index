@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T21:30:53.126520+00:00",
-  "finished_utc": "2026-12-17T21:33:21.391Z",
-  "base_commit": "282afda775933ce7644d1b35f55cd784ec7461bb",
-  "disposition": "advance",
-  "priority": "C/D1: uncorrected rare Wilson source on explicit frequency windows; Track B same-slot signed-source distinction",
-  "summary": "First and third moments of the uncorrected normalized exceptional packet sum are exponentially small uniformly in volume. Above η, this gives an inverse-fifth amplitude error εη⁻³ for the unchanged source. Exact positive transfers with equal same-slot occupations and spectra can still place the marked source on different physical lines.",
-  "verification": "Actual compact vacuum exterior-floor and localized gradient, bounded tensor incidence, double-commutator third moment, spectral triangle inequalities; 36208 exact overlap/window/transfer assertions.",
+  "started_utc": "2026-12-17T21:45:47.406712+00:00",
+  "finished_utc": "2026-12-17T21:48:24.457Z",
+  "base_commit": "141b458bd1ac0dbe15769ad00616ee2484c449fa",
+  "disposition": "falsified",
+  "priority": "A1/D1: disprove the coupling-analytic delayed-fidelity shortcut; B2: product-resolution prior comparison",
+  "summary": "The unchanged signed transverse Maxwell mark has divergent inverse fifth despite analytic pressure and analytic intensive fidelity uniformly at all delays. A chart comparison separates the cited linear product-resolution theorems from the literal sum of powered brackets.",
+  "verification": "Exact oscillator squeeze recurrence and coefficient checks, physical transverse dispersion, compact Wilson min–max high-energy discrimination, chart monomial count; 1298 exact assertions passed.",
   "blockers": [
-    "Deep low frequencies and ordinary retained exterior means are not bounded.",
-    "Physical refinement/calibration and common thermal bands unresolved; no total inverse fifth or mass gap. Manuscript priority unresolved."
+    "No interacting fixed-physical-delay suppression for ordinary Wilson stress, including retained exterior means.",
+    "No source normalization/physical threshold result; priority not established."
   ],
-  "next_step": "Pivot from the paid resolved rare sector to the ordinary connected original source and its deep infrared cost.",
+  "next_step": "Do not derive more from homogeneous coupling regularity. Target the connected Wilson stress at large physical delay with the ordinary retained fields and cross terms intact.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-uncorrected-rare-window.md",
-    "continuation/verify-wilson-uncorrected-rare-window-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/PAPER-I-SAME-SLOT-MEASUREMENT-DOES-NOT-FIX-SOURCE-2026-12-17.md"
+    "continuation/2026-12-17-maxwell-delayed-fidelity.md",
+    "continuation/verify-maxwell-delayed-fidelity-2026-12-17.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-B2-PRODUCT-RESOLUTION-PRIORITY-2026-12-17.md"
   ]
 }
