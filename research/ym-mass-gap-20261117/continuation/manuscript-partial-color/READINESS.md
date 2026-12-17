@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 17 10:30 UTC — Exact middle chart and literal global cokernel
+
+[Middle mixed-chord comparison](PAPER-II-B2-MIDDLE-CHORD-SEGRE-2026-12-17.md) computes the chart kernel in every first-leaf torsion thickness and identifies when it is nonzero. A base-independent Segre cokernel reduces global invariant descent to three nonreduced four-spoke characters. Those characters, whole-proof review and scientific priority remain open. Readiness B; frozen Paper I and assembled B.2 unchanged.
+
 [Global assembly review](PAPER-II-B2-GLOBAL-ASSEMBLY-REFEREE-2026-12-17.md) verifies the connecting-map interface of A.4 and gives a separate hereditary injection proof. A dimension- and character-preserving planted defect confirms that local inputs do not replace the two genuine powered intersection estimates. Readiness B; no whole-proof or priority sign-off.
 
 ## December 17 04:45 UTC — Local-link determinant referee

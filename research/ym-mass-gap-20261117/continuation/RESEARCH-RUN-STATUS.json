@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T10:14:21.555012+00:00",
-  "finished_utc": "2026-12-17T10:17:39.475Z",
-  "base_commit": "bad9d4c1e307acbb6be92b48fa2eea8938713364",
+  "started_utc": "2026-12-17T10:29:48.164815+00:00",
+  "finished_utc": "2026-12-17T10:32:58.779Z",
+  "base_commit": "559508841f715db7f2003a31c0418e798047b809",
   "disposition": "advance",
-  "priority": "Track A C/D1 — high electric-label part of the actual low-band cut insertion",
-  "summary": "Proved a joint local Casimir heat-weight bound on the actual Wilson vacuum-relative band, a one-link high derivative tail, and a normalized rest-source cutoff commutator bound. No independent rare-event probability or volume-wide vacuum kinetic debit is needed.",
-  "verification": "Original-Hamiltonian exterior-floor and block-weight derivation; 100072 endpoint, integer SU(2) character and growth checks. Internal only.",
+  "priority": "Track B — exact middle mixed chord and global equivariant cokernel",
+  "summary": "Computed the actual middle chart kernel length, graded Hilbert function and torsion threshold; established a literal global equivariant cokernel reducing the prescribed invariant problem to three four-spoke characters.",
+  "verification": "Proof through classical diagonal straightening and the compatible row basis; 1120 raw modular graded ranks, 2241 checks and 52 characteristic-two falsification cases. Internal only.",
   "blockers": [
-    "Coherent kinetic cross terms of retained low labels, the commuting source tail, and the normalized low physical stress weight remain unresolved."
+    "The global nonreduced characters at prescribed center degrees and whole manuscript priority remain unresolved; readiness B."
   ],
-  "next_step": "Bound the retained signed cut insertion on the original low-band source, without identifying local labels with physical energy or discarding correlated exterior means.",
+  "next_step": "Evaluate the three global four-spoke characters in the relevant invariant degrees and independently check the dimension difference.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-low-band-cut-label-tail.md",
-    "continuation/verify-wilson-low-band-cut-label-tail-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-MIDDLE-CHORD-SEGRE-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-middle-chord-segre-2026-12-17.mjs"
   ]
 }
