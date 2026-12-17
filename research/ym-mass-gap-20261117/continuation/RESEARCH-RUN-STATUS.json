@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T17:00:21.401941Z",
-  "finished_utc": "2026-12-17T17:03:23.123Z",
-  "base_commit": "149608a1462bcb131b63d3974f42c7d818eecb5b",
+  "started_utc": "2026-12-17T17:14:36.821232Z",
+  "finished_utc": "2026-12-17T17:16:54.667Z",
+  "base_commit": "0ee62e87059201e739896c5ce9e9379460a37ca4",
   "disposition": "advance",
-  "priority": "Track B B.2: exact comparison with geometric collision and graphic power-ideal methods",
-  "summary": "Computed three ambient components; proved all eleven powers remain locally minimal and bounded the surviving generic ambient Koszul H6 length above and below by order m^5.",
-  "verification": "Literal cut-point census, Vandermonde minimality, regular local duality and two separated binary Lefschetz factors; 47,995 arithmetic and modular fixture checks.",
+  "priority": "Track A A1/D1: pointwise low-band control from actual Wilson coupling chords",
+  "summary": "Combining true neighboring ground lower bounds with a vacuum reflection cancels all excited-to-excited source entries and bounds the original low-band weight at the actual center coupling. A gapped exact comparator exposes the extensive total-chord debit.",
+  "verification": "Compact all-state quadratic forms, exact positive resolvent and saturating one-site model; 25,150 integer fixture assertions.",
   "blockers": [
-    "Ambient homology and local slope ideals cannot decide the global physical invariant strand.",
-    "The consolidated referee and scientific priority are not established."
+    "The actual extensive energy chord has not been controlled at a physically useful volume-uniform scale.",
+    "Absolute inverse-fifth moment, original finite-step calibration and dense common threshold remain open."
   ],
-  "next_step": "Return to the absolute low-frequency source at the prescribed coupling on Track A. For Track B, require an approach retaining global multiweights and finite collision strata rather than a third ambient-shortcut test.",
+  "next_step": "Pivot away from global thermodynamic chord and coupling-average refinements toward an actual source-local dynamical upper bound; revisit only with a verified local chord mechanism.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-GENERIC-COLLISION-HOMOLOGY-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-generic-collision-homology-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-ground-chord-pointwise-band.md",
+    "continuation/verify-wilson-ground-chord-pointwise-band-2026-12-17.mjs"
   ]
 }
