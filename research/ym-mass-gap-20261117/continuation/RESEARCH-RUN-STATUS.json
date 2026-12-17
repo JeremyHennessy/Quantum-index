@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T04:00:45Z",
-  "finished_utc": "2026-12-17T04:03:23.372Z",
-  "base_commit": "97949a8577d9af5fed352ba96fe525edfa1e9b21",
+  "started_utc": "2026-12-17T04:14:56.030Z",
+  "finished_utc": "2026-12-17T04:16:39.208Z",
+  "base_commit": "d2aee2f7fc095c9d25263e4439ab785d55bc54ff",
   "disposition": "advance",
-  "priority": "Track B — Paper II full-framework conditioning, raised labels and arbitrary scalar cut weights",
-  "summary": "Proved a quadratic positive eigenvalue count throughout the two-raise literal-quarter family at every rate below log(9/7)/4, after removal of the actual weighted eleven-cut relation kernel. No priority or physical claim.",
-  "verification": "Actual Racah polynomial subspace and interpolation, explicit spectator CG rank and full coordinate exclusion, weighted orthogonal min-max; 15892 independent raised fusion cases, 1980 exact interpolation controls, 3393 grid inequalities and 1539 exact weighted algebra checks. Internal only.",
+  "priority": "Track A — Complete original-period inverse-fifth readout and precision stress test",
+  "summary": "Obtained a positive inverse-fifth upper certificate from three nonzero thermal harmonics with all common energies retained. A same-Hamiltonian coupled comparator shows exact static equality and arbitrarily close sub-fourth-order dynamics do not bound the missing moment.",
+  "verification": "Direct strict-energy pairing, positive kernel algebra, thermal flag-sector proof, and BigInt checks: 2451 rational filter cases, 22680 ordered-weight comparisons, 32766 exact dyadic terms. Internal verification, not external review.",
   "blockers": [
-    "No endpoint exponent for the quadratic count or matching lower spectral estimate.",
-    "Whole-paper adversarial review and originality remain open; readiness B. No physical spectral conclusion."
+    "No uniform fourth-order bound on the actual Wilson normalized source and exterior covariance.",
+    "No Wilson thermal-to-physical measure comparison on the requisite path, inverse moment, or gap."
   ],
-  "next_step": "Return to Track A for original-law, source-weighted time-resolved neutral covariance; use the exact static-pressure falsification to avoid another thermodynamic derivative route.",
+  "next_step": "Pivot from generic data closeness to an original-law bound on the complete signed harmonic combination or an explicitly source-selective dynamical estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-RAISED-WEIGHTED-QUADRATIC-NEAR-KERNEL-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-raised-weighted-quadratic-near-kernel-2026-12-17.mjs"
+    "continuation/2026-12-17-three-nonzero-harmonic-precision.md",
+    "continuation/verify-three-nonzero-harmonic-precision-2026-12-17.mjs"
   ]
 }
