@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T10:45:06.566131+00:00",
-  "finished_utc": "2026-12-17T10:47:43.388Z",
-  "base_commit": "c1a6b3065187775a68c10c10008ffc2773394a23",
+  "started_utc": "2026-12-17T10:59:57.808357+00:00",
+  "finished_utc": "2026-12-17T11:02:16.994Z",
+  "base_commit": "b4f9374f6d92a71f77de1c0076b69aecc297ced4",
   "disposition": "advance",
-  "priority": "Track A C/D1 — commuting Wilson source after a high electric-label cut",
-  "summary": "An exact pair-dependent overlap correction and volume-local two-tail kinetic remainder for a remote normalized plaquette on true physical low-band pairs; an exact spectator control falsifies absolute suppression from elimination alone.",
-  "verification": "Original Wilson form floor and exact Schur source algebra; 1260 modular matrix cases and 5044 assertions, including nonzero, commuting, equal-energy and independent spectator controls. Internal verification only.",
+  "priority": "Track A C/D1 — fixed-cut coherent Wilson source error",
+  "summary": "One quasi-local isometric embedding for the entire true low band gives a volume-uniform O(V^-1/2) error in the original coherent normalized rest source, at fixed mesh and fixed cut, without assuming a physical gap.",
+  "verification": "Exact two-dynamics spectral filter, Wilson cut floor and local-perturbation Lieb–Robinson bound. Independent executable 1530 exact matrix cases, 18459 assertions and a remote spectator control. Internal verification only.",
   "blockers": [
-    "Absolute coherent overlap-completed neutral weight, all common thermal energies, physical normalization and the inverse-5/2 moment remain open."
+    "Unchanged neutral signed source and inverse-5/2 moment; all common thermal energies, continuum-uniform constants and extensive multicut locality remain unproved."
   ],
-  "next_step": "Seek the connected bound for the coherent overlap-completed source with the exact neutral exterior retained; do not optimize the cutoff.",
+  "next_step": "Test a source-specific connected estimate for the surviving original-law sector; do not infer physical shrinkage from fixed-cut normalization.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-cut-remote-source-overlap.md",
-    "continuation/verify-wilson-cut-remote-source-overlap-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-cut-coherent-source-locality.md",
+    "continuation/verify-wilson-cut-coherent-source-locality-2026-12-17.mjs"
   ]
 }
