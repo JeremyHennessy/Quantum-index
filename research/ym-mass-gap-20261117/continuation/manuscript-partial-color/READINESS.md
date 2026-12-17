@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+## December 17 04:45 UTC — Local-link determinant referee
+
+[Independent local-link check](PAPER-II-B2-LOCAL-LINK-DETERMINANT-REFEREE-2026-12-17.md) verifies Appendix C via a classical binomial determinant and gives an explicit prime boundary for the central detector. This is an interface check; A/B full graph review and originality remain open. Readiness B unchanged.
+
 ## December 16 17:45 UTC — Powered-center interpolation audit
 
 [Pascal inversion audit](PAPER-II-B2-INTERPOLATION-PASCAL-AUDIT-2026-12-16.md) verifies the analytic A.3 middle-strip closure by a distinct exact determinant argument, reconstructs the 42 exceptional grades and checks more than 415,000 exact identities. No whole-proof or originality sign-off.
