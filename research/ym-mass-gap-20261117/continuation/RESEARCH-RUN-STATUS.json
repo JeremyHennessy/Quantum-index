@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T07:45:09.368431+00:00",
-  "finished_utc": "2026-12-17T07:46:49.638Z",
-  "base_commit": "bcedae0c799352093346827125b5a1843448b2a6",
+  "started_utc": "2026-12-17T08:00:20.826481+00:00",
+  "finished_utc": "2026-12-17T08:02:19.032Z",
+  "base_commit": "a4505eec29648c7485ae8487e4e2c2c37b711c38",
   "disposition": "advance",
-  "priority": "Track A D1 — volume-uniform actual Wilson third energy moment",
-  "summary": "The local second transport derivative bounds the full rest third moment by the original energy density, improving the lattice ultraviolet inverse-fifth tail to Λ^-8.",
-  "verification": "Analytic local form and domain check; 6,048 independent exact Laurent operator comparisons; log-soft and gapped spectator controls.",
+  "priority": "Track B — theorem-level priority of literal powered-colon descent",
+  "summary": "Established the reduced precedent, sharp pure-power identity exponent, and a gauge-invariant counterexample to recovering literal graded multiplication from the nondegenerate-center chart.",
+  "verification": "Four primary theorem comparisons; analytic identity and invariant family; 31,395 coefficient checks, 360 witness evaluations, 8,464 character comparisons.",
   "blockers": [
-    "No low-frequency neutral source suppression or physical-scale calibration.",
-    "Inverse-5/2 stress moment and common threshold remain open."
+    "Broader priority and external review remain open.",
+    "The example does not contradict the manuscript's original literal-quarter grade."
   ],
-  "next_step": "Seek original-law low-frequency source suppression without increasing positive moments.",
+  "next_step": "Compare against literal powered-minor resolutions; redirect next primary pass to actual low-frequency stress weight.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-rest-third-moment.md",
-    "continuation/verify-wilson-rest-third-moment-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-COLON-CHART-PRIORITY-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-colon-chart-priority-2026-12-17.mjs"
   ]
 }
