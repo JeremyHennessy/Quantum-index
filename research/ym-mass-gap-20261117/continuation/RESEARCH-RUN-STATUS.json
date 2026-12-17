@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T19:00:38Z",
-  "finished_utc": "2026-12-17T19:03:23.190Z",
-  "base_commit": "847bff571fefc280546a079a26f8dbed2f448fde",
-  "disposition": "falsified",
-  "priority": "C/D1: vacuum-anchored physical diffusion mechanism",
-  "summary": "An explicit high-flux compact Wilson field has a regular Gauss quotient, yet the actual orbit-volume-corrected vacuum diffusion has negative pointwise curvature at weak coupling. Genuine Gauss-invariant tests detect it, unlike at the previously singular central background.",
-  "verification": "Exact proof from odd winding centralizers, symmetry-fixed ground gradient, weighted quotient form and original ground equation. 102,105 separate integer fixture checks including the even-torus negative control.",
+  "started_utc": "2026-12-17T19:15:46Z",
+  "finished_utc": "2026-12-17T19:18:03.604Z",
+  "base_commit": "56cb21c214afddbf7b8b6f9c2b71867496ec9173",
+  "disposition": "advance",
+  "priority": "C/D1: original vacuum stress-current exceptional debit",
+  "summary": "The actual Wilson stress gradient enters negative curvature near the regular high-flux orbit. An exact original-law comparison proves an exponentially small absolute ground-log-Hessian stress-curvature debit on the full high-density event W≥5V, uniform in volume in lattice units.",
+  "verification": "Covariant curl Hessian, source-gradient coordinates, heat/Bochner derivation; 42,648 independent integer checks. No vacuum simulation and no inverse-frequency bound.",
   "blockers": [
-    "No bound on source-weighted exposure to the adverse region or on the complete connected neutral current at physical scales.",
-    "Inverse-fifth frequency moment, physical source calibration and common mass gap remain open."
+    "Typical and locally exceptional neutral covariances remain uncontrolled at fixed physical separation.",
+    "No inverse fifth for the full source, no continuum source calibration or common gap."
   ],
-  "next_step": "Seek a genuinely source-weighted integrated current estimate; do not infer infrared control from positive curvature on typical fields without weighing exceptional fields and exterior means.",
+  "next_step": "Pivot to a connected Wilson bound on the ordinary-density source current or localized high-field penalty without using a global density test.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-regular-quotient-curvature.md",
-    "continuation/verify-wilson-regular-quotient-curvature-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-stress-current-negative-curvature-debit.md",
+    "continuation/verify-wilson-stress-current-negative-curvature-debit-2026-12-17.mjs"
   ]
 }
