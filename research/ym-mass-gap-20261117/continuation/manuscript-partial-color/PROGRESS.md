@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**December 17 — determinant differential attribution.** [Cayley comparison](PAPER-II-CAYLEY-SINGLE-DETERMINANT-PRIORITY-2026-12-17.md) recovers the known one-cut scalar normalization exactly and identifies the unpaid-to-prior-art relation problem for the literal multicut moving-grade rank. Readiness B unchanged.
+
 **December 17 — fat-point duality scope.** [Comparison](PAPER-II-FAT-POINT-DUALITY-SCOPE-2026-12-17.md) identifies elementary Fischer adjoint duality as standard and proves the actual bilinear determinant symbol is not a point/linear-power symbol under coordinate change. The global cut rank still requires literal moving-grade analysis, not a chart Hilbert series. Readiness B.
 
 **December 17 — arrangement power-ideal check.** [Exact comparison](PAPER-II-B2-ZONOTOPAL-POWER-IDEAL-COMPARISON-2026-12-17.md) distinguishes the known linear arrangement Hilbert-series theorem from the bilinear literal global strand. Even a successful chart correspondence cannot see the verified 90 singular-center classes in the first onset. Readiness B; no priority or frozen-manuscript change.

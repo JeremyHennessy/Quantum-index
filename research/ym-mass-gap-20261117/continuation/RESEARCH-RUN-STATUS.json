@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T21:00:06.281265+00:00",
-  "finished_utc": "2026-12-17T21:03:10.386Z",
-  "base_commit": "ced400d53c45b6692e54ed8a32cb4a467c6e46ab",
+  "started_utc": "2026-12-17T21:14:34.087940+00:00",
+  "finished_utc": "2026-12-17T21:16:42.312Z",
+  "base_commit": "c3f7d615781b7499b7df73b967e3acad58b35182",
   "disposition": "advance",
-  "priority": "C/D1: genuine volume-uniform exceptional-collar current; Track B inverse-system priority scope",
-  "summary": "An exact Wilson vacuum collar split pays the extensive weighted divergence without bounding individual spatial correlations: inverse first for the leading divergence and inverse fifth for the propagated third divergence. The drift still carries the possible soft weight. Classical fat-point apolar duality does not directly identify the literal determinant strand.",
-  "verification": "Original ground form, finite incidence of link gradients and duality on real spectral truncations; 15624 independent polynomial and reversible-edge assertions. Checked linear-power comparison against original Emsalem–Iarrobino paper and exact first-onset rank.",
+  "priority": "C/D1: extensive physical compensated collar; Track B Cayley differential attribution",
+  "summary": "Actual local auxiliary floor and two-sided rare vacuum creator bounds yield a volume-uniform inverse fifth for all compensated Wilson rare-source packets together, not the unchanged trace. Classical Cayley identities compute isolated determinant differentiation, not literal aggregate cut ranks.",
+  "verification": "Original exterior-form floor, two-dynamics quasi-local operator bounds with unbounded on-site terms and positive oriented commutator; 143872 exact finite spectral, interpolation, and determinant checks.",
   "blockers": [
-    "Whole ordinary-minus-drift trace and correlated exterior means not controlled.",
-    "Fixed regulator vacuum only; no complete inverse fifth, common thermal estimate or dense threshold. Manuscript priority unresolved."
+    "Original signed ordinary-minus-collar response and its common thermal bands not controlled.",
+    "Fixed lattice units; no entire stress moment, physical refinement, common threshold, or worldwide priority claim."
   ],
-  "next_step": "Test a genuine Wilson-specific estimate for the jointly signed ordinary source and collar drift; no further derivative orders on the same divergence.",
+  "next_step": "Attack the surviving original signed residual directly with a Wilson-specific connected estimate; do not further optimize the paid compensated portion.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-extensive-collar-divergence.md",
-    "continuation/verify-wilson-extensive-collar-divergence-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-FAT-POINT-DUALITY-SCOPE-2026-12-17.md"
+    "continuation/2026-12-17-wilson-aggregate-soft-wall-collar.md",
+    "continuation/verify-wilson-aggregate-soft-wall-collar-2026-12-17.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-CAYLEY-SINGLE-DETERMINANT-PRIORITY-2026-12-17.md"
   ]
 }
