@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-16T23:45:16.000Z",
-  "finished_utc": "2026-12-16T23:46:15.000Z",
-  "base_commit": "3d07af334ef2bd285c52560c863bbf8a5d05fac5",
-  "disposition": "falsified",
-  "priority": "Track A / D1 — test gap-free linear cooling from diagonal occupation",
-  "summary": "Constructed genuine local equilibrium with exact product vacuum in which trace discrepancy scales as the square root of local occupation. This rules out a gap-free stationarity/occupation substitution.",
-  "verification": "Exact local parent kernel, normalized Gibbs perturbation bound and block mixture calculation; 35 finite rank and 92 independent reduced projector checks. Internal only.",
+  "started_utc": "2026-12-17T00:00:41.644Z",
+  "finished_utc": "2026-12-17T00:03:02.808Z",
+  "base_commit": "c5fb8ac6b9c95718296094c1e06b40ea1c9d65aa",
+  "disposition": "advance",
+  "priority": "Track B — exact adjacent-cut conditioning; distinguish rank from quantitative splitting",
+  "summary": "Computed the exact factorial tail of a normalized collinear six-carrier SU(2) Gauss singlet. Two adjacent literal-quarter soft ranges with zero exact intersection have an exponentially small squared least inclusion singular value.",
+  "verification": "Oscillator norm, Haar/Legendre and Gram proofs; 702 pair-Casimir moments, 2106 independent polynomial integrals and 2106 tail identities in exact arithmetic. Classical coherent-intertwiner origin cited. Internal only.",
   "blockers": [
-    "Comparator is not Wilson; actual Wilson neutral coherent leakage remains unpaid.",
-    "Physical inverse-5/2 moment, continuum and common gap remain open."
+    "No matching lower bound on angle, no scientific-priority claim, and no physical spectral estimate follows.",
+    "Track A normalized infrared source, inverse-5/2 moment and common gap remain open."
   ],
-  "next_step": "Pivot from scalar occupation to actual source-specific suppression, e.g. a spatially local neutral coherence test of the Wilson bridge; do not reuse the gap-free linear inference.",
+  "next_step": "Return to Track A: actual Wilson source-weighted control of the retained exterior mean; null space counting and principal angles do not identify physical energies.",
   "evidence_paths": [
-    "continuation/2026-12-16-local-coherent-thermal-square-root.md",
-    "continuation/verify-local-coherent-thermal-square-root-2026-12-16.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-CUT-CONDITIONING-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-adjacent-cut-conditioning-2026-12-17.mjs"
   ]
 }
