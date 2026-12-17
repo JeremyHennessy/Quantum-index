@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T17:14:36.821232Z",
-  "finished_utc": "2026-12-17T17:16:54.667Z",
-  "base_commit": "0ee62e87059201e739896c5ce9e9379460a37ca4",
+  "started_utc": "2026-12-17T17:30:22.928883Z",
+  "finished_utc": "2026-12-17T17:32:19.545Z",
+  "base_commit": "ea6068536a99475f4eea4513f433dc69fef24863",
   "disposition": "advance",
-  "priority": "Track A A1/D1: pointwise low-band control from actual Wilson coupling chords",
-  "summary": "Combining true neighboring ground lower bounds with a vacuum reflection cancels all excited-to-excited source entries and bounds the original low-band weight at the actual center coupling. A gapped exact comparator exposes the extensive total-chord debit.",
-  "verification": "Compact all-state quadratic forms, exact positive resolvent and saturating one-site model; 25,150 integer fixture assertions.",
+  "priority": "Track A A1/D1: source-local test for the original Wilson vacuum shell",
+  "summary": "A spatial plateau and the actual force cone bound the unchanged rest shell by four correlated local packets. Exact ground-energy chord inequalities on those packets eliminate the total box volume debit.",
+  "verification": "Finite-time positive spectral filter, exact signed overlap identity, original compact form coercivity, and 74,022 integer checks including signed periodic correlations.",
   "blockers": [
-    "The actual extensive energy chord has not been controlled at a physically useful volume-uniform scale.",
-    "Absolute inverse-fifth moment, original finite-step calibration and dense common threshold remain open."
+    "No bound on the four exact local ground-energy chords at required physical precision.",
+    "No normalized inverse fifth, finite-step isotropic calibration, or dense positive threshold."
   ],
-  "next_step": "Pivot away from global thermodynamic chord and coupling-average refinements toward an actual source-local dynamical upper bound; revisit only with a verified local chord mechanism.",
+  "next_step": "Pay actual local energy changes under fixed physical block perturbations, or find a direct interacting packet estimate at the required resolution. Keep the ambient state unchanged.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-ground-chord-pointwise-band.md",
-    "continuation/verify-wilson-ground-chord-pointwise-band-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-local-box-chord-shell.md",
+    "continuation/verify-wilson-local-box-chord-shell-2026-12-17.mjs"
   ]
 }
