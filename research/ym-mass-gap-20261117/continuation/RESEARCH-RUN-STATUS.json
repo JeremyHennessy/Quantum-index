@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T12:29:36.546337+00:00",
-  "finished_utc": "2026-12-17T12:31:53.074Z",
-  "base_commit": "61a070568a29df41b927c324864327a54b478e11",
-  "disposition": "falsified",
-  "priority": "Track A D1 — thermal data versus common-energy vacuum identification",
-  "summary": "Exact identical all-harmonic and all-time two-point data at any prescribed finite set of periods and derivative orders can hide different vacuum inverse moments. The certified interacting Wilson E=48 line remains suppressed by g^6 relative to its inverse-moment debit in the midpoint certificate.",
-  "verification": "Positive spectral construction on a shared Hamiltonian, conditional Chebyshev common-energy estimate, exact E=48 recalibration, and 24360 independent checks. Internal only.",
+  "started_utc": "2026-12-17T12:44:56.539Z",
+  "finished_utc": "2026-12-17T12:47:09.489Z",
+  "base_commit": "47a152d6a41c2ed103fe00cd992154e887f6edde",
+  "disposition": "advance",
+  "priority": "Track B — Paper II B.2 theorem-level priority",
+  "summary": "Exact in-domain control: ordinary ideal powers discard an additional 617/1536 of the six-carrier ambient asymptotically on a genuine B.2 subfamily; the full reduced quotient has no singlet in admitted positive grades. Not a full eleven-cut ordinary-power estimate or a priority certification.",
+  "verification": "Primary theorem text checked; exact fusion proof independently cross-checked by direct weight coefficients, literal power membership and 5,371 assertions.",
   "blockers": [
-    "Finite period spectroscopy cannot replace an actual source-local common-energy allowance. Weak physical normalization, retained dynamic neutral source and inverse-5/2 upper bound remain open."
+    "B.2 consolidated analytic/finite dependency and scientific priority review remain open",
+    "D1 absolute original-law low-frequency source-weight upper bound unchanged"
   ],
-  "next_step": "Establish or falsify an original-law source-local estimate for the lower energy of true soft transitions; retain all common hot energies without dividing by an extensive global trace.",
+  "next_step": "Return to Track A source-local connected retained-sector dynamics; next B.2 batch audit actual A.2/A.3 descent and finite branch handoff.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-common-energy-thermal-ambiguity.md",
-    "continuation/verify-wilson-common-energy-thermal-ambiguity-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-ORDINARY-POWER-SEPARATION-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-ordinary-power-separation-2026-12-17.mjs"
   ]
 }
