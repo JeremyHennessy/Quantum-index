@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T01:45:02.520Z",
-  "finished_utc": "2026-12-17T01:46:54.577Z",
-  "base_commit": "d5b8cd998b076b2c4c38058808f3e10102098ff3",
+  "started_utc": "2026-12-17T01:59:35.589Z",
+  "finished_utc": "2026-12-17T02:01:26.705Z",
+  "base_commit": "a8a834f0684ea2d649cf0bc77f436426fb4d5292",
   "disposition": "advance",
-  "priority": "Track A — finite retained Wilson response after actual lattice line elimination",
-  "summary": "Bounded the finite mixed log-odds of two distant retained rotations and localized the actual signed exterior means to disjoint collars at fixed physical separation, preserving the ambient covariance between those collars.",
-  "verification": "Exact checkerboard conditional factorization, two-end uniform covariance and nonindependent marked bad-window averaging; checked 368448 incident plaquettes, 71616 score links and 12280 window deletion cases.",
+  "priority": "Track B — adjacent-cut conditioning priority audit and quantitative witness",
+  "summary": "Matched the two-cut Heun reduction to the exact classical band-time limiting formulas and strengthened the upper bound on the literal-quarter defect with a Chebyshev source in the physical intertwiner norm.",
+  "verification": "Primary literature equations (5.11)–(5.16) and (5.22)–(5.34); exact modular checks for 289 cut pairs and 1459 Heun entries, 4071 real evaluations. Internal only.",
   "blockers": [
-    "Connected correlations of the disjoint retained collars through transverse cuts and the complete normalized stress remain unpaid.",
-    "No inverse-5/2 moment, positivity threshold or continuum existence proved."
+    "Sharp rate, extremal fiber, full eleven-cut stability and broader originality remain unresolved.",
+    "This is kinematic and does not advance the scalar moment or continuum mass gap."
   ],
-  "next_step": "Attack the connected retained collar covariance across transverse cuts; next manuscript batch can proceed independently of this unresolved physics.",
+  "next_step": "Return to Track A and attack connected transverse covariance of the exact retained collar observables.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-retained-line-finite-response.md",
-    "continuation/verify-wilson-retained-line-finite-response-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-CUT-HEUN-PRIORITY-AND-CHEBYSHEV-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-adjacent-cut-heun-chebyshev-2026-12-17.mjs"
   ]
 }
