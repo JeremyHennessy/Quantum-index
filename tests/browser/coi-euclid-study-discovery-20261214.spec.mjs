@@ -6,8 +6,14 @@ test('test-only Euclid study projection is searchable and uses original paper li
  await page.route('**/docs/observatory-registry-current-2026-12-06.json',async route=>{
   const actual=await route.fetch();
   expect(actual.status()).toBe(200);
-  const data=projectEuclidStudies(await actual.body());
-  await route.fulfill({json:data});
+  const expected=projectEuclidStudies(await actual.body());
+  const asset=await route.fetch({url:new URL('observatory-registry-study-candidate-2026-12-17.json',route.request().url()).href});
+  expect(asset.status()).toBe(200);
+  const candidate=await asset.json();
+  const {studyDiscoveryRevision,...projection}=candidate;
+  expect(studyDiscoveryRevision.scope).toBe('two-study-discovery-candidate-not-activated');
+  expect(projection).toEqual(expected);
+  await route.fulfill({response:asset});
  });
  for(const width of [1280,390]){
   await page.setViewportSize({width,height:844});
