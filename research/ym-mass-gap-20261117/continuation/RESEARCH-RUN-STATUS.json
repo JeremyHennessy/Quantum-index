@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T01:17:06.754Z",
-  "finished_utc": "2026-12-17T01:18:47.291Z",
-  "base_commit": "2ff389f9532d4e3fe07d48a3812ebc0b719e85f9",
-  "disposition": "falsified",
-  "priority": "Track A — source-visible conditional transmission in the actual compact Wilson law",
-  "summary": "Embedded a signed-source-visible SU(2) ring in the original 4D conditional law, ruled out coupling-uniform worst-exterior lattice contraction, and paid this ring's signed ambient contribution by a rare-exterior bound.",
-  "verification": "Analytic positive trace and ambient exponential moments; independent enumeration of 1200 plaquettes, 1025 signed-curvature cases, and 20 Haar-vs-Fourier quadratures. Internal only.",
+  "started_utc": "2026-12-17T01:30:28.477Z",
+  "finished_utc": "2026-12-17T01:32:51.643Z",
+  "base_commit": "f1117b7c21f5061e8c11335f085882ae8c31211d",
+  "disposition": "advance",
+  "priority": "Track A — conditional Wilson transmission with typical exteriors and correlated exceptions",
+  "summary": "Proved a fixed-physical-distance bound for actual uncapped, exterior-conditioned line covariance using a two-end compact cap comparison and nonindependent bad-window payment. The retaining exterior means are not bounded.",
+  "verification": "Analytic Hessian, Neumann, heat-bath and conditional TV bounds; checked constants, 28512 nonoverlapping window-witness occurrences, and dependent product expansion. Internal only.",
   "blockers": [
-    "The correlated typical exterior means at fixed physical separation and full kinetic-plus-magnetic stress remain uncontrolled.",
-    "No inverse-5/2 moment or physical mass-gap result."
+    "Typical retained exterior means and full kinetic-plus-magnetic stress at fixed physical separation remain uncontrolled.",
+    "No inverse-5/2 moment, dense positive threshold or continuum existence proved."
   ],
-  "next_step": "Pivot to a source-normalized estimate on typical exteriors; do not spend another cycle on worst-exterior microscopic contraction.",
+  "next_step": "Use the exact original source on a geometry exposing retained exterior means; do not optimize line conditional decay again.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-frustrated-line-source.md",
-    "continuation/verify-wilson-frustrated-line-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-typical-line-annealed-contraction.md",
+    "continuation/verify-wilson-typical-line-2026-12-17.mjs"
   ]
 }
