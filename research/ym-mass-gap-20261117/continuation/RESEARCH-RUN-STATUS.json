@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T11:44:53.185787+00:00",
-  "finished_utc": "2026-12-17T11:47:30.435Z",
-  "base_commit": "b2cbfb109e9ac565aa622e93b24fd0f79727bc13",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — static collective covariance versus physical source propagation",
-  "summary": "In the exact two-dimensional compact SU(2) Wilson torus the normalized separated covariance converges to a strictly positive global-sector variance, but the original marked transfer is diagonal and has no positive-frequency weight.",
-  "verification": "Exact textured character law and stationary transfer insertion, all-sector Bessel majorants and 801 independent numerical assertions. Internal only.",
+  "started_utc": "2026-12-17T12:00:37.135094+00:00",
+  "finished_utc": "2026-12-17T12:02:53.320Z",
+  "base_commit": "613aea0aad16dd8875bb96f3b38eae9cab51c157",
+  "disposition": "advance",
+  "priority": "Track A D1 — actual weak Wilson strictly dynamic source lower bound",
+  "summary": "True physical positive-frequency first moment of the unchanged full signed rest mark is bounded below uniformly in volume and weak coupling in cold lattice units. The known third-moment upper bound locates nonzero dynamical weight below a finite lattice frequency without assuming a gap.",
+  "verification": "Exact compact product-Haar integration by parts in the actual physical Gibbs/vacuum state; 13227 independent quaternion, Haar and spectral assertions. Internal only.",
   "blockers": [
-    "The control is two-dimensional; the genuinely dynamic covariances of exterior means and low-band source overlap in actual four-dimensional Wilson remain unbounded."
+    "No upper bound on the small positive-frequency share, fixed physical normalization, stationary/dynamic split of exterior means or inverse-5/2 moment."
   ],
-  "next_step": "Project off only the demonstrably stationary part of the 4D retained response and bound the surviving overlap with the original transfer, without using static clustering as a substitute.",
+  "next_step": "Estimate the share of the original active source at parametrically small true frequencies; no additional integrated-moment optimization.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-torus-static-sector-control.md",
-    "continuation/verify-wilson-torus-static-sector-control-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-rest-dynamic-lower.md",
+    "continuation/verify-wilson-rest-dynamic-lower-2026-12-17.mjs"
   ]
 }
