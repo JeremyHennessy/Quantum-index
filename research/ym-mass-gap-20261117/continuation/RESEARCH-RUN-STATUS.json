@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T03:44:26Z",
-  "finished_utc": "2026-12-17T03:46:45.158Z",
-  "base_commit": "17f32035ccec495765bb3e3465958a4e224ad16e",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — test whether exact static textured Wilson-type pressure can supply a dynamical infrared upper bound",
-  "summary": "Constructed a local interacting positive-split comparator with identical full spectrum under all static textures and different vacuum line thresholds and inverse fifth moments. No Wilson upper bound follows.",
-  "verification": "Analytic determinant and flag-sector trace identity; 27720 exact single-pencil and 384 coupled-sector BigInt trace-power checks; 8256 rational allocations and 262143 dyadic checks. Internal only.",
+  "started_utc": "2026-12-17T04:00:45Z",
+  "finished_utc": "2026-12-17T04:03:23.372Z",
+  "base_commit": "97949a8577d9af5fed352ba96fe525edfa1e9b21",
+  "disposition": "advance",
+  "priority": "Track B — Paper II full-framework conditioning, raised labels and arbitrary scalar cut weights",
+  "summary": "Proved a quadratic positive eigenvalue count throughout the two-raise literal-quarter family at every rate below log(9/7)/4, after removal of the actual weighted eleven-cut relation kernel. No priority or physical claim.",
+  "verification": "Actual Racah polynomial subspace and interpolation, explicit spectator CG rank and full coordinate exclusion, weighted orthogonal min-max; 15892 independent raised fusion cases, 1980 exact interpolation controls, 3393 grid inequalities and 1539 exact weighted algebra checks. Internal only.",
   "blockers": [
-    "Complete normalized physical trace and retained exterior covariance remain uncontrolled.",
-    "Comparator does not match time-resolved source data and is not the compact Wilson model; inverse-5/2, common threshold and continuum limits remain open."
+    "No endpoint exponent for the quadratic count or matching lower spectral estimate.",
+    "Whole-paper adversarial review and originality remain open; readiness B. No physical spectral conclusion."
   ],
-  "next_step": "Track B next for the independent whole-proof/priority review, then return to the original Wilson frequency-resolved retained neutral covariance; do not add more static-pressure certificates.",
+  "next_step": "Return to Track A for original-law, source-weighted time-resolved neutral covariance; use the exact static-pressure falsification to avoid another thermodynamic derivative route.",
   "evidence_paths": [
-    "continuation/2026-12-17-isospectral-textured-pressure-countertest.md",
-    "continuation/verify-isospectral-textured-pressure-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-RAISED-WEIGHTED-QUADRATIC-NEAR-KERNEL-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-raised-weighted-quadratic-near-kernel-2026-12-17.mjs"
   ]
 }
