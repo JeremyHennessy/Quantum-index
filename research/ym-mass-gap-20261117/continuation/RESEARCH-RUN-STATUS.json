@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T22:14:39.003738Z",
-  "finished_utc": "2026-12-17T22:16:27Z",
-  "base_commit": "6bcc00de928d797bc27354bf42ece5138c6a166b",
-  "disposition": "advance",
-  "priority": "A1/D1 and B2 priority audit",
-  "summary": "The actual one-link vacuum conditional floor allows a cubic inverse-fifth remainder while retaining the signed exterior source; graph ordinary/symbolic powers differ from the separately powered ideal in the first affected normal degree.",
-  "verification": "Analytic form, spectral and graph proofs; exact checker passed 12,838 arithmetic assertions. Not external review.",
+  "started_utc": "2026-12-17T22:30:35.929Z",
+  "finished_utc": "2026-12-17T22:32:46Z",
+  "base_commit": "6827dc0d1a3d0a8a1897456cdaa233ad1d27d9e7",
+  "disposition": "falsified",
+  "priority": "A1/D1 extensive conditional scheme and B2 originality",
+  "summary": "Canonical transverse Maxwell has a uniform extensive conditional floor and a summable debit yet intact inverse-fifth divergence; B2 local inverse systems are known machinery, distinct from the central zonotopal formula.",
+  "verification": "Actual physical Gaussian spectra and conditional identities proved; 10,962 exact arithmetic checks; direct primary-theorem comparison, no external review.",
   "blockers": [
-    "Joint retained exterior low-energy source; physical scaling, isotropic and thermal transfer; manuscript priority unresolved."
+    "A non-Abelian gain for the retained signed source, isotropic finite-step thermal/continuum control, and manuscript priority."
   ],
-  "next_step": "Bound the signed retained stress combination in the unchanged Wilson vacuum; audit separately powered linear directions and off-chart torsion.",
+  "next_step": "Pivot away from conditional floors; target a Wilson-specific retained signed correlation or magnetic-dynamical estimate.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-single-link-inverse-fifth-debit.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-ORDINARY-SYMBOLIC-POWER-MISMATCH-2026-12-17.md",
-    "continuation/verify-wilson-single-link-inverse-fifth-2026-12-17.mjs"
+    "continuation/2026-12-17-maxwell-extensive-physical-alias.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-POWER-IDEAL-INVERSE-SYSTEM-PRIORITY-2026-12-17.md",
+    "continuation/verify-maxwell-extensive-physical-alias-2026-12-17.mjs"
   ]
 }
