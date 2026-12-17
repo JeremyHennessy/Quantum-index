@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T06:15:57.256898+00:00",
-  "finished_utc": "2026-12-17T06:20:45.834Z",
-  "base_commit": "852820b9ce8caf31b0e24f1a088d10bef24d23cc",
-  "disposition": "advance",
-  "priority": "Track B2 — A.3 literal powered-origin middle coefficient transfer",
-  "summary": "Verified actual weighted derivative rows and Newton transport; the known box determinant gives prime-uniform full rank and split injectivity over Z[1/n!] for the admitted specialized middle block.",
-  "verification": "Exact coefficient and determinant proof, five full modular block eliminations and 54,912 literal coefficient comparisons across 968 rows.",
+  "started_utc": "2026-12-17T06:30:42.546522+00:00",
+  "finished_utc": "2026-12-17T06:32:55.973Z",
+  "base_commit": "2d8366f9317668fef455db1ac80077e082d692c5",
+  "disposition": "falsified",
+  "priority": "Track A D1 — Actual Wilson subharmonic thermal debit",
+  "summary": "Derived the exact leading inverse-fifth contribution of the established E=48 Wilson transition and proved the complete three-harmonic estimator asymptotically misses it, even up to critical logarithmic cooling on the scoped electric path.",
+  "verification": "Physical subcluster/Gibbs asymptotic, full source f-sum and independent known strong-electric calibration, plus 4,705 scalar checks.",
   "blockers": [
-    "Remaining A.2 chord divisor descent and manuscript-wide originality evaluation stay separate; readiness B.",
-    "This is not a result on the physical Yang–Mills spectral gap."
+    "No normalized source estimate at weak physical refinement.",
+    "Above-first-harmonic readout is valid but does not bound the unmeasured band; mass gap remains open."
   ],
-  "next_step": "Resume primary D1 work on the actual strictly positive-frequency Wilson source; next manuscript pass audit shifted exterior-divisor cancellation without repeating binomial determinants.",
+  "next_step": "Do not infer low-tail control from frequency readout. Investigate a Wilson-specific, source-local bound for common thermal energies in the physical path.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-POWERED-MIDDLE-COEFFICIENT-REFEREE-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-middle-coefficients-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-subharmonic-thermal-debit.md",
+    "continuation/verify-wilson-subharmonic-thermal-debit-2026-12-17.mjs"
   ]
 }
