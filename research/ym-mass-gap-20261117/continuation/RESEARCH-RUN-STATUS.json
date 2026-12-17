@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T19:15:46Z",
-  "finished_utc": "2026-12-17T19:18:03.604Z",
-  "base_commit": "56cb21c214afddbf7b8b6f9c2b71867496ec9173",
+  "started_utc": "2026-12-17T19:30:18Z",
+  "finished_utc": "2026-12-17T19:32:40.865Z",
+  "base_commit": "ab6198aa0ff6454fb7bea47a04544338cc98b8cd",
   "disposition": "advance",
-  "priority": "C/D1: original vacuum stress-current exceptional debit",
-  "summary": "The actual Wilson stress gradient enters negative curvature near the regular high-flux orbit. An exact original-law comparison proves an exponentially small absolute ground-log-Hessian stress-curvature debit on the full high-density event W≥5V, uniform in volume in lattice units.",
-  "verification": "Covariant curl Hessian, source-gradient coordinates, heat/Bochner derivation; 42,648 independent integer checks. No vacuum simulation and no inverse-frequency bound.",
+  "priority": "B2: theorem-level comparison on the actual literal-quarter grade",
+  "summary": "The independent-center localization of the actual ten-cut stage loses a positive cubic number of genuine invariant classes in the equal-weight literal-quarter family, including at least 62 at the smallest onset. A chart-only powered-linear-form result cannot compute the literal strand.",
+  "verification": "Analytic rank lower bound from twelve independent physical matching intersections, exact chart image bound and 1,295 independent counts and integer rank assertions; no dependency on B.2 exactness.",
   "blockers": [
-    "Typical and locally exceptional neutral covariances remain uncontrolled at fixed physical separation.",
-    "No inverse fifth for the full source, no continuum source calibration or common gap."
+    "Scientific priority relative to full separately powered resolutions retaining singular-center torsion remains unresolved.",
+    "Absolute interacting soft stress weight and continuum calibration remain open."
   ],
-  "next_step": "Pivot to a connected Wilson bound on the ordinary-density source current or localized high-field penalty without using a global density test.",
+  "next_step": "Return to Track A: control the ordinary-density retained stress current at fixed physical separation, including local exceptional fields.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-stress-current-negative-curvature-debit.md",
-    "continuation/verify-wilson-stress-current-negative-curvature-debit-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-LITERAL-ONSET-LOCALIZATION-LOSS-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-literal-onset-localization-loss-2026-12-17.mjs"
   ]
 }
