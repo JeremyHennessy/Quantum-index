@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**December 17 — same-slot measurement non-implication.** [Exact positive transfer control](PAPER-I-SAME-SLOT-MEASUREMENT-DOES-NOT-FIX-SOURCE-2026-12-17.md) fixes all coordinate occupations and both full and compressed spectra while moving the marked source's only vacuum line. Credits Draper–Gupta for the native one-insertion law, not for a theorem they do not assert. Readiness B unchanged.
+
 **December 17 — determinant differential attribution.** [Cayley comparison](PAPER-II-CAYLEY-SINGLE-DETERMINANT-PRIORITY-2026-12-17.md) recovers the known one-cut scalar normalization exactly and identifies the unpaid-to-prior-art relation problem for the literal multicut moving-grade rank. Readiness B unchanged.
 
 **December 17 — fat-point duality scope.** [Comparison](PAPER-II-FAT-POINT-DUALITY-SCOPE-2026-12-17.md) identifies elementary Fischer adjoint duality as standard and proves the actual bilinear determinant symbol is not a point/linear-power symbol under coordinate change. The global cut rank still requires literal moving-grade analysis, not a chart Hilbert series. Readiness B.
