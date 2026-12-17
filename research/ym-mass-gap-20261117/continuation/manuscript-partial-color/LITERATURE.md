@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 17: actual stable triangle versus the fixed invariant strand
+
+[Stable-quotient triangle audit](PAPER-II-B2-STABLE-TRIANGLE-TWIST-2026-12-17.md) uses HMSV §1 weighted GIT, classical Lefschetz (Cook Theorem 1.1) and Serre vanishing. The genuine three individual powers have generic stable-locus H1 length ceil(3m²/4) and eventual invariant multiplicity growing with slope (δ+ε) ceil(3m²/4) at fixed powers; the physical quarter grade remains exact. Nambi–Selvaraja’s d-ordering applies to the unpowered triangle but ordinary or symbolic powers cannot give that slope or the quarter-grade distinction. This does not certify worldwide priority or change readiness.
+
 ### December 16: prime toric cut-intersection obstruction
 
 [Priority audit](PAPER-II-TORIC-INTERSECTION-PRIORITY-2026-12-16.md) credits Speyer–Sturmfels for the tree/quartet binomials and determines a cubic spurious intersection of literal-quarter cut ranges in every prime toric weight initial. Ambient flatness does not justify summing separately degenerated physical ranges. The whole theorem's priority is unresolved.
