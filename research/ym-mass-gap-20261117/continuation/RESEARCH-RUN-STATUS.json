@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T16:45:12.661753Z",
-  "finished_utc": "2026-12-17T16:47:08.585Z",
-  "base_commit": "5c95f29588e277c06a965948ce33d5d0ac646553",
+  "started_utc": "2026-12-17T17:00:21.401941Z",
+  "finished_utc": "2026-12-17T17:03:23.123Z",
+  "base_commit": "149608a1462bcb131b63d3974f42c7d818eecb5b",
   "disposition": "advance",
-  "priority": "Track A A1/D1: complete signed Wilson source at fixed period on a specified weak log-coupling interval",
-  "summary": "An exact pressure curvature identity bounds the coupling-integrated strictly positive inverse-first moment including all common thermal energies, plus a separate static variance. The low-band weight is O(frequency) after the declared average.",
-  "verification": "Original H_x = V−T and H_xx = H, positive spectral Duhamel and compact vacuum differentiation; 4,944 exact checks and a narrowing avoided-crossing control with nonzero hard moments.",
+  "priority": "Track B B.2: exact comparison with geometric collision and graphic power-ideal methods",
+  "summary": "Computed three ambient components; proved all eleven powers remain locally minimal and bounded the surviving generic ambient Koszul H6 length above and below by order m^5.",
+  "verification": "Literal cut-point census, Vandermonde minimality, regular local duality and two separated binary Lefschetz factors; 47,995 arithmetic and modular fixture checks.",
   "blockers": [
-    "No concentration bound at the actual coupling; a generic promotion from the integrated result is false.",
-    "Physical calibration, normalized inverse fifth and common positive threshold remain unresolved."
+    "Ambient homology and local slope ideals cannot decide the global physical invariant strand.",
+    "The consolidated referee and scientific priority are not established."
   ],
-  "next_step": "To avoid repeating coupling averages, test a Wilson-specific concentration estimate or an absolute band estimate at the prescribed weak path; preserve the Track B review lane.",
+  "next_step": "Return to the absolute low-frequency source at the prescribed coupling on Track A. For Track B, require an approach retaining global multiweights and finite collision strata rather than a third ambient-shortcut test.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-fixed-period-coupling-susceptibility.md",
-    "continuation/verify-wilson-fixed-period-coupling-susceptibility-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-GENERIC-COLLISION-HOMOLOGY-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-generic-collision-homology-2026-12-17.mjs"
   ]
 }
