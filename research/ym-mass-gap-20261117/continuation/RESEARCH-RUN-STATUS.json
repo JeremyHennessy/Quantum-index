@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T19:59:59Z",
-  "finished_utc": "2026-12-17T20:02:10.174Z",
-  "base_commit": "efc86336dd8957a29527c9e1596a0728208a8cec",
+  "started_utc": "2026-12-17T20:15:43Z",
+  "finished_utc": "2026-12-17T20:18:17.617Z",
+  "base_commit": "706ccaa872a38ec72bc6b70ce44ba378365610cf",
   "disposition": "advance",
-  "priority": "D1: actual vacuum source test and sharp neutral phase-space falsification",
-  "summary": "A direct volume-uniform local-to-rest upper bound for the original Wilson shell has a cubic causal-volume factor. Exact lattice Maxwell proves that this factor cannot be improved with locality and positivity alone, even for a true two-transverse-photon neutral scalar.",
-  "verification": "Original Wilson positive Gram plus force cone; independent Maxwell oscillator and Wick phase-space proof; 25,008 exact matrix and shell checks.",
+  "priority": "B2: independent first-onset central quotient and singular-center priority comparison",
+  "summary": "At n=8 the literal ten-cut chart loses exactly 90 invariant classes. Multiplication by the center determinant first kills all of that loss at power five, and none of the 90 classes is killed by adding the actual central cut. The full literal survivor dimension is independently 118. A general analytic degree-bound controls clearing the chart denominator.",
+  "verification": "Two independently enumerated cyclic noncrossing orders, exact integer eliminations and weight inventory, invariant lift of chart expressions; no use of B.2 exactness for the measured ranks.",
   "blockers": [
-    "No proof the actual local Wilson response gains over the Maxwell-scale exponent, nor genuine spatial cancellation beating the cubic cost.",
-    "No inverse fifth, physical calibration, continuum gap, or full finite-step isotropic comparison."
+    "Uniform sharp torsion and comparison with full separately powered resolutions remain open; readiness B.",
+    "The interacting gain over Maxwell, physical calibration and common threshold remain open."
   ],
-  "next_step": "Seek a Wilson interaction estimate giving an actual extra diagonal gain, or a demonstrable connected cancellation across separated current packets.",
+  "next_step": "Return to Track A and seek an actual Wilson gain over the sharp Maxwell local-to-rest comparison or a connected signed cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-diagonal-to-rest-maxwell-sharp.md",
-    "continuation/verify-wilson-diagonal-to-rest-maxwell-sharp-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-EXACT-LITERAL-TORSION-ONSET-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-exact-literal-torsion-onset-2026-12-17.mjs"
   ]
 }
