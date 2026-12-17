@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T12:15:31.108702+00:00",
-  "finished_utc": "2026-12-17T12:18:29.174Z",
-  "base_commit": "f0bb961f348242076d4b85486d3989d8e43e2c03",
-  "disposition": "advance",
-  "priority": "Track A D1 — certified finite-harmonic source window",
-  "summary": "A contact-free finite original-period harmonic bracket encloses the complete soft-transition norm with algebraic accuracy, polynomial precision cost and exponential hard-frequency rejection. The result does not establish intrinsic soft-frequency suppression.",
-  "verification": "Exact positive scalar tail/Taylor bound, Matsubara partial fractions and full Gibbs spectral identity; 17914 independent source-kernel assertions. Reconciled concurrent custodian guide/manuscript progress updates without changing them. Internal only.",
+  "started_utc": "2026-12-17T12:29:36.546337+00:00",
+  "finished_utc": "2026-12-17T12:31:53.074Z",
+  "base_commit": "61a070568a29df41b927c324864327a54b478e11",
+  "disposition": "falsified",
+  "priority": "Track A D1 — thermal data versus common-energy vacuum identification",
+  "summary": "Exact identical all-harmonic and all-time two-point data at any prescribed finite set of periods and derivative orders can hide different vacuum inverse moments. The certified interacting Wilson E=48 line remains suppressed by g^6 relative to its inverse-moment debit in the midpoint certificate.",
+  "verification": "Positive spectral construction on a shared Hamiltonian, conditional Chebyshev common-energy estimate, exact E=48 recalibration, and 24360 independent checks. Internal only.",
   "blockers": [
-    "The exact 4D source upper bound as the window shrinks, native-spacing error, genuinely dynamic retained exterior means, continuum normalization and inverse-5/2 summability remain open."
+    "Finite period spectroscopy cannot replace an actual source-local common-energy allowance. Weak physical normalization, retained dynamic neutral source and inverse-5/2 upper bound remain open."
   ],
-  "next_step": "Seek an actual original-law upper bound or adverse control in the shrinking soft window certified here; do not infer inverse moments from finite-frequency resolution.",
+  "next_step": "Establish or falsify an original-law source-local estimate for the lower energy of true soft transitions; retain all common hot energies without dividing by an extensive global trace.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-midpoint-finite-harmonic-enclosure.md",
-    "continuation/verify-wilson-midpoint-finite-harmonic-enclosure-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-common-energy-thermal-ambiguity.md",
+    "continuation/verify-wilson-common-energy-thermal-ambiguity-2026-12-17.mjs"
   ]
 }

@@ -1,0 +1,36 @@
+# Complete thermal readings at finitely many periods do not identify the vacuum source
+
+December 17 UTC · Track A D1 · exact positive finite-spectrum test and application to the previously certified actual Wilson \(E=48\) transition. This tests the [finite-harmonic midpoint enclosure](2026-12-17-wilson-midpoint-finite-harmonic-enclosure.md) without adding another frequency interpolation. Even **every** harmonic, every separated time and all prescribed finite temperature derivatives of the two-point response can agree at the sampled periods while the vacuum inverse moment differs. The missing datum is the separation or weight in **common absolute energies**, not resolution of the transition-frequency axis alone.
+
+## 1. Exact finite-period ambiguity on a shared physical spectrum
+
+Fix any finite positive periods \(B_\ell\) and multiplicities \(m_\ell\ge1\). Choose \(\delta>0\), \(0<\epsilon<\delta/2\), and let \(K=\sum_\ell m_\ell\). A single common Hamiltonian has pairs of energies \((j\delta,j\delta+\epsilon)\), for \(0\le j\le K\). Its vacuum is unique and its actual gap is \(\epsilon\). Define
+\[
+ p(z)=\prod_\ell(z-e^{-B_\ell\delta})^{m_\ell}=\sum_{j=0}^K c_j z^j .
+\]
+On the \(j\)-th pair set \(M_+\) and \(M_-\) to the off-diagonal Pauli matrix times \(\epsilon^2\sqrt{(c_j)_+}\) and \(\epsilon^2\sqrt{(-c_j)_+}\), respectively. The marks have zero diagonal, are bounded by \(\epsilon^2 2^{K/2}\), and have no other transitions. The entire Hamiltonian, including the full partition function at **every** period, is identical for the two marks. Their oriented positive-frequency measures differ exactly by
+\[
+ \mu_{+,B}-\mu_{-,B}
+ =\frac{\epsilon^4(1-e^{-B\epsilon})}{Z(B)}p(e^{-B\delta})\,\delta_\epsilon.
+\]
+As in the [thermal gauge spectral convention](https://arxiv.org/abs/0806.3914), this follows from the two ordered Gibbs weights; the corresponding forward measure is similarly identical at the sampled periods. The zero of assigned order \(m_\ell\) makes all derivatives through \(m_\ell-1\) at \(B_\ell\) agree. This includes the complete two-point Euclidean trace at every separated time at that period, its derivatives at fixed fractional time, every harmonic and the exactly enclosed midpoint output. There is no static/diagonal mark to subtract in this test. No assertion about higher-than-two-point data, all temperatures on an interval, or identical pressure under a mark-dependent change of \(H\) is made.
+
+The unique vacuum sees just the \(j=0\) transition. Since \(c_0\ne0\), one mark has vacuum weight \(\epsilon^4|c_0|\) at \(\epsilon\), while the other is exactly blind. Their vacuum inverse-fifth values differ by \(|c_0|/\epsilon\), which diverges as \(\epsilon\downarrow0\) at fixed sample periods and \(\delta\). Ordinary first and third moments remain small. To retain a nonzero order-one dynamic moment, add the **same** independent fixed-gap two-state factor and its transition mark to both models. Cross two-point commutators of independent factors vanish; the extra term is the same. Independent copies at each site with \(V^{-1/2}\sum_x M_x\) then give exactly the same intensive two-point comparison at every volume, without pretending the total Gibbs trace is small. This construction is a local bounded control, **not** a realization of the four-dimensional Wilson action.
+
+## 2. What extra common-energy certificate would suffice (and its cost)
+
+Use an unmodified single \(H,M\), set its vacuum energy to zero, and let \(F(B)\) be the integral of \(Z(B)\mu_B(dw)/(1-e^{-Bw})\) against a fixed nonnegative spectral test supported on frequencies bounded away from zero, common to all samples. The numerator and division here are explicit; no normalized thermal response is silently interchanged with a vacuum response. Exactly \(F(B)=\int_{E\ge0} e^{-BE}\,\mathfrak a(dE)\), where \(\mathfrak a\) sums the positive squared source amplitudes by **lower** transition energy at the chosen frequencies. The vacuum contribution is \(\mathfrak a(\{0\})\). Suppose independently one can exclude source weight on \(0<E<\Delta\) for this test. This assumption is local in the source/selected frequency range, not necessarily a common Hamiltonian gap, but it is not established for the weak physical limit.
+
+With \(B_j=B_0+jh\), \(h>0\), put \(b=e^{-h\Delta}\) and \(Q_n(z)=T_n(2z/b-1)/T_n(2/b-1)\), with the classical Chebyshev polynomial. Squaring gives a positive degree-\(2n\) filter with \(Q_n(1)^2=1\) and \(Q_n(z)^2\le 4e^{-2n\operatorname{arcosh}(2/b-1)}\) for \(z\in[0,b]\). Thus the explicit linear combination of \(F(B_j)\) with coefficients of \(Q_n^2\) upper-bounds the vacuum contribution, with overcount at most \(4e^{-2n\operatorname{arcosh}(2/b-1)}F(B_0)\). If an independently measured allowance \(A\) for the tilted source mass on \(0<E<\Delta\) is available instead, add \(A\): on \(z\in[b,1]\), the nonnegative square is at most one by monotonicity of \(T_n\) for argument at least one. With bounded input errors, the coefficient \(\ell^1\) norm is exactly \([T_n(1+2/b)/T_n(2/b-1)]^2\), because the roots of \(Q_n\) are all positive and its coefficients alternate. This displays the tradeoff between separation and error amplification rather than presuming stable temperature extrapolation. An extensive unnormalized \(F(B_0)\) is also a real obstacle. No such extra source-specific input was obtained from the finite-period identity.
+
+## 3. The genuine Wilson subharmonic passes the adverse test
+
+The [certified \(E=48\) Wilson shell](2026-12-17-wilson-subharmonic-thermal-debit.md) has a nonzero virtual block \(G\), exact transition frequencies \(w=gd+O_L(g^2)\), and original signed matrix block \(-2g^2G/\sqrt V+O_L(g^3)\) for \(d>0\) at fixed spatial torus. In \(Bg\to0\), \(B\) bounded below, its contribution to the new midpoint window is
+\[
+ \mathcal D_{B,r}^{(48)}
+ = {4d^2\|G\|_{\mathrm{HS}}^2\over V}\,{B g^6 e^{-48B}\over Z_0(B)}
+     \big[1+O_L(g(1+B))\big].
+\]
+Use exact midpoint form \(B w^2\sqrt{p_ip_j}|M_{ji}|^2\) and the established full-partition comparison; no small common thermal cutoff. Its inverse-fifth contribution from the prior analysis is of order \(B e^{-48B}/Z_0(B)\) with coefficient \(4\|G\|_{\mathrm{HS}}^2/(Vd^4)\), so the ratio is asymptotically \(d^6g^6\). More exact harmonics at the same period recover the midpoint but cannot turn this suppression into a small true inverse moment. This is actual interacting Wilson evidence in the strong-electric fixed-mesh regime; it is not a gapless vacuum and does not supply an absolute bound for the full midpoint dominated by other transitions.
+
+Verification: 24,360 independent assertions, including exact integer evaluation of thermal polynomial roots with prescribed multiplicity across eighteen families; separate common-energy Chebyshev checks and the calibrated subharmonic factor. This rules out using finite exact temperature/response data as a substitute for source-local vacuum control. On the original weak physical path, the needed upper bound must pay actual source support at small positive relative energy and control what lower transition energies carry it. No global heat-trace assumption, infrared upper estimate, or mass gap is claimed.
