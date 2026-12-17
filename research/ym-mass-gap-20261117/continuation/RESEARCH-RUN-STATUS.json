@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T15:45:17.033703+00:00",
-  "finished_utc": "2026-12-17T15:46:57.197Z",
-  "base_commit": "edb1c903a7d248ff857d83db8b5dca56b3dee62d",
+  "started_utc": "2026-12-17T15:59:55.288947+00:00",
+  "finished_utc": "2026-12-17T16:02:07.065Z",
+  "base_commit": "e246bc9d662e26e39d54a3bd154b3de2f1568ed3",
   "disposition": "advance",
-  "priority": "Track A A2/C: full-distance continuous-time compact Wilson magnetic propagation",
-  "summary": "Closed a two-stage force/coordinate commutator recursion at every graph distance. The true compact SU(2) Hamiltonian’s magnetic real-time cone speed is uniform in weak coupling and volume; isotropic transfer and full normalized stress remain open.",
-  "verification": "All-spin argument on the smooth core with bounded-force unitary evolution; 45,226 exact quaternion and walk/factorial checks; Maxwell and compact abelian negative controls.",
+  "priority": "Track A A2/C: electric endpoints of the actual continuous-time signed Wilson source",
+  "summary": "Applied opposite invariant electric rotations to close all-distance elementary commutators. The actual full signed Hamiltonian density has a retarded spacelike bound in stationary states, including quadratic electric endpoints, with an explicit energy prefactor and no spin/thermal cutoff.",
+  "verification": "Bounded-force form argument in exact eigenstates, Jensen for original Gibbs states, and 47,940 exact quaternion and noncommutative checks. Maxwell comparator still has a causal cone.",
   "blockers": [
-    "The result does not control the electric end of the stress trace or the original finite-step isotropic transfer.",
-    "A real-time cone does not pay the absolute physical inverse moment, retained exterior covariance or common gap."
+    "The prefactor is extensive; fixed-clock spacelike control does not bound ordinary ambient covariance.",
+    "Isotropic transfer calibration, normalized inverse-5/2 moment, null exclusion and dense common threshold remain open."
   ],
-  "next_step": "Test the genuinely electric endpoint in the closed dynamical system without unrestricted angular-momentum losses.",
+  "next_step": "Use the finished cone only for the actual resolution-calibrated spectral comparison; next allocated batch is Track B whole-proof/priority on literal mixed powers.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-all-distance-magnetic-cone.md",
-    "continuation/verify-wilson-all-distance-magnetic-cone-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-electric-endpoint-retarded-cone.md",
+    "continuation/verify-wilson-electric-endpoint-retarded-cone-2026-12-17.mjs"
   ]
 }
