@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T00:00:41.644Z",
-  "finished_utc": "2026-12-17T00:03:02.808Z",
-  "base_commit": "c5fb8ac6b9c95718296094c1e06b40ea1c9d65aa",
+  "started_utc": "2026-12-17T00:14:51.731Z",
+  "finished_utc": "2026-12-17T00:16:46.237Z",
+  "base_commit": "1aec84ae75609516b3a69486cfc1a9d19926fae6",
   "disposition": "advance",
-  "priority": "Track B — exact adjacent-cut conditioning; distinguish rank from quantitative splitting",
-  "summary": "Computed the exact factorial tail of a normalized collinear six-carrier SU(2) Gauss singlet. Two adjacent literal-quarter soft ranges with zero exact intersection have an exponentially small squared least inclusion singular value.",
-  "verification": "Oscillator norm, Haar/Legendre and Gram proofs; 702 pair-Casimir moments, 2106 independent polynomial integrals and 2106 tail identities in exact arithmetic. Classical coherent-intertwiner origin cited. Internal only.",
+  "priority": "Track A / C — source-weighted exceptional Wilson staples",
+  "summary": "Matched Haar partition counts and exact site chessboard geometry pay joint rare-staple deficits on growing even tori, including polynomial weights and connected rare clusters, without independence.",
+  "verification": "Analytic partition count and tilted chessboard estimate; 72 disseminations, 33888 recorded anchors, 22592 star counts, 2376 axial chains. Internal only.",
   "blockers": [
-    "No matching lower bound on angle, no scientific-priority claim, and no physical spectral estimate follows.",
-    "Track A normalized infrared source, inverse-5/2 moment and common gap remain open."
+    "The good nonflat exterior sector remains correlated and is not paid; full trace includes kinetic contributions.",
+    "No inverse-5/2 physical moment or spectral threshold follows. Physical normalization and opportunities across refinement must be charged at their true scale."
   ],
-  "next_step": "Return to Track A: actual Wilson source-weighted control of the retained exterior mean; null space counting and principal angles do not identify physical energies.",
+  "next_step": "Attack the covariance on the good exterior set using the unchanged signed neutral predictor; do not substitute weak-field caps or another rare-only bound for connected physical decay.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ADJACENT-CUT-CONDITIONING-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-adjacent-cut-conditioning-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-staple-exception-chessboard.md",
+    "continuation/verify-wilson-staple-exception-chessboard-2026-12-17.mjs"
   ]
 }
