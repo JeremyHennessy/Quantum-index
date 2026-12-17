@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T22:30:35.929Z",
-  "finished_utc": "2026-12-17T22:32:46Z",
-  "base_commit": "6827dc0d1a3d0a8a1897456cdaa233ad1d27d9e7",
-  "disposition": "falsified",
-  "priority": "A1/D1 extensive conditional scheme and B2 originality",
-  "summary": "Canonical transverse Maxwell has a uniform extensive conditional floor and a summable debit yet intact inverse-fifth divergence; B2 local inverse systems are known machinery, distinct from the central zonotopal formula.",
-  "verification": "Actual physical Gaussian spectra and conditional identities proved; 10,962 exact arithmetic checks; direct primary-theorem comparison, no external review.",
+  "started_utc": "2026-12-17T22:45:24.756Z",
+  "finished_utc": "2026-12-17T22:48:29Z",
+  "base_commit": "968306f05ccdcb4c0cdb3989f3da276349a3ca83",
+  "disposition": "advance",
+  "priority": "C/D1 collective Wilson holonomy and B2 chart support",
+  "summary": "Computed the exact leading anisotropic lattice correction to the charged flat-holonomy Wilson Hessian in two clocks; it leaves the Gaussian stress shell unchanged. Two Lefschetz blocks give a quantitative support result for the literal invariant onset.",
+  "verification": "Analytic Fourier, oscillator and Lefschetz arguments; independent arithmetic fixture 261 exact assertions plus 25 numerical cross-checks. Original continuum winding formula attributed; no external review.",
   "blockers": [
-    "A non-Abelian gain for the retained signed source, isotropic finite-step thermal/continuum control, and manuscript priority."
+    "Nonlinear compact retained-source gain, physical normalization, original thermal near-degenerate transfer; off-chart manuscript rank and priority."
   ],
-  "next_step": "Pivot away from conditional floors; target a Wilson-specific retained signed correlation or magnetic-dynamical estimate.",
+  "next_step": "Use the difference between static holonomy cost and unchanged Gaussian signal to target the actual nonlinear magnetic neutral propagation, not a tighter quadratic coefficient.",
   "evidence_paths": [
-    "continuation/2026-12-17-maxwell-extensive-physical-alias.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-POWER-IDEAL-INVERSE-SYSTEM-PRIORITY-2026-12-17.md",
-    "continuation/verify-maxwell-extensive-physical-alias-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-flat-holonomy-artifact.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-NORMAL-LEFSCHETZ-CHART-BOUND-2026-12-17.md",
+    "continuation/verify-wilson-flat-holonomy-artifact-2026-12-17.mjs"
   ]
 }
