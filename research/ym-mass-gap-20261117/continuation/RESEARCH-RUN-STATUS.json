@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T10:00:14.440045+00:00",
-  "finished_utc": "2026-12-17T10:03:28.751Z",
-  "base_commit": "c6338e6b5ce2edf91d1bc0b78548666b1bd81375",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — field-transported weak-flux frame and coherent kinetic cut",
-  "summary": "Constructed a gauge-covariant Haar-preserving transport retaining the aligned compact magnetic decrease. Its paired quantum kinetic comparison on unrestricted Gauss states has multiplicative ratio at least c R for the prescribed rotation, falsifying the near-isometry lift.",
-  "verification": "Ordered mixed derivative and invariant high-frequency localization proof; 813631 explicit quaternion derivative, cut, equivariance, and inverse checks. Internal only.",
+  "started_utc": "2026-12-17T10:14:21.555012+00:00",
+  "finished_utc": "2026-12-17T10:17:39.475Z",
+  "base_commit": "bad9d4c1e307acbb6be92b48fa2eea8938713364",
+  "disposition": "advance",
+  "priority": "Track A C/D1 — high electric-label part of the actual low-band cut insertion",
+  "summary": "Proved a joint local Casimir heat-weight bound on the actual Wilson vacuum-relative band, a one-link high derivative tail, and a normalized rest-source cutoff commutator bound. No independent rare-event probability or volume-wide vacuum kinetic debit is needed.",
+  "verification": "Original-Hamiltonian exterior-floor and block-weight derivation; 100072 endpoint, integer SU(2) character and growth checks. Internal only.",
   "blockers": [
-    "The obstruction does not quantify low-band kinetic insertion or actual normalized source probability, especially at fixed physical separation."
+    "Coherent kinetic cross terms of retained low labels, the commuting source tail, and the normalized low physical stress weight remain unresolved."
   ],
-  "next_step": "Pivot to a low-band cut insertion tested against the unchanged stress source, or a source-specific multicut identity that avoids an all-state form comparison.",
+  "next_step": "Bound the retained signed cut insertion on the original low-band source, without identifying local labels with physical energy or discarding correlated exterior means.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-transported-stem.md",
-    "continuation/verify-wilson-transported-stem-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-low-band-cut-label-tail.md",
+    "continuation/verify-wilson-low-band-cut-label-tail-2026-12-17.mjs"
   ]
 }
