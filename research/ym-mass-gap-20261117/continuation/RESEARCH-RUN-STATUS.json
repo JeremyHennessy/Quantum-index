@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T04:59:41.284Z",
-  "finished_utc": "2026-12-17T05:01:02.456Z",
-  "base_commit": "9fa72f45e97b65cbcbb01a97866290f4537fdd73",
-  "disposition": "falsified",
-  "priority": "Track A — Test the original-period three-harmonic exterior term against physical Maxwell",
-  "summary": "Exact Gaussian separator, heat-period and signed-kernel calculation shows all log-divergent integrated signal survives in pairwise exterior means beyond every fixed radius for a Maxwell magnetic scalar.",
-  "verification": "Original thermal Green function, Gaussian projection and Wick, independent angular/radial coefficient, and 310 signed/time fixture checks. Internal only.",
+  "started_utc": "2026-12-17T05:15:06.416994+00:00",
+  "finished_utc": "2026-12-17T05:16:58.825Z",
+  "base_commit": "b68748ee27f4cf87e157574a79596c36185524b0",
+  "disposition": "advance",
+  "priority": "Track A D1 — Original-period calibration on the interacting strong-electric Wilson control",
+  "summary": "Proved a volume-uniform error to the same box vacuum’s inverse fifth frequency moment for the complete homogeneous signed three-harmonic response in the known gapped strong-electric phase.",
+  "verification": "Internal analytic check: multiplier energy form, original-state hard commutator comparison, full soft first moment, and exact rational and matrix fixtures. No external review.",
   "blockers": [
-    "No Wilson-specific bound on the retained interacting exterior covariance.",
-    "Comparator observable is not the conformal Maxwell trace or the Wilson normalized stress; no physical mass gap."
+    "Uses an independently established gap at fixed strong-electric spatial regulator; no weak physical-path estimate.",
+    "No separate signed exterior bound, finite-time-mesh uniformity, common threshold or continuum proof."
   ],
-  "next_step": "Seek an actual original-Wilson mechanism suppressing the retained long-wavelength covariance, without inferring from conditional fluctuation bounds or static pressure. Keep the compact-support Maxwell control.",
+  "next_step": "Return to the unchanged weak physical normalized retained source; seek a gap-free local dynamical comparison rather than strengthening the strong-electric rate. Continue the Paper II A.4 proof audit on its next manuscript batch.",
   "evidence_paths": [
-    "continuation/2026-12-17-maxwell-exterior-three-harmonic-log.md",
-    "continuation/verify-maxwell-exterior-three-harmonic-log-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-three-harmonic-vacuum-calibration.md",
+    "continuation/verify-wilson-three-harmonic-vacuum-calibration-2026-12-17.mjs"
   ]
 }
