@@ -1,0 +1,31 @@
+# Matched Wilson loop pairs recover the exact local neutral signal without perimeter loss
+
+December 17, 2026 UTC · Track A C/D1. The prior [true-vacuum raw-loop Haar bound](2026-12-17-wilson-vacuum-raw-loop-haar.md) does **not** apply to a pair of long coincident paths treated as independent. On the actual compact Wilson vacuum a deliberately matched pair gives a positive neutral marker. Its conditional first and second moments have controlled **relative** errors even for arbitrarily small plaquette defects. The underlying collective stress response is not bounded by this comparison.
+
+## 1. Geometry and exact neutral contraction
+
+Take two paths P,Q from vertex A to vertex B and a third, edge-simple long common handle H joining the same endpoints, otherwise using none of the short-path edges. Each completed contour formed by joining with H reversed is edge-simple. For an elementary plaquette choose P one boundary edge and Q the other three with matching endpoints. On a cubic torus with L sufficiently large, take H out along the perpendicular lattice axis for floor(L/3) steps, cross by the translate of P, and return along the parallel leg. Thus its length grows with L while the residual P Q^−1 remains the original elementary plaquette.
+
+Write t(g)=Re tr g/2, W=1−t(P Q^−1), and T_P=t(U_H^−1 U_P), T_Q=t(U_H^−1 U_Q). Set
+    Y=2(T_P−T_Q)^2.
+We use the conditional path law from the previous bound: condition on the short-paths and the full complement and endpoints of a short time interval for a selected collection of handle edges, no two sharing a plaquette. Select at least a fixed fraction of H's edges. Then the conditional law of U_H is within δ≤Cκ³ exp(−c|H|κ^−4) of Haar in total variation (adjust constants for at least one selected edge). The short transports and W are measurable in this conditioning. Identify unit quaternions U_H,U_P,U_Q with unit 4-vectors h,p,q. Real normalized trace T_P=h·p, T_Q=h·q and |p−q|²=2W. Under Haar h is uniform on S³, so
+    E_Haar[t(H^−1P)t(H^−1Q)]= t(P Q^−1)/4,
+    E_Haar Y=W,   E_Haar Y²=2W².
+The first identity uses E h_i h_j=δ_ij/4. The second moment uses E(h·v)^4=3|v|⁴/(4⋅6). Because 0≤Y≤4W and Y²≤16W² for **every** handle value,
+    |E(Y | exterior)−W|≤C δ W,
+    |E(Y² | exterior)−2W²|≤C δ W².
+There is no division by a small bare loop mean. At W=0, Y is identically zero, so the claim remains valid even there. It is crucial to use the common handle twice and the squared difference. Replacing the two occurrences by independent Haar matrices erases the cross contraction. The single involution t(g)=t(g⁻¹) ensures the same result if one entire contour was written in reverse orientation.
+
+The actual cross-product of long raw loops is therefore t(P Q^−1)/4 up to absolute O(δ), even though each separate conditional mean dies. In the cold weak Wilson vacuum the [energy bound](2026-12-17-wilson-rest-dynamic-lower.md), translations and cubic symmetry give E W=O(κ⁻¹) on an elementary plaquette. Thus along κ→∞ and |H|/κ⁴→∞, these two individual raw means go to zero but their connected covariance tends to 1/4. There is no contradiction: the common neutral carrier survives; this is not covariance between independently measured disjoint faraway contours.
+
+## 2. Relative transfer for the original complete two-time source
+
+Use a handle for every anchor and orientation, with Y_p and W_p as above. Each two-time pair (p at 0, q at t) is handled separately. For |t|>2κ⁻¹ in **lattice Hamiltonian time**, the time intervals of width 2κ⁻¹ are disjoint. In the same stationary ground path law condition on the complement of the chosen interiors in both intervals and both sets of boundary configurations. By Feynman–Kac locality in time the unknown bridges of the two intervals are now independent, even if the two spatial handles overlap. Each W_p,W_q is measurable because its short edges were not omitted at its time. The two conditional relative bounds can therefore be multiplied:
+    |E[Y_p(0)Y_q(t)]−E[W_p(0)W_q(t)]|≤C δ E[W_p(0)W_q(t)].
+Use the same individual bound for their means; the difference of their connected covariances has absolute bound C δ (E W_p W_q + E W_p E W_q). Here δ may be the maximum of the two handle errors. For the rest scalar, apply the unchanged source factor to both sums, F=(2κ Z_ℓ/√V)Σ_p(W_p−E W_p) and F_Y=(2κ Z_ℓ/√V)Σ_p(Y_p−E Y_p). At each such time the difference between their original ground-state connected two-time responses is at most C |Z_ℓ|² κ² V δ by summing bounded plaquette marks. No replacement of the measurable exterior law, no synthetic independent vacuum sampling, and no separate term-by-term cooling approximation enter. With fixed positive physical delay (t=delay/ℓ), fixed physical box, κ≤C log(1/ℓ), and polynomial calibration, this error is superpolynomial and pays the normalization. The comparison also transports any finite linear combination of delayed responses with explicitly budgeted coefficient norm; it is not stated as a uniform relative comparison of signs after cancellations.
+
+## 3. Delimitation and next test
+
+At time zero the matched marker still fluctuates: Haar Var(Y|exterior)=W², not zero. We do not delete this coincident-time innovation or convert the comparison into an unproved small difference of spectral measures in an arbitrarily deep window. What has been paid is relative transport of the *measured neutral local insertion* and its **two separated Euclidean time** pairing. There is no bound here on the absolute retained stress response, no maximum number of coincident loops treated as product measures, and no mass gap. The contraction is a compact-group singlet mechanism (the explicit SU(2) Haar moments above, also given by Schur orthogonality); Abelian or Gaussian controls can retain corresponding neutral paired observables, so the result cannot distinguish confinement or remove Maxwell-scale weight by itself. Next decisive test: find a genuinely interacting sign or gain for the paired **retained** neutral response, rather than reusing damping of the individual long loops.
+
+[Exact fixture](verify-wilson-matched-neutral-star-2026-12-17.mjs) checks the quaternion moment normalizations and companion binary ideal independently.
