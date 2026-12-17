@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T06:45:26.875808+00:00",
-  "finished_utc": "2026-12-17T06:46:49.279Z",
-  "base_commit": "9530f3bea229d115e4c09e1a2e9f852643904372",
+  "started_utc": "2026-12-17T06:59:52.806070+00:00",
+  "finished_utc": "2026-12-17T07:01:57.580Z",
+  "base_commit": "38e44cc82fa20735f649ee58b6fb440360919d75",
   "disposition": "advance",
-  "priority": "Track A D1 — Local fixed-frequency Wilson vacuum comparison",
-  "summary": "Proved a fixed-resolution causal-ball comparison for the complete homogeneous ordered-time source, bypassing inverse-frequency amplification of thermal subharmonics without dropping them from the measured spectrum.",
-  "verification": "Exact partial fractions and original commutator formula, finite-range locality with onsite Casimirs, Wilson thermal line and log-gapless controls; 9,407 scalar checks.",
+  "priority": "Track B — Sharp mixed-divisor kernel in the actual powered four-spoke ideal",
+  "summary": "Proved the exact one-sided cancellation threshold and computed every graded obstruction under the other leaf's jet margin. This strictly improves the prior sufficient local bound without changing the frozen theorem.",
+  "verification": "Literal polynomial relation and lifting argument with invariant averaging; independent sparse bracket-matrix comparison over 228 grades, including 83 nonzero kernels.",
   "blockers": [
-    "No uniform estimate for the complete normalized readout in weak physical refinement.",
-    "No actual source-weighted local Gibbs/vacuum control at physical causal-ball scales."
+    "Manuscript priority unresolved; bound is local and does not enlarge the full graph automatically.",
+    "Track A still lacks the absolute normalized fixed-resolution readout and physical causal-ball state comparison."
   ],
-  "next_step": "Test the actual Wilson local discrepancy or an absolute normalized fixed-resolution readout bound; do not infer either from the filter or return to the unrestricted thermal inverse moment.",
+  "next_step": "Return to Track A's original normalized fixed-frequency response; Track B should compare precise powered-colon precedents before promoting originality.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-fixed-frequency-local-certificate.md",
-    "continuation/verify-wilson-fixed-frequency-local-certificate-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-SHARP-MIXED-DIVISOR-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-sharp-mixed-divisor-2026-12-17.mjs"
   ]
 }
