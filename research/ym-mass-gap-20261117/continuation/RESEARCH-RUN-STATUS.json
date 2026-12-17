@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T21:45:47.406712+00:00",
-  "finished_utc": "2026-12-17T21:48:24.457Z",
-  "base_commit": "141b458bd1ac0dbe15769ad00616ee2484c449fa",
-  "disposition": "falsified",
-  "priority": "A1/D1: disprove the coupling-analytic delayed-fidelity shortcut; B2: product-resolution prior comparison",
-  "summary": "The unchanged signed transverse Maxwell mark has divergent inverse fifth despite analytic pressure and analytic intensive fidelity uniformly at all delays. A chart comparison separates the cited linear product-resolution theorems from the literal sum of powered brackets.",
-  "verification": "Exact oscillator squeeze recurrence and coefficient checks, physical transverse dispersion, compact Wilson min–max high-energy discrimination, chart monomial count; 1298 exact assertions passed.",
+  "started_utc": "2026-12-17T21:59:55.184399+00:00",
+  "finished_utc": "2026-12-17T22:03:13.658Z",
+  "base_commit": "7f4bf4cbbec3130b5d863a81634f2193bec5a9b4",
+  "disposition": "advance",
+  "priority": "A1/D1: direct signed long-delay Wilson spatial-tail estimate; B2 reduced graph precedent",
+  "summary": "A signed positive Euclidean band test of the unchanged Wilson rest source has arbitrary-power absolute spatial omission beyond O(t log t log log t) in native vacuum units. The remaining interior is necessary in exact Maxwell. Reduced graph prime analysis gives zero on the invariant physical strand and cannot replace literal powered rank.",
+  "verification": "Sine transform, exact high-order stencil cancellations, actual all-distance Wilson force cone, transverse lattice Maxwell two-quantum bound, graph cut-set and invariant radical comparison. Independent integer fixture passed 1536 assertions.",
   "blockers": [
-    "No interacting fixed-physical-delay suppression for ordinary Wilson stress, including retained exterior means.",
-    "No source normalization/physical threshold result; priority not established."
+    "No interacting gain for the interior original normalized connected sum.",
+    "No qualified physical normalization/isotropic transfer/thermal limit or common gap. Manuscript priority remains unresolved."
   ],
-  "next_step": "Do not derive more from homogeneous coupling regularity. Target the connected Wilson stress at large physical delay with the ordinary retained fields and cross terms intact.",
+  "next_step": "Use the original signed complete long-delay signal to target the surviving interior neutral response; don't optimize the now paid outer tail.",
   "evidence_paths": [
-    "continuation/2026-12-17-maxwell-delayed-fidelity.md",
-    "continuation/verify-maxwell-delayed-fidelity-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-B2-PRODUCT-RESOLUTION-PRIORITY-2026-12-17.md"
+    "continuation/2026-12-17-wilson-long-delay-spatial-tail.md",
+    "continuation/verify-wilson-long-delay-spatial-tail-2026-12-17.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-B2-REDUCED-GRAPH-PRIORITY-2026-12-17.md"
   ]
 }
