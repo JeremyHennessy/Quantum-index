@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T09:00:10.803503+00:00",
-  "finished_utc": "2026-12-17T09:02:05.697Z",
-  "base_commit": "ea0b7cb5fb7165e9f57776ede0814aaab048b95a",
+  "started_utc": "2026-12-17T09:15:03.953818+00:00",
+  "finished_utc": "2026-12-17T09:17:21.799Z",
+  "base_commit": "ddf5bb961fe232b374a080c39b74715bbff054cc",
   "disposition": "advance",
-  "priority": "Track A C/D1 — coherent Wilson block control beyond one-link optima",
-  "summary": "Six noncommuting compact link variations lower the exact aligned strong flux by at least 13/128; a many-block exterior-floor estimate screens positive density of fixed strong-flux neighborhoods in the full low band.",
-  "verification": "7501 checks of exact periodic Wilson action, six-link lowering and axial spectrum; exact finite-amplitude trace identities and normalized exterior trial/heat proof.",
+  "priority": "Track A C/D1 — weak coherent field and transverse magnetic length",
+  "summary": "An exact discrete curl-cancelling transverse mode yields finite-amplitude lowering of the original compact Wilson action at arbitrarily weak quantized uniform flux, with explicit spatial cutoffs.",
+  "verification": "21119 exact-identity, independent quaternion finite-difference, envelope and negativity checks; exact quaternion Hessian, discrete cutoff identity and remainder proof.",
   "blockers": [
-    "The short transverse mode fails for small flux; no physical-scale coherent or exterior-mean estimate.",
-    "No normalized infrared stress moment or continuum gap."
+    "No uniform growing-block quantum exterior debit or typical nonflat-field estimate.",
+    "No low-energy stress inverse moment, spectral gap or scientific priority claim."
   ],
-  "next_step": "Test a genuinely transverse extended mode or finite-amplitude conditioned block minimum, not a longer axial column.",
+  "next_step": "Try an exact collective-coordinate quantum lift with normalized kinetic costs rather than paying all block fibres.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-six-link-coherent-flux-screen.md",
-    "continuation/verify-wilson-six-link-coherent-flux-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-weak-flux-exact-transverse.md",
+    "continuation/verify-wilson-weak-flux-exact-transverse-2026-12-17.mjs"
   ]
 }
