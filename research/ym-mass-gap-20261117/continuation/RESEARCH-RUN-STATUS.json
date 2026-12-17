@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T23:15:16.617Z",
-  "finished_utc": "2026-12-17T23:17:34Z",
-  "base_commit": "256f64e84f76a630a03c93133f003d5f68d6ca0e",
+  "started_utc": "2026-12-17T23:30:22.399Z",
+  "finished_utc": "2026-12-17T23:33:31Z",
+  "base_commit": "ed431d5cc111ffc2e3b777e5e77405fbe7d4e79f",
   "disposition": "advance",
-  "priority": "C/D1 actual vacuum coherent-tube debit and B2 moving support",
-  "summary": "Controlled absolute physical-window contribution of the microscopically smooth flux tube under the unchanged Wilson vacuum. Proved the moving balanced central correction lives off the all-first chart.",
-  "verification": "Ground-law conditional kernel and form proof; independent analytic Lefschetz string decomposition and 263 modular elimination checks. No external review.",
+  "priority": "C/D1 actual physical-size raw-loop limitation and B2 moving support",
+  "summary": "Bounded actual Wilson vacuum conditional total variation of unsmeared macroscopic holonomies to Haar by short independent bridge tests. A content argument gives an explicit moving-degree annihilator for the literal central correction.",
+  "verification": "Analytic time-bridge, character and convolution proof; classical content and exact chart clearing; 2,178 arithmetic fixture checks. No external review.",
   "blockers": [
-    "Coarse coherent fields over ordinary microscopic fluctuations, deep infrared and original thermal transfer. Global invariant rank and scientific priority unresolved."
+    "Relative Wilson loops, retained matched neutral correlations, original stress inverse fifth and isotropic transfer; moving global invariant ranks and manuscript priority."
   ],
-  "next_step": "Seek a Wilson source-weighted estimate of coarse coherence without requiring microscopic smoothness; use the central chart result to focus off-chart computations.",
+  "next_step": "Test a properly normalized neutral coarse observable with its exact retained singlet, not raw perimeter attenuation.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-smooth-vacuum-small-ball.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-MOVING-CENTRAL-CHART-SUPPORT-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-central-cut-spoke-strings-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-vacuum-raw-loop-haar.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-EFFECTIVE-CENTRAL-ANNIHILATOR-2026-12-17.md",
+    "continuation/verify-wilson-raw-loop-carrier-content-2026-12-17.mjs"
   ]
 }
