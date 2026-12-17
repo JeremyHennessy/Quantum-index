@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T09:29:54.855142+00:00",
-  "finished_utc": "2026-12-17T09:32:22.695Z",
-  "base_commit": "bc691702623cb9774b4a70fd4898e85bf73149dd",
+  "started_utc": "2026-12-17T09:44:54.549435+00:00",
+  "finished_utc": "2026-12-17T09:47:05.937Z",
+  "base_commit": "a866278e01d0e5b3c40557a170548ada6c7ffbcb",
   "disposition": "advance",
-  "priority": "Track B — exact powered torsion supported on the rank-one center divisor",
-  "summary": "Computed the simultaneous graded Smith factors and two-leaf center-torsion structure on nonzero rank-one charts; proved local stable chord injectivity without a first-leaf bound and identified its classical stable precedent.",
-  "verification": "1536 single-leaf and 2800 double-leaf raw thickening ranks, with the characteristic-two obstruction; exact determinant, triangular elimination, stable multiplication and literature comparison.",
+  "priority": "Track A C/D1 — quantum collective weak-flux screening and local-gauge falsification",
+  "summary": "Paired configuration-space Wilson translations produce an exact vacuum-relative potential-decrement form bound with no kinetic translation debit and give a full-band localized estimate. Independent vertex gauge averaging makes the desired decrement nonpositive on weak flux, and the available physical-scale weight can vanish.",
+  "verification": "Separate full-space vacuum and cutoff form proofs; 10,131 compact quaternion checks of the Haar-design average, derivative order and weak-flux sign reversal. Internal only.",
   "blockers": [
-    "The middle graded mixed chord and missing zero-center charts are not paid by the Smith factors alone.",
-    "Global prescribed center/invariant descent and broader priority remain unresolved; readiness B."
+    "No gauge-invariant coverage of the correlated neutral sector, no native-time bridge or absolute normalized low-frequency stress estimate."
   ],
-  "next_step": "Compute the actual middle mixed chord in the compatible basis and separate zero-center and global equivariant obstacles.",
+  "next_step": "Test a parallel-transported coherent frame and pay its Dirichlet derivative and conditional coverage at fixed magnetic length.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-CENTER-DIVISOR-SMITH-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-center-divisor-smith-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-collective-quantum-form.md",
+    "continuation/verify-wilson-collective-quantum-form-2026-12-17.mjs"
   ]
 }
