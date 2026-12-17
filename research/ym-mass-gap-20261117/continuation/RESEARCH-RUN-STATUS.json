@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T13:29:43.859359+00:00",
-  "finished_utc": "2026-12-17T13:34:18.428Z",
-  "base_commit": "ef87571ffe8cb22c38b9825bcf4728c8f2133614",
-  "disposition": "falsified",
-  "priority": "C/D1 — actual regular gauge quotient and whole neutral sector",
-  "summary": "Closed the regular-quotient loophole in the actual weak Wilson pointwise curvature obstruction. A center-flux background with noncommuting winding holonomies and a volume-uniform orbit metric estimate gives a strictly negative curvature witness on smooth physical neutral rest tests.",
-  "verification": "Exact flux and wavefunction symmetry, horizontal trace and invariant-jet derivation; 56,404 exact quaternion assertions and 840 separate shifted covariant Laplacian tests.",
+  "started_utc": "2026-12-17T13:44:31.476480+00:00",
+  "finished_utc": "2026-12-17T13:48:12.808Z",
+  "base_commit": "d7940a93dc2444f484a0350ebfd2f56e49dc620f",
+  "disposition": "advance",
+  "priority": "Track B — B.2 consolidated proof-interface referee",
+  "summary": "Completed internal proof-interface audit of the assembled characteristic-zero eleven-cut manuscript and independently confirmed its shifted divisor cancellation; extended the global comparison to the inactive asymmetric power case without re-admitting generators after merging. Priority and physical mass gap unchanged.",
+  "verification": "Actual analytic A.1–A.4 and Appendix C hypotheses checked. Replayed primary 42 middle-block certificate (2,993 columns) and assembled 17,472 character comparisons; independent source-polynomial matrix check on 390 additional grades. Previous 37 and 40 rank certificates retained and not represented as rerun.",
   "blockers": [
-    "Pointwise curvature cannot pay slow Wilson stress propagation even on the physical neutral quotient",
-    "The witness is not the specific stress mark and has no typical-field or spectral-weight bound"
+    "Scientific priority and external review remain unresolved; readiness B",
+    "Track A complete stress-trace inverse-fifth and dense continuum threshold remain open"
   ],
-  "next_step": "Stop local pointwise curvature routes; test a ground-law source-weighted integrated inequality that keeps signed connected terms or another unchanged-source dynamic mechanism.",
+  "next_step": "Return to the whole Wilson source on Track A; next Track B pass investigate closest powered-minor priority rather than broaden the manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-regular-quotient-curvature.md",
-    "continuation/verify-wilson-regular-quotient-curvature-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-CONSOLIDATED-INTERFACE-REFEREE-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-quotient-referee-2026-12-17.mjs"
   ]
 }
