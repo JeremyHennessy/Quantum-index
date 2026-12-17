@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T00:14:51.731Z",
-  "finished_utc": "2026-12-17T00:16:46.237Z",
-  "base_commit": "1aec84ae75609516b3a69486cfc1a9d19926fae6",
+  "started_utc": "2026-12-17T00:30:16.615Z",
+  "finished_utc": "2026-12-17T00:32:08.351Z",
+  "base_commit": "e6ce49330cd01ea488e9f3e4e32c622c7fd130cc",
   "disposition": "advance",
-  "priority": "Track A / C — source-weighted exceptional Wilson staples",
-  "summary": "Matched Haar partition counts and exact site chessboard geometry pay joint rare-staple deficits on growing even tori, including polynomial weights and connected rare clusters, without independence.",
-  "verification": "Analytic partition count and tilted chessboard estimate; 72 disseminations, 33888 recorded anchors, 22592 star counts, 2376 axial chains. Internal only.",
+  "priority": "Track A / C — finite original-law loop representation of the ordinary signed exterior field",
+  "summary": "Positive geometric tails at the exact rotor poles give an original-law polynomial representation of the surviving signed exterior predictor with exponentially small integrated error at degree proportional to beta, retaining actual signs and rare configurations.",
+  "verification": "Bessel product, Haar variance, exact geometric tails and original-law exponential moments; 99 independent Taylor coefficient, 486 direct Haar quadrature tail and 1458 signed-factor comparisons. Internal only.",
   "blockers": [
-    "The good nonflat exterior sector remains correlated and is not paid; full trace includes kinetic contributions.",
-    "No inverse-5/2 physical moment or spectral threshold follows. Physical normalization and opportunities across refinement must be charged at their true scale."
+    "Neither typical signed loop covariance nor the complete kinetic-normalized stress trace is paid.",
+    "Exponent only buys a quantified mesh power; no inverse-5/2 moment or physical threshold."
   ],
-  "next_step": "Attack the covariance on the good exterior set using the unchanged signed neutral predictor; do not substitute weak-field caps or another rare-only bound for connected physical decay.",
+  "next_step": "Test connected covariance of the full finite exterior polynomials after keeping the signed factors together; avoid interpreting power-series positivity as positivity of separated physical transmission.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-staple-exception-chessboard.md",
-    "continuation/verify-wilson-staple-exception-chessboard-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-positive-staple-loop-polynomial.md",
+    "continuation/verify-wilson-positive-staple-loop-polynomial-2026-12-17.mjs"
   ]
 }
