@@ -1,0 +1,46 @@
+# An actual transported weak-flux frame preserves the compact lowering but can amplify the Gauss kinetic form
+
+December 17 UTC · Track A C/D1 · base c6338e6b5ce2edf91d1bc0b78548666b1bd81375. This tests the decisive next step of the [collective quantum form comparison](2026-12-17-wilson-collective-quantum-form.md), using the existing [exact compact weak-flux profile](2026-12-17-wilson-weak-flux-exact-transverse.md) without changing its action. Unlike independent vertex averaging, a single tree-transported frame can preserve its actual signed decrement, and the deformation can be made gauge covariant and Haar preserving. This does **not** preserve the quantum kinetic form: a common tree cut gives a ratio at least \(c|t|^2R^3\) even on Gauss-invariant smooth states. This excludes the straightforward all-state perturbative transfer of the earlier comparison, not a low-energy-specific estimate.
+
+## 1. Construction in original links
+
+Use a box containing the supported witness with a collar on a finite periodic spatial lattice. Root a tree outside the box and attach its internal tree through one stem. Inside it, use the \(x\) trunk at \(y=z=0\), \(y\) branches at \(z=0\), and \(z\) branches at every \((x,y)\); put the \(z\)-envelope above the floor. The \(x,y\) perturbations are then off-tree. This is the ordinary maximal-tree geometry, not a new gauge parametrization; compare [Ligterink–Walet–Bishop, equations (55)–(58), (71), (75)–(76)](https://arxiv.org/pdf/hep-lat/0001028), which already keeps electric differentiation on tree links. Extend the tree as necessary, keeping the box attached through the one stem. No coordinate slice is substituted for the law.
+
+The root-to-\(v\) product \(P_v\) transforms as \(P_v\mapsto g_rP_vg_v^{-1}\). Choose two root-based holonomies using inactive links on the root side, disjoint from the stem and changed links. On the open set where their imaginary vectors are nonzero and nonparallel, Gram–Schmidt and their oriented cross product define an adjoint-covariant root frame. Multiply its vectors by a smooth invariant cutoff, identically one near any chosen pair of orthogonal anchors and zero near every degeneracy; extend the weighted vectors by zero. This gives smooth covariant generators \(A_e\) representing the prescribed weak-flux profile in that frame. They depend only on inactive data. For an active edge \(e=(v,w)\), set
+\[
+ (T_tU)_e=P_v^{-1}e^{t A_e}P_v U_e.
+\]
+The map fixes all other edges. The inverse uses \(-t\); conditioning on inactive edges gives a product of left translations, so \(T_t\) preserves the original product Haar measure exactly. It also commutes with all vertex gauge transformations, including at the root. Both features hold even off the frame chart by the cutoff construction.
+
+On the embedded weak-flux reference in the box all these internal tree links can be chosen identity: \(U_x=1\) on its \(y=0\) trunk, and \(U_y=U_z=1\). The root-side stem and tree can be identity and the anchors can be set to the required frame outside the support and touched plaquettes, by choosing their unused chords. The original compact lowering on the touched plaquettes is therefore unchanged, in each sign and in their even average: \(D_t\ge cR^3\phi^2\) at the aligned reference for \(t=\alpha\sqrt\phi\), \(R=\phi^{-1/2}\), and box side lengths proportional to \(R\). This is only a pointwise statement in the actual variables, not a test of probability or low-energy coverage. Only allowed quantized fluxes on sufficiently large boxes are used for the Wilson reference.
+
+## 2. Exact shared-stem obstruction on the physical Hilbert space
+
+Choose at least \(cR^3\) vertex-disjoint interior \(xy\) plaquettes, above the tree floor and where both envelopes are bounded below. Write \(m\) for their number. At their starts the two \(y\)-generators approach positive bounded multiples of a common unit imaginary \(Y\) as \(R\) grows (phase deviation \(O(R^{-1})\)); their multiples are bounded away from zero. The two \(x\)-generators differ by \(O(R^{-1})\) by the explicit smooth interior profiles. Fix unit imaginary \(X\perp Y\), \(Z=XY\), so \(YX=-Z\), \([X,Y]=2Z\). Construct a second configuration \(U_*\), keeping all tree edges identity and keeping the anchors, but placing the four forward links of each selected plaquette at \((X,Y,1,1)\) in positive loop order \((+,+,-,-)\). These assignments are independent because all four are off-tree and the plaquettes do not share edges. This is a legal compact configuration, not asserted typical or weakly curved.
+
+Let \(F\) be the sum of the real traces (unit-quaternion scalar parts) on precisely these plaquettes, an actual smooth Gauss-invariant observable. Because their edge sets are disjoint, \(|\nabla F|^2\le4m\) everywhere in the product bi-invariant metric with unit tangent length. Vary the stem as \(e^{-sX}\) while remaining link data stay fixed. All four rotations in each selected plaquette are conjugated by the same \(e^{sX}\), and neither anchor changes. For a plaquette with local generators \(a_1,\ldots,a_4\), its ordered readout after \(T_t\) is
+\[
+ \operatorname{Re}(S_1 X S_2 Y S_3^{-1}S_4^{-1}),\qquad
+ S_j=e^{sX}e^{ta_j}e^{-sX}.
+\]
+At \(s=t=0\) the mixed derivative is
+\[
+ \operatorname{Re}\{[X,a_1-a_3-a_4]\,XY+[X,a_2]\,YX\}
+   = \operatorname{Re}\{[X,a_1-a_3-a_4-a_2]Z\}.
+\]
+The \(x\) difference is \(O(R^{-1})\); writing \(a_2+a_4=bY+O(R^{-1})\), \(b\ge c_0>0\), the result is \(2b+O(R^{-1})\). This sign comes from the actual compact ordered product. All mixed derivatives needed for the remainder are uniformly bounded because all four generators are bounded. Therefore \(\partial_s(F\circ T_t)(U_*)\ge c m t\) for \(0<t\le t_0\), and the derivative for \(-t\) is of the opposite sign with at least the same order. Pairing before squaring would artificially cancel it; kinetic energy pairs the two squares.
+
+To upgrade the pointwise witness to a form obstruction, fix this lattice and \(t\ne0\) in the stated range. A sufficiently small invariant open neighborhood of the orbit of \(T_tU_*\) pulls back to a neighborhood on which the **stem gradient norm** of \(F\circ T_t\) is at least \(c m t/2\); equivariance and compactness of the gauge orbit justify the uniform neighborhood. Take a nonzero smooth invariant bump \(\rho\) supported there, and \(u_n=\rho e^{inF}\). Existence follows from an ordinary bump and compact gauge averaging, since the neighborhood is invariant. By exact Haar preservation the phase kinetic integral of \(u_n\circ T_t\) is at least \(c n^2m^2t^2\|\rho\|^2\). That of \(u_n\) is at most \(4n^2m\|\rho\|^2\), and cutoff kinetic terms are fixed as \(n\to\infty\). Thus any extensive-volume-uniform form estimate of the kind
+\[
+ \tfrac12\bigl(\|\nabla(u\circ T_t)\|^2+\|\nabla(u\circ T_{-t})\|^2\bigr)
+     \le C_R(t)\|\nabla u\|^2 + D_R(t)\|u\|^2
+\]
+on all Gauss-invariant states must have \(C_R(t)\ge c m t^2\), regardless of any finite additive \(D_R(t)\). The same obstruction holds for a one-sided comparison using \(T_t\). At the weak-flux rotation \(t=\alpha/R\), it diverges at least linearly in \(R\). Replacing it by an \(o(1)\) perturbative debit, or dropping tree electric fields after putting their link matrices to identity, is therefore not legitimate. These are actual physical test functions, but high-frequency ones, not certified vectors of the low physical band.
+
+## 3. Consequence and next pivot
+
+The construction retains both the compact magnetic signal at the aligned configuration and exact Haar/Gauss identities. The obstruction comes from coherent overlap of the transported color rotations on a shared stem, not a global volume or normalization bookkeeping factor. Abelian rotations are insensitive to transport by conjugation and make this commutator mechanism identically zero; no conclusion follows about a gap in either theory. Logarithmically soft states, gapped spectators, unmeasured exterior correlations and rare or source-amplified states remain untouched. This argument does not say that the quantum field is typically near either configuration, that every frame geometry has this cost, or that the unchanged stress source carries any particular infrared weight.
+
+Independent vertex averaging lost the sign; one coherent tree retains the sign but fails the hoped-for all-state kinetic comparison. Pivot away from changing frame geometries without an energy estimate: test whether the **actual low-band electric insertion on the collective cut** can be controlled against the undeformed normalized source, or use a source-specific distributional/multicut identity avoiding all-state conjugation. Required physical-scale stress inverse moment, two retained exterior contributions, native-time/continuum passage and dense common threshold remain open.
+
+[Independent arithmetic route](verify-wilson-transported-stem-2026-12-17.mjs): 813,631 checks, including literal quaternion finite-difference of both signs, derivative remainder and repeated cut amplification over 59 block sizes, and 768 randomized equivariance and inverse identities. The analytic argument, not the fixtures, supplies the form obstruction. Internal only; no novelty, publication or external referee claim.

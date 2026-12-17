@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T09:44:54.549435+00:00",
-  "finished_utc": "2026-12-17T09:47:05.937Z",
-  "base_commit": "a866278e01d0e5b3c40557a170548ada6c7ffbcb",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — quantum collective weak-flux screening and local-gauge falsification",
-  "summary": "Paired configuration-space Wilson translations produce an exact vacuum-relative potential-decrement form bound with no kinetic translation debit and give a full-band localized estimate. Independent vertex gauge averaging makes the desired decrement nonpositive on weak flux, and the available physical-scale weight can vanish.",
-  "verification": "Separate full-space vacuum and cutoff form proofs; 10,131 compact quaternion checks of the Haar-design average, derivative order and weak-flux sign reversal. Internal only.",
+  "started_utc": "2026-12-17T10:00:14.440045+00:00",
+  "finished_utc": "2026-12-17T10:03:28.751Z",
+  "base_commit": "c6338e6b5ce2edf91d1bc0b78548666b1bd81375",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — field-transported weak-flux frame and coherent kinetic cut",
+  "summary": "Constructed a gauge-covariant Haar-preserving transport retaining the aligned compact magnetic decrease. Its paired quantum kinetic comparison on unrestricted Gauss states has multiplicative ratio at least c R for the prescribed rotation, falsifying the near-isometry lift.",
+  "verification": "Ordered mixed derivative and invariant high-frequency localization proof; 813631 explicit quaternion derivative, cut, equivariance, and inverse checks. Internal only.",
   "blockers": [
-    "No gauge-invariant coverage of the correlated neutral sector, no native-time bridge or absolute normalized low-frequency stress estimate."
+    "The obstruction does not quantify low-band kinetic insertion or actual normalized source probability, especially at fixed physical separation."
   ],
-  "next_step": "Test a parallel-transported coherent frame and pay its Dirichlet derivative and conditional coverage at fixed magnetic length.",
+  "next_step": "Pivot to a low-band cut insertion tested against the unchanged stress source, or a source-specific multicut identity that avoids an all-state form comparison.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-collective-quantum-form.md",
-    "continuation/verify-wilson-collective-quantum-form-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-transported-stem.md",
+    "continuation/verify-wilson-transported-stem-2026-12-17.mjs"
   ]
 }
