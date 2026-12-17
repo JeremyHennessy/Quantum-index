@@ -1,5 +1,7 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+[Global assembly review](PAPER-II-B2-GLOBAL-ASSEMBLY-REFEREE-2026-12-17.md) verifies the connecting-map interface of A.4 and gives a separate hereditary injection proof. A dimension- and character-preserving planted defect confirms that local inputs do not replace the two genuine powered intersection estimates. Readiness B; no whole-proof or priority sign-off.
+
 ## December 17 04:45 UTC — Local-link determinant referee
 
 [Independent local-link check](PAPER-II-B2-LOCAL-LINK-DETERMINANT-REFEREE-2026-12-17.md) verifies Appendix C via a classical binomial determinant and gives an explicit prime boundary for the central detector. This is an interface check; A/B full graph review and originality remain open. Readiness B unchanged.
