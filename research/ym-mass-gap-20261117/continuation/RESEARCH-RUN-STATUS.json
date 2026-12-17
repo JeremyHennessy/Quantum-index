@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T08:14:47.536308+00:00",
-  "finished_utc": "2026-12-17T08:16:27.885Z",
-  "base_commit": "c8b27f04429e412d1330093a6e3b6cf8ca748b2b",
+  "started_utc": "2026-12-17T08:30:03.991716+00:00",
+  "finished_utc": "2026-12-17T08:31:58.317Z",
+  "base_commit": "e6d5b73b58bf9cf92528caf4241e7a01759c5083",
   "disposition": "advance",
-  "priority": "Track A C/D1 — source-weighted actual Wilson exceptional high-density fields",
-  "summary": "A time-dependent weighted heat estimate gives exponential operator-norm suppression of high magnetic-energy fields in the complete physical low band and an absolute original rest-source debit.",
-  "verification": "Analytic compact heat identity and projector/thermal factorization; 18,015 rational, 5,915 optimal rate, 181 local scalar checks; gapless and spectator controls.",
+  "priority": "Track A C/D1 — actual local exterior-relative Wilson field suppression",
+  "summary": "The gauge-invariant exterior floor costs O(κ^(1/3)) independently of volume and yields exponential operator-norm screening of large one-link misalignment in the original low band.",
+  "verification": "Analytic normalized conditional trial, exact form/heat factorization; 241 Haar, 16,400 derivative and 250 rate checks.",
   "blockers": [
-    "Ordinary low-neutral contribution, local exceptional fields, physical normalization and infrared weighted summability remain open."
+    "Correlated exterior minima and neutral modes remain; local source estimates cannot be summed coherently without new input.",
+    "No continuum infrared threshold or stress inverse moment."
   ],
-  "next_step": "Seek a local exterior-relative energy bound or an independent estimate on ordinary surviving neutral fields.",
+  "next_step": "Target the retained conditional-optimum contribution or a joint multi-link source estimate without an independent-link assumption.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-exceptional-source-band.md",
-    "continuation/verify-wilson-exceptional-source-band-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-exterior-floor-local-exceptional.md",
+    "continuation/verify-wilson-exterior-floor-local-exceptional-2026-12-17.mjs"
   ]
 }
