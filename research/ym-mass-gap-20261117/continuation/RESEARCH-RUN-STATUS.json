@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T11:29:48.728115+00:00",
-  "finished_utc": "2026-12-17T11:34:10.897Z",
-  "base_commit": "8ab540ae1ac400049474f67a4bd3c44182b16468",
-  "disposition": "advance",
-  "priority": "Track B — full equivariant four-spoke characters in the manuscript margin",
-  "summary": "Evaluated the literal global nonreduced character of all three Segre terms in the one-sided manuscript margin. The asymmetric polynomial slice gives a separate proof of the symmetric obstruction and exposes an exact out-of-margin invariant discrepancy.",
-  "verification": "Direct equivariant polynomial resolution; 13207 raw weight ranks in 1986 grades, exact integer controls and 5330 larger character cancellations; 18546 checks. Internal only.",
+  "started_utc": "2026-12-17T11:44:53.185787+00:00",
+  "finished_utc": "2026-12-17T11:47:30.435Z",
+  "base_commit": "b2cbfb109e9ac565aa622e93b24fd0f79727bc13",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — static collective covariance versus physical source propagation",
+  "summary": "In the exact two-dimensional compact SU(2) Wilson torus the normalized separated covariance converges to a strictly positive global-sector variance, but the original marked transfer is diagonal and has no positive-frequency weight.",
+  "verification": "Exact textured character law and stationary transfer insertion, all-sector Bessel majorants and 801 independent numerical assertions. Internal only.",
   "blockers": [
-    "Arbitrary nonreduced grades, the complete B.2 referee/priority audit and the primary physical Yang–Mills estimate remain open."
+    "The control is two-dimensional; the genuinely dynamic covariances of exterior means and low-band source overlap in actual four-dimensional Wilson remain unbounded."
   ],
-  "next_step": "Resume the primary connected source problem; use the formula as a bounded independent B.2 audit and keep the frozen manuscripts unchanged.",
+  "next_step": "Project off only the demonstrably stationary part of the 4D retained response and bound the surviving overlap with the original transfer, without using static clustering as a substitute.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-GLOBAL-FOUR-SPOKE-CHARACTERS-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-global-four-spoke-characters-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-torus-static-sector-control.md",
+    "continuation/verify-wilson-torus-static-sector-control-2026-12-17.mjs"
   ]
 }
