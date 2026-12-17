@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T18:30:04.738Z",
-  "finished_utc": "2026-12-17T18:32:23.190Z",
-  "base_commit": "6962b2d2ba574f7fd809a5241b8066a4915e92aa",
-  "disposition": "falsified",
-  "priority": "A1/D1",
-  "summary": "An exact local connected comparator disproves curing filtered energy chords by spatial symmetry or any complete set of ordinary vacuum mark correlations alone. The retained neutral block has a nonzero source despite zero actual vacuum overlap in the target shell.",
-  "verification": "Analytic exact invariant-space and variational proof; 42224 exact assertions passed. Comparison is not a Wilson theorem or external review.",
+  "started_utc": "2026-12-17T18:45:42Z",
+  "finished_utc": "2026-12-17T18:47:42.215Z",
+  "base_commit": "b3449f4bfa40830dea52c961e8e69ebb79bba17d",
+  "disposition": "advance",
+  "priority": "B2: theorem-level originality discrimination",
+  "summary": "The ordinary and symbolic binomial edge powers erase the six-slot invariant strand at all literal exponents; the actual separately powered ideal provably does not. Current d-ordering and ordinary-power precedents do not supply the manuscript result.",
+  "verification": "Exact center-incidence proof plus separate weight-character and matching computation: 369/363/132/20 and 14,300 incidence checks. Minimum six surviving dimensions at balanced onset without B.2 exactness. Primary theorem hypotheses inspected.",
   "blockers": [
-    "Actual absolute low-frequency Wilson source weight",
-    "Physical stress normalization and prescribed limit order"
+    "Priority against resolutions for separately powered minors remains unresolved; manuscript remains readiness B.",
+    "No absolute low-frequency bound on the original Wilson source has been established."
   ],
-  "next_step": "Pivot to original vacuum-anchored signed Wilson source-current estimates; test an interacting local cancellation without estimating arbitrary hidden excited-to-excited states.",
+  "next_step": "Return to Track A: directly vacuum-anchored signed Wilson source-current estimate, rather than an energy chord that probes dark-to-dark transitions.",
   "evidence_paths": [
-    "continuation/2026-12-17-translation-invariant-dark-chord.md",
-    "continuation/verify-translation-invariant-dark-chord-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ORDINARY-POWER-STRAND-PRIORITY-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-ordinary-power-strand-priority-2026-12-17.mjs"
   ]
 }
