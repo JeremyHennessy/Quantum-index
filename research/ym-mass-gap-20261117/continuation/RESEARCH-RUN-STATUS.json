@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T23:00:29.353Z",
-  "finished_utc": "2026-12-17T23:03:29Z",
-  "base_commit": "e6de73564950d06ae431f30fb2922a38520305e8",
+  "started_utc": "2026-12-17T23:15:16.617Z",
+  "finished_utc": "2026-12-17T23:17:34Z",
+  "base_commit": "256f64e84f76a630a03c93133f003d5f68d6ca0e",
   "disposition": "advance",
-  "priority": "C/D1 nonflat magnetic dynamics and B2 torsion parity",
-  "summary": "An exact compact smooth-flux saddle refutes pointwise classical positive stiffness from plaquette smallness; the full first-onset torsion is resolved under leaf exchange.",
-  "verification": "Analytic Wilson Hessian transport and lowest-Landau-level construction, five numerical compact mesh checks, exact torsion ranks in two basis orders and independent ambient character trace. No external review.",
+  "priority": "C/D1 actual vacuum coherent-tube debit and B2 moving support",
+  "summary": "Controlled absolute physical-window contribution of the microscopically smooth flux tube under the unchanged Wilson vacuum. Proved the moving balanced central correction lives off the all-first chart.",
+  "verification": "Ground-law conditional kernel and form proof; independent analytic Lefschetz string decomposition and 263 modular elimination checks. No external review.",
   "blockers": [
-    "Interacting-vacuum weights and complete signed low-frequency stress on nonflat fields; no physical gap; manuscript moving-degree priority unresolved."
+    "Coarse coherent fields over ordinary microscopic fluctuations, deep infrared and original thermal transfer. Global invariant rank and scientific priority unresolved."
   ],
-  "next_step": "Seek an actual source-weighted nonflat estimate, not pointwise curvature; target moving-degree torsion rather than repeated onset arithmetic.",
+  "next_step": "Seek a Wilson source-weighted estimate of coarse coherence without requiring microscopic smoothness; use the central chart result to focus off-chart computations.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-smooth-flux-hessian.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-SWAP-TORSION-2026-12-17.md",
-    "continuation/verify-wilson-smooth-flux-hessian-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/verify-paper-ii-swap-torsion-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-smooth-vacuum-small-ball.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-MOVING-CENTRAL-CHART-SUPPORT-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-central-cut-spoke-strings-2026-12-17.mjs"
   ]
 }
