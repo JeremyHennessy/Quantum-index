@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T09:15:03.953818+00:00",
-  "finished_utc": "2026-12-17T09:17:21.799Z",
-  "base_commit": "ddf5bb961fe232b374a080c39b74715bbff054cc",
+  "started_utc": "2026-12-17T09:29:54.855142+00:00",
+  "finished_utc": "2026-12-17T09:32:22.695Z",
+  "base_commit": "bc691702623cb9774b4a70fd4898e85bf73149dd",
   "disposition": "advance",
-  "priority": "Track A C/D1 — weak coherent field and transverse magnetic length",
-  "summary": "An exact discrete curl-cancelling transverse mode yields finite-amplitude lowering of the original compact Wilson action at arbitrarily weak quantized uniform flux, with explicit spatial cutoffs.",
-  "verification": "21119 exact-identity, independent quaternion finite-difference, envelope and negativity checks; exact quaternion Hessian, discrete cutoff identity and remainder proof.",
+  "priority": "Track B — exact powered torsion supported on the rank-one center divisor",
+  "summary": "Computed the simultaneous graded Smith factors and two-leaf center-torsion structure on nonzero rank-one charts; proved local stable chord injectivity without a first-leaf bound and identified its classical stable precedent.",
+  "verification": "1536 single-leaf and 2800 double-leaf raw thickening ranks, with the characteristic-two obstruction; exact determinant, triangular elimination, stable multiplication and literature comparison.",
   "blockers": [
-    "No uniform growing-block quantum exterior debit or typical nonflat-field estimate.",
-    "No low-energy stress inverse moment, spectral gap or scientific priority claim."
+    "The middle graded mixed chord and missing zero-center charts are not paid by the Smith factors alone.",
+    "Global prescribed center/invariant descent and broader priority remain unresolved; readiness B."
   ],
-  "next_step": "Try an exact collective-coordinate quantum lift with normalized kinetic costs rather than paying all block fibres.",
+  "next_step": "Compute the actual middle mixed chord in the compatible basis and separate zero-center and global equivariant obstacles.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-weak-flux-exact-transverse.md",
-    "continuation/verify-wilson-weak-flux-exact-transverse-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-CENTER-DIVISOR-SMITH-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-center-divisor-smith-2026-12-17.mjs"
   ]
 }
