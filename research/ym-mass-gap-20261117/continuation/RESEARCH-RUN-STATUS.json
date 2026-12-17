@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T13:00:24.142704+00:00",
-  "finished_utc": "2026-12-17T13:04:34.537Z",
-  "base_commit": "6b84750315256ffa4db9f4588ded50c28c38caba",
-  "disposition": "advance",
-  "priority": "C/D1 — source-resolved actual Wilson vacuum low band",
-  "summary": "Pointwise fixed-coupling, volume-uniform inverse-first and O(eta) true vacuum low-band weight bounds for a normalized sum of actual Wilson conditional link innovations. The complete source is preserved as innovations plus the retained exterior predictor.",
-  "verification": "Analytic original-law Feynman–Kac comparison and direct-sum pressure-free form duality. Independent Gaussian and spectral form controls: 11,952 checks.",
+  "started_utc": "2026-12-17T13:15:56.047334+00:00",
+  "finished_utc": "2026-12-17T13:18:41.253Z",
+  "base_commit": "ee72ac791eed300e8d2b5190f3b11f2b9e958c13",
+  "disposition": "falsified",
+  "priority": "C/D1 — retained-predictor inverse-fifth inference",
+  "summary": "Exact local Gaussian control refutes the need to bound the exterior predictor separately: both conditioned terms acquire the same inverse-fifth logarithm and cancel exactly, while the unchanged bounded source has a fixed spectral threshold. Uniform conditional one-coordinate rates and convex assignment symmetry do not repair this.",
+  "verification": "Analytic vacuum conditional and Wick spectrum, exact cubic-zone coefficient and uniformly bounded higher chaos; 4,650 separate quadrature, finite Fourier and asymptotic fixture checks.",
   "blockers": [
-    "Retained exterior prediction can carry the full leading soft amplitude",
-    "Crude compact constant is not weak-physical uniform; full inverse-fifth and dense gap remain open"
+    "Actual Wilson correlator still needs an unchanged-source or signed joint infrared bound",
+    "No inference about the true Wilson inverse-fifth moment or dense physical gap"
   ],
-  "next_step": "Test a connected dynamical bound on the actual exterior predictor rather than improving the fibre gap.",
+  "next_step": "Pivot to the signed joint spectral quadratic before inverse division; avoid another standalone predictor or first-inverse estimate.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-vacuum-link-innovation-band.md",
-    "continuation/verify-wilson-vacuum-link-innovation-band-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-conditioned-source-false-log.md",
+    "continuation/verify-wilson-conditioned-source-false-log-2026-12-17.mjs"
   ]
 }
