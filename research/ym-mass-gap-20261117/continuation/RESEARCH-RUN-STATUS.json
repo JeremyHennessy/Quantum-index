@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T10:59:57.808357+00:00",
-  "finished_utc": "2026-12-17T11:02:16.994Z",
-  "base_commit": "b4f9374f6d92a71f77de1c0076b69aecc297ced4",
-  "disposition": "advance",
-  "priority": "Track A C/D1 — fixed-cut coherent Wilson source error",
-  "summary": "One quasi-local isometric embedding for the entire true low band gives a volume-uniform O(V^-1/2) error in the original coherent normalized rest source, at fixed mesh and fixed cut, without assuming a physical gap.",
-  "verification": "Exact two-dynamics spectral filter, Wilson cut floor and local-perturbation Lieb–Robinson bound. Independent executable 1530 exact matrix cases, 18459 assertions and a remote spectator control. Internal verification only.",
+  "started_utc": "2026-12-17T11:15:25.335026+00:00",
+  "finished_utc": "2026-12-17T11:17:15.581Z",
+  "base_commit": "11a14ce08767ef6cd7321ff26e8c8d55cf5037eb",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — dense fixed-label cut extrapolation",
+  "summary": "An exactly gapped compact Wilson plaquette array disproves extending the fixed-cut separation/overlap mechanism to a global fixed-label exclusion. The discarded block approaches the actual vacuum while a normalized physical source line persists.",
+  "verification": "Exact SU(2) open-plaquette Jacobi law, analytic tail and tensor identities; 2852 independent executable Jacobi and tensor-enumeration assertions. Internal only.",
   "blockers": [
-    "Unchanged neutral signed source and inverse-5/2 moment; all common thermal energies, continuum-uniform constants and extensive multicut locality remain unproved."
+    "This is a disjoint open control, not connected periodic Wilson. The coherent surviving neutral source, continuum normalization and inverse-5/2 moment remain open."
   ],
-  "next_step": "Test a source-specific connected estimate for the surviving original-law sector; do not infer physical shrinkage from fixed-cut normalization.",
+  "next_step": "Pivot to a connected original-law estimate or a source-local relative insertion retaining the high sectors, not a denser global fixed cut.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-cut-coherent-source-locality.md",
-    "continuation/verify-wilson-cut-coherent-source-locality-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-dense-cut-gapped-array.md",
+    "continuation/verify-wilson-dense-cut-gapped-array-2026-12-17.mjs"
   ]
 }
