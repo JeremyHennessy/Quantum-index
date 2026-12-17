@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T15:31:00.849645+00:00",
-  "finished_utc": "2026-12-17T15:33:52.980Z",
-  "base_commit": "be4006cc7f92b4977432791dfe788d596999add0",
+  "started_utc": "2026-12-17T15:45:17.033703+00:00",
+  "finished_utc": "2026-12-17T15:46:57.197Z",
+  "base_commit": "edb1c903a7d248ff857d83db8b5dca56b3dee62d",
   "disposition": "advance",
-  "priority": "Track A A2/C: original compact Wilson short-time connected input",
-  "summary": "An exact all-spin SU(2) rotor estimate gives an O(aκt²) full-interacting versus electric-only plaquette evolution bound uniform at weak coupling, without an electric cutoff. This improves the short-time locality input and leaves normalized infrared weight open.",
-  "verification": "Exact harmonic ladder decompositions and mixed phase cancellation; 16890 exact polynomial checks. Actual Wilson Duhamel comparison in operator norm, with compact U(1) control.",
+  "priority": "Track A A2/C: full-distance continuous-time compact Wilson magnetic propagation",
+  "summary": "Closed a two-stage force/coordinate commutator recursion at every graph distance. The true compact SU(2) Hamiltonian’s magnetic real-time cone speed is uniform in weak coupling and volume; isotropic transfer and full normalized stress remain open.",
+  "verification": "All-spin argument on the smooth core with bounded-force unitary evolution; 45,226 exact quaternion and walk/factorial checks; Maxwell and compact abelian negative controls.",
   "blockers": [
-    "The bound is local and in lattice time; connected iteration, whole-source normalization and fixed physical scale remain unpaid.",
-    "The inverse-fifth frequency moment and common mass gap remain open."
+    "The result does not control the electric end of the stress trace or the original finite-step isotropic transfer.",
+    "A real-time cone does not pay the absolute physical inverse moment, retained exterior covariance or common gap."
   ],
-  "next_step": "Test a connected seam recursion preserving the a factor beyond the first electric interaction or identify the exact higher-order obstruction.",
+  "next_step": "Test the genuinely electric endpoint in the closed dynamical system without unrestricted angular-momentum losses.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-all-spin-electric-flight.md",
-    "continuation/verify-wilson-all-spin-electric-flight-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-all-distance-magnetic-cone.md",
+    "continuation/verify-wilson-all-distance-magnetic-cone-2026-12-17.mjs"
   ]
 }
