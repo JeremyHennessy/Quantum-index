@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T13:15:56.047334+00:00",
-  "finished_utc": "2026-12-17T13:18:41.253Z",
-  "base_commit": "ee72ac791eed300e8d2b5190f3b11f2b9e958c13",
+  "started_utc": "2026-12-17T13:29:43.859359+00:00",
+  "finished_utc": "2026-12-17T13:34:18.428Z",
+  "base_commit": "ef87571ffe8cb22c38b9825bcf4728c8f2133614",
   "disposition": "falsified",
-  "priority": "C/D1 — retained-predictor inverse-fifth inference",
-  "summary": "Exact local Gaussian control refutes the need to bound the exterior predictor separately: both conditioned terms acquire the same inverse-fifth logarithm and cancel exactly, while the unchanged bounded source has a fixed spectral threshold. Uniform conditional one-coordinate rates and convex assignment symmetry do not repair this.",
-  "verification": "Analytic vacuum conditional and Wick spectrum, exact cubic-zone coefficient and uniformly bounded higher chaos; 4,650 separate quadrature, finite Fourier and asymptotic fixture checks.",
+  "priority": "C/D1 — actual regular gauge quotient and whole neutral sector",
+  "summary": "Closed the regular-quotient loophole in the actual weak Wilson pointwise curvature obstruction. A center-flux background with noncommuting winding holonomies and a volume-uniform orbit metric estimate gives a strictly negative curvature witness on smooth physical neutral rest tests.",
+  "verification": "Exact flux and wavefunction symmetry, horizontal trace and invariant-jet derivation; 56,404 exact quaternion assertions and 840 separate shifted covariant Laplacian tests.",
   "blockers": [
-    "Actual Wilson correlator still needs an unchanged-source or signed joint infrared bound",
-    "No inference about the true Wilson inverse-fifth moment or dense physical gap"
+    "Pointwise curvature cannot pay slow Wilson stress propagation even on the physical neutral quotient",
+    "The witness is not the specific stress mark and has no typical-field or spectral-weight bound"
   ],
-  "next_step": "Pivot to the signed joint spectral quadratic before inverse division; avoid another standalone predictor or first-inverse estimate.",
+  "next_step": "Stop local pointwise curvature routes; test a ground-law source-weighted integrated inequality that keeps signed connected terms or another unchanged-source dynamic mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-conditioned-source-false-log.md",
-    "continuation/verify-wilson-conditioned-source-false-log-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-regular-quotient-curvature.md",
+    "continuation/verify-wilson-regular-quotient-curvature-2026-12-17.mjs"
   ]
 }
