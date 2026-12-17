@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T02:45:40.596Z",
-  "finished_utc": "2026-12-17T02:47:07.755Z",
-  "base_commit": "a941d739ac71da5653a4c709f6c7b88155382a01",
+  "started_utc": "2026-12-17T03:00:23.699Z",
+  "finished_utc": "2026-12-17T03:02:05.977Z",
+  "base_commit": "e61a2c975fe3f9bb237d7a2d696ef8cc7050354a",
   "disposition": "advance",
-  "priority": "Track A — static transverse mixed response on actual fluctuating Wilson exteriors",
-  "summary": "Proved an order-beta color-traced mixed response across neighboring retained columns on typical original exteriors, paying the signed score difference with actual plaquette moments and retaining the exact line conditional law.",
-  "verification": "Compact Haar conditional covariance and polarization with unchanged-law weighted moments; 12288 quaternion traces, 6144 signed score differences, 100 shared-line geometries and six Haar quadratures checked. Internal only.",
+  "priority": "Track B — positive-spectrum conditioning of the complete eleven-cut range map",
+  "summary": "Lifted the actual adjacent pair witness orthogonally to the entire exact eleven-cut kernel, giving a linearly growing multiplicity of exponentially small positive squared singular values in the equal-label family.",
+  "verification": "Hereditary matching exactness, spectator triangle orthogonality and min-max proof. Independent exact modular checks: 33 spectator fibers, 118 third-Casimir eigenvectors, 14300 triangle possibilities. Internal only.",
   "blockers": [
-    "Local static stiffness does not bound connected physical-scale transfer, the complete normalized stress trace or its inverse moment.",
-    "No common positive threshold or continuum existence proved."
+    "Full-map lower conditioning bound, sharp rate, extension to unequal labels and originality audit remain open.",
+    "This is kinematic and implies no physical energy threshold."
   ],
-  "next_step": "Pivot past all local transverse stiffness refinements to a connected interacting estimate or true magnetic spectral mechanism; manuscript priority audit can proceed separately.",
+  "next_step": "Return to Track A with a connected interacting source or genuine magnetic spectral mechanism, not another local transverse stiffness refinement.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-ambient-transverse-mixed-hessian.md",
-    "continuation/verify-wilson-ambient-transverse-mixed-hessian-2026-12-17.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-REDUCED-CONDITIONING-2026-12-17.md",
+    "continuation/manuscript-partial-color/verify-eleven-cut-reduced-conditioning-2026-12-17.mjs"
   ]
 }
