@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T18:00:43.522318Z",
-  "finished_utc": "2026-12-17T18:03:15.760Z",
-  "base_commit": "8a3772546b75384db2728f3ae6d30b23630a1a7d",
+  "started_utc": "2026-12-17T18:15:30.604Z",
+  "finished_utc": "2026-12-17T18:17:11.137Z",
+  "base_commit": "f7ea703c4367c44795e7da7172eb445af47749dc",
   "disposition": "advance",
-  "priority": "Track B B.2: adversarial onset check in the true literal multidegree",
-  "summary": "For every prime characteristic, prime-power cut exponents yield independent first-homology classes that survive in the full eleven-cut complex at the recomputed literal quarter cutoff. The balanced defect is at least q.",
-  "verification": "Frobenius Plücker cycles, literal full boundary chart, unit Pascal minor and 569,634 exact checks over 22 prime powers.",
+  "priority": "A1/D1",
+  "summary": "Band-pass exact physical Wilson chords reduce a finite-step upper bound to a positive operator on the retained neutral low band; an exact hidden state can depress both perturbed ground energies even with zero vacuum overlap.",
+  "verification": "Coercive form Schur proof and exact rational counterexample, with 338130 exact assertions passed. No independent external review or physical gap claim.",
   "blockers": [
-    "No characteristic-zero defect; exhaustive originality work remains open.",
-    "No claim about physical transfer energies, threshold, or mass gap."
+    "Actual relative low-block source bound at inverse-fifth scale",
+    "Physical stress normalization and limit bridge"
   ],
-  "next_step": "Keep the proof's characteristic-zero and finite-minor scopes explicit. Return to the physical source-selective estimate; next Track B review should consolidate the proved interfaces rather than extending the cutoff.",
+  "next_step": "Test a Wilson-specific upper form estimate for the retained neutral block S−bL; pivot away from energy chords if it only re-encodes uncontrolled low-band propagation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-LITERAL-ONSET-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-frobenius-literal-onset-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-filtered-chord-low-block.md",
+    "continuation/verify-wilson-filtered-chord-low-block-2026-12-17.mjs"
   ]
 }
