@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T03:15:17.115Z",
-  "finished_utc": "2026-12-17T03:16:52.347Z",
-  "base_commit": "f743dba533f5ee8b19de05961070522e5d378451",
-  "disposition": "falsified",
-  "priority": "Track A — connected signed response under complete checkerboard resampling",
-  "summary": "In the exact gauge-invariant Maxwell polarization, proved both conditional block precisions massive while complete sweep relaxation stays diffusive and the signed retained plaquette covariance has a positive m^-3 tail.",
-  "verification": "Exact Fourier Schur projection and Gibbs stationarity, infrared scaling and Wick calculation; independently checked 1404928 Fourier modes and five signed covariance scales. Internal only.",
+  "started_utc": "2026-12-17T03:29:53.696Z",
+  "finished_utc": "2026-12-17T03:34:23.557Z",
+  "base_commit": "8eb7f2de3d72c20ec7b1accc95ec501b681f9267",
+  "disposition": "advance",
+  "priority": "Track A — actual physical magnetic dynamics of the remaining six-link edge multiplicity",
+  "summary": "Computed the missing four-copy quadratic block with exact compact Haar overlaps and per-link Casimir costs, completing the positive internal signed frequency exclusion in the genuine controlled edge group.",
+  "verification": "Exact finite SU(2) angular quadrature for 22 on-site witnesses, contact counts, determinant and cofactor separation, 1023 phase checks and existing true-band polar remainder. Internal only.",
   "blockers": [
-    "The proposed generic iterative-resampling mechanism cannot establish an ambient gap; actual interacting Wilson signed source dynamics remain unpaid.",
-    "Auxiliary sweep time is not physical time and the stress inverse moment is not closed."
+    "The exclusion is restricted to one true band, edge momenta and controlled strongly electric couplings.",
+    "Complete normalized low physical source weight, inverse-5/2 moment, common gap and continuum limit remain open."
   ],
-  "next_step": "Pivot to actual physical magnetic spectral/source comparison or a Wilson-specific interaction mechanism that fails this comparator.",
+  "next_step": "Use this exact physical edge result as a control and return to a momentum-uniform or source-weighted physical estimate, not more isolated edge coefficients.",
   "evidence_paths": [
-    "continuation/2026-12-17-maxwell-checkerboard-signed-sweep.md",
-    "continuation/verify-maxwell-checkerboard-signed-sweep-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-six-link-full-edge-exclusion.md",
+    "continuation/verify-wilson-six-link-full-edge-exclusion-2026-12-17.mjs"
   ]
 }
