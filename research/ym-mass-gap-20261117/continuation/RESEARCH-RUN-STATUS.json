@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T16:30:23.604424Z",
-  "finished_utc": "2026-12-17T16:32:25.577Z",
-  "base_commit": "dbc00b98dc4f0d014ebcb0f2b1e493e57153ecd0",
+  "started_utc": "2026-12-17T16:45:12.661753Z",
+  "finished_utc": "2026-12-17T16:47:08.585Z",
+  "base_commit": "5c95f29588e277c06a965948ce33d5d0ac646553",
   "disposition": "advance",
-  "priority": "Track A A2/D1: fixed-frequency comparison with the actual weak-Wilson force clock",
-  "summary": "For the original normalized homogeneous positive-frequency source, a local compact truncation gives a box-independent weak-coupling propagation speed and the original first moment pays the real-time tail without a causal-ball volume factor.",
-  "verification": "Bounded Duhamel with the common all-spin Casimir, explicit kernel integration, 5,704 exact checks; Maxwell and gapless spectral controls preserved.",
+  "priority": "Track A A1/D1: complete signed Wilson source at fixed period on a specified weak log-coupling interval",
+  "summary": "An exact pressure curvature identity bounds the coupling-integrated strictly positive inverse-first moment including all common thermal energies, plus a separate static variance. The low-band weight is O(frequency) after the declared average.",
+  "verification": "Original H_x = V−T and H_xx = H, positive spectral Duhamel and compact vacuum differentiation; 4,944 exact checks and a narrowing avoided-crossing control with nonzero hard moments.",
   "blockers": [
-    "The physical reduced-state discrepancy and absolute low-frequency weight remain unbounded.",
-    "No finite-step isotropic transfer calibration, inverse-5/2 moment, or dense physical gap."
+    "No concentration bound at the actual coupling; a generic promotion from the integrated result is false.",
+    "Physical calibration, normalized inverse fifth and common positive threshold remain unresolved."
   ],
-  "next_step": "Target the actual normalized local discrepancy at fixed resolution or a Wilson-specific upper bound on low positive-frequency weight; do not continue improving the proven deterministic time cutoff by itself.",
+  "next_step": "To avoid repeating coupling averages, test a Wilson-specific concentration estimate or an absolute band estimate at the prescribed weak path; preserve the Track B review lane.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-force-cone-rest-cooling.md",
-    "continuation/verify-wilson-force-cone-rest-cooling-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-fixed-period-coupling-susceptibility.md",
+    "continuation/verify-wilson-fixed-period-coupling-susceptibility-2026-12-17.mjs"
   ]
 }
