@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T14:44:48.188082+00:00",
-  "finished_utc": "2026-12-17T14:47:34.095Z",
-  "base_commit": "dea088a3f4538e483fe4af505cd1a31299b88a0b",
+  "started_utc": "2026-12-17T14:59:57.468750+00:00",
+  "finished_utc": "2026-12-17T15:01:38.019Z",
+  "base_commit": "82c3d807b49c6254297e3aa267a0685b3868b28d",
   "disposition": "falsified",
-  "priority": "Track A C/D1: coherent magnetic virial at physical scale",
-  "summary": "Exact compact transverse Wilson waves falsify uniform pointwise relative magnetic coercivity for bounded, physically shrinking, smooth gauge-equivariant dilation stencils. The relative response is at most the squared wave number times the stencil second moment, sharply.",
-  "verification": "Analytic gauge-ramp zero sum, compact Hessian and real Fourier pairing; 35592 exact checks. Maxwell negative control; no external review.",
+  "priority": "Track A C/D1: symmetric coherent magnetic lowering versus electric form",
+  "summary": "Any smooth gauge- and translation-equivariant flat-fixed compact deformation with symmetric coherent-frequency magnetic ratio m has symmetric direct/inverse electric cost at least 1/m on Gauss-singlet test functions. Nonlocality and Jacobian correction cannot buy uniformly inexpensive lowering.",
+  "verification": "Original Wilson Hessian plus invariant high-phase Gauss-singlet probes, weighted pullback and reciprocal matrix identity; 73,435 exact checks including 478 nonnormal lowering configurations. Maxwell control; internal only.",
   "blockers": [
-    "Ground-law-weighted coherent dynamics and exterior-mean covariance remain unpaid.",
-    "The normalized inverse-fifth frequency moment and common gap remain open."
+    "No control on the actual low transfer band or ambient exterior means.",
+    "Inverse-fifth frequency spectral moment, scalar threshold and common mass gap remain open."
   ],
-  "next_step": "Pivot to an interacting source-weighted connected bound or a correlated-frame estimate with explicit kinetic cost at fixed physical resolution.",
+  "next_step": "Pivot from uniform deterministic virial shortcuts to unchanged connected magnetic dynamics or a low-band source-weighted bound; next preserve Track B priority review.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-local-gauge-virial-obstruction.md",
-    "continuation/verify-wilson-local-gauge-virial-obstruction-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-reciprocal-virial-debit.md",
+    "continuation/verify-wilson-reciprocal-virial-debit-2026-12-17.mjs"
   ]
 }
