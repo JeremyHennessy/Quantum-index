@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T06:30:42.546522+00:00",
-  "finished_utc": "2026-12-17T06:32:55.973Z",
-  "base_commit": "2d8366f9317668fef455db1ac80077e082d692c5",
-  "disposition": "falsified",
-  "priority": "Track A D1 — Actual Wilson subharmonic thermal debit",
-  "summary": "Derived the exact leading inverse-fifth contribution of the established E=48 Wilson transition and proved the complete three-harmonic estimator asymptotically misses it, even up to critical logarithmic cooling on the scoped electric path.",
-  "verification": "Physical subcluster/Gibbs asymptotic, full source f-sum and independent known strong-electric calibration, plus 4,705 scalar checks.",
+  "started_utc": "2026-12-17T06:45:26.875808+00:00",
+  "finished_utc": "2026-12-17T06:46:49.279Z",
+  "base_commit": "9530f3bea229d115e4c09e1a2e9f852643904372",
+  "disposition": "advance",
+  "priority": "Track A D1 — Local fixed-frequency Wilson vacuum comparison",
+  "summary": "Proved a fixed-resolution causal-ball comparison for the complete homogeneous ordered-time source, bypassing inverse-frequency amplification of thermal subharmonics without dropping them from the measured spectrum.",
+  "verification": "Exact partial fractions and original commutator formula, finite-range locality with onsite Casimirs, Wilson thermal line and log-gapless controls; 9,407 scalar checks.",
   "blockers": [
-    "No normalized source estimate at weak physical refinement.",
-    "Above-first-harmonic readout is valid but does not bound the unmeasured band; mass gap remains open."
+    "No uniform estimate for the complete normalized readout in weak physical refinement.",
+    "No actual source-weighted local Gibbs/vacuum control at physical causal-ball scales."
   ],
-  "next_step": "Do not infer low-tail control from frequency readout. Investigate a Wilson-specific, source-local bound for common thermal energies in the physical path.",
+  "next_step": "Test the actual Wilson local discrepancy or an absolute normalized fixed-resolution readout bound; do not infer either from the filter or return to the unrestricted thermal inverse moment.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-subharmonic-thermal-debit.md",
-    "continuation/verify-wilson-subharmonic-thermal-debit-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-fixed-frequency-local-certificate.md",
+    "continuation/verify-wilson-fixed-frequency-local-certificate-2026-12-17.mjs"
   ]
 }
