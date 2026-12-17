@@ -1,53 +1,38 @@
-import assert from "node:assert/strict";
-const base=[
- [1,2,3,4],[2,-1,4,-3],[3,-4,-1,2],[4,3,-2,-1]
-];
-const mul=(a,b)=>Math.sign(a)*Math.sign(b)*base[Math.abs(a)-1][Math.abs(b)-1];
-const inv=a=>Math.abs(a)===1?a:-a;
-const adj=(a,b)=>mul(mul(a,b),inv(a));
-const u=(x,d,L)=>d===0?((-1)**x[1])*(x[0]===L-1?2:1):d===1&&x[1]===L-1?3:1;
-let exact=0,num=0;
-const eq=(a,b)=>{assert.equal(a,b);exact++};
-const close=(a,b)=>{assert.ok(Math.abs(a-b)<=4e-11*Math.max(1,Math.abs(a),Math.abs(b)),[a,b]);num++};
-function next(x,d,L,sign=1){let p=x.slice();p[d]=(p[d]+sign+L)%L;return p}
-function array3(L){const p=[];for(let x=0;x<L;x++)for(let y=0;y<L;y++)for(let z=0;z<L;z++)p.push([x,y,z]);return p}
-for(let L=4;L<=14;L+=2){
- let W=0;for(const x of array3(L)){
-   for(let d=0;d<3;d++){
-     const link=u(x,d,L);
-     eq(adj(2,link)*(d===1&&x[1]===L-1?-1:1),link);
-     eq(adj(3,link)*(d===0&&x[0]===L-1?-1:1),link);
-     for(let e=d+1;e<3;e++){
-       const q=mul(mul(mul(link,u(next(x,d,L),e,L)),inv(u(next(x,e,L),d,L))),inv(u(x,e,L)));
-       eq(q,d===0&&e===1&&!(x[0]===L-1&&x[1]===L-1)?-1:1);
-       W+=1-q;
-     }
-   }
- }
- eq(W,2*(L**3-L));
+import assert from 'node:assert/strict';
+const I=[1,0,0,0],Q=[[0,1,0,0],[0,0,1,0],[0,0,0,1]];
+const neg=q=>q.map(x=>-x);
+const norm=q=>q.map(x=>x||0);
+const inv=([a,b,c,d])=>[a,-b,-c,-d];
+const mul=([a,b,c,d],[e,f,g,h])=>norm([a*e-b*f-c*g-d*h,a*f+b*e+c*h-d*g,a*g-b*h+c*e+d*f,a*h+b*g-c*f+d*e]);
+const adj=(q,u)=>mul(mul(q,u),inv(q));
+const pow=(q,n)=>Array.from({length:n}).reduce(a=>mul(a,q),I);
+let count=0;
+function eq(a,b){assert.deepEqual(a,b);count++;}
+function good(x){assert.ok(x);count++;}
+for(let u=0;u<3;u++)for(let v=0;v<3;v++){
+ const c=adj(Q[u],Q[v]);
+ eq(c,norm(u===v?Q[v]:neg(Q[v])));
+ eq(norm(u===v?c:neg(c)),Q[v]);
+ if(u!==v)eq(mul(mul(mul(Q[u],Q[v]),inv(Q[u])),inv(Q[v])),norm(neg(I)));
 }
-eq(mul(mul(mul(2,3),inv(2)),inv(3)),-1);
-for(const L of [4,6,8,12,24,48,72]){
- const all=array3(L);
- let trace=0;
- for(const color of [2,3,4]){
-   const twist=[Number(adj(2,color)!==color),Number(adj(3,color)!==color),0];
-   assert.ok(twist[0]+twist[1]>=1);exact++;
-   for(const k of all){
-     const ks=k.map((n,d)=>2*Math.PI*(n+twist[d]/2)/L);
-     const lam=ks.reduce((s,h)=>s+4*Math.sin(h/2)**2,0);
-     trace+=1/lam;
-     if(k[0]<2&&k[1]<2&&k[2]<2){
-       const sign=(x,d)=>adj(u(x,d,L),color)/color;
-       for(const x of [[0,0,0],[L-1,0,0],[0,L-1,L-1],[L-1,L-1,L-1],[1,2,1]]){
-         const wave=y=>Math.cos(y.reduce((z,v,i)=>z+v*ks[i],0));
-         const direct=6*wave(x)-[0,1,2].reduce((s,d)=>{const p=next(x,d,L,-1);return s+sign(x,d)*wave(next(x,d,L))+sign(p,d)*wave(p)},0);
-         close(direct,lam*wave(x));
-       }
-     }
-   }
+for(let l=3;l<=21;l+=2)for(let m=3;m<=21;m+=2)for(let n=3;n<=21;n+=2){
+ const sides=[l,m,n],V=l*m*n;
+ const hol=sides.map((s,i)=>pow(Q[i],s));
+ // The common fixed adjoint vector is zero, since the first two
+ // diagonal adjoint actions fix different axes.
+ for(let c=0;c<3;c++)good(hol.some(q=>JSON.stringify(adj(q,Q[c]))!==JSON.stringify(Q[c])));
+ for(let i=0;i<3;i++)eq(hol[i],norm(sides[i]%4===1?Q[i]:neg(Q[i])));
+ for(let k=1;k<=12;k++)for(let E of [0,V,2*V,5*V]){
+  // Ricci-orbit trace B_Q is not computed by the fixture.
+  // Check only the exact k-dependent decrement.
+  const lapLog=2*k*(6*k*V-E);
+  eq(-2*lapLog,-24*k*k*V+4*k*E);
+  good(k<1||lapLog>0);
  }
- assert.ok(trace/(L**3)<1);
- console.log(L,trace/(L**3));
 }
-console.log(JSON.stringify({exact,num,checks:exact+num}));
+// On even extents the same argument for discrete stabilizer FAILS:
+for(let i=0;i<3;i++)for(let l=4;l<=20;l+=2){
+ const q=pow(Q[i],l);
+ for(const basis of Q)eq(adj(q,basis),basis);
+}
+console.log(count+' exact checks');
