@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T19:45:35Z",
-  "finished_utc": "2026-12-17T19:47:26.529Z",
-  "base_commit": "334cc81ba7df8b081d44ab5172a8977ef61cdbc3",
+  "started_utc": "2026-12-17T19:59:59Z",
+  "finished_utc": "2026-12-17T20:02:10.174Z",
+  "base_commit": "efc86336dd8957a29527c9e1596a0728208a8cec",
   "disposition": "advance",
-  "priority": "C/D1: local exceptional ground-law current with the retained exterior",
-  "summary": "A bounded exceptional Wilson patch suppresses its actual vacuum Hessian contribution between any two specified bounded stress packets, with original 1/V normalization and no ambient density assumption. The genuine interacting exterior is retained through the enlarged floor.",
-  "verification": "Analytic conditional floor, weighted heat, exact differentiated original eigenfunction equation, and localized form identity; 29,692 exact independent Laurent and minimum checks. No claim of spatial decay.",
+  "priority": "D1: actual vacuum source test and sharp neutral phase-space falsification",
+  "summary": "A direct volume-uniform local-to-rest upper bound for the original Wilson shell has a cubic causal-volume factor. Exact lattice Maxwell proves that this factor cannot be improved with locality and positivity alone, even for a true two-transverse-photon neutral scalar.",
+  "verification": "Original Wilson positive Gram plus force cone; independent Maxwell oscillator and Wick phase-space proof; 25,008 exact matrix and shell checks.",
   "blockers": [
-    "Coherent small-excess ordinary-density dynamics and the summed connected separated response remain unpaid.",
-    "The actual complete inverse-fifth moment and physical calibration remain open."
+    "No proof the actual local Wilson response gains over the Maxwell-scale exponent, nor genuine spatial cancellation beating the cubic cost.",
+    "No inverse fifth, physical calibration, continuum gap, or full finite-step isotropic comparison."
   ],
-  "next_step": "Seek an actual connected cancellation or summable spatial bound for the ordinary-field current, rather than strengthening an already exponential local exceptional bound.",
+  "next_step": "Seek a Wilson interaction estimate giving an actual extra diagonal gain, or a demonstrable connected cancellation across separated current packets.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-local-excess-stress-hessian-debit.md",
-    "continuation/verify-wilson-local-excess-stress-hessian-debit-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-diagonal-to-rest-maxwell-sharp.md",
+    "continuation/verify-wilson-diagonal-to-rest-maxwell-sharp-2026-12-17.mjs"
   ]
 }
