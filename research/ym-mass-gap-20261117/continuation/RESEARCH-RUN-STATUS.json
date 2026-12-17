@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T21:59:55.184399+00:00",
-  "finished_utc": "2026-12-17T22:03:13.658Z",
-  "base_commit": "7f4bf4cbbec3130b5d863a81634f2193bec5a9b4",
+  "started_utc": "2026-12-17T22:14:39.003738Z",
+  "finished_utc": "2026-12-17T22:16:27Z",
+  "base_commit": "6bcc00de928d797bc27354bf42ece5138c6a166b",
   "disposition": "advance",
-  "priority": "A1/D1: direct signed long-delay Wilson spatial-tail estimate; B2 reduced graph precedent",
-  "summary": "A signed positive Euclidean band test of the unchanged Wilson rest source has arbitrary-power absolute spatial omission beyond O(t log t log log t) in native vacuum units. The remaining interior is necessary in exact Maxwell. Reduced graph prime analysis gives zero on the invariant physical strand and cannot replace literal powered rank.",
-  "verification": "Sine transform, exact high-order stencil cancellations, actual all-distance Wilson force cone, transverse lattice Maxwell two-quantum bound, graph cut-set and invariant radical comparison. Independent integer fixture passed 1536 assertions.",
+  "priority": "A1/D1 and B2 priority audit",
+  "summary": "The actual one-link vacuum conditional floor allows a cubic inverse-fifth remainder while retaining the signed exterior source; graph ordinary/symbolic powers differ from the separately powered ideal in the first affected normal degree.",
+  "verification": "Analytic form, spectral and graph proofs; exact checker passed 12,838 arithmetic assertions. Not external review.",
   "blockers": [
-    "No interacting gain for the interior original normalized connected sum.",
-    "No qualified physical normalization/isotropic transfer/thermal limit or common gap. Manuscript priority remains unresolved."
+    "Joint retained exterior low-energy source; physical scaling, isotropic and thermal transfer; manuscript priority unresolved."
   ],
-  "next_step": "Use the original signed complete long-delay signal to target the surviving interior neutral response; don't optimize the now paid outer tail.",
+  "next_step": "Bound the signed retained stress combination in the unchanged Wilson vacuum; audit separately powered linear directions and off-chart torsion.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-long-delay-spatial-tail.md",
-    "continuation/verify-wilson-long-delay-spatial-tail-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-B2-REDUCED-GRAPH-PRIORITY-2026-12-17.md"
+    "continuation/2026-12-17-wilson-single-link-inverse-fifth-debit.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-ORDINARY-SYMBOLIC-POWER-MISMATCH-2026-12-17.md",
+    "continuation/verify-wilson-single-link-inverse-fifth-2026-12-17.mjs"
   ]
 }
