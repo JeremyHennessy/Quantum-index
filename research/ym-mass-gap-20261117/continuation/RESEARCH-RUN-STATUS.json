@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T14:29:58.902051+00:00",
-  "finished_utc": "2026-12-17T14:32:49.496Z",
-  "base_commit": "69509808b55ef89be4764c451358ae23737ee8bc",
-  "disposition": "advance",
-  "priority": "Track B: grade-specific originality and nonimplication",
-  "summary": "The actual B.2 triangle has nonzero stable-quotient first Koszul homology and a computed eventual invariant twist slope at fixed powers, even though its literal quarter strand is exact. This distinguishes published ambient and ideal-power results from the original calculation.",
-  "verification": "Characteristic-zero proof via the exact stable collision, classical Lefschetz and Serre/Hartogs; 8,752 independent exact normal-rank and degree-count assertions. No external referee.",
+  "started_utc": "2026-12-17T14:44:48.188082+00:00",
+  "finished_utc": "2026-12-17T14:47:34.095Z",
+  "base_commit": "dea088a3f4538e483fe4af505cd1a31299b88a0b",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: coherent magnetic virial at physical scale",
+  "summary": "Exact compact transverse Wilson waves falsify uniform pointwise relative magnetic coercivity for bounded, physically shrinking, smooth gauge-equivariant dilation stencils. The relative response is at most the squared wave number times the stencil second moment, sharply.",
+  "verification": "Analytic gauge-ramp zero sum, compact Hessian and real Fourier pairing; 35592 exact checks. Maxwell negative control; no external review.",
   "blockers": [
-    "Whole-theorem literature priority is unresolved; readiness B. Track A absolute low-energy physical stress remains unpaid."
+    "Ground-law-weighted coherent dynamics and exterior-mean covariance remain unpaid.",
+    "The normalized inverse-fifth frequency moment and common gap remain open."
   ],
-  "next_step": "Return to Track A: test an absolute low-band estimate for the retained unchanged physical Wilson magnetic source rather than another cutoff comparison.",
+  "next_step": "Pivot to an interacting source-weighted connected bound or a correlated-frame estimate with explicit kinetic cost at fixed physical resolution.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-STABLE-TRIANGLE-TWIST-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-stable-triangle-twist-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-local-gauge-virial-obstruction.md",
+    "continuation/verify-wilson-local-gauge-virial-obstruction-2026-12-17.mjs"
   ]
 }
