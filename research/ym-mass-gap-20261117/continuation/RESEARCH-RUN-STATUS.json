@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T18:15:30.604Z",
-  "finished_utc": "2026-12-17T18:17:11.137Z",
-  "base_commit": "f7ea703c4367c44795e7da7172eb445af47749dc",
-  "disposition": "advance",
+  "started_utc": "2026-12-17T18:30:04.738Z",
+  "finished_utc": "2026-12-17T18:32:23.190Z",
+  "base_commit": "6962b2d2ba574f7fd809a5241b8066a4915e92aa",
+  "disposition": "falsified",
   "priority": "A1/D1",
-  "summary": "Band-pass exact physical Wilson chords reduce a finite-step upper bound to a positive operator on the retained neutral low band; an exact hidden state can depress both perturbed ground energies even with zero vacuum overlap.",
-  "verification": "Coercive form Schur proof and exact rational counterexample, with 338130 exact assertions passed. No independent external review or physical gap claim.",
+  "summary": "An exact local connected comparator disproves curing filtered energy chords by spatial symmetry or any complete set of ordinary vacuum mark correlations alone. The retained neutral block has a nonzero source despite zero actual vacuum overlap in the target shell.",
+  "verification": "Analytic exact invariant-space and variational proof; 42224 exact assertions passed. Comparison is not a Wilson theorem or external review.",
   "blockers": [
-    "Actual relative low-block source bound at inverse-fifth scale",
-    "Physical stress normalization and limit bridge"
+    "Actual absolute low-frequency Wilson source weight",
+    "Physical stress normalization and prescribed limit order"
   ],
-  "next_step": "Test a Wilson-specific upper form estimate for the retained neutral block S−bL; pivot away from energy chords if it only re-encodes uncontrolled low-band propagation.",
+  "next_step": "Pivot to original vacuum-anchored signed Wilson source-current estimates; test an interacting local cancellation without estimating arbitrary hidden excited-to-excited states.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-filtered-chord-low-block.md",
-    "continuation/verify-wilson-filtered-chord-low-block-2026-12-17.mjs"
+    "continuation/2026-12-17-translation-invariant-dark-chord.md",
+    "continuation/verify-translation-invariant-dark-chord-2026-12-17.mjs"
   ]
 }
