@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T01:30:28.477Z",
-  "finished_utc": "2026-12-17T01:32:51.643Z",
-  "base_commit": "f1117b7c21f5061e8c11335f085882ae8c31211d",
+  "started_utc": "2026-12-17T01:45:02.520Z",
+  "finished_utc": "2026-12-17T01:46:54.577Z",
+  "base_commit": "d5b8cd998b076b2c4c38058808f3e10102098ff3",
   "disposition": "advance",
-  "priority": "Track A — conditional Wilson transmission with typical exteriors and correlated exceptions",
-  "summary": "Proved a fixed-physical-distance bound for actual uncapped, exterior-conditioned line covariance using a two-end compact cap comparison and nonindependent bad-window payment. The retaining exterior means are not bounded.",
-  "verification": "Analytic Hessian, Neumann, heat-bath and conditional TV bounds; checked constants, 28512 nonoverlapping window-witness occurrences, and dependent product expansion. Internal only.",
+  "priority": "Track A — finite retained Wilson response after actual lattice line elimination",
+  "summary": "Bounded the finite mixed log-odds of two distant retained rotations and localized the actual signed exterior means to disjoint collars at fixed physical separation, preserving the ambient covariance between those collars.",
+  "verification": "Exact checkerboard conditional factorization, two-end uniform covariance and nonindependent marked bad-window averaging; checked 368448 incident plaquettes, 71616 score links and 12280 window deletion cases.",
   "blockers": [
-    "Typical retained exterior means and full kinetic-plus-magnetic stress at fixed physical separation remain uncontrolled.",
-    "No inverse-5/2 moment, dense positive threshold or continuum existence proved."
+    "Connected correlations of the disjoint retained collars through transverse cuts and the complete normalized stress remain unpaid.",
+    "No inverse-5/2 moment, positivity threshold or continuum existence proved."
   ],
-  "next_step": "Use the exact original source on a geometry exposing retained exterior means; do not optimize line conditional decay again.",
+  "next_step": "Attack the connected retained collar covariance across transverse cuts; next manuscript batch can proceed independently of this unresolved physics.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-typical-line-annealed-contraction.md",
-    "continuation/verify-wilson-typical-line-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-retained-line-finite-response.md",
+    "continuation/verify-wilson-retained-line-finite-response-2026-12-17.mjs"
   ]
 }
