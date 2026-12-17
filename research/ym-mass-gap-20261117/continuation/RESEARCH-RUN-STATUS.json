@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T20:44:28.192148+00:00",
-  "finished_utc": "2026-12-17T20:46:32.698Z",
-  "base_commit": "a5a3f6a969bab46638b3885ff2e243976af9c4bb",
-  "disposition": "falsified",
-  "priority": "C/D1: leading collar and connected ordinary scalar; Track B global-vs-chart prior art",
-  "summary": "Exact positive reversible comparator shows a coercive rare collar can transmit its original unmodified source into an arbitrarily low physical band; either constructive or destructive interference persists at rest after volume normalization. Arrangement Hilbert series do not determine the literal global B.2 strand.",
-  "verification": "Exact Dirichlet compression, positive generator and spectral decomposition, independent entry-scaled rational matrix check (208896 assertions), extensive and log-soft controls; checked Ardila–Postnikov Theorems 4.17 and 6.8 against verified literal onset.",
+  "started_utc": "2026-12-17T21:00:06.281265+00:00",
+  "finished_utc": "2026-12-17T21:03:10.386Z",
+  "base_commit": "ced400d53c45b6692e54ed8a32cb4a467c6e46ab",
+  "disposition": "advance",
+  "priority": "C/D1: genuine volume-uniform exceptional-collar current; Track B inverse-system priority scope",
+  "summary": "An exact Wilson vacuum collar split pays the extensive weighted divergence without bounding individual spatial correlations: inverse first for the leading divergence and inverse fifth for the propagated third divergence. The drift still carries the possible soft weight. Classical fat-point apolar duality does not directly identify the literal determinant strand.",
+  "verification": "Original ground form, finite incidence of link gradients and duality on real spectral truncations; 15624 independent polynomial and reversible-edge assertions. Checked linear-power comparison against original Emsalem–Iarrobino paper and exact first-onset rank.",
   "blockers": [
-    "No Wilson-specific estimate on the joint signed low projection or its retained exterior means.",
-    "No complete inverse fifth, physical transfer calibration, dense threshold or worldwide manuscript priority determination."
+    "Whole ordinary-minus-drift trace and correlated exterior means not controlled.",
+    "Fixed regulator vacuum only; no complete inverse fifth, common thermal estimate or dense threshold. Manuscript priority unresolved."
   ],
-  "next_step": "Use Wilson dynamics to bound the actual joint ordinary-minus-leading-collar source in the soft band; pivot away from generic local rarity/floor bounds.",
+  "next_step": "Test a genuine Wilson-specific estimate for the jointly signed ordinary source and collar drift; no further derivative orders on the same divergence.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-rare-collar-soft-band-control.md",
-    "continuation/verify-wilson-rare-collar-soft-band-control-2026-12-17.mjs",
-    "continuation/manuscript-partial-color/PAPER-II-B2-ZONOTOPAL-POWER-IDEAL-COMPARISON-2026-12-17.md"
+    "continuation/2026-12-17-wilson-extensive-collar-divergence.md",
+    "continuation/verify-wilson-extensive-collar-divergence-2026-12-17.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-FAT-POINT-DUALITY-SCOPE-2026-12-17.md"
   ]
 }

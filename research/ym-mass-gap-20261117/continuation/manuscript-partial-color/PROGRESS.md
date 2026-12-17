@@ -1,5 +1,7 @@
 # Track B progress (core freeze)
 
+**December 17 — fat-point duality scope.** [Comparison](PAPER-II-FAT-POINT-DUALITY-SCOPE-2026-12-17.md) identifies elementary Fischer adjoint duality as standard and proves the actual bilinear determinant symbol is not a point/linear-power symbol under coordinate change. The global cut rank still requires literal moving-grade analysis, not a chart Hilbert series. Readiness B.
+
 **December 17 — arrangement power-ideal check.** [Exact comparison](PAPER-II-B2-ZONOTOPAL-POWER-IDEAL-COMPARISON-2026-12-17.md) distinguishes the known linear arrangement Hilbert-series theorem from the bilinear literal global strand. Even a successful chart correspondence cannot see the verified 90 singular-center classes in the first onset. Readiness B; no priority or frozen-manuscript change.
 
 **December 17 afternoon — consolidated B.2 internal referee delivered.** [Proof-interface ledger](PAPER-II-B2-CONSOLIDATED-INTERFACE-REFEREE-2026-12-17.md) supports the complete analytic/finite/hereditary/character handoff; fresh recorded 42 analytic origin blocks, 2,993 columns, 20,402 rows, 2,021,089 entries and 7,506,201 interface assertions. The existing 37 weighted and 40 full-chain certificates remain cited dependencies, not freshly replayed complete differentials. Custodian reran 390-grade asymmetric quotient fixture (129 inactive and 104 nonzero, 1,170 weights). Move to targeted priority comparison against genuinely separately powered multigraded minor resolutions; readiness B, no external or worldwide priority clearance.
