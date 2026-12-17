@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T17:30:22.928883Z",
-  "finished_utc": "2026-12-17T17:32:19.545Z",
-  "base_commit": "ea6068536a99475f4eea4513f433dc69fef24863",
-  "disposition": "advance",
-  "priority": "Track A A1/D1: source-local test for the original Wilson vacuum shell",
-  "summary": "A spatial plateau and the actual force cone bound the unchanged rest shell by four correlated local packets. Exact ground-energy chord inequalities on those packets eliminate the total box volume debit.",
-  "verification": "Finite-time positive spectral filter, exact signed overlap identity, original compact form coercivity, and 74,022 integer checks including signed periodic correlations.",
+  "started_utc": "2026-12-17T17:45:10.030393Z",
+  "finished_utc": "2026-12-17T17:46:53.939Z",
+  "base_commit": "0195dee99d02106982d79b22b6f01b3e489c2a5b",
+  "disposition": "falsified",
+  "priority": "Track A A1/D1: test raw local ground-energy chord as the small-frequency payment",
+  "summary": "Local Haar and twice-commuted forms give a bounded-window signal for every raw Wilson magnetic packet. It forces each of the four positive raw chord costs to be at least order of the target frequency, regardless of step size. The true source shell may be much smaller.",
+  "verification": "Actual original-vacuum mask estimates and variational resolvent; 27,993 exact support and inequality checks. Does not use a toy-model failure as the actual Wilson premise.",
   "blockers": [
-    "No bound on the four exact local ground-energy chords at required physical precision.",
-    "No normalized inverse fifth, finite-step isotropic calibration, or dense positive threshold."
+    "The raw local chord route cannot supply inverse-fifth summability through its positive majorant.",
+    "A directly source-selective packet bound and physical transfer calibration remain open."
   ],
-  "next_step": "Pay actual local energy changes under fixed physical block perturbations, or find a direct interacting packet estimate at the required resolution. Keep the ambient state unchanged.",
+  "next_step": "Keep the compact-time four-packet bridge and work on an actual frequency-selective perturbation or independently paid signed dynamical term. Preserve Track B review schedule.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-local-box-chord-shell.md",
-    "continuation/verify-wilson-local-box-chord-shell-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-raw-local-chord-floor.md",
+    "continuation/verify-wilson-raw-local-chord-floor-2026-12-17.mjs"
   ]
 }
