@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T07:15:31.787329+00:00",
-  "finished_utc": "2026-12-17T07:17:11.093Z",
-  "base_commit": "8460fdb32abab42bd669661a2c23ea848d8f34be",
-  "disposition": "advance",
-  "priority": "Track A D1 — Absolute weak Wilson fixed-resolution response and high-difference bound",
-  "summary": "Bounded the physical Gauss f-sum of the full ordered-time rest mark by the original energy density using the exact compact link gradient. This controls large differences uniformly in lattice units at weak coupling.",
-  "verification": "Literal Laplacian sum rule, finite Gauss heat-trace energy form, 51,437 quaternion and kernel checks, and gapless inverse-fifth control.",
+  "started_utc": "2026-12-17T07:30:34.487355+00:00",
+  "finished_utc": "2026-12-17T07:32:23.894Z",
+  "base_commit": "3924b60c9103d5887a1d78ba1eaa8e893ed6fa91",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — Actual Wilson ground-law pointwise curvature obstruction",
+  "summary": "Used the true compact Wilson ground equation at a center flux to exhibit a curvature direction bounded above by 1/κ−2κ/9 for the original ground-state diffusion.",
+  "verification": "Exact primitive flux, gauge fixed-vector proof, Bochner identity, 423,360 plaquette signs and 6,474 curvature checks.",
   "blockers": [
-    "No uniform bound as frequency decreases; the available estimate grows as r^-6.",
-    "No independent weak physical normalization/refinement or long-range source comparison."
+    "Full-space pointwise method fails; no conclusion for the gauge quotient or a physical spectral threshold.",
+    "A weighted source-specific estimate controlling exceptional and neutral configurations remains unpaid."
   ],
-  "next_step": "Seek source-weighted low-frequency dynamics beyond the first-moment bound, keeping the UV tail separate and the original exterior contribution intact.",
+  "next_step": "Do not try to prove uniform pointwise curvature upstairs; test a source-weighted integrated ground-law inequality or a different original spectral mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-weak-rest-fsum.md",
-    "continuation/verify-wilson-weak-rest-fsum-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-ground-curvature-flux.md",
+    "continuation/verify-wilson-ground-curvature-flux-2026-12-17.mjs"
   ]
 }
