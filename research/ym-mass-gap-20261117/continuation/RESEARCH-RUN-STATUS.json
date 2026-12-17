@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T08:45:31.615935+00:00",
-  "finished_utc": "2026-12-17T08:47:03.526Z",
-  "base_commit": "7b78aa2c257980c1d57ed600ef54766e734d399d",
+  "started_utc": "2026-12-17T09:00:10.803503+00:00",
+  "finished_utc": "2026-12-17T09:02:05.697Z",
+  "base_commit": "ea0b7cb5fb7165e9f57776ede0814aaab048b95a",
   "disposition": "advance",
-  "priority": "Track A C/D1 — collective Wilson exceptional screening and coherent remainder",
-  "summary": "A bounded-overlap quantum exterior-floor argument excludes dense link misalignment on the whole low band with a block-size exponent; exact uniform compact flux can evade all the local excess tests.",
-  "verification": "26743 checks: periodic conflict geometry, Abelian flux, collective clip and heat exponent; internal form/heat proof and actual flux countercheck.",
+  "priority": "Track A C/D1 — coherent Wilson block control beyond one-link optima",
+  "summary": "Six noncommuting compact link variations lower the exact aligned strong flux by at least 13/128; a many-block exterior-floor estimate screens positive density of fixed strong-flux neighborhoods in the full low band.",
+  "verification": "7501 checks of exact periodic Wilson action, six-link lowering and axial spectrum; exact finite-amplitude trace identities and normalized exterior trial/heat proof.",
   "blockers": [
-    "Correlated conditional optima are not controlled, even when all link misalignments are zero.",
-    "No absolute normalized low-frequency stress bound or continuum mass gap."
+    "The short transverse mode fails for small flux; no physical-scale coherent or exterior-mean estimate.",
+    "No normalized infrared stress moment or continuum gap."
   ],
-  "next_step": "Pivot from excess-only screening to estimating the retained exact conditional optimum or its signed source propagation.",
+  "next_step": "Test a genuinely transverse extended mode or finite-amplitude conditioned block minimum, not a longer axial column.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-collective-exceptional-screen.md",
-    "continuation/verify-wilson-collective-exceptional-screen-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-six-link-coherent-flux-screen.md",
+    "continuation/verify-wilson-six-link-coherent-flux-2026-12-17.mjs"
   ]
 }
