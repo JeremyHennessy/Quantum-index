@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T07:30:34.487355+00:00",
-  "finished_utc": "2026-12-17T07:32:23.894Z",
-  "base_commit": "3924b60c9103d5887a1d78ba1eaa8e893ed6fa91",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 — Actual Wilson ground-law pointwise curvature obstruction",
-  "summary": "Used the true compact Wilson ground equation at a center flux to exhibit a curvature direction bounded above by 1/κ−2κ/9 for the original ground-state diffusion.",
-  "verification": "Exact primitive flux, gauge fixed-vector proof, Bochner identity, 423,360 plaquette signs and 6,474 curvature checks.",
+  "started_utc": "2026-12-17T07:45:09.368431+00:00",
+  "finished_utc": "2026-12-17T07:46:49.638Z",
+  "base_commit": "bcedae0c799352093346827125b5a1843448b2a6",
+  "disposition": "advance",
+  "priority": "Track A D1 — volume-uniform actual Wilson third energy moment",
+  "summary": "The local second transport derivative bounds the full rest third moment by the original energy density, improving the lattice ultraviolet inverse-fifth tail to Λ^-8.",
+  "verification": "Analytic local form and domain check; 6,048 independent exact Laurent operator comparisons; log-soft and gapped spectator controls.",
   "blockers": [
-    "Full-space pointwise method fails; no conclusion for the gauge quotient or a physical spectral threshold.",
-    "A weighted source-specific estimate controlling exceptional and neutral configurations remains unpaid."
+    "No low-frequency neutral source suppression or physical-scale calibration.",
+    "Inverse-5/2 stress moment and common threshold remain open."
   ],
-  "next_step": "Do not try to prove uniform pointwise curvature upstairs; test a source-weighted integrated ground-law inequality or a different original spectral mechanism.",
+  "next_step": "Seek original-law low-frequency source suppression without increasing positive moments.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-ground-curvature-flux.md",
-    "continuation/verify-wilson-ground-curvature-flux-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-rest-third-moment.md",
+    "continuation/verify-wilson-rest-third-moment-2026-12-17.mjs"
   ]
 }
