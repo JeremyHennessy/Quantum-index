@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T12:00:37.135094+00:00",
-  "finished_utc": "2026-12-17T12:02:53.320Z",
-  "base_commit": "613aea0aad16dd8875bb96f3b38eae9cab51c157",
+  "started_utc": "2026-12-17T12:15:31.108702+00:00",
+  "finished_utc": "2026-12-17T12:18:29.174Z",
+  "base_commit": "f0bb961f348242076d4b85486d3989d8e43e2c03",
   "disposition": "advance",
-  "priority": "Track A D1 — actual weak Wilson strictly dynamic source lower bound",
-  "summary": "True physical positive-frequency first moment of the unchanged full signed rest mark is bounded below uniformly in volume and weak coupling in cold lattice units. The known third-moment upper bound locates nonzero dynamical weight below a finite lattice frequency without assuming a gap.",
-  "verification": "Exact compact product-Haar integration by parts in the actual physical Gibbs/vacuum state; 13227 independent quaternion, Haar and spectral assertions. Internal only.",
+  "priority": "Track A D1 — certified finite-harmonic source window",
+  "summary": "A contact-free finite original-period harmonic bracket encloses the complete soft-transition norm with algebraic accuracy, polynomial precision cost and exponential hard-frequency rejection. The result does not establish intrinsic soft-frequency suppression.",
+  "verification": "Exact positive scalar tail/Taylor bound, Matsubara partial fractions and full Gibbs spectral identity; 17914 independent source-kernel assertions. Reconciled concurrent custodian guide/manuscript progress updates without changing them. Internal only.",
   "blockers": [
-    "No upper bound on the small positive-frequency share, fixed physical normalization, stationary/dynamic split of exterior means or inverse-5/2 moment."
+    "The exact 4D source upper bound as the window shrinks, native-spacing error, genuinely dynamic retained exterior means, continuum normalization and inverse-5/2 summability remain open."
   ],
-  "next_step": "Estimate the share of the original active source at parametrically small true frequencies; no additional integrated-moment optimization.",
+  "next_step": "Seek an actual original-law upper bound or adverse control in the shrinking soft window certified here; do not infer inverse moments from finite-frequency resolution.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-rest-dynamic-lower.md",
-    "continuation/verify-wilson-rest-dynamic-lower-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-midpoint-finite-harmonic-enclosure.md",
+    "continuation/verify-wilson-midpoint-finite-harmonic-enclosure-2026-12-17.mjs"
   ]
 }
