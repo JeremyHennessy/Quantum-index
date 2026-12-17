@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T03:00:23.699Z",
-  "finished_utc": "2026-12-17T03:02:05.977Z",
-  "base_commit": "e61a2c975fe3f9bb237d7a2d696ef8cc7050354a",
-  "disposition": "advance",
-  "priority": "Track B — positive-spectrum conditioning of the complete eleven-cut range map",
-  "summary": "Lifted the actual adjacent pair witness orthogonally to the entire exact eleven-cut kernel, giving a linearly growing multiplicity of exponentially small positive squared singular values in the equal-label family.",
-  "verification": "Hereditary matching exactness, spectator triangle orthogonality and min-max proof. Independent exact modular checks: 33 spectator fibers, 118 third-Casimir eigenvectors, 14300 triangle possibilities. Internal only.",
+  "started_utc": "2026-12-17T03:15:17.115Z",
+  "finished_utc": "2026-12-17T03:16:52.347Z",
+  "base_commit": "f743dba533f5ee8b19de05961070522e5d378451",
+  "disposition": "falsified",
+  "priority": "Track A — connected signed response under complete checkerboard resampling",
+  "summary": "In the exact gauge-invariant Maxwell polarization, proved both conditional block precisions massive while complete sweep relaxation stays diffusive and the signed retained plaquette covariance has a positive m^-3 tail.",
+  "verification": "Exact Fourier Schur projection and Gibbs stationarity, infrared scaling and Wick calculation; independently checked 1404928 Fourier modes and five signed covariance scales. Internal only.",
   "blockers": [
-    "Full-map lower conditioning bound, sharp rate, extension to unequal labels and originality audit remain open.",
-    "This is kinematic and implies no physical energy threshold."
+    "The proposed generic iterative-resampling mechanism cannot establish an ambient gap; actual interacting Wilson signed source dynamics remain unpaid.",
+    "Auxiliary sweep time is not physical time and the stress inverse moment is not closed."
   ],
-  "next_step": "Return to Track A with a connected interacting source or genuine magnetic spectral mechanism, not another local transverse stiffness refinement.",
+  "next_step": "Pivot to actual physical magnetic spectral/source comparison or a Wilson-specific interaction mechanism that fails this comparator.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ELEVEN-CUT-REDUCED-CONDITIONING-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-eleven-cut-reduced-conditioning-2026-12-17.mjs"
+    "continuation/2026-12-17-maxwell-checkerboard-signed-sweep.md",
+    "continuation/verify-maxwell-checkerboard-signed-sweep-2026-12-17.mjs"
   ]
 }
