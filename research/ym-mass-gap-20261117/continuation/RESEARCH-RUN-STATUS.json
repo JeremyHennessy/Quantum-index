@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T02:14:38.044Z",
-  "finished_utc": "2026-12-17T02:16:25.625Z",
-  "base_commit": "9ad045480482263da1891727893e9b267d3d6810",
+  "started_utc": "2026-12-17T02:29:53.671Z",
+  "finished_utc": "2026-12-17T02:31:34.985Z",
+  "base_commit": "07a3cd0544b3dcd62f289c87bf1cbecbf01f2ae8",
   "disposition": "advance",
-  "priority": "Track A — transverse magnetic interaction in the actual checkerboard-retained Wilson law",
-  "summary": "Computed the exact transverse coherent-background Hessian of the compact retained action, found order-beta off-diagonal links, and verified that the original pair-even signed marker responds to its soft axial wave.",
-  "verification": "Exact compact radial partition and coherent-source Hessians, uniform slope lower bound; checked 423440 Fourier entries, 414976 finite-difference star cases and 2080 signed-source averages. Internal only.",
+  "priority": "Track A — nonlinear finite transverse response of the actual coherent Wilson marginal",
+  "summary": "Established uniform relative nonlinear radial bounds, finite positive mixed log-odds proportional to beta times line length times squared angle, and an exact signed pair-coherence mark without a Taylor truncation.",
+  "verification": "Exact compact Haar cylinder estimates and relative four-corner analytic argument; independently checked 26047 quaternion stars, 1024 four-corner identities, 682 signed cases and six bounded compact quadratures. Internal only.",
   "blockers": [
-    "A coherent-background Hessian does not control the actual correlated typical exterior or its physical spectrum.",
-    "Full stress inverse-5/2 moment, dense positive threshold and continuum construction remain open."
+    "The compact coherent slice is not a control of typical retained exterior fluctuations or long-distance connected response.",
+    "Full stress moment, physical gap and continuum construction remain open."
   ],
-  "next_step": "Test nonlinear transverse fluctuations or true magnetic dynamics; do not infer small transverse coupling from longitudinal locality.",
+  "next_step": "Stop coherent radial refinements; target typical transverse fluctuation laws or true physical magnetic dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-retained-transverse-stiffness.md",
-    "continuation/verify-wilson-retained-transverse-stiffness-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-finite-transverse-coherent-exchange.md",
+    "continuation/verify-wilson-finite-transverse-coherent-exchange-2026-12-17.mjs"
   ]
 }
