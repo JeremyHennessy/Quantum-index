@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T05:30:20.884038+00:00",
-  "finished_utc": "2026-12-17T05:32:29.605Z",
-  "base_commit": "08241b6c02459ac14181ec4470a7a50a9f6b9ca6",
-  "disposition": "advance",
-  "priority": "Track B2 — Independent full-graph assembly interface review",
-  "summary": "Identified both precise degree-one defect quotients, checked the exactness implication and gave a separate hereditary injection proof. Constructed an equivariant same-local-character countercontrol at the literal (11,1,1) census.",
-  "verification": "Internal proof of both connecting maps, restricted links, and planted relation; exact arithmetic checked 38 matchings, all 2,048 subsets, and 12,288 selected higher intersections.",
+  "started_utc": "2026-12-17T05:44:44.223189+00:00",
+  "finished_utc": "2026-12-17T05:46:43.899Z",
+  "base_commit": "1dd874dfd33e3b104ff5379fd595538bc0de8c39",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 — Original-period exterior spectral sign",
+  "summary": "Two gapped, local reflection-positive comparators with the same source yield opposite signs for the retained self and separated cross components under the genuine full spatial exterior; both signs survive the low-frequency limit.",
+  "verification": "Exact Schur decomposition and independent A^-3 computation; 932 exact-rational and native cosine-grid checks. No physical Wilson upper bound claimed.",
   "blockers": [
-    "No new replay of every analytic A/B polynomial contraction; novelty unresolved and readiness B.",
-    "Does not affect the physical Yang–Mills gap or the unpaid absolute normalized stress weight."
+    "No signed exterior upper estimate on the interacting weak physical path.",
+    "The normalized inverse-5/2 stress moment, common threshold and continuum construction remain open."
   ],
-  "next_step": "Return to Track A absolute retained neutral dynamics; on the next manuscript batch audit the precise powered-global input or closest moving-degree prior theorem, not new local determinants.",
+  "next_step": "Pivot away from separate exterior positivity; seek a Wilson-specific bound on retained signed increments or directly on the full positive source estimator. Track B powered-global manuscript-input check remains queued.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-GLOBAL-ASSEMBLY-REFEREE-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-global-assembly-2026-12-17.mjs"
+    "continuation/2026-12-17-exterior-harmonic-sign-counterexample.md",
+    "continuation/verify-exterior-harmonic-sign-2026-12-17.mjs"
   ]
 }
