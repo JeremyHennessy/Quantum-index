@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T22:45:24.756Z",
-  "finished_utc": "2026-12-17T22:48:29Z",
-  "base_commit": "968306f05ccdcb4c0cdb3989f3da276349a3ca83",
+  "started_utc": "2026-12-17T23:00:29.353Z",
+  "finished_utc": "2026-12-17T23:03:29Z",
+  "base_commit": "e6de73564950d06ae431f30fb2922a38520305e8",
   "disposition": "advance",
-  "priority": "C/D1 collective Wilson holonomy and B2 chart support",
-  "summary": "Computed the exact leading anisotropic lattice correction to the charged flat-holonomy Wilson Hessian in two clocks; it leaves the Gaussian stress shell unchanged. Two Lefschetz blocks give a quantitative support result for the literal invariant onset.",
-  "verification": "Analytic Fourier, oscillator and Lefschetz arguments; independent arithmetic fixture 261 exact assertions plus 25 numerical cross-checks. Original continuum winding formula attributed; no external review.",
+  "priority": "C/D1 nonflat magnetic dynamics and B2 torsion parity",
+  "summary": "An exact compact smooth-flux saddle refutes pointwise classical positive stiffness from plaquette smallness; the full first-onset torsion is resolved under leaf exchange.",
+  "verification": "Analytic Wilson Hessian transport and lowest-Landau-level construction, five numerical compact mesh checks, exact torsion ranks in two basis orders and independent ambient character trace. No external review.",
   "blockers": [
-    "Nonlinear compact retained-source gain, physical normalization, original thermal near-degenerate transfer; off-chart manuscript rank and priority."
+    "Interacting-vacuum weights and complete signed low-frequency stress on nonflat fields; no physical gap; manuscript moving-degree priority unresolved."
   ],
-  "next_step": "Use the difference between static holonomy cost and unchanged Gaussian signal to target the actual nonlinear magnetic neutral propagation, not a tighter quadratic coefficient.",
+  "next_step": "Seek an actual source-weighted nonflat estimate, not pointwise curvature; target moving-degree torsion rather than repeated onset arithmetic.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-flat-holonomy-artifact.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-NORMAL-LEFSCHETZ-CHART-BOUND-2026-12-17.md",
-    "continuation/verify-wilson-flat-holonomy-artifact-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-smooth-flux-hessian.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-SWAP-TORSION-2026-12-17.md",
+    "continuation/verify-wilson-smooth-flux-hessian-2026-12-17.mjs",
+    "continuation/manuscript-partial-color/verify-paper-ii-swap-torsion-2026-12-17.mjs"
   ]
 }
