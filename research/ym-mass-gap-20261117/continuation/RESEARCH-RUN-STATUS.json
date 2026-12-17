@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T12:44:56.539Z",
-  "finished_utc": "2026-12-17T12:47:09.489Z",
-  "base_commit": "47a152d6a41c2ed103fe00cd992154e887f6edde",
+  "started_utc": "2026-12-17T13:00:24.142704+00:00",
+  "finished_utc": "2026-12-17T13:04:34.537Z",
+  "base_commit": "6b84750315256ffa4db9f4588ded50c28c38caba",
   "disposition": "advance",
-  "priority": "Track B — Paper II B.2 theorem-level priority",
-  "summary": "Exact in-domain control: ordinary ideal powers discard an additional 617/1536 of the six-carrier ambient asymptotically on a genuine B.2 subfamily; the full reduced quotient has no singlet in admitted positive grades. Not a full eleven-cut ordinary-power estimate or a priority certification.",
-  "verification": "Primary theorem text checked; exact fusion proof independently cross-checked by direct weight coefficients, literal power membership and 5,371 assertions.",
+  "priority": "C/D1 — source-resolved actual Wilson vacuum low band",
+  "summary": "Pointwise fixed-coupling, volume-uniform inverse-first and O(eta) true vacuum low-band weight bounds for a normalized sum of actual Wilson conditional link innovations. The complete source is preserved as innovations plus the retained exterior predictor.",
+  "verification": "Analytic original-law Feynman–Kac comparison and direct-sum pressure-free form duality. Independent Gaussian and spectral form controls: 11,952 checks.",
   "blockers": [
-    "B.2 consolidated analytic/finite dependency and scientific priority review remain open",
-    "D1 absolute original-law low-frequency source-weight upper bound unchanged"
+    "Retained exterior prediction can carry the full leading soft amplitude",
+    "Crude compact constant is not weak-physical uniform; full inverse-fifth and dense gap remain open"
   ],
-  "next_step": "Return to Track A source-local connected retained-sector dynamics; next B.2 batch audit actual A.2/A.3 descent and finite branch handoff.",
+  "next_step": "Test a connected dynamical bound on the actual exterior predictor rather than improving the fibre gap.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-ORDINARY-POWER-SEPARATION-2026-12-17.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-ordinary-power-separation-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-vacuum-link-innovation-band.md",
+    "continuation/verify-wilson-vacuum-link-innovation-band-2026-12-17.mjs"
   ]
 }
