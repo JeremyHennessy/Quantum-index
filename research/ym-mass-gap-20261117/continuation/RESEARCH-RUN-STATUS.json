@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T13:59:43.611307+00:00",
-  "finished_utc": "2026-12-17T14:03:00.341Z",
-  "base_commit": "f8c1c845a78d217bc9c3608de2707a1eeb42be25",
+  "started_utc": "2026-12-17T14:15:25.216788+00:00",
+  "finished_utc": "2026-12-17T14:17:48.657Z",
+  "base_commit": "b54598be4421f6e3f775a3f83d8813ed456d36c0",
   "disposition": "advance",
-  "priority": "C/D1 — source-relevant derivative cost of actual local exceptional fields",
-  "summary": "Upgraded genuine Wilson local exceptional-band suppression to localized true ground-form gradient control and a volume-uniform Hamiltonian commutator and graph-norm debit. Does not price ordinary neutral fields or infer inverse-fifth convergence.",
-  "verification": "Exact nested cutoff integration by parts on the original spectral band, local quantum exterior floor, smooth staple derivatives and 2,176 independent compact-circle identity controls.",
+  "priority": "C/D1",
+  "summary": "The original compact-Wilson conservative energy component costs O(lattice momentum squared) in the first positive frequency moment. This controls the signed-to-magnetic substitution on the same spectrum at fixed positive frequency resolution, not the absolute infrared weight.",
+  "verification": "Exact compact gauge-invariant operator/form proof; 62,296 independent integer commutator and gapless-scaling assertions. No external referee.",
   "blockers": [
-    "Ordinary or coherent neutral field propagation outside the screened event remains unpaid",
-    "Graph norm cannot control arbitrarily small positive frequencies at inverse-fifth order"
+    "Absolute low-band weight of the retained interacting magnetic source; matched finite-time tensor and physical normalization; covariance of exterior means."
   ],
-  "next_step": "Apply the derivative-safe reduction to a concrete connected original-source mechanism on the retained ordinary sector, not further optimization of the rare-tail constant.",
+  "next_step": "Bound absolute small positive-frequency weight of the retained magnetic component in the unchanged interacting Wilson law, keeping neutral and mixed contributions.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-local-exceptional-form-norm.md",
-    "continuation/verify-wilson-local-exceptional-form-norm-2026-12-17.mjs"
+    "continuation/2026-12-17-wilson-momentum-energy-subtraction.md",
+    "continuation/verify-wilson-momentum-energy-subtraction-2026-12-17.mjs"
   ]
 }
