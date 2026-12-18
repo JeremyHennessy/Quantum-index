@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T13:44:30.194098Z",
-  "finished_utc": "2026-12-18T13:47:08.248Z",
-  "base_commit": "aeb4eda245a7378f7e8bd4410c59699cbc9c4fe3",
+  "started_utc": "2026-12-18T14:00:33.012739+00:00",
+  "finished_utc": "2026-12-18T14:02:23.192Z",
+  "base_commit": "c3e177db257727cb1f139e5be044a8bc362c8d8c",
   "disposition": "advance",
-  "priority": "A3/C: genuine ordinary nonflat one-link fluctuation at its thermal scale",
-  "summary": "The original compact ordered Hamiltonian Gibbs law has a uniform exponential moment of kappa times the conditional one-link excess, through arbitrary cooling, retaining the shared moving exterior.",
-  "verification": "Analytic two-link transfer of rare-staple event, constant-cost fibre lift, same-gauge heat Jensen and weighted Schatten proof; 802 independent finite supporting checks.",
+  "priority": "Track A/A3–D1: joint ordinary thermal force tails on prescribed dense link sets",
+  "summary": "Proved an exponential upper-tail bound for genuine compact Wilson one-link excess and force sums on arbitrary prescribed link sets, uniform in volume and original thermal period, with the moving exterior retained.",
+  "verification": "Analytic two-law joint rare-event comparison, product lift, shared-Gauss half-well heat trace, weighted Schatten and finite graph coloring; 214,335 supporting geometry and subset-expansion checks. The Bernoulli control rejects a covariance inference.",
   "blockers": [
-    "No bound on spatially correlated exterior means or the full original physical inverse moment.",
-    "Neither joint dense link control nor native isotropic transfer calibration is proved."
+    "No spatial decay of exterior means or original normalized signed stress response.",
+    "No progress to the inverse-5/2 physical moment or native finite-step continuum calibration."
   ],
-  "next_step": "Attack overlap and signed propagation of the exterior ordinary response using the regular charts, not independent conditional means.",
+  "next_step": "Attack a two-time signed exterior response or a source-relative comparison; do not pursue another one-time concentration estimate in isolation.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-ordinary-link-angular-scale.md",
-    "continuation/verify-wilson-ordinary-link-angular-scale-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-joint-ordinary-link-scale.md",
+    "continuation/verify-wilson-joint-ordinary-link-scale-2026-12-18.mjs"
   ]
 }
