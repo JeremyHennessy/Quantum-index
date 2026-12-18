@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T09:14:51.158836+00:00",
-  "finished_utc": "2026-12-18T09:16:43.849Z",
-  "base_commit": "bef7837c03a0211354d990d8c3f57b4a767e15b5",
+  "started_utc": "2026-12-18T09:29:54.613369+00:00",
+  "finished_utc": "2026-12-18T09:31:56.004Z",
+  "base_commit": "1a31668a614e2750319f551b4cd056b14fa72c98",
   "disposition": "advance",
-  "priority": "C/D1 shared-clock benchmark",
-  "summary": "For actual connected open-cube SU(2) Wilson Hamiltonians at strong coupling, isolated ambient clusters and Gauss symmetry preserve exactly one physical first-band state per plaquette. The original vacuum rest inverse fifth is bounded uniformly in volume while the global physical heat trace diverges at fixed period.",
-  "verification": "Yarotsky Theorem 1 Eq. (4) hypothesis mapping, commuting Gauss/spectator Riesz rank argument, direct first moment, and 98991 exact checks. Internal verification only.",
+  "priority": "C/D1 actual hot first-band stress",
+  "summary": "An exact cubical center flip makes the transported physical first plaquette band Hamiltonian even in magnetic coupling. Its quadratic contribution to nonstationary original scalar stress vanishes as a conserved spectral term, giving fourth-order amplitude at finite-volume strong coupling without dividing by an internal Bohr frequency.",
+  "verification": "Kato transport compression, explicit resolvent/Cauchy radius, detailed balance with full thermal normalization, and 35712 assertions for the sign and sharp comparator. Internal only.",
   "blockers": [
-    "No weak-coupling continuation or finite-period near-degenerate bound; physical refinement and dense threshold remain open."
+    "Analytic radius scales inversely with plaquette count; all other common energies, weak physical coupling and additional frequency gain remain open."
   ],
-  "next_step": "Test a Wilson-specific local/source-weighted comparison retaining all common thermal energies, without requiring the global heat trace to approach one.",
+  "next_step": "Seek a local estimate on the surviving interacting source or a symmetry that controls it beyond the finite-volume expansion; do not infer additional powers of frequency from coupling powers.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-shared-clock-physical-band.md",
-    "continuation/verify-wilson-shared-clock-physical-band-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-first-band-thermal-reflection.md",
+    "continuation/verify-wilson-first-band-thermal-reflection-2026-12-18.mjs"
   ]
 }

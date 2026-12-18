@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [Shared-clock strong-coupling physical band](2026-12-18-wilson-shared-clock-physical-band.md) proves a vacuum-relative physical first band of exactly one state per plaquette and a volume-uniform inverse-fifth bound for the original vacuum rest source at small κ/a, despite a physical heat trace growing at every fixed period. Large κ/a and hot Bohr differences remain open. [Previous register](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-18-0915.md). Frozen manuscript unchanged; readiness B. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [First-band signed thermal gain](2026-12-18-wilson-first-band-thermal-reflection.md) uses a center flip and physical spectral transport to remove the quadratic coupling contribution to nonstationary stress transitions inside the strong-coupling plaquette band. [Previous register](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-18-0930.md). Frozen manuscript unchanged; readiness B. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|
