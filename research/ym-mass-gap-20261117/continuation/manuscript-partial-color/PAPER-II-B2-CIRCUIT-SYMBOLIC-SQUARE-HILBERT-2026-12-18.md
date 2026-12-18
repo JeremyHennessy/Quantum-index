@@ -1,0 +1,13 @@
+# Paper II B.2: full normal Hilbert function of the specialized circuit symbolic square
+
+December 18, 2026 UTC · Track B. Quantify the [failure on a real spoke circuit](PAPER-II-B2-MATROID-CIRCUIT-SPECIALIZATION-2026-12-18.md) in **all normal degrees**, not only degree two. This is an exact literature-interface calculation; it is not the literal invariant rank.
+
+In the s-variable model s=r+1≥3 let P_i=(z_j:j≠i), J=∩_i P_i, and Q=J^(2)=∩_i P_i². This is the customary variable-model symbolic square in [Geramita–Harbourne–Migliore–Nagel, Theorem 3.6](https://arxiv.org/pdf/1507.00380); we do not invoke their generic specialization conclusion on the actual circuit. A monomial survives Q exactly when for some i the sum of exponents outside z_i is ≤1. The degree-zero dimension is 1, degree one s, and degree two binomial(s+1,2). For each d≥3 the surviving monomials are exactly the s pure powers plus the s(s−1) ordered terms z_i^(d−1)z_j with i≠j, distinct at these degrees. Therefore H_{S/Q}(d)=s² for every d≥3.
+
+The circuit map sends the variables to independent u₁,…,uᵣ and −Σu_i. Its kernel is the linear form L=Σ_i z_i, which is a nonzerodivisor on S/Q. To verify this without an implicit Cohen–Macaulay specialization, each P_i² is P_i-primary (polynomial in the single remaining variable over the artinian local ring for the z_j,j≠i); the diagonal map S/Q→⊕ S/P_i² is injective by the literal intersection. L avoids all P_i and acts injectively in each summand. The Hilbert function of the actual quotient by the specialized image is therefore the first difference:
+    [1, s−1, binomial(s,2), binomial(s,2), 0, …].
+For the physical eight-spoke square this is **[1,3,6,6]**, dimension 16 over the chart coefficient field. In contrast, the intersection of the specialized associated-prime squares is m², giving quotient [1,3,0,…], dimension 4. Exactly twelve normal classes distinguish the two operations: six in degree two and six in degree three. No higher normal degrees distinguish them. In the triangle case this reproduces [1,2,3,3] against [1,2]. These counts concern the comparison ideal on the circuit's normal space, not the actual edgewise-power literal sum on the global six-slot spinor or invariant ring.
+
+The regular hyperplane step is a direct elementary consequence; do not claim originality for it. The precise mismatch on the manuscript graph now has a complete local profile even after deleting both leaf-to-leaf edges and the central cut. It cannot be used to equate graph symbolic powers to the original projected intersection complex, and does not exclude a different multigraded theorem. Readiness B and frozen texts unchanged.
+
+[Independent monomial enumeration](../verify-wilson-cross-current-circuit-hilbert-2026-12-18.mjs).
