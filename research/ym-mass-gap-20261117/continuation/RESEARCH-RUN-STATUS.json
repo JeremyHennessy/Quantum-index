@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T19:00:25.263431Z",
-  "finished_utc": "2026-12-18T19:10:34.204Z",
-  "base_commit": "d543c2f23279567afe79d57428697e7efa5d2a7d",
+  "started_utc": "2026-12-18T19:14:33.127600Z",
+  "finished_utc": "2026-12-18T19:20:21.206Z",
+  "base_commit": "06a76e841a1de816dbe81adc783befdbc45ae0dd",
   "disposition": "advance",
   "priority": "Track A / C–D1, actual signed quartic crossing calculation",
-  "summary": "Exact cubic route contraction and coefficientwise cancellation remove all explicit nonzero-slope terms on the actual dark crossing input.",
-  "verification": "576 ordered plaquette witnesses, 192 retained Haar contractions, 720 trace-orientation checks and 12 exact diagonal Laurent zeros; reduced resolvent and original physical Gauss space retained.",
+  "summary": "Proved the full signed quartic crossing coefficient is nonzero in the actual compact Wilson Hamiltonian expansion.",
+  "verification": "3144 local support/parity/destination possibilities, 264 extreme witnesses with 24 ordered paths each and trace-reversal replay, exact Haar spin-channel and folded metric, rational coefficients, prime-1367 residue 125. Research-only.",
   "blockers": [
-    "Four-insertion numerator with first-elimination metric is not evaluated jointly.",
-    "No physical weak-coupling source bound or inverse-5/2 moment."
+    "Continuum momentum window is not controlled by the shrinking finite-volume perturbative regime.",
+    "Original thermal stress moment, physical calibration, continuum existence and dense positive threshold remain open."
   ],
-  "next_step": "Evaluate the actual linked four-insertion contribution jointly with the nonzero metric.",
+  "next_step": "Test what can transfer from the nonzero quartic mechanism to actual sampled near-crossing states; do not equate Taylor mixing with thermal weight. Continue Track B priority audit without altering frozen paper.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-crossing-cubic-return-zero.md",
-    "continuation/verify-wilson-crossing-cubic-return-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-crossing-quartic-nonzero.md",
+    "continuation/verify-wilson-crossing-quartic-nonzero-2026-12-18.mjs"
   ]
 }
