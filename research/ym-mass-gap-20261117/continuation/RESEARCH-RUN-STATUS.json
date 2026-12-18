@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T04:59:59.817333+00:00",
-  "finished_utc": "2026-12-18T05:01:54.321Z",
-  "base_commit": "ad65712b89246df0fd4d5ea3124e4c594a952303",
-  "disposition": "falsified",
-  "priority": "Test local electric/magnetic canonical corrections against the actual transverse Maxwell vacuum",
-  "summary": "The whole bounded-symbol local quadratic correction class leaves a signed response of order at least eta^5. A nonlocal exact derivative exists, but its inverse-third primitive moment still diverges. Fixed relative improvement costs a symbol budget of order 1/eta.",
-  "verification": "Exact real oscillator derivation; both physical polarizations and conserved H subtraction; rational mode-algebra and shell checks (267442); primary canonical and spectral precedents consulted. Not external review.",
+  "started_utc": "2026-12-18T05:15:43.866137+00:00",
+  "finished_utc": "2026-12-18T05:17:15.733Z",
+  "base_commit": "fc4c4400c08eba2767cd6012f4b547bd7d74c2f2",
+  "disposition": "advance",
+  "priority": "Rank-independent source-weighted multiple-excess control for the actual compact Wilson low band",
+  "summary": "A normalized many-patch lift pays an additive exterior energy debit, including shared exterior derivative coordinates. An original-Hamiltonian weighted heat estimate suppresses the joint exceptional event on the entire low band, and both endpoints of a magnetic packet; no vacuum or rank assumption on those vectors.",
+  "verification": "Exact compact form split, orthogonality of normalized trial fibre scores, Lipschitz weighted-heat proof and additive tail expansion; 11240 exact arithmetic checks of the lift and multihit algebra. Primary analytic precedents reviewed; no external referee.",
   "blockers": [
-    "This is an explicit comparator, not weak-coupling Wilson control. A source-weighted compact-theory estimate that evades this comparator remains open."
+    "Only genuine conditional excess, not typical coherent near-minimum fluctuations. No high-common-energy thermal or complete unchanged-stress infrared estimate."
   ],
-  "next_step": "Replace both static-sign and local time-derivative mechanisms with a Wilson-specific low-band bound; use state-weighted rather than bare-symbol cost, without assuming primitive inverse-third summability.",
+  "next_step": "Use this bound only to price the excess side of a connected source estimate. Address the ordinary neutral sector directly; do not optimize the exceptional exponent or add further cutoffs without paying that debt.",
   "evidence_paths": [
-    "continuation/2026-12-18-maxwell-local-stress-primitive-floor.md",
-    "continuation/manuscript-partial-color/PAPER-I-CANONICAL-PRIMITIVE-PRIORITY-2026-12-18.md",
-    "continuation/verify-maxwell-local-stress-primitive-floor-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-collective-excess-low-band.md",
+    "continuation/manuscript-partial-color/PAPER-I-WEIGHTED-EXCESS-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-collective-excess-low-band-2026-12-18.mjs"
   ]
 }
