@@ -1,5 +1,9 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+### December 18: preserved light energies do not imply preserved infrared source weight
+
+[Native compression priority/scope audit](PAPER-I-RETAINED-LOW-BAND-SOURCE-LEAKAGE-2026-12-18.md) credits standard Ritz/angle comparisons and exact prior site-seam geometry. A strictly positive four-point transfer preserving the vacuum, light energy to relative O(h), and uniformly O(h) same-period signed trace comparisons can create an inverse-fifth contribution of order at least h⁻¹. Actual compact isotropic midpoint exclusion is the quantitative Wilson input; abstract energy and trace comparisons do not add an infrared-source preservation theorem. Readiness B unchanged.
+
 ### December 18: original-step signed comparison versus quantum Zeno subdivision
 
 [Theorem-level check](PAPER-I-NATIVE-SUBDIVISION-ZENO-PRIORITY-2026-12-18.md) compares [Exner–Ichinose Theorems 1.1–1.2](https://arxiv.org/pdf/2012.15061#page=2) with the exact original-period Wilson soft proper-color test. Their fixed-generator form product is not a native-grid Gibbs or source preservation theorem. A three-level exact comparator shows original cut-smallness and signed correctness are insufficient for uniform subdivision; the omitted form-energy tail is the concrete additional criterion. Abstract product and min–max math credited. Part of the scoped interacting Wilson question, not a priority claim or readiness promotion.

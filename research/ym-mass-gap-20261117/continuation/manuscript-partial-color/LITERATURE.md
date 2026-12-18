@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 18: preserved light energies do not imply preserved infrared source weight
+
+[Native compression priority/scope audit](PAPER-I-RETAINED-LOW-BAND-SOURCE-LEAKAGE-2026-12-18.md) credits standard Ritz/angle comparisons and exact prior site-seam geometry. A strictly positive four-point transfer preserving the vacuum, light energy to relative O(h), and uniformly O(h) same-period signed trace comparisons can create an inverse-fifth contribution of order at least h⁻¹. Actual compact isotropic midpoint exclusion is the quantitative Wilson input; abstract energy and trace comparisons do not add an infrared-source preservation theorem. Readiness B unchanged.
+
 ### December 18: Bose–Hubbard low-density estimates versus original Wilson's short heat slab
 
 [Exact occupied-label comparison](../2026-12-18-wilson-thermal-electric-label-exponential.md) cites [Tong–Kuwahara–Gong, Theorems 1–2](https://arxiv.org/pdf/2411.10759#page=8) for high-temperature factorial moments and independently established connected clustering, and acknowledges the earlier original-step Wilson character-tail scale. The distinct verified extension is an all-(B) above minimum short-slab Hamiltonian estimate using local compact Wilson pressure and the physical Gauss trace. It supplies no analogous connected-clustering theorem or new priority determination. Readiness B unchanged.

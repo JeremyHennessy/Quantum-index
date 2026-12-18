@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T21:29:50.062057Z",
-  "finished_utc": "2026-12-18T21:31:31.719Z",
-  "base_commit": "22301cf7806073485c54f51d5e313162e6206c65",
+  "started_utc": "2026-12-18T21:45:30.656052Z",
+  "finished_utc": "2026-12-18T21:47:21.239Z",
+  "base_commit": "7801d906a757d58869ff11656ad75e7f28f2c2d4",
   "disposition": "falsified",
-  "priority": "Track A/D1 unchanged-source normalization and complete Maxwell null space",
-  "summary": "Computed the leading angular form for general even analytic electric/magnetic quadratic tensor stencils; only the stationary isotropic combination cancels it. This rejects atomic finite-stencil cancellation without changing leading source normalization in the comparator.",
-  "verification": "Transverse pair sign, independent 2D rotation and sphere-average derivations, stable radial error, 30607 exact rational checks. Maxwell only; no interacting bound claimed.",
+  "priority": "Track B frozen Theorem 2 attribution and Track A original-source compression",
+  "summary": "Strictly positive native transfer satisfies small angle and same-period signed readout control and preserves a true light energy to relative O(h), yet compression makes its original dark line visible at inverse-fifth cost ≥c/h.",
+  "verification": "Exact positive kernel, rational secular brackets, minmax, native powers and bounded source derivations; 6615 exact checks; Knyazev–Argentati and Draper–Gupta compared at theorem/equation level.",
   "blockers": [
-    "No summable exact-shell coefficient for original normalized interacting Wilson stress; correlated ordinary exterior across physical scales remains open."
+    "No source-relative low-frequency preservation or interacting D1 bound. Wilson theorem originality and dense threshold remain unresolved."
   ],
-  "next_step": "Seek an interaction-specific sign or bound in the ground-state neutral two-marker current; preserve the source and compare to the full two-polarization benchmark.",
+  "next_step": "Use unchanged Wilson dynamics or identify an interaction-specific singular weighted source comparison; no more generic Ritz optimization.",
   "evidence_paths": [
-    "continuation/2026-12-18-maxwell-quadratic-null-space.md",
-    "continuation/verify-maxwell-quadratic-null-space-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-RETAINED-LOW-BAND-SOURCE-LEAKAGE-2026-12-18.md",
+    "continuation/verify-positive-transfer-low-band-source-leakage-2026-12-18.mjs"
   ]
 }
