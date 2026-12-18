@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T15:45:10.547534+00:00",
-  "finished_utc": "2026-12-18T15:46:51.841Z",
-  "base_commit": "53120213d9de8cee95f6b6185aa4440f18433010",
+  "started_utc": "2026-12-18T15:59:53.465413+00:00",
+  "finished_utc": "2026-12-18T16:01:41.499Z",
+  "base_commit": "bfe99c862d00dcf09f6364c512871a710b06fb83",
   "disposition": "advance",
-  "priority": "Track A/C–D1: actual center-even Wilson zero-slope source and splitting costs",
-  "summary": "Proved an exact quartic source residual throughout the actual 14V zero-slope cluster, paying all quadratic-order dissipative inverse-fifth pairs at fixed strong-electric box and arbitrary thermal period.",
-  "verification": "Center-cochain and nested analytic parallel transport proof; 95,532 exact geometry and exponent checks; even higher-order counterexample retained.",
+  "priority": "Track A/C–D1: exact Wilson six-loop quadratic coefficient",
+  "summary": "Computed the three vacuum-relative diagonal entries and the whole-band trace of the actual six-loop quadratic matrix, retaining both Haar channels and the exact resonant projection.",
+  "verification": "Analytic Haar contraction and reduced-resolvent calculation, with 616,909 exact periodic geometry and rational arithmetic checks.",
   "blockers": [
-    "Actual quadratic multiplicities and higher-order mixing remain unknown.",
-    "No weak physical calibration, full inverse moment, or common mass threshold."
+    "Off-diagonal two-face entries and the Gamma multiplicity spectrum remain uncomputed.",
+    "No weak physical calibration, full stress inverse moment, or mass threshold."
   ],
-  "next_step": "Compute the actual quadratic Eg multiplicity spectrum and test higher-order mixing only where quadratic eigenvalues coincide; continue the manuscript priority audit separately.",
+  "next_step": "Resolve the two-face off-diagonal entries before assigning any quadratic Bohr spacings; continue the Track B theorem-level priority comparison.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-six-loop-center-even.md",
-    "continuation/verify-wilson-six-loop-center-even-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-six-loop-quadratic-diagonal.md",
+    "continuation/verify-wilson-six-loop-quadratic-diagonal-2026-12-18.mjs"
   ]
 }
