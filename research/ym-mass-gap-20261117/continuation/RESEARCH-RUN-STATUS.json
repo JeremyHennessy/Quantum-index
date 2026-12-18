@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T04:00:43.027372+00:00",
-  "finished_utc": "2026-12-18T04:02:29.860Z",
-  "base_commit": "b18627be21b7b7773fe12cce08e8c7255fb86f16",
-  "disposition": "advance",
-  "priority": "Period-independent kinetic and magnetic electric-seam tails",
-  "summary": "The unchanged Wilson kinetic kernel and the two spatial half-staples admit pointwise normalized cutoff bounds before exterior averaging. The estimates are uniform in the native integer period and spatial volume; magnetic depletion requires both halves and has the squared factorial tail.",
-  "verification": "Exact conditioned trace gauge/twist argument, quaternion Taylor selection on both halves and denominator Jensen; 20916 exact checks; inspected prior single-link seam representation. No external referee.",
+  "started_utc": "2026-12-18T04:15:01.726681+00:00",
+  "finished_utc": "2026-12-18T04:16:28.398Z",
+  "base_commit": "ccda1e567cbe6e72aec743648c069e8913904be6",
+  "disposition": "falsified",
+  "priority": "Stress-like infrared obstruction in a genuinely finite local algebra",
+  "summary": "An exactly neutral, zero-momentum derivative source in finite-range lattice fermions has sharp η⁵ rest weight with no electric cutoff error; a symmetrized local representative has sharp η⁸. The naive bond representative also exposes unsuppressed distinct-node local components.",
+  "verification": "Exact Clifford and Fermi occupation formulas, shell bounds with explicit cone control and 856 exact fixtures; primary Weyl interband and locality precedents checked. No external review.",
   "blockers": [
-    "The complete normalized signed stress and its genuine retained neutral low-frequency weight remain uncontrolled; this is not an inverse-moment bound."
+    "Generic finite-rank arguments are insufficient; no bound on the absolute retained Wilson stress signal."
   ],
-  "next_step": "Use the controlled single-link cutoff to isolate, then directly bound, the unchanged connected neutral response. No further cutoff optimization without source gain.",
+  "next_step": "Use the original Wilson action and full normalized source to seek an interacting signed cancellation or strictly stronger low-band estimate; do not infer one from local bandwidth.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-period-independent-electric-seams.md",
-    "continuation/manuscript-partial-color/PAPER-I-CONDITIONAL-ELECTRIC-SEAM-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-period-independent-seams-2026-12-18.mjs"
+    "continuation/2026-12-18-finite-local-neutral-stress-cutoff-falsification.md",
+    "continuation/manuscript-partial-color/PAPER-I-FINITE-RANK-NEUTRAL-DYNAMICS-PRIORITY-2026-12-18.md",
+    "continuation/verify-finite-local-neutral-stress-control-2026-12-18.mjs"
   ]
 }

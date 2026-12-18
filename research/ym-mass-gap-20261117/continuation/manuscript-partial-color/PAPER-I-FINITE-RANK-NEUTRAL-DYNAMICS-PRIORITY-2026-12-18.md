@@ -1,0 +1,9 @@
+# Priority comparison: interband phase space is not a confinement mechanism
+
+December 18 UTC · Track B additive. Frozen manuscript unchanged; readiness B.
+
+[Hosur, Parameswaran and Vishwanath, Phys. Rev. Lett. 108 (2012), 046602](https://arxiv.org/abs/1109.6330) give an established three-dimensional Weyl interband-response antecedent (linear-frequency collisionless optical conductivity at low temperature). The optical current and conductivity conversion are not the same as our finite-range neutral bond mark and its spectral measure. The cone phase-space factor is standard, not claimed original; the extra squared derivative and the distinction between same-momentum interband creation and distinct-node local pairs are explicit in the [companion counterexample](../2026-12-18-finite-local-neutral-stress-cutoff-falsification.md). The particular counterexample is an application of known free-fermion mechanisms, not a manuscript novelty claim.
+
+[Hastings and Koma, CMP 265 (2006), 781–804](https://arxiv.org/abs/math-ph/0507008) prove decay from a nonzero gap under local spin or fermion hypotheses, not the converse from local Hilbert-space dimension, operator bandwidth, or single-link approximation. The even neutral comparator falls within bounded local CAR geometry and deliberately violates the required spectral-gap premise. Its finite dimension prevents conflating existing spin truncation error bounds with control of near-degenerate physical energies.
+
+The frozen Wilson manuscript's original interacting same-period comparisons cannot be established by these references or this standardized control. Conversely zero cutoff error in the comparator gives a new check against unexpectedly interpreting the manuscripts' compression as an infrared bound. Scientific priority for the actual Wilson theorems remains unresolved.
