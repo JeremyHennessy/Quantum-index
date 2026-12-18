@@ -1,0 +1,40 @@
+# A Wilson–Maxwell control: genuine whole-cube conditional minimization is blind below its inverse width
+
+December 18, 2026 UTC · Track A/C–D1 · exact transverse lattice Maxwell comparator to the original compact conditional-excess split. This falsifies a scale-free route; it is not a limit theorem, or a claim about the Wilson spectral density.
+
+## 1. The exact conditional variable, not a point projection
+
+The [nonlinear compact one-link identity](2026-12-18-wilson-staple-exterior-stress-split.md) leaves the leading free soft weight in an exterior staple variable. Test whether allowing **all** link changes in a growing block overcomes the obstruction. In the Maxwell comparator on a finite cubic torus and then at nonzero resolution in infinite volume, write \(W(A)=\tfrac12\|dA\|^2\), where \(d\) is the cubical curl. For each translated cubic patch \(K=[0,L]^3\) use arbitrary changes of its relative one-cochains: edges lying in a boundary face are pinned, all other edges of \(K\) may vary. Their zero-extended curls vanish on external faces and on faces lying in the boundary. This is the actual gauge-degenerate minimization with every external degree of freedom fixed; no scalar restriction on the variation is imposed. Let \(P_K\) be the orthogonal projection onto the images of such variations in two-cochain space. Exact minimization gives
+\[
+ W(A)-\inf_{a\in C^1(K,\partial K)} W(A+a)
+ = D_K(A)=\tfrac12\|P_K\,dA\|^2 .
+\]
+Let \(M_L=L^2(L+1)\), the number of faces of any one orientation in the full cube, including boundary. Set \(\mathscr D_L=M_L^{-1}\sum_x D_{K+x}\) and \(\mathscr E_L=W-\mathscr D_L\). Every oriented face is covered \(M_L\) times when we use all translates of a non-wrapping cube, so \(0\le\mathscr D_L\le W\) and \(\mathscr E_L\) is exactly the averaged conditional minimum of the within-cube (affected plus pinned) magnetic energy. In particular it does not involve holding an independent exterior fixed after translation. Each mark separates in Fourier momentum.
+
+## 2. A uniform quantitative crossover for every transverse polarization
+
+Use link-midpoint Fourier conventions, \(s_j=2\sin(p_j/2)\), \(\lambda=|s|^2\), and \(s\cdot v=0\). For the unnormalized plane wave \(A_j(x)=e^{ip\cdot(x+e_j/2)}v_j\), \(d^*dA=\lambda A\) and the magnetic energy per cell is \(\lambda |v|^2/2\). On this plane the fraction captured by \(\mathscr D_L\) is \(r_L(p,v)=\|P_KdA\|^2/(M_L\lambda |v|^2)\). For \(p\ne0\) and \(L\ge4\), the following constants are independent of box, momentum and the other exterior lengths:
+\[
+ c\min(1,L^2\lambda)\ \le\ r_L(p,v)\
+ \le \min(1,C L^2\lambda),\qquad
+ 1-r_L(p,v)\le C/(L\sqrt{\lambda})\quad(L\sqrt{\lambda}\ge C_0).
+\]
+
+**Upper bound.** Subtract the orthogonal projection onto \(\ker d_K\) from each relative trial variation. Its curl is unchanged, and the resulting \(a\) has \(d_{0,K}^*a=0\) since \(d_Kd_{0,K}=0\). For the relative cubical Laplacian (ordinary cochain Hodge framework; compare [Dodziuk, §4](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/dodziuk.pdf#page=5)), each edge component is the tensor sum of the one-dimensional edge Laplacian in its own coordinate and Dirichlet vertex Laplacians in the other two. To verify, write the cube relative complex as the signed tensor product of the interval relative complexes. In the Hodge square the cross terms anticommute and cancel. The interval differential is the first difference of vertex arrays extended by zero at the two endpoints; its vertex square is the Dirichlet sine matrix with first eigenvalue \(4\sin^2(\pi/(2L))\). The edge square is nonnegative, with its constant kernel. Consequently \(\|a\|\le C L\|d_Ka\|\) on the chosen co-closed representative, without penalizing pure gradients. Since \(d_Ka\) is the global curl of its zero extension,
+\[
+ |\langle dA,d_Ka\rangle|=|\lambda\langle A,a\rangle|
+ \le C\lambda L\,M_L^{1/2}|v|\|d_Ka\|.
+\]
+Taking the variational supremum and using the exact face count gives the two upper bounds. In fact the two sine factors give \(\lambda_{\min}(\Delta_{1,K})\ge8/L^2\), sufficient for \(C=1/8\) in the soft upper bound.
+
+**Lower bound.** Take \(a=\chi_L A\) on edges, with a translated regular real bump vanishing near the boundary, identically one on a fixed fraction of the cube, nonnegative and with edge-to-edge Lipschitz bound \(C/L\). Sample the bump at edge midpoints. The inner product \(\lambda\langle A,a\rangle\) is at least \(c\lambda L^3|v|^2\), since each orientation has \(c L^3\) unit-valued bump samples (fix constants also for the finitely small \(L\)). By expanding each plaquette curl and adding/subtracting the value of the bump at the face centre, \(\|da\|^2\le CL^3(\lambda+L^{-2})|v|^2\). The single test therefore gives \(r_L\ge c L^2\lambda/(1+L^2\lambda)\).
+
+**Large window.** For \(L\sqrt\lambda\) sufficiently large choose an interior ramp of integer width \(w\asymp\max(1,\lambda^{-1/2})\), with \(w\le L/4\), to extend \(a=\chi A\) by zero near the boundary. The residual \(dA-d_K a\) inside the cube lies only in the collar including its boundary faces. The same plaquette estimate now gives squared norm \(\le C L^2 w(\lambda+w^{-2})|v|^2\); also include the pinned boundary faces in this count. Projection minimizes the residual, so division by \(M_L\lambda |v|^2\) gives the stated upper bound on \(1-r_L\) (use \(\lambda\le12\) if \(w\) is order one). No estimate is asserted at harmonic \(p=0\), where the magnetic numerator and denominator vanish.
+
+## 3. Consequence for the complete physical rest comparison
+
+The two real quadratic forms just described are translation invariant. On each transverse momentum subspace their common energy matrix is scalar before the polarization split, so an orthonormal real normal-mode basis within each fixed-frequency space diagonalizes \(\mathscr D_L\) with eigenvalues relative to \(W\) in the above range. The associated \(\mathscr E_L\) multiplier is exactly the complement, including possible mixed inner products when combining the two spectral vectors. For the quantum Maxwell comparator this means that every nonstationary rest matrix element in such a mode has the corresponding amplitude ratio \(r\) or \(1-r\), and Bohr frequency \(\omega=2\sqrt\lambda\). This applies to vacuum and to the fixed-period original Gibbs sums, with the exact \(\omega=0\) part excluded. Occupation and phase-space factors are unchanged from the [one-link test](2026-12-18-wilson-staple-exterior-stress-split.md).
+
+On a soft shell \([\eta,2\eta]\), below the inverse patch width \(\eta L\ll1\), the conditional-excess mark loses order \((\eta L)^4\) in **spectral weight** and its exterior partner retains a fraction \(1-O((\eta L)^2)\) of the original weight. This is sharp by the lower bound for every polarization. A fixed microscopic width or a physical width shrinking with the mesh cannot make the exterior disappear at fixed physical frequency, where \(\eta\) is proportional to the mesh. A width at least of order the wavelength is necessary even to see an order-one fraction of the massless signal, and widths much larger than the wavelength can recover that signal in the conditional decrement, not make it decay. Thus more bounded-size patches, or growing subwavelength patches, cannot substitute for actual interacting exterior control. Ordinary Maxwell massless \(\Theta(\eta^5)\) vacuum rest weight (and the known finite-period controls) still obstruct the target. No continuum limit of Wilson, interacting sign, or common threshold follows. The appropriate pivot is a signed inequality using the real nonabelian exterior dynamics with the original source, not tighter subwavelength conditional geometry.
+
+[Independent finite checks](verify-relative-cube-maxwell-crossover-2026-12-18.mjs) include 47,270 cochain, face-count and sine eigenvalue checks and 168 matrix-free relative Laplacian checks at an axis-aligned transverse wave across five widths, including both regimes. The analytic proof, not finite sampling, provides the uniform bounds.

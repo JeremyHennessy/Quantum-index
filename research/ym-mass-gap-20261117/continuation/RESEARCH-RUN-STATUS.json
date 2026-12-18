@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T12:45:18.784834Z",
-  "finished_utc": "2026-12-18T12:47:28.664Z",
-  "base_commit": "07895b5a27b4bae93036c1cd35bb5987e2f3b5a3",
+  "started_utc": "2026-12-18T13:00:19.478238Z",
+  "finished_utc": "2026-12-18T13:04:01.945Z",
+  "base_commit": "66d08f9d1824b4a26be1872c442c36e2cfe26ff4",
   "disposition": "falsified",
-  "priority": "A3/D1: ordinary exterior staple response",
-  "summary": "Exact nonlinear smooth Wilson source split. A transverse Maxwell control places the full leading soft vacuum and thermal weight in the exterior mark even though force-only inverse fifth is summable.",
-  "verification": "Compact quaternion identity and exact oscillator transition/thermal phase-space proof; 126,530 integer and rational fixtures including 930 zero-staple configurations; internal.",
+  "priority": "A3/D1: wavelength barrier for ordinary exterior control",
+  "summary": "Full relative cube minimization in transverse lattice Maxwell gives sharp soft amplitude loss at subwavelength widths; its exterior retains original leading vacuum and thermal stress weight.",
+  "verification": "Analytic relative Hodge estimate and cutoff trials valid for every transverse polarization; 47,438 finite fixtures including axis numerical projections; internal only.",
   "blockers": [
-    "No interacting suppression of the exterior mark or signed nonlinear remainder.",
-    "Ordinary physical stress inverse moment and dense gap are unpaid."
+    "No actual compact interacting control of exterior covariance or physical inverse moment."
   ],
-  "next_step": "Seek a Wilson-specific signed physical propagation inequality for the exterior staple overlap and exact remainder, with the actual correlated exterior present.",
+  "next_step": "Use magnetic interactions or a signed Wilson-specific exterior construction; do not optimize shrinking patch widths as the mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-staple-exterior-stress-split.md",
-    "continuation/verify-wilson-staple-exterior-stress-split-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-relative-cube-exterior-crossover.md",
+    "continuation/verify-relative-cube-maxwell-crossover-2026-12-18.mjs"
   ]
 }
