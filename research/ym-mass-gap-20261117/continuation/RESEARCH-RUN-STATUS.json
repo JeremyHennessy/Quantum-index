@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T18:00:14.509542+00:00",
-  "finished_utc": "2026-12-18T18:02:07.596Z",
-  "base_commit": "28dd0f049859c28c4ea6518003259b53226efb13",
-  "disposition": "falsified",
-  "priority": "Track A/C–D1: decisive test of uniform zero-slope quadratic separation",
-  "summary": "Derived the exact E-sector determinant and found a simple interior flat-to-dispersive crossing at cos q=8539/20505, ruling out a volume-uniform quadratic gap in the relevant comparison.",
-  "verification": "Actual compact Wilson Schur complement, analytic crossing and rational algebraic-integer exclusion at finite periodic momenta; 2,648 exact rational determinant checks.",
+  "started_utc": "2026-12-18T18:15:30.913592+00:00",
+  "finished_utc": "2026-12-18T18:17:36.743Z",
+  "base_commit": "89ec0e4e5020a92423d9428a5fac29e01a70162e",
+  "disposition": "advance",
+  "priority": "Track A/C–D1: exact original signed quartic coefficient in the true Wilson near-resonant band",
+  "summary": "Derived the finite-volume canonical quartic source matrix with both eliminated sectors and the metric correction, and exhibited an avoided-crossing comparator where quartic source size alone fails.",
+  "verification": "Exact double Feshbach and parallel-frame algebra, fixed-detuning derivative test, and 6,000 rational characteristic-coefficient checks.",
   "blockers": [
-    "The original signed source at near-resonance and higher-order interacting dynamics remain unknown; weak physical calibration and the mass gap are not addressed by the crossing."
+    "Actual Wilson near-crossing matrix element and higher-order connected locality are unevaluated; physical stress inverse moment and mass gap remain open."
   ],
-  "next_step": "Test source-specific cancellation or suppression across the actual near-resonance; avoid a bare quadratic separation argument. Resume the Track B priority audit separately.",
+  "next_step": "Evaluate or bound the actual Wilson normalized quartic off-diagonal in the crossing frames; do not extrapolate the auxiliary avoided-crossing example.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-diagonal-E-crossing.md",
-    "continuation/verify-wilson-diagonal-E-crossing-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-quartic-signed-source.md",
+    "continuation/verify-wilson-quartic-signed-source-2026-12-18.mjs"
   ]
 }
