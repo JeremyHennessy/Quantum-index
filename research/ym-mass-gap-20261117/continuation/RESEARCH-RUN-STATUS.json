@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T14:00:33.012739+00:00",
-  "finished_utc": "2026-12-18T14:02:23.192Z",
-  "base_commit": "c3e177db257727cb1f139e5be044a8bc362c8d8c",
+  "started_utc": "2026-12-18T14:15:43.290775+00:00",
+  "finished_utc": "2026-12-18T14:17:25.657Z",
+  "base_commit": "875598cd694a659f3d0837a3e2c4ec49b61dcf27",
   "disposition": "advance",
-  "priority": "Track A/A3–D1: joint ordinary thermal force tails on prescribed dense link sets",
-  "summary": "Proved an exponential upper-tail bound for genuine compact Wilson one-link excess and force sums on arbitrary prescribed link sets, uniform in volume and original thermal period, with the moving exterior retained.",
-  "verification": "Analytic two-law joint rare-event comparison, product lift, shared-Gauss half-well heat trace, weighted Schatten and finite graph coloring; 214,335 supporting geometry and subset-expansion checks. The Bernoulli control rejects a covariance inference.",
+  "priority": "Track B/Paper I: actual ordered noncommuting midpoint sweep and precedence check",
+  "summary": "Derived the signed-original-period Wilson blank and complete low-band comparison for a finite ordered sweep, and attributed its sharp universal amplitude input to established projection algebra rather than a new theorem.",
+  "verification": "Analytic form, Schatten and singular-value proofs; 7,948 exact-rational projector and numerical near-parallel rotation checks; compared Gao Theorem 1, Khabbazi Oskouei–Mancini–Wilde Eq. 3.22 and Draper–Gupta §3.3.",
   "blockers": [
-    "No spatial decay of exterior means or original normalized signed stress response.",
-    "No progress to the inverse-5/2 physical moment or native finite-step continuum calibration."
+    "Only a finite ordered attenuation: hard intersection, volume-uniform aggregate debit and uniform physical-time calibration not proved.",
+    "No standalone priority claim; unchanged physical normalized stress inverse moment and common mass threshold."
   ],
-  "next_step": "Attack a two-time signed exterior response or a source-relative comparison; do not pursue another one-time concentration estimate in isolation.",
+  "next_step": "Return to Track A two-time signed exterior/source-relative comparison; Paper I originality depends on actual Wilson input, not another projection composition.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-joint-ordinary-link-scale.md",
-    "continuation/verify-wilson-joint-ordinary-link-scale-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ORDERED-CUT-SWEEP-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-paper-i-ordered-cut-sweep-2026-12-18.mjs"
   ]
 }
