@@ -1,5 +1,10 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 18: Bose–Hubbard low-density estimates versus original Wilson's short heat slab
+
+[Exact occupied-label comparison](../2026-12-18-wilson-thermal-electric-label-exponential.md) cites [Tong–Kuwahara–Gong, Theorems 1–2](https://arxiv.org/pdf/2411.10759#page=8) for high-temperature factorial moments and independently established connected clustering, and acknowledges the earlier original-step Wilson character-tail scale. The distinct verified extension is an all-(B) above minimum short-slab Hamiltonian estimate using local compact Wilson pressure and the physical Gauss trace. It supplies no analogous connected-clustering theorem or new priority determination. Readiness B unchanged.
+
+
 ### December 18: original-step signed comparison versus quantum Zeno subdivision
 
 [Theorem-level check](PAPER-I-NATIVE-SUBDIVISION-ZENO-PRIORITY-2026-12-18.md) compares [Exner–Ichinose Theorems 1.1–1.2](https://arxiv.org/pdf/2012.15061#page=2) with the exact original-period Wilson soft proper-color test. Their fixed-generator form product is not a native-grid Gibbs or source preservation theorem. A three-level exact comparator shows original cut-smallness and signed correctness are insufficient for uniform subdivision; the omitted form-energy tail is the concrete additional criterion. Abstract product and min–max math credited. Part of the scoped interacting Wilson question, not a priority claim or readiness promotion.
