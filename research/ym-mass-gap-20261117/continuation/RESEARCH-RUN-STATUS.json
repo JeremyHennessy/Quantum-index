@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T09:45:44.369532+00:00",
-  "finished_utc": "2026-12-18T09:47:22.880Z",
-  "base_commit": "39eeccd252dd2967abbae0900c4c1e7d555c54db",
+  "started_utc": "2026-12-18T10:00:00.226857+00:00",
+  "finished_utc": "2026-12-18T10:01:46.434Z",
+  "base_commit": "4840116d5fcb4ad766aa73471cace8dc4c79363a",
   "disposition": "advance",
-  "priority": "C/D1 linked thermal first-band stress",
-  "summary": "Exact radial transport factorizes across disjoint edge clusters even when component kinetic labels are charged. Connected coefficients remove the N^4 prefactor from the original stress transition amplitude in the already admitted shrinking strong-coupling region.",
-  "verification": "Full ambient fixed-energy tuple factorization, Gauss restriction, contour/Cauchy count, remainder majorant, and 127181 exact assertions. Internal only.",
+  "priority": "Track B cubic point-splitting priority",
+  "summary": "Cubic virtual-link partial colors and flux truncation are established. For every fixed trivalent six-link tree, a crossed balanced triple has soft-projector distance asymptotically at least sqrt(383)/384 from every operator diagonal in that tree's fixed-label basis. This is a kinematic nonimplication, not proof of priority for interacting Wilson deletion.",
+  "verification": "Primary-source theorem-level comparison, tree matching and exact CG parity proof, 20403 exact checks over all 105 tree shapes and multiplicity fixtures; internal only.",
   "blockers": [
-    "Admitted |κ/a| still falls as 1/N; factorial control supplies no uniform analytic radius or proof for high common energies, weak physical limit, or the missing inverse fifth."
+    "The finite-dimensional obstruction does not prove a Wilson heat-tail bound, simultaneous survivor rank or an energy gap. Interacting original-period scientific priority remains unresolved."
   ],
-  "next_step": "Unless a convergent local analytic estimate is available, pivot away from adding first-band coefficients to the actual weak-physical source mechanism or the original research manuscript priority.",
+  "next_step": "Return to the primary weak-physical source mechanism, and on the next Track B batch audit interacting Euclidean cut and transfer estimates rather than recoupling alone.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-linked-first-band-source.md",
-    "continuation/verify-wilson-linked-first-band-source-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SPLIT-TREE-CROSSED-TRIPLE-PRIORITY-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-split-tree-crossed-triple-2026-12-18.mjs"
   ]
 }

@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 18: fixed split-tree truncations cannot represent all soft balanced triples
+
+[Exact cubic point-splitting comparison](PAPER-I-SPLIT-TREE-CROSSED-TRIPLE-PRIORITY-2026-12-18.md) credits Raychowdhury–Stryker Fig. 6 and Eq. (90) for the virtual color and their digitization §II for upper flux/register truncation. For every fixed trivalent tree on six equal SU(2) carriers, a crossed triple gives an operator norm distance at least √383/384 asymptotically from all functions of that tree’s labels. This is a consequence of classical recoupling and a quantitative distinction, not a prior claim for a new kinematical representation or a dynamical Wilson result. Readiness B unchanged.
+
 ### December 17: exact triangle channels are a classical consequence
 
 [Exact triangle channels](PAPER-II-B2-TRIANGLE-EXACT-CHANNELS-2026-12-17.md) reduces three cuts to a single four-point Plücker relation and one monomial complete intersection per spin channel. All characteristic-zero channel homologies follow from classical straightening and Stanley–Watanabe Lefschetz. This independently proves the literal quarter triangle and finds exact fixed-power failure already at multiplier two, including at equal raises; the full eleven-cut theorem still requires mixed-channel ranks. The three-cut result should not be claimed as Paper II novelty. Readiness B unchanged.
