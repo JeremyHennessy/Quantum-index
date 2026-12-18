@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T11:00:21.248996+00:00",
-  "finished_utc": "2026-12-18T11:02:51.084Z",
-  "base_commit": "0cbeba81327ca09fa399c7558aa6003daf7cac79",
+  "started_utc": "2026-12-18T11:14:46.957073+00:00",
+  "finished_utc": "2026-12-18T11:18:10.998Z",
+  "base_commit": "18283532137714024383fe6a05e3c4344c3fa98e",
   "disposition": "advance",
-  "priority": "Track B: native Wilson cut versus published site-seam measurement",
-  "summary": "At fixed finite spatial isotropic regulator and all N>=2, the same single-link projector has native site and midpoint occupations with leading powers beta^2 and beta^6; corresponding original-period blank Schatten loads have leading powers beta and beta^3. Earlier vacuum calculation, published site measurement, and standard abstract truncation are credited.",
-  "verification": "Exact physical Peter–Weyl trace bound, uniform period/length readback and 16434 integer geometry and scale checks. Internal only.",
+  "priority": "Track A D1: actual native-period subharmonic measurement and thermal debit",
+  "summary": "A fixed-order positive native Wilson harmonic filter pays two extra subharmonic powers per added mode without changing the real-time local comparison powers. Actual Maxwell cumulative thermal bias is order (B b)^(-2m), sharp relative to the exponential bias for a true sharp dyad.",
+  "verification": "Exact harmonic partial fractions and contact cancellations; independent Bose pair phase-space and dominated convergence; 2720 exact algebra checks. Internal only.",
   "blockers": [
-    "Strong coupling with fixed spatial regulator; no weak-coupling volume uniformity or external priority. No Track A infrared bound."
+    "Actual Wilson common-energy and exterior estimates, normalized physical source and inverse moment unpaid; no threshold."
   ],
-  "next_step": "Central Track A original forward shell estimate; later B audit of the actual quantitative exposed-color and signed-window hypotheses versus prior compact reflection results.",
+  "next_step": "Use fixed-order readout only with a Wilson-specific local state or source-weighted common-energy bound; do not tune higher order alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-FINITE-PERIOD-NATIVE-SEAM-PRIORITY-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-finite-period-native-seam-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-higher-native-harmonic-cooling.md",
+    "continuation/verify-wilson-higher-harmonic-cooling-2026-12-18.mjs"
   ]
 }
