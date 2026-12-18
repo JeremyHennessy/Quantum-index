@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T21:45:30.656052Z",
-  "finished_utc": "2026-12-18T21:47:21.239Z",
-  "base_commit": "7801d906a757d58869ff11656ad75e7f28f2c2d4",
-  "disposition": "falsified",
-  "priority": "Track B frozen Theorem 2 attribution and Track A original-source compression",
-  "summary": "Strictly positive native transfer satisfies small angle and same-period signed readout control and preserves a true light energy to relative O(h), yet compression makes its original dark line visible at inverse-fifth cost ≥c/h.",
-  "verification": "Exact positive kernel, rational secular brackets, minmax, native powers and bounded source derivations; 6615 exact checks; Knyazev–Argentati and Draper–Gupta compared at theorem/equation level.",
+  "started_utc": "2026-12-18T22:00:35.224492Z",
+  "finished_utc": "2026-12-18T22:02:40.840Z",
+  "base_commit": "6e0e7ae6bc50a95bb0664c1e4ae4e57b6e529d8c",
+  "disposition": "advance",
+  "priority": "Track A D1 original finite-temperature stress, global electric center sectors",
+  "summary": "Exact vacuum selection and a volume- and coupling-controlled source debit for the original nontrivial global center sectors, stated in terms of verified operator twist-trace identities, not measured deficits.",
+  "verification": "Actual Gauss-compatible center, force and positivity proof; 218922 arithmetic checks; one-form/flux-Fourier literature attributed. No numerical Wilson twist ratio or mass gap claimed.",
   "blockers": [
-    "No source-relative low-frequency preservation or interacting D1 bound. Wilson theorem originality and dense threshold remain unresolved."
+    "No estimate of the required twist deficit in the physical scaling path; surviving center-neutral stress and dense-state threshold remain open."
   ],
-  "next_step": "Use unchanged Wilson dynamics or identify an interaction-specific singular weighted source comparison; no more generic Ritz optimization.",
+  "next_step": "Attack center-neutral correlated exterior source in the unchanged dynamics; do not conflate the exact partition criterion with a verified cooling rate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-RETAINED-LOW-BAND-SOURCE-LEAKAGE-2026-12-18.md",
-    "continuation/verify-positive-transfer-low-band-source-leakage-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-center-flux-stress-debit.md",
+    "continuation/verify-wilson-center-flux-stress-debit-2026-12-18.mjs"
   ]
 }
