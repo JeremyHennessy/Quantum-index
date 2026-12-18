@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Research branch only. No mass-gap proof.** [First-band signed thermal gain](2026-12-18-wilson-first-band-thermal-reflection.md) uses a center flip and physical spectral transport to remove the quadratic coupling contribution to nonstationary stress transitions inside the strong-coupling plaquette band. [Previous register](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-18-0930.md). Frozen manuscript unchanged; readiness B. No Phase 15, main merge, production, spending, publication or external contact.
+**Research branch only. No mass-gap proof.** [Linked first-band source](2026-12-18-wilson-linked-first-band-source.md) bounds each connected coefficient independently of volume and removes the N⁴ amplitude loss for the exact original thermal first band in the shrinking strong-coupling window. [Previous register](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-18-0945.md). Frozen manuscript unchanged; readiness B. No Phase 15, main merge, production, spending, publication or external contact.
 
 | Obligation | Strongest verified result | Remaining obstacle and decisive next test |
 |---|---|---|

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T09:29:54.613369+00:00",
-  "finished_utc": "2026-12-18T09:31:56.004Z",
-  "base_commit": "1a31668a614e2750319f551b4cd056b14fa72c98",
+  "started_utc": "2026-12-18T09:45:44.369532+00:00",
+  "finished_utc": "2026-12-18T09:47:22.880Z",
+  "base_commit": "39eeccd252dd2967abbae0900c4c1e7d555c54db",
   "disposition": "advance",
-  "priority": "C/D1 actual hot first-band stress",
-  "summary": "An exact cubical center flip makes the transported physical first plaquette band Hamiltonian even in magnetic coupling. Its quadratic contribution to nonstationary original scalar stress vanishes as a conserved spectral term, giving fourth-order amplitude at finite-volume strong coupling without dividing by an internal Bohr frequency.",
-  "verification": "Kato transport compression, explicit resolvent/Cauchy radius, detailed balance with full thermal normalization, and 35712 assertions for the sign and sharp comparator. Internal only.",
+  "priority": "C/D1 linked thermal first-band stress",
+  "summary": "Exact radial transport factorizes across disjoint edge clusters even when component kinetic labels are charged. Connected coefficients remove the N^4 prefactor from the original stress transition amplitude in the already admitted shrinking strong-coupling region.",
+  "verification": "Full ambient fixed-energy tuple factorization, Gauss restriction, contour/Cauchy count, remainder majorant, and 127181 exact assertions. Internal only.",
   "blockers": [
-    "Analytic radius scales inversely with plaquette count; all other common energies, weak physical coupling and additional frequency gain remain open."
+    "Admitted |κ/a| still falls as 1/N; factorial control supplies no uniform analytic radius or proof for high common energies, weak physical limit, or the missing inverse fifth."
   ],
-  "next_step": "Seek a local estimate on the surviving interacting source or a symmetry that controls it beyond the finite-volume expansion; do not infer additional powers of frequency from coupling powers.",
+  "next_step": "Unless a convergent local analytic estimate is available, pivot away from adding first-band coefficients to the actual weak-physical source mechanism or the original research manuscript priority.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-first-band-thermal-reflection.md",
-    "continuation/verify-wilson-first-band-thermal-reflection-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-linked-first-band-source.md",
+    "continuation/verify-wilson-linked-first-band-source-2026-12-18.mjs"
   ]
 }
