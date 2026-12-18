@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T10:00:00.226857+00:00",
-  "finished_utc": "2026-12-18T10:01:46.434Z",
-  "base_commit": "4840116d5fcb4ad766aa73471cace8dc4c79363a",
-  "disposition": "advance",
-  "priority": "Track B cubic point-splitting priority",
-  "summary": "Cubic virtual-link partial colors and flux truncation are established. For every fixed trivalent six-link tree, a crossed balanced triple has soft-projector distance asymptotically at least sqrt(383)/384 from every operator diagonal in that tree's fixed-label basis. This is a kinematic nonimplication, not proof of priority for interacting Wilson deletion.",
-  "verification": "Primary-source theorem-level comparison, tree matching and exact CG parity proof, 20403 exact checks over all 105 tree shapes and multiplicity fixtures; internal only.",
+  "started_utc": "2026-12-18T10:15:33.124914+00:00",
+  "finished_utc": "2026-12-18T10:17:51.822Z",
+  "base_commit": "ee1f5f029017344ad649c7231bbeeb88ed42ab4b",
+  "disposition": "falsified",
+  "priority": "Track A D1: causal-radius rest substitution",
+  "summary": "The complete signed Maxwell calibration has a positive hard thermal scattering weight of order eta^5 in a causal-radius commutator shell and eta^4 forward; that weight vanishes identically at exact rest. A massive free vacuum with a true gap has even larger moving thermal leakage.",
+  "verification": "Independent on-shell Jacobian and polarization calculation, dominated convergence, exact rest and massive controls; 36896 exact arithmetic checks. Internal only.",
   "blockers": [
-    "The finite-dimensional obstruction does not prove a Wilson heat-tail bound, simultaneous survivor rank or an energy gap. Interacting original-period scientific priority remains unresolved."
+    "No interacting Wilson fixed-momentum source bound, both exterior terms unpaid, no inverse fifth or dense threshold."
   ],
-  "next_step": "Return to the primary weak-physical source mechanism, and on the next Track B batch audit interacting Euclidean cut and transfer estimates rather than recoupling alone.",
+  "next_step": "Keep exact spatial character or use the previously qualified one-sided cone cut with an explicit weighted leakage budget; bound the original on-cone signal rather than an unfiltered wavepacket.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SPLIT-TREE-CROSSED-TRIPLE-PRIORITY-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-split-tree-crossed-triple-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-hard-thermal-window.md",
+    "continuation/verify-maxwell-hard-window-2026-12-18.mjs"
   ]
 }
