@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T12:30:17.405618Z",
-  "finished_utc": "2026-12-18T12:32:19.783Z",
-  "base_commit": "bd4306c3a17a1081a48c940cfb23bdd51d227f3f",
-  "disposition": "advance",
-  "priority": "A3/D1: original thermal period and repeated local Wilson rare fields",
-  "summary": "Short weighted slabs normalize at the original period, cancel the exterior free energy and remove the previous linear-period rare-field charge; several times can be included without treating recurrence as independent.",
-  "verification": "Analytic Gram–Schatten, gauge-lift and original trace argument; 47,742 finite checks; internal validation only.",
+  "started_utc": "2026-12-18T12:45:18.784834Z",
+  "finished_utc": "2026-12-18T12:47:28.664Z",
+  "base_commit": "07895b5a27b4bae93036c1cd35bb5987e2f3b5a3",
+  "disposition": "falsified",
+  "priority": "A3/D1: ordinary exterior staple response",
+  "summary": "Exact nonlinear smooth Wilson source split. A transverse Maxwell control places the full leading soft vacuum and thermal weight in the exterior mark even though force-only inverse fifth is summable.",
+  "verification": "Compact quaternion identity and exact oscillator transition/thermal phase-space proof; 126,530 integer and rational fixtures including 930 zero-staple configurations; internal.",
   "blockers": [
-    "No ordinary connected stress estimate or physical inverse fifth.",
-    "Ordered Hamiltonian-time regulator; exact native finite-step and physical normalization still need full comparison."
+    "No interacting suppression of the exterior mark or signed nonlinear remainder.",
+    "Ordinary physical stress inverse moment and dense gap are unpaid."
   ],
-  "next_step": "Seek the low-frequency bound on ordinary signed stress with the correlated exterior retained rather than optimize rare-field constants.",
+  "next_step": "Seek a Wilson-specific signed physical propagation inequality for the exterior staple overlap and exact remainder, with the actual correlated exterior present.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-short-slab-thermal-excess.md",
-    "continuation/verify-wilson-short-slab-thermal-excess-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-staple-exterior-stress-split.md",
+    "continuation/verify-wilson-staple-exterior-stress-split-2026-12-18.mjs"
   ]
 }
