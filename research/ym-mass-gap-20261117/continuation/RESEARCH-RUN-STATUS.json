@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T00:15:04.985Z",
-  "finished_utc": "2026-12-18T00:16:43.384Z",
-  "base_commit": "72d23902d784230ba324ea417b632af8f7a058ca",
-  "disposition": "advance",
-  "priority": "C/D1 original Hamiltonian thermal measurement debit and B2 literal triangle precedence",
-  "summary": "The exact Gauss-projected Gibbs path and paired positive Lehmann weights control the original-period matched readout residual after one inverse power over a full bounded window, paying all common energies. A direct specialization identity from prior matroid work fails on a triangle of the actual eleven-cut graph.",
-  "verification": "Analytic gauge-twisted Feynman–Kac with separated conditional bridge intervals and exact spectral comparison; primary theorem compared; 16,818 independent exact arithmetic checks. No Wilson simulation or external referee.",
+  "started_utc": "2026-12-18T00:30:43.439Z",
+  "finished_utc": "2026-12-18T00:32:07.641Z",
+  "base_commit": "137a15b4a42ad90c2516577e7c07810e0bebdd21",
+  "disposition": "falsified",
+  "priority": "D1 falsification of analytic pressure as infrared mechanism; B2 nonspecializing literal circuit",
+  "summary": "Exact Wilson-form normalized stress comparator has uniform complex pressure derivatives, every subcritical inverse moment, positive first/third moment floors, and a harmonic-series critical inverse fifth. A real eight-spoke square loses six degree-two terms under the proposed matroid specialization.",
+  "verification": "Analytic product spectrum and uniform complex thermal derivative bounds; exact normal monomial proof and 1,862 independent arithmetic checks. Comparator is not Wilson Yang–Mills.",
   "blockers": [
-    "Unchanged interacting connected signal, inverse fifth, finite-step isotropic transfer, thermal-volume exchange and worldwide literal rank priority."
+    "Need Wilson-specific ambient near-threshold estimate or joint signed cancellation; actual continuum construction and global literal rank/priority remain open."
   ],
-  "next_step": "Pivot from handle noise to the unchanged low-energy source; seek a Wilson-specific signed cancellation or an interacting upper bound exceeding the Maxwell benchmark.",
+  "next_step": "Abandon generic pressure and handle optimization; investigate actual adjoining plaquette magnetic dynamics of the unchanged source or a source-weighted physical connected bound.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-matched-thermal-physical-band.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-MATROID-TRIANGLE-SPECIALIZATION-2026-12-18.md",
-    "continuation/verify-wilson-thermal-matched-triangle-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-form-analytic-pressure-soft-tail.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-MATROID-CIRCUIT-SPECIALIZATION-2026-12-18.md",
+    "continuation/verify-analytic-pressure-circuit-controls-2026-12-18.mjs"
   ]
 }
