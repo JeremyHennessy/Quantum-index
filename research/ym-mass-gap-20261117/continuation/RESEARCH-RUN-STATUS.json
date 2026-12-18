@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T13:00:19.478238Z",
-  "finished_utc": "2026-12-18T13:04:01.945Z",
-  "base_commit": "66d08f9d1824b4a26be1872c442c36e2cfe26ff4",
-  "disposition": "falsified",
-  "priority": "A3/D1: wavelength barrier for ordinary exterior control",
-  "summary": "Full relative cube minimization in transverse lattice Maxwell gives sharp soft amplitude loss at subwavelength widths; its exterior retains original leading vacuum and thermal stress weight.",
-  "verification": "Analytic relative Hodge estimate and cutoff trials valid for every transverse polarization; 47,438 finite fixtures including axis numerical projections; internal only.",
+  "started_utc": "2026-12-18T13:14:25.040450Z",
+  "finished_utc": "2026-12-18T13:16:51.033Z",
+  "base_commit": "4b513b57b22cc349d0abdb66cf49213cdeee0289",
+  "disposition": "advance",
+  "priority": "Track B Paper I: aggregate incompatible local cuts with exact band and signed-period guarantees",
+  "summary": "Original Wilson cutoff extends to weighted local effects allowing incompatible cuts at a vertex, and to their positive thresholds with explicit loss. No hard-union comparison is justified.",
+  "verification": "Convex positive expansion, exact shared-endpoint Gauss action and Schatten inequalities; 16,357 finite noncommuting fixture checks; prior positive-edge results reused, not repeated.",
   "blockers": [
-    "No actual compact interacting control of exterior covariance or physical inverse moment."
+    "No conclusion on all-cuts hard-union conditioning or physical low-energy propagation.",
+    "Original interacting estimate's priority and compact ordinary stress gap still unresolved."
   ],
-  "next_step": "Use magnetic interactions or a signed Wilson-specific exterior construction; do not optimize shrinking patch widths as the mechanism.",
+  "next_step": "Track A: analyze original signed exterior contribution. Track B: examine exposed-geometry source-relative estimate against named constructive Wilson bounds rather than further count variants.",
   "evidence_paths": [
-    "continuation/2026-12-18-maxwell-relative-cube-exterior-crossover.md",
-    "continuation/verify-relative-cube-maxwell-crossover-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-INCOMPATIBLE-CUT-EFFECTS-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-paper-i-incompatible-cut-effects-2026-12-18.mjs"
   ]
 }
