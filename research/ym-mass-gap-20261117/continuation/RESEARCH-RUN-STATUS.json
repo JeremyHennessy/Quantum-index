@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T22:30:34.030931Z",
-  "finished_utc": "2026-12-18T22:32:39.718Z",
-  "base_commit": "f028fdcfb00160cdc03c8f477df45af8722dabc5",
+  "started_utc": "2026-12-18T22:44:38.653826Z",
+  "finished_utc": "2026-12-18T22:46:11.905Z",
+  "base_commit": "f124f3d38e4186ea74f68c87be5518998dd3778b",
   "disposition": "advance",
-  "priority": "Track A C/D1 exact connected Wilson twist-source inference",
-  "summary": "Actual original-period forced twist traces yield a certified two-marker error linear up to log squared in real-source tolerance, using logarithmically many probes and no small twisted-partition division.",
-  "verification": "Gauge-compatible positive path and ordered polarization, Chebyshev analytic proof with sharp class test; 6536 exact integer assertions.",
+  "priority": "Track A D1 original Wilson source–twist stability at native strong coupling",
+  "summary": "Topological odd plaquette supports require a full wrapping area. Actual Wilson strong-coupling clusters yield exponential forced stability and a volume-uniform plateau-subtracted paired contrast.",
+  "verification": "Haar parity, periodic boundary and rooted complex cluster derivation; 14184 exact cubical checks; Kotecky–Preiss credited.",
   "blockers": [
-    "Real-source stability on actual weak Wilson at physical scales and the original neutral infrared spectral bound are not established."
+    "The strong-coupling polydisc excludes the physical weak running trajectory; the center-neutral absolute normalized source remains open."
   ],
-  "next_step": "Test interaction-specific stability of the forced twist response, including the source normalization and connected spatial sum, or pivot without more inversion refinements.",
+  "next_step": "Find a weak-coupling replacement for small plaquette activities or pivot from topological contrast to the absolute neutral channel. Do not optimize strong-coupling constants.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-connected-twist-finite-forcing.md",
-    "continuation/verify-wilson-connected-twist-finite-forcing-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-wrapping-cluster-forced-contrast.md",
+    "continuation/verify-wilson-wrapping-cluster-forced-contrast-2026-12-18.mjs"
   ]
 }
