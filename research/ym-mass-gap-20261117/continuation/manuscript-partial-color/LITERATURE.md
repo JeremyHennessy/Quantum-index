@@ -350,3 +350,7 @@ The [compact-group audit](COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-
 ### December 14: pair-only twelve-cut defect and improved all-link margin
 
 [Internal comparison](PAPER-II-FIFTEEN-CUT-LINKS-AND-FIRST-DEFECT-2026-12-14.md): the complete quarter-regime matching-module independence substantially follows from the December 3 referee argument; the n≥5q+4 calculation improves that donor threshold for q≥3. Howard–Millson–Snowden–Vakil's bracket basis and invariant ideal and Maszczyk's distributive-lattice homology remain antecedents, not a computation of this powered mixed sector. The exact one-edge obstruction and pair-only S₆ character refine the earlier all-25 comparison. Scope: nontrivial extension, worldwide priority unconfirmed; readiness B.
+
+### December 18 UTC: dense original-midpoint soft-color counts
+
+[Additive audit](PAPER-I-DENSE-SOFT-COUNT-PRIORITY-2026-12-18.md) checks Draper–Gupta Eqs. (47c)–(48), (53c)–(54) and Biskup–Chayes–Starr Theorem 2.4, Eq. (2.23). The former supplies literal finite-period site and site-singlet probabilities; the latter supplies the standard reflected spatial product bound. Neither is the compact isotropic kinetic-midpoint count load in the frozen comparison. The extension to adjoining stars uses exact opposite-end action commutation (one cut per vertex), greedy packing, a nonnegative generating expansion and Schatten Hölder. It is a direct consequence of the project's separated estimate and standard mathematics, not a separate original theorem. Frozen manuscript and readiness B unchanged.

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T12:00:48.828856Z",
-  "finished_utc": "2026-12-18T12:02:36.556Z",
-  "base_commit": "8fc60b121d922f001caca75a7bf008e18fa9904d",
+  "started_utc": "2026-12-18T12:14:35.812500Z",
+  "finished_utc": "2026-12-18T12:16:29.052Z",
+  "base_commit": "f18db0c90cb7d371f22cc320e4888537b2e6a7f1",
   "disposition": "advance",
-  "priority": "A3/D1: homogeneous rare-field aggregation",
-  "summary": "Original-period Gauss Gibbs, smooth retained cutoffs and interacting force cone bound the exact-rest exceptional source uniformly in ambient volume; all common thermal energies kept.",
-  "verification": "Analytic cutoff functional calculus, thermal Gram and spatial tail comparison; 25,788 numerical/finite combinatorial checks; not external review.",
+  "priority": "Track B Paper I: dense soft-color count and priority scope",
+  "summary": "Exact joint endpoint commutation and positive packing transfer the separated real Wilson cutoff to dense weighted count deletions, preserving low-band and same-period signed-window warranties. Routine extension, not standalone originality.",
+  "verification": "Original primary-source equations checked; analytic proof plus 29,915 finite checks; no external review.",
   "blockers": [
-    "Ordinary signed stress covariance including exterior means remains unpaid.",
-    "Physical normalization, period scaling and dyadic inverse-fifth summability not established."
+    "Original exposed geometry and source-relative signed estimate still need final priority review.",
+    "No progress on ordinary low-frequency physical propagation in this batch."
   ],
-  "next_step": "Seek an interacting signed ordinary-field bound that keeps the correlated exterior contribution and improves on Maxwell.",
+  "next_step": "Return to Track A ordinary signed rest response, retaining correlated exterior data. In Track B compare the original exposed midpoint cap itself against published constructive Wilson estimates.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-rare-rest-aggregation.md",
-    "continuation/verify-wilson-rare-rest-aggregation-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-DENSE-SOFT-COUNT-PRIORITY-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-paper-i-dense-soft-count-2026-12-18.mjs"
   ]
 }
