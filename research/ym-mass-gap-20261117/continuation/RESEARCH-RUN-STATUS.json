@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T00:00:40.317Z",
-  "finished_utc": "2026-12-18T00:02:38.990Z",
-  "base_commit": "d37d64afdf580ad776d7e528c001ba4c8c8e9f2a",
+  "started_utc": "2026-12-18T00:15:04.985Z",
+  "finished_utc": "2026-12-18T00:16:43.384Z",
+  "base_commit": "72d23902d784230ba324ea417b632af8f7a058ca",
   "disposition": "advance",
-  "priority": "C/D1 actual source readout in physical bands; B2 exact older theorem attribution",
-  "summary": "The signed matched-handle residual has squared delayed norm O(delta²), yielding small source-vector difference on every bounded actual vacuum spectral band. The auxiliary binary powered-star theorem follows from published matroid specialization and a regular hyperplane section.",
-  "verification": "Analytic joint bridge and positive physical spectral projection, source-weighted normalization, explicit soft-line falsification, primary theorem/assumptions checked, 81,347 arithmetic and modular assertions. No Wilson simulation or external peer review.",
+  "priority": "C/D1 original Hamiltonian thermal measurement debit and B2 literal triangle precedence",
+  "summary": "The exact Gauss-projected Gibbs path and paired positive Lehmann weights control the original-period matched readout residual after one inverse power over a full bounded window, paying all common energies. A direct specialization identity from prior matroid work fails on a triangle of the actual eleven-cut graph.",
+  "verification": "Analytic gauge-twisted Feynman–Kac with separated conditional bridge intervals and exact spectral comparison; primary theorem compared; 16,818 independent exact arithmetic checks. No Wilson simulation or external referee.",
   "blockers": [
-    "Unchanged ambient neutral spectral weight, inverse fifth, thermal/isotropic limits, and literal multigraded rank/priority."
+    "Unchanged interacting connected signal, inverse fifth, finite-step isotropic transfer, thermal-volume exchange and worldwide literal rank priority."
   ],
-  "next_step": "Seek an actual interacting gain on the unchanged connected neutral source rather than another auxiliary readout; compare literal moving-degree structure with established multigraded resolutions.",
+  "next_step": "Pivot from handle noise to the unchanged low-energy source; seek a Wilson-specific signed cancellation or an interacting upper bound exceeding the Maxwell benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-matched-residual-physical-band.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-POWERED-STAR-ATTRIBUTION-2026-12-18.md",
-    "continuation/verify-wilson-matched-band-star-priority-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-matched-thermal-physical-band.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-MATROID-TRIANGLE-SPECIALIZATION-2026-12-18.md",
+    "continuation/verify-wilson-thermal-matched-triangle-2026-12-18.mjs"
   ]
 }
