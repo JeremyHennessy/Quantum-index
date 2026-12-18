@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T10:45:42.960779+00:00",
-  "finished_utc": "2026-12-18T10:48:06.664Z",
-  "base_commit": "4a29502a199082b6c081039a6c3617ff3c5d63f5",
-  "disposition": "falsified",
-  "priority": "Track A D1: original forward versus commutator rest debit",
-  "summary": "An actual fixed-parameter homogeneous local comparator with a gapped vacuum source has eta^5 hard thermal forward rest shells but eta^6 commutator shells. Consequently inverse-fifth commutator summability does not entail original forward summability at fixed positive period.",
-  "verification": "Exact Fock contractions, regular cubic coarea, independent gapped spin source and 891 exact finite-scale tests; internal only.",
+  "started_utc": "2026-12-18T11:00:21.248996+00:00",
+  "finished_utc": "2026-12-18T11:02:51.084Z",
+  "base_commit": "0cbeba81327ca09fa399c7558aa6003daf7cac79",
+  "disposition": "advance",
+  "priority": "Track B: native Wilson cut versus published site-seam measurement",
+  "summary": "At fixed finite spatial isotropic regulator and all N>=2, the same single-link projector has native site and midpoint occupations with leading powers beta^2 and beta^6; corresponding original-period blank Schatten loads have leading powers beta and beta^3. Earlier vacuum calculation, published site measurement, and standard abstract truncation are credited.",
+  "verification": "Exact physical Peter–Weyl trace bound, uniform period/length readback and 16434 integer geometry and scale checks. Internal only.",
   "blockers": [
-    "No actual Wilson common-energy or forward shell upper bound, no physical normalization or threshold."
+    "Strong coupling with fixed spatial regulator; no weak-coupling volume uniformity or external priority. No Track A infrared bound."
   ],
-  "next_step": "Supply an original Wilson absolute-energy-resolved bound or justify shell-indexed thermal-to-vacuum cooling; next allocated secondary batch audits actual interacting manuscript priority.",
+  "next_step": "Central Track A original forward shell estimate; later B audit of the actual quantitative exposed-color and signed-window hypotheses versus prior compact reflection results.",
   "evidence_paths": [
-    "continuation/2026-12-18-gapped-rest-forward-commutator-threshold.md",
-    "continuation/verify-gapped-rest-forward-threshold-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-FINITE-PERIOD-NATIVE-SEAM-PRIORITY-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-finite-period-native-seam-2026-12-18.mjs"
   ]
 }

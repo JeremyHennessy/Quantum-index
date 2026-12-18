@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 18: same-period native site versus midpoint asymptotics
+
+[Exact finite-period audit](PAPER-I-FINITE-PERIOD-NATIVE-SEAM-PRIORITY-2026-12-18.md) credits Draper–Gupta’s finite, not just infinite-period, site seams and extends the earlier fixed-regulator Wilson **vacuum** distinction to all finite integer periods N≥2 and blank lengths ℓ≤N/2. The same literal projector has site and midpoint occupations β²/4 and β⁶/256, and corresponding blank loads of order β and β³, even with identical transfer spectra. Strong coupling; no implication for the volume-uniform weak-coupling exposed-color bound or scientific priority.
+
 ### December 18: fixed split-tree truncations cannot represent all soft balanced triples
 
 [Exact cubic point-splitting comparison](PAPER-I-SPLIT-TREE-CROSSED-TRIPLE-PRIORITY-2026-12-18.md) credits Raychowdhury–Stryker Fig. 6 and Eq. (90) for the virtual color and their digitization §II for upper flux/register truncation. For every fixed trivalent tree on six equal SU(2) carriers, a crossed triple gives an operator norm distance at least √383/384 asymptotically from all functions of that tree’s labels. This is a consequence of classical recoupling and a quantitative distinction, not a prior claim for a new kinematical representation or a dynamical Wilson result. Readiness B unchanged.
