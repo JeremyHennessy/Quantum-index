@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T07:14:44.765099+00:00",
-  "finished_utc": "2026-12-18T07:16:27.886Z",
-  "base_commit": "52afcc9016b4a49433a5e7ed9538794c739d571d",
+  "started_utc": "2026-12-18T07:30:34.199074+00:00",
+  "finished_utc": "2026-12-18T07:32:29.840Z",
+  "base_commit": "d72f0817eef2fb88248c82695109efcf7deb5983",
   "disposition": "advance",
-  "priority": "C/D1: spatially inhomogeneous signed coupling response with all common thermal energies",
-  "summary": "An interacting physical Wilson block susceptibility matrix has a volume- and block-count-uniform averaged trace, retaining the original fixed Gibbs period. An exact positive-constituent cell control shows the narrowing-average cost can be sharp and cannot pay the unperturbed source.",
-  "verification": "Exact directional Ward Hessian, heat trace energy bound, cutoff integration by parts, 136800 rational avoided-crossing checks; known linear response credited.",
+  "priority": "C/D1: fixed-coupling true Hamiltonian floor on the charged intermediate stress channels",
+  "summary": "Ground-state-transformed Gauss incidence gives a volume-uniform true vacuum-relative charged floor in the actual compact Wilson Hamiltonian. The original signed stress's two-commutator identity uses precisely these local adjoint intermediate sectors.",
+  "verification": "Positive exact Wilson vacuum transform, pointwise incidence and adjoint Casimir, exact unchanged offdiagonal stress identity, 80250 independent integer checks and a neutral Maxwell tensor countertest.",
   "blockers": [
-    "Averaged first inverse moment is not a pointwise bound on the unchanged signed homogeneous source. Both exterior contributions and the inverse fifth at the prescribed coupling remain unpaid."
+    "Neutral low-band overlaps and high-common-energy thermal transitions are not controlled; the inverse fifth and dense mass threshold remain open."
   ],
-  "next_step": "Do not repeat generic coupling smoothing; seek a Wilson-specific fixed-coupling inequality for the actual source or its quantitatively controlled residual.",
+  "next_step": "Seek or falsify a Wilson-specific upper bound on the neutral overlap surviving the gapped charged intermediate legs, not another charged-energy inequality.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-spatial-coupling-trace-budget.md",
-    "continuation/verify-wilson-spatial-coupling-trace-budget-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-charged-intermediate-floor.md",
+    "continuation/verify-wilson-charged-intermediate-floor-2026-12-18.mjs"
   ]
 }
