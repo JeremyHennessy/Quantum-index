@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T04:45:34.514698+00:00",
-  "finished_utc": "2026-12-18T04:47:12.330Z",
-  "base_commit": "8a61c8b837ba09c6ce22fe66e3c941f31e6b4399",
+  "started_utc": "2026-12-18T04:59:59.817333+00:00",
+  "finished_utc": "2026-12-18T05:01:54.321Z",
+  "base_commit": "ad65712b89246df0fd4d5ea3124e4c594a952303",
   "disposition": "falsified",
-  "priority": "Actual adjacent Wilson energy-resolved signed response",
-  "summary": "At the first interacting order, the signed inverse-first contribution near 12a is negative, the 18a and 26a contributions are positive, and their sum is positive. This falsifies deriving a signed band sign from the static response in the compact Hamiltonian itself.",
-  "verification": "Analytic vacuum and resolvent expansion with whole-cluster contours, disjoint factorization, prior static coefficient and 3394 exact rational checks. Primary prior work examined; no external referee or novelty claim.",
+  "priority": "Test local electric/magnetic canonical corrections against the actual transverse Maxwell vacuum",
+  "summary": "The whole bounded-symbol local quadratic correction class leaves a signed response of order at least eta^5. A nonlocal exact derivative exists, but its inverse-third primitive moment still diverges. Fixed relative improvement costs a symbol budget of order 1/eta.",
+  "verification": "Exact real oscillator derivation; both physical polarizations and conserved H subtraction; rational mode-algebra and shell checks (267442); primary canonical and spectral precedents consulted. Not external review.",
   "blockers": [
-    "Finite-volume strong coupling only. The unchanged weak-coupling normalized low-energy source, inverse fifth and dense common threshold remain unpaid."
+    "This is an explicit comparator, not weak-coupling Wilson control. A source-weighted compact-theory estimate that evades this comparator remains open."
   ],
-  "next_step": "Pivot from static mixed signs and bounded strong-coupling coefficients to a source-specific low-band inequality in the unchanged weak-coupling Wilson vacuum.",
+  "next_step": "Replace both static-sign and local time-derivative mechanisms with a Wilson-specific low-band bound; use state-weighted rather than bare-symbol cost, without assuming primitive inverse-third summability.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-adjacent-magnetic-band-sign.md",
-    "continuation/manuscript-partial-color/PAPER-I-ADJACENT-BAND-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-adjacent-magnetic-band-sign-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-local-stress-primitive-floor.md",
+    "continuation/manuscript-partial-color/PAPER-I-CANONICAL-PRIMITIVE-PRIORITY-2026-12-18.md",
+    "continuation/verify-maxwell-local-stress-primitive-floor-2026-12-18.mjs"
   ]
 }
