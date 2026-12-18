@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T01:14:41.419557+00:00",
-  "finished_utc": "2026-12-18T01:16:16.239Z",
-  "base_commit": "f237f3126418265e4b1a6337b3ef025a3d051e65",
-  "disposition": "falsified",
-  "priority": "A3 Wilson reflection resolvent order; B2 literal all-grade square-power comparison",
-  "summary": "Actual Wilson spatial reflection orders Lorentzian averages of physical reflection parity sectors. An exact local boundary-conditioned oscillator model falsifies bandwise order and critical inverse-fifth control from this mechanism. Exact literal edge-square chart dimensions found for all three B.2 graphs.",
-  "verification": "Finite-regulator spectral/Fourier proof; independent cofactor and exact signed coefficients; symbolic normal forms checked against 21 finite-field Macaulay ranks. No external review.",
+  "started_utc": "2026-12-18T01:29:50.953107+00:00",
+  "finished_utc": "2026-12-18T01:32:12.264Z",
+  "base_commit": "09200b482cc272987338dbe5b54d1b0333566240",
+  "disposition": "advance",
+  "priority": "A3 exact perpendicular Wilson current and B2 mixed-power chart support",
+  "summary": "All averaged incident magnetic cross-current entries at a central-axis link of a reflection-symmetric compact Wilson box are nonnegative in the first energy moment, including perpendicular neighbors and their original straddling plaquettes. Mixed-spoke exact central-image top degree refines the uniform-exponent bound.",
+  "verification": "Original Feynman–Kac and quaternion positive expansion, exact binary Lefschetz strings, 481 exact geometry/modular-rank/support comparisons. Internal verification only.",
   "blockers": [
-    "Unchanged normalized Wilson neutral source needs a quantitative soft upper bound; no D1, D2, isotropic continuum or originality resolution."
+    "No energy-band sign or ordinary connected soft-source upper bound. Inverse fifth, periodic/continuum bridge, dense threshold and manuscript originality unresolved."
   ],
-  "next_step": "Pivot from generic spatial reflection to an interacting bound for the unchanged source. For B.2 compare a theorem that controls literal mixed moving degrees or calculate a boundary-sensitive global bound.",
+  "next_step": "Stop extending reflection orientation checks: target a truly quantitative interacting bound on the unmodified normalized neutral source. Analyze boundary-supported correction for Track B.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-reflection-resolvent-comparator.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-LITERAL-EDGE-SQUARE-QUOTIENTS-2026-12-18.md",
-    "continuation/verify-reflection-resolvent-edge-squares-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-diagonal-reflected-perpendicular-current.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-MIXED-SPOKE-STRANDS-2026-12-18.md",
+    "continuation/verify-diagonal-reflection-mixed-spokes-2026-12-18.mjs"
   ]
 }
