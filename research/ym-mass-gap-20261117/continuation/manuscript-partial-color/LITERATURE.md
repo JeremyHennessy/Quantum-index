@@ -358,3 +358,8 @@ The [compact-group audit](COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-
 ### December 18 UTC: incompatible cuts at one kinetic midpoint
 
 [Additive effect bridge](PAPER-I-INCOMPATIBLE-CUT-EFFECTS-2026-12-18.md) compares a local convex average of incompatible proper cuts and its calibrated positive threshold with the original spectral band and exact signed blank comparison. Credits ordinary convexity and Schatten order, [Halmos, Theorem 2](https://www.ams.org/tran/1969-144-00/S0002-9947-1969-0251519-5/S0002-9947-1969-0251519-5.pdf#page=4), and [Draper–Gupta, (53c)–(54)](https://arxiv.org/html/2610.23681v1#S3) for the antecedent one-site seam. Prior internal adjacent-pair and full eleven-cut positive-edge examples prohibit a uniform hard-union replacement for those families; no assertion about the full all-cuts lower edge. This is a direct modular corollary of the actual separated Wilson estimate, not a standalone originality claim.
+
+
+### December 18 UTC: sharp two-blank placement for one signed midpoint defect
+
+[Additive comparison](PAPER-I-TWO-BLANK-EXPONENT-2026-12-18.md) uses Brown–Kosaki trace Jensen, Hansen–Pedersen Theorem 2.4, Corollary 2.5 and Remark 2.6 Eq. (8), plus Schatten Hölder. Draper–Gupta Eqs. (47c)–(48), (53c)–(54) supply a different literal measurement slot unless the projector conjugation is verified. Two adjacent unmarked gaps pay a sharp capped sum of powers of the correctly measured occupation, with fixed positive marks giving saturation. Direct consequence and finite comparison, not standalone originality or a substitute for the Wilson input. Frozen manuscript and readiness B unchanged.

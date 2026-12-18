@@ -1,18 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T16:15:34.515872+00:00",
-  "finished_utc": "2026-12-18T16:17:17.513Z",
-  "base_commit": "3c2db604cca2e4ea121e153f389b4682ae2e1ce2",
+  "started_utc": "2026-12-18T16:29:53.957233+00:00",
+  "finished_utc": "2026-12-18T16:31:53.477Z",
+  "base_commit": "8fc477d9337aafdb8f1e8cf7386d8e06d67e9f9a",
   "disposition": "advance",
-  "priority": "Track A/C–D1: actual interacting neutral cube hopping",
-  "summary": "Derived the exact periodic zero-slope inter-cube symbol; 12 channels cancel and 4 survive with amplitude 1/96. The cube E_g copy receives 1/48 at Gamma; the odd modes receive zero.",
-  "verification": "Exact reduced resolvent and Haar contractions, plus 4,513 hull, parity, symbol and Haar fixture checks.",
+  "priority": "Track B1: exact attribution and sharp original-period signed-source comparison",
+  "summary": "Proved the optimal placement exponent for one positive midpoint defect from occupation alone, credited trace Jensen and Hölder, and separated it from repeated editing and the literal site measurement.",
+  "verification": "Analytic two-sided factorization; primary Jensen theorem, contractive corollary and antecedent checked; 43,800 exact rational saturation checks with fixed positive marks.",
   "blockers": [
-    "Same-cube and rectangle couplings, actual quadratic energy separation, higher-order mixing and the physical weak-scale source remain unresolved."
+    "The needed Wilson-specific correct-slot rarity and complete normalized physical stress remain separate.",
+    "Standalone novelty and external priority not established; readiness B."
   ],
-  "next_step": "Resume the Track B theorem-priority check; for Track A compute same-cube and rectangle–cube coefficients before claiming a Bohr split.",
+  "next_step": "Return to the actual neutral Wilson quadratic matrix or a physical source estimate; keep the exact signed-period distinctions in the manuscript audit.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-neutral-cube-hopping.md",
-    "continuation/verify-wilson-neutral-cube-hopping-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-TWO-BLANK-EXPONENT-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-paper-i-two-blank-exponent-2026-12-18.mjs",
+    "continuation/manuscript-partial-color/LITERATURE.md"
   ]
 }
