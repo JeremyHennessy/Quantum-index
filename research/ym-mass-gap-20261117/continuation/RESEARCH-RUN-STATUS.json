@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T04:30:14.604882+00:00",
-  "finished_utc": "2026-12-18T04:32:17.696Z",
-  "base_commit": "da7891eb31d026442d7348984d709a9d31bc81e3",
-  "disposition": "advance",
-  "priority": "Exact signed adjacent Wilson static susceptibility at its first interacting order",
-  "summary": "The two shared-link physical sectors at 18a and 26a give a 40/39 excess over disjoint plaquettes. Independent-coupling differentiation yields a positive first mixed inverse-frequency response for adjacent spatial orientations. This is a finite-volume strong-coupling coefficient, not an infrared result.",
-  "verification": "Exact Haar projection, electric energies and fourth-order subtraction, homogeneous and independent-coupling coefficient cross-checks and 1619376 arithmetic/geometry checks. Primary linked-cluster and Ward precedents reviewed; no external referee.",
+  "started_utc": "2026-12-18T04:45:34.514698+00:00",
+  "finished_utc": "2026-12-18T04:47:12.330Z",
+  "base_commit": "8a61c8b837ba09c6ce22fe66e3c941f31e6b4399",
+  "disposition": "falsified",
+  "priority": "Actual adjacent Wilson energy-resolved signed response",
+  "summary": "At the first interacting order, the signed inverse-first contribution near 12a is negative, the 18a and 26a contributions are positive, and their sum is positive. This falsifies deriving a signed band sign from the static response in the compact Hamiltonian itself.",
+  "verification": "Analytic vacuum and resolvent expansion with whole-cluster contours, disjoint factorization, prior static coefficient and 3394 exact rational checks. Primary prior work examined; no external referee or novelty claim.",
   "blockers": [
-    "No energy-resolved sign or upper bound at weak coupling; D1 and the common gap remain open."
+    "Finite-volume strong coupling only. The unchanged weak-coupling normalized low-energy source, inverse fifth and dense common threshold remain unpaid."
   ],
-  "next_step": "Retain the physical energy argument, not just the reduced static resolvent, when testing an interacting source-specific sign or estimating the normalized soft band.",
+  "next_step": "Pivot from static mixed signs and bounded strong-coupling coefficients to a source-specific low-band inequality in the unchanged weak-coupling Wilson vacuum.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-adjacent-magnetic-static-sign.md",
-    "continuation/manuscript-partial-color/PAPER-I-LINKED-PLAQUETTE-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-adjacent-magnetic-static-sign-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-adjacent-magnetic-band-sign.md",
+    "continuation/manuscript-partial-color/PAPER-I-ADJACENT-BAND-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-adjacent-magnetic-band-sign-2026-12-18.mjs"
   ]
 }
