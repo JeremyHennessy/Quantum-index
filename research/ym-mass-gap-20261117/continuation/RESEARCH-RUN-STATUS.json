@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T06:29:32.503813+00:00",
-  "finished_utc": "2026-12-18T06:31:28.739Z",
-  "base_commit": "2fd66aa2a4319dd61987751f219d327d7edbac4b",
-  "disposition": "advance",
-  "priority": "Quantify ordinary transverse curvature in an actual neutral quantum mark",
-  "summary": "The original compact Wilson vacuum and cold projected Gibbs state cannot concentrate on exterior-defined Cartan tubes below thermal width, using an equal-time kinetic budget. A two-plaquette commutator square is at least c κ^-2 on a positive fraction of fields, and its normalized packed neutral source has first physical Hamiltonian moment bounded below.",
-  "verification": "Two-dimensional compact-sheet interpolation from line-by-line fundamental theorem, true energy budget, independent exact quaternion tangent-gradient identity and physical double commutator, 2543079 arithmetic and packing checks; prior mathematical methods credited.",
+  "started_utc": "2026-12-18T06:44:27.510335+00:00",
+  "finished_utc": "2026-12-18T06:45:51.737Z",
+  "base_commit": "bd5a8377972ff965c4be884d6c82ebdc7ecedefc",
+  "disposition": "falsified",
+  "priority": "C/D1: test low-band stress overlap with the transverse neutral mark against exact gapless dynamics",
+  "summary": "The three-color transverse Maxwell counterpart of the compact neutral commutator square has signed stress overlap of exact shell order η⁵. Removing the leading Gaussian coefficient improves the mixed shell to O(η⁷) but leaves the original stress unchanged.",
+  "verification": "Exact Wick pair counts and independent 60,885 integer coefficient checks; transverse-projector identity and rigorous fixed-regulator thermodynamic shell bounds. Classical Wick attribution, not a priority claim.",
   "blockers": [
-    "The lower first moment need not resolve small positive differences or imply overlap with the actual full signed stress. D1 and common threshold remain unpaid."
+    "No interacting gain in the original signed stress, both retained exterior contributions unpaid, no inverse fifth or dense threshold."
   ],
-  "next_step": "Test the genuine mixed physical low-band stress/commutator composite without losing the signed response or retaining only the conditional component.",
+  "next_step": "Pivot away from mixed visibility: seek an interacting dynamical upper estimate on the unchanged normalized source, or a quantitative joint low-band projection with certified residual.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-thermal-scale-neutral-commutator.md",
-    "continuation/manuscript-partial-color/PAPER-I-NEUTRAL-COMMUTATOR-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-thermal-scale-neutral-commutator-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-neutral-mixed-gaussian.md",
+    "continuation/verify-wilson-neutral-mixed-gaussian-2026-12-18.mjs"
   ]
 }
