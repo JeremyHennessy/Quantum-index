@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T18:45:06.060695Z",
-  "finished_utc": "2026-12-18T18:47:59.242Z",
-  "base_commit": "a40a55680a441aab7c9fa3ab948c0069f29746c6",
+  "started_utc": "2026-12-18T19:00:25.263431Z",
+  "finished_utc": "2026-12-18T19:10:34.204Z",
+  "base_commit": "d543c2f23279567afe79d57428697e7efa5d2a7d",
   "disposition": "advance",
   "priority": "Track A / C–D1, actual signed quartic crossing calculation",
-  "summary": "Evaluated the first-elimination metric contraction exactly at the Wilson quadratic resonance; the second metric vanishes on the flat input.",
-  "verification": "Exact Haar/resolvent witness contraction, full diagonal Laurent geometry, two Schur equations; 672 in-isolate assertions. Not the full signed coefficient.",
+  "summary": "Exact cubic route contraction and coefficientwise cancellation remove all explicit nonzero-slope terms on the actual dark crossing input.",
+  "verification": "576 ordered plaquette witnesses, 192 retained Haar contractions, 720 trace-orientation checks and 12 exact diagonal Laurent zeros; reduced resolvent and original physical Gauss space retained.",
   "blockers": [
-    "Linked four-insertion numerator and surviving cubic/nonzero-slope return not evaluated jointly.",
-    "Physical weak-coupling source and inverse-5/2 moment remain open."
+    "Four-insertion numerator with first-elimination metric is not evaluated jointly.",
+    "No physical weak-coupling source bound or inverse-5/2 moment."
   ],
-  "next_step": "Evaluate the surviving linked numerator jointly with the metric; do not infer mixing from the metric alone.",
+  "next_step": "Evaluate the actual linked four-insertion contribution jointly with the nonzero metric.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-crossing-nonzero-metric.md",
-    "continuation/verify-wilson-crossing-metric-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-crossing-cubic-return-zero.md",
+    "continuation/verify-wilson-crossing-cubic-return-2026-12-18.mjs"
   ]
 }
