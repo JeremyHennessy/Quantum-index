@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-17T23:45:42.698Z",
-  "finished_utc": "2026-12-17T23:47:48Z",
-  "base_commit": "db7b5fdf026cc382007d5920bcfcc385b7334fc0",
+  "started_utc": "2026-12-18T00:00:40.317Z",
+  "finished_utc": "2026-12-18T00:02:38.990Z",
+  "base_commit": "d37d64afdf580ad776d7e528c001ba4c8c8e9f2a",
   "disposition": "advance",
-  "priority": "C/D1 true matched neutral source and B2 linear support",
-  "summary": "Shared actual Wilson handles recover the local defect with relative control and preserve the original normalized separated two-time stress signal. The moving central correction has a linear support annihilator.",
-  "verification": "Analytic conditional Haar moments and exact bridge argument; direct binary ideal resolution; 119,775 independent arithmetic/combinatorial checks. No external review.",
+  "priority": "C/D1 actual source readout in physical bands; B2 exact older theorem attribution",
+  "summary": "The signed matched-handle residual has squared delayed norm O(delta²), yielding small source-vector difference on every bounded actual vacuum spectral band. The auxiliary binary powered-star theorem follows from published matroid specialization and a regular hyperplane section.",
+  "verification": "Analytic joint bridge and positive physical spectral projection, source-weighted normalization, explicit soft-line falsification, primary theorem/assumptions checked, 81,347 arithmetic and modular assertions. No Wilson simulation or external peer review.",
   "blockers": [
-    "Estimate of the retained neutral correlation, deep original stress infrared weight, isotropic thermal transfer, and global manuscript rank/priority."
+    "Unchanged ambient neutral spectral weight, inverse fifth, thermal/isotropic limits, and literal multigraded rank/priority."
   ],
-  "next_step": "Use the positive matched neutral geometry to test an actual interacting decay mechanism, retaining all signs and thermal obligations where applicable.",
+  "next_step": "Seek an actual interacting gain on the unchanged connected neutral source rather than another auxiliary readout; compare literal moving-degree structure with established multigraded resolutions.",
   "evidence_paths": [
-    "continuation/2026-12-17-wilson-matched-neutral-handle.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-LINEAR-CENTRAL-ANNIHILATOR-2026-12-17.md",
-    "continuation/verify-wilson-matched-neutral-star-2026-12-17.mjs"
+    "continuation/2026-12-18-wilson-matched-residual-physical-band.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-POWERED-STAR-ATTRIBUTION-2026-12-18.md",
+    "continuation/verify-wilson-matched-band-star-priority-2026-12-18.mjs"
   ]
 }
