@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T15:29:38.152783+00:00",
-  "finished_utc": "2026-12-18T15:31:29.612Z",
-  "base_commit": "70d4f7eca3488fbd402615f3b8a03468e463255b",
+  "started_utc": "2026-12-18T15:45:10.547534+00:00",
+  "finished_utc": "2026-12-18T15:46:51.841Z",
+  "base_commit": "53120213d9de8cee95f6b6185aa4440f18433010",
   "disposition": "advance",
-  "priority": "Track A/C–D1: exact little-group exclusions on the actual middle six-loop cluster",
-  "summary": "Excluded all positive same-group rest transitions on 28L−48 momentum fibers per nonzero middle slope and reduced zero-slope Γ to one three-copy multiplicity matrix in the continued true Wilson band.",
-  "verification": "Analytic periodic cube representation and transported little-group decomposition; 7,480 exact character and momentum grid checks.",
+  "priority": "Track A/C–D1: actual center-even Wilson zero-slope source and splitting costs",
+  "summary": "Proved an exact quartic source residual throughout the actual 14V zero-slope cluster, paying all quadratic-order dissipative inverse-fifth pairs at fixed strong-electric box and arbitrary thermal period.",
+  "verification": "Center-cochain and nested analytic parallel transport proof; 95,532 exact geometry and exponent checks; even higher-order counterexample retained.",
   "blockers": [
-    "Remaining generic middle-slope multiplicities and their low physical weights are unresolved.",
-    "Fixed strong-electric regime; physical weak-coupling, normalization, inverse moment and mass threshold not established."
+    "Actual quadratic multiplicities and higher-order mixing remain unknown.",
+    "No weak physical calibration, full inverse moment, or common mass threshold."
   ],
-  "next_step": "Calculate an actual signed off-diagonal coefficient with its Bohr separation in an unresolved block, without mistaking vanishing symmetry fibers for a physical decay bound.",
+  "next_step": "Compute the actual quadratic Eg multiplicity spectrum and test higher-order mixing only where quadratic eigenvalues coincide; continue the manuscript priority audit separately.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-six-loop-middle-little-groups.md",
-    "continuation/verify-wilson-six-loop-middle-little-groups-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-six-loop-center-even.md",
+    "continuation/verify-wilson-six-loop-center-even-2026-12-18.mjs"
   ]
 }
