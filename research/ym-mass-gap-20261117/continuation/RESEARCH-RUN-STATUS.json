@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T19:45:44.691128Z",
-  "finished_utc": "2026-12-18T19:49:19.519Z",
-  "base_commit": "9fe928b09bb95716d2ed539164e1d2f6c11a6f44",
+  "started_utc": "2026-12-18T20:00:31.110808Z",
+  "finished_utc": "2026-12-18T20:08:56.013Z",
+  "base_commit": "b27827879d8ff7bc336f3a416b6e42f21560cc23",
   "disposition": "advance",
-  "priority": "Track A / C–D1 actual periodic near-crossing and normalized thermal weight",
-  "summary": "Derived the nonzero original-source limit for nearby grid modes and proved the entire quadratically split zero-slope band's normalized inverse-fifth contribution vanishes at fixed period after the strong-electric limit.",
-  "verification": "Actual analytic branches and Gibbs KMS weights, rational recurrence and cyclotomic root separation, physical disjoint-plaquette partition lower bound; 512338 arithmetic/geometry and finite balance checks.",
+  "priority": "Track A/A2–D1 and C, local original-law stress readout",
+  "summary": "Proved actual Wilson local kinetic pressure and a source-weighted whole physical low-band cutoff; original Gibbs local marginals admit quantified finite-rank readout without global cooling.",
+  "verification": "Extended shared-twist half-well trace to local kinetic deformation, convex pressure derivative, original real-time form and partial-trace bounds; 5049 finite mathematical checks.",
   "blockers": [
-    "Known strong-electric radius does not resolve the joint crossing window.",
-    "No local Gibbs control of the full unmodified physical stress trace or inverse-5/2 moment."
+    "Signed ordinary exterior contribution and absolute low-frequency signal not bounded.",
+    "Any physical source and clock calibration or insertions of the cutoff into dynamics remain separate."
   ],
-  "next_step": "Pivot from isolated strong-electric spectral refinements toward a true locally normalized interacting stress estimate, keeping the exact finite crossing as a falsification control.",
+  "next_step": "Use the unchanged signed two-packet readout to seek a gain over Maxwell in the retained ordinary field, without extrapolating the local kinetic budget to a gap.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-crossing-sampled-kms.md",
-    "continuation/verify-wilson-crossing-sampled-kms-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-local-electric-energy-readout.md",
+    "continuation/verify-wilson-local-electric-energy-readout-2026-12-18.mjs"
   ]
 }
