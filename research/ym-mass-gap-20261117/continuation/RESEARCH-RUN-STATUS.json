@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T05:44:34.641253+00:00",
-  "finished_utc": "2026-12-18T05:46:11.459Z",
-  "base_commit": "5e533c44e1a438a8f4caa5c27dea82120667fc18",
-  "disposition": "advance",
-  "priority": "Quantify the actual two-plane Wilson cost of misaligned coarse magnetic data",
-  "summary": "Exact two-plane Wilson strip action is a compact sphere synchronization problem. A cycle's sharp minimum is m times one minus the cosine of the planar class-angle mismatch divided by m. A mixed product loop forces positive action even when every constituent in the example agrees. Identical rough planes are a strict common-mode blind spot.",
-  "verification": "Analytic transported-chain lower bound and attaining geodesic; direct independent quaternion cost check; 39268 exact integer checks. Primary literature comparison classifies synchronization as known. No external referee or priority assertion.",
+  "started_utc": "2026-12-18T05:59:34.030306+00:00",
+  "finished_utc": "2026-12-18T06:01:34.370Z",
+  "base_commit": "1919db3767a761723f1cd94822453e422f2f9fe9",
+  "disposition": "falsified",
+  "priority": "Can rough common curvature alone impose a dynamical restoring frequency?",
+  "summary": "Actual classical compact Wilson flow has an invariant Cartan embedding of an exact nonlinear rotor chain over arbitrary rough time-dependent common planar data. The complete signed difference tracks a fundamental acoustic wave at fixed small amplitude over its full period. This rules out roughness alone as a fieldwise restoring mechanism; the matched Cartan sector is Haar-null.",
+  "verification": "Exact Gauss law, full incident sine-force decoupling, energy and source split, and uniform driven-wave energy estimate. 11967 exact fixture checks plus six numerical controls. Primary rotor literature reviewed; no external or novelty claim.",
   "blockers": [
-    "The seam controls relative static curvature, not the surviving common mode in the original physical dynamics or normalized source."
+    "Quantum source overlap and the genuinely nonabelian ambient neutral sector are not paid by this classical invariant family."
   ],
-  "next_step": "Pivot from local minimum and seam mismatch to connected time evolution of a retained common-mode mark without discarding the identical-plane component.",
+  "next_step": "Pivot from uniform fieldwise restoring estimates to source-weighted actual Wilson dynamics; determine how transverse nonabelian fluctuations alter the surviving common-mode contribution.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-two-plane-holonomy-mismatch.md",
-    "continuation/manuscript-partial-color/PAPER-I-CONNECTION-MISMATCH-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-two-plane-holonomy-mismatch-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-rough-cartan-rotor-wave.md",
+    "continuation/manuscript-partial-color/PAPER-I-CARTAN-ROTOR-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-rough-cartan-rotor-wave-2026-12-18.mjs"
   ]
 }
