@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T13:29:43.694946Z",
-  "finished_utc": "2026-12-18T13:31:59.418Z",
-  "base_commit": "f62ae68ca8c9e1e20cfcf191238103ba7de308bf",
+  "started_utc": "2026-12-18T13:44:30.194098Z",
+  "finished_utc": "2026-12-18T13:47:08.248Z",
+  "base_commit": "aeb4eda245a7378f7e8bd4410c59699cbc9c4fe3",
   "disposition": "advance",
-  "priority": "A3/C: exact nonlinear two-link exclusion of singular Wilson staple fields",
-  "summary": "A uniform mixed face curvature yields explicit two-link conditional excess on locally cancelled staples; true original Gibbs bound now pays this event even through arbitrary cooling and exterior volume.",
-  "verification": "Exact seven-face SU(2) proof and independently assembled quaternion/curvature fixtures, 104,890 checks; not peer review.",
+  "priority": "A3/C: genuine ordinary nonflat one-link fluctuation at its thermal scale",
+  "summary": "The original compact ordered Hamiltonian Gibbs law has a uniform exponential moment of kappa times the conditional one-link excess, through arbitrary cooling, retaining the shared moving exterior.",
+  "verification": "Analytic two-link transfer of rare-staple event, constant-cost fibre lift, same-gauge heat Jensen and weighted Schatten proof; 802 independent finite supporting checks.",
   "blockers": [
-    "Ordinary exterior covariance and full low-frequency stress remain uncontrolled.",
-    "Native isotropic transfer and physical source normalization not proved."
+    "No bound on spatially correlated exterior means or the full original physical inverse moment.",
+    "Neither joint dense link control nor native isotropic transfer calibration is proved."
   ],
-  "next_step": "Use the regular staple chart to attack the actual connected exterior signal without treating local smoothness as clustering.",
+  "next_step": "Attack overlap and signed propagation of the exterior ordinary response using the regular charts, not independent conditional means.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-two-link-staple-instability.md",
-    "continuation/verify-wilson-two-link-staple-instability-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-ordinary-link-angular-scale.md",
+    "continuation/verify-wilson-ordinary-link-angular-scale-2026-12-18.mjs"
   ]
 }
