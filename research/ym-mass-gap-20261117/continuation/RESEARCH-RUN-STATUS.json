@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T03:00:48.429626+00:00",
-  "finished_utc": "2026-12-18T03:02:33.248Z",
-  "base_commit": "523a74d9829188f3e375286a3885d760e8a943c9",
+  "started_utc": "2026-12-18T03:14:27.190290+00:00",
+  "finished_utc": "2026-12-18T03:16:11.031Z",
+  "base_commit": "bea749f03f149fd10c659e9d2aa7fddd86f43b9c",
   "disposition": "advance",
-  "priority": "Actual Wilson spin-cut residual and canonical arrangement ideal-level priority",
-  "summary": "Disjoint plaquettes have exactly orthogonal high-link escape signatures, bounding the coherent Wilson propagator residual by link-shell occupation. Two intrinsic nilpotency indices rule out equality with the canonical graphic arrangement ideal for k≥0 and positive multiplicities.",
-  "verification": "Exact SU(2) single-link selection, overlap Gram inequality and nonincreasing Galerkin form energy; apolar direction witness; 26,528 exact combinatorial checks. No external referee.",
+  "priority": "Full low-band electric tail without a physical gap and exact singlet-measurement priority comparison",
+  "summary": "A one-link exterior energy reference and ordered Sylvester comparison give a factorial tail uniformly on the entire low physical Hamiltonian band. Prior anisotropic SU(3) vertex measurements precede the single-projector insertion, not the common-kernel or signed-source comparison.",
+  "verification": "Ambient vacuum variational reference, gauge-preserving single-link shifts and whole-band operator inequality; 43111 exact consistency checks; primary theorem and equations checked. No external referee.",
   "blockers": [
-    "No useful physical-scale source-weighted occupation bound or actual filtered-norm decay; other ideal presentations and manuscript originality remain unproved."
+    "Actual absolute normalized low-band stress weight, finite-period isotropic comparison, and manuscript originality remain unresolved."
   ],
-  "next_step": "Use the shell formula on an actual source-weighted trajectory or prove a local approximation with certified source error. Preserve the exact literal grade in further priority comparisons.",
+  "next_step": "Bound the actual band-projected source norm or derive a physically normalized original-period analogue; do not infer infrared paydown from electric truncation.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-electric-boundary-source-residual.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-GRAPHIC-IDEAL-NILPOTENCY-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-electric-boundary-and-graphic-ideal-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-gap-free-low-band-electric-tail.md",
+    "continuation/manuscript-partial-color/PAPER-I-SEAM-SINGLET-PRIORITY-2026-12-18.md",
+    "continuation/verify-gap-free-electric-tail-and-singlet-priority-2026-12-18.mjs"
   ]
 }
