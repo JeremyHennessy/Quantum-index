@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T14:44:58.949637+00:00",
-  "finished_utc": "2026-12-18T14:47:28.907Z",
-  "base_commit": "866a06306df977e9e7c74ae98b27f811b75d3910",
+  "started_utc": "2026-12-18T14:59:32.327104+00:00",
+  "finished_utc": "2026-12-18T15:02:13.053Z",
+  "base_commit": "b11161a2c00ec635ccf4ff5fd6591832b9cdf5b0",
   "disposition": "advance",
-  "priority": "Track A/C–D1: actual compact signed exterior two-band response",
-  "summary": "Computed two opposite-sign vacuum cross weights and exact cancellation in the unperturbed upper cluster, then verified interaction-driven regeneration of the exterior in the lower cluster of the true compact Wilson Hamiltonian.",
-  "verification": "Analytic finite-box Riesz and exact gauge-invariant Haar fusion; 67,835 supporting periodic support, Haar second-moment and coefficient checks.",
+  "priority": "Track A/C–D1: source-relative signed cancellation and actual first-band dissipative inverse fifth",
+  "summary": "The whole spectral contribution touching the original first physical Wilson plaquette band now has a dissipative inverse-fifth bound uniform in strong-electric coupling and period at fixed finite box, after exact commuting-generator subtraction.",
+  "verification": "Analytic equivariant Kato transport, exact compressed-source derivative and KMS estimate paired with prior true rest Bohr spacing; 140,000 algebra, scaling and thermal factor checks.",
   "blockers": [
-    "Strong-electric finite-volume benchmark; no uniform weak-interaction-coordinate continuation to weak physical coupling.",
-    "Unchanged physical inverse-5/2 stress moment, normalization and common gap remain unpaid."
+    "Band-only finite box strong-electric estimate, with explicit large volume cost; no forward or complete stress inverse moment.",
+    "Other common-energy bands, weak continuum normalization and common physical threshold are still open."
   ],
-  "next_step": "Retain the signed cancellation in an actual weak-Wilson two-time source comparison; do not bound the three nonnegative pieces separately.",
+  "next_step": "Test whether an absolute source-weighted version of the signed derivative subtraction extends to other interacting clusters without a global heat floor.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-exterior-stress-two-band.md",
-    "continuation/verify-wilson-exterior-stress-two-band-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-first-band-dissipative-inverse-fifth.md",
+    "continuation/verify-wilson-first-band-dissipative-inverse-fifth-2026-12-18.mjs"
   ]
 }
