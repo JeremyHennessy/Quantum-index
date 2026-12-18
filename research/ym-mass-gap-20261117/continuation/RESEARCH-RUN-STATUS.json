@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T05:59:34.030306+00:00",
-  "finished_utc": "2026-12-18T06:01:34.370Z",
-  "base_commit": "1919db3767a761723f1cd94822453e422f2f9fe9",
-  "disposition": "falsified",
-  "priority": "Can rough common curvature alone impose a dynamical restoring frequency?",
-  "summary": "Actual classical compact Wilson flow has an invariant Cartan embedding of an exact nonlinear rotor chain over arbitrary rough time-dependent common planar data. The complete signed difference tracks a fundamental acoustic wave at fixed small amplitude over its full period. This rules out roughness alone as a fieldwise restoring mechanism; the matched Cartan sector is Haar-null.",
-  "verification": "Exact Gauss law, full incident sine-force decoupling, energy and source split, and uniform driven-wave energy estimate. 11967 exact fixture checks plus six numerical controls. Primary rotor literature reviewed; no external or novelty claim.",
+  "started_utc": "2026-12-18T06:15:37.620500+00:00",
+  "finished_utc": "2026-12-18T06:17:31.389Z",
+  "base_commit": "07c022cae04c140ba3f372caf295d4480c584819",
+  "disposition": "advance",
+  "priority": "Can actual quantum Wilson fluctuations remain in a thin exterior-aligned Cartan tube?",
+  "summary": "True compact vacuum and projected thermal Wilson bridges have a uniform codimension-two midpoint small-ball bound C r²/h, h=1/(2κ²), with arbitrary rough retained fields and endpoints. It lifts to multiple simultaneously pinned axes and separated marked expectations, without an unconditional independence claim.",
+  "verification": "Hamilton Corollary 4.4; geodesic sheet averaging with exact Haar coordinates; true conditioned Wilson bridge factorization and gauge-twisted trace. 483200 exact commutator and tube-metric checks; no external review or novelty assertion.",
   "blockers": [
-    "Quantum source overlap and the genuinely nonabelian ambient neutral sector are not paid by this classical invariant family."
+    "Only exterior-pinned, eligible coaxes at small width are controlled. Typical neutral composites, full equal-time source, actual spectral inverse fifth, and dense threshold remain unpaid."
   ],
-  "next_step": "Pivot from uniform fieldwise restoring estimates to source-weighted actual Wilson dynamics; determine how transverse nonabelian fluctuations alter the surviving common-mode contribution.",
+  "next_step": "Advance actual time propagation for neutral transverse composites; retain ordinary nonabelian fluctuations instead of increasing the exceptional tube coverage.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-rough-cartan-rotor-wave.md",
-    "continuation/manuscript-partial-color/PAPER-I-CARTAN-ROTOR-PRIORITY-2026-12-18.md",
-    "continuation/verify-wilson-rough-cartan-rotor-wave-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-transverse-quantum-bridge-floor.md",
+    "continuation/manuscript-partial-color/PAPER-I-TRANSVERSE-BRIDGE-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-transverse-quantum-bridge-floor-2026-12-18.mjs"
   ]
 }
