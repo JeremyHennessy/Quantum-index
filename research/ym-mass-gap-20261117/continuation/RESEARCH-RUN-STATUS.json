@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T03:14:27.190290+00:00",
-  "finished_utc": "2026-12-18T03:16:11.031Z",
-  "base_commit": "bea749f03f149fd10c659e9d2aa7fddd86f43b9c",
+  "started_utc": "2026-12-18T03:29:42.331698+00:00",
+  "finished_utc": "2026-12-18T03:31:25.246Z",
+  "base_commit": "179d0ea5f2bb4104e52ce7f26d3796a48e87880e",
   "disposition": "advance",
-  "priority": "Full low-band electric tail without a physical gap and exact singlet-measurement priority comparison",
-  "summary": "A one-link exterior energy reference and ordered Sylvester comparison give a factorial tail uniformly on the entire low physical Hamiltonian band. Prior anisotropic SU(3) vertex measurements precede the single-projector insertion, not the common-kernel or signed-source comparison.",
-  "verification": "Ambient vacuum variational reference, gauge-preserving single-link shifts and whole-band operator inequality; 43111 exact consistency checks; primary theorem and equations checked. No external referee.",
+  "priority": "Original Gauss Gibbs electric tails and complete common-energy source truncation",
+  "summary": "Charge-sector comparison, local Dyson selection and physical trace Hölder prove a volume-uniform per-link tail at fixed original Hamiltonian period. Its source error bound covers local electric and magnetic terms in the unchanged midpoint Bohr window.",
+  "verification": "Positive exterior heat kernel, character domination, denominator via trace Jensen, bounded Dyson expansion and thermal Hilbert-space check; 60868 exact path/character fixtures. Primary operator comparison documented; no external referee.",
   "blockers": [
-    "Actual absolute normalized low-band stress weight, finite-period isotropic comparison, and manuscript originality remain unresolved."
+    "No absolute normalized low-energy signal, all-volume physical source debit, isotropic finite-step transfer comparison, or complete novelty assessment."
   ],
-  "next_step": "Bound the actual band-projected source norm or derive a physically normalized original-period analogue; do not infer infrared paydown from electric truncation.",
+  "next_step": "Find a source-specific upper bound on the retained normalized neutral response at fixed separation; the electric-tail mechanism alone cannot establish it.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-gap-free-low-band-electric-tail.md",
-    "continuation/manuscript-partial-color/PAPER-I-SEAM-SINGLET-PRIORITY-2026-12-18.md",
-    "continuation/verify-gap-free-electric-tail-and-singlet-priority-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-gibbs-electric-source-tail.md",
+    "continuation/manuscript-partial-color/PAPER-I-GAUSS-THERMAL-TRACE-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-thermal-electric-paths-2026-12-18.mjs"
   ]
 }
