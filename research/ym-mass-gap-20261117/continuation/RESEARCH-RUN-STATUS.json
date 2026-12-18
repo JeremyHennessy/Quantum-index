@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T11:30:37.877929+00:00",
-  "finished_utc": "2026-12-18T11:32:35.344Z",
-  "base_commit": "042704fb86896b2d5d314dd17fc2151890dd3db0",
+  "started_utc": "2026-12-18T11:45:35.741998Z",
+  "finished_utc": "2026-12-18T11:47:23.379Z",
+  "base_commit": "1f8507e4ad4ee7a5e29cab22b10a362f1e5b305d",
   "disposition": "advance",
-  "priority": "Track A A3/D1: actual thermal two-ended rare-field debit",
-  "summary": "The previous compact Wilson exceptional-band bound now extends to original Gibbs forward weight over all common energies for a compatible extensive excess-count event. Two energy legs are paid separately and the hot tail is heat-dominated at a stated entropy threshold.",
-  "verification": "Exact compatible indicator union, product trial energy, Gauss-state heat min-max, physical transition split and 151424 exact arithmetic checks; internal only.",
+  "priority": "A3/D1: exterior-volume-free thermal rare-field control",
+  "summary": "A specified single or compatible family of Wilson rare excess patches has exponential original-Gibbs suppression without paying the volume heat trace; its bounded local source debit retains all physical common energies.",
+  "verification": "Gram-volume and Schatten derivation, exact shared Gauss projection, variational lift; 57,436 finite arithmetic checks; not peer review.",
   "blockers": [
-    "Sparse exceptions, ordinary coherent fields, correlated exterior and the inverse-frequency physical bound are not controlled."
+    "No fixed-physical-normalization bound for the full homogeneous source.",
+    "No small-frequency gain or ordinary connected exterior-mean control."
   ],
-  "next_step": "Bound the ordinary connected normalized source (or obtain a genuine source-local heat debit at small counts); refining the extensive tail alone does not address D1.",
+  "next_step": "Derive source-weighted spatial aggregation of local deletions only if the untouched ordinary component stays in the complete normalized response.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-thermal-collective-excess.md",
-    "continuation/verify-wilson-thermal-collective-excess-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-local-thermal-excess.md",
+    "continuation/verify-wilson-local-thermal-excess-2026-12-18.mjs"
   ]
 }
