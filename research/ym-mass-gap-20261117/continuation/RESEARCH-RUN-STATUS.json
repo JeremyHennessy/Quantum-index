@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T06:44:27.510335+00:00",
-  "finished_utc": "2026-12-18T06:45:51.737Z",
-  "base_commit": "bd5a8377972ff965c4be884d6c82ebdc7ecedefc",
-  "disposition": "falsified",
-  "priority": "C/D1: test low-band stress overlap with the transverse neutral mark against exact gapless dynamics",
-  "summary": "The three-color transverse Maxwell counterpart of the compact neutral commutator square has signed stress overlap of exact shell order η⁵. Removing the leading Gaussian coefficient improves the mixed shell to O(η⁷) but leaves the original stress unchanged.",
-  "verification": "Exact Wick pair counts and independent 60,885 integer coefficient checks; transverse-projector identity and rigorous fixed-regulator thermodynamic shell bounds. Classical Wick attribution, not a priority claim.",
+  "started_utc": "2026-12-18T07:00:32.713688+00:00",
+  "finished_utc": "2026-12-18T07:02:41.482Z",
+  "base_commit": "d160fc3211742bed476f4e6b2584f7a4e2857cd7",
+  "disposition": "advance",
+  "priority": "Track B: theorem-level attribution of B.2 exact heredity; D1 physical priority unchanged",
+  "summary": "Identified the known intersection-chain construction and exact quotient-dual bridge. In the actual balanced powered ambient triangle, the generic height-two normal slice has nonzero first cohomology with degree-2m−1 dimension exactly m, so ambient vanishing cannot supply the invariant-strand result.",
+  "verification": "Primary full-text comparisons (Maszczyk §2.1; Conca–Tsakiris §1–2), independent unit triangular normal-slice proof and 2686700 exact coefficient checks. Not a global priority or physical result.",
   "blockers": [
-    "No interacting gain in the original signed stress, both retained exterior contributions unpaid, no inverse fifth or dense threshold."
+    "Specialized moving-degree powered-minor precedent remains to be compared; readiness B.",
+    "No interacting original stress inverse fifth or dense physical threshold."
   ],
-  "next_step": "Pivot away from mixed visibility: seek an interacting dynamical upper estimate on the unchanged normalized source, or a quantitative joint low-band projection with certified residual.",
+  "next_step": "Resume Track A unchanged-source dynamical upper bound or quantitative projection with an independently bounded residual; retain both exterior terms.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-neutral-mixed-gaussian.md",
-    "continuation/verify-wilson-neutral-mixed-gaussian-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-IDEAL-COMPLEX-PRIORITY-2026-12-18.md",
+    "continuation/verify-powered-ideal-triangle-2026-12-18.mjs"
   ]
 }
