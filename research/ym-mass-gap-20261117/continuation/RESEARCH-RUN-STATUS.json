@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T14:59:32.327104+00:00",
-  "finished_utc": "2026-12-18T15:02:13.053Z",
-  "base_commit": "b11161a2c00ec635ccf4ff5fd6591832b9cdf5b0",
+  "started_utc": "2026-12-18T15:14:32.131509+00:00",
+  "finished_utc": "2026-12-18T15:16:31.463Z",
+  "base_commit": "a6ac07683bfae19274d66c1fac71193d6d459d58",
   "disposition": "advance",
-  "priority": "Track A/C–D1: source-relative signed cancellation and actual first-band dissipative inverse fifth",
-  "summary": "The whole spectral contribution touching the original first physical Wilson plaquette band now has a dissipative inverse-fifth bound uniform in strong-electric coupling and period at fixed finite box, after exact commuting-generator subtraction.",
-  "verification": "Analytic equivariant Kato transport, exact compressed-source derivative and KMS estimate paired with prior true rest Bohr spacing; 140,000 algebra, scaling and thermal factor checks.",
+  "priority": "Track A/C–D1: apply original-source spectral cancellation to the true periodic six-loop cluster",
+  "summary": "Bounded dissipative inverse-fifth weight uniformly in strong-electric coupling and original period at fixed box for all cross-slope transitions and all transitions touching either of the two extremal six-loop slope groups.",
+  "verification": "Exact periodic cube slope-rank reconstruction, equivariant Kato transport, one-copy-per-momentum exclusion, KMS-weighted signed subtraction and 61,998 exact periodic geometry checks; tested analytic equal-slope counterexample.",
   "blockers": [
-    "Band-only finite box strong-electric estimate, with explicit large volume cost; no forward or complete stress inverse moment.",
-    "Other common-energy bands, weak continuum normalization and common physical threshold are still open."
+    "Three middle same-slope clusters and other common energies remain unpaid; finite box bound grows with volume.",
+    "No weak physical continuum stress moment, forward counterpart or common mass threshold."
   ],
-  "next_step": "Test whether an absolute source-weighted version of the signed derivative subtraction extends to other interacting clusters without a global heat floor.",
+  "next_step": "Test the actual middle-slope symmetry and source cancellations, rather than treating non-extreme branches as having cross-slope Bohr spacing.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-first-band-dissipative-inverse-fifth.md",
-    "continuation/verify-wilson-first-band-dissipative-inverse-fifth-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-six-loop-extreme-rest-moment.md",
+    "continuation/verify-wilson-six-loop-extreme-rest-moment-2026-12-18.mjs"
   ]
 }
