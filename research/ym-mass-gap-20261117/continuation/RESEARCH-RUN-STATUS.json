@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T00:45:34.240Z",
-  "finished_utc": "2026-12-18T00:47:15.902Z",
-  "base_commit": "27b03e15375f4dcab99954230ee37f177d158263",
-  "disposition": "falsified",
-  "priority": "A3 actual shared-link cross-current sign test and B2 full local circuit mismatch",
-  "summary": "Exact original compact Wilson Dirichlet cross-current realizes both relative signs on arbitrarily smooth noncommuting fields; pointwise sign route fails. The symbolic-square comparison on the actual spoke square differs from the specialized intersection by six quadratic and six cubic normal classes.",
-  "verification": "Analytic quaternion tangent and ground-state form; exact regular hyperplane and monomial count; 6,362 independent exact arithmetic checks. Neither typicality nor low-energy spectral improvement claimed.",
+  "started_utc": "2026-12-18T00:59:45.551Z",
+  "finished_utc": "2026-12-18T01:01:26.206Z",
+  "base_commit": "6143202e0d3f47f77ee6a20c0010da4e537e73c4",
+  "disposition": "advance",
+  "priority": "A3 actual averaged reflected magnetic current; B2 exact regularity-scope audit",
+  "summary": "A genuine Wilson vacuum conditional square gives nonnegative integrated cross-current of opposite coplanar neighbors despite indefinite pointwise signs. Positive-type reflected time kernels do not imply energy-band signs. Chart regular-sequence ceiling: c=2 for pure spokes, c=1 for both larger graphs.",
+  "verification": "Exact original-link Feynman–Kac reflection and polarized ground form, rational Fourier counterexample, graphic forest reduction and 8,037 independent exact checks. Not external review.",
   "blockers": [
-    "Integrated source-weighted spatial cross terms and ambient exterior covariance, physical inverse fifth and literal multigraded invariant rank."
+    "Energy-projected signed connected cancellation, actual cross-current outside the reflected geometry, inverse fifth, full continuum and worldwide literal-rank priority."
   ],
-  "next_step": "Seek a true signed ensemble estimate for actual neighboring-field interactions rather than pointwise ordering or another local expansion.",
+  "next_step": "Seek a genuinely energy-resolving positivity or cancellation estimate for the unchanged source, testing the signed two-line counterexample and actual ensemble.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-weak-curvature-cross-current-sign.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-CIRCUIT-SYMBOLIC-SQUARE-HILBERT-2026-12-18.md",
-    "continuation/verify-wilson-cross-current-circuit-hilbert-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-vacuum-reflected-cross-current-average.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-GRAPH-SPECIALIZATION-CEILING-2026-12-18.md",
+    "continuation/verify-reflected-current-graphic-regularity-2026-12-18.mjs"
   ]
 }
