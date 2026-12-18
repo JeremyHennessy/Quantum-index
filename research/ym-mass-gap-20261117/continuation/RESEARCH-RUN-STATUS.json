@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T18:29:43.594311+00:00",
-  "finished_utc": "2026-12-18T18:32:04.125Z",
-  "base_commit": "f804e370ed62b049cc7b3865b0b939d335e868cc",
+  "started_utc": "2026-12-18T18:45:06.060695Z",
+  "finished_utc": "2026-12-18T18:47:59.242Z",
+  "base_commit": "a40a55680a441aab7c9fa3ab948c0069f29746c6",
   "disposition": "advance",
-  "priority": "Track A/C–D1: linked locality of the canonical quartic source at the Wilson crossing",
-  "summary": "Proved disconnected plaquette terms cancel in the transported excited shell after vacuum subtraction, and the localized second reduction preserves finite range of the actual signed quartic coefficient.",
-  "verification": "Tensor-product transport of an excited-shell direct sum and exact second-stage metric algebra, 3,017 connection/additivity checks, and primary linked-cluster attribution.",
+  "priority": "Track A / C–D1, actual signed quartic crossing calculation",
+  "summary": "Evaluated the first-elimination metric contraction exactly at the Wilson quadratic resonance; the second metric vanishes on the flat input.",
+  "verification": "Exact Haar/resolvent witness contraction, full diagonal Laurent geometry, two Schur equations; 672 in-isolate assertions. Not the full signed coefficient.",
   "blockers": [
-    "The actual algebraic mixed coefficient at the crossing is not evaluated; uniform higher-order remainders and the weak physical stress estimate are open."
+    "Linked four-insertion numerator and surviving cubic/nonzero-slope return not evaluated jointly.",
+    "Physical weak-coupling source and inverse-5/2 moment remain open."
   ],
-  "next_step": "Compute the finite connected quartic crossing contraction, including the metric correction, without reviving disconnected diagrams or treating numerical near-zero results as exact.",
+  "next_step": "Evaluate the surviving linked numerator jointly with the metric; do not infer mixing from the metric alone.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-excited-linked-quartic.md",
-    "continuation/verify-wilson-excited-linked-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-crossing-nonzero-metric.md",
+    "continuation/verify-wilson-crossing-metric-2026-12-18.mjs"
   ]
 }
