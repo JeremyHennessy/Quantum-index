@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T04:15:01.726681+00:00",
-  "finished_utc": "2026-12-18T04:16:28.398Z",
-  "base_commit": "ccda1e567cbe6e72aec743648c069e8913904be6",
-  "disposition": "falsified",
-  "priority": "Stress-like infrared obstruction in a genuinely finite local algebra",
-  "summary": "An exactly neutral, zero-momentum derivative source in finite-range lattice fermions has sharp η⁵ rest weight with no electric cutoff error; a symmetrized local representative has sharp η⁸. The naive bond representative also exposes unsuppressed distinct-node local components.",
-  "verification": "Exact Clifford and Fermi occupation formulas, shell bounds with explicit cone control and 856 exact fixtures; primary Weyl interband and locality precedents checked. No external review.",
+  "started_utc": "2026-12-18T04:30:14.604882+00:00",
+  "finished_utc": "2026-12-18T04:32:17.696Z",
+  "base_commit": "da7891eb31d026442d7348984d709a9d31bc81e3",
+  "disposition": "advance",
+  "priority": "Exact signed adjacent Wilson static susceptibility at its first interacting order",
+  "summary": "The two shared-link physical sectors at 18a and 26a give a 40/39 excess over disjoint plaquettes. Independent-coupling differentiation yields a positive first mixed inverse-frequency response for adjacent spatial orientations. This is a finite-volume strong-coupling coefficient, not an infrared result.",
+  "verification": "Exact Haar projection, electric energies and fourth-order subtraction, homogeneous and independent-coupling coefficient cross-checks and 1619376 arithmetic/geometry checks. Primary linked-cluster and Ward precedents reviewed; no external referee.",
   "blockers": [
-    "Generic finite-rank arguments are insufficient; no bound on the absolute retained Wilson stress signal."
+    "No energy-resolved sign or upper bound at weak coupling; D1 and the common gap remain open."
   ],
-  "next_step": "Use the original Wilson action and full normalized source to seek an interacting signed cancellation or strictly stronger low-band estimate; do not infer one from local bandwidth.",
+  "next_step": "Retain the physical energy argument, not just the reduced static resolvent, when testing an interacting source-specific sign or estimating the normalized soft band.",
   "evidence_paths": [
-    "continuation/2026-12-18-finite-local-neutral-stress-cutoff-falsification.md",
-    "continuation/manuscript-partial-color/PAPER-I-FINITE-RANK-NEUTRAL-DYNAMICS-PRIORITY-2026-12-18.md",
-    "continuation/verify-finite-local-neutral-stress-control-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-adjacent-magnetic-static-sign.md",
+    "continuation/manuscript-partial-color/PAPER-I-LINKED-PLAQUETTE-PRIORITY-2026-12-18.md",
+    "continuation/verify-wilson-adjacent-magnetic-static-sign-2026-12-18.mjs"
   ]
 }
