@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T08:15:36.815605+00:00",
-  "finished_utc": "2026-12-18T08:17:46.281Z",
-  "base_commit": "15ca424d950945a1d33605c9276fe5a3a2e12ea3",
+  "started_utc": "2026-12-18T08:29:22.193849+00:00",
+  "finished_utc": "2026-12-18T08:31:21.023Z",
+  "base_commit": "dae8c54dff12aa12518b545ef0022f784652f9fb",
   "disposition": "advance",
-  "priority": "Track B: exact comparison of local plaquette/Krylov profiles and soft proper-color deletion",
-  "summary": "Attributed primary plaquette-generated cutoffs and factorial high-electric bounds. Proved a crossed proper-pair projection leaves a genuine fixed plaquette/link SU(2) profile by an amount tending to √63/64 at the quarter cutoff; the comparison does not establish global originality or readiness.",
-  "verification": "Exact gauge-invariant lattice embedding, cup density and Clebsch–Gordan calculation; 20527 independent exact two-spin Casimir and asymptotic checks. Checked specific primary equations and scope.",
+  "priority": "C/D1: mixed neighbouring-link vacuum curvature in the actual Wilson neutral return",
+  "summary": "Differentiating the exact Gauss symmetry and using original Wilson kinetic estimates proves a uniform positive lower and finite upper bound for the normalized neighbouring-link mean-square Hessian activity. The force–drift equation ties it to a matched generator term; no connected decay is established.",
+  "verification": "Invariant-frame connection and Gauss differentiation, exact product Bochner identity, and 96080 integer checks; Maxwell constant-Hessian control prevents a spectral inference.",
   "blockers": [
-    "Original Wilson marked-source priority remains unresolved, and the physical neutral inverse fifth is open."
+    "The complete connected, vacuum-normalized neutral source, hot common energies, inverse fifth, physical refinement and dense threshold remain open."
   ],
-  "next_step": "Return to Track A: test an actual source-weighted bound on the ordinary Wilson vacuum-drift and magnetic-force overlap, without changing the complete rest source.",
+  "next_step": "Control the paired centered Bochner Hessian and generator terms together at physical separation, or find the precise failure of a concrete cancellation mechanism.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-PLAQUETTE-PROFILE-PRIORITY-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-paper-i-plaquette-profile-color-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-neighbour-gauss-hessian.md",
+    "continuation/verify-wilson-neighbour-gauss-hessian-2026-12-18.mjs"
   ]
 }
