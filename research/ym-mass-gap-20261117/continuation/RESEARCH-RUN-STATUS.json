@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T16:44:39.900656+00:00",
-  "finished_utc": "2026-12-18T16:46:31.780Z",
-  "base_commit": "27c22376a5f4f20cbc665bd5dc6de54e49825019",
+  "started_utc": "2026-12-18T16:59:35.018627+00:00",
+  "finished_utc": "2026-12-18T17:01:14.368Z",
+  "base_commit": "378bbae6af7254914cd1a6a5111d73a33e7f7df6",
   "disposition": "advance",
-  "priority": "Track A/C–D1: genuine quadratic Bohr split in the neutral Wilson E_g block",
-  "summary": "Computed exact rectangle–cube mixing and exhibited a quadratic energy coefficient diameter at least sqrt(2)/24 in the actual Gamma multiplicity matrix.",
-  "verification": "Exact Haar reduced-resolvent calculation, min–max proof and 534 exact geometry/multiplicity checks; total cancellation established in 72 candidate links per cube.",
+  "priority": "Track A/C–D1: close the actual Gamma zero-slope fixed-box dissipative budget",
+  "summary": "All off-diagonal rectangular quadratic channels cancel. Together with the actual rectangle–cube coupling this proves three distinct Gamma quadratic energies modulo irrep multiplicity and pays the complete internal positive-frequency dissipative fifth in that fiber.",
+  "verification": "Exact witness exhaustion, singlet Haar contraction, three-level algebra and 58 exact geometry/bound checks; coefficient spacing at least 1/52992 before fixed-box coupling remainder.",
   "blockers": [
-    "A possible double level, other momentum fibers, and the weak physical-scale normalized stress remain unpaid."
+    "Other momentum fibers, unequal-slope higher bands, the forward fifth and weak physical calibration remain untouched."
   ],
-  "next_step": "Compute the remaining same-cube and rectangle entries or produce a decisive test for the possible double level; continue the primary physical source estimate.",
+  "next_step": "Test a genuine momentum region or physical-scale mechanism; do not optimize the already controlled Gamma constants.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-rectangle-cube-mixing.md",
-    "continuation/verify-wilson-rectangle-cube-mixing-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-rectangle-quadratic-cancellation.md",
+    "continuation/verify-wilson-rectangle-quadratic-cancellation-2026-12-18.mjs"
   ]
 }
