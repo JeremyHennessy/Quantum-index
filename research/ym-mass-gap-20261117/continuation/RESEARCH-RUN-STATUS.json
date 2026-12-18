@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T21:14:53.684588Z",
-  "finished_utc": "2026-12-18T21:16:29.193Z",
-  "base_commit": "fe490eac74f33592d0c02c3e5aca295957f0aa99",
+  "started_utc": "2026-12-18T21:29:50.062057Z",
+  "finished_utc": "2026-12-18T21:31:31.719Z",
+  "base_commit": "22301cf7806073485c54f51d5e313162e6206c65",
   "disposition": "falsified",
-  "priority": "Track A/D1 vacuum readout and weaker inverse budget",
-  "summary": "Exact finite analytic readouts and even a matched inverse fourth do not imply a bounded inverse fifth. Positive gapped and gapless comparators match while the latter has borderline log-improved shell weights.",
-  "verification": "Independent finite-frame proof, bounded Hamiltonian realizations, 476 rational checks; charged thermal effects are not used. Classical finite-moment precedent credited.",
+  "priority": "Track A/D1 unchanged-source normalization and complete Maxwell null space",
+  "summary": "Computed the leading angular form for general even analytic electric/magnetic quadratic tensor stencils; only the stationary isotropic combination cancels it. This rejects atomic finite-stencil cancellation without changing leading source normalization in the comparator.",
+  "verification": "Transverse pair sign, independent 2D rotation and sphere-average derivations, stable radial error, 30607 exact rational checks. Maxwell only; no interacting bound claimed.",
   "blockers": [
-    "Genuine interacting absolute normalized Wilson stress weight and the physical continuum estimate remain open."
+    "No summable exact-shell coefficient for original normalized interacting Wilson stress; correlated ordinary exterior across physical scales remains open."
   ],
-  "next_step": "Test a specifically Wilson-generated signed shell cancellation or a uniform summable improvement against Maxwell; do not optimize finite readout alone.",
+  "next_step": "Seek an interaction-specific sign or bound in the ground-state neutral two-marker current; preserve the source and compare to the full two-polarization benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-readout-inverse-fifth-nonidentification.md",
-    "continuation/verify-wilson-readout-inverse-fifth-nonidentification-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-quadratic-null-space.md",
+    "continuation/verify-maxwell-quadratic-null-space-2026-12-18.mjs"
   ]
 }
