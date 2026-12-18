@@ -1,0 +1,14 @@
+# Paper II B.2: a literal square-power chart calculation, not a symbolic power
+
+December 18, 2026 UTC · Track B. This is the **sum of the squares of individual edge forms**, on the open chart only, not [the square of an intersection](PAPER-II-B2-CIRCUIT-SYMBOLIC-SQUARE-HILBERT-2026-12-18.md). Over the chart coefficient field of characteristic zero put x=t_X−t_Y and u_i=t_i−t_Y. The 8-spoke quotient is by (u_i²,(u_i−x)²) for four leaves. With w=x² this yields xu_i=w/2; multiplying by u_i gives wu_i=0, then multiplying xu_i=w/2 by x gives xw=0. Thus the squarefree u-monomials together with x,w span. They are independent: put their stated products on the vector space consisting of the squarefree algebra, x and w, with w killed by positive degrees, x²=w, xu_i=w/2 and x times u-monomials of degree ≥2 zero. The rule is associative (all three-positive-generator products involving x vanish on both parenthesizations) and satisfies the generating relations. Hence it realizes the claimed basis.
+
+The two additional edges ab,ac in G10 impose u_a u_b=u_a u_c=0, killing only the squarefree multiples of those two monomials. The bridge XY in G11 imposes w=0, killing only w. The corresponding Hilbert polynomials here mean the finite graded dimension series:
+- 8 spokes: 1+5z+7z²+4z³+z⁴.
+- G10: 1+5z+5z²+z³.
+- G11: 1+5z+4z²+z³.
+
+This computes all grades of the *literal common-square chart* and reproduces the previously observed degree-two dimensions as a check. It also fixes precisely the limit of the comparison to [Geramita–Harbourne–Migliore–Nagel, Theorems 3.3 and 3.6, PDF pp. 7–10](https://arxiv.org/pdf/1507.00380#page=8): their positive-codimension matroid configuration theorem identifies a specialized intersection of powers of complete-intersection components under its regular-subset hypotheses, not this separately powered edge sum. The single-prime specialization treating all edges as a complete intersection would require independent edge forms, which fail by the rank-5 chart on all three graphs. [Ardila–Postnikov, Proposition 4.14 and Theorem 4.17](https://arxiv.org/pdf/0809.2143#page=15) apply to arrangement directional generators (cut exponents here); the degree-two mismatch for G10/G11 remains 14 versus 5/4, so the entire series cannot agree either. Neither comparison establishes priority.
+
+Classification: elementary new exact fixture within this project, not an originality claim. It tests the correct algebra, but localization forgets slot grading and boundary torsion, and squares are not the moving heterogeneous exponents of the manuscript. The next decisive comparison is a source that actually resolves the mixed moving degrees or an exact global bound sensitive to the boundary. No claim of change in manuscript readiness.
+
+[Independent modular Macaulay-matrix fixture](../verify-reflection-resolvent-edge-squares-2026-12-18.mjs) checks each grade through six without the normal-form proof.

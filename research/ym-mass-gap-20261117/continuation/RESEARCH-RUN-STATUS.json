@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T00:59:45.551Z",
-  "finished_utc": "2026-12-18T01:01:26.206Z",
-  "base_commit": "6143202e0d3f47f77ee6a20c0010da4e537e73c4",
-  "disposition": "advance",
-  "priority": "A3 actual averaged reflected magnetic current; B2 exact regularity-scope audit",
-  "summary": "A genuine Wilson vacuum conditional square gives nonnegative integrated cross-current of opposite coplanar neighbors despite indefinite pointwise signs. Positive-type reflected time kernels do not imply energy-band signs. Chart regular-sequence ceiling: c=2 for pure spokes, c=1 for both larger graphs.",
-  "verification": "Exact original-link Feynman–Kac reflection and polarized ground form, rational Fourier counterexample, graphic forest reduction and 8,037 independent exact checks. Not external review.",
+  "started_utc": "2026-12-18T01:14:41.419557+00:00",
+  "finished_utc": "2026-12-18T01:16:16.239Z",
+  "base_commit": "f237f3126418265e4b1a6337b3ef025a3d051e65",
+  "disposition": "falsified",
+  "priority": "A3 Wilson reflection resolvent order; B2 literal all-grade square-power comparison",
+  "summary": "Actual Wilson spatial reflection orders Lorentzian averages of physical reflection parity sectors. An exact local boundary-conditioned oscillator model falsifies bandwise order and critical inverse-fifth control from this mechanism. Exact literal edge-square chart dimensions found for all three B.2 graphs.",
+  "verification": "Finite-regulator spectral/Fourier proof; independent cofactor and exact signed coefficients; symbolic normal forms checked against 21 finite-field Macaulay ranks. No external review.",
   "blockers": [
-    "Energy-projected signed connected cancellation, actual cross-current outside the reflected geometry, inverse fifth, full continuum and worldwide literal-rank priority."
+    "Unchanged normalized Wilson neutral source needs a quantitative soft upper bound; no D1, D2, isotropic continuum or originality resolution."
   ],
-  "next_step": "Seek a genuinely energy-resolving positivity or cancellation estimate for the unchanged source, testing the signed two-line counterexample and actual ensemble.",
+  "next_step": "Pivot from generic spatial reflection to an interacting bound for the unchanged source. For B.2 compare a theorem that controls literal mixed moving degrees or calculate a boundary-sensitive global bound.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-vacuum-reflected-cross-current-average.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-GRAPH-SPECIALIZATION-CEILING-2026-12-18.md",
-    "continuation/verify-reflected-current-graphic-regularity-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-reflection-resolvent-comparator.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-LITERAL-EDGE-SQUARE-QUOTIENTS-2026-12-18.md",
+    "continuation/verify-reflection-resolvent-edge-squares-2026-12-18.mjs"
   ]
 }
