@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T02:29:42.624782+00:00",
-  "finished_utc": "2026-12-18T02:32:06.433Z",
-  "base_commit": "35995d6da512404a9ce59562c7b892ef4d539e73",
+  "started_utc": "2026-12-18T02:45:42.515463+00:00",
+  "finished_utc": "2026-12-18T02:47:20.238Z",
+  "base_commit": "3a51c88e9da52c25dda0e082427922b681a37c09",
   "disposition": "advance",
-  "priority": "Unchanged Wilson source finite-delay filter precision and anchored local originality comparison",
-  "summary": "A positive Chebyshev certificate isolates the true soft measure from hard leakage with optimal squared-polynomial degree, but separate time samples require exponential precision for the shortened delay. Anchored ordinary-power models do not cover the actual nonempty cut primes or literal powers.",
-  "verification": "Spectral theorem, elementary alternation proof, exact coefficient norm identity, primary Theorems 6.2–6.3 checked, and 12,187 exact arithmetic/graph assertions. Not external review.",
+  "priority": "Coherent unchanged Wilson filter error control and graphic arrangement priority",
+  "summary": "Coherent vector recursion has polynomial residual sensitivity at the shortened delay, with a concrete finite Wilson Galerkin/Duhamel residual certificate. The literal manuscript exponents cannot match even positively reweighted canonical graphic arrangement exponents.",
+  "verification": "Exact second-kind recursion and spectrum bound, Duhamel action certificate, primary graphic power-ideal comparison, and 9,180 exact arithmetic assertions. Frozen manuscript verified; no external review.",
   "blockers": [
-    "No physical upper estimate on the original low-weight norm or isotropic/thermal comparison. Manuscript priority and actual mixed invariant rank remain open."
+    "Actual Wilson filtered norm and physical-scale propagated residual/source bounds are not paid; mass gap and manuscript originality remain open."
   ],
-  "next_step": "Use coherent projected-vector control or an interacting long-delay estimate, not independent short-delay subtraction; look for literature retaining exact unequal powers and the real invariant grade.",
+  "next_step": "Target an actual source-weighted Wilson residual/decay input rather than refining the filter. Compare a genuinely independently powered nonreduced invariant method on the exact manuscript grade.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-short-delay-filter-precision.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-ANCHORED-LOCAL-PRIORITY-2026-12-18.md",
-    "continuation/verify-short-delay-filter-and-anchored-priority-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-coherent-filter-residual-certificate.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-GRAPHIC-POWER-IDEAL-PRIORITY-2026-12-18.md",
+    "continuation/verify-coherent-wilson-filter-and-graphic-weights-2026-12-18.mjs"
   ]
 }
