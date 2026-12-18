@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T08:45:41.272545+00:00",
-  "finished_utc": "2026-12-18T08:47:53.950Z",
-  "base_commit": "cc6ecfb845c2f447bbfa18547193c2e859c750c4",
-  "disposition": "advance",
-  "priority": "C/D1: paired nonlinear vacuum Hessian-generator source and inverse-fifth residual",
-  "summary": "The exact signed pair now approximates the unchanged Wilson vacuum rest source with a residual controlled in the inverse-fifth norm by the original first moment. That low-frequency residual vanishes under the stated conditional physical normalization. Neither the pair nor the original mass-gap target is bounded.",
-  "verification": "Exact compact ground-state/Bochner algebra, 162889 integer polynomial and spectral norm checks, and transverse Maxwell generator sharp control.",
+  "started_utc": "2026-12-18T09:00:37.967729+00:00",
+  "finished_utc": "2026-12-18T09:03:34.469Z",
+  "base_commit": "8b8810d2cc18d0b6801cd1bcad143d45bd5de8ed",
+  "disposition": "falsified",
+  "priority": "C/D1: nonlinear compact countertest of automatic Hessian–generator cancellation",
+  "summary": "An actual interacting two-plaquette compact vacuum has a nonconstant Hessian and a verified nonzero stress band. A variable-clock product of these blocks retains all exact local signed-pair identities and subcritical inverse moments, yet the joint inverse fifth diverges. This is not the homogeneous common-clock Wilson theory.",
+  "verification": "Fixed-compact analytic ground and spectral projection; exact quaternion Hessian formula; 7712 independent algebraic checks and exact spectral product scaling.",
   "blockers": [
-    "Genuine interacting signed-pair infrared budget, calibrated full isotropic transfer and source, thermal common energies and dense threshold are open."
+    "Shared-clock neutral communication and interacting signed source, thermal common energies, continuum calibration and dense gap remain open."
   ],
-  "next_step": "Bound or concretely falsify the complete surviving signed pair under the actual interacting vacuum, without modifying the measured source or computing more already-paid polynomial remainder orders.",
+  "next_step": "Pivot to an estimate using the shared original clock and actual neutral propagation between regions, rather than generic, blockwise Hessian-generator cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-joint-hessian-generator-residual.md",
-    "continuation/verify-wilson-joint-hessian-generator-residual-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-compact-clock-pair-falsification.md",
+    "continuation/verify-wilson-compact-clock-pair-falsification-2026-12-18.mjs"
   ]
 }
