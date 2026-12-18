@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T14:15:43.290775+00:00",
-  "finished_utc": "2026-12-18T14:17:25.657Z",
-  "base_commit": "875598cd694a659f3d0837a3e2c4ec49b61dcf27",
-  "disposition": "advance",
-  "priority": "Track B/Paper I: actual ordered noncommuting midpoint sweep and precedence check",
-  "summary": "Derived the signed-original-period Wilson blank and complete low-band comparison for a finite ordered sweep, and attributed its sharp universal amplitude input to established projection algebra rather than a new theorem.",
-  "verification": "Analytic form, Schatten and singular-value proofs; 7,948 exact-rational projector and numerical near-parallel rotation checks; compared Gao Theorem 1, Khabbazi Oskouei–Mancini–Wilde Eq. 3.22 and Draper–Gupta §3.3.",
+  "started_utc": "2026-12-18T14:29:51.719192+00:00",
+  "finished_utc": "2026-12-18T14:31:53.328Z",
+  "base_commit": "456bd10bdbbf4cbea13b2a347a6a2eccfd6ccd23",
+  "disposition": "falsified",
+  "priority": "Track A/C–D1: test lateral widening as a bridge from microscopic force control to two-time physical stress",
+  "summary": "Exact relative slab minimization in Maxwell retains the leading two-time scalar stress on one full shear polarization, for three-dimensional soft shells below inverse normal thickness even at full tangential width.",
+  "verification": "Derived the exact shear Dirichlet resolvent and normal-zero closed form; checked two-time vacuum and thermal matrix elements and ran 2,791,104 finite numerical support checks. No approximation introduced into Wilson itself.",
   "blockers": [
-    "Only a finite ordered attenuation: hard intersection, volume-uniform aggregate debit and uniform physical-time calibration not proved.",
-    "No standalone priority claim; unchanged physical normalized stress inverse moment and common mass threshold."
+    "Actual interacting signed exterior stress and near-degenerate Bohr weights remain uncontrolled.",
+    "Inverse-5/2 spectral moment, continuum source calibration and common mass threshold remain open."
   ],
-  "next_step": "Return to Track A two-time signed exterior/source-relative comparison; Paper I originality depends on actual Wilson input, not another projection composition.",
+  "next_step": "Abandon lateral collar widening as a standalone mechanism; target the actual compact two-time signed exterior response or a controlled cancellation with the unchanged normalized source.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ORDERED-CUT-SWEEP-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-paper-i-ordered-cut-sweep-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-relative-slab-shear.md",
+    "continuation/verify-maxwell-relative-slab-shear-2026-12-18.mjs"
   ]
 }
