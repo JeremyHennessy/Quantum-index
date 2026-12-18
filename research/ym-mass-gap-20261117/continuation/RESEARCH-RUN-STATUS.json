@@ -1,20 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T16:29:53.957233+00:00",
-  "finished_utc": "2026-12-18T16:31:53.477Z",
-  "base_commit": "8fc477d9337aafdb8f1e8cf7386d8e06d67e9f9a",
+  "started_utc": "2026-12-18T16:44:39.900656+00:00",
+  "finished_utc": "2026-12-18T16:46:31.780Z",
+  "base_commit": "27c22376a5f4f20cbc665bd5dc6de54e49825019",
   "disposition": "advance",
-  "priority": "Track B1: exact attribution and sharp original-period signed-source comparison",
-  "summary": "Proved the optimal placement exponent for one positive midpoint defect from occupation alone, credited trace Jensen and Hölder, and separated it from repeated editing and the literal site measurement.",
-  "verification": "Analytic two-sided factorization; primary Jensen theorem, contractive corollary and antecedent checked; 43,800 exact rational saturation checks with fixed positive marks.",
+  "priority": "Track A/C–D1: genuine quadratic Bohr split in the neutral Wilson E_g block",
+  "summary": "Computed exact rectangle–cube mixing and exhibited a quadratic energy coefficient diameter at least sqrt(2)/24 in the actual Gamma multiplicity matrix.",
+  "verification": "Exact Haar reduced-resolvent calculation, min–max proof and 534 exact geometry/multiplicity checks; total cancellation established in 72 candidate links per cube.",
   "blockers": [
-    "The needed Wilson-specific correct-slot rarity and complete normalized physical stress remain separate.",
-    "Standalone novelty and external priority not established; readiness B."
+    "A possible double level, other momentum fibers, and the weak physical-scale normalized stress remain unpaid."
   ],
-  "next_step": "Return to the actual neutral Wilson quadratic matrix or a physical source estimate; keep the exact signed-period distinctions in the manuscript audit.",
+  "next_step": "Compute the remaining same-cube and rectangle entries or produce a decisive test for the possible double level; continue the primary physical source estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-TWO-BLANK-EXPONENT-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-paper-i-two-blank-exponent-2026-12-18.mjs",
-    "continuation/manuscript-partial-color/LITERATURE.md"
+    "continuation/2026-12-18-wilson-rectangle-cube-mixing.md",
+    "continuation/verify-wilson-rectangle-cube-mixing-2026-12-18.mjs"
   ]
 }
