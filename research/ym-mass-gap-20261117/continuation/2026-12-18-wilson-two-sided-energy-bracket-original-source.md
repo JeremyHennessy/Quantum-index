@@ -1,0 +1,24 @@
+# A two-sided Wilson ground-energy bracket bounds the original source resolvent
+
+December 18, 2026 UTC · Track A D1. Actual compact Wilson Hamiltonian on the finite spatial regulator, at continuous Hamiltonian time, in the physical Gauss vacuum. This is a computable finite-perturbation, fixed-coupling upper certificate for the unchanged source: it does not average the source over a coupling interval. No numerical certification of the required small-energy brackets or physical-scale upper rate is implied.
+
+Write H=T+V_m with V_m=κW, ground energy E and normalized vacuum Ω. Denote the number of spatial sites by N, and use the previously established exact rest replacement: the original signed source S=(V_m−T)/√N has positive energies exactly as 2(V_m−⟨V_m⟩)Ω/√N; the difference is a stationary multiple of H. Put G=H−E, Q=1−|Ω⟩⟨Ω|, f=Q V_m Ω/√N and take a single t with 0<t<1. Let E_± be the exact ground energies of H±tV_m on the same physical Hilbert space. These are original compact Wilson operators with a varied magnetic coefficient and unchanged kinetic coefficient. They are used **only through the two energies**, not through a replaced spectral measure or the neighboring vacuum statistics. Define the actual variational deficits
+    b_± = E ± t⟨V_m⟩ − E_± ≥ 0,
+    b_bar=(b_++b_-)/2,    b_h=2/(1/b_++1/b_-).
+If either b is zero, positivity plus the zero Ω form implies f=0 (easy polarization), so the claimed source bound is then trivial. Otherwise the deficits are strictly positive.
+
+The positive forms A_±=H±tV_m−E_± have vacuum entry b_± and off-diagonal vector ±t√N f. For every physical u∈Q of finite form energy, minimize over the coefficient of Ω, i.e. perform the scalar Schur complement:
+    Q A_± Q ≥ (Nt²/b_±) |f⟩⟨f|.
+Add rather than independently bounding the changed diagonal. The **entire** projected ±tV_m cancels, including any coherent exterior or induced terms. This gives the exact original form inequality
+    |f⟩⟨f| ≤ [b_h/(Nt²)] (G+b_bar) on Q.
+No bound on the two individual potential diagonals has been presumed. The finite compact smooth potential is bounded, so these are valid on the common elliptic form domain; G+b_bar has a bounded inverse on Q. Testing with (G+b_bar)^−1 f gives
+    ∫ (ω+b_bar)^−1 μ_S(dω) ≤ 4 b_h/(Nt²)
+and for any η>0,
+    μ_S((0,η]) ≤ 4 b_h(η+b_bar)/(Nt²).
+These statements concern the exact original spectral measure at the prescribed center, not a bound on the auxiliary stiffness or on a modified local mark. For the spectral reduction mechanism compare the standard Schur form in [Bach–Fröhlich–Sigal, §IV.2](https://www.math.toronto.edu/sigal/publications/53.pdf#page=46). The new use here is a two-sided envelope for the actual unmodified Wilson rest vector with unequal deficits and a positive regularized inverse.
+
+**Use as a rigorous test:** a verified upper enclosure for each b_± can replace it in the two inequalities provided the resolvent offset is also replaced by the mean of those upper enclosures (its kernel only decreases). Those can come from independent lower bounds on E_± and an upper bound on the expectation of H±tV_m in the central vacuum. Trial-state upper bounds on the neighboring energies alone go the wrong way. The finite-volume required precision is visible: choosing b_bar≤η would require total ground-energy deficit control at the *spectral resolution*, not merely an energy-density bound; the bound beats an η⁵ shell only if b_h/(Nt²) has an additional smallness of order η^(4+δ) in these units (or a summable variant with the physical rescalings paid). No such bound was obtained. Taking t→0 at fixed lattice returns ordinary susceptibility instead of producing that gain; the finite-step expression is an upper certificate when those neighboring energies are independently controlled, not an identity for the target inverse fifth. Multiplying the source by a physical Z multiplies the bounds by |Z|², and converting ω to physical units also rescales the offset.
+
+**Sharp control:** on a two-level space set G=diag(0,e) and write the signed tilt with vanishing vacuum diagonal and excited diagonal d. For prescribed b_+,b_->0 choose off-diagonal magnitude c with c²=b_+b_-(2e+b_++b_-)/(b_++b_-) and d=(b_-−b_+)(e+b_++b_-)/(b_++b_-). Both shifted tilt operators are positive with zero determinant and ground energies exactly as prescribed, so the window bound at η=e is saturated in the natural normalized units. The mechanism itself gives no extra power at small e and is compatible with Maxwell, logarithmically soft tails and the localized phase-mixture obstruction. The required Wilson-specific ingredient is still a quantitative finite-tilt energy estimate or a different interacting mechanism. Neither the improved manuscript bound nor this certificate settles D1.
+
+[Independent rational determinant fixture](verify-two-sided-source-and-top-boundary-2026-12-18.mjs).

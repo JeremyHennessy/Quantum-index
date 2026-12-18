@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T01:45:09.508329+00:00",
-  "finished_utc": "2026-12-18T01:47:39.429Z",
-  "base_commit": "3fd32611bb899469280f4debfdcc2bd16661c9e4",
+  "started_utc": "2026-12-18T01:59:59.293763+00:00",
+  "finished_utc": "2026-12-18T02:02:36.351Z",
+  "base_commit": "a4f425e297bf3b784b6fcd51b1bca27c714f0eeb",
   "disposition": "advance",
-  "priority": "Track A source-retaining blocking falsification; Track B sharp all-shear diagonal annihilator",
-  "summary": "A phase mixture keeps order-one measured weight in an exponentially small nonzero energy band despite uniform one-site innovation floors and bounded coordinate effects. The full evaluation-ideal containment has exact cutoff 4k+2, improving the inherited global central-image bound to J^(8n+2).",
-  "verification": "Finite positive form and spectral projection proof; characteristic-zero relative Segre freeness, secant density and rank-one Hankel multiplicity; 173 exact moment, modular-rank and Hilbert checks. Internal only.",
+  "priority": "Actual fixed-coupling Wilson spectral bracket and Track B extremal boundary layers",
+  "summary": "Two exact neighboring ground energies give a positive harmonic-mean resolvent upper certificate at the unchanged central Wilson coupling, with no induced-source replacement. Universal full-evaluation diagonal quotient has exact top graded dimensions 1 and 67.",
+  "verification": "Two positive forms and exact Schur cancellation on the physical subspace; secant and Hankel layer argument; 2,306 exact rational and modular rank checks. Not external review.",
   "blockers": [
-    "Unchanged interacting Wilson connected source upper bound remains unresolved. Global central-image rank and paper originality remain unresolved."
+    "Neither the needed physical-scale energy brackets nor the absolute inverse fifth have been paid. Actual invariant boundary rank and manuscript originality remain open."
   ],
-  "next_step": "Use the thinner boundary support to attempt literal invariant calculations; seek actual interacting geometry control of the retained source, not elimination from conditional floors alone.",
+  "next_step": "Test a rigorously enclosed two-sided Wilson energy bracket in the proper normalization or find a different quantitative gain; use the 1/67-dimensional spaces to test actual boundary relations.",
   "evidence_paths": [
-    "continuation/2026-12-18-source-retaining-phase-mixture-floor-obstruction.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-SECANT-SHARP-DIAGONAL-ANNIHILATOR-2026-12-18.md",
-    "continuation/verify-phase-mixture-secant-annihilator-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-two-sided-energy-bracket-original-source.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-TOP-BOUNDARY-LAYERS-2026-12-18.md",
+    "continuation/verify-two-sided-source-and-top-boundary-2026-12-18.mjs"
   ]
 }
