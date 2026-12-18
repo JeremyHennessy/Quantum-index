@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T17:44:34.891452+00:00",
-  "finished_utc": "2026-12-18T17:46:38.489Z",
-  "base_commit": "165bc4983bf5e8ff84c0b0081fd217ce69853805",
-  "disposition": "advance",
-  "priority": "Track A/C–D1: complete actual zero-slope quadratic symbol and diagonal-axis symmetry sectors",
-  "summary": "Computed the remaining same-cube Wilson coefficients without dropping common channels, closed the full quadratic Fourier symbol and proved both one-dimensional diagonal-axis symmetry types have genuine quadratic gaps.",
-  "verification": "Actual reduced-resolvent and forced Haar path calculation; exact S3 representation and momentum phases; 976 geometry and normalization checks.",
+  "started_utc": "2026-12-18T18:00:14.509542+00:00",
+  "finished_utc": "2026-12-18T18:02:07.596Z",
+  "base_commit": "28dd0f049859c28c4ea6518003259b53226efb13",
+  "disposition": "falsified",
+  "priority": "Track A/C–D1: decisive test of uniform zero-slope quadratic separation",
+  "summary": "Derived the exact E-sector determinant and found a simple interior flat-to-dispersive crossing at cos q=8539/20505, ruling out a volume-uniform quadratic gap in the relevant comparison.",
+  "verification": "Actual compact Wilson Schur complement, analytic crossing and rational algebraic-integer exclusion at finite periodic momenta; 2,648 exact rational determinant checks.",
   "blockers": [
-    "Five-copy E and generic higher-order flat sector remain; the diagonal-line comparison is not spatially integrated or physically calibrated."
+    "The original signed source at near-resonance and higher-order interacting dynamics remain unknown; weak physical calibration and the mass gap are not addressed by the crossing."
   ],
-  "next_step": "Use the actual complete symbol to isolate the remaining near-degeneracies or seek a mechanism that pays their normalized physical source; do not treat quadratic completeness as a physical gap.",
+  "next_step": "Test source-specific cancellation or suppression across the actual near-resonance; avoid a bare quadratic separation argument. Resume the Track B priority audit separately.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-zero-slope-cube-symbol.md",
-    "continuation/verify-wilson-zero-slope-cube-symbol-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-diagonal-E-crossing.md",
+    "continuation/verify-wilson-diagonal-E-crossing-2026-12-18.mjs"
   ]
 }
