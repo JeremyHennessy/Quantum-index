@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T18:15:30.913592+00:00",
-  "finished_utc": "2026-12-18T18:17:36.743Z",
-  "base_commit": "89ec0e4e5020a92423d9428a5fac29e01a70162e",
+  "started_utc": "2026-12-18T18:29:43.594311+00:00",
+  "finished_utc": "2026-12-18T18:32:04.125Z",
+  "base_commit": "f804e370ed62b049cc7b3865b0b939d335e868cc",
   "disposition": "advance",
-  "priority": "Track A/C–D1: exact original signed quartic coefficient in the true Wilson near-resonant band",
-  "summary": "Derived the finite-volume canonical quartic source matrix with both eliminated sectors and the metric correction, and exhibited an avoided-crossing comparator where quartic source size alone fails.",
-  "verification": "Exact double Feshbach and parallel-frame algebra, fixed-detuning derivative test, and 6,000 rational characteristic-coefficient checks.",
+  "priority": "Track A/C–D1: linked locality of the canonical quartic source at the Wilson crossing",
+  "summary": "Proved disconnected plaquette terms cancel in the transported excited shell after vacuum subtraction, and the localized second reduction preserves finite range of the actual signed quartic coefficient.",
+  "verification": "Tensor-product transport of an excited-shell direct sum and exact second-stage metric algebra, 3,017 connection/additivity checks, and primary linked-cluster attribution.",
   "blockers": [
-    "Actual Wilson near-crossing matrix element and higher-order connected locality are unevaluated; physical stress inverse moment and mass gap remain open."
+    "The actual algebraic mixed coefficient at the crossing is not evaluated; uniform higher-order remainders and the weak physical stress estimate are open."
   ],
-  "next_step": "Evaluate or bound the actual Wilson normalized quartic off-diagonal in the crossing frames; do not extrapolate the auxiliary avoided-crossing example.",
+  "next_step": "Compute the finite connected quartic crossing contraction, including the metric correction, without reviving disconnected diagrams or treating numerical near-zero results as exact.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-quartic-signed-source.md",
-    "continuation/verify-wilson-quartic-signed-source-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-excited-linked-quartic.md",
+    "continuation/verify-wilson-excited-linked-2026-12-18.mjs"
   ]
 }
