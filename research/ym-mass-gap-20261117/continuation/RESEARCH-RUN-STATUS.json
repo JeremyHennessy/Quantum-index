@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T17:30:23.380618+00:00",
-  "finished_utc": "2026-12-18T17:32:16.921Z",
-  "base_commit": "2ebe1108ced66f515cf8ad04686322b49d167627",
+  "started_utc": "2026-12-18T17:44:34.891452+00:00",
+  "finished_utc": "2026-12-18T17:46:38.489Z",
+  "base_commit": "165bc4983bf5e8ff84c0b0081fd217ce69853805",
   "disposition": "advance",
-  "priority": "Track A/C–D1: exact momentum phases and surviving quadratic flat-sector bottleneck",
-  "summary": "Found three flat quadratic rectangle modes at all momenta and quantitative rank-three active mixing at nonzero interior momenta, forcing at least three actual quadratic levels on either side of the flat value.",
-  "verification": "Exact local anchor offsets, projected sign-character formula, singular-value and inertia/min–max proof, and 3,717 fixture checks.",
+  "priority": "Track A/C–D1: complete actual zero-slope quadratic symbol and diagonal-axis symmetry sectors",
+  "summary": "Computed the remaining same-cube Wilson coefficients without dropping common channels, closed the full quadratic Fourier symbol and proved both one-dimensional diagonal-axis symmetry types have genuine quadratic gaps.",
+  "verification": "Actual reduced-resolvent and forced Haar path calculation; exact S3 representation and momentum phases; 976 geometry and normalization checks.",
   "blockers": [
-    "The flat sector may mix at higher order, the fixed-k inverse bound is not spatially summable, and weak physical calibration remains open."
+    "Five-copy E and generic higher-order flat sector remain; the diagonal-line comparison is not spatially integrated or physically calibrated."
   ],
-  "next_step": "Target the surviving flat-sector source overlap or a genuine physical-scale estimate; the exact quadratic flatness alone cannot bound the source.",
+  "next_step": "Use the actual complete symbol to isolate the remaining near-degeneracies or seek a mechanism that pays their normalized physical source; do not treat quadratic completeness as a physical gap.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-rectangle-cube-flat.md",
-    "continuation/verify-wilson-rectangle-cube-flat-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-zero-slope-cube-symbol.md",
+    "continuation/verify-wilson-zero-slope-cube-symbol-2026-12-18.mjs"
   ]
 }
