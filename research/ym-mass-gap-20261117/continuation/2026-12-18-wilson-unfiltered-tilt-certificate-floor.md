@@ -1,0 +1,15 @@
+# The unfiltered two-sided Wilson energy certificate has a linear floor
+
+December 18, 2026 UTC · Track A D1 · original compact Wilson vacuum, fixed spatial regulator and continuous Hamiltonian time. This falsifies a proposed use of the previous certificate, not the mass gap. No small-frequency weight is lower-bounded.
+
+Let μ be the unchanged signed rest source's positive-frequency measure and use the exact normalization of the [two-sided Wilson certificate](2026-12-18-wilson-two-sided-energy-bracket-original-source.md). At sufficiently large κ in the actual finite-volume Wilson vacuum, [the original rest sum rules](2026-12-17-wilson-rest-dynamic-lower.md) give m₁≥c>0 and m₃≤C uniformly in volume and κ in those lattice units. Take L=√(2C/c). The first-moment contribution above L is at most C/L²=c/2, so the contribution in (0,L] is at least c/2. In particular the source is nonzero and both ground-energy deficits in the previous certificate are strictly positive.
+
+For every b≥0 and 0<w≤L, (w+b)⁻¹≥w/[L(L+b)]. Thus the unchanged resolvent is ≥c/[2L(L+b)]. Setting b to the exact arithmetic mean of the two variational deficits, the previous positive-form resolvent bound implies
+    4 b_h/(N t²) ≥ c/[2L(L+b)] .
+Its low-window certificate U(η,t)=4 b_h(η+b)/(N t²) therefore satisfies, for every admissible tilt and 0<η≤L,
+    U(η,t) ≥ c(η+b)/[2L(L+b)] ≥ c η/(2L²).
+The last step is b(L−η)≥0. Upper enclosures on the deficits cannot lower U. The obstruction is uniform, so taking t dependent on volume, κ or η cannot beat it in these units. It is not an accuracy issue in the neighboring ground energies. The entire intermediate-frequency source already sets a floor even if the true soft shell is empty. No assumption about pointwise sign, rare fields, coherent modes, or conditional exterior correlation entered.
+
+The same conclusion follows by applying the positive-form rank-one inequality to the actual spectral witness supported on (0,L] and monotone truncation at zero. Under ω_phys=γ ω and multiplication of the source by Z, the bound on the *certificate* is at least |Z|² c η_phys/(2γ L²) for η_phys≤γ L. No assertion is made that this coefficient has a uniform physical limit. At fixed regulator even a truly gapped single line gives the same linear obstruction below its gap, although its **true** weight there is zero. Maxwell, gapless logarithmic tails and hidden states are all compatible with the argument; none is excluded. Do not turn this upper-certificate floor into a lower bound on μ.
+
+Decision: do not spend a cycle enclosing the two raw tilted vacuum energies more precisely for D1. A useful interacting replacement must isolate a frequency band before taking the positive-form debit, with the actual unchanged source and all connected signed terms retained. This does not solve physical filtering with local Wilson control, isotropic transfer, inverse fifth, or a common threshold. [Exact rational comparison checks](verify-wilson-tilt-floor-and-priority-2026-12-18.mjs).
