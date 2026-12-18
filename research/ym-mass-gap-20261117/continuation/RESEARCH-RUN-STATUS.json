@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T20:29:24.236704Z",
-  "finished_utc": "2026-12-18T20:32:40.822Z",
-  "base_commit": "a9461d029b0b70eea267e89cdf9310a53d91f1a0",
+  "started_utc": "2026-12-18T20:45:21.323130Z",
+  "finished_utc": "2026-12-18T20:49:20.073Z",
+  "base_commit": "5df93be19139fe6fdb87f07347452249e2c5d806",
   "disposition": "advance",
-  "priority": "Track A/A2 finite original signed readout and Track B dynamical-truncation scope",
-  "summary": "Proved a finite-dimensional local dynamical implementation of the original signed Gibbs readout, paying a label buffer and actual source-weighted Gibbs input without global heat cutoff.",
-  "verification": "Compact SU(2) link selection and capped weighted propagation, bounded Duhamel comparison, original reduced-state Hilbert–Schmidt pairing; 18887 toy checks. Tong et al. theorem-level attribution.",
+  "priority": "Track A/A1–D1 quantitative finite-region Maxwell countertest",
+  "summary": "Calibrated exact finite-box Maxwell stress: sharp low-frequency windows can be empty and exponential finite-size error can occur without a mass gap.",
+  "verification": "Uniform scaled lattice-to-quadrature error, positive Gaussian-window image formula, first Bose pole residue; exact coefficient and finite-size numeric replays. Not a Wilson measurement.",
   "blockers": [
-    "Actual signed ordinary stress magnitude, physical normalization and original inverse-5/2 bound still unpaid.",
-    "No density-based replacement of the finite source-weighted marginal or local real-time evolution outside the existing spatial heat/force cone."
+    "No genuinely interacting upper bound on the ordinary original Wilson signed stress readout.",
+    "Physical clock/source scaling, vacuum extrapolation and inverse-5/2 moment remain open."
   ],
-  "next_step": "Use the controlled dynamical readout to test a genuinely interacting signed source comparison, not another truncation refinement.",
+  "next_step": "Test actual Wilson at matched measured geometry and period, requiring a genuine physical-scale improvement over the calibrated Maxwell readout.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-local-finite-dynamics-readout.md",
-    "continuation/verify-wilson-local-finite-dynamics-readout-2026-12-18.mjs"
+    "continuation/2026-12-18-maxwell-finite-box-stress-calibration.md",
+    "continuation/verify-maxwell-finite-box-stress-calibration-2026-12-18.mjs"
   ]
 }
