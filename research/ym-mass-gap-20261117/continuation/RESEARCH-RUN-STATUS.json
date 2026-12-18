@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T15:14:32.131509+00:00",
-  "finished_utc": "2026-12-18T15:16:31.463Z",
-  "base_commit": "a6ac07683bfae19274d66c1fac71193d6d459d58",
+  "started_utc": "2026-12-18T15:29:38.152783+00:00",
+  "finished_utc": "2026-12-18T15:31:29.612Z",
+  "base_commit": "70d4f7eca3488fbd402615f3b8a03468e463255b",
   "disposition": "advance",
-  "priority": "Track A/C–D1: apply original-source spectral cancellation to the true periodic six-loop cluster",
-  "summary": "Bounded dissipative inverse-fifth weight uniformly in strong-electric coupling and original period at fixed box for all cross-slope transitions and all transitions touching either of the two extremal six-loop slope groups.",
-  "verification": "Exact periodic cube slope-rank reconstruction, equivariant Kato transport, one-copy-per-momentum exclusion, KMS-weighted signed subtraction and 61,998 exact periodic geometry checks; tested analytic equal-slope counterexample.",
+  "priority": "Track A/C–D1: exact little-group exclusions on the actual middle six-loop cluster",
+  "summary": "Excluded all positive same-group rest transitions on 28L−48 momentum fibers per nonzero middle slope and reduced zero-slope Γ to one three-copy multiplicity matrix in the continued true Wilson band.",
+  "verification": "Analytic periodic cube representation and transported little-group decomposition; 7,480 exact character and momentum grid checks.",
   "blockers": [
-    "Three middle same-slope clusters and other common energies remain unpaid; finite box bound grows with volume.",
-    "No weak physical continuum stress moment, forward counterpart or common mass threshold."
+    "Remaining generic middle-slope multiplicities and their low physical weights are unresolved.",
+    "Fixed strong-electric regime; physical weak-coupling, normalization, inverse moment and mass threshold not established."
   ],
-  "next_step": "Test the actual middle-slope symmetry and source cancellations, rather than treating non-extreme branches as having cross-slope Bohr spacing.",
+  "next_step": "Calculate an actual signed off-diagonal coefficient with its Bohr separation in an unresolved block, without mistaking vanishing symmetry fibers for a physical decay bound.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-six-loop-extreme-rest-moment.md",
-    "continuation/verify-wilson-six-loop-extreme-rest-moment-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-six-loop-middle-little-groups.md",
+    "continuation/verify-wilson-six-loop-middle-little-groups-2026-12-18.mjs"
   ]
 }
