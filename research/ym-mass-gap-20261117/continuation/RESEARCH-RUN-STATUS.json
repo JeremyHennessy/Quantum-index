@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T21:00:00.750425Z",
-  "finished_utc": "2026-12-18T21:03:06.129Z",
-  "base_commit": "4c72b8712772729ed345a1bee47ba3cfd55289c5",
-  "disposition": "advance",
-  "priority": "Track B exact occupation/truncation comparison and Track A original ordered-Wilson joint electric input",
-  "summary": "Distinguished known factorial-moment and dynamical truncation theorems, and proved a genuine original Wilson exponential input estimate at square-root electric label scale.",
-  "verification": "Primary Tong–Kuwahara–Gong Theorems 1–2 and Tong et al. Theorem 6 compared; capped shifts, form, determinant, short-slab pressure proof and 33396 finite arithmetic checks.",
+  "started_utc": "2026-12-18T21:14:53.684588Z",
+  "finished_utc": "2026-12-18T21:16:29.193Z",
+  "base_commit": "fe490eac74f33592d0c02c3e5aca295957f0aa99",
+  "disposition": "falsified",
+  "priority": "Track A/D1 vacuum readout and weaker inverse budget",
+  "summary": "Exact finite analytic readouts and even a matched inverse fourth do not imply a bounded inverse fifth. Positive gapped and gapless comparators match while the latter has borderline log-improved shell weights.",
+  "verification": "Independent finite-frame proof, bounded Hamiltonian realizations, 476 rational checks; charged thermal effects are not used. Classical finite-moment precedent credited.",
   "blockers": [
-    "No connected original neutral stress decay or physical continuum/clock bound.",
-    "Originality of wider manuscript remains unresolved."
+    "Genuine interacting absolute normalized Wilson stress weight and the physical continuum estimate remain open."
   ],
-  "next_step": "Use the sharpened actual local readout to test ordinary source amplitude or a new interaction mechanism, not further electric cutoff optimization.",
+  "next_step": "Test a specifically Wilson-generated signed shell cancellation or a uniform summable improvement against Maxwell; do not optimize finite readout alone.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-thermal-electric-label-exponential.md",
-    "continuation/verify-wilson-thermal-electric-label-exponential-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-readout-inverse-fifth-nonidentification.md",
+    "continuation/verify-wilson-readout-inverse-fifth-nonidentification-2026-12-18.mjs"
   ]
 }
