@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T15:59:53.465413+00:00",
-  "finished_utc": "2026-12-18T16:01:41.499Z",
-  "base_commit": "bfe99c862d00dcf09f6364c512871a710b06fb83",
+  "started_utc": "2026-12-18T16:15:34.515872+00:00",
+  "finished_utc": "2026-12-18T16:17:17.513Z",
+  "base_commit": "3c2db604cca2e4ea121e153f389b4682ae2e1ce2",
   "disposition": "advance",
-  "priority": "Track A/C–D1: exact Wilson six-loop quadratic coefficient",
-  "summary": "Computed the three vacuum-relative diagonal entries and the whole-band trace of the actual six-loop quadratic matrix, retaining both Haar channels and the exact resonant projection.",
-  "verification": "Analytic Haar contraction and reduced-resolvent calculation, with 616,909 exact periodic geometry and rational arithmetic checks.",
+  "priority": "Track A/C–D1: actual interacting neutral cube hopping",
+  "summary": "Derived the exact periodic zero-slope inter-cube symbol; 12 channels cancel and 4 survive with amplitude 1/96. The cube E_g copy receives 1/48 at Gamma; the odd modes receive zero.",
+  "verification": "Exact reduced resolvent and Haar contractions, plus 4,513 hull, parity, symbol and Haar fixture checks.",
   "blockers": [
-    "Off-diagonal two-face entries and the Gamma multiplicity spectrum remain uncomputed.",
-    "No weak physical calibration, full stress inverse moment, or mass threshold."
+    "Same-cube and rectangle couplings, actual quadratic energy separation, higher-order mixing and the physical weak-scale source remain unresolved."
   ],
-  "next_step": "Resolve the two-face off-diagonal entries before assigning any quadratic Bohr spacings; continue the Track B theorem-level priority comparison.",
+  "next_step": "Resume the Track B theorem-priority check; for Track A compute same-cube and rectangle–cube coefficients before claiming a Bohr split.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-six-loop-quadratic-diagonal.md",
-    "continuation/verify-wilson-six-loop-quadratic-diagonal-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-neutral-cube-hopping.md",
+    "continuation/verify-wilson-neutral-cube-hopping-2026-12-18.mjs"
   ]
 }
