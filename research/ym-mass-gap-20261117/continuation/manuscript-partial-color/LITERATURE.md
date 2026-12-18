@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+## December 18: literal-quarter characteristic restriction
+
+[Exact Frobenius triangle](PAPER-II-B2-FROBENIUS-TRIANGLE-2026-12-18.md) proves a modular kernel on admissible B.2 grades for every prime along its prime-power sequence. The invariant multiplicity is at least (2q³+6q²+7q+3)/3, with no pair-intersection boundaries for the specified triangle. The classical Frobenius/Plücker mechanism and the distinct scope of ordinary/symbolic ideal results are credited. No full eleven-cut modular claim, originality certification or readiness change.
+
 ### December 18: preserved light energies do not imply preserved infrared source weight
 
 [Native compression priority/scope audit](PAPER-I-RETAINED-LOW-BAND-SOURCE-LEAKAGE-2026-12-18.md) credits standard Ritz/angle comparisons and exact prior site-seam geometry. A strictly positive four-point transfer preserving the vacuum, light energy to relative O(h), and uniformly O(h) same-period signed trace comparisons can create an inverse-fifth contribution of order at least h⁻¹. Actual compact isotropic midpoint exclusion is the quantitative Wilson input; abstract energy and trace comparisons do not add an infrared-source preservation theorem. Readiness B unchanged.

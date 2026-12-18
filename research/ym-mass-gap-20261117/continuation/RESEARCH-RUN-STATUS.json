@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T23:15:30.812Z",
-  "finished_utc": "2026-12-18T23:16:34.883Z",
-  "base_commit": "bafc5ca388e7d3c8917f9d5382bf7888b2fea6ef",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: equilibrium-redraw one-link TV contraction",
-  "summary": "Actual compact Wilson near-alignment is uniform in volume for fixed two-link exteriors, and the limiting equilibrium-redraw single-link influence has an eighteen-neighbor row strictly exceeding one. This specified annealed TV repair fails.",
-  "verification": "Energy-density bound, uniform centered Laplace comparison, TV product-lift identity, Gaussian angular integral, and 513 exact algebra checks; weak-coupling free-energy precedent cited.",
+  "started_utc": "2026-12-18T23:30:33.495Z",
+  "finished_utc": "2026-12-18T23:32:08.867Z",
+  "base_commit": "80d0f0f419b93e8217bc39a36dc208514d40a968",
+  "disposition": "advance",
+  "priority": "Track B B.2: actual multigrade originality and characteristic scope",
+  "summary": "Frobenius produces an order-q-cubed invariant triangle kernel in the actual literal-quarter scheme along a sequence for every prime, ruling out all-characteristic heredity. Published Frobenius, invariant-ring and symbolic-power results are separately credited.",
+  "verification": "Exact three-term bracket identity, no adjacent intersections by UFD degree, independent monomial specialization, and 8575 exact checks. No full-graph modular conclusion or readiness change.",
   "blockers": [
-    "Source-specific signed propagation and covariance of retained exterior means are unpaid; the annealed result is not a physical spectrum estimate."
+    "Characteristic-zero quantitative priority remains unresolved; Track A unchanged stress inverse moment is open."
   ],
-  "next_step": "Pivot from absolute one-link influence to the signed neutral two-time block response and test a cancellation that retains the original normalized source.",
+  "next_step": "Return to the original signed weak Wilson stress source; retain the full covariance of exterior means. In the next Track B audit compare actual separately powered characteristic-zero strands rather than ordinary/symbolic replacements.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-typical-link-influence.md",
-    "continuation/verify-wilson-typical-link-influence-2026-12-18.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-TRIANGLE-2026-12-18.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-frobenius-triangle-2026-12-18.mjs"
   ]
 }
