@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T08:29:22.193849+00:00",
-  "finished_utc": "2026-12-18T08:31:21.023Z",
-  "base_commit": "dae8c54dff12aa12518b545ef0022f784652f9fb",
+  "started_utc": "2026-12-18T08:45:41.272545+00:00",
+  "finished_utc": "2026-12-18T08:47:53.950Z",
+  "base_commit": "cc6ecfb845c2f447bbfa18547193c2e859c750c4",
   "disposition": "advance",
-  "priority": "C/D1: mixed neighbouring-link vacuum curvature in the actual Wilson neutral return",
-  "summary": "Differentiating the exact Gauss symmetry and using original Wilson kinetic estimates proves a uniform positive lower and finite upper bound for the normalized neighbouring-link mean-square Hessian activity. The force–drift equation ties it to a matched generator term; no connected decay is established.",
-  "verification": "Invariant-frame connection and Gauss differentiation, exact product Bochner identity, and 96080 integer checks; Maxwell constant-Hessian control prevents a spectral inference.",
+  "priority": "C/D1: paired nonlinear vacuum Hessian-generator source and inverse-fifth residual",
+  "summary": "The exact signed pair now approximates the unchanged Wilson vacuum rest source with a residual controlled in the inverse-fifth norm by the original first moment. That low-frequency residual vanishes under the stated conditional physical normalization. Neither the pair nor the original mass-gap target is bounded.",
+  "verification": "Exact compact ground-state/Bochner algebra, 162889 integer polynomial and spectral norm checks, and transverse Maxwell generator sharp control.",
   "blockers": [
-    "The complete connected, vacuum-normalized neutral source, hot common energies, inverse fifth, physical refinement and dense threshold remain open."
+    "Genuine interacting signed-pair infrared budget, calibrated full isotropic transfer and source, thermal common energies and dense threshold are open."
   ],
-  "next_step": "Control the paired centered Bochner Hessian and generator terms together at physical separation, or find the precise failure of a concrete cancellation mechanism.",
+  "next_step": "Bound or concretely falsify the complete surviving signed pair under the actual interacting vacuum, without modifying the measured source or computing more already-paid polynomial remainder orders.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-neighbour-gauss-hessian.md",
-    "continuation/verify-wilson-neighbour-gauss-hessian-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-joint-hessian-generator-residual.md",
+    "continuation/verify-wilson-joint-hessian-generator-residual-2026-12-18.mjs"
   ]
 }
