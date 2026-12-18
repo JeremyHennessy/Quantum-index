@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T13:14:25.040450Z",
-  "finished_utc": "2026-12-18T13:16:51.033Z",
-  "base_commit": "4b513b57b22cc349d0abdb66cf49213cdeee0289",
+  "started_utc": "2026-12-18T13:29:43.694946Z",
+  "finished_utc": "2026-12-18T13:31:59.418Z",
+  "base_commit": "f62ae68ca8c9e1e20cfcf191238103ba7de308bf",
   "disposition": "advance",
-  "priority": "Track B Paper I: aggregate incompatible local cuts with exact band and signed-period guarantees",
-  "summary": "Original Wilson cutoff extends to weighted local effects allowing incompatible cuts at a vertex, and to their positive thresholds with explicit loss. No hard-union comparison is justified.",
-  "verification": "Convex positive expansion, exact shared-endpoint Gauss action and Schatten inequalities; 16,357 finite noncommuting fixture checks; prior positive-edge results reused, not repeated.",
+  "priority": "A3/C: exact nonlinear two-link exclusion of singular Wilson staple fields",
+  "summary": "A uniform mixed face curvature yields explicit two-link conditional excess on locally cancelled staples; true original Gibbs bound now pays this event even through arbitrary cooling and exterior volume.",
+  "verification": "Exact seven-face SU(2) proof and independently assembled quaternion/curvature fixtures, 104,890 checks; not peer review.",
   "blockers": [
-    "No conclusion on all-cuts hard-union conditioning or physical low-energy propagation.",
-    "Original interacting estimate's priority and compact ordinary stress gap still unresolved."
+    "Ordinary exterior covariance and full low-frequency stress remain uncontrolled.",
+    "Native isotropic transfer and physical source normalization not proved."
   ],
-  "next_step": "Track A: analyze original signed exterior contribution. Track B: examine exposed-geometry source-relative estimate against named constructive Wilson bounds rather than further count variants.",
+  "next_step": "Use the regular staple chart to attack the actual connected exterior signal without treating local smoothness as clustering.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-INCOMPATIBLE-CUT-EFFECTS-2026-12-18.md",
-    "continuation/manuscript-partial-color/verify-paper-i-incompatible-cut-effects-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-two-link-staple-instability.md",
+    "continuation/verify-wilson-two-link-staple-instability-2026-12-18.mjs"
   ]
 }
