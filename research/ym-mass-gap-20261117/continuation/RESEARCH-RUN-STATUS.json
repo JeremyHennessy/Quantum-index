@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T11:14:46.957073+00:00",
-  "finished_utc": "2026-12-18T11:18:10.998Z",
-  "base_commit": "18283532137714024383fe6a05e3c4344c3fa98e",
+  "started_utc": "2026-12-18T11:30:37.877929+00:00",
+  "finished_utc": "2026-12-18T11:32:35.344Z",
+  "base_commit": "042704fb86896b2d5d314dd17fc2151890dd3db0",
   "disposition": "advance",
-  "priority": "Track A D1: actual native-period subharmonic measurement and thermal debit",
-  "summary": "A fixed-order positive native Wilson harmonic filter pays two extra subharmonic powers per added mode without changing the real-time local comparison powers. Actual Maxwell cumulative thermal bias is order (B b)^(-2m), sharp relative to the exponential bias for a true sharp dyad.",
-  "verification": "Exact harmonic partial fractions and contact cancellations; independent Bose pair phase-space and dominated convergence; 2720 exact algebra checks. Internal only.",
+  "priority": "Track A A3/D1: actual thermal two-ended rare-field debit",
+  "summary": "The previous compact Wilson exceptional-band bound now extends to original Gibbs forward weight over all common energies for a compatible extensive excess-count event. Two energy legs are paid separately and the hot tail is heat-dominated at a stated entropy threshold.",
+  "verification": "Exact compatible indicator union, product trial energy, Gauss-state heat min-max, physical transition split and 151424 exact arithmetic checks; internal only.",
   "blockers": [
-    "Actual Wilson common-energy and exterior estimates, normalized physical source and inverse moment unpaid; no threshold."
+    "Sparse exceptions, ordinary coherent fields, correlated exterior and the inverse-frequency physical bound are not controlled."
   ],
-  "next_step": "Use fixed-order readout only with a Wilson-specific local state or source-weighted common-energy bound; do not tune higher order alone.",
+  "next_step": "Bound the ordinary connected normalized source (or obtain a genuine source-local heat debit at small counts); refining the extensive tail alone does not address D1.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-higher-native-harmonic-cooling.md",
-    "continuation/verify-wilson-higher-harmonic-cooling-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-thermal-collective-excess.md",
+    "continuation/verify-wilson-thermal-collective-excess-2026-12-18.mjs"
   ]
 }
