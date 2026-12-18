@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T17:15:43.704362+00:00",
-  "finished_utc": "2026-12-18T17:17:25.147Z",
-  "base_commit": "73f2a9bc7614a4a71826a5b1f3a82ba778b3769b",
+  "started_utc": "2026-12-18T17:30:23.380618+00:00",
+  "finished_utc": "2026-12-18T17:32:16.921Z",
+  "base_commit": "2ebe1108ced66f515cf8ad04686322b49d167627",
   "disposition": "advance",
-  "priority": "Track A/C–D1: genuine fixed momentum neighborhood of the actual zero-slope split",
-  "summary": "Proved two uniform quadratic separators in a nonzero neighborhood of Gamma and a fixed-box original dissipative inverse-fifth bound across them using the actual signed source.",
-  "verification": "Finite-range actual reduction, full spectral min–max, analytic Cauchy remainder and 7,219 exact count/separation tests.",
+  "priority": "Track A/C–D1: exact momentum phases and surviving quadratic flat-sector bottleneck",
+  "summary": "Found three flat quadratic rectangle modes at all momenta and quantitative rank-three active mixing at nonzero interior momenta, forcing at least three actual quadratic levels on either side of the flat value.",
+  "verification": "Exact local anchor offsets, projected sign-character formula, singular-value and inertia/min–max proof, and 3,717 fixture checks.",
   "blockers": [
-    "Intra-group positive transitions, large-volume debit and weak physical stress scaling remain unresolved."
+    "The flat sector may mix at higher order, the fixed-k inverse bound is not spatially summable, and weak physical calibration remains open."
   ],
-  "next_step": "Do not enlarge the radius in isolation. Attack intra-group transport or find a mechanism consistent with fixed physical scaling and the normalized source.",
+  "next_step": "Target the surviving flat-sector source overlap or a genuine physical-scale estimate; the exact quadratic flatness alone cannot bound the source.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-zero-slope-momentum-neighborhood.md",
-    "continuation/verify-wilson-zero-slope-momentum-neighborhood-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-rectangle-cube-flat.md",
+    "continuation/verify-wilson-rectangle-cube-flat-2026-12-18.mjs"
   ]
 }
