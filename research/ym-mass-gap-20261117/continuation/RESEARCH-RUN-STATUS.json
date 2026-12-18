@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T10:29:43.039906+00:00",
-  "finished_utc": "2026-12-18T10:32:31.510Z",
-  "base_commit": "9ba24e3b31e809c05429c349c9b75090a8936a41",
-  "disposition": "advance",
-  "priority": "Track A D1: exact-character local Wilson test",
-  "summary": "Two normalized nested Wilson packets give a bounded-gain positive-reading difference with exactly flat spatial coefficients throughout the causal core. The error is exponentially small at fixed mesh; the complete rest signed cell is included by the exact factor four.",
-  "verification": "Two-way polarization with exact rank-two gain; full-state vs restricted-dynamics and KMS readback; 2102112 exact overlap and polarization checks; internal work, no external review.",
+  "started_utc": "2026-12-18T10:45:42.960779+00:00",
+  "finished_utc": "2026-12-18T10:48:06.664Z",
+  "base_commit": "4a29502a199082b6c081039a6c3617ff3c5d63f5",
+  "disposition": "falsified",
+  "priority": "Track A D1: original forward versus commutator rest debit",
+  "summary": "An actual fixed-parameter homogeneous local comparator with a gapped vacuum source has eta^5 hard thermal forward rest shells but eta^6 commutator shells. Consequently inverse-fifth commutator summability does not entail original forward summability at fixed positive period.",
+  "verification": "Exact Fock contractions, regular cubic coarea, independent gapped spin source and 891 exact finite-scale tests; internal only.",
   "blockers": [
-    "No physical weak-coupling normalization or upper bound on the actual difference; no inverse-fifth or shared threshold."
+    "No actual Wilson common-energy or forward shell upper bound, no physical normalization or threshold."
   ],
-  "next_step": "Find an original-law Wilson inequality for the signed difference, with pressure or neutral channel control rather than separate absolute positives.",
+  "next_step": "Supply an original Wilson absolute-energy-resolved bound or justify shell-indexed thermal-to-vacuum cooling; next allocated secondary batch audits actual interacting manuscript priority.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-two-packet-exact-momentum.md",
-    "continuation/verify-wilson-two-packet-momentum-2026-12-18.mjs"
+    "continuation/2026-12-18-gapped-rest-forward-commutator-threshold.md",
+    "continuation/verify-gapped-rest-forward-threshold-2026-12-18.mjs"
   ]
 }
