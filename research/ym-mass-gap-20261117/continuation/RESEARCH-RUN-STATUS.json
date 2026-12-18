@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T22:14:19.831731Z",
-  "finished_utc": "2026-12-18T22:16:15.957Z",
-  "base_commit": "20c8d88708cf084e5810622a3bb20fa05e7416c9",
-  "disposition": "falsified",
-  "priority": "Track A D1 necessity test for finite-temperature winding suppression",
-  "summary": "Compact Maxwell has an asymptotic 7/8 nontrivial winding weight but exact normalized rest-source agreement and exponentially small conditional-to-full mixed spectral line contrast at nonzero momentum.",
-  "verification": "Compact rotor derivation, Poisson sum, exact photon-sector sign/parity and KMS check; 856 numerical identities. Actual Wilson twist covariance stated but not estimated.",
+  "started_utc": "2026-12-18T22:30:34.030931Z",
+  "finished_utc": "2026-12-18T22:32:39.718Z",
+  "base_commit": "f028fdcfb00160cdc03c8f477df45af8722dabc5",
+  "disposition": "advance",
+  "priority": "Track A C/D1 exact connected Wilson twist-source inference",
+  "summary": "Actual original-period forced twist traces yield a certified two-marker error linear up to log squared in real-source tolerance, using logarithmically many probes and no small twisted-partition division.",
+  "verification": "Gauge-compatible positive path and ordered polarization, Chebyshev analytic proof with sharp class test; 6536 exact integer assertions.",
   "blockers": [
-    "Actual connected Wilson source–twist and surviving center-neutral source at physical scales remain unpaid."
+    "Real-source stability on actual weak Wilson at physical scales and the original neutral infrared spectral bound are not established."
   ],
-  "next_step": "Pivot from sector probability to a truly connected source estimate on the remaining neutral Wilson dynamics.",
+  "next_step": "Test interaction-specific stability of the forced twist response, including the source normalization and connected spatial sum, or pivot without more inversion refinements.",
   "evidence_paths": [
-    "continuation/2026-12-18-maxwell-toron-sector-contrast.md",
-    "continuation/verify-maxwell-toron-sector-contrast-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-connected-twist-finite-forcing.md",
+    "continuation/verify-wilson-connected-twist-finite-forcing-2026-12-18.mjs"
   ]
 }
