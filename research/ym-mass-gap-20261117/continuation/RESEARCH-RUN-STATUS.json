@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T20:14:38.967283Z",
-  "finished_utc": "2026-12-18T20:17:16.368Z",
-  "base_commit": "cda67f9477f513bcddca649bee6346429091944b",
+  "started_utc": "2026-12-18T20:29:24.236704Z",
+  "finished_utc": "2026-12-18T20:32:40.822Z",
+  "base_commit": "a9461d029b0b70eea267e89cdf9310a53d91f1a0",
   "disposition": "advance",
-  "priority": "Track A / actual original-period marked thermal stress readout",
-  "summary": "Extended volume-independent local electric control to actual marked Gibbs vectors at all real times and common energies, preserving rare-source weight and giving a two-endpoint readout bound.",
-  "verification": "Exact pulse mixture energy identity, standard entropy flag and local Gibbs pressure, HS two-ended error; 28936 finite noncommuting checks. No source or Hamiltonian substitution.",
+  "priority": "Track A/A2 finite original signed readout and Track B dynamical-truncation scope",
+  "summary": "Proved a finite-dimensional local dynamical implementation of the original signed Gibbs readout, paying a label buffer and actual source-weighted Gibbs input without global heat cutoff.",
+  "verification": "Compact SU(2) link selection and capped weighted propagation, bounded Duhamel comparison, original reduced-state Hilbert–Schmidt pairing; 18887 toy checks. Tong et al. theorem-level attribution.",
   "blockers": [
-    "Unchanged signed ordinary/exterior signal and inverse-5/2 physical moment not bounded.",
-    "Electric readout cutoff is not a spectral truncation or a projected dynamics consent."
+    "Actual signed ordinary stress magnitude, physical normalization and original inverse-5/2 bound still unpaid.",
+    "No density-based replacement of the finite source-weighted marginal or local real-time evolution outside the existing spatial heat/force cone."
   ],
-  "next_step": "Use the now-paid two-ended local electric cutoff to test retained/exterior dynamics of the actual Wilson stress against Maxwell without losing source normalization.",
+  "next_step": "Use the controlled dynamical readout to test a genuinely interacting signed source comparison, not another truncation refinement.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-thermal-marked-electric-readout.md",
-    "continuation/verify-wilson-thermal-marked-electric-readout-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-local-finite-dynamics-readout.md",
+    "continuation/verify-wilson-local-finite-dynamics-readout-2026-12-18.mjs"
   ]
 }
