@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T23:02:06.832Z",
-  "finished_utc": "2026-12-18T23:03:27.730Z",
-  "base_commit": "e404b1c37797328ebcbb5b02c05581fcf5f22c0f",
+  "started_utc": "2026-12-18T23:15:30.812Z",
+  "finished_utc": "2026-12-18T23:16:34.883Z",
+  "base_commit": "bafc5ca388e7d3c8917f9d5382bf7888b2fea6ef",
   "disposition": "falsified",
-  "priority": "Track A C/D1: weak-path uniform single-link contraction",
-  "summary": "An exact SU(2) staple witness forces each of the eighteen worst-boundary one-link influences to approach one; an unchanged gauge-invariant plaquette sign detects the distinction. Strong-coupling absolute rest clustering is classical.",
-  "verification": "Exact Haar overlap and endpoint asymptotics, independent likelihood-ratio check, 2664 exact incidence/quaternion assertions. Strong-coupling attribution checked against original literature and a stronger finite-volume preprint.",
+  "priority": "Track A C/D1: equilibrium-redraw one-link TV contraction",
+  "summary": "Actual compact Wilson near-alignment is uniform in volume for fixed two-link exteriors, and the limiting equilibrium-redraw single-link influence has an eighteen-neighbor row strictly exceeding one. This specified annealed TV repair fails.",
+  "verification": "Energy-density bound, uniform centered Laplace comparison, TV product-lift identity, Gaussian angular integral, and 513 exact algebra checks; weak-coupling free-energy precedent cited.",
   "blockers": [
-    "Worst-case one-link contraction fails exponentially strongly; unchanged weak-path normalized two-marker stress response and retained exterior covariance are unbounded by this argument."
+    "Source-specific signed propagation and covariance of retained exterior means are unpaid; the annealed result is not a physical spectrum estimate."
   ],
-  "next_step": "Test a Wilson-law-weighted signed two-marker conditional comparison, retaining both source normalization and the covariance of exterior means.",
+  "next_step": "Pivot from absolute one-link influence to the signed neutral two-time block response and test a cancellation that retains the original normalized source.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-single-link-influence-obstruction.md",
-    "continuation/verify-wilson-single-link-influence-obstruction-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-typical-link-influence.md",
+    "continuation/verify-wilson-typical-link-influence-2026-12-18.mjs"
   ]
 }
