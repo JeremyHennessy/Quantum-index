@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T16:59:35.018627+00:00",
-  "finished_utc": "2026-12-18T17:01:14.368Z",
-  "base_commit": "378bbae6af7254914cd1a6a5111d73a33e7f7df6",
+  "started_utc": "2026-12-18T17:15:43.704362+00:00",
+  "finished_utc": "2026-12-18T17:17:25.147Z",
+  "base_commit": "73f2a9bc7614a4a71826a5b1f3a82ba778b3769b",
   "disposition": "advance",
-  "priority": "Track A/C–D1: close the actual Gamma zero-slope fixed-box dissipative budget",
-  "summary": "All off-diagonal rectangular quadratic channels cancel. Together with the actual rectangle–cube coupling this proves three distinct Gamma quadratic energies modulo irrep multiplicity and pays the complete internal positive-frequency dissipative fifth in that fiber.",
-  "verification": "Exact witness exhaustion, singlet Haar contraction, three-level algebra and 58 exact geometry/bound checks; coefficient spacing at least 1/52992 before fixed-box coupling remainder.",
+  "priority": "Track A/C–D1: genuine fixed momentum neighborhood of the actual zero-slope split",
+  "summary": "Proved two uniform quadratic separators in a nonzero neighborhood of Gamma and a fixed-box original dissipative inverse-fifth bound across them using the actual signed source.",
+  "verification": "Finite-range actual reduction, full spectral min–max, analytic Cauchy remainder and 7,219 exact count/separation tests.",
   "blockers": [
-    "Other momentum fibers, unequal-slope higher bands, the forward fifth and weak physical calibration remain untouched."
+    "Intra-group positive transitions, large-volume debit and weak physical stress scaling remain unresolved."
   ],
-  "next_step": "Test a genuine momentum region or physical-scale mechanism; do not optimize the already controlled Gamma constants.",
+  "next_step": "Do not enlarge the radius in isolation. Attack intra-group transport or find a mechanism consistent with fixed physical scaling and the normalized source.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-rectangle-quadratic-cancellation.md",
-    "continuation/verify-wilson-rectangle-quadratic-cancellation-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-zero-slope-momentum-neighborhood.md",
+    "continuation/verify-wilson-zero-slope-momentum-neighborhood-2026-12-18.mjs"
   ]
 }
