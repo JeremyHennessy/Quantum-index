@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T07:30:34.199074+00:00",
-  "finished_utc": "2026-12-18T07:32:29.840Z",
-  "base_commit": "d72f0817eef2fb88248c82695109efcf7deb5983",
-  "disposition": "advance",
-  "priority": "C/D1: fixed-coupling true Hamiltonian floor on the charged intermediate stress channels",
-  "summary": "Ground-state-transformed Gauss incidence gives a volume-uniform true vacuum-relative charged floor in the actual compact Wilson Hamiltonian. The original signed stress's two-commutator identity uses precisely these local adjoint intermediate sectors.",
-  "verification": "Positive exact Wilson vacuum transform, pointwise incidence and adjoint Casimir, exact unchanged offdiagonal stress identity, 80250 independent integer checks and a neutral Maxwell tensor countertest.",
+  "started_utc": "2026-12-18T07:44:50.681770+00:00",
+  "finished_utc": "2026-12-18T07:46:35.552Z",
+  "base_commit": "934514a603ec38b20ab0a12e24da3dced554295d",
+  "disposition": "falsified",
+  "priority": "C/D1: neutral spectral weight after same-tail charged elimination",
+  "summary": "Exact dynamics with on-site gapped SU(2) adjoint legs preserve the full critical Maxwell neutral shell even for the endpoint-relative Wilson-style positive energy metric. Suppression by a threshold-zero filter changes the source.",
+  "verification": "Exact charge/Fock spectral identity and two-sided Fourier shell estimate, with 144000 integer oscillator checks. This comparator is not the interacting Wilson model.",
   "blockers": [
-    "Neutral low-band overlaps and high-common-energy thermal transitions are not controlled; the inverse fifth and dense mass threshold remain open."
+    "Unchanged Wilson neutral overlap, hot common-energy transitions, inverse fifth, and dense physical threshold remain open."
   ],
-  "next_step": "Seek or falsify a Wilson-specific upper bound on the neutral overlap surviving the gapped charged intermediate legs, not another charged-energy inequality.",
+  "next_step": "Investigate the leading Wilson neutral return itself or an exact original-source cancellation with a paid compensator; do not expand another charged filter.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-charged-intermediate-floor.md",
-    "continuation/verify-wilson-charged-intermediate-floor-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-charged-return-neutral-shell.md",
+    "continuation/verify-wilson-charged-return-neutral-shell-2026-12-18.mjs"
   ]
 }
