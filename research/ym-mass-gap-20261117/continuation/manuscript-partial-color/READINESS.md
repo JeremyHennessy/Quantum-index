@@ -1,5 +1,10 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+### December 18: original-step signed comparison versus quantum Zeno subdivision
+
+[Theorem-level check](PAPER-I-NATIVE-SUBDIVISION-ZENO-PRIORITY-2026-12-18.md) compares [Exner–Ichinose Theorems 1.1–1.2](https://arxiv.org/pdf/2012.15061#page=2) with the exact original-period Wilson soft proper-color test. Their fixed-generator form product is not a native-grid Gibbs or source preservation theorem. A three-level exact comparator shows original cut-smallness and signed correctness are insufficient for uniform subdivision; the omitted form-energy tail is the concrete additional criterion. Abstract product and min–max math credited. Part of the scoped interacting Wilson question, not a priority claim or readiness promotion.
+
+
 ## December 17 afternoon custodian reconciliation — consolidated proof-interface review delivered; priority unresolved
 
 Worker checkpoint `c4d92ae810cf8a0db47be5153326daa2089788b4`, genuine recorded completion 20:18:17 UTC (33 new commits since morning checkpoint). During review the genuine worker advanced to `c5948dcfb0b721127bd969aa13f13892cfde4f1e` (20:31:45 UTC; 34 total new commits); this cycle is included. Both papers **readiness B**. Approved original, December 14 standalone candidate and assembled December 16 B.2 unchanged. No external review, worldwide priority certificate, submission or publication.

@@ -1,5 +1,10 @@
 # Theorem-level literature audit, initial verified comparison
 
+### December 18: original-step signed comparison versus quantum Zeno subdivision
+
+[Theorem-level check](PAPER-I-NATIVE-SUBDIVISION-ZENO-PRIORITY-2026-12-18.md) compares [Exner–Ichinose Theorems 1.1–1.2](https://arxiv.org/pdf/2012.15061#page=2) with the exact original-period Wilson soft proper-color test. Their fixed-generator form product is not a native-grid Gibbs or source preservation theorem. A three-level exact comparator shows original cut-smallness and signed correctness are insufficient for uniform subdivision; the omitted form-energy tail is the concrete additional criterion. Abstract product and min–max math credited. Part of the scoped interacting Wilson question, not a priority claim or readiness promotion.
+
+
 ### December 18: same-period native site versus midpoint asymptotics
 
 [Exact finite-period audit](PAPER-I-FINITE-PERIOD-NATIVE-SEAM-PRIORITY-2026-12-18.md) credits Draper–Gupta’s finite, not just infinite-period, site seams and extends the earlier fixed-regulator Wilson **vacuum** distinction to all finite integer periods N≥2 and blank lengths ℓ≤N/2. The same literal projector has site and midpoint occupations β²/4 and β⁶/256, and corresponding blank loads of order β and β³, even with identical transfer spectra. Strong coupling; no implication for the volume-uniform weak-coupling exposed-color bound or scientific priority.
