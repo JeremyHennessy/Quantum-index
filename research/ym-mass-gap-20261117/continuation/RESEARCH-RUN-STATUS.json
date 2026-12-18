@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T11:45:35.741998Z",
-  "finished_utc": "2026-12-18T11:47:23.379Z",
-  "base_commit": "1f8507e4ad4ee7a5e29cab22b10a362f1e5b305d",
+  "started_utc": "2026-12-18T12:00:48.828856Z",
+  "finished_utc": "2026-12-18T12:02:36.556Z",
+  "base_commit": "8fc60b121d922f001caca75a7bf008e18fa9904d",
   "disposition": "advance",
-  "priority": "A3/D1: exterior-volume-free thermal rare-field control",
-  "summary": "A specified single or compatible family of Wilson rare excess patches has exponential original-Gibbs suppression without paying the volume heat trace; its bounded local source debit retains all physical common energies.",
-  "verification": "Gram-volume and Schatten derivation, exact shared Gauss projection, variational lift; 57,436 finite arithmetic checks; not peer review.",
+  "priority": "A3/D1: homogeneous rare-field aggregation",
+  "summary": "Original-period Gauss Gibbs, smooth retained cutoffs and interacting force cone bound the exact-rest exceptional source uniformly in ambient volume; all common thermal energies kept.",
+  "verification": "Analytic cutoff functional calculus, thermal Gram and spatial tail comparison; 25,788 numerical/finite combinatorial checks; not external review.",
   "blockers": [
-    "No fixed-physical-normalization bound for the full homogeneous source.",
-    "No small-frequency gain or ordinary connected exterior-mean control."
+    "Ordinary signed stress covariance including exterior means remains unpaid.",
+    "Physical normalization, period scaling and dyadic inverse-fifth summability not established."
   ],
-  "next_step": "Derive source-weighted spatial aggregation of local deletions only if the untouched ordinary component stays in the complete normalized response.",
+  "next_step": "Seek an interacting signed ordinary-field bound that keeps the correlated exterior contribution and improves on Maxwell.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-local-thermal-excess.md",
-    "continuation/verify-wilson-local-thermal-excess-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-rare-rest-aggregation.md",
+    "continuation/verify-wilson-rare-rest-aggregation-2026-12-18.mjs"
   ]
 }
