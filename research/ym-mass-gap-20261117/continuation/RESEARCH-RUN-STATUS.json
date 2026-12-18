@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T09:00:37.967729+00:00",
-  "finished_utc": "2026-12-18T09:03:34.469Z",
-  "base_commit": "8b8810d2cc18d0b6801cd1bcad143d45bd5de8ed",
-  "disposition": "falsified",
-  "priority": "C/D1: nonlinear compact countertest of automatic Hessian–generator cancellation",
-  "summary": "An actual interacting two-plaquette compact vacuum has a nonconstant Hessian and a verified nonzero stress band. A variable-clock product of these blocks retains all exact local signed-pair identities and subcritical inverse moments, yet the joint inverse fifth diverges. This is not the homogeneous common-clock Wilson theory.",
-  "verification": "Fixed-compact analytic ground and spectral projection; exact quaternion Hessian formula; 7712 independent algebraic checks and exact spectral product scaling.",
+  "started_utc": "2026-12-18T09:14:51.158836+00:00",
+  "finished_utc": "2026-12-18T09:16:43.849Z",
+  "base_commit": "bef7837c03a0211354d990d8c3f57b4a767e15b5",
+  "disposition": "advance",
+  "priority": "C/D1 shared-clock benchmark",
+  "summary": "For actual connected open-cube SU(2) Wilson Hamiltonians at strong coupling, isolated ambient clusters and Gauss symmetry preserve exactly one physical first-band state per plaquette. The original vacuum rest inverse fifth is bounded uniformly in volume while the global physical heat trace diverges at fixed period.",
+  "verification": "Yarotsky Theorem 1 Eq. (4) hypothesis mapping, commuting Gauss/spectator Riesz rank argument, direct first moment, and 98991 exact checks. Internal verification only.",
   "blockers": [
-    "Shared-clock neutral communication and interacting signed source, thermal common energies, continuum calibration and dense gap remain open."
+    "No weak-coupling continuation or finite-period near-degenerate bound; physical refinement and dense threshold remain open."
   ],
-  "next_step": "Pivot to an estimate using the shared original clock and actual neutral propagation between regions, rather than generic, blockwise Hessian-generator cancellation.",
+  "next_step": "Test a Wilson-specific local/source-weighted comparison retaining all common thermal energies, without requiring the global heat trace to approach one.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-compact-clock-pair-falsification.md",
-    "continuation/verify-wilson-compact-clock-pair-falsification-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-shared-clock-physical-band.md",
+    "continuation/verify-wilson-shared-clock-physical-band-2026-12-18.mjs"
   ]
 }
