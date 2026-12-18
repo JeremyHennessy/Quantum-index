@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T02:15:29.952346+00:00",
-  "finished_utc": "2026-12-18T02:17:45.355Z",
-  "base_commit": "338b0fcc9f4870a1e13d68002de68db6579e5ba3",
-  "disposition": "falsified",
-  "priority": "Track A unfiltered Wilson tilt certificate and Track B exact priority overlap",
-  "summary": "The original Wilson intermediate band forces a uniform linear floor on the raw two-sided certificate, even with exact energies. The exact parameter ideal and universal top dimensions are covered by published algebra; symmetric multipliers admit a five-degree sharper cutoff.",
-  "verification": "Actual Wilson first and third moments and positive resolvent comparison; direct Theorem 1.7 and Section 5.1 comparison; 42,836 exact normal-form and inequality checks. Frozen manuscript checked; no external review.",
+  "started_utc": "2026-12-18T02:29:42.624782+00:00",
+  "finished_utc": "2026-12-18T02:32:06.433Z",
+  "base_commit": "35995d6da512404a9ce59562c7b892ef4d539e73",
+  "disposition": "advance",
+  "priority": "Unchanged Wilson source finite-delay filter precision and anchored local originality comparison",
+  "summary": "A positive Chebyshev certificate isolates the true soft measure from hard leakage with optimal squared-polynomial degree, but separate time samples require exponential precision for the shortened delay. Anchored ordinary-power models do not cover the actual nonempty cut primes or literal powers.",
+  "verification": "Spectral theorem, elementary alternation proof, exact coefficient norm identity, primary Theorems 6.2–6.3 checked, and 12,187 exact arithmetic/graph assertions. Not external review.",
   "blockers": [
-    "Unchanged stress inverse fifth, physical normalization and isotropic transfer remain open. Actual mixed-cut invariant rank and originality unresolved."
+    "No physical upper estimate on the original low-weight norm or isotropic/thermal comparison. Manuscript priority and actual mixed invariant rank remain open."
   ],
-  "next_step": "Pivot from unfiltered energy brackets to frequency-selective interacting control of the unchanged signed source; pursue actual mixed-power boundary relations rather than the known universal ideal.",
+  "next_step": "Use coherent projected-vector control or an interacting long-delay estimate, not independent short-delay subtraction; look for literature retaining exact unequal powers and the real invariant grade.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-unfiltered-tilt-certificate-floor.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-WEYMAN-PRIORITY-AND-SYMMETRIC-CUTOFF-2026-12-18.md",
-    "continuation/verify-wilson-tilt-floor-and-priority-2026-12-18.mjs"
+    "continuation/2026-12-18-wilson-short-delay-filter-precision.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-ANCHORED-LOCAL-PRIORITY-2026-12-18.md",
+    "continuation/verify-short-delay-filter-and-anchored-priority-2026-12-18.mjs"
   ]
 }
