@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-18T23:45:26.196Z",
-  "finished_utc": "2026-12-18T23:46:53.985Z",
-  "base_commit": "3f74ca8d8be67683d6066504341b2e12c1677aaa",
-  "disposition": "advance",
-  "priority": "Track A C/D1: signed local pair propagation and retained exterior means",
-  "summary": "Established the sharp 1/36 even Gaussian channel and an actual Wilson volume-uniform O(log(2β)/β) complete covariance bound for two separated bounded mode-centred marks. Shifted references can restore a first-chaos coefficient of 1/6.",
-  "verification": "Uniform centred compact Laplace error, unchanged-law plaquette concentration, exact conditional independence and exterior mean variance, 3681 integer Wick/Hermite checks.",
+  "started_utc": "2026-12-19T00:00:19.823Z",
+  "finished_utc": "2026-12-19T00:02:03.268Z",
+  "base_commit": "9884dee2396df6b816e2f47d6d3df877256cbe36",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: original Wilson plaquette reference terms",
+  "summary": "The actual four-link Wilson conditional law produces a thermal-scale reference shift when just the two outer links are redrawn. The local linear projection squared of the original thermal plaquette has uniform asymptotic lower bound 20/147, ruling out automatic even-channel inheritance for that marker.",
+  "verification": "Uniform four-link Laplace argument, exact conditional-mode derivative, projection estimate with arbitrary centre displacement, and 2037 rational matrix/regression checks.",
   "blockers": [
-    "No separation decay for the complete normalized stress source; exterior mode/reference terms and fixed-physical-scale propagation remain open."
+    "No bound on the full signed normalized stress source, its physical soft spectral weight, or correlations of retained mode terms at fixed physical separation."
   ],
-  "next_step": "Price actual mode/reference shifts in the unchanged two-marker source instead of iterating pair-centred kernels; retain signed cross terms and normalized exterior means.",
+  "next_step": "Stop refining pair even-channel suppression. Test a genuinely signed cancellation across actual source components in the physical readout; return to the characteristic-zero mixed-power comparison in the next manuscript batch.",
   "evidence_paths": [
-    "continuation/2026-12-18-wilson-mode-centred-pair.md",
-    "continuation/verify-wilson-mode-centred-pair-2026-12-18.mjs"
+    "continuation/2026-12-19-wilson-plaquette-native-reference.md",
+    "continuation/verify-wilson-plaquette-native-reference-2026-12-19.mjs"
   ]
 }
