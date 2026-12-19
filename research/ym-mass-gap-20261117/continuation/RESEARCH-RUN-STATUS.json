@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T17:29:57.687Z",
-  "finished_utc": "2026-12-19T17:32:22.354Z",
-  "base_commit": "2cb13358fa680b079b5229fbfb6242a2ea52d940",
+  "started_utc": "2026-12-19T17:45:28.366Z",
+  "finished_utc": "2026-12-19T17:47:10.997Z",
+  "base_commit": "9c8294d7e9e5375cb0a45bfaf74d2c8d82187c7e",
   "disposition": "advance",
-  "priority": "Track A: center the two exact interacting transfer factors at physical common energy",
-  "summary": "The actual Wilson polar factors obey an exact centered sinh cancellation. Their log-factor contribution to the original spectral row is bounded by centered cosh excess and a positive genuinely higher-order remainder rather than the raw energy square.",
-  "verification": "Analytic polar form identities, convexity and row bounds, adaptive full-Gibbs common bands; 5742 rational noncommuting-factor checks.",
+  "priority": "Track A: compare the literal Wilson temporal score to the centered kinetic log without omitting hot states",
+  "summary": "An all-spin 8(L+L²)/z bound controls the exact one-link temporal score mismatch. Polar exponential order makes its original-Gibbs row budget polynomial in true common energies without changing the path or omitting states.",
+  "verification": "Analytic Riccati sandwich and positive form transfer; 28574 exact arithmetic and 1255 independent floating Bessel checks.",
   "blockers": [
-    "No small centered tail or bound on kinetic-score mismatch, calibrated full stress, inverse fifth or physical gap."
+    "Resolved estimate only; no infrared power as physical transfer difference tends to zero, no centered-factor size or complete calibrated stress bound."
   ],
-  "next_step": "Test whether the actual Wilson centered fluctuations and score mismatch have a source-weighted bound in physical units; do not reintroduce generic thermal curve fits.",
+  "next_step": "Stop optimizing Bessel coefficients. Estimate the full retained connected response with the exact calibrated mark or shift to a demonstrably different Wilson interaction mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-common-energy-log-factor.md",
-    "continuation/verify-wilson-common-energy-log-factor-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-score-log-all-spin-debit.md",
+    "continuation/verify-wilson-score-log-all-spin-debit-2026-12-19.mjs"
   ]
 }
