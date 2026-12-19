@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T00:30:24.647Z",
-  "finished_utc": "2026-12-19T00:31:56.525Z",
-  "base_commit": "8203463dc85248e376779e3c6bca2c4ca88f3c04",
-  "disposition": "advance",
-  "priority": "Track A C/D1: exact signed native plaquette cancellation",
-  "summary": "Classified the local conditional tangent projection for a signed Wilson plaquette density. Equal coefficients cancel exactly; the actual seven-link law forces asymptotic variance at least Σ(c−c̄)²/12. A disjoint-link projection gives at least 4/63 for the static volume-normalized magnetic/time-space contrast.",
-  "verification": "Exact Haar divergence and one-link projection, native star geometry and Laplace estimate, centered contrast marginal, arbitrary exterior shifts, and 63038 exact geometry/matrix checks.",
+  "started_utc": "2026-12-19T00:44:52.974Z",
+  "finished_utc": "2026-12-19T00:46:14.077Z",
+  "base_commit": "5051fdfb17a36a861c1c6e3d86664a2c48598ec7",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: native signed two-time projection",
+  "summary": "The densely integrated signed slice innovation has static variance liminf at least 1/20, but its marked two-step Wilson boundary kernel vanishes exactly. Beyond adjacent lags, the complete signed covariance equals the retained conditional-mean covariance.",
+  "verification": "Original Wilson conditional density and boundary-kernel identity, independent-set orthogonality and inherited exact star bound, and 129521 exact support/finite-chain checks.",
   "blockers": [
-    "Static anisotropic plaquette projection is not a physical spectral shell, reconstructed stress trace, or connected-distance estimate."
+    "No quantitative upper bound on the remaining interacting boundary kernel, no physical stress-source identification, and no inverse-fifth estimate."
   ],
-  "next_step": "Pivot away from instantaneous local parity. Test actual two-time transfer of the unchanged signed operator and its correlated exterior terms, not another microscopic local bound.",
+  "next_step": "Bound the complete signed two-step retained boundary mark through actual interacting neutral propagation; preserve its original normalization, without a one-time variance proxy.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-signed-star-projection.md",
-    "continuation/verify-wilson-signed-star-projection-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-signed-slice-contact.md",
+    "continuation/verify-wilson-slice-contact-2026-12-19.mjs"
   ]
 }
