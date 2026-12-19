@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T21:01:03.306Z",
-  "finished_utc": "2026-12-19T21:03:33.033Z",
-  "base_commit": "12b083f30b784151ee8b21ce8a2450ce8b572784",
+  "started_utc": "2026-12-19T21:14:28.044Z",
+  "finished_utc": "2026-12-19T21:19:47.599Z",
+  "base_commit": "bc3ae2d7943ec5889622f39af91a8263bf4a063a",
   "disposition": "advance",
-  "priority": "Track A C/D1: native Wilson collective near-Abelian phase-space control",
-  "summary": "Actual Wilson bridge excludes microscopic common-axis alignment at a fixed fraction of thermal width in a fixed physical patch, including sample-fitted axes; the physical low band cannot concentrate there. Aligned coarse means need not satisfy the excluded event.",
-  "verification": "Analytic quaternion projection density, conditional entropy union and actual vacuum transfer comparison; 761393 exact checks. No external referee review.",
+  "priority": "Track B B.2: exact torsion persistence under genuine invariant pair cuts",
+  "summary": "All five triple-singlet order-p classes split off along every 5- and 7-power grade after adding all fifteen genuine spin-zero pair cuts. Full coupling across active edges is essential; the relaxed ambient pair enclosure erases them.",
+  "verification": "Analytic Frobenius and four-cycle residue transport, exact BigInt coefficients and two opposite monomial-pivot orderings. No external referee review.",
   "blockers": [
-    "Connected propagation of the original normalized coarse neutral mean remains unpaid. No inverse fifth or mass gap."
+    "The p=3 projection does not separate the witnesses. Positive cutoffs, remaining primes, and external priority are unresolved. Readiness B."
   ],
-  "next_step": "Study the signed connected coarse neutral response in the ordinary nonaligned complement, not additional microscopic reducibility exclusions.",
+  "next_step": "Return to original normalized Wilson stress in the ordinary nonaligned complement; next manuscript batch test which true positive-cutoff channels can be admitted without losing the separator.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-thermal-cartan-bridge.md",
-    "continuation/verify-wilson-thermal-cartan-bridge-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-TRUE-PAIR-TOWERS-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-true-pair-towers-2026-12-19.mjs"
   ]
 }
