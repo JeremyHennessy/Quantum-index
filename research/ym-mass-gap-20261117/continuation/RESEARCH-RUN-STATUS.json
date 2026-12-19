@@ -1,18 +1,20 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T14:44:22.031Z",
-  "finished_utc": "2026-12-19T14:45:47.189Z",
-  "base_commit": "fc3f915367ca83b952f84cb7ab7f2aeda64d8b4c",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test whether the one-sided retained exterior is negligible",
-  "summary": "Exact original-transfer two-anchor projection forces a sharp universal (3−√2)/4 retained fraction of any slice mark's one-step form, approaching one half in the soft band. The previous layer cannot remove the exterior signal.",
-  "verification": "Independent exact binary-chain replay: 7260 reversible chains, 58080 path masses, 7260 algebraic lower-bound comparisons; analytic orthogonal projection, square completion, and original Wilson transform.",
+  "started_utc": "2026-12-19T15:00:40.621Z",
+  "finished_utc": "2026-12-19T15:03:03.483Z",
+  "base_commit": "4f13c9ad5dc8d83c3947d60d9cad40ba7cdbf1e5",
+  "disposition": "advance",
+  "priority": "Track B: determine whether both order-49 classes survive every pair constraint",
+  "summary": "New literal modulo-49 detectors verify both original classes survive the full fifteen pair-power image as a split pair of cyclic summands.",
+  "verification": "Exact integer polynomial expansion of 495 projected generators per isotype annihilates both new detectors. The old R numerators are coefficientwise divisible by 49, and both old 7W images are 35 mod 49. This verification does not rely on the pivot search.",
   "blockers": [
-    "The complete signed original stress with electric insertions, retained dynamics and absolute inverse-5/2 remain open."
+    "All triple cuts, growing grades, full cokernel and originality remain open; readiness B.",
+    "Complete interacting scalar stress source and mass gap remain open."
   ],
-  "next_step": "Pivot from one-sided innovations to a genuinely signed interacting mechanism or normalized Bohr source estimate.",
+  "next_step": "Return to Track A and pivot from innovation bounds to the original signed stress dynamics; Track B compare genuinely similar integral powered bracket quotients.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-retained-two-neighbor-floor.md",
-    "continuation/verify-wilson-retained-two-neighbor-floor-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-ORDER49-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-full-pair-order49-2026-12-19.mjs",
+    "continuation/paper-ii-b2-full-pair-order49-2026-12-19.json"
   ]
 }
