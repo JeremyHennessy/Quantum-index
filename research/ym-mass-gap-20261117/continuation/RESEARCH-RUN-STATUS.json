@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T05:59:37.949Z",
-  "finished_utc": "2026-12-19T06:01:12.578Z",
-  "base_commit": "2e8930b1760ccd7a4004a04368ffd18d2263f43f",
+  "started_utc": "2026-12-19T06:14:51.500Z",
+  "finished_utc": "2026-12-19T06:16:41.123Z",
+  "base_commit": "46b894f1ca977eefc6a9fe8498be4f9c194cb11b",
   "disposition": "advance",
-  "priority": "Track A C/D1: robustness and falsification of coherent charged response under microscopic corrugation",
-  "summary": "On the exact compact Wilson action, mean-zero periodic plaquette corrugations of size sqrt(phi) shift the original charged strip Hessian quotient by twice adjacent profile correlation; signs can reverse even at equal variance.",
-  "verification": "Exact ordered one-face matrix expansion; cyclic summation and fixed-period residue Riemann sums; 480,080 finite-regulator numerical checks.",
+  "priority": "Track A C/D1: actual Wilson-law correlation separation beyond deterministic charged strip",
+  "summary": "Exact compact staple contrast moments give exterior-weighted conditional Bernstein bounds and strictly finite-range innovations; separated complete squared-contrast covariance is exactly the retained exterior covariance.",
+  "verification": "Haar axial integral, exact staple geometry and product conditional argument; 3,552 numerical checks.",
   "blockers": [
-    "Restricted Cartan configurations do not give typical nonflat ensemble bounds or physical neutral stress decay."
+    "Retained exterior mean covariance and overlap with complete signed physical stress remain unpaid."
   ],
-  "next_step": "Pivot from deterministic strips to an ensemble-weighted signed source comparison. No variance-only extension.",
+  "next_step": "Target a substantive spatial bound or cancellation for the retained mean V_e, not more conditional-noise refinements.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-charged-strip-periodic-corrugation.md",
-    "continuation/verify-wilson-charged-strip-periodic-corrugation-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-staple-mismatch-conditional-noise.md",
+    "continuation/verify-wilson-staple-mismatch-conditional-noise-2026-12-19.mjs"
   ]
 }
