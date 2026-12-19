@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T02:59:40.830Z",
-  "finished_utc": "2026-12-19T03:02:14.202Z",
-  "base_commit": "3ca5b6c3541032912c9e5833eee78c4017ea9e63",
+  "started_utc": "2026-12-19T03:15:25.508Z",
+  "finished_utc": "2026-12-19T03:17:31.112Z",
+  "base_commit": "3a32abbffe83f7c7800ae949fed5e5b99e03c7bc",
   "disposition": "advance",
-  "priority": "Track B B.2: distinguish modular pair-boundary rank from summation rank",
-  "summary": "The actual eleven-cut pair-boundary rank drops by precisely one residual singlet space at every literal prime-power grade. This accounts for D_q degree-one classes without needing any drop of summation rank.",
-  "verification": "Characteristic-free residue blocks, 576 exact matrix checks over every support with integer unit pivots and independent modular rank checks, plus algebraic-group invariant kernel argument. Internal only.",
+  "priority": "Track A C/D1: actual original Wilson spatial midpoint innovations",
+  "summary": "Genuine original-period spatial midpoint resampling of each nonconflicting link color is bounded by a physical double-sided clock with a quadratic sub-resolution zero, for arbitrary gauge-invariant endpoint multiplication observables.",
+  "verification": "Wilson path conditioning and exact native transfer identity; 46081 integer assertions and a quadratic Gaussian sharp-order comparator. The complete marked two-step source was not identified with the endpoint multiplier.",
   "blockers": [
-    "Summation-rank loss is not established; the known explicit degree-one lower bound is smaller than D_q.",
-    "Track A still lacks a connected physical-scale bound on the actual retained endpoint gradient."
+    "The original source can survive in the correlated retained mean; spatial conditional noise alone does not bound it.",
+    "Warm marked-source matching, absolute inverse-fifth weight, and the physical refinement limit are open."
   ],
-  "next_step": "Track A: test the original Wilson source at the retained endpoint directly. Track B: seek degree-one classes exceeding D_q or a direct summation-rank bound.",
+  "next_step": "Switch from resampling-only tests to the surviving retained mean itself; seek a marked source-specific connected estimate with the original normalization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-PAIR-RANK-2026-12-19.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-frobenius-pair-rank-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-midpoint-spatial-innovation-physical-clock.md",
+    "continuation/verify-wilson-midpoint-spatial-innovation-2026-12-19.mjs"
   ]
 }
