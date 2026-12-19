@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T05:45:13.228Z",
-  "finished_utc": "2026-12-19T05:46:37.608Z",
-  "base_commit": "1b4305eb5a578ce9f8709dd09fba9ec9ad8e558d",
+  "started_utc": "2026-12-19T05:59:37.949Z",
+  "finished_utc": "2026-12-19T06:01:12.578Z",
+  "base_commit": "2e8930b1760ccd7a4004a04368ffd18d2263f43f",
   "disposition": "advance",
-  "priority": "Track A C/D1: genuinely nonabelian spatial Wilson dynamics on surviving coherent configurations",
-  "summary": "Exact compact Wilson plaquette Hessian detects a charged magnetic-length strip instability absent in Maxwell, on the same quantized coherent background with zero small-box excess. No normalized quantum spectral upper bound.",
-  "verification": "Exact rotated increment calculation and Riemann sum; 49,428 numerical comparisons against direct matrix-product differences.",
+  "priority": "Track A C/D1: robustness and falsification of coherent charged response under microscopic corrugation",
+  "summary": "On the exact compact Wilson action, mean-zero periodic plaquette corrugations of size sqrt(phi) shift the original charged strip Hessian quotient by twice adjacent profile correlation; signs can reverse even at equal variance.",
+  "verification": "Exact ordered one-face matrix expansion; cyclic summation and fixed-period residue Riemann sums; 480,080 finite-regulator numerical checks.",
   "blockers": [
-    "No ensemble-weighted link from the charged Hessian to complete normalized neutral stress; inverse fifth remains open."
+    "Restricted Cartan configurations do not give typical nonflat ensemble bounds or physical neutral stress decay."
   ],
-  "next_step": "Test a source-weighted connection in typical rough fields or pivot to marked ambient transfer; avoid refining the smooth strip alone.",
+  "next_step": "Pivot from deterministic strips to an ensemble-weighted signed source comparison. No variance-only extension.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-coherent-flux-charged-strip.md",
-    "continuation/verify-wilson-coherent-flux-charged-strip-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-charged-strip-periodic-corrugation.md",
+    "continuation/verify-wilson-charged-strip-periodic-corrugation-2026-12-19.mjs"
   ]
 }
