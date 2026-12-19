@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T01:29:43.908Z",
-  "finished_utc": "2026-12-19T01:30:59.767Z",
-  "base_commit": "1e32b6bdae5460f01d30734c72c01eda0f8ecfed",
-  "disposition": "advance",
-  "priority": "Track A C/D1: original-period dissipative placement debit",
-  "summary": "Exact native Wilson discrete susceptibility controls the time-centering correction's soft inverse fifth after a spatial-coupling average at fixed clock and temporal coupling. Bound is uniform in volume and period and retains all common energies.",
-  "verification": "Original Wilson pressure derivative, full cyclic spectral sum and exact degeneracy block, 13755 exact arithmetic checks, and a same-form two-level transfer concentration control.",
+  "started_utc": "2026-12-19T01:45:06.360Z",
+  "finished_utc": "2026-12-19T01:46:37.166Z",
+  "base_commit": "60313570694bc2cb1ac1b25455f9344a4c46f408",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: retained midpoint source versus unmarked pressure",
+  "summary": "Two positive analytic transfer families with identical spectra and pressure at every parameter and original period have respectively divergent and zero inverse fifth for their intact normalized midpoint derivative. The weaker moment stays uniformly finite.",
+  "verification": "Exact algebra of the midpoint derivative, product and KMS normalization, rigorous log-soft comparison, and 8100 exact rational assertions. Comparator only; no Wilson source bound.",
   "blockers": [
-    "The complete signed derivative and prescribed isotropic physical source remain unbounded. No pointwise inverse fifth or mass gap."
+    "The normalized Wilson neutral off-diagonal block and correlated exterior means at fixed physical scale are not controlled."
   ],
-  "next_step": "Pivot from time-centering costs to actual interacting control of the complete retained normalized derivative at prescribed coupling, not another positive-moment or off-trajectory proxy.",
+  "next_step": "Seek a Wilson-specific source-marked off-diagonal transport inequality, not further unmarked pressure or time-centering estimates.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-placement-susceptibility.md",
-    "continuation/verify-wilson-native-placement-susceptibility-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-isospectral-source-obstruction.md",
+    "continuation/verify-wilson-isospectral-source-obstruction-2026-12-19.mjs"
   ]
 }
