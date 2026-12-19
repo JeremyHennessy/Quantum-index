@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T23:30:37.967Z",
-  "finished_utc": "2026-12-19T23:33:11.801Z",
-  "base_commit": "16b71cb5478554f87cd450225422b151f5638970",
-  "disposition": "advance",
-  "priority": "C/D1 — conditional phase slips in the unchanged native comparison",
-  "summary": "Actual compact Wilson link conditioning gives a volume-uniform complex small-ball bound, disproves vanishing thermal-scale absolute clock displacement, and bounds phase-slip fluctuations for two large aligned exact exterior means.",
-  "verification": "Analytic projection log-concavity, true link factorization, conditional cap bounds, and 3,006,159 exact stencil and geometry checks. No Wilson spectrum simulated or decay of exterior means assumed.",
+  "started_utc": "2026-12-19T23:45:10.429Z",
+  "finished_utc": "2026-12-19T23:45:43.726Z",
+  "base_commit": "dd5d160d216489937faa0edb91d1be0a4a73a8da",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 actual retained exterior contribution",
+  "summary": "Wilson single-plane conditional smoothing moves all separated plane-supported covariance into exterior means exactly, even with temporal symmetrization. Innovation reduction cannot provide infrared decay.",
+  "verification": "Actual plaquette-incidence factorization and orthogonal projection; 124,851 exact comparator checks, including independent pair conditioning and nonzero contact controls.",
   "blockers": [
-    "The distribution and source-weighted influence of misaligned or small exterior means and the full propagated mismatch are unknown. No inverse-5/2 or mass gap."
+    "No dynamical estimate on retained correlations, screened mismatch, or complete original inverse-5/2 moment.",
+    "Overlapping or physically thick source strips need separate control."
   ],
-  "next_step": "Bound the correlated retained means or their actual contribution jointly with the original screened residual; do not optimize conditional fluctuation again.",
+  "next_step": "Pivot from conditional phase smoothing alone to an axial dynamics estimate on retained fields, or a source-specific inequality for the unchanged transfer.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-collective-phase-conditional.md",
-    "continuation/verify-wilson-collective-phase-conditional-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-exterior-exact-contact.md",
+    "continuation/verify-wilson-exterior-exact-contact-2026-12-19.mjs"
   ]
 }
