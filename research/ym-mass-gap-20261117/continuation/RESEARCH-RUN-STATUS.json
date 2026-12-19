@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T11:30:00.027Z",
-  "finished_utc": "2026-12-19T11:32:15.221Z",
-  "base_commit": "1b39a97c4e7cbd361b90fd8c74c4e96c9ff1240e",
+  "started_utc": "2026-12-19T11:45:21.980Z",
+  "finished_utc": "2026-12-19T11:48:09.240Z",
+  "base_commit": "07c5521cbb123fb98d76f6e7110141a504e9269d",
   "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Exact interacting translation identity rules out suppression by rest-preserving spatial weighting; moving free Maxwell has an explicit positive forward scattering density and sharp fixed-temperature low-frequency penalty. Does not bound the Wilson rest score.",
-  "verification": "Unitary momentum orthogonality, independent full signed thermal pair/scattering analysis, 6438 cyclic integer and numerical quadrature checks; no external review.",
+  "summary": "Exact Maxwell rest test classifies finite-order local quadratic time primitives and proves a sharp order 9^-m residual, despite allowing arbitrarily retuned coefficients on every shell. No interacting rest estimate is implied.",
+  "verification": "Exact full-signed Maxwell time evolution, Legendre evaluation result, and 570 exact/rational and independent recurrence checks. No external referee.",
   "blockers": [
-    "Actual interacting projected rest endpoint score and its absolute soft scaling.",
-    "Physical inverse-5/2 and dense common threshold remain open."
+    "Interacting non-Abelian absolute rest score under the physical limit.",
+    "Physical scalar inverse-5/2, spectral threshold and dense state coverage are open."
   ],
-  "next_step": "Pivot away from spatial tapers and use the original rest dynamics, investigating a genuinely interacting source cancellation or a quantitative comparison of the original normalized low-energy source.",
+  "next_step": "Do not optimize generic local counterterms or spatial tapering. Investigate an interacting-only effect or a nonlocal but quantitatively controlled primitive with independently established physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-projected-score-momentum.md",
-    "continuation/verify-wilson-projected-score-momentum-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-local-time-primitive.md",
+    "continuation/verify-maxwell-local-time-primitive-2026-12-19.mjs"
   ]
 }
