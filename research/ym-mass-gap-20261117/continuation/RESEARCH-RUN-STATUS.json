@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T22:30:32.688Z",
-  "finished_utc": "2026-12-19T22:31:47.635Z",
-  "base_commit": "f8ead4ee637902b4e22144162c71c4cc8d9a8e0d",
-  "disposition": "falsified",
-  "priority": "C/D1 — absolute original scalar stress response",
-  "summary": "Explicit interacting SU(2) two-sided Haar scores are spatially scalar and time-reflection even yet shift the regulated physical-block contrast with either sign at all N≥7n, without changing the original spectrum. An exact zero is not evidence of suppression.",
-  "verification": "Two analytic Haar integrations, exact rank-one product and bounded conditional-density lower; 60,899 independent exact arithmetic checks with direct 14-spin block-variance enumeration. No full-Wilson spectrum inferred.",
+  "started_utc": "2026-12-19T22:45:27.015Z",
+  "finished_utc": "2026-12-19T22:53:17.839Z",
+  "base_commit": "565903b2159f50166cca6c61eeb9ffdda962de43",
+  "disposition": "advance",
+  "priority": "Track B — genuinely positive pair channels",
+  "summary": "Complete-chart rank comparison proves all five classes still split at k=7 under all first positive pair and triple cuts, but none split at k=5. Modulus 25 puts the latter into 25 times the true quotient. The paired carry enclosure is uniformly finite across tower depth.",
+  "verification": "Exact saturated bracket proof; two pivot orders in the complete three-point chart over F5,F7 and mod 25; 6,250 independent carry/coefficient checks. No external referee or originality claim.",
   "blockers": [
-    "Need the unmodified stress response at physical scale; fitted score correction returns the full reciprocal debit. Inverse-5/2, dense threshold and continuum construction remain open."
+    "Exact 5-primary vanishing versus deeper torsion and positive-pair survival at higher tower grades remain open; no mass-gap consequence."
   ],
-  "next_step": "Pivot to original neutral magnetic dynamics or a truly independent estimate of the native band; do not fit new sources.",
+  "next_step": "Track A returns to the native unmodified low-energy scalar response. For Track B, extend the actual full chart comparison beyond the base grades without treating projected rank loss as vanishing.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-reciprocal-false-gain.md",
-    "continuation/verify-wilson-reciprocal-false-gain-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-POSITIVE-PAIR-CHART-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-positive-pair-digit-closure-2026-12-19.mjs",
+    "continuation/verify-paper-ii-b2-positive-pair-base-chart-2026-12-19.mjs",
+    "continuation/verify-paper-ii-b2-positive-pair-mod25-chart-2026-12-19.mjs"
   ]
 }
