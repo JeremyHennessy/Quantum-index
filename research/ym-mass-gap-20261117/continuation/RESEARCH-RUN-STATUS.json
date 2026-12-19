@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T04:14:39.544Z",
-  "finished_utc": "2026-12-19T04:16:44.633Z",
-  "base_commit": "b6da4701f1d027a4300724b32163442d489754cb",
-  "disposition": "falsified",
-  "priority": "Track A A1/D1: sharp full-signed spatial-packet comparator",
-  "summary": "Computed the signed Maxwell vacuum shell at each total momentum, then proved that bounded calibrated signed packets cannot improve on order eta^5 at the causal block width after volume normalization.",
-  "verification": "Explicit transverse two-creator matrix and exact prolate momentum integral, with 1176 rational angle identities and 7530 independent quartic checks.",
+  "started_utc": "2026-12-19T04:29:54.578Z",
+  "finished_utc": "2026-12-19T04:32:02.942Z",
+  "base_commit": "af51fdb1e63f268de7a10826f16c69d0976ac0cd",
+  "disposition": "advance",
+  "priority": "Track B: modular summation-rank attribution; Track A unchanged",
+  "summary": "Constructed 14q independent invariant degree-one classes with four-active residue detectors; proves the literal summation rank itself drops in the first three residual grades.",
+  "verification": "Characteristic-free Plücker identity, residue boundary separation, unit leading term, exact pair-loss comparison, and 7384 exact graph, truncation and rank arithmetic checks.",
   "blockers": [
-    "No bound beyond Ward for the unchanged interacting Wilson stress response.",
-    "No weak-mesh scaling or finite-period transport conclusion from the free control."
+    "No asymptotic modular summation-rank loss or exact rank formula yet.",
+    "No advance to the physical signed trace moment on this manuscript-focused pass."
   ],
-  "next_step": "Seek a genuine interacting low-total-momentum spectral gain or a cancellation between original dynamical source terms, not a spatial-taper reformulation; continue manuscript mixed-weight invariant lifting.",
+  "next_step": "Resume the interacting low-momentum signed-source estimate; for the manuscript enlarge or bound the quartet residual image outside the pure-product sector.",
   "evidence_paths": [
-    "continuation/2026-12-19-maxwell-signed-spatial-packet-sharp.md",
-    "continuation/verify-maxwell-signed-spatial-packet-sharp-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FOUR-ACTIVE-RESIDUE-RANK-LOSS-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-four-active-residue-rank-loss-2026-12-19.mjs"
   ]
 }
