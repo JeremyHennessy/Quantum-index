@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T05:00:42.357Z",
-  "finished_utc": "2026-12-19T05:02:36.170Z",
-  "base_commit": "a07e66b42b9549e8ad8c22ef4ee3d3d5f39a5ed1",
-  "disposition": "advance",
-  "priority": "Track A C/D1: same-period pointwise inverse-first bound for the whole signed native Wilson source",
-  "summary": "Proved Wilson-specific nonnegative contact completion and bounded the full dissipative inverse first by exact anisotropy and spatial pressure curvatures on the same original finite period.",
-  "verification": "Positive Bessel series in log-temporal coupling, contact square and pair symmetrization, exact distinct-step geometric sum and 7500 rational independently assembled matrix checks.",
+  "started_utc": "2026-12-19T05:15:46.871Z",
+  "finished_utc": "2026-12-19T05:17:08.407Z",
+  "base_commit": "c2b451749557506d5776808c83348af889ed8c07",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: soft gain from full Wilson anisotropy contact curvature",
+  "summary": "With exact SU(2) kinetic Bessel coefficients, both pointwise pressure curvatures can stay bounded while full signed inverse fifth diverges in a two-level pencil; its spatial operator is not a Wilson plaquette operator.",
+  "verification": "Analytic cold-limit and mixed derivative estimate; 14,499 floating-point checks of direct 2x2 matrices and both curvatures.",
   "blockers": [
-    "No uniform physical bound on the pressure curvatures is claimed.",
-    "Even controlled inverse first does not imply the required inverse fifth, exclude hidden states, or give a continuum threshold."
+    "Actual interacting normalized low-energy signed response remains unpaid."
   ],
-  "next_step": "Test an interacting source-specific gain at small physical frequency beyond pressure curvature; retain the manuscript rank obligation and avoid further inverse-first reformulations.",
+  "next_step": "Pivot away from pressure/contact-only arguments to spatially connected neutral source transport for the actual Wilson plaquette operator.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-full-native-anisotropy-curvature.md",
-    "continuation/verify-wilson-full-native-anisotropy-curvature-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-bessel-contact-soft-obstruction.md",
+    "continuation/verify-wilson-bessel-contact-soft-obstruction-2026-12-19.mjs"
   ]
 }
