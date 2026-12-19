@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T02:15:07.274Z",
-  "finished_utc": "2026-12-19T02:16:42.677Z",
-  "base_commit": "658e0daec8f800065e72a824993e040fa55ba518",
+  "started_utc": "2026-12-19T02:30:28.936Z",
+  "finished_utc": "2026-12-19T02:31:28.227Z",
+  "base_commit": "90eb2b54eb338009a6117b1f424835acf584a461",
   "disposition": "advance",
-  "priority": "Track A C/D1: exact pointwise Wilson reversed-bridge forward debit",
-  "summary": "An original even-period Wilson bridge inequality upper-bounds complete native forward shell mass by an antisymmetric conditional endpoint score, preserving all common thermal energies. The cold total-score limit is a softened variance, not a decay estimate.",
-  "verification": "Exact original endpoint pairing, two-step signed bridge normalization and spectral transport; 3024 separate exact path checks. None bounds the Wilson score at infrared scale.",
+  "priority": "Track A C/D1: same-period forward spectral separation",
+  "summary": "A third difference of reversed Wilson bridges isolates forward soft bands, gives an original-period dyadic estimate for the resolvable inverse fifth and pays ultraviolet leakage through the coarsest score.",
+  "verification": "Exact same-period factorization, two-sided dyadic bounds and 10701 integer assertions including independent path enumeration. No interacting decay estimate.",
   "blockers": [
-    "No source-preserving low-shell estimate on the actual interacting endpoint score or calibrated continuum inverse fifth."
+    "Interacting weighted bridge energies, the below-period contribution and continuum source calibration are not bounded."
   ],
-  "next_step": "Seek a source-weighted interacting bound for the low-frequency portion of the endpoint-antisymmetric response without losing fixed physical separation.",
+  "next_step": "Use the actual Wilson conditional law to bound the localized signed endpoint stencils; do not optimize generic temporal filters.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-reversed-bridge-forward-debit.md",
-    "continuation/verify-wilson-reversed-bridge-forward-debit-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-bandpass-bridge-forward-moment.md",
+    "continuation/verify-wilson-bandpass-bridge-forward-moment-2026-12-19.mjs"
   ]
 }
