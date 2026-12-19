@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T19:45:33.762Z",
-  "finished_utc": "2026-12-19T19:47:18.199Z",
-  "base_commit": "92917a210e67672deaa3ab71454a102d1ea18ff8",
-  "disposition": "advance",
-  "priority": "Track B B.2: arithmetic survival after adding all fixed triple channels",
-  "summary": "The entire pure singlet tower torsion splits off from the larger saturated fixed triple-cut quotient in an explicit residue window, preserving binary order four.",
-  "verification": "Analytic saturated-lattice retraction with doubled congruence precision and 2203382 exact literal coefficient checks.",
+  "started_utc": "2026-12-19T19:59:34.968Z",
+  "finished_utc": "2026-12-19T20:02:02.192Z",
+  "base_commit": "bbe596935c5da4ab528fe3731369f989ca56cc9b",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: does a gapped true weighted quotient plus rare disagreement control the original infrared source?",
+  "summary": "An explicit reversible positive conditional-expectation quotient keeps the identical retained mark and has a fixed gap, yet an arbitrarily rare full-law state hides divergent physical inverse fifth despite uniform all-time response agreement.",
+  "verification": "Exact operator and tensor product proof; 13940 rational checks.",
   "blockers": [
-    "Pair-cut inclusion, proportional cutoff, external originality, and the separate physical mass-gap obligations remain open."
+    "No actual Wilson rare-field physical escape or complete interacting source estimate. No inverse fifth or common mass gap."
   ],
-  "next_step": "Return to Track A's actual retained neutral dynamics; on Track B test whether any bounded residue argument remains after adding a controlled pair subgroup.",
+  "next_step": "Test a genuinely Wilson-specific local escape form on rare center-changing fields, with physical energy and original mark kept; do not infer a gap from approximate lumping.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-TRIPLE-TORSION-PERSISTENCE-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-triple-torsion-persistence-2026-12-19.mjs"
+    "continuation/2026-12-19-conditional-rare-memory-hides-soft-response.md",
+    "continuation/verify-conditional-rare-memory-hides-soft-response-2026-12-19.mjs"
   ]
 }
