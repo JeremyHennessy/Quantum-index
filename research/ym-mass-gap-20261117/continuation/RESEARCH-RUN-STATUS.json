@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T22:00:41.912Z",
-  "finished_utc": "2026-12-19T22:05:11.815Z",
-  "base_commit": "59660fd5dc6fb78ff441b2db6733fe1853082a78",
-  "disposition": "advance",
-  "priority": "Track B B.2: genuine mixed pair and first positive triple cutoff",
-  "summary": "All five p-primary classes still split off after all singlet pairs and every saturated triple channel through highest weight two, on all 5- and 7-power tower grades. Exact triangle idempotence stabilizes all fixed-cutoff triple residues.",
-  "verification": "Analytic seven-coordinate coefficient projector, literal p² witness division, independent modular multiplication and opposite-pivot exact ranks; no external referee review.",
+  "started_utc": "2026-12-19T22:15:59.461Z",
+  "finished_utc": "2026-12-19T22:18:03.738Z",
+  "base_commit": "cda21a92d658f59c3f2fe7a1f19da73149052078",
+  "disposition": "falsified",
+  "priority": "C/D1 — absolute normalized scalar response",
+  "summary": "Two link integrations by parts prove the actual original-period scalar contrast is exactly unchanged by any one-way Wilson layer score, even with long nonlinear exterior memory. Only reciprocal derivative feedback can affect separated lags.",
+  "verification": "Compact Haar proof, exact 30,615-check arithmetic and a separately defined exhaustive interacting ring; no full Wilson spectrum simulation or external referee.",
   "blockers": [
-    "Positive pair cutoffs, higher mixed rank, additional primes and external priority remain open. Readiness B."
+    "No absolute bound on the original even neutral response or two-sided reciprocal physical derivative budget; inverse fifth and dense threshold open."
   ],
-  "next_step": "Return to actual Wilson five-duration curvature and a genuine physical-scale gain; next manuscript cycle isolate which positive pair channels can be admitted.",
+  "next_step": "Test genuine interacting two-sided magnetic or exterior dynamics, rather than further one-way identities.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-MIXED-POSITIVE-TRIPLE-TOWERS-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-mixed-positive-triple-towers-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-reciprocal-score-obstruction.md",
+    "continuation/verify-wilson-reciprocal-score-obstruction-2026-12-19.mjs"
   ]
 }
