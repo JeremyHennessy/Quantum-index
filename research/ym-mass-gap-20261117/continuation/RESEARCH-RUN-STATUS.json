@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T15:00:40.621Z",
-  "finished_utc": "2026-12-19T15:03:03.483Z",
-  "base_commit": "4f13c9ad5dc8d83c3947d60d9cad40ba7cdbf1e5",
-  "disposition": "advance",
-  "priority": "Track B: determine whether both order-49 classes survive every pair constraint",
-  "summary": "New literal modulo-49 detectors verify both original classes survive the full fifteen pair-power image as a split pair of cyclic summands.",
-  "verification": "Exact integer polynomial expansion of 495 projected generators per isotype annihilates both new detectors. The old R numerators are coefficientwise divisible by 49, and both old 7W images are 35 mod 49. This verification does not rely on the pivot search.",
+  "started_utc": "2026-12-19T15:15:28.958Z",
+  "finished_utc": "2026-12-19T15:17:19.525Z",
+  "base_commit": "a5b3ed821bf53e0525256c2e2d819930313f260c",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test native signed clock cancellation against complete massless thermal comparator",
+  "summary": "The complete Maxwell signed clock mark at the original step has exact amplitude suppression by h²w²/2 relative to the magnetic source. All thermal occupations still give a finite inverse fifth at rest, with positive frequencies arbitrarily close to zero.",
+  "verification": "Independent Mehler and literal Gaussian bridge derivations agree; 18,162 exact rational checks for transfer coefficients and thermal weight. Fixed-spacing free control only.",
   "blockers": [
-    "All triple cuts, growing grades, full cokernel and originality remain open; readiness B.",
-    "Complete interacting scalar stress source and mass gap remain open."
+    "Physical scalar identification, nonflat Wilson connected soft bound, dense positive threshold remain open.",
+    "Track B readiness B unchanged."
   ],
-  "next_step": "Return to Track A and pivot from innovation bounds to the original signed stress dynamics; Track B compare genuinely similar integral powered bracket quotients.",
+  "next_step": "Require a source-specific Wilson comparison that excludes the mesh-clock artifact before spending a signed improvement toward the physical stress moment.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-ORDER49-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-full-pair-order49-2026-12-19.mjs",
-    "continuation/paper-ii-b2-full-pair-order49-2026-12-19.json"
+    "continuation/2026-12-19-maxwell-complete-signed-clock.md",
+    "continuation/verify-maxwell-complete-signed-clock-2026-12-19.mjs"
   ]
 }
