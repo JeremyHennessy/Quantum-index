@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T09:00:41.988Z",
-  "finished_utc": "2026-12-19T09:02:36.795Z",
-  "base_commit": "94dc49264ea56f9855bdffe6a9a4f08357669f1c",
+  "started_utc": "2026-12-19T09:15:32.488Z",
+  "finished_utc": "2026-12-19T09:18:21.682Z",
+  "base_commit": "54919b0d6e30d314be1240ab724d7f6198743e42",
   "disposition": "advance",
-  "priority": "C/D1: local physical-band compression error",
-  "summary": "Factorial high-local-spin norm bound for a complete vacuum-relative interacting Wilson Hamiltonian band, uniform in exterior volume, and kinetic form error. Not an infrared bound.",
-  "verification": "Analytic Haar offset, exact fusion and Sylvester comparison; 129 exact fusion and 9,072 numerical matrix assertions. Primary comparison: Tong et al. Theorem 12, no novelty or external-review claim.",
+  "priority": "Track B: integral mixed-cut symmetry and rigidity",
+  "summary": "Both order-49 directions at literal grade eight are odd under the central leg swap, one even and one odd under the independent peripheral swap. Full 7-primary isotype tables for H0 and H1 are determined.",
+  "verification": "Equivariant projected literal maps, prime-101 ranks, two exact local Smith elimination orders at precision 7^3 and exact rational rank closure via prior totals. No independent external review.",
   "blockers": [
-    "Neutral source projection inside retained band, full original-period isotropic normalization and physical spectral moment."
+    "Does the literal central cut generate the observed depth-two classes, or does symmetry arise from exchanged cut pairs? Higher grades and scientific priority remain open."
   ],
-  "next_step": "Test a magnetic estimate inside the retained neutral block or a signed spatial cancellation, instead of further optimizing its high-spin tail.",
+  "next_step": "Measure the central-cut deletion map on the two equivariant Bockstein quotients, respecting signed slot actions.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-factorial-local-spin-tail.md",
-    "continuation/verify-wilson-factorial-local-spin-tail-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-SEVEN-ADIC-SYMMETRY-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-seven-adic-symmetry-2026-12-19.mjs"
   ]
 }
