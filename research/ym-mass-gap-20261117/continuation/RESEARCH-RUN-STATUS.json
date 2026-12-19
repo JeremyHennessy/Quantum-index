@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T19:29:25.583Z",
-  "finished_utc": "2026-12-19T19:30:51.203Z",
-  "base_commit": "7ac31870c33c562b8b1858be28e052abeba7fc9d",
+  "started_utc": "2026-12-19T19:45:33.762Z",
+  "finished_utc": "2026-12-19T19:47:18.199Z",
+  "base_commit": "92917a210e67672deaa3ab71454a102d1ea18ff8",
   "disposition": "advance",
-  "priority": "Track A C/D1: true retained action versus the absolute-trace proxy",
-  "summary": "Volume-uniform averaged Hessian comparison retains the exact conditional covariance and pays the singular zero-trace contribution using a Wilson link density estimate.",
-  "verification": "Analytic quotient differentiation and coarea plus 130240 exact arithmetic checks.",
+  "priority": "Track B B.2: arithmetic survival after adding all fixed triple channels",
+  "summary": "The entire pure singlet tower torsion splits off from the larger saturated fixed triple-cut quotient in an explicit residue window, preserving binary order four.",
+  "verification": "Analytic saturated-lattice retraction with doubled congruence precision and 2203382 exact literal coefficient checks.",
   "blockers": [
-    "No dynamical estimate for the retained adjoint signed source; scalar inverse fifth and mass gap remain open."
+    "Pair-cut inclusion, proportional cutoff, external originality, and the separate physical mass-gap obligations remain open."
   ],
-  "next_step": "Use the retained interacting dynamics directly, preserving physical normalization; do not optimize center estimates in isolation.",
+  "next_step": "Return to Track A's actual retained neutral dynamics; on Track B test whether any bounded residue argument remains after adding a controlled pair subgroup.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-retained-action-hessian.md",
-    "continuation/verify-wilson-retained-action-hessian-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-TRIPLE-TORSION-PERSISTENCE-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-triple-torsion-persistence-2026-12-19.mjs"
   ]
 }
