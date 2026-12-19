@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T10:15:41.768Z",
-  "finished_utc": "2026-12-19T10:17:25.895Z",
-  "base_commit": "730fe254574ded9746d71073467ed69bc35fe819",
+  "started_utc": "2026-12-19T10:29:24.742Z",
+  "finished_utc": "2026-12-19T10:32:00.079Z",
+  "base_commit": "5144f3af925febfa55c2870a5c1c39c43f53cf30",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Actual untwisted Wilson probability and signed-packet second-moment bounds for the strong single closed center-winding sector, with no transverse-spread penalty; no continuum or scalar spectral bound.",
-  "verification": "Analytic cochain pushforward, positive transfer comparison, and weighted cubical encoding; 150629 exact fixture assertions, not gauge-field simulation or external peer review.",
+  "summary": "Original-law annealed exponential screening of the complete SO(3)-conditioned center-sign covariance, including all weak/defective backgrounds and a winding-area debit. Retained signed means and the physical inverse moment remain open.",
+  "verification": "Analytic site-reflection chessboard, affine two-replica switch and marginal-only path count; 1494560 exact combinatorial checks, not Wilson simulation or external peer review.",
   "blockers": [
-    "Weak or cube-defective projected fields and other winding classes are unbounded.",
-    "Ordinary retained SO(3) source covariance and the complete normalized inverse-5/2 remain open."
+    "Covariance of full signed SO(3)-conditioned means, including magnitude and sign-mean cross terms.",
+    "Physical scalar Bohr measure, inverse-5/2 moment, and common mass threshold."
   ],
-  "next_step": "Seek a source-weighted estimate for the complementary weak or cube-defective projected fields, or pivot to ordinary retained adjoint dynamics, not isolated strong-sector constants.",
+  "next_step": "Attack the original retained signed mean using the true projected SO(3) marginal and a source-relative interacting estimate; do not further tune conditional center screening.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-annealed-forced-sheet.md",
-    "continuation/verify-wilson-annealed-forced-sheet-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-ambient-sign-screening.md",
+    "continuation/verify-wilson-ambient-sign-screening-2026-12-19.mjs"
   ]
 }
