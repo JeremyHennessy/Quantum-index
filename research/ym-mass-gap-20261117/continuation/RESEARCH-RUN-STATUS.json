@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T07:59:55.881Z",
-  "finished_utc": "2026-12-19T08:02:31.875Z",
-  "base_commit": "5aadb9c076fcc995f92d77ba551f4c1df69889be",
+  "started_utc": "2026-12-19T08:15:11.207Z",
+  "finished_utc": "2026-12-19T08:17:51.476Z",
+  "base_commit": "11af2ba5429e24e70c211470ba0bb88400bfb21b",
   "disposition": "advance",
-  "priority": "Track B: distinguish finite invariant Smith orders from declared ambient prior art",
-  "summary": "Exact grade-eight integral Smith orders identify 17 simple and two depth-two summation factors and five simple homology factors at 7; corrected primary ambient-ideal citation recorded.",
-  "verification": "Two literal integer maps, unit-triangular coefficient restrictions, local elimination through modulus 2401 and reversed-order check. Ranks at 101 plus the exact chain identity certify both rational ranks.",
+  "priority": "Track A C/D1: actual interacting vacuum temporal source reduction without carrier cuts",
+  "summary": "An all-product relative kinetic defect inequality yields an exact nonlinear spatial leading source and vacuum-weighted error, with positive-band O(sqrt(h)) accuracy after rescaling on the ordered fixed spatial regulator.",
+  "verification": "Analytic uniform Bessel barriers, product spectral estimate and vacuum transfer form bound; 234,914 supplemental arithmetic/numerical checks.",
   "blockers": [
-    "Analytic cross-grade explanation of the depth-two factors and worldwide originality remain unresolved. Track A physical scalar moment open."
+    "Vacuum-weighted nonlinear debit may be extensive; isotropic physical scaling, actual connected scalar tail and inverse-fifth remain open."
   ],
-  "next_step": "Return to Track A's connected conditioned scalar or projected vacuum tangent; for Track B seek an analytic mechanism for the second seven-adic valuation rather than another isolated dimension.",
+  "next_step": "Seek source-local control of the nonlinear spatial vacuum amplitude without an absolute full-volume vacuum offset; do not optimize the one-link constants.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-INTEGRAL-SMITH-ONSET-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-integral-smith-onset-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-kinetic-defect-vacuum-source.md",
+    "continuation/verify-wilson-kinetic-defect-vacuum-source-2026-12-19.mjs"
   ]
 }
