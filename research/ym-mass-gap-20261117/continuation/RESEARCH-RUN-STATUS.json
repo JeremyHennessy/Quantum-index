@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T15:15:28.958Z",
-  "finished_utc": "2026-12-19T15:17:19.525Z",
-  "base_commit": "a5b3ed821bf53e0525256c2e2d819930313f260c",
+  "started_utc": "2026-12-19T15:29:53.779Z",
+  "finished_utc": "2026-12-19T15:31:20.504Z",
+  "base_commit": "161633ec3dcdd2e82bd0c7f935882a747501f87a",
   "disposition": "falsified",
-  "priority": "Track A C/D1: test native signed clock cancellation against complete massless thermal comparator",
-  "summary": "The complete Maxwell signed clock mark at the original step has exact amplitude suppression by h²w²/2 relative to the magnetic source. All thermal occupations still give a finite inverse fifth at rest, with positive frequencies arbitrarily close to zero.",
-  "verification": "Independent Mehler and literal Gaussian bridge derivations agree; 18,162 exact rational checks for transfer coefficients and thermal weight. Fixed-spacing free control only.",
+  "priority": "Track A C/D1: distinguish canonical scalar weight from annulus-adaptive clock cancellation",
+  "summary": "Exact original-step Maxwell scalar-plus-clock lower bound: even arbitrary unbounded clock coefficients fitted separately on each shell cannot remove the critical scalar vacuum shell. Sharp vacuum residual tends to 50404/776209 of four times magnetic shell weight; fixed-period forward and commutator controls verified.",
+  "verification": "Independent exact Gaussian bridge and differentiated Mehler transfer agree, followed by positive least squares and thermal annulus estimates. 31,181 rational checks. No interacting Wilson comparison assumed.",
   "blockers": [
-    "Physical scalar identification, nonflat Wilson connected soft bound, dense positive threshold remain open.",
-    "Track B readiness B unchanged."
+    "Genuine Wilson connected soft improvement and calibration of physical stress remain open.",
+    "Manuscript originality remains unresolved, readiness B."
   ],
-  "next_step": "Require a source-specific Wilson comparison that excludes the mesh-clock artifact before spending a signed improvement toward the physical stress moment.",
+  "next_step": "Move away from clock retuning; test source-specific Wilson dynamics on the full neutral physical band. Continue Track B originality comparison.",
   "evidence_paths": [
-    "continuation/2026-12-19-maxwell-complete-signed-clock.md",
-    "continuation/verify-maxwell-complete-signed-clock-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-scalar-clock-shell-obstruction.md",
+    "continuation/verify-maxwell-scalar-clock-shell-obstruction-2026-12-19.mjs"
   ]
 }
