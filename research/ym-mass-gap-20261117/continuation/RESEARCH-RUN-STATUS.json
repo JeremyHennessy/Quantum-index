@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T18:14:27.134Z",
-  "finished_utc": "2026-12-19T18:15:57.973Z",
-  "base_commit": "9361e74970dbf0af762240316f60f2d3386727a7",
+  "started_utc": "2026-12-19T18:29:56.110Z",
+  "finished_utc": "2026-12-19T18:31:48.320Z",
+  "base_commit": "c2784cdaec32fb54434789ad7eb4651303860333",
   "disposition": "advance",
-  "priority": "Track A: extend the volume-uniform original-step bound to the exact Wilson temporal measurement",
-  "summary": "The literal Wilson temporal coupling score has uniformly bounded one-spin increments. A bounded-star polar commutator and exact negative collective square then give its volume-uniform first moment at the original Gibbs period, including true two-step placement.",
-  "verification": "Analytic Bessel increment, finite shift, graph domain and trace proofs; 77922 rational matrix/shift checks and 156 independent floating direct-series checks.",
+  "priority": "Track A: bound the original spatial mark and complete signed first moment with no volume penalty",
+  "summary": "Local Wilson half-convolution ratios and one-link thermal fourth-power bounds pay the spatial original-step commutator first moment. Together with the exact temporal score this pays the complete signed regulated first moment uniformly in volume and period.",
+  "verification": "Analytic swapped polar trace, bounded-incidence weighted forms and original positive-kernel derivatives; 26449 exact rational conjugation/shift checks and 220 independent floating Bessel-ratio checks.",
   "blockers": [
-    "First moment only; actual signed spatial-temporal joint low-window stress and calibrated inverse fifth remain open."
+    "No infrared weighted summability, source calibration or continuum physical mass gap."
   ],
-  "next_step": "Use the exact native score estimate only as a supporting ingredient; pursue a demonstrable gain at very small positive frequencies for the complete signed stress.",
+  "next_step": "Pivot from first-moment bounds to actual low-frequency signed/cross-source suppression or physical connected propagation.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-score-fsum.md",
-    "continuation/verify-wilson-native-score-fsum-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-native-spatial-signed-fsum.md",
+    "continuation/verify-wilson-native-spatial-signed-fsum-2026-12-19.mjs"
   ]
 }
