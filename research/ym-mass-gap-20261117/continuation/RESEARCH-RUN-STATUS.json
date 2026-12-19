@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T09:45:11.372Z",
-  "finished_utc": "2026-12-19T09:46:41.076Z",
-  "base_commit": "8829239b90f49ab03faa97c7a26165d1bd304259",
-  "disposition": "falsified",
-  "priority": "C/D1: frustration in the original signed center-conditioned response",
-  "summary": "A projectively flat SO(3) Wilson fiber forces a mobile nontrivial sheet even at unit plaquette magnitudes. The normalized first nonzero transverse packet retains time covariance, while homogeneous sheet positions cancel exactly in the minimum ensemble.",
-  "verification": "Exact SU(2) fiber, homology minimum and switch-orbit derivations, plus 99,312 exact small-torus checks. No Wilson marginal weight or external verification claim.",
+  "started_utc": "2026-12-19T10:00:13.439Z",
+  "finished_utc": "2026-12-19T10:01:57.641Z",
+  "base_commit": "3da86717bf54b4bc560c4d273511ecc368f7a2fe",
+  "disposition": "advance",
+  "priority": "C/D1: homogeneous sign-source control inside a nontrivial forced fiber",
+  "summary": "An injective excess-area encoding bounds all rough sheets in the flat single-winding fiber at logarithmic coupling and supplies the original homogeneous packet variance. Nonuniform strengths have an explicit transverse-spread debit.",
+  "verification": "Exact combinatorial reconstruction and coefficientwise bound; 29,225 exact cubical-chain and source checks; no ambient or external verification.",
   "blockers": [
-    "Source-weighted ambient cost of frustrated neighborhoods, influence of nonminimal sheets on homogeneous rest, retained adjoint background means, and physical spectral infrared control."
+    "Actual original SO(3) sector weighting, transverse strength spread, retained adjoint covariance, and physical infrared spectral target."
   ],
-  "next_step": "Bound source weight of the forced homology/rough frustrated sectors in the original law, or prove complete homogeneous cancellation beyond sheet translations.",
+  "next_step": "Pivot from isolated fibers: derive original-law control of the contribution weighted by actual sector probabilities and transverse packet influence.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-frustrated-center-sheet.md",
-    "continuation/verify-wilson-frustrated-center-sheet-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-forced-sheet-excess.md",
+    "continuation/verify-wilson-forced-sheet-excess-2026-12-19.mjs"
   ]
 }
