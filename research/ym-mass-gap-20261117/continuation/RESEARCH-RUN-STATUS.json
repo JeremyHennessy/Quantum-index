@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T11:14:47.184Z",
-  "finished_utc": "2026-12-19T11:16:38.369Z",
-  "base_commit": "db70c89a451feca4b55ba46e365331e77271d1e1",
-  "disposition": "advance",
+  "started_utc": "2026-12-19T11:30:00.027Z",
+  "finished_utc": "2026-12-19T11:32:15.221Z",
+  "base_commit": "1b39a97c4e7cbd361b90fd8c74c4e96c9ff1240e",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Relative cubical filling gives an exact center switch preserving full SU(2) endpoints; projected local stress observables now supply a controlled bound for the original same-period positive forward spectral bands. The projected-score magnitude is unresolved.",
-  "verification": "Actual Wilson transfer multiplier inherited at exact checkpoint; 70253 independent exact cubical and rational projection assertions. No numerical Wilson simulation or outside review.",
+  "summary": "Exact interacting translation identity rules out suppression by rest-preserving spatial weighting; moving free Maxwell has an explicit positive forward scattering density and sharp fixed-temperature low-frequency penalty. Does not bound the Wilson rest score.",
+  "verification": "Unitary momentum orthogonality, independent full signed thermal pair/scattering analysis, 6438 cyclic integer and numerical quadrature checks; no external review.",
   "blockers": [
-    "Absolute interacting bound on the projected local signed endpoint scores.",
-    "Below-period resolution, physical source matching, and complete inverse-5/2 and dense threshold."
+    "Actual interacting projected rest endpoint score and its absolute soft scaling.",
+    "Physical inverse-5/2 and dense common threshold remain open."
   ],
-  "next_step": "Obtain a genuinely interacting estimate on the retained projected-source bridge scores or falsify a precise candidate mechanism, not further localization identities.",
+  "next_step": "Pivot away from spatial tapers and use the original rest dynamics, investigating a genuinely interacting source cancellation or a quantitative comparison of the original normalized low-energy source.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-projected-bridge-collar.md",
-    "continuation/verify-wilson-projected-bridge-collar-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-projected-score-momentum.md",
+    "continuation/verify-wilson-projected-score-momentum-2026-12-19.mjs"
   ]
 }
