@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T04:00:10.264Z",
-  "finished_utc": "2026-12-19T04:01:40.818Z",
-  "base_commit": "62a5ac52debb1a2dbc367c2995e92b025ba288b9",
-  "disposition": "advance",
-  "priority": "Track A C/D1: native vacuum-relative adjoint cluster; Track B invariant lifts",
-  "summary": "The first magnetic amplitude after both the vacuum and the adjoint energy band rotate is nonzero for the Wilson temporal law. An explicit Frobenius lift proves coverage of the entire 5D_q pure-product invariant subspace.",
-  "verification": "Exact compact transfer perturbation, algebraic group invariant lift, 15578 rational native checks and 21 graph/finite-field checks.",
+  "started_utc": "2026-12-19T04:14:39.544Z",
+  "finished_utc": "2026-12-19T04:16:44.633Z",
+  "base_commit": "b6da4701f1d027a4300724b32163442d489754cb",
+  "disposition": "falsified",
+  "priority": "Track A A1/D1: sharp full-signed spatial-packet comparator",
+  "summary": "Computed the signed Maxwell vacuum shell at each total momentum, then proved that bounded calibrated signed packets cannot improve on order eta^5 at the causal block width after volume normalization.",
+  "verification": "Explicit transverse two-creator matrix and exact prolate momentum integral, with 1176 rational angle identities and 7530 independent quartic checks.",
   "blockers": [
-    "Fixed-regulator magnetic cluster only: no uniform physical-scale bound for the complete signed scalar source.",
-    "The pure-product modular lift does not determine the full invariant summation rank."
+    "No bound beyond Ward for the unchanged interacting Wilson stress response.",
+    "No weak-mesh scaling or finite-period transport conclusion from the free control."
   ],
-  "next_step": "Pivot from two finite-order magnetic tests to the complete signed retained spatial response or a uniform physical-time source bound; isolate mixed-weight invariant lifting for the manuscript.",
+  "next_step": "Seek a genuine interacting low-total-momentum spectral gain or a cancellation between original dynamical source terms, not a spatial-taper reformulation; continue manuscript mixed-weight invariant lifting.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-rotated-vacuum-adjoint-source.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-PRODUCT-INVARIANT-LIFT-2026-12-19.md",
-    "continuation/verify-wilson-rotated-vacuum-adjoint-and-frobenius-lift-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-signed-spatial-packet-sharp.md",
+    "continuation/verify-maxwell-signed-spatial-packet-sharp-2026-12-19.mjs"
   ]
 }
