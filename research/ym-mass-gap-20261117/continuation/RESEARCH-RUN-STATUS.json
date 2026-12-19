@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T23:00:47.939Z",
-  "finished_utc": "2026-12-19T23:03:54.307Z",
-  "base_commit": "8dffd0565ab13d8a3fe95f5d5f9ba4c1993faaeb",
-  "disposition": "falsified",
-  "priority": "C/D1 — original physical source in an orthogonal spatial channel",
-  "summary": "The actual unchanged balanced Wilson band has negative ±2 Matsubara classes. A gapped Gaussian has a strictly negative reflected filtered form despite positive unfiltered space and filtered time forms; a positivity repair costs order t² in coefficients.",
-  "verification": "Analytic exact cyclic coefficients and positive/negative spectrum; 71,734 checks including exact fraction-free finite massive control. This does not assert a sign in the actual Wilson spatial covariance.",
+  "started_utc": "2026-12-19T23:15:51.139Z",
+  "finished_utc": "2026-12-19T23:18:38.893Z",
+  "base_commit": "e3aee312c0f9e36e940d8239450666c85500ec15",
+  "disposition": "advance",
+  "priority": "C/D1 — unchanged native scalar with signed spatial comparison",
+  "summary": "An actual gauge-invariant phase label converts the coherent part of the unchanged band comparison into a source-weighted cyclic slip beyond N/7. Exact finite-period spatial strip norms retain the complete propagated residual and all screening energies.",
+  "verification": "Analytic native comparison, 14,120 exact checks of coefficients and two-gap norms; gapped Gaussian rules out using small raw alignment as a general requirement. No absolute Wilson decay or full spectrum simulated.",
   "blockers": [
-    "Need a genuinely interacting estimate of the signed screening difference or the unmodified neutral dynamics; normalized inverse fifth and dense threshold remain open."
+    "Need physical-scale control of both weighted slips and propagated residual, including spatially overlapping strips, before an inverse moment estimate."
   ],
-  "next_step": "Investigate an original-source inequality for the signed Matsubara screening difference, without discarding negative sectors or replacing the detector.",
+  "next_step": "Test actual interacting phase-slip or screened mismatch suppression, preserving both terms and physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-band-spatial-reflection.md",
-    "continuation/verify-wilson-native-band-spatial-reflection-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-native-phase-slip-comparison.md",
+    "continuation/verify-wilson-native-phase-slip-comparison-2026-12-19.mjs"
   ]
 }
