@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T20:15:22.626Z",
-  "finished_utc": "2026-12-19T20:17:31.133Z",
-  "base_commit": "626c0ad688d02e85d15ae56dea3cdad26ac70962",
+  "started_utc": "2026-12-19T20:30:31.129Z",
+  "finished_utc": "2026-12-19T20:32:02.154Z",
+  "base_commit": "ec31f6ad0aa5b8c741f7df112cb89ce918c5a49d",
   "disposition": "advance",
-  "priority": "Track A C/D1: physical escape on genuinely misaligned Wilson fields",
-  "summary": "An exact original-step three-slice Wilson bridge gives exponential low physical band exclusion for strongly misaligned local configurations, and an explicit coherent negative-face stripe shows why this does not cover the retained neutral sector.",
-  "verification": "Analytic transfer/conditioning and spectral inequalities; 830319 independent geometry, lattice-stripe and finite-state contraction diagnostics. No external assessment.",
+  "priority": "Track A C/D1: native collective center-stripe escape",
+  "summary": "An actual nine-link Wilson middle-slice perturbation beats both temporal anchors uniformly, and exponentially bounds physical low-band localization near the thin center stripe missed by all prior single-link tests.",
+  "verification": "Analytic complete Wilson bridge and spectral argument; 59615 separate integer checks of translated periodic incidence, finite angle weights and margins. No external review.",
   "blockers": [
-    "Coherent and near-aligned retained fields, unchanged signed stress source, inverse fifth and common physical gap remain unbounded."
+    "Ordinary retained neutral collective dynamics, curved/thick configurations and the complete normalized signed source remain open; no inverse-fifth estimate or mass gap."
   ],
-  "next_step": "Seek a source-weighted connected bound on near-aligned retained fields or directly on the original signed stress response; do not infer full sign or infrared control from one-link escape.",
+  "next_step": "Investigate an original-source connected estimate on noncenter retained fields; do not repeat generic thin-stripe variants.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-bridge-escape.md",
-    "continuation/verify-wilson-native-bridge-escape-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-coherent-stripe-bridge.md",
+    "continuation/verify-wilson-coherent-stripe-bridge-2026-12-19.mjs"
   ]
 }
