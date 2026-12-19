@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T08:44:39.870Z",
-  "finished_utc": "2026-12-19T08:46:12.274Z",
-  "base_commit": "568e4d86e4800d2056e0e886b6bf1ba1e0662658",
-  "disposition": "falsified",
-  "priority": "C/D1: coherent rest summation",
-  "summary": "An explicit strictly local bounded reversible generator, unique vacuum and even local mark disprove uniform inverse-fifth control from locality and the full Ward budget alone. No new Wilson estimate.",
-  "verification": "Analytic projection and Dirichlet calculation plus 8,317 exact internal Gibbs/rate and mixed-chain assertions; no external review.",
+  "started_utc": "2026-12-19T09:00:41.988Z",
+  "finished_utc": "2026-12-19T09:02:36.795Z",
+  "base_commit": "94dc49264ea56f9855bdffe6a9a4f08357669f1c",
+  "disposition": "advance",
+  "priority": "C/D1: local physical-band compression error",
+  "summary": "Factorial high-local-spin norm bound for a complete vacuum-relative interacting Wilson Hamiltonian band, uniform in exterior volume, and kinetic form error. Not an infrared bound.",
+  "verification": "Analytic Haar offset, exact fusion and Sylvester comparison; 129 exact fusion and 9,072 numerical matrix assertions. Primary comparison: Tong et al. Theorem 12, no novelty or external-review claim.",
   "blockers": [
-    "Wilson-specific suppression of the full correlated neutral soft source; actual isotropic physical normalization and common threshold open."
+    "Neutral source projection inside retained band, full original-period isotropic normalization and physical spectral moment."
   ],
-  "next_step": "Use actual compact magnetic plaquette and Gauss dynamics to bound the complete retained soft-source projection, not another generic locality refinement.",
+  "next_step": "Test a magnetic estimate inside the retained neutral block or a signed spatial cancellation, instead of further optimizing its high-spin tail.",
   "evidence_paths": [
-    "continuation/2026-12-19-local-neutral-heatbath-rest-obstruction.md",
-    "continuation/verify-local-neutral-heatbath-rest-obstruction-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-factorial-local-spin-tail.md",
+    "continuation/verify-wilson-factorial-local-spin-tail-2026-12-19.mjs"
   ]
 }
