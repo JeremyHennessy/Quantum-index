@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T16:59:34.386Z",
-  "finished_utc": "2026-12-19T17:01:33.933Z",
-  "base_commit": "735886c36f2b7d212dd06b682c4633e957f755d2",
-  "disposition": "falsification",
-  "priority": "Track A: test identifiability of retained thermal stress from finite exact original-period samples",
-  "summary": "Two signed sources of one interacting Hamiltonian match arbitrary finite Euclidean samples and the exact inverse fourth in every volume, while the commutator inverse fifth differs between finite and infinite.",
-  "verification": "Analytic hard-line selection and positivity, common Gibbs factor and uniform-strip bound; 96 exact rational checks on four complete constrained grids.",
+  "started_utc": "2026-12-19T17:14:52.128Z",
+  "finished_utc": "2026-12-19T17:17:28.875Z",
+  "base_commit": "33f1cf848e9e5fad67a7fcbecf0f8f3656097450",
+  "disposition": "advance",
+  "priority": "Track B: separate fixed-grade triple primitivity from a growing-grade result",
+  "summary": "Individual soft triple cut arithmetic transports to all even carrier weights; the literal 0/2 generators have a uniform 2-primary index. A confluent Wronskian proves the ten rational cut images are eventually independent at any fixed cutoff.",
+  "verification": "Primitive multiplication and fusion proof, explicit full minor −64, reversed-transpose 2-primary Smith stages 5,4,1, generic confluent Wronskian, 903 exact fixture checks; q=14…80 separately certified for cutoff 0,2.",
   "blockers": [
-    "Does not bound the actual Wilson retained source, or the inverse moment or common mass gap. Track B readiness unchanged."
+    "Growing proportional cutoff and simultaneous pair/triple saturation and originality priority remain open. No change to physical mass gap obligations. Readiness B."
   ],
-  "next_step": "Pivot away from generic thermal-fitting countertests; target an actual Wilson dynamical inequality or the next decisive Track B originality step.",
+  "next_step": "Return to Track A actual retained Wilson dynamics; in Track B investigate whether pair overlaps admit a comparable controlled growth theorem.",
   "evidence_paths": [
-    "continuation/2026-12-19-interacting-thermal-grid-matching.md",
-    "continuation/verify-interacting-thermal-grid-match-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FIXED-TRIPLE-GROWING-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-fixed-triple-growing-2026-12-19.mjs"
   ]
 }
