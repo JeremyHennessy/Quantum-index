@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T16:30:05.218Z",
-  "finished_utc": "2026-12-19T16:33:19.974Z",
-  "base_commit": "99dec8f58f9d294a72b24b2724a2bbc320ac03bb",
-  "disposition": "advance",
-  "priority": "Track B: determine which 7-primary factors withstand all primitive triple cuts",
-  "summary": "Adding the ten saturated complementary triple cuts gives 34 free and five order-seven factors; no order-49 torsion survives. Both named pair order-49 classes descend to exact order seven; all five mixed factors are also images of the pair quotient's order-seven subgroup.",
-  "verification": "Explicit bounded triple covariants and rank-ten unit checks; 595 literal column expansions, exact integer rational rank 335, reversed transpose Smith counts 330,5,0,0. Named witnesses checked by augmented Smith length and torsion image by reversed pivot-order local saturation.",
+  "started_utc": "2026-12-19T16:44:58.317Z",
+  "finished_utc": "2026-12-19T16:46:46.257Z",
+  "base_commit": "ba1178161d783d865da3e0384137d884a3c68222",
+  "disposition": "falsification",
+  "priority": "Track A C/D1: test whether static mixing and the vacuum gap can pay the retained thermal infrared debt",
+  "summary": "A fixed interacting signed-source tower retains exponential spatial mixing and a vacuum gap but violates the thermal commutator inverse fifth at every fixed period despite a volume-uniform inverse fourth.",
+  "verification": "Analytic original-trace reduction, uniform conditional occupation bounds and positive split; 49784 exact configuration, transfer and arithmetic checks.",
   "blockers": [
-    "One fixed balanced grade only; growing-grade mixed geometry, exhaustive priority and independent referee remain open. Readiness B.",
-    "Interacting low scalar source and mass gap remain open."
+    "No Wilson-specific interacting low-difference or calibrated stress estimate; D1 and the common mass gap remain open."
   ],
-  "next_step": "Return to core Track A and pivot from additional Schur truncation orders to the retained interaction. Keep frozen manuscript untouched.",
+  "next_step": "Pursue a joint common-energy and transition-difference estimate of the actual retained Wilson mark, not static mixing alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-MIXED-SMITH-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-full-mixed-smith-2026-12-19.mjs"
+    "continuation/2026-12-19-interacting-thermal-inverse-fifth-tower.md",
+    "continuation/verify-interacting-thermal-tower-2026-12-19.mjs"
   ]
 }
