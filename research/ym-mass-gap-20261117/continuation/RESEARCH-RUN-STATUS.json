@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T16:44:58.317Z",
-  "finished_utc": "2026-12-19T16:46:46.257Z",
-  "base_commit": "ba1178161d783d865da3e0384137d884a3c68222",
+  "started_utc": "2026-12-19T16:59:34.386Z",
+  "finished_utc": "2026-12-19T17:01:33.933Z",
+  "base_commit": "735886c36f2b7d212dd06b682c4633e957f755d2",
   "disposition": "falsification",
-  "priority": "Track A C/D1: test whether static mixing and the vacuum gap can pay the retained thermal infrared debt",
-  "summary": "A fixed interacting signed-source tower retains exponential spatial mixing and a vacuum gap but violates the thermal commutator inverse fifth at every fixed period despite a volume-uniform inverse fourth.",
-  "verification": "Analytic original-trace reduction, uniform conditional occupation bounds and positive split; 49784 exact configuration, transfer and arithmetic checks.",
+  "priority": "Track A: test identifiability of retained thermal stress from finite exact original-period samples",
+  "summary": "Two signed sources of one interacting Hamiltonian match arbitrary finite Euclidean samples and the exact inverse fourth in every volume, while the commutator inverse fifth differs between finite and infinite.",
+  "verification": "Analytic hard-line selection and positivity, common Gibbs factor and uniform-strip bound; 96 exact rational checks on four complete constrained grids.",
   "blockers": [
-    "No Wilson-specific interacting low-difference or calibrated stress estimate; D1 and the common mass gap remain open."
+    "Does not bound the actual Wilson retained source, or the inverse moment or common mass gap. Track B readiness unchanged."
   ],
-  "next_step": "Pursue a joint common-energy and transition-difference estimate of the actual retained Wilson mark, not static mixing alone.",
+  "next_step": "Pivot away from generic thermal-fitting countertests; target an actual Wilson dynamical inequality or the next decisive Track B originality step.",
   "evidence_paths": [
-    "continuation/2026-12-19-interacting-thermal-inverse-fifth-tower.md",
-    "continuation/verify-interacting-thermal-tower-2026-12-19.mjs"
+    "continuation/2026-12-19-interacting-thermal-grid-matching.md",
+    "continuation/verify-interacting-thermal-grid-match-2026-12-19.mjs"
   ]
 }
