@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T20:44:29.021Z",
-  "finished_utc": "2026-12-19T20:46:29.180Z",
-  "base_commit": "a5f9337d0e00fd6595701c9d83108b8f8990e808",
-  "disposition": "falsified",
-  "priority": "Track B B.2: persistence after relaxed pair cuts",
-  "summary": "Exact alternating identities show that enlarged ambient pair channels erase all odd-prime triple torsion at every prime-power grade. This falsifies the coefficient relaxation strategy, not survival for actual invariant pair channels.",
-  "verification": "Analytic first-order Frobenius, integral basis lift, alternating/reversal identities, and 49992 exact polynomial checks. No external peer review.",
+  "started_utc": "2026-12-19T21:01:03.306Z",
+  "finished_utc": "2026-12-19T21:03:33.033Z",
+  "base_commit": "12b083f30b784151ee8b21ce8a2450ce8b572784",
+  "disposition": "advance",
+  "priority": "Track A C/D1: native Wilson collective near-Abelian phase-space control",
+  "summary": "Actual Wilson bridge excludes microscopic common-axis alignment at a fixed fraction of thermal width in a fixed physical patch, including sample-fitted axes; the physical low band cannot concentrate there. Aligned coarse means need not satisfy the excluded event.",
+  "verification": "Analytic quaternion projection density, conditional entropy union and actual vacuum transfer comparison; 761393 exact checks. No external referee review.",
   "blockers": [
-    "Actual four-carrier invariant coefficient constraints, binary torsion and novelty remain open. Readiness B; no physical claim."
+    "Connected propagation of the original normalized coarse neutral mean remains unpaid. No inverse fifth or mass gap."
   ],
-  "next_step": "Keep actual four-carrier pair invariance in the extracted quotient; return the primary next batch to the unchanged Wilson source on near-aligned fields.",
+  "next_step": "Study the signed connected coarse neutral response in the ordinary nonaligned complement, not additional microscopic reducibility exclusions.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-AMBIENT-PAIR-ERASURE-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-ambient-pair-erasure-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-thermal-cartan-bridge.md",
+    "continuation/verify-wilson-thermal-cartan-bridge-2026-12-19.mjs"
   ]
 }
