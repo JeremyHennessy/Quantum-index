@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T08:15:11.207Z",
-  "finished_utc": "2026-12-19T08:17:51.476Z",
-  "base_commit": "11af2ba5429e24e70c211470ba0bb88400bfb21b",
+  "started_utc": "2026-12-19T08:30:14.860Z",
+  "finished_utc": "2026-12-19T08:32:08.791Z",
+  "base_commit": "977cca691faa721baebc150ccdef50639251acd9",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual interacting vacuum temporal source reduction without carrier cuts",
-  "summary": "An all-product relative kinetic defect inequality yields an exact nonlinear spatial leading source and vacuum-weighted error, with positive-band O(sqrt(h)) accuracy after rescaling on the ordered fixed spatial regulator.",
-  "verification": "Analytic uniform Bessel barriers, product spectral estimate and vacuum transfer form bound; 234,914 supplemental arithmetic/numerical checks.",
+  "priority": "Track A C/D1: patch-local Wilson source estimate with exact exterior vacuum penalty removed",
+  "summary": "For a prescribed temporal patch, the actual exterior norm cancels in a compact Wilson full-band kinetic-defect comparison; placed rescaled error is O(h) on the ordered Hamiltonian path independent of exterior volume.",
+  "verification": "Analytic exact exterior tensor before gauge restriction, full-space vacuum comparison and spectral block norm; 15,498 supplemental checks on 861 finite matrices.",
   "blockers": [
-    "Vacuum-weighted nonlinear debit may be extensive; isotropic physical scaling, actual connected scalar tail and inverse-fifth remain open."
+    "Connected summation of the retained leading patch and spatial source, correlated residuals, and isotropic physical infrared remain open."
   ],
-  "next_step": "Seek source-local control of the nonlinear spatial vacuum amplitude without an absolute full-volume vacuum offset; do not optimize the one-link constants.",
+  "next_step": "Attack actual connected propagation of the leading identity-patch difference together with the spatial scalar; retaining an already-paid per-patch bound cannot replace this.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-kinetic-defect-vacuum-source.md",
-    "continuation/verify-wilson-kinetic-defect-vacuum-source-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-local-kinetic-defect.md",
+    "continuation/verify-wilson-local-kinetic-defect-2026-12-19.mjs"
   ]
 }
