@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T16:00:32.768Z",
-  "finished_utc": "2026-12-19T16:02:42.396Z",
-  "base_commit": "ada65959cca147db40aa579726acf534f04d7a53",
+  "started_utc": "2026-12-19T16:15:08.623Z",
+  "finished_utc": "2026-12-19T16:16:47.497Z",
+  "base_commit": "43c0ff7bdf8721b8281f6156831a8daba522e57b",
   "disposition": "advance",
-  "priority": "Track A C/D1: retain true light energies and pay the energy-dependent high-spin source",
-  "summary": "Actual compact Wilson patch Schur complement gives multiplicative low physical counting, no additive gap error. Exact eliminated-component expansion pays the inverse fifth of its energy dependence after retaining the first three dressed terms.",
-  "verification": "Analytic domain-preserving Schur congruence and closed spectral-calculus remainder; 57,728 independent rational bounded-block algebra checks. Ordered fixed-regulator vacuum; not a full rest or fixed-period estimate.",
+  "priority": "Track A C/D1: control eliminated energy dependence without discarding common thermal energies",
+  "summary": "Initial-energy adaptive Wilson Schur reduction preserves every original Gibbs population and controls the inverse fifth of the eliminated cubic forward or quadratic commutator remainder. Explicit positive-common-energy counterexample prevents swapping those weights.",
+  "verification": "Exact spectral-series proof sums final states without dimension factor and initial states with the original Gibbs weights. 15,048 rational comparisons including the uniformly gapped-vacuum counterexample. Local ordered-regulator result only.",
   "blockers": [
-    "Joint retained source, connected rest summation, high common thermal energies and isotropic physical normalization remain open.",
-    "Manuscript readiness B."
+    "Actual retained connected and calibrated stress, fixed-rank/physical-scale comparison and dense positive threshold remain open.",
+    "Track B readiness B."
   ],
-  "next_step": "Seek a genuinely interacting cancellation or upper estimate in the retained joint source, not stronger hard cutoffs or clock retuning.",
+  "next_step": "Do not optimize eliminated-sector Taylor order. Seek a genuinely interacting estimate on the normalized retained joint source or a new physical-scale mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-static-schur-source.md",
-    "continuation/verify-wilson-static-schur-source-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-thermal-schur-source.md",
+    "continuation/verify-wilson-thermal-schur-source-2026-12-19.mjs"
   ]
 }
