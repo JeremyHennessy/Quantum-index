@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T09:15:32.488Z",
-  "finished_utc": "2026-12-19T09:18:21.682Z",
-  "base_commit": "54919b0d6e30d314be1240ab724d7f6198743e42",
+  "started_utc": "2026-12-19T09:30:38.174Z",
+  "finished_utc": "2026-12-19T09:32:49.029Z",
+  "base_commit": "bf9c4847809c09cefbef66325a020c7c15a38ac3",
   "disposition": "advance",
-  "priority": "Track B: integral mixed-cut symmetry and rigidity",
-  "summary": "Both order-49 directions at literal grade eight are odd under the central leg swap, one even and one odd under the independent peripheral swap. Full 7-primary isotype tables for H0 and H1 are determined.",
-  "verification": "Equivariant projected literal maps, prime-101 ranks, two exact local Smith elimination orders at precision 7^3 and exact rational rank closure via prior totals. No independent external review.",
+  "priority": "C/D1: original Wilson signed covariance and retained adjoint sector",
+  "summary": "Exact two-replica center switch and winding control give a summable covariance and signed-packet bound conditional on strong unfrustrated original SO(3) backgrounds, without a generic volume penalty. Ambient adjoint and bad-fiber contributions are open.",
+  "verification": "Original periodic Wilson push-forward and analytic switch/Peierls proof; 6,293 independent exact finite-subcomplex assertions; framework attributed to Alexandru–Haymaker, no external review.",
   "blockers": [
-    "Does the literal central cut generate the observed depth-two classes, or does symmetry arise from exchanged cut pairs? Higher grades and scientific priority remain open."
+    "Source-weighted frustrated or weak backgrounds, actual retained adjoint means, and connection of the complete original source to physical infrared spectral moment."
   ],
-  "next_step": "Measure the central-cut deletion map on the two equivariant Bockstein quotients, respecting signed slot actions.",
+  "next_step": "Test whether original-law weighted paths can pay bad fibers locally without a global uniform plaquette condition, keeping complete adjoint mean covariance.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-SEVEN-ADIC-SYMMETRY-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-seven-adic-symmetry-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-center-switch-conditional-covariance.md",
+    "continuation/verify-wilson-center-switch-2026-12-19.mjs"
   ]
 }
