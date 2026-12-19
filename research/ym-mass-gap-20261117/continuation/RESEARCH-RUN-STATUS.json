@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T01:45:06.360Z",
-  "finished_utc": "2026-12-19T01:46:37.166Z",
-  "base_commit": "60313570694bc2cb1ac1b25455f9344a4c46f408",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: retained midpoint source versus unmarked pressure",
-  "summary": "Two positive analytic transfer families with identical spectra and pressure at every parameter and original period have respectively divergent and zero inverse fifth for their intact normalized midpoint derivative. The weaker moment stays uniformly finite.",
-  "verification": "Exact algebra of the midpoint derivative, product and KMS normalization, rigorous log-soft comparison, and 8100 exact rational assertions. Comparator only; no Wilson source bound.",
+  "started_utc": "2026-12-19T02:00:26.180Z",
+  "finished_utc": "2026-12-19T02:02:15.002Z",
+  "base_commit": "1f4e971004fc20bdd68321b315d7226e96352bf1",
+  "disposition": "advance",
+  "priority": "Track B: literal full eleven-cut modular verification",
+  "summary": "Explicit boundary detector proves a cubic lower bound for Frobenius homology in the full eleven-cut family in every prime along its literal admissible power sequence.",
+  "verification": "Polynomial boundary test, independent leading monomials and 22030 exact arithmetic assertions. Originality and attribution of rank change to a particular differential remain open.",
   "blockers": [
-    "The normalized Wilson neutral off-diagonal block and correlated exterior means at fixed physical scale are not controlled."
+    "No bound on the actual Wilson low-energy normalized stress response. Characteristic-zero manuscript unchanged."
   ],
-  "next_step": "Seek a Wilson-specific source-marked off-diagonal transport inequality, not further unmarked pressure or time-centering estimates.",
+  "next_step": "Return to Track A Wilson-specific transport of the marked neutral source. For the later Track B follow-up, isolate rank change of the pair-boundary differential before drawing a summation-rank conclusion.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-isospectral-source-obstruction.md",
-    "continuation/verify-wilson-isospectral-source-obstruction-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-ELEVEN-CUT-FROBENIUS-HOMOLOGY-2026-12-19.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-eleven-cut-frobenius-homology-2026-12-19.mjs"
   ]
 }
