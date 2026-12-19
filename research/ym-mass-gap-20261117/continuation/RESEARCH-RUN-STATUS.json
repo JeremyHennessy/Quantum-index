@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T10:29:24.742Z",
-  "finished_utc": "2026-12-19T10:32:00.079Z",
-  "base_commit": "5144f3af925febfa55c2870a5c1c39c43f53cf30",
+  "started_utc": "2026-12-19T10:44:22.390Z",
+  "finished_utc": "2026-12-19T10:46:07.431Z",
+  "base_commit": "5de5f47548008d717111d2453709c0776c4e83bb",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Original-law annealed exponential screening of the complete SO(3)-conditioned center-sign covariance, including all weak/defective backgrounds and a winding-area debit. Retained signed means and the physical inverse moment remain open.",
-  "verification": "Analytic site-reflection chessboard, affine two-replica switch and marginal-only path count; 1494560 exact combinatorial checks, not Wilson simulation or external peer review.",
+  "summary": "The retained center-averaged readout is recovered from local projected-link windows with a bound under the true Wilson marginal; the complete separated signed covariance differs by explicit topology and collar debits. No projected decorrelation or spectral claim.",
+  "verification": "Common-collar coupling and exact affine switch above. 1557566 exact surrogate checks, including unequal exterior weights and defective affine data; not an external review.",
   "blockers": [
-    "Covariance of full signed SO(3)-conditioned means, including magnitude and sign-mean cross terms.",
-    "Physical scalar Bohr measure, inverse-5/2 moment, and common mass threshold."
+    "Actual long-distance covariance of the retained signed local functions under the projected Wilson law.",
+    "Low physical Bohr weight, inverse-5/2, null exclusion and dense threshold."
   ],
-  "next_step": "Attack the original retained signed mean using the true projected SO(3) marginal and a source-relative interacting estimate; do not further tune conditional center screening.",
+  "next_step": "Analyze actual projected-law interactions between the recovered local scalar marks, retaining signed cancellation and common thermal energies without replacing the marginal by an adjoint action.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-ambient-sign-screening.md",
-    "continuation/verify-wilson-ambient-sign-screening-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-local-projected-marker.md",
+    "continuation/verify-wilson-local-projected-marker-2026-12-19.mjs"
   ]
 }
