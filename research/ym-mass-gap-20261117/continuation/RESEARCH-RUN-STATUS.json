@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T03:45:40.051Z",
-  "finished_utc": "2026-12-19T03:47:24.475Z",
-  "base_commit": "4d9cb77bbf06fd9a303698b65385971f44512379",
+  "started_utc": "2026-12-19T04:00:10.264Z",
+  "finished_utc": "2026-12-19T04:01:40.818Z",
+  "base_commit": "62a5ac52debb1a2dbc367c2995e92b025ba288b9",
   "disposition": "advance",
-  "priority": "Track A C/D1: magnetic regeneration within the same electric center block; Track B ambient summation",
-  "summary": "Computed the exact native even-to-even adjoint-loop coefficient at second magnetic order for every original period, ruling out label-only neutral screening. Proved all literal Frobenius ambient word-block summation ranks.",
-  "verification": "Haar character identity, center selection, original-period noncommuting transfer expansion, and 5832 exact arithmetic checks; 193 independent finite-field and full-block checks for the manuscript companion.",
+  "priority": "Track A C/D1: native vacuum-relative adjoint cluster; Track B invariant lifts",
+  "summary": "The first magnetic amplitude after both the vacuum and the adjoint energy band rotate is nonzero for the Wilson temporal law. An explicit Frobenius lift proves coverage of the entire 5D_q pure-product invariant subspace.",
+  "verification": "Exact compact transfer perturbation, algebraic group invariant lift, 15578 rational native checks and 21 graph/finite-field checks.",
   "blockers": [
-    "No vacuum-relative upper bound for the normalized low physical stress source inside the surviving sector.",
-    "Ambient summation rank does not determine the invariant summation rank in positive characteristic."
+    "Fixed-regulator magnetic cluster only: no uniform physical-scale bound for the complete signed scalar source.",
+    "The pure-product modular lift does not determine the full invariant summation rank."
   ],
-  "next_step": "Seek full signed native source control within the same center sector, not further parity deletion; for the manuscript test algebraic-group invariant lifts through the summation map.",
+  "next_step": "Pivot from two finite-order magnetic tests to the complete signed retained spatial response or a uniform physical-time source bound; isolate mixed-weight invariant lifting for the manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-same-center-magnetic-regeneration.md",
-    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-AMBIENT-SUMMATION-2026-12-19.md",
-    "continuation/verify-wilson-same-center-and-frobenius-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-rotated-vacuum-adjoint-source.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-PRODUCT-INVARIANT-LIFT-2026-12-19.md",
+    "continuation/verify-wilson-rotated-vacuum-adjoint-and-frobenius-lift-2026-12-19.mjs"
   ]
 }
