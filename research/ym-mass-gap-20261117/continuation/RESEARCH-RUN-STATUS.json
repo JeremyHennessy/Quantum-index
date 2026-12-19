@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T19:59:34.968Z",
-  "finished_utc": "2026-12-19T20:02:02.192Z",
-  "base_commit": "bbe596935c5da4ab528fe3731369f989ca56cc9b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: does a gapped true weighted quotient plus rare disagreement control the original infrared source?",
-  "summary": "An explicit reversible positive conditional-expectation quotient keeps the identical retained mark and has a fixed gap, yet an arbitrarily rare full-law state hides divergent physical inverse fifth despite uniform all-time response agreement.",
-  "verification": "Exact operator and tensor product proof; 13940 rational checks.",
+  "started_utc": "2026-12-19T20:15:22.626Z",
+  "finished_utc": "2026-12-19T20:17:31.133Z",
+  "base_commit": "626c0ad688d02e85d15ae56dea3cdad26ac70962",
+  "disposition": "advance",
+  "priority": "Track A C/D1: physical escape on genuinely misaligned Wilson fields",
+  "summary": "An exact original-step three-slice Wilson bridge gives exponential low physical band exclusion for strongly misaligned local configurations, and an explicit coherent negative-face stripe shows why this does not cover the retained neutral sector.",
+  "verification": "Analytic transfer/conditioning and spectral inequalities; 830319 independent geometry, lattice-stripe and finite-state contraction diagnostics. No external assessment.",
   "blockers": [
-    "No actual Wilson rare-field physical escape or complete interacting source estimate. No inverse fifth or common mass gap."
+    "Coherent and near-aligned retained fields, unchanged signed stress source, inverse fifth and common physical gap remain unbounded."
   ],
-  "next_step": "Test a genuinely Wilson-specific local escape form on rare center-changing fields, with physical energy and original mark kept; do not infer a gap from approximate lumping.",
+  "next_step": "Seek a source-weighted connected bound on near-aligned retained fields or directly on the original signed stress response; do not infer full sign or infrared control from one-link escape.",
   "evidence_paths": [
-    "continuation/2026-12-19-conditional-rare-memory-hides-soft-response.md",
-    "continuation/verify-conditional-rare-memory-hides-soft-response-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-native-bridge-escape.md",
+    "continuation/verify-wilson-native-bridge-escape-2026-12-19.mjs"
   ]
 }
