@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T15:29:53.779Z",
-  "finished_utc": "2026-12-19T15:31:20.504Z",
-  "base_commit": "161633ec3dcdd2e82bd0c7f935882a747501f87a",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: distinguish canonical scalar weight from annulus-adaptive clock cancellation",
-  "summary": "Exact original-step Maxwell scalar-plus-clock lower bound: even arbitrary unbounded clock coefficients fitted separately on each shell cannot remove the critical scalar vacuum shell. Sharp vacuum residual tends to 50404/776209 of four times magnetic shell weight; fixed-period forward and commutator controls verified.",
-  "verification": "Independent exact Gaussian bridge and differentiated Mehler transfer agree, followed by positive least squares and thermal annulus estimates. 31,181 rational checks. No interacting Wilson comparison assumed.",
+  "started_utc": "2026-12-19T15:45:11.351Z",
+  "finished_utc": "2026-12-19T15:47:56.785Z",
+  "base_commit": "d29ce25c977720701762a1dec217bb23d46c12c9",
+  "disposition": "advance",
+  "priority": "Track B: all-pair localized Smith classification and theorem-level priority audit",
+  "summary": "All fifteen pair cuts leave 74 free, five order-7 and ten order-49 factors over Z localized at 7 in balanced grade n=8. The named toric monomial powers instead leave 179 free and cannot replace the literal image.",
+  "verification": "495 literal generator expansions in unimodular target coordinates; exact rational fraction-free rank 295; unit-stage valuation counts 280,5,10,0 independently replayed on reversed transpose; field rank 280 at 7 and 295 at 11,101,103. Compare Bruns–Conca and Robinson–Swanson theorem scopes.",
   "blockers": [
-    "Genuine Wilson connected soft improvement and calibration of physical stress remain open.",
-    "Manuscript originality remains unresolved, readiness B."
+    "Full literature priority, independent referee and all triple cuts remain open; manuscript readiness B.",
+    "Interacting physical scalar source, inverse-5/2 and mass gap remain open."
   ],
-  "next_step": "Move away from clock retuning; test source-specific Wilson dynamics on the full neutral physical band. Continue Track B originality comparison.",
+  "next_step": "Return to Track A's normalized interacting connected source; do not spend further cycles on clock retuning. For Track B, do not transfer the full-pair classification to mixed cuts without a new image check.",
   "evidence_paths": [
-    "continuation/2026-12-19-maxwell-scalar-clock-shell-obstruction.md",
-    "continuation/verify-maxwell-scalar-clock-shell-obstruction-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-SMITH-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-full-pair-smith-2026-12-19.mjs"
   ]
 }
