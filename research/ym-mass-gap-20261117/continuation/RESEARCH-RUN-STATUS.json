@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T14:29:52.933Z",
-  "finished_utc": "2026-12-19T14:31:20.588Z",
-  "base_commit": "ac3463aec2693966a35ae28d7bfd51f3906f20d1",
-  "disposition": "advance",
-  "priority": "Track A C/D1: coherent original-period magnetic rest weights",
-  "summary": "Volume-uniform lower magnetic Dirichlet form and relative adjoint comparison on the normalized collective conditional innovation. Complete retained means and physical soft weight remain unbounded.",
-  "verification": "Exact independent incidence and coefficient fixtures on 216 periodic boxes, 646866 plaquette instances, 13824 quaternion-vector and 729 paired cutoff tests. Actual Wilson factors, inherited Haar variance and original vacuum limit argued analytically.",
+  "started_utc": "2026-12-19T14:44:22.031Z",
+  "finished_utc": "2026-12-19T14:45:47.189Z",
+  "base_commit": "fc3f915367ca83b952f84cb7ab7f2aeda64d8b4c",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test whether the one-sided retained exterior is negligible",
+  "summary": "Exact original-transfer two-anchor projection forces a sharp universal (3−√2)/4 retained fraction of any slice mark's one-step form, approaching one half in the soft band. The previous layer cannot remove the exterior signal.",
+  "verification": "Independent exact binary-chain replay: 7260 reversible chains, 58080 path masses, 7260 algebraic lower-bound comparisons; analytic orthogonal projection, square completion, and original Wilson transform.",
   "blockers": [
-    "Retained exterior mean and electric insertions of original signed stress remain uncontrolled.",
-    "Inverse-5/2 moment and dense common threshold remain open."
+    "The complete signed original stress with electric insertions, retained dynamics and absolute inverse-5/2 remain open."
   ],
-  "next_step": "Do not repeat innovation-only bounds. Seek a Wilson-specific cancellation or upper bound for retained means in the original signed frequency shell.",
+  "next_step": "Pivot from one-sided innovations to a genuinely signed interacting mechanism or normalized Bohr source estimate.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-collective-magnetic-innovation.md",
-    "continuation/verify-wilson-collective-magnetic-innovation-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-retained-two-neighbor-floor.md",
+    "continuation/verify-wilson-retained-two-neighbor-floor-2026-12-19.mjs"
   ]
 }
