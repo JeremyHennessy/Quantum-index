@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T10:00:13.439Z",
-  "finished_utc": "2026-12-19T10:01:57.641Z",
-  "base_commit": "3da86717bf54b4bc560c4d273511ecc368f7a2fe",
+  "started_utc": "2026-12-19T10:15:41.768Z",
+  "finished_utc": "2026-12-19T10:17:25.895Z",
+  "base_commit": "730fe254574ded9746d71073467ed69bc35fe819",
   "disposition": "advance",
-  "priority": "C/D1: homogeneous sign-source control inside a nontrivial forced fiber",
-  "summary": "An injective excess-area encoding bounds all rough sheets in the flat single-winding fiber at logarithmic coupling and supplies the original homogeneous packet variance. Nonuniform strengths have an explicit transverse-spread debit.",
-  "verification": "Exact combinatorial reconstruction and coefficientwise bound; 29,225 exact cubical-chain and source checks; no ambient or external verification.",
+  "priority": "C/D1",
+  "summary": "Actual untwisted Wilson probability and signed-packet second-moment bounds for the strong single closed center-winding sector, with no transverse-spread penalty; no continuum or scalar spectral bound.",
+  "verification": "Analytic cochain pushforward, positive transfer comparison, and weighted cubical encoding; 150629 exact fixture assertions, not gauge-field simulation or external peer review.",
   "blockers": [
-    "Actual original SO(3) sector weighting, transverse strength spread, retained adjoint covariance, and physical infrared spectral target."
+    "Weak or cube-defective projected fields and other winding classes are unbounded.",
+    "Ordinary retained SO(3) source covariance and the complete normalized inverse-5/2 remain open."
   ],
-  "next_step": "Pivot from isolated fibers: derive original-law control of the contribution weighted by actual sector probabilities and transverse packet influence.",
+  "next_step": "Seek a source-weighted estimate for the complementary weak or cube-defective projected fields, or pivot to ordinary retained adjoint dynamics, not isolated strong-sector constants.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-forced-sheet-excess.md",
-    "continuation/verify-wilson-forced-sheet-excess-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-annealed-forced-sheet.md",
+    "continuation/verify-wilson-annealed-forced-sheet-2026-12-19.mjs"
   ]
 }
