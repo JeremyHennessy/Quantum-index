@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T05:15:46.871Z",
-  "finished_utc": "2026-12-19T05:17:08.407Z",
-  "base_commit": "c2b451749557506d5776808c83348af889ed8c07",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: soft gain from full Wilson anisotropy contact curvature",
-  "summary": "With exact SU(2) kinetic Bessel coefficients, both pointwise pressure curvatures can stay bounded while full signed inverse fifth diverges in a two-level pencil; its spatial operator is not a Wilson plaquette operator.",
-  "verification": "Analytic cold-limit and mixed derivative estimate; 14,499 floating-point checks of direct 2x2 matrices and both curvatures.",
+  "started_utc": "2026-12-19T05:30:22.519Z",
+  "finished_utc": "2026-12-19T05:31:44.552Z",
+  "base_commit": "f029415142cb2af8cfe7893bfbea10734e244dff",
+  "disposition": "advance",
+  "priority": "Track B Paper II: identify invariant summation rank loss at every admitted prime-power grade",
+  "summary": "Asymmetric quartet completion and truncated leading monomials give independent residual classes and a strictly positive cubic summation-rank loss bound at every prime-power grade, with frozen characteristic-zero theorem unchanged.",
+  "verification": "Exact analytic ambient boundary detector and triangular coefficient proof; 2,387 integer expansion and rank arithmetic assertions.",
   "blockers": [
-    "Actual interacting normalized low-energy signed response remains unpaid."
+    "Exact modular rank, integral torsion and scientific priority remain open.",
+    "Physical mass-gap mechanism unchanged."
   ],
-  "next_step": "Pivot away from pressure/contact-only arguments to spatially connected neutral source transport for the actual Wilson plaquette operator.",
+  "next_step": "Return to Track A actual spatially connected neutral transport; for Track B compare new ordinary bracket input and literal modular rank witness with precise literature assumptions.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-bessel-contact-soft-obstruction.md",
-    "continuation/verify-wilson-bessel-contact-soft-obstruction-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-ALL-GRADE-QUARTET-RANK-LOSS-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-all-grade-quartet-rank-loss-2026-12-19.mjs"
   ]
 }
