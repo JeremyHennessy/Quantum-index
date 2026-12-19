@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T14:14:59.115Z",
-  "finished_utc": "2026-12-19T14:16:32.207Z",
-  "base_commit": "b9491afecf6e7783b0869dcd7bb442ce16d50771",
+  "started_utc": "2026-12-19T14:29:52.933Z",
+  "finished_utc": "2026-12-19T14:31:20.588Z",
+  "base_commit": "ac3463aec2693966a35ae28d7bfd51f3906f20d1",
   "disposition": "advance",
-  "priority": "Track B: six-point invariant-ring priority and exact scope of integral cut certificates",
-  "summary": "The classical integral Segre presentation gives the six-carrier dimension formula. Both existing eleven-cut order-49 detectors fail on specific generators added by the full pair closure.",
-  "verification": "Primary papers and theorem statements checked. Reexpanded 495 literal projected generators per character, identified 64 nonzero omitted-slot evaluations in total, and checked 513 Hilbert coefficients with exact arithmetic.",
+  "priority": "Track A C/D1: coherent original-period magnetic rest weights",
+  "summary": "Volume-uniform lower magnetic Dirichlet form and relative adjoint comparison on the normalized collective conditional innovation. Complete retained means and physical soft weight remain unbounded.",
+  "verification": "Exact independent incidence and coefficient fixtures on 216 periodic boxes, 646866 plaquette instances, 13824 quaternion-vector and 729 paired cutoff tests. Actual Wilson factors, inherited Haar variance and original vacuum limit argued analytically.",
   "blockers": [
-    "Orders of the selected classes in the full pair quotient and scientific priority of the eleven-cut torsion remain open.",
-    "Unchanged physical inverse-5/2 source moment remains open."
+    "Retained exterior mean and electric insertions of original signed stress remain uncontrolled.",
+    "Inverse-5/2 moment and dense common threshold remain open."
   ],
-  "next_step": "Return to the actual interacting physical source next Track A cycle; for Track B, test annihilator extension or membership of the two old bottom classes.",
+  "next_step": "Do not repeat innovation-only bounds. Seek a Wilson-specific cancellation or upper bound for retained means in the original signed frequency shell.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-SEGRE-PRIORITY-AND-FULL-PAIR-CONTROL-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-full-pair-control-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-collective-magnetic-innovation.md",
+    "continuation/verify-wilson-collective-magnetic-innovation-2026-12-19.mjs"
   ]
 }
