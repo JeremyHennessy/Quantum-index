@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T19:00:37.489Z",
-  "finished_utc": "2026-12-19T19:02:14.435Z",
-  "base_commit": "252ad6296bed4d922c26d56fc191e7b22b7c3af6",
+  "schema_version": 1,
+  "started_utc": "2026-12-19T19:15:15.709Z",
+  "finished_utc": "2026-12-19T19:17:34.757Z",
+  "base_commit": "9ba0eb38982786f676829addaf8b10191b6d0057",
   "disposition": "advance",
-  "priority": "Track A: isolate the genuine original Wilson placement correction at very low frequency",
-  "summary": "The nonquadratic exact Wilson placement remainder has pointwise volume-uniform inverse-fifth control. The full placement correction is summable along a single common almost-everywhere tuning multiplier when the explicit normalized sequence budget is summable.",
-  "verification": "Analytic original-pair Taylor split, native first-moment and pressure comparison, Tonelli across actual refinements, 13056 exact rational checks.",
+  "priority": "C/D1: original Wilson center correction at fixed physical clock",
+  "summary": "Actual Bianchi curvature forces a 2.4894348... action witness for center disagreement; original signed mark comparison holds over a wider explicit logarithmic-coupling window.",
+  "verification": "Analytic replica geometry and original Wilson chessboard bound; 605 exact independent fixture checks.",
   "blockers": [
-    "No pointwise bound for the leading quadratic placement term or unchanged signed stress. Proposed isotropic point can be exceptional. D1 and mass gap remain open."
+    "Retained adjoint signed low-frequency signal, actual coupling/normalization and the inverse fifth are open."
   ],
-  "next_step": "Leave clock placement refinements; prioritize the unchanged signed midpoint/leading source and actual Wilson-specific low-frequency suppression.",
+  "next_step": "Target the actual adjoint interacting response; stop refining the center disagreement exponent without a retained-source gain.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-pointwise-placement-tail.md",
-    "continuation/verify-wilson-native-pointwise-placement-tail-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-center-bianchi-memory.md",
+    "continuation/verify-wilson-center-bianchi-memory-2026-12-19.mjs"
   ]
 }
