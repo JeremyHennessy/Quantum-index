@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T03:15:25.508Z",
-  "finished_utc": "2026-12-19T03:17:31.112Z",
-  "base_commit": "3a32abbffe83f7c7800ae949fed5e5b99e03c7bc",
+  "started_utc": "2026-12-19T03:29:36.837Z",
+  "finished_utc": "2026-12-19T03:31:05.523Z",
+  "base_commit": "34589cea90a4e0d7fe3e1e75d98e26fe2d53fd9d",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual original Wilson spatial midpoint innovations",
-  "summary": "Genuine original-period spatial midpoint resampling of each nonconflicting link color is bounded by a physical double-sided clock with a quadratic sub-resolution zero, for arbitrary gauge-invariant endpoint multiplication observables.",
-  "verification": "Wilson path conditioning and exact native transfer identity; 46081 integer assertions and a quadratic Gaussian sharp-order comparator. The complete marked two-step source was not identified with the endpoint multiplier.",
+  "priority": "Track A C/D1: original-signed-mark one-endpoint prediction and retained joint signal",
+  "summary": "Separate single-endpoint predictions of the original Wilson bandpass pay 1−sech(Lhω), quadratically small below period resolution. An exact two-state comparator saturates the estimate while the full signal remains a gradient of the endpoint pair.",
+  "verification": "Finite-volume Wilson Hilbert–Schmidt pairing at the original period, exact transition-energy weight including all common energies, and 18360 rational fixture checks.",
   "blockers": [
-    "The original source can survive in the correlated retained mean; spatial conditional noise alone does not bound it.",
-    "Warm marked-source matching, absolute inverse-fifth weight, and the physical refinement limit are open."
+    "No interacting upper bound on the full joint bridge response or its gradient/residual combination at prescribed physical scale.",
+    "The below-period inverse fifth and native continuum source calibration remain unpaid."
   ],
-  "next_step": "Switch from resampling-only tests to the surviving retained mean itself; seek a marked source-specific connected estimate with the original normalization.",
+  "next_step": "Reject both one-endpoint-only and circulation-only control; pursue an interacting joint source estimate, preserving the signed source and physical normalization.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-midpoint-spatial-innovation-physical-clock.md",
-    "continuation/verify-wilson-midpoint-spatial-innovation-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-one-endpoint-prediction-blind-band.md",
+    "continuation/verify-wilson-one-endpoint-prediction-blind-band-2026-12-19.mjs"
   ]
 }
