@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T19:15:15.709Z",
-  "finished_utc": "2026-12-19T19:17:34.757Z",
-  "base_commit": "9ba0eb38982786f676829addaf8b10191b6d0057",
+  "started_utc": "2026-12-19T19:29:25.583Z",
+  "finished_utc": "2026-12-19T19:30:51.203Z",
+  "base_commit": "7ac31870c33c562b8b1858be28e052abeba7fc9d",
   "disposition": "advance",
-  "priority": "C/D1: original Wilson center correction at fixed physical clock",
-  "summary": "Actual Bianchi curvature forces a 2.4894348... action witness for center disagreement; original signed mark comparison holds over a wider explicit logarithmic-coupling window.",
-  "verification": "Analytic replica geometry and original Wilson chessboard bound; 605 exact independent fixture checks.",
+  "priority": "Track A C/D1: true retained action versus the absolute-trace proxy",
+  "summary": "Volume-uniform averaged Hessian comparison retains the exact conditional covariance and pays the singular zero-trace contribution using a Wilson link density estimate.",
+  "verification": "Analytic quotient differentiation and coarea plus 130240 exact arithmetic checks.",
   "blockers": [
-    "Retained adjoint signed low-frequency signal, actual coupling/normalization and the inverse fifth are open."
+    "No dynamical estimate for the retained adjoint signed source; scalar inverse fifth and mass gap remain open."
   ],
-  "next_step": "Target the actual adjoint interacting response; stop refining the center disagreement exponent without a retained-source gain.",
+  "next_step": "Use the retained interacting dynamics directly, preserving physical normalization; do not optimize center estimates in isolation.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-center-bianchi-memory.md",
-    "continuation/verify-wilson-center-bianchi-memory-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-retained-action-hessian.md",
+    "continuation/verify-wilson-retained-action-hessian-2026-12-19.mjs"
   ]
 }
