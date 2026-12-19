@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T06:30:30.927Z",
-  "finished_utc": "2026-12-19T06:32:07.542Z",
-  "base_commit": "4ac55ef7972dff60d66b2028a982c0755b87945f",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: does independent color conditioning remove exterior-mean covariance?",
-  "summary": "In the actual Maxwell squared-deficit comparator the exact exterior conditional mean has strictly positive |x|^-8 leading angular covariance and exact t^-5 rest tail. Color-wise independence does not remove the borderline weight.",
-  "verification": "Exact oriented stencil, free Gaussian covariance, lattice symbol remainder and spatial beta integral; 4,613 integer/rational checks.",
+  "started_utc": "2026-12-19T06:45:07.456Z",
+  "finished_utc": "2026-12-19T06:47:47.489Z",
+  "base_commit": "1daa6c14bca1213271941d558f7f22d2651ec2de",
+  "disposition": "advance",
+  "priority": "Track B: theorem-level modular rank attribution and exact first-grade invariant comparison",
+  "summary": "Published generic initial ideals already imply ambient summation ranks. Two exact F7 rank maps give first-grade invariant summation 232, rank loss 19, and grade-specific invariant lifting.",
+  "verification": "Theorem-level primary literature comparison, characteristic-free tableau basis, exact separate rank calculations [369,137] and [363,232].",
   "blockers": [
-    "Actual interacting full signed stress trace and exterior source coupling remain unresolved."
+    "No worldwide priority finding, complete modular rank formula, or physical mass-gap advance."
   ],
-  "next_step": "Pivot from combining conditional color noise to Wilson marked transport or a specifically interacting signed cancellation.",
+  "next_step": "Return to Track A actual Wilson signed transport; extend Track B exact comparison only where it establishes scope or tests lifting.",
   "evidence_paths": [
-    "continuation/2026-12-19-maxwell-exterior-staple-covariance.md",
-    "continuation/verify-maxwell-exterior-staple-covariance-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-MODULAR-GRADE-EIGHT-AND-AMBIENT-PRIORITY-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-modular-grade-eight-rank-2026-12-19.mjs"
   ]
 }
