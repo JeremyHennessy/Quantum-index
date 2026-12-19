@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T10:44:22.390Z",
-  "finished_utc": "2026-12-19T10:46:07.431Z",
-  "base_commit": "5de5f47548008d717111d2453709c0776c4e83bb",
+  "started_utc": "2026-12-19T11:00:19.442Z",
+  "finished_utc": "2026-12-19T11:04:09.522Z",
+  "base_commit": "c83c17d32f29da6bb6a6fd57c0abe14e25d05108",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "The retained center-averaged readout is recovered from local projected-link windows with a bound under the true Wilson marginal; the complete separated signed covariance differs by explicit topology and collar debits. No projected decorrelation or spectral claim.",
-  "verification": "Common-collar coupling and exact affine switch above. 1557566 exact surrogate checks, including unequal exterior weights and defective affine data; not an external review.",
+  "priority": "Track B / Paper II B.2",
+  "summary": "Deleting the literal XY^7 cut removes both odd order-49 factors in the exact grade-eight map. Certified rank 230 instead of 251, no deeper deleted factors, and zero depth-two image in the full filtered lattice.",
+  "verification": "Exact 7-adic filtrations and inclusion joins in reversed pivot orders; independent signed-integer fraction-free ranks with 1678065 checked divisions. No external referee or blanket priority claim.",
   "blockers": [
-    "Actual long-distance covariance of the retained signed local functions under the projected Wilson law.",
-    "Low physical Bohr weight, inverse-5/2, null exclusion and dense threshold."
+    "Mixed-relation representatives, complete theorem-level priority audit, and broader integral grades remain open.",
+    "Primary Track A retained projected-field covariance, inverse-5/2, and physical mass gap remain open."
   ],
-  "next_step": "Analyze actual projected-law interactions between the recovered local scalar marks, retaining signed cancellation and common thermal energies without replacing the marginal by an adjoint action.",
+  "next_step": "Return to Track A physical projected-source correlations; next Track B compute central-cut relations inside the quotient by the other ten cuts without modifying the frozen manuscript.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-local-projected-marker.md",
-    "continuation/verify-wilson-local-projected-marker-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-CENTRAL-CUT-DELETION-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-central-cut-filtered-2026-12-19.mjs",
+    "continuation/verify-paper-ii-b2-central-cut-rational-2026-12-19.mjs"
   ]
 }
