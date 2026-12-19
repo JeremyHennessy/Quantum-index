@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T03:29:36.837Z",
-  "finished_utc": "2026-12-19T03:31:05.523Z",
-  "base_commit": "34589cea90a4e0d7fe3e1e75d98e26fe2d53fd9d",
+  "started_utc": "2026-12-19T03:45:40.051Z",
+  "finished_utc": "2026-12-19T03:47:24.475Z",
+  "base_commit": "4d9cb77bbf06fd9a303698b65385971f44512379",
   "disposition": "advance",
-  "priority": "Track A C/D1: original-signed-mark one-endpoint prediction and retained joint signal",
-  "summary": "Separate single-endpoint predictions of the original Wilson bandpass pay 1−sech(Lhω), quadratically small below period resolution. An exact two-state comparator saturates the estimate while the full signal remains a gradient of the endpoint pair.",
-  "verification": "Finite-volume Wilson Hilbert–Schmidt pairing at the original period, exact transition-energy weight including all common energies, and 18360 rational fixture checks.",
+  "priority": "Track A C/D1: magnetic regeneration within the same electric center block; Track B ambient summation",
+  "summary": "Computed the exact native even-to-even adjoint-loop coefficient at second magnetic order for every original period, ruling out label-only neutral screening. Proved all literal Frobenius ambient word-block summation ranks.",
+  "verification": "Haar character identity, center selection, original-period noncommuting transfer expansion, and 5832 exact arithmetic checks; 193 independent finite-field and full-block checks for the manuscript companion.",
   "blockers": [
-    "No interacting upper bound on the full joint bridge response or its gradient/residual combination at prescribed physical scale.",
-    "The below-period inverse fifth and native continuum source calibration remain unpaid."
+    "No vacuum-relative upper bound for the normalized low physical stress source inside the surviving sector.",
+    "Ambient summation rank does not determine the invariant summation rank in positive characteristic."
   ],
-  "next_step": "Reject both one-endpoint-only and circulation-only control; pursue an interacting joint source estimate, preserving the signed source and physical normalization.",
+  "next_step": "Seek full signed native source control within the same center sector, not further parity deletion; for the manuscript test algebraic-group invariant lifts through the summation map.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-one-endpoint-prediction-blind-band.md",
-    "continuation/verify-wilson-one-endpoint-prediction-blind-band-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-same-center-magnetic-regeneration.md",
+    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-AMBIENT-SUMMATION-2026-12-19.md",
+    "continuation/verify-wilson-same-center-and-frobenius-2026-12-19.mjs"
   ]
 }
