@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T22:15:59.461Z",
-  "finished_utc": "2026-12-19T22:18:03.738Z",
-  "base_commit": "cda21a92d658f59c3f2fe7a1f19da73149052078",
+  "started_utc": "2026-12-19T22:30:32.688Z",
+  "finished_utc": "2026-12-19T22:31:47.635Z",
+  "base_commit": "f8ead4ee637902b4e22144162c71c4cc8d9a8e0d",
   "disposition": "falsified",
-  "priority": "C/D1 — absolute normalized scalar response",
-  "summary": "Two link integrations by parts prove the actual original-period scalar contrast is exactly unchanged by any one-way Wilson layer score, even with long nonlinear exterior memory. Only reciprocal derivative feedback can affect separated lags.",
-  "verification": "Compact Haar proof, exact 30,615-check arithmetic and a separately defined exhaustive interacting ring; no full Wilson spectrum simulation or external referee.",
+  "priority": "C/D1 — absolute original scalar stress response",
+  "summary": "Explicit interacting SU(2) two-sided Haar scores are spatially scalar and time-reflection even yet shift the regulated physical-block contrast with either sign at all N≥7n, without changing the original spectrum. An exact zero is not evidence of suppression.",
+  "verification": "Two analytic Haar integrations, exact rank-one product and bounded conditional-density lower; 60,899 independent exact arithmetic checks with direct 14-spin block-variance enumeration. No full-Wilson spectrum inferred.",
   "blockers": [
-    "No absolute bound on the original even neutral response or two-sided reciprocal physical derivative budget; inverse fifth and dense threshold open."
+    "Need the unmodified stress response at physical scale; fitted score correction returns the full reciprocal debit. Inverse-5/2, dense threshold and continuum construction remain open."
   ],
-  "next_step": "Test genuine interacting two-sided magnetic or exterior dynamics, rather than further one-way identities.",
+  "next_step": "Pivot to original neutral magnetic dynamics or a truly independent estimate of the native band; do not fit new sources.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-reciprocal-score-obstruction.md",
-    "continuation/verify-wilson-reciprocal-score-obstruction-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-reciprocal-false-gain.md",
+    "continuation/verify-wilson-reciprocal-false-gain-2026-12-19.mjs"
   ]
 }
