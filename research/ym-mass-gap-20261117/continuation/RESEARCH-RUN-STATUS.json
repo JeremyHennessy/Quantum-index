@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T02:44:59.748Z",
-  "finished_utc": "2026-12-19T02:46:11.790Z",
-  "base_commit": "9525d36919cc2c69bc15cad327b62e0e8fda54e8",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: endpoint-circulation suppression of the actual Wilson bridge",
-  "summary": "The cold Wilson bandpass is a pure endpoint gradient. Its circulating residual can go to zero while the full vacuum response remains nonzero.",
-  "verification": "Compact finite-volume transfer proof, original endpoint-law residual estimate, and 18080 exact integer fixture assertions. Maxwell retains its original inverse-fifth obstruction.",
+  "started_utc": "2026-12-19T02:59:40.830Z",
+  "finished_utc": "2026-12-19T03:02:14.202Z",
+  "base_commit": "3ca5b6c3541032912c9e5833eee78c4017ea9e63",
+  "disposition": "advance",
+  "priority": "Track B B.2: distinguish modular pair-boundary rank from summation rank",
+  "summary": "The actual eleven-cut pair-boundary rank drops by precisely one residual singlet space at every literal prime-power grade. This accounts for D_q degree-one classes without needing any drop of summation rank.",
+  "verification": "Characteristic-free residue blocks, 576 exact matrix checks over every support with integer unit pivots and independent modular rank checks, plus algebraic-group invariant kernel argument. Internal only.",
   "blockers": [
-    "Absolute gradient size at physical separation, uniform warm/below-period weights and continuum source calibration remain unproved."
+    "Summation-rank loss is not established; the known explicit degree-one lower bound is smaller than D_q.",
+    "Track A still lacks a connected physical-scale bound on the actual retained endpoint gradient."
   ],
-  "next_step": "Stop circulation-only inference; estimate the unchanged normalized source on the retained endpoint via actual connected Wilson dynamics, without taking a cold limit uniformly by assumption.",
+  "next_step": "Track A: test the original Wilson source at the retained endpoint directly. Track B: seek degree-one classes exceeding D_q or a direct summation-rank bound.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-bridge-endpoint-gradient-obstruction.md",
-    "continuation/verify-wilson-bridge-endpoint-gradient-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FROBENIUS-PAIR-RANK-2026-12-19.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-frobenius-pair-rank-2026-12-19.mjs"
   ]
 }
