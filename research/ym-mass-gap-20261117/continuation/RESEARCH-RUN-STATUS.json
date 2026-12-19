@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T16:15:08.623Z",
-  "finished_utc": "2026-12-19T16:16:47.497Z",
-  "base_commit": "43c0ff7bdf8721b8281f6156831a8daba522e57b",
+  "started_utc": "2026-12-19T16:30:05.218Z",
+  "finished_utc": "2026-12-19T16:33:19.974Z",
+  "base_commit": "99dec8f58f9d294a72b24b2724a2bbc320ac03bb",
   "disposition": "advance",
-  "priority": "Track A C/D1: control eliminated energy dependence without discarding common thermal energies",
-  "summary": "Initial-energy adaptive Wilson Schur reduction preserves every original Gibbs population and controls the inverse fifth of the eliminated cubic forward or quadratic commutator remainder. Explicit positive-common-energy counterexample prevents swapping those weights.",
-  "verification": "Exact spectral-series proof sums final states without dimension factor and initial states with the original Gibbs weights. 15,048 rational comparisons including the uniformly gapped-vacuum counterexample. Local ordered-regulator result only.",
+  "priority": "Track B: determine which 7-primary factors withstand all primitive triple cuts",
+  "summary": "Adding the ten saturated complementary triple cuts gives 34 free and five order-seven factors; no order-49 torsion survives. Both named pair order-49 classes descend to exact order seven; all five mixed factors are also images of the pair quotient's order-seven subgroup.",
+  "verification": "Explicit bounded triple covariants and rank-ten unit checks; 595 literal column expansions, exact integer rational rank 335, reversed transpose Smith counts 330,5,0,0. Named witnesses checked by augmented Smith length and torsion image by reversed pivot-order local saturation.",
   "blockers": [
-    "Actual retained connected and calibrated stress, fixed-rank/physical-scale comparison and dense positive threshold remain open.",
-    "Track B readiness B."
+    "One fixed balanced grade only; growing-grade mixed geometry, exhaustive priority and independent referee remain open. Readiness B.",
+    "Interacting low scalar source and mass gap remain open."
   ],
-  "next_step": "Do not optimize eliminated-sector Taylor order. Seek a genuinely interacting estimate on the normalized retained joint source or a new physical-scale mechanism.",
+  "next_step": "Return to core Track A and pivot from additional Schur truncation orders to the retained interaction. Keep frozen manuscript untouched.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-thermal-schur-source.md",
-    "continuation/verify-wilson-thermal-schur-source-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-MIXED-SMITH-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-full-mixed-smith-2026-12-19.mjs"
   ]
 }
