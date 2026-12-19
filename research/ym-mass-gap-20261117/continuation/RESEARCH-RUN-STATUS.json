@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T06:45:07.456Z",
-  "finished_utc": "2026-12-19T06:47:47.489Z",
-  "base_commit": "1daa6c14bca1213271941d558f7f22d2651ec2de",
+  "started_utc": "2026-12-19T06:59:50.715Z",
+  "finished_utc": "2026-12-19T07:01:10.993Z",
+  "base_commit": "054710a1c34eb7d06741dfbda4259177c175bb0b",
   "disposition": "advance",
-  "priority": "Track B: theorem-level modular rank attribution and exact first-grade invariant comparison",
-  "summary": "Published generic initial ideals already imply ambient summation ranks. Two exact F7 rank maps give first-grade invariant summation 232, rank loss 19, and grade-specific invariant lifting.",
-  "verification": "Theorem-level primary literature comparison, characteristic-free tableau basis, exact separate rank calculations [369,137] and [363,232].",
+  "priority": "Track A C/D1: bind surviving exterior contrast to the original signed Wilson mark",
+  "summary": "Exact separated Wilson marker identity and uniform local relative exterior replacement bound, retaining both cross terms and temporal placement. No long-distance bound.",
+  "verification": "Exact compact conditional rotor and plaquette incidence algebra; 39,736 finite arithmetic/numerical checks.",
   "blockers": [
-    "No worldwide priority finding, complete modular rank formula, or physical mass-gap advance."
+    "Actual signed exterior cross-orientation covariance and physical calibration remain unpaid."
   ],
-  "next_step": "Return to Track A actual Wilson signed transport; extend Track B exact comparison only where it establishes scope or tests lifting.",
+  "next_step": "Test a Wilson-specific joint cross-orientation decay/cancellation with explicit normalized remainder; do not use one sector or conditional variance alone.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-MODULAR-GRADE-EIGHT-AND-AMBIENT-PRIORITY-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-modular-grade-eight-rank-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-signed-exterior-marker-comparison.md",
+    "continuation/verify-wilson-signed-exterior-marker-comparison-2026-12-19.mjs"
   ]
 }
