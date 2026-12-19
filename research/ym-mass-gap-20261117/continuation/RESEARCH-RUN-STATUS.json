@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T08:30:14.860Z",
-  "finished_utc": "2026-12-19T08:32:08.791Z",
-  "base_commit": "977cca691faa721baebc150ccdef50639251acd9",
-  "disposition": "advance",
-  "priority": "Track A C/D1: patch-local Wilson source estimate with exact exterior vacuum penalty removed",
-  "summary": "For a prescribed temporal patch, the actual exterior norm cancels in a compact Wilson full-band kinetic-defect comparison; placed rescaled error is O(h) on the ordered Hamiltonian path independent of exterior volume.",
-  "verification": "Analytic exact exterior tensor before gauge restriction, full-space vacuum comparison and spectral block norm; 15,498 supplemental checks on 861 finite matrices.",
+  "started_utc": "2026-12-19T08:44:39.870Z",
+  "finished_utc": "2026-12-19T08:46:12.274Z",
+  "base_commit": "568e4d86e4800d2056e0e886b6bf1ba1e0662658",
+  "disposition": "falsified",
+  "priority": "C/D1: coherent rest summation",
+  "summary": "An explicit strictly local bounded reversible generator, unique vacuum and even local mark disprove uniform inverse-fifth control from locality and the full Ward budget alone. No new Wilson estimate.",
+  "verification": "Analytic projection and Dirichlet calculation plus 8,317 exact internal Gibbs/rate and mixed-chain assertions; no external review.",
   "blockers": [
-    "Connected summation of the retained leading patch and spatial source, correlated residuals, and isotropic physical infrared remain open."
+    "Wilson-specific suppression of the full correlated neutral soft source; actual isotropic physical normalization and common threshold open."
   ],
-  "next_step": "Attack actual connected propagation of the leading identity-patch difference together with the spatial scalar; retaining an already-paid per-patch bound cannot replace this.",
+  "next_step": "Use actual compact magnetic plaquette and Gauss dynamics to bound the complete retained soft-source projection, not another generic locality refinement.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-local-kinetic-defect.md",
-    "continuation/verify-wilson-local-kinetic-defect-2026-12-19.mjs"
+    "continuation/2026-12-19-local-neutral-heatbath-rest-obstruction.md",
+    "continuation/verify-local-neutral-heatbath-rest-obstruction-2026-12-19.mjs"
   ]
 }
