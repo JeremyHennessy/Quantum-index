@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T18:00:31.300Z",
-  "finished_utc": "2026-12-19T18:02:59.937Z",
-  "base_commit": "cc268766a5dc47802b5b3bcdece34784893d2b7f",
+  "started_utc": "2026-12-19T18:14:27.134Z",
+  "finished_utc": "2026-12-19T18:15:57.973Z",
+  "base_commit": "9361e74970dbf0af762240316f60f2d3386727a7",
   "disposition": "advance",
-  "priority": "Track A: test volume-uniform finite-step collective electric propagation without separating mark covariances",
-  "summary": "An exact original-Gibbs commutator cancellation bounds the collective electric Casimir first moment and a static current square uniformly in spatial volume and original integer period. The temporal score and inverse-fifth target remain open.",
-  "verification": "Analytic compact transfer and centered Duhamel identity, positive kernel derivative bound, independent direct conjugation and 9198 exact checks.",
+  "priority": "Track A: extend the volume-uniform original-step bound to the exact Wilson temporal measurement",
+  "summary": "The literal Wilson temporal coupling score has uniformly bounded one-spin increments. A bounded-star polar commutator and exact negative collective square then give its volume-uniform first moment at the original Gibbs period, including true two-step placement.",
+  "verification": "Analytic Bessel increment, finite shift, graph domain and trace proofs; 77922 rational matrix/shift checks and 156 independent floating direct-series checks.",
   "blockers": [
-    "Quadratic Casimir is not the exact nonpolynomial original temporal score. First moment is not the infrared gain or continuum/stress bound."
+    "First moment only; actual signed spatial-temporal joint low-window stress and calibrated inverse fifth remain open."
   ],
-  "next_step": "Try extending the finite-step cancellation to a controlled part of the exact temporal symbol or target a stronger low-window bound in a different Wilson mechanism.",
+  "next_step": "Use the exact native score estimate only as a supporting ingredient; pursue a demonstrable gain at very small positive frequencies for the complete signed stress.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-native-electric-fsum.md",
-    "continuation/verify-wilson-native-electric-fsum-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-native-score-fsum.md",
+    "continuation/verify-wilson-native-score-fsum-2026-12-19.mjs"
   ]
 }
