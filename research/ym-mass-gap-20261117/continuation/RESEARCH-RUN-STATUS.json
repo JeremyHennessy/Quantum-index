@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T12:59:32.355Z",
-  "finished_utc": "2026-12-19T13:03:14.126Z",
-  "base_commit": "9de125a4423a6a3b355b6e7a59b00ad77f456efe",
+  "started_utc": "2026-12-19T13:14:45Z",
+  "finished_utc": "2026-12-19T13:16:26.135Z",
+  "base_commit": "46d2115c08ae80ecf2004e3e9632a28b74ead6c8",
   "disposition": "advance",
-  "priority": "Track B / Paper II B.2: literal central extension certificates",
-  "summary": "Exhibited and directly proved two explicit integral bracket relations yielding exact order 49. Seven-term central corrections tie them to older order-seven classes. Sparse modulo-49 duals detect the classes in the two actual odd symmetry sectors.",
-  "verification": "Separate full integer monomial expansions (29,012 and 26,360 nonzero monomials), all 363 exact generators in each character, direct divisibility, dual annihilation and order evaluation 7 or 28 modulo 49. No Smith elimination in verifier.",
+  "priority": "Track A C/D1: exact native vacuum partial sign compression",
+  "summary": "Erased one entire spatial plaquette orientation and a transverse tree of signs in the true vacuum. Any disagreement is an even union of whole dual columns. The complete signed source comparison hence has a length-exponential error on fixed-size logarithmic refinement paths.",
+  "verification": "Exact geometry and signed telescoping derivation; 32,872 reproduced integer checks over all 2^19 graph subsets and replica/residue assignments through length 14. No Wilson simulation or external review.",
   "blockers": [
-    "Higher-grade mechanism and theorem-level originality remain unresolved.",
-    "The independent Track A physical stress moment and common gap remain open."
+    "Remaining signs and full adjoint fields still carry genuine neutral low-frequency weight.",
+    "The physically normalized inverse-5/2 moment and dense positive threshold remain open."
   ],
-  "next_step": "Return to Track A's interacting projected response; for Track B compare these literal integral extension certificates with the nearest bracket-power syzygy precedents.",
+  "next_step": "Target actual retained magnetic/adjoint dynamics; do not iterate independent axis compression across short dual cycles.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-LITERAL-CENTRAL-RELATIONS-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-literal-central-relations-2026-12-19.mjs",
-    "continuation/paper-ii-b2-literal-central-relations-2026-12-19.json"
+    "continuation/2026-12-19-wilson-column-sign-memory.md",
+    "continuation/verify-wilson-column-sign-memory-2026-12-19.mjs"
   ]
 }
