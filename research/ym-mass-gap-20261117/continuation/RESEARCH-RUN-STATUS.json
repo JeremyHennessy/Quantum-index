@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T21:29:56.741Z",
-  "finished_utc": "2026-12-19T21:32:56.921Z",
-  "base_commit": "82e1062b054c52ee4995fad70cc5bb33ac600bf7",
+  "started_utc": "2026-12-19T21:44:41.121Z",
+  "finished_utc": "2026-12-19T21:46:58.877Z",
+  "base_commit": "32f4e8210aa03e355b7a83f5afcce5829662975b",
   "disposition": "advance",
-  "priority": "Track A C/D1: native scalar interface bound and cold-anchor obstruction",
-  "summary": "Two original Wilson domain durations give a quantitative scalar-shell upper test without estimating the plateau. Exactly isospectral Maxwell retains a critical cold contrast and reverses its sign with an equally long finite exterior anchor.",
-  "verification": "Analytic isolated-projection derivative and shell bound; separate exact two-variable Gaussian determinant plus 25536 rational checks. No external referee review.",
+  "priority": "Track A C/D1: actual same-period forward scalar band without exterior cooling",
+  "summary": "Five native scalar-coupling durations at a common period cancel contact and static terms and give an exactly positive frequency-localized forward bound, retaining every common thermal energy. Maxwell saturates the critical contrast power.",
+  "verification": "Exact ordered-slot derivation, triangular factorization, analytic Maxwell scaling and 14259 rational assertions; no external referee review.",
   "blockers": [
-    "No interacting improved envelope for the normalized contrast or uniform cold exterior control. Original stress inverse fifth and mass gap remain open."
+    "No interacting gain in the actual normalized five-trace contrast. Ordered cooling and correction budget across periods, inverse fifth and dense threshold remain unpaid."
   ],
-  "next_step": "Test a source-weighted estimate for the actual cold Wilson scalar with the two-domain interface, controlling the retained exterior rather than assuming finite anchors are cold.",
+  "next_step": "Seek a summable interacting bound on the actual positive fixed-period five-trace curvature using original Wilson long-distance dynamics, rather than another reformulation.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-two-domain-interface.md",
-    "continuation/verify-wilson-two-domain-interface-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-fixed-period-block-band.md",
+    "continuation/verify-wilson-fixed-period-block-band-2026-12-19.mjs"
   ]
 }
