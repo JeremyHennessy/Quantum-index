@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T06:14:51.500Z",
-  "finished_utc": "2026-12-19T06:16:41.123Z",
-  "base_commit": "46b894f1ca977eefc6a9fe8498be4f9c194cb11b",
-  "disposition": "advance",
-  "priority": "Track A C/D1: actual Wilson-law correlation separation beyond deterministic charged strip",
-  "summary": "Exact compact staple contrast moments give exterior-weighted conditional Bernstein bounds and strictly finite-range innovations; separated complete squared-contrast covariance is exactly the retained exterior covariance.",
-  "verification": "Haar axial integral, exact staple geometry and product conditional argument; 3,552 numerical checks.",
+  "started_utc": "2026-12-19T06:30:30.927Z",
+  "finished_utc": "2026-12-19T06:32:07.542Z",
+  "base_commit": "4ac55ef7972dff60d66b2028a982c0755b87945f",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: does independent color conditioning remove exterior-mean covariance?",
+  "summary": "In the actual Maxwell squared-deficit comparator the exact exterior conditional mean has strictly positive |x|^-8 leading angular covariance and exact t^-5 rest tail. Color-wise independence does not remove the borderline weight.",
+  "verification": "Exact oriented stencil, free Gaussian covariance, lattice symbol remainder and spatial beta integral; 4,613 integer/rational checks.",
   "blockers": [
-    "Retained exterior mean covariance and overlap with complete signed physical stress remain unpaid."
+    "Actual interacting full signed stress trace and exterior source coupling remain unresolved."
   ],
-  "next_step": "Target a substantive spatial bound or cancellation for the retained mean V_e, not more conditional-noise refinements.",
+  "next_step": "Pivot from combining conditional color noise to Wilson marked transport or a specifically interacting signed cancellation.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-staple-mismatch-conditional-noise.md",
-    "continuation/verify-wilson-staple-mismatch-conditional-noise-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-exterior-staple-covariance.md",
+    "continuation/verify-maxwell-exterior-staple-covariance-2026-12-19.mjs"
   ]
 }
