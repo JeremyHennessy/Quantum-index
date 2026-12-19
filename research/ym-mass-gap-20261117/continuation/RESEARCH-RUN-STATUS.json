@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "started_utc": "2026-12-19T14:00:29.896Z",
-  "finished_utc": "2026-12-19T14:01:46.949Z",
-  "base_commit": "04075059436423a698bec960b1e6ad2ccdaee75a",
+  "schema": 1,
+  "started_utc": "2026-12-19T14:14:59.115Z",
+  "finished_utc": "2026-12-19T14:16:32.207Z",
+  "base_commit": "b9491afecf6e7783b0869dcd7bb442ce16d50771",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual relative local Wilson adjoint source defect",
-  "summary": "The actual vacuum one-step Dirichlet form of a spatial plaquette's squared-deficit correction is smaller than the fundamental source form by O(log^2(beta)/beta^2), uniformly in spatial volume. The original Wilson conditional Haar variance pays the denominator without an assumed source norm.",
-  "verification": "Analytic one-link uniform variance, native two-slice trace and original-law chessboard tail; 814,340 finite exact algebra/cutoff and annulus checks, not a lattice simulation or external review.",
+  "priority": "Track B: six-point invariant-ring priority and exact scope of integral cut certificates",
+  "summary": "The classical integral Segre presentation gives the six-carrier dimension formula. Both existing eleven-cut order-49 detectors fail on specific generators added by the full pair closure.",
+  "verification": "Primary papers and theorem statements checked. Reexpanded 495 literal projected generators per character, identified 64 nonzero omitted-slot evaluations in total, and checked 513 Hilbert coefficients with exact arithmetic.",
   "blockers": [
-    "Local one-step forms do not constrain small Bohr-frequency weight.",
-    "Collective signed spatial/electric and neutral covariance terms remain open."
+    "Orders of the selected classes in the full pair quotient and scientific priority of the eleven-cut torsion remain open.",
+    "Unchanged physical inverse-5/2 source moment remains open."
   ],
-  "next_step": "Target a Wilson-specific connected bound on form defects at fixed physical separation or a genuinely localized signed spectral shell.",
+  "next_step": "Return to the actual interacting physical source next Track A cycle; for Track B, test annihilator extension or membership of the two old bottom classes.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-local-adjoint-dirichlet-debit.md",
-    "continuation/verify-wilson-local-adjoint-dirichlet-debit-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-SEGRE-PRIORITY-AND-FULL-PAIR-CONTROL-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-full-pair-control-2026-12-19.mjs"
   ]
 }
