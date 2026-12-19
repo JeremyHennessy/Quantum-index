@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T17:14:52.128Z",
-  "finished_utc": "2026-12-19T17:17:28.875Z",
-  "base_commit": "33f1cf848e9e5fad67a7fcbecf0f8f3656097450",
+  "started_utc": "2026-12-19T17:29:57.687Z",
+  "finished_utc": "2026-12-19T17:32:22.354Z",
+  "base_commit": "2cb13358fa680b079b5229fbfb6242a2ea52d940",
   "disposition": "advance",
-  "priority": "Track B: separate fixed-grade triple primitivity from a growing-grade result",
-  "summary": "Individual soft triple cut arithmetic transports to all even carrier weights; the literal 0/2 generators have a uniform 2-primary index. A confluent Wronskian proves the ten rational cut images are eventually independent at any fixed cutoff.",
-  "verification": "Primitive multiplication and fusion proof, explicit full minor −64, reversed-transpose 2-primary Smith stages 5,4,1, generic confluent Wronskian, 903 exact fixture checks; q=14…80 separately certified for cutoff 0,2.",
+  "priority": "Track A: center the two exact interacting transfer factors at physical common energy",
+  "summary": "The actual Wilson polar factors obey an exact centered sinh cancellation. Their log-factor contribution to the original spectral row is bounded by centered cosh excess and a positive genuinely higher-order remainder rather than the raw energy square.",
+  "verification": "Analytic polar form identities, convexity and row bounds, adaptive full-Gibbs common bands; 5742 rational noncommuting-factor checks.",
   "blockers": [
-    "Growing proportional cutoff and simultaneous pair/triple saturation and originality priority remain open. No change to physical mass gap obligations. Readiness B."
+    "No small centered tail or bound on kinetic-score mismatch, calibrated full stress, inverse fifth or physical gap."
   ],
-  "next_step": "Return to Track A actual retained Wilson dynamics; in Track B investigate whether pair overlaps admit a comparable controlled growth theorem.",
+  "next_step": "Test whether the actual Wilson centered fluctuations and score mismatch have a source-weighted bound in physical units; do not reintroduce generic thermal curve fits.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FIXED-TRIPLE-GROWING-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-fixed-triple-growing-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-common-energy-log-factor.md",
+    "continuation/verify-wilson-common-energy-log-factor-2026-12-19.mjs"
   ]
 }
