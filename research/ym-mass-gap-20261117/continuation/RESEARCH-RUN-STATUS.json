@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T01:00:21.656Z",
-  "finished_utc": "2026-12-19T01:02:03.077Z",
-  "base_commit": "9796bf35b97250af5a75cf638e6b4f47630d4786",
+  "started_utc": "2026-12-19T01:14:48.516Z",
+  "finished_utc": "2026-12-19T01:16:36.255Z",
+  "base_commit": "41bdd812501d8af9ef83cbc1ed41cd497dcddb15",
   "disposition": "advance",
-  "priority": "Track A C/D1: original signed two-step boundary clock",
-  "summary": "Derived the exact double-commutator placement correction and its quadratic true-frequency debit. On the separate ordered anisotropic path, subtraction of an exactly stationary transfer polynomial isolates h²A/2 with a controlled smooth-vector remainder on the actual fixed regulator.",
-  "verification": "Wilson boundary derivative and exact gauge-projected placement, analytic Fourier/Bessel coefficient and derivative estimates with polynomial spin loss, and 2200 exact noncommuting arithmetic checks.",
+  "priority": "Track B: theorem-level quartet rank originality boundary",
+  "summary": "Derived an exact mixed-power quartet rank for all original four-carrier multidegrees, including opposite-edge duplicates. The rank reduces directly to classical binary inverse systems; do not present it as original. The full eleven-cut priority and independent external review remain open.",
+  "verification": "Exact bracket factorization and apolar duality, published primary theorem inspection, independent CG and modular polynomial ranks: 17657 checks, 15255 mixed-power cases.",
   "blockers": [
-    "Remaining derivative or magnetic response not bounded uniformly on the physical isotropic path; no continuum stress, physical inverse fifth or threshold."
+    "Binary theorem does not give relations across different spectator channels, integral cancellation orders, or full mixed six-carrier priority."
   ],
-  "next_step": "Use the exact placement correction to compare the complete surviving original magnetic/current response on a soft interacting shell; do not substitute the stationary direction or infer a uniform isotropic limit.",
+  "next_step": "Compare actual coupled central/leaf maps or a finite six-carrier defect against closest multigraded diagonal ideal results; do not repeat binary ordinary-rank checks.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-boundary-clock-subtraction.md",
-    "continuation/verify-wilson-boundary-clock-subtraction-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-QUARTET-BINARY-PRIORITY-2026-12-19.md",
+    "continuation/manuscript-partial-color/verify-b2-quartet-binary-priority-2026-12-19.mjs"
   ]
 }

@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+## December 19: binary powers already determine ordinary quartet ranks
+
+[Quartet rank comparison](PAPER-II-B2-QUARTET-BINARY-PRIORITY-2026-12-19.md) verifies the exact four-label multidegree and opposite-edge minima, then derives every ordinary rank in that sector from Emsalem–Iarrobino (as stated in Migliore–Miró-Roig–Nagel Theorem 3.3). It explicitly covers the three-cut rank in the previous quartet deformation at nonzero parameter. The binary theorem does not determine relative Smith orders or relations among coupled six-carrier sectors; no originality/readiness claim for B.2.
+
 ## December 19: exact quartet orders and a prior geometric limit
 
 [Literal two-raise quartet](PAPER-II-B2-QUARTET-VALUATION-2026-12-19.md) converts the two colliding actual cuts to Veronese osculating planes; Araujo–Massarenti–Rischter Proposition 5.1 supplies the repaired plane (by equal dimension). The exact odd t-adic Smith orders survive adding the fixed third cut; the proof uses classical Gessel–Viennot minors. This is an application in one spectator singlet and does not settle full mixed-cut rank priority.

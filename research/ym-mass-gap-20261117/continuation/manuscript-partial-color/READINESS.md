@@ -1,5 +1,7 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+December 19: [Ordinary quartet rank priority](PAPER-II-B2-QUARTET-BINARY-PRIORITY-2026-12-19.md) classifies the fixed spectator-singlet rank, with arbitrary unequal four-carrier labels and mixed bracket powers, as a direct consequence of classical binary inverse systems. Do not claim that rank as new. The relative collision orders are a distinct scoped result; full mixed eleven-cut priority remains unresolved. Readiness stays B.
+
 December 19: [quartet valuation audit](PAPER-II-B2-QUARTET-VALUATION-2026-12-19.md) identifies the plane correction as previously implied and records the exact relative orders on the physical two-raise sector. The general mixed eleven-cut proof's priority remains unresolved; readiness B and frozen text unchanged.
 
 ## December 18: literal-quarter characteristic restriction
