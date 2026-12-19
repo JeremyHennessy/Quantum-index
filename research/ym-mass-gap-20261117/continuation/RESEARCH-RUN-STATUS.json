@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T13:44:44.736Z",
-  "finished_utc": "2026-12-19T13:45:57.897Z",
-  "base_commit": "ff28167fee4adec2b4040e3d6e9f54cc1a60bd7a",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: nonlinear retained adjoint source and squared-deficit control",
-  "summary": "The exact compact adjoint/squared-deficit identity preserves the full signed source, but literal bounded periodic Maxwell readouts show both parts keep nonzero critical two-particle weight. All higher free sectors together begin at order eta^13.",
-  "verification": "Analytic separate free-shell and exact Wilson operator arguments; 24,874 integer checks of Gaussian contractions, formal calibration and shell exponents through degree 100. No Wilson infrared or external review claim.",
+  "started_utc": "2026-12-19T14:00:29.896Z",
+  "finished_utc": "2026-12-19T14:01:46.949Z",
+  "base_commit": "04075059436423a698bec960b1e6ad2ccdaee75a",
+  "disposition": "advance",
+  "priority": "Track A C/D1: actual relative local Wilson adjoint source defect",
+  "summary": "The actual vacuum one-step Dirichlet form of a spatial plaquette's squared-deficit correction is smaller than the fundamental source form by O(log^2(beta)/beta^2), uniformly in spatial volume. The original Wilson conditional Haar variance pays the denominator without an assumed source norm.",
+  "verification": "Analytic one-link uniform variance, native two-slice trace and original-law chessboard tail; 814,340 finite exact algebra/cutoff and annulus checks, not a lattice simulation or external review.",
   "blockers": [
-    "Actual interacting adjoint and squared-deficit cross response is not bounded.",
-    "Physical inverse-5/2 moment and common gap remain open."
+    "Local one-step forms do not constrain small Bohr-frequency weight.",
+    "Collective signed spatial/electric and neutral covariance terms remain open."
   ],
-  "next_step": "Use the exact source split to test a Wilson-specific interacting magnetic estimate, not another generic local readout replacement.",
+  "next_step": "Target a Wilson-specific connected bound on form defects at fixed physical separation or a genuinely localized signed spectral shell.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-adjoint-proxy-maxwell-soft-weight.md",
-    "continuation/verify-wilson-adjoint-proxy-maxwell-soft-weight-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-local-adjoint-dirichlet-debit.md",
+    "continuation/verify-wilson-local-adjoint-dirichlet-debit-2026-12-19.mjs"
   ]
 }
