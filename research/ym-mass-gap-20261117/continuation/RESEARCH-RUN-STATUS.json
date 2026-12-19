@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T00:44:52.974Z",
-  "finished_utc": "2026-12-19T00:46:14.077Z",
-  "base_commit": "5051fdfb17a36a861c1c6e3d86664a2c48598ec7",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: native signed two-time projection",
-  "summary": "The densely integrated signed slice innovation has static variance liminf at least 1/20, but its marked two-step Wilson boundary kernel vanishes exactly. Beyond adjacent lags, the complete signed covariance equals the retained conditional-mean covariance.",
-  "verification": "Original Wilson conditional density and boundary-kernel identity, independent-set orthogonality and inherited exact star bound, and 129521 exact support/finite-chain checks.",
+  "started_utc": "2026-12-19T01:00:21.656Z",
+  "finished_utc": "2026-12-19T01:02:03.077Z",
+  "base_commit": "9796bf35b97250af5a75cf638e6b4f47630d4786",
+  "disposition": "advance",
+  "priority": "Track A C/D1: original signed two-step boundary clock",
+  "summary": "Derived the exact double-commutator placement correction and its quadratic true-frequency debit. On the separate ordered anisotropic path, subtraction of an exactly stationary transfer polynomial isolates h²A/2 with a controlled smooth-vector remainder on the actual fixed regulator.",
+  "verification": "Wilson boundary derivative and exact gauge-projected placement, analytic Fourier/Bessel coefficient and derivative estimates with polynomial spin loss, and 2200 exact noncommuting arithmetic checks.",
   "blockers": [
-    "No quantitative upper bound on the remaining interacting boundary kernel, no physical stress-source identification, and no inverse-fifth estimate."
+    "Remaining derivative or magnetic response not bounded uniformly on the physical isotropic path; no continuum stress, physical inverse fifth or threshold."
   ],
-  "next_step": "Bound the complete signed two-step retained boundary mark through actual interacting neutral propagation; preserve its original normalization, without a one-time variance proxy.",
+  "next_step": "Use the exact placement correction to compare the complete surviving original magnetic/current response on a soft interacting shell; do not substitute the stationary direction or infer a uniform isotropic limit.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-signed-slice-contact.md",
-    "continuation/verify-wilson-slice-contact-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-boundary-clock-subtraction.md",
+    "continuation/verify-wilson-boundary-clock-subtraction-2026-12-19.mjs"
   ]
 }
