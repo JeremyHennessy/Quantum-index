@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T12:16:02.180Z",
-  "finished_utc": "2026-12-19T12:18:31.061Z",
-  "base_commit": "f9fcefac4cebf94fa4d5400cff6037d895d1b51b",
-  "disposition": "advance",
-  "priority": "Track A C/D1: original native winding and neutral sectors",
-  "summary": "Original one-step Wilson transfer admits a full Gauss-projected product bound in each odd winding sector. Complete finite-period marked traces retain all but explicit odd-mark plane factors. The unchanged vacuum scalar stress is entirely even and the odd-sector floor degenerates on refinement.",
-  "verification": "Exact disjoint-plane projection, positive site-Gauss averaging, cyclic kernel comparison, and 32,872 independent integer fixtures. No external priority or proof claim.",
+  "started_utc": "2026-12-19T12:29:39.636Z",
+  "finished_utc": "2026-12-19T12:31:52.859Z",
+  "base_commit": "3bcb686e9878471e4658290f1a1abd46581a7b20",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: faithful even-endpoint reduction",
+  "summary": "Bare linkwise Haar center compression nearly removes the actual Wilson vacuum and both endpoints of the complete native signed bridge, at the original period and with an explicit exponential volume factor. This falsifies bare projection as a faithful quotient, not conditioning in the actual Wilson law.",
+  "verification": "Original-law sign-pattern Hellinger estimates and orthogonal Hilbert–Schmidt quadrants; 27,154 exact geometry and signed-kernel checks with a gapped extensive control. No external review.",
   "blockers": [
-    "Actual even-sector finite-frequency source weight and retained correlated magnetic dynamics are not bounded.",
-    "The physical inverse-5/2 moment and common threshold remain open."
+    "The true correlated center-even magnetic response, its dynamical memory and source weight are not bounded.",
+    "The physical inverse-5/2 moment, subperiod frequencies and common gap remain open."
   ],
-  "next_step": "Pivot from winding sectors to the even center-projected kernel and correlate its trace-weighted responses at two separated times.",
+  "next_step": "Use the vacuum-weighted actual projected transition, testing the two-time memory defect jointly with the normalized scalar source.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-winding-marked-transfer.md",
-    "continuation/verify-wilson-winding-marked-transfer-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-haar-even-endpoint-loss.md",
+    "continuation/verify-wilson-haar-even-endpoint-loss-2026-12-19.mjs"
   ]
 }
