@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+## December 19: exact quartet orders and a prior geometric limit
+
+[Literal two-raise quartet](PAPER-II-B2-QUARTET-VALUATION-2026-12-19.md) converts the two colliding actual cuts to Veronese osculating planes; Araujo–Massarenti–Rischter Proposition 5.1 supplies the repaired plane (by equal dimension). The exact odd t-adic Smith orders survive adding the fixed third cut; the proof uses classical Gessel–Viennot minors. This is an application in one spectator singlet and does not settle full mixed-cut rank priority.
+
 ## December 18: literal-quarter characteristic restriction
 
 [Exact Frobenius triangle](PAPER-II-B2-FROBENIUS-TRIANGLE-2026-12-18.md) proves a modular kernel on admissible B.2 grades for every prime along its prime-power sequence. The invariant multiplicity is at least (2q³+6q²+7q+3)/3, with no pair-intersection boundaries for the specified triangle. The classical Frobenius/Plücker mechanism and the distinct scope of ordinary/symbolic ideal results are credited. No full eleven-cut modular claim, originality certification or readiness change.

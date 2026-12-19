@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T00:00:19.823Z",
-  "finished_utc": "2026-12-19T00:02:03.268Z",
-  "base_commit": "9884dee2396df6b816e2f47d6d3df877256cbe36",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: original Wilson plaquette reference terms",
-  "summary": "The actual four-link Wilson conditional law produces a thermal-scale reference shift when just the two outer links are redrawn. The local linear projection squared of the original thermal plaquette has uniform asymptotic lower bound 20/147, ruling out automatic even-channel inheritance for that marker.",
-  "verification": "Uniform four-link Laplace argument, exact conditional-mode derivative, projection estimate with arbitrary centre displacement, and 2037 rational matrix/regression checks.",
+  "started_utc": "2026-12-19T00:15:09.218Z",
+  "finished_utc": "2026-12-19T00:17:01.847Z",
+  "base_commit": "d3befdc665361a723e49e609beda17e3c48fa0ef",
+  "disposition": "advance",
+  "priority": "Track B B.2: actual moving char-zero grades and osculating priority",
+  "summary": "Recovered the saturated two-cut quartet plane and all odd Smith orders on a genuine two-raise spectator-singlet sector, including unchanged orders under a third fixed XY cut. Araujo–Massarenti–Rischter already imply the geometric plane limit.",
+  "verification": "Exact excess monomial grade, unique minimal valuations, positive nonintersecting path minors, 95402 integer minor/formula/grade checks and primary theorem comparison.",
   "blockers": [
-    "No bound on the full signed normalized stress source, its physical soft spectral weight, or correlations of retained mode terms at fixed physical separation."
+    "Mixed-sector full eleven-cut rank priority unresolved; unchanged normalized stress inverse moment remains unpaid."
   ],
-  "next_step": "Stop refining pair even-channel suppression. Test a genuinely signed cancellation across actual source components in the physical readout; return to the characteristic-zero mixed-power comparison in the next manuscript batch.",
+  "next_step": "Return Track A to signed cancellation with native plaquette mode/reference terms; for Track B compare central descent across coupled quartet sectors rather than claim novelty for the classical plane.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-plaquette-native-reference.md",
-    "continuation/verify-wilson-plaquette-native-reference-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-QUARTET-VALUATION-2026-12-19.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-quartet-valuation-2026-12-19.mjs"
   ]
 }

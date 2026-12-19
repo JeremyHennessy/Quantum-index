@@ -1,5 +1,7 @@
 # Readiness: B, mathematically promising but originality unresolved
 
+December 19: [quartet valuation audit](PAPER-II-B2-QUARTET-VALUATION-2026-12-19.md) identifies the plane correction as previously implied and records the exact relative orders on the physical two-raise sector. The general mixed eleven-cut proof's priority remains unresolved; readiness B and frozen text unchanged.
+
 ## December 18: literal-quarter characteristic restriction
 
 [Exact Frobenius triangle](PAPER-II-B2-FROBENIUS-TRIANGLE-2026-12-18.md) proves a modular kernel on admissible B.2 grades for every prime along its prime-power sequence. The invariant multiplicity is at least (2q³+6q²+7q+3)/3, with no pair-intersection boundaries for the specified triangle. The classical Frobenius/Plücker mechanism and the distinct scope of ordinary/symbolic ideal results are credited. No full eleven-cut modular claim, originality certification or readiness change.

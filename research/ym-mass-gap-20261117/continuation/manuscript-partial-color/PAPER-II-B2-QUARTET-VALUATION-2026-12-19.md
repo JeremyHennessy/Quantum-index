@@ -1,0 +1,42 @@
+# Exact cancellation orders for two literal B.2 cuts in a quartet degeneration
+
+2026-12-19 UTC · Track B priority and proof-dependency audit. The [assembled B.2](PAPER-II-ELEVEN-CUT-ASSEMBLED-B2-2026-12-16.md) and frozen manuscript are unchanged. This is a characteristic-zero, finite-degree result in one genuine invariant subspace, not a replacement for the eleven-cut proof.
+
+The [prime toric obstruction](PAPER-II-TORIC-INTERSECTION-PRIORITY-2026-12-16.md) showed that degenerating literal cut ranges separately loses rank. This note reconstructs **the entire missing range and all the associated cancellation orders** for two tied cuts in a specific quartet sector. It also identifies a prior theorem that already pays the geometric plane limit on this sector.
+
+## 1. An actual two-raise B.2 sector
+
+For the stated B.2 labels (n,n,n+2δ,n,n,n+2ε) on X,Y,a,b,c,d, fix the exact spectator singlet on b,c, namely [bc]^n. The three cuts Xa, Xd, XY act within this sector, with both raised labels present in the remaining quartet X,Y,a,d. They are the actual bracket powers m+δ, m+ε, m, respectively, where q=floor(n/8), m=n−q. No conclusion about the other eight cuts on this sector is implicit.
+
+Write the opposite-edge products W=[XY][ad], V=[Xa][Yd], Z=[Xd][Ya]. Choose the consistent four-column sign convention W−V+Z=0. Over C[t] use the quartet family Wt−V+Z=0, and keep the same six individual bracket variables. This is the four-point Plücker weight deformation tying V and Z and giving W an extra factor t; it is intrinsic to the chosen quartet, tensored with the spectator singlet. We do not assume that this local construction controls other weight monomials in a six-point ambient initial ideal.
+
+Here is the precise physical degree conversion. The exponent differences of each opposite-edge pair in a degree-compatible monomial are (−δ−ε, δ−ε, ε−δ), taking the first named edge of each pair as positive. Factor the unique excess monomial E, putting each excess on its respective edge. What remains is a homogeneous polynomial of degree h=n−|δ−ε| in (W,V,Z). This works over C[t] before any limit: multiplication by the quartet relation has one occurrence of each slot, so the degree shift preserves the excess differences. Hence the strand after imposing the relation is exactly E times C[t][V,W]_h using Z=V−tW.
+
+Cut Xa requires residual V-power M=m+min(δ,ε), since its excess is (δ−ε)₊, and cut Xd requires the same residual Z-power, since its excess is (ε−δ)₊. Cut XY still requires W-power m because its excess is zero. These statements use the span of monomials divisible by the actual generator in the free ring, then take its image under the relation. Equivalently, the invariant cut ranges in the t≠0 fiber are bracket times their genuine residual invariant spaces. Put d₀=h−M=q−max(δ,ε)≥0. All three ranges below are on this exact moving grade.
+
+## 2. Exact saturation, not independent initials
+
+Suppress E and [bc]^n. Let e_i=V^{h-i}W^i, 0≤i≤h. The first cut gives e_0,…,e_{d₀}. Modulo that fixed summand, the moving cut has columns j=0,…,d₀, represented by (V−tW)^M V^{d₀-j}W^j. In rows i=d₀+1,…,h its matrix entries are
+$$
+ A_{ij}=(-t)^{i-j}\binom{M}{\,i-j\,}.
+$$
+Each k×k minor is either zero or its exact monomial t-power is Σi−Σj. The smallest possible exponent is k², attained only by taking rows d₀+1,…,d₀+k and columns d₀−k+1,…,d₀. The resulting coefficient matrix has entries binom(M,k+r−s), r,s=0,…,k−1. Its determinant is positive after stripping the harmless row and column signs. For a direct path proof let starts be heights j in the chosen consecutive column set, ends heights i in the offset row set, and use M horizontal time steps each permitting either an unchanged height or an increase of one. The binomial counts paths from start j to end i. The determinant counts vertex-disjoint order-preserving ensembles by crossing-tail cancellation. Such an ensemble exists: have all k paths increase at the same k chosen times (k≤d₀+1≤M). Distinct starts ensure the paths never meet. Opposite endpoint permutations must meet because trajectories can change their relative heights only by increments of at most one. This argument is characteristic-zero and applies to every allowed raise.
+
+Thus the determinantal divisor valuations are 1²,2²,…,(d₀+1)², and the Smith exponents of the moving columns modulo the fixed cut over C[[t]] are exactly
+$$
+                    1,\ 3,\ 5,\ \ldots,\ 2d₀+1.
+$$
+The unique minimal maximal minor is at the first d₀+1 quotient rows; dividing the exterior product of the columns by t^{(d₀+1)²} gives their nonzero coordinate wedge at t=0. It follows intrinsically, in the Grassmannian, that the saturated sum specializes to **span(e₀,…,e_{2d₀+1})**. In contrast independent specialization of the two cuts gives only span(e₀,…,e_{d₀}). Exactly d₀+1 directions are lost by the independent method on this sector. The corresponding quotient of saturated by unsaturated moving columns has successive elementary divisors t¹,t³,… and total length (d₀+1)². This says more than mere flatness of the ambient quartet.
+
+If XY is added as a fixed third cut, its range consists of e_m,…,e_h and 2d₀+1<m throughout the literal family. Modding this out leaves the same unique minimizing rows for every k and the same exponents. The special fiber of the three-cut **sum** is simply span(e₀,…,e_{2d₀+1}, e_m,…,e_h), not a proof that all other subfamilies survive an ambient degeneration. Example n=16,δ=1,ε=0: h=15, M=14, d₀=1, fixed-XY starts at 14; the two lost orders are 1 and 3, and the saturated first block contains e₀,…,e₃.
+
+## 3. Exact originality boundary
+
+- [Howard–Millson–Snowden–Vakil, §2.1–2.2](https://math.stanford.edu/~vakil/files/hmsv2-121109.pdf#page=5) supplies the classical four-column straightening and noncrossing coordinates. [Speyer–Sturmfels, Theorem 3.4 proof, quartet relation (9)](https://arxiv.org/pdf/math/0304218#page=10) explains the prime toric quartet initial form. Those are input, not a new degeneration theorem.
+- The two ranges in this converted plane are exactly the affine cones of the d₀-th osculating planes at [V] and [V−tW] in the degree-h Veronese of P¹. [Araujo–Massarenti–Rischter, Proposition 5.1 and proof, PDF pp. 15–19](https://arxiv.org/pdf/1611.01674#page=15) gives flat-limit inclusion in the (2d₀+1)-st osculating plane in this same collision. The two generic cones are disjoint except zero because M>d₀, so equal dimension upgrades their inclusion to the exact plane on this quartet. **That plane is a direct corollary of prior osculating regularity**, not a new general result. The paper proves inclusion using binomial minors; it does not state this C[[t]] cokernel in these carrier degrees.
+- The coefficient positivity and available product determinant use classical nonintersecting paths; see [Gessel–Viennot, Theorem 1 and Corollary 2](https://sites.math.washington.edu/~billey/classes/561.fall.2021/past.articles/Gessel.Viennot.1985.pdf). The added check is the valuation of **every determinantal divisor** on the literal two-raise sector, including the fixed-XY quotient. This is a concrete application of classical path determinants and Smith theory, not evidence of novelty for either. The geometric limit alone does not specify those valuations (reparametrizing by t^a preserves the plane and multiplies each valuation by a).
+- Neither result supplies a degeneration simultaneously retaining the eleven-cut ranges, their intersections, and the mixed central/leaf connecting maps outside this spectator singlet. Extending the technique would require a comparison of the recovered leading modules across different quartet sectors **and** proof that adding cuts creates no new cancellations. It does not follow from the rank or flatness of each individual plane, and no such proof or priority claim is made.
+
+Classify the geometric correction as **direct consequence of established mathematics** and the exact relative valuation on this sector as a scoped quantitative application, not a principal originality claim. The separated eleven-cut construction remains a nontrivial candidate with priority unresolved. No readiness change from B, and no dynamical or mass-gap implication.
+
+[Exact fixture](verify-paper-ii-b2-quartet-valuation-2026-12-19.mjs) enumerates actual grades and small minors and independently checks positive binomial determinants against the closed factorial formula; 95,402 exact assertions. No finite-field or floating-point rank inference is used.
