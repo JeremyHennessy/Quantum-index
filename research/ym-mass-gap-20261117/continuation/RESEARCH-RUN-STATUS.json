@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T21:14:28.044Z",
-  "finished_utc": "2026-12-19T21:19:47.599Z",
-  "base_commit": "bc3ae2d7943ec5889622f39af91a8263bf4a063a",
+  "started_utc": "2026-12-19T21:29:56.741Z",
+  "finished_utc": "2026-12-19T21:32:56.921Z",
+  "base_commit": "82e1062b054c52ee4995fad70cc5bb33ac600bf7",
   "disposition": "advance",
-  "priority": "Track B B.2: exact torsion persistence under genuine invariant pair cuts",
-  "summary": "All five triple-singlet order-p classes split off along every 5- and 7-power grade after adding all fifteen genuine spin-zero pair cuts. Full coupling across active edges is essential; the relaxed ambient pair enclosure erases them.",
-  "verification": "Analytic Frobenius and four-cycle residue transport, exact BigInt coefficients and two opposite monomial-pivot orderings. No external referee review.",
+  "priority": "Track A C/D1: native scalar interface bound and cold-anchor obstruction",
+  "summary": "Two original Wilson domain durations give a quantitative scalar-shell upper test without estimating the plateau. Exactly isospectral Maxwell retains a critical cold contrast and reverses its sign with an equally long finite exterior anchor.",
+  "verification": "Analytic isolated-projection derivative and shell bound; separate exact two-variable Gaussian determinant plus 25536 rational checks. No external referee review.",
   "blockers": [
-    "The p=3 projection does not separate the witnesses. Positive cutoffs, remaining primes, and external priority are unresolved. Readiness B."
+    "No interacting improved envelope for the normalized contrast or uniform cold exterior control. Original stress inverse fifth and mass gap remain open."
   ],
-  "next_step": "Return to original normalized Wilson stress in the ordinary nonaligned complement; next manuscript batch test which true positive-cutoff channels can be admitted without losing the separator.",
+  "next_step": "Test a source-weighted estimate for the actual cold Wilson scalar with the two-domain interface, controlling the retained exterior rather than assuming finite anchors are cold.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-TRUE-PAIR-TOWERS-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-true-pair-towers-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-two-domain-interface.md",
+    "continuation/verify-wilson-two-domain-interface-2026-12-19.mjs"
   ]
 }
