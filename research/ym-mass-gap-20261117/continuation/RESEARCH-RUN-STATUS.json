@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T07:29:53.503Z",
-  "finished_utc": "2026-12-19T07:32:54.669Z",
-  "base_commit": "653d79b73f72596bfe40ee9af5812f3e7a18d292",
+  "started_utc": "2026-12-19T07:45:19.209Z",
+  "finished_utc": "2026-12-19T07:47:27.206Z",
+  "base_commit": "b3553113e433ecdace264e03c1f192c9bc547325",
   "disposition": "advance",
-  "priority": "Track A C/D1: Wilson-specific complete source form estimate with all common energies",
-  "summary": "Exact Wilson kinetic score and its normalized curvature are controlled by the full transfer logarithm at all representations. Both native relative signs have an original-period forward row bound without absolute energy cuts.",
-  "verification": "Analytic Riccati comparison and polar operator-log proof; 29,577 supplemental positive-series numerical and exact matrix checks.",
+  "priority": "Track A C/D1: vacuum-relative bound for a selected exact temporal source component",
+  "summary": "Vacuum-transforming the original Wilson transfer separates an exactly ground-annihilating edge remainder with both endpoint energy factors from the full interacting conditional temporal mean.",
+  "verification": "Analytic exact ground-edge form and band argument; 16,498 exact finite algebra and positive-transfer falsification checks.",
   "blockers": [
-    "The right side still uses the unsubtracted absolute transfer energy; no interacting vacuum-relative scalar, physical-scale bound, or inverse-fifth gain."
+    "Joint vacuum-conditioned temporal mean and spatial source remain unpaid; homogeneous constants and physical normalization not controlled."
   ],
-  "next_step": "Use connected or vacuum-relative low-band magnetic dynamics to eliminate the extensive absolute-energy debit; do not optimize a one-link constant.",
+  "next_step": "Attack the surviving connected vacuum-conditioned scalar contribution or the projected vacuum tangent; do not optimize the already-annihilated edge remainder.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-coupling-score-transfer-log.md",
-    "continuation/verify-wilson-coupling-score-transfer-log-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-vacuum-relative-edge-debit.md",
+    "continuation/verify-wilson-vacuum-relative-edge-debit-2026-12-19.mjs"
   ]
 }
