@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T17:45:28.366Z",
-  "finished_utc": "2026-12-19T17:47:10.997Z",
-  "base_commit": "9c8294d7e9e5375cb0a45bfaf74d2c8d82187c7e",
+  "started_utc": "2026-12-19T18:00:31.300Z",
+  "finished_utc": "2026-12-19T18:02:59.937Z",
+  "base_commit": "cc268766a5dc47802b5b3bcdece34784893d2b7f",
   "disposition": "advance",
-  "priority": "Track A: compare the literal Wilson temporal score to the centered kinetic log without omitting hot states",
-  "summary": "An all-spin 8(L+L²)/z bound controls the exact one-link temporal score mismatch. Polar exponential order makes its original-Gibbs row budget polynomial in true common energies without changing the path or omitting states.",
-  "verification": "Analytic Riccati sandwich and positive form transfer; 28574 exact arithmetic and 1255 independent floating Bessel checks.",
+  "priority": "Track A: test volume-uniform finite-step collective electric propagation without separating mark covariances",
+  "summary": "An exact original-Gibbs commutator cancellation bounds the collective electric Casimir first moment and a static current square uniformly in spatial volume and original integer period. The temporal score and inverse-fifth target remain open.",
+  "verification": "Analytic compact transfer and centered Duhamel identity, positive kernel derivative bound, independent direct conjugation and 9198 exact checks.",
   "blockers": [
-    "Resolved estimate only; no infrared power as physical transfer difference tends to zero, no centered-factor size or complete calibrated stress bound."
+    "Quadratic Casimir is not the exact nonpolynomial original temporal score. First moment is not the infrared gain or continuum/stress bound."
   ],
-  "next_step": "Stop optimizing Bessel coefficients. Estimate the full retained connected response with the exact calibrated mark or shift to a demonstrably different Wilson interaction mechanism.",
+  "next_step": "Try extending the finite-step cancellation to a controlled part of the exact temporal symbol or target a stronger low-window bound in a different Wilson mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-score-log-all-spin-debit.md",
-    "continuation/verify-wilson-score-log-all-spin-debit-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-native-electric-fsum.md",
+    "continuation/verify-wilson-native-electric-fsum-2026-12-19.mjs"
   ]
 }
