@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T12:29:39.636Z",
-  "finished_utc": "2026-12-19T12:31:52.859Z",
-  "base_commit": "3bcb686e9878471e4658290f1a1abd46581a7b20",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: faithful even-endpoint reduction",
-  "summary": "Bare linkwise Haar center compression nearly removes the actual Wilson vacuum and both endpoints of the complete native signed bridge, at the original period and with an explicit exponential volume factor. This falsifies bare projection as a faithful quotient, not conditioning in the actual Wilson law.",
-  "verification": "Original-law sign-pattern Hellinger estimates and orthogonal Hilbert–Schmidt quadrants; 27,154 exact geometry and signed-kernel checks with a gapped extensive control. No external review.",
+  "started_utc": "2026-12-19T12:44:55.881Z",
+  "finished_utc": "2026-12-19T12:46:48.302Z",
+  "base_commit": "4781d7d59ec251c7ad6cab068273cf112d5cf464",
+  "disposition": "advance",
+  "priority": "Track A C/D1: true vacuum-weighted center-memory comparison",
+  "summary": "The complete native signed vacuum response admits an explicit n-step projected-memory error proportional to (n+1) times source envelope squared and a two-negative-face rare-event debit. The true vacuum, gauge/winding neutrality and original mark clock are retained.",
+  "verification": "Dual exact center cochain and site-reflection chessboard derivation, conditional signed cross-form telescoping, and 35,521 exact geometry and stochastic fixture checks. No external review.",
   "blockers": [
-    "The true correlated center-even magnetic response, its dynamical memory and source weight are not bounded.",
-    "The physical inverse-5/2 moment, subperiod frequencies and common gap remain open."
+    "Global volume debit and source normalization do not guarantee the actual physical refinement path.",
+    "The interacting projected response and inverse-5/2 moment remain open."
   ],
-  "next_step": "Use the vacuum-weighted actual projected transition, testing the two-time memory defect jointly with the normalized scalar source.",
+  "next_step": "Seek a localized source-weighted rare-background comparison or a direct interacting projected-response bound, rather than refining the global count alone.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-haar-even-endpoint-loss.md",
-    "continuation/verify-wilson-haar-even-endpoint-loss-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-weighted-center-memory.md",
+    "continuation/verify-wilson-weighted-center-memory-2026-12-19.mjs"
   ]
 }
