@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T02:00:26.180Z",
-  "finished_utc": "2026-12-19T02:02:15.002Z",
-  "base_commit": "1f4e971004fc20bdd68321b315d7226e96352bf1",
+  "started_utc": "2026-12-19T02:15:07.274Z",
+  "finished_utc": "2026-12-19T02:16:42.677Z",
+  "base_commit": "658e0daec8f800065e72a824993e040fa55ba518",
   "disposition": "advance",
-  "priority": "Track B: literal full eleven-cut modular verification",
-  "summary": "Explicit boundary detector proves a cubic lower bound for Frobenius homology in the full eleven-cut family in every prime along its literal admissible power sequence.",
-  "verification": "Polynomial boundary test, independent leading monomials and 22030 exact arithmetic assertions. Originality and attribution of rank change to a particular differential remain open.",
+  "priority": "Track A C/D1: exact pointwise Wilson reversed-bridge forward debit",
+  "summary": "An original even-period Wilson bridge inequality upper-bounds complete native forward shell mass by an antisymmetric conditional endpoint score, preserving all common thermal energies. The cold total-score limit is a softened variance, not a decay estimate.",
+  "verification": "Exact original endpoint pairing, two-step signed bridge normalization and spectral transport; 3024 separate exact path checks. None bounds the Wilson score at infrared scale.",
   "blockers": [
-    "No bound on the actual Wilson low-energy normalized stress response. Characteristic-zero manuscript unchanged."
+    "No source-preserving low-shell estimate on the actual interacting endpoint score or calibrated continuum inverse fifth."
   ],
-  "next_step": "Return to Track A Wilson-specific transport of the marked neutral source. For the later Track B follow-up, isolate rank change of the pair-boundary differential before drawing a summation-rank conclusion.",
+  "next_step": "Seek a source-weighted interacting bound for the low-frequency portion of the endpoint-antisymmetric response without losing fixed physical separation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-ELEVEN-CUT-FROBENIUS-HOMOLOGY-2026-12-19.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-eleven-cut-frobenius-homology-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-reversed-bridge-forward-debit.md",
+    "continuation/verify-wilson-reversed-bridge-forward-debit-2026-12-19.mjs"
   ]
 }
