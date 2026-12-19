@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T20:30:31.129Z",
-  "finished_utc": "2026-12-19T20:32:02.154Z",
-  "base_commit": "ec31f6ad0aa5b8c741f7df112cb89ce918c5a49d",
-  "disposition": "advance",
-  "priority": "Track A C/D1: native collective center-stripe escape",
-  "summary": "An actual nine-link Wilson middle-slice perturbation beats both temporal anchors uniformly, and exponentially bounds physical low-band localization near the thin center stripe missed by all prior single-link tests.",
-  "verification": "Analytic complete Wilson bridge and spectral argument; 59615 separate integer checks of translated periodic incidence, finite angle weights and margins. No external review.",
+  "started_utc": "2026-12-19T20:44:29.021Z",
+  "finished_utc": "2026-12-19T20:46:29.180Z",
+  "base_commit": "a5f9337d0e00fd6595701c9d83108b8f8990e808",
+  "disposition": "falsified",
+  "priority": "Track B B.2: persistence after relaxed pair cuts",
+  "summary": "Exact alternating identities show that enlarged ambient pair channels erase all odd-prime triple torsion at every prime-power grade. This falsifies the coefficient relaxation strategy, not survival for actual invariant pair channels.",
+  "verification": "Analytic first-order Frobenius, integral basis lift, alternating/reversal identities, and 49992 exact polynomial checks. No external peer review.",
   "blockers": [
-    "Ordinary retained neutral collective dynamics, curved/thick configurations and the complete normalized signed source remain open; no inverse-fifth estimate or mass gap."
+    "Actual four-carrier invariant coefficient constraints, binary torsion and novelty remain open. Readiness B; no physical claim."
   ],
-  "next_step": "Investigate an original-source connected estimate on noncenter retained fields; do not repeat generic thin-stripe variants.",
+  "next_step": "Keep actual four-carrier pair invariance in the extracted quotient; return the primary next batch to the unchanged Wilson source on near-aligned fields.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-coherent-stripe-bridge.md",
-    "continuation/verify-wilson-coherent-stripe-bridge-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-AMBIENT-PAIR-ERASURE-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-ambient-pair-erasure-2026-12-19.mjs"
   ]
 }
