@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T11:45:21.980Z",
-  "finished_utc": "2026-12-19T11:48:09.240Z",
-  "base_commit": "07c5521cbb123fb98d76f6e7110141a504e9269d",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "Exact Maxwell rest test classifies finite-order local quadratic time primitives and proves a sharp order 9^-m residual, despite allowing arbitrarily retuned coefficients on every shell. No interacting rest estimate is implied.",
-  "verification": "Exact full-signed Maxwell time evolution, Legendre evaluation result, and 570 exact/rational and independent recurrence checks. No external referee.",
+  "started_utc": "2026-12-19T12:00:14.630Z",
+  "finished_utc": "2026-12-19T12:03:14.597Z",
+  "base_commit": "6f33c3c988ae8632ba521a5189d263b81fa52f43",
+  "disposition": "advance",
+  "priority": "Track B / Paper II B.2",
+  "summary": "All ten earlier order-seven classes inject after adding the literal central cut; their image contains the two order-49 bottom classes. The free-quotient central map has eleven index-seven directions and induces a rank-two nonsplit extension.",
+  "verification": "Exact ambient modulo-49 module lengths, explicit nonzero bottom witnesses, and reversed pivot replay. Uses independent prior rational rank saturation; no external review or wider originality claim.",
   "blockers": [
-    "Interacting non-Abelian absolute rest score under the physical limit.",
-    "Physical scalar inverse-5/2, spectral threshold and dense state coverage are open."
+    "Explicit closed polynomial relations and behavior at other grades.",
+    "Theorem-level priority audit remains incomplete; Track A physical infrared bound and mass gap remain open."
   ],
-  "next_step": "Do not optimize generic local counterterms or spatial tapering. Investigate an interacting-only effect or a nonlocal but quantitatively controlled primitive with independently established physical normalization.",
+  "next_step": "Resume Track A's interacting rest mechanism; for Track B derive sparse literal bracket relations representing the two witnessed extensions.",
   "evidence_paths": [
-    "continuation/2026-12-19-maxwell-local-time-primitive.md",
-    "continuation/verify-maxwell-local-time-primitive-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-CENTRAL-CUT-EXTENSION-2026-12-19.md",
+    "continuation/verify-paper-ii-b2-central-cut-extension-2026-12-19.mjs"
   ]
 }
