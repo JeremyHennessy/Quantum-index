@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "started_utc": "2026-12-19T15:45:11.351Z",
-  "finished_utc": "2026-12-19T15:47:56.785Z",
-  "base_commit": "d29ce25c977720701762a1dec217bb23d46c12c9",
+  "started_utc": "2026-12-19T16:00:32.768Z",
+  "finished_utc": "2026-12-19T16:02:42.396Z",
+  "base_commit": "ada65959cca147db40aa579726acf534f04d7a53",
   "disposition": "advance",
-  "priority": "Track B: all-pair localized Smith classification and theorem-level priority audit",
-  "summary": "All fifteen pair cuts leave 74 free, five order-7 and ten order-49 factors over Z localized at 7 in balanced grade n=8. The named toric monomial powers instead leave 179 free and cannot replace the literal image.",
-  "verification": "495 literal generator expansions in unimodular target coordinates; exact rational fraction-free rank 295; unit-stage valuation counts 280,5,10,0 independently replayed on reversed transpose; field rank 280 at 7 and 295 at 11,101,103. Compare Bruns–Conca and Robinson–Swanson theorem scopes.",
+  "priority": "Track A C/D1: retain true light energies and pay the energy-dependent high-spin source",
+  "summary": "Actual compact Wilson patch Schur complement gives multiplicative low physical counting, no additive gap error. Exact eliminated-component expansion pays the inverse fifth of its energy dependence after retaining the first three dressed terms.",
+  "verification": "Analytic domain-preserving Schur congruence and closed spectral-calculus remainder; 57,728 independent rational bounded-block algebra checks. Ordered fixed-regulator vacuum; not a full rest or fixed-period estimate.",
   "blockers": [
-    "Full literature priority, independent referee and all triple cuts remain open; manuscript readiness B.",
-    "Interacting physical scalar source, inverse-5/2 and mass gap remain open."
+    "Joint retained source, connected rest summation, high common thermal energies and isotropic physical normalization remain open.",
+    "Manuscript readiness B."
   ],
-  "next_step": "Return to Track A's normalized interacting connected source; do not spend further cycles on clock retuning. For Track B, do not transfer the full-pair classification to mixed cuts without a new image check.",
+  "next_step": "Seek a genuinely interacting cancellation or upper estimate in the retained joint source, not stronger hard cutoffs or clock retuning.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-SMITH-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-full-pair-smith-2026-12-19.mjs"
+    "continuation/2026-12-19-wilson-static-schur-source.md",
+    "continuation/verify-wilson-static-schur-source-2026-12-19.mjs"
   ]
 }
