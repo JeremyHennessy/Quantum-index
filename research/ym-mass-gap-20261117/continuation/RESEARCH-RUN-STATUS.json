@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T04:29:54.578Z",
-  "finished_utc": "2026-12-19T04:32:02.942Z",
-  "base_commit": "af51fdb1e63f268de7a10826f16c69d0976ac0cd",
-  "disposition": "advance",
-  "priority": "Track B: modular summation-rank attribution; Track A unchanged",
-  "summary": "Constructed 14q independent invariant degree-one classes with four-active residue detectors; proves the literal summation rank itself drops in the first three residual grades.",
-  "verification": "Characteristic-free Plücker identity, residue boundary separation, unit leading term, exact pair-loss comparison, and 7384 exact graph, truncation and rank arithmetic checks.",
+  "started_utc": "2026-12-19T04:45:30.099Z",
+  "finished_utc": "2026-12-19T04:47:15.382Z",
+  "base_commit": "ddce2c180f804eed080383644fd58bd031f456d7",
+  "disposition": "falsified",
+  "priority": "Track A D1: relative conservation subtraction at nonzero physical momentum",
+  "summary": "The exact free transverse two-photon spectral matrix falsifies uniform relative replacement of the full moving signed source by the magnetic proxy; its excess is quartic in a strict subcone and unbounded at the light cone.",
+  "verification": "Explicit transverse cross term, exact two-body quartic integral, 1998 integer tensor checks and 4300 exact shell checks.",
   "blockers": [
-    "No asymptotic modular summation-rank loss or exact rank formula yet.",
-    "No advance to the physical signed trace moment on this manuscript-focused pass."
+    "The interacting Wilson first-moment Ward bound still does not provide the required complete physically normalized infrared estimate.",
+    "No evidence for a physical threshold or weaker inverse moment from this free comparator."
   ],
-  "next_step": "Resume the interacting low-momentum signed-source estimate; for the manuscript enlarge or bound the quartet residual image outside the pure-product sector.",
+  "next_step": "Pivot from free kinematic normalization to an interacting signed low spectral bound using retained source/transfer dynamics; continue the existing manuscript rank investigation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FOUR-ACTIVE-RESIDUE-RANK-LOSS-2026-12-19.md",
-    "continuation/verify-paper-ii-b2-four-active-residue-rank-loss-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-moving-energy-contamination.md",
+    "continuation/verify-maxwell-moving-energy-contamination-2026-12-19.mjs"
   ]
 }
