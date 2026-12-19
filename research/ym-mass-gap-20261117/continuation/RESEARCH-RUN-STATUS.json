@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-19T06:59:50.715Z",
-  "finished_utc": "2026-12-19T07:01:10.993Z",
-  "base_commit": "054710a1c34eb7d06741dfbda4259177c175bb0b",
-  "disposition": "advance",
-  "priority": "Track A C/D1: bind surviving exterior contrast to the original signed Wilson mark",
-  "summary": "Exact separated Wilson marker identity and uniform local relative exterior replacement bound, retaining both cross terms and temporal placement. No long-distance bound.",
-  "verification": "Exact compact conditional rotor and plaquette incidence algebra; 39,736 finite arithmetic/numerical checks.",
+  "started_utc": "2026-12-19T07:15:33.616Z",
+  "finished_utc": "2026-12-19T07:17:35.744Z",
+  "base_commit": "1bb9023313b51c99aba82234ae94b9f81f14c3b9",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: signed cross-orientation exterior cancellation",
+  "summary": "Exact all-orientation Maxwell rest Gram and finite-step weight ratio: the geometric anisotropy clock cancels at leading order but the scalar exterior channel retains the inverse-fifth logarithm.",
+  "verification": "Separate angular Dirichlet and lattice transverse Gaussian derivations; 7,273 exact arithmetic checks with covariance matrix, rotation and time placement.",
   "blockers": [
-    "Actual signed exterior cross-orientation covariance and physical calibration remain unpaid."
+    "Unchanged interacting scalar source normalization and connected low-frequency exterior covariance remain open."
   ],
-  "next_step": "Test a Wilson-specific joint cross-orientation decay/cancellation with explicit normalized remainder; do not use one sector or conditional variance alone.",
+  "next_step": "Seek an interacting marked conservation or neutral-transition estimate at fixed physical resolution; do not infer scalar suppression from the energy direction.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-signed-exterior-marker-comparison.md",
-    "continuation/verify-wilson-signed-exterior-marker-comparison-2026-12-19.mjs"
+    "continuation/2026-12-19-maxwell-signed-exterior-rest-gram.md",
+    "continuation/verify-maxwell-signed-exterior-rest-gram-2026-12-19.mjs"
   ]
 }
