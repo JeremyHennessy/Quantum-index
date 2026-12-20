@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T06:29:36.307Z",
-  "finished_utc": "2026-12-20T06:30:44.364Z",
-  "base_commit": "36a45fcc2e8e4903b94895a84cf603df584d553e",
-  "disposition": "falsified",
-  "priority": "A / C–D1: high common-energy crossings and electric averaging",
-  "summary": "Actual Gauss-invariant high-spin Wilson crossings recur at arbitrarily weak electric coupling. Positive-density electric averaging at any fixed member of the sequence still has a divergent weak-magnetic inverse fifth.",
-  "verification": "Uniform Laplace argument for Bessel ratios and derivatives, full-block detuning with unchanged signed mark; 4,107 exact checks of radical brackets and carrier weights.",
+  "started_utc": "2026-12-20T06:45:09.397Z",
+  "finished_utc": "2026-12-20T06:46:40.337Z",
+  "base_commit": "5d7eeb1275b4abb7173e775f53d6f86f91c24ff8",
+  "disposition": "advance",
+  "priority": "B / literal integral pair powers and prior matching straightening",
+  "summary": "A capacitated marked matching factor proves degreewise equality of every literal equal-degree pair cut with an ordinary matching ideal power over the integers, extending the single-plane six-point characteristic-zero proof.",
+  "verification": "Integral Plücker and max-flow proof using precisely attributed Kempe/HMSV inputs; 2,782 replayed graphs, 323,844 assertions.",
   "blockers": [
-    "Actual finite-magnetic physical running path, volume and period uniformity, normalized inverse fifth and gap remain open."
+    "No new mixed-power rank or torsion computation. Standalone contribution priority unresolved; readiness B unchanged.",
+    "Track A physical moment and mass gap remain open."
   ],
-  "next_step": "Pivot from perturbative isolated bands to finite-magnetic connected source estimates in the actual law.",
+  "next_step": "Use the exact integral translation to compare mixed labelled ideal ranks and torsion rather than ambient or projective saturation results.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-weak-electric-resonance-sequence.md",
-    "continuation/verify-wilson-weak-electric-resonance-sequence-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-INTEGRAL-MARKED-KEMPE-FACTOR-2026-12-20.md",
+    "continuation/verify-paper-ii-integral-marked-kempe-factor-2026-12-20.mjs"
   ]
 }
