@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T23:30:48.466Z",
-  "finished_utc": "2026-12-20T23:32:45.806Z",
-  "base_commit": "85e03d51ee06a6137a1b164f7b2991c430b77681",
-  "disposition": "advance",
-  "priority": "Track B: actual literal mixed-cut classes at fixed triadic residual +2",
-  "summary": "Second invariant transvectants descend through every literal cut at large triadic scale. An invertible disjoint-matching evaluation separates fifteen minimal matching-square generators of the named span, each nonzero and killed by nine.",
-  "verification": "Analytic mod-81 descent and mask separation with pinned equal-degree functional; 1801 exact Gram and rank assertions. No physical spectrum or worldwide priority inference.",
+  "started_utc": "2026-12-20T23:44:38.823Z",
+  "finished_utc": "2026-12-20T23:46:30.846Z",
+  "base_commit": "30d1e65c62cb3d4127a30b262c1db8aa5b12939e",
+  "disposition": "falsified",
+  "priority": "C/D1: shifted multiscale conditional sweeps and retained normalized neutral modes",
+  "summary": "Exact signed two-source ledger for arbitrary original-law conditional projections. Shifted Maxwell tilings retain a gauge-invariant low-band quadratic signal at relative debit bounded by the squared physical width budget; local equilibration and collar overlap alone cannot supply physical-scale contraction.",
+  "verification": "Analytic noncommuting telescoping, exact Dirichlet and second-chaos comparison; 16018 exact replay assertions; massive Gaussian comparison also retains its low band. No actual Wilson infrared estimate.",
   "blockers": [
-    "Exact order-three versus order-nine distribution at +2, proportional residual and complete quotient",
-    "Track A physical covariance, missing stress inverse moment and common threshold"
+    "Connected physical transfer of the original normalized signed Wilson stress, including exterior means and common thermal energies",
+    "Missing inverse-5/2 stress moment, dense-family threshold and continuum existence"
   ],
-  "next_step": "Return to the physical-scale connected signed source; Track B next needs a proportional residual or order-nine detector rather than another small fixed-degree recount.",
+  "next_step": "Pivot from shifted microscopic block sweeps to a Wilson-specific comparison coupling the actual retained predictors on physical shells.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-SQUARED-RESIDUAL-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-triadic-squared-residual-2026-12-20.mjs"
+    "continuation/2026-12-20-shifted-scale-retained-neutral-obstruction.md",
+    "continuation/verify-shifted-scale-retained-neutral-obstruction-2026-12-20.mjs"
   ]
 }
