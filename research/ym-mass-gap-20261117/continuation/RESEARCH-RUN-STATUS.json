@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T09:00:04.589Z",
-  "finished_utc": "2026-12-20T09:01:30.082Z",
-  "base_commit": "a490214e93eae05321d4e32eb3791e9ccc0ac282",
+  "started_utc": "2026-12-20T09:15:35.057Z",
+  "finished_utc": "2026-12-20T09:16:51.599Z",
+  "base_commit": "59c7dfa8cd51a450eb800213930820b8c5bbc881",
   "disposition": "advance",
-  "priority": "D1 actual Wilson signed center covariance on frustrated affine fibers",
-  "summary": "Conditioning on replica intersection and disagreement gives an exact signed null-cycle character formula on every SO(3) background. The original conditional variance is bounded source-wise by the minimum supported null-cycle size, rather than the full connected union.",
-  "verification": "101376 exact affine-weight and covariance checks; direct orbit/partition check, massive disagreement with singleton classes, and disconnected paired wrapping test proved analytically.",
+  "priority": "D1 actual source-weighted conditional center covariance",
+  "summary": "A cross-component affine center covariance requires both marked components to wrap; a rank-six character constraint reduces the ambient conditional winding cost to two anchored area factors, and gives a logarithmic topology prefactor for row sums.",
+  "verification": "1641941 exact checks; actual Wilson joint occupation bound reused without replica independence.",
   "blockers": [
-    "Actual Wilson probability and signed source weight of large forced classes is not yet bounded.",
-    "Ambient covariance of retained SO(3) means and the physical spatial inverse moment remain open."
+    "Retained signed SO(3) mean covariance and the original physical inverse moment remain open."
   ],
-  "next_step": "Estimate the source-weighted minimal-cycle or forced-class event under the actual Wilson law, and separately attack the undifferenced adjoint conditional means; never use the center-conditional result as ambient decay.",
+  "next_step": "Pivot from center wrapping estimates to an interacting bound for the complete retained signed SO(3) means at physical separation.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-affine-center-covariance.md",
-    "continuation/verify-wilson-affine-center-covariance-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-two-wrapping-debit.md",
+    "continuation/verify-wilson-two-wrapping-debit-2026-12-20.mjs"
   ]
 }
