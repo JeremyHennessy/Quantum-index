@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T23:59:41.966Z",
-  "finished_utc": "2026-12-20T00:01:19.989Z",
-  "base_commit": "af1df6fa0f952bf41fd38f02612c889622ce454f",
-  "disposition": "advance",
-  "priority": "Track B original-step marked Wilson deletion: theorem-level comparison",
-  "summary": "Verified bounds of Tomboulis–Yaffe and fusion charge precedents; a full compact comparator proves relative marked information is not implied by arbitrarily close pointwise kernels and identical unmarked traces.",
-  "verification": "Read original Appendix III and fusion Sections 5.1/5.5; analytic compact comparator with a common positive infinite tail, 5,787 exact Laurent-weight and dyadic checks.",
+  "started_utc": "2026-12-20T00:15:25.540Z",
+  "finished_utc": "2026-12-20T00:16:44.619Z",
+  "base_commit": "9287609e6f249630c49a41c210ead5ed671525af",
+  "disposition": "falsified",
+  "priority": "Track A C/D1 axial screening of the actual signed source",
+  "summary": "A strictly positive, finite-range, hypercubic Gaussian comparator screens every orthogonal time character at the same axial rate. Exact signed native five-duration test does not cancel the surviving spatial term.",
+  "verification": "Analytic tensor precision, Mehler transfer through each axis, and 61,320 exact rational covariance and detector checks.",
   "blockers": [
-    "Full originality not established; readiness B unchanged.",
-    "No new estimate for the original interacting infrared stress signal."
+    "Actual Wilson joint signed propagation and the original normalized absolute stress moment remain unproved."
   ],
-  "next_step": "Compare sector-specific operator-form prior results; return primary attention to unchanged physical stress and axial retained dynamics.",
+  "next_step": "Work on Wilson-specific source dynamics; do not use temporal character labels and hypercubic symmetry alone as a spatial screening estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-POINTWISE-TRANSFER-PRIORITY-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-pointwise-transfer-priority-2026-12-20.mjs"
+    "continuation/2026-12-20-hypercubic-spatial-screening-countertest.md",
+    "continuation/verify-hypercubic-spatial-screening-countertest-2026-12-20.mjs"
   ]
 }
