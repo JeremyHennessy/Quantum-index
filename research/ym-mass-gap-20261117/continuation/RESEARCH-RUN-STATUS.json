@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T22:30:50.741Z",
-  "finished_utc": "2026-12-20T22:32:42.638Z",
-  "base_commit": "910ebb4d73c4f009deead2c684ca5ecf43fef514",
+  "started_utc": "2026-12-20T22:45:07.409Z",
+  "finished_utc": "2026-12-20T22:47:00.499Z",
+  "base_commit": "70f0c43940f00332c0a66cf6ceb58553fab13b8a",
   "disposition": "advance",
-  "priority": "Track B: fixed-register truncation comparison at the original Wilson kinetic period",
-  "summary": "For a crossed soft window of rank r in an exact physical fixed-link block of dimension d, the diagonal hard cutoff error is at least 1−r/d and arbitrary diagonal coefficients err by at least (1−r/d)^2/2; exact rank-one extrema. The original kinetic period preserves the relative norm discrepancy.",
-  "verification": "Primary point-splitting/recoupling citations, analytic proof and 147725 exact factorial and weight checks; internal only, no physical low-energy or priority inference.",
+  "priority": "C/D1: nearly complete Wilson curvature retention without raw-holonomy reconstruction",
+  "summary": "A fixed quota of genuinely hidden links per winding line gives uniform raw Haar mixing after dense exact coarsened retention, and inverse joint inclusion weights recover original signed two-marker products at unchanged normalization. The hidden quota order is necessary for fine worst-case comparison.",
+  "verification": "Analytic original Wilson conditioning and finite-mask identities; 11804 exact assertions. No Wilson simulation, physical low-energy weight, or priority claim.",
   "blockers": [
-    "Interacting full Wilson signed-source and low physical band comparison; global originality not established",
-    "Track A absolute normalized low stress weight, dense threshold and continuum limit"
+    "Mutual covariance of continuous retained markers at fixed physical separation",
+    "Physical scalar inverse moment and dense common mass gap"
   ],
-  "next_step": "Return to Track A with a specified coarser curvature retention and direct normalized signed-source control; do not substitute a fixed register or raw holonomy randomization.",
+  "next_step": "Do not optimize raw holonomy further without a bridge. Pivot to a continuous signed-field propagation or collective-response bound on the retained covariance.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SPLIT-TREE-SAME-CLOCK-RESOLUTION-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-paper-i-split-tree-same-clock-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-fixed-quota-ribbon-retention.md",
+    "continuation/verify-wilson-fixed-quota-ribbon-retention-2026-12-20.mjs"
   ]
 }
