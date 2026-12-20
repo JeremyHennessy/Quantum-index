@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T10:14:31.711Z",
-  "finished_utc": "2026-12-20T10:16:25.622Z",
-  "base_commit": "8df018313850f6de3c0e4b89e42cb6695b08f771",
+  "started_utc": "2026-12-20T10:29:55.981Z",
+  "finished_utc": "2026-12-20T10:31:11.160Z",
+  "base_commit": "442b4259fd87977cdfe8ae29d5128ac31d157b6e",
   "disposition": "advance",
-  "priority": "Track A native dynamical escape from coherent compact Wilson sign defects",
-  "summary": "A long native slab switch converts a prescribed collective spatial sign gain into an exact killed-transfer norm and low physical band bound, covering a coherent double stripe missed by the previous one-link criteria.",
-  "verification": "27193 exact slab-switch checks; analytic original-step bridge kernel domination, positivity and physical spectral projection.",
+  "priority": "Track A actual low-band concentration for families of coherent center defects",
+  "summary": "Proved product native slab costs and exponential count moments in every low physical state for disjoint changing plaquettes, and bounded unknown-location large connected contours and translated double walls by explicit entropy.",
+  "verification": "11557 exact multi-defect checks; native spectral union/probability identities and deterministic animal enumeration.",
   "blockers": [
-    "No control of adapted/overlapping sign profiles without entropy, nor of adjoint modes stable under center shifts.",
-    "No frequency-weighted bound for the unchanged complete scalar response or dense physical threshold."
+    "Near-degenerate signed lift pairs and dominant adjoint dynamics are not excluded.",
+    "Complete signed normalized inverse moment and dense physical threshold remain open."
   ],
-  "next_step": "Test whether low-band center-fiber ambiguities admit a small family of genuinely energy-improving slab shifts, keeping the surviving adjoint component distinct.",
+  "next_step": "Investigate actually source-bright near-degenerate lifts or retained common-energy propagation without presuming positive static gain.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-coherent-center-slab-escape.md",
-    "continuation/verify-wilson-coherent-center-slab-escape-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-multiple-defect-low-band-count.md",
+    "continuation/verify-wilson-multiple-defect-low-band-count-2026-12-20.mjs"
   ]
 }
