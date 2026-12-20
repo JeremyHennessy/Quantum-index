@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T18:45:57.193Z",
-  "finished_utc": "2026-12-20T18:48:22.902Z",
-  "base_commit": "de89b1a51d5a074946fc91949cf57353b45b3254",
+  "started_utc": "2026-12-20T18:59:28.303Z",
+  "finished_utc": "2026-12-20T19:02:03.267Z",
+  "base_commit": "df2f1a8e08bfa084f3bf89e824e28d8a8ccb8552",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1: actual native electric connected exterior Gauss contribution",
-  "summary": "Two-copy occupied-cluster swapping proves two-region trace-norm clustering in the full original electric Gauss Gibbs state; pays all disjoint equal-time exterior repeated-plaquette covariances at the native reference.",
-  "verification": "Exact Peter–Weyl mixture, compatible-component deletion and a color involution; 1248665 independent finite weighted and quantum density assertions, including two-copy relay and within-component coherence.",
+  "priority": "Track A A2/C/D1: complete original-step second magnetic cooling derivative",
+  "summary": "Combined the existing time-separated exterior switch with new near-insertion longest-seam and hybrid-heat bounds. The full second magnetic derivative of a bounded local observable cools exponentially at fixed native coupling, uniformly in spatial volume.",
+  "verification": "Analytic physical trace and normalized clock argument, local hybrid component deletion and finite-volume analytic ground-state identification. 19199 exact internal replay assertions including both-excited transitions.",
   "blockers": [
-    "No bound on positive-time repeated-plaquette marked histories at the native reference.",
-    "Nonzero magnetic strength, fixed physical normalization, inverse fifth, continuum and dense common threshold unpaid."
+    "No Cauchy or linked control for the complete finite-magnetic signed stress.",
+    "No physical weak-isotropic calibration, inverse fifth, continuum limit or dense common threshold."
   ],
-  "next_step": "Test the separated repeated-plaquette marked trace with its original imaginary-time weights and all common electric energies; do not extrapolate static clustering to interacting propagation.",
+  "next_step": "Pivot from Taylor orders to finite-magnetic original signed-source control. Use actual normalized interacting comparison; do not extrapolate from the full quadratic derivative.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-electric-gauss-two-copy-clustering.md",
-    "continuation/verify-wilson-electric-gauss-two-copy-clustering-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-complete-second-magnetic-local-cooling.md",
+    "continuation/verify-wilson-complete-second-magnetic-local-cooling-2026-12-20.mjs"
   ]
 }

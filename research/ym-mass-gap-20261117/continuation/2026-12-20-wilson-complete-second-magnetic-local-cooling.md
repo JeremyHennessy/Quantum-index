@@ -1,0 +1,49 @@
+# Full second magnetic cooling derivative by a longest native seam
+
+Track A A2/C/D1 · base `df2f1a8e08bfa084f3bf89e824e28d8a8ccb8552`. The [existing exterior marked switch](2026-12-20-wilson-second-magnetic-exterior-switch.md) already controls separated repeated insertions away from an observable; it explicitly leaves coefficients with **both insertions near the observable** open. The new longest-seam estimate pays those coefficients without a global heat-trace assumption and yields the complete quadratic native Gibbs-to-vacuum derivative for arbitrary bounded local observables. This is not a finite-magnetic Taylor remainder or a stress spectral estimate.
+
+## 1. Actual model and quantitative statement
+
+Use the [native electric reference](2026-12-20-wilson-electric-gauss-local-cooling.md) on the even spatial torus, the genuine physical T(s)=exp(sV/2)K exp(sV/2), V=Σ_p V_p, ∥V_p∥≤2. Single-plaquette parameters may also be varied independently. Let ω_N,s and ω_∞,s be the exact normalized N-step Gauss Gibbs and vacuum states. Let A be bounded self-adjoint on links F. Gauge twirling first preserves F and does not enlarge its norm. Write A°=A−ω_∞,0(A)I. Denote τ=sup_(j≥1)t_j<1, r=τ⁴, q_l=Σ_(j≥1)(j+1)²t_j^l. Set J=floor(N/3)≥1, f=|F|+8, and
+
+    S(x)=100³ x⁴/(1−100x),    u_N=2q_N+q_N²,
+    H_r(J)=r^J[(J+1)/(1−r)+r/(1−r)²].
+
+For q_J sufficiently small and 100u_N≤1/2, the complete homogeneous comparison satisfies
+
+    |∂²_s [ω_N,s(A)−ω_∞,s(A)] at s=0|
+      ≤ C ||A|| |F|² [N²(e^(f S(q_J))−1+|F| S(q_N))
+                       + f S(q_N)/(1−r)² + H_r(J)]
+        + C N² ||A|| |F| u_N.                              (1)
+
+C is absolute on the stated tori. In particular the full second derivative cools exponentially for fixed β,F independently of spatial volume, since q_J decreases exponentially at fixed β. No cutoff on the common exterior energies is used. The formulation quantifies even when the normalized full heat trace is large. The factor multiplying H_r counts no spatial volume.
+
+## 2. Trace only the long local seam at reduced duration
+
+Fix two plaquettes p,p′ whose vertex sets meet the vertices of F, including p=p′. Let U=F∪links(p)∪links(p′). Label the normalized electric one-link factors by U and Uᶜ, keeping Gauss projection on every trace. Let P_U project onto trivial labels on all U links and Q_U=1−P_U. A product-rule term has three cyclic clock intervals a,b,c≥0 with a+b+c=N, between the two plaquettes and A°. Choose a deterministic longest interval l≥J. Because the three marks act only on U, combine *all outside heat factors* into K_(Uᶜ)^N. Rotate the trace so the l seam is first, split it by P_U+Q_U, and note that all powers and projections commute with Gauss.
+
+On the Q_U part, the other two local kinetic factors are contractions and the three marks have bounded norm. The trace inequality |Tr(DC)|≤∥C∥ Tr(D) for D≥0 gives the bound ∥A°∥∥V_p∥∥V_p′∥ times
+
+    Tr_phys[K_(Uᶜ)^N K_U^l Q_U] / Tr_phys K^N.               (2)
+
+It is essential that (2) shortens the heat only on the marked local union, not on every spectator. It uses no inverse heat operator and does not assume that the positive energy differences and the common energies are comparable.
+
+To bound (2), sum the exact Peter–Weyl Gauss trace by nontrivial link components with at least one occupied link of U. For any compatible collection touching U, delete their vertices. All remaining U links are trivial on the term “exactly this collection touches U,” so the remaining trace is bounded by the **original** Tr_phys K^N, via zero extension; outside U the exponents stay N. Each removed component of k edges has total weight at most q_l^k, by the ambient carrier dimension bound with true vertex intertwiner multiplicities and q_N≤q_l. The sum over possible components touching U is ≤|U|S(q_l): every component has at least four links and at most 100^(k−1) choices per root. Dropping compatibility only increases the sum over collections of k distinct components by at most the k-th power of that sum divided by k!. The Q_U condition means at least one component, hence (2) is ≤exp(|U|S(q_J))−1. This estimate includes all all-label states and does not assume an independent spectral occupation law.
+
+## 3. Vacuum part of the same clock and convergence of the normalized coefficient
+
+On the P_U part, the two remaining intervals, say i,j, occur inside a genuine local vacuum matrix element with the three marks in cyclic order. Compression onto the rank-one local constant leaves an exterior scalar; therefore the original normalized exterior factor is exactly `p_N(U)=Tr(K^N P_U)/Tr K^N`. By [electric local cooling](2026-12-20-wilson-electric-gauss-local-cooling.md), its deficit is at most |U|S(q_N). Both remaining local K powers can be replaced by their vacuum complements in the local matrix element: inserting a second vacuum projector would isolate one of the three vacuum-centered marks. Each V_p is vacuum-centered by a link center sign; A° is centered by construction. These vectors, considered with the constant on the exterior, are physical. Every nontrivial physical label assignment in any spatial support contains at least four nontrivial links, so the complement powers on these matrix elements have norms ≤r^i,r^j. Thus the vacuum term is bounded by `∥A°∥∥V_p∥∥V_p′∥ r^(i+j)`, also when one interval is zero.
+
+The product rule uses weights α₀=α_N=1/2 and α_k=1 otherwise. Ordered point pairs of seams have total weight N². When both hits are at the same seam the plaquette multiplications commute, and that point pair is counted once. For each choice of longest interval and each ordering, when i+j<J there is a unique such long interval and the coefficient α_k α_l in the original seam coordinates is independent of N once the shape fits: only contact with either end of the clock gives a half factor. More explicitly, with seam labels k,l the endpoints are determined by the first and third gaps being zero; if the middle gap is zero there is one coincident parameter pair, not two orientations. There are at most six oriented placements per pair (i,j). The resulting infinite-length vacuum sum is absolutely convergent. Its difference from the full-P local vacuum sum at length N is bounded by C∥A∥H_r(J), including all ties for longest seam because they lie outside i+j<J. The factor p_N(U) adds ≤C∥A∥ |U|S(q_N)/(1−r)².
+
+The derivative of the electric normalization with respect to each single magnetic parameter vanishes by a link center sign. In the second derivative of ω_N,s(A°), the normalization subtraction is ω_N,0(A°) times the normalized two-mark derivative of the denominator. The first factor is ≤C∥A∥ |F|S(q_N) by actual local cooling. Each denominator term is bounded in its full normalized trace by ∥V_p∥∥V_p′∥ using Schatten Hölder with durations summing to N (operator norm for zero durations). Thus its error per pair is ≤C∥A∥N² |F|S(q_N). This subtraction is not ignored even for near repeated plaquettes.
+
+At each finite volume, the N→∞ limit of the normalized derivatives is the vacuum derivative. To justify it without interchanging a volume limit, continue T(s) to complex local parameters in a small polydisc around zero. The simple isolated eigenvalue and rank-one Riesz projector are analytic there. Since at zero the complement of T/λ₀ is a contraction of norm <1, shrink the polydisc to keep its norm below a fixed number less than one; its trace norm is bounded on that finite box. Consequently the normalized trace with a bounded mark converges to the Riesz expectation uniformly there, and Cauchy's formula gives derivative convergence. This identifies the absolutely convergent coefficient just obtained with the actual finite-volume vacuum derivative. The subsequent estimates on that coefficient, not the auxiliary analytic polydisc, are uniform in volume.
+
+## 4. Complete homogeneous sum and limits
+
+There are ≤C|F|² ordered pairs with both plaquettes incident to S_F. Combine their near estimates. For all others use the previously established [separated exterior marked switch](2026-12-20-wilson-second-magnetic-exterior-switch.md): distinct exterior pairs vanish by link center signs, while the repeated exterior pairs have a summable length-dependent tail O(N²∥A∥ |F|u_N) and zero corresponding vacuum coefficient. This gives (1). The full second derivative for bounded marks is now paid; the [two-region static result](2026-12-20-wilson-electric-gauss-two-copy-clustering.md) remains useful for joint reduced densities but is not a substitute for the time-separated exterior switch.
+
+This comparison is for bounded local A, at s=0, on the native clock. It is distinct from the existing [finite magnetic positive bridge](2026-12-20-wilson-block-bridge-finite-magnetic-cooling.md), which gives clustering of bounded multiplication marks on a restricted anisotropic interval. A volume-independent *real* estimate for those marks is not by itself a Cauchy estimate for this local density derivative. The largest-seam argument pays the full coefficient without assuming global cooling; it does not justify summing an all-orders magnetic response. Higher orders must handle subclusters without vacuum-centering at every remaining seam. The local support and activation scales deteriorate in the target weak-isotropic limit. Maxwell, log-soft, hidden neutral weight and coherent source contributions are not resolved. Next pivot to a quantitative linked control of finite-s signed source response, not a list of higher Taylor coefficients at s=0.
+
+[Independent fixture](verify-wilson-complete-second-magnetic-local-cooling-2026-12-20.mjs): 19,199 exact bivariate product-rule, native clock, longest-seam, finite-series and hybrid deletion checks. The fixture includes two commuting magnetic marks that fail to commute with K, a genuinely both-excited contribution and independent spectators. No external review or physical threshold claim.
