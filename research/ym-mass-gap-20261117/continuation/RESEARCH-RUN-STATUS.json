@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T07:44:24.264Z",
-  "finished_utc": "2026-12-20T07:45:32.143Z",
-  "base_commit": "dc161de05f5e48f3d37589c065cb25dfc470e827",
+  "started_utc": "2026-12-20T07:59:38.322Z",
+  "finished_utc": "2026-12-20T08:00:50.033Z",
+  "base_commit": "019ce6ce903ef57684fef85e9e4beb3ceb744da9",
   "disposition": "advance",
-  "priority": "D1 exact native midpoint source under time refinement",
-  "summary": "The all-label electric derivative is dominated by the original electric defect. The exact moving-vacuum equation then proves norm convergence of the complete signed source and convergence of its native midpoint inverse fifth with a bounded-energy cutoff.",
-  "verification": "176515 exact checks; analytic checks of boundary terms, moving vacuum, norm-resolvent spectral calculus and exact midpoint normalization.",
+  "priority": "D1 full native midpoint vacuum stress under time refinement",
+  "summary": "An all-spin electric estimate and the retained K smoothing in the exact native vacuum equation identify the whole midpoint vector in norm. Its total mass and uncut inverse fifth pass time refinement in the strong-electric vacuum regime.",
+  "verification": "39994 exact arithmetic checks; analytic checks of magnetic label shifts, closed inverse-square-root domain, polar normalization and exact midpoint clock.",
   "blockers": [
-    "Small magnetic coupling and fixed spatial spacing only",
-    "No ultraviolet uniform-integrability claim for the raw uncut finite-step midpoint factor",
-    "Physical running coupling, full thermal soft response, dense continuum threshold and null exclusion remain open."
+    "Small magnetic coupling at fixed spatial spacing; no jointly uniform spatial refinement.",
+    "Physical running coupling, finite-period low-frequency response, dense continuum threshold and null exclusion remain open."
   ],
-  "next_step": "Seek a Wilson-specific connected gain at physical spatial scales; do not optimize the small strong-electric interval or infer physical decay from this source identification.",
+  "next_step": "Use the completed vacuum source identification as fixed-regulator input; pivot to a distinct Wilson-specific connected mechanism on the physical spatial path, not more cutoff or small-coupling optimizations.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-native-midpoint-time-limit.md",
-    "continuation/verify-wilson-native-midpoint-time-limit-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-native-full-midpoint-time-limit.md",
+    "continuation/verify-wilson-native-full-midpoint-time-limit-2026-12-20.mjs"
   ]
 }
