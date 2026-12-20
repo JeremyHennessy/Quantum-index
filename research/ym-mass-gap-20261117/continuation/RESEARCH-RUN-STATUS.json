@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T05:00:25.919Z",
-  "finished_utc": "2026-12-20T05:02:08.465Z",
-  "base_commit": "7eea96a186f52c194d9d00cfb754152622c31ef4",
-  "disposition": "advance",
-  "priority": "Track B / literal powered-minor priority",
-  "summary": "At n=8 and 9 the actual thickened projective diagonal has zero invariant sections in carrier degree, even though the unsaturated native quotient has 118 established at n=8 and at least 98 at n=9. Projective saturation cannot recover the capped result.",
-  "verification": "521 exact standard-graded multiplication and native multiplicity checks; Cartwright–Sturmfels Theorem 2.1 and Cook Theorem 1.1 read at their source. Chart and orientation were checked analytically.",
+  "started_utc": "2026-12-20T05:15:48.786Z",
+  "finished_utc": "2026-12-20T05:16:59.597Z",
+  "base_commit": "af5e4a9c23e11980390c21bd40bea6573d5f4709",
+  "disposition": "falsified",
+  "priority": "Track A A1 / D1",
+  "summary": "Two genuine local positive affine families have identical complete joint analytic ground pressures and identical inverse-first budgets, but the original signed shell is critical and inverse fifth divergent in one, strictly gapped in the other.",
+  "verification": "3,822 exact Clifford, signed transition and matrix checks, in addition to analytic filling, pressure equality and shell Jacobian. It is an independent local comparator, not compact Wilson.",
   "blockers": [
-    "Literal unsaturated powered-minor rank priority unresolved; readiness B.",
-    "Original physical stress inverse moment, dense threshold and continuum construction unchanged."
+    "Static affine equation of state does not resolve unchanged Wilson neutral source.",
+    "Time-dependent interacting soft-shell estimate, original inverse-5/2 and continuum shared threshold open."
   ],
-  "next_step": "Compare an actual unsaturated powered-minor resolution in the six carrier multidegrees; return primary attention to the unchanged signed physical stress.",
+  "next_step": "Use genuinely time-resolved source-specific dynamical bounds in the unchanged Wilson state, rather than higher static derivatives.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-POWERED-DIAGONAL-SATURATION-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-powered-diagonal-saturation-2026-12-20.mjs"
+    "continuation/2026-12-20-affine-isopressure-signed-shell.md",
+    "continuation/verify-affine-isopressure-signed-shell-2026-12-20.mjs"
   ]
 }
