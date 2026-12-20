@@ -1,20 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T20:15:31Z",
-  "finished_utc": "2026-12-20T20:20:10.068Z",
-  "base_commit": "02605e573611e7b73793486d355684fb7e0d4857",
+  "started_utc": "2026-12-20T20:30:33.111Z",
+  "finished_utc": "2026-12-20T20:42:10.310Z",
+  "base_commit": "a9865bc33c6b867f4539461999cb9f1bead2a5a0",
   "disposition": "advance",
-  "priority": "Track A C/D1: stabilizer-corrected physical Wilson slab relay",
-  "summary": "Established an exact conditional slab switch with a relative holonomy test modulo projected gauge stabilizers. Constructed a zero-curvature coordinate artifact repaired by a stabilizer and a genuine all-positive pair forcing a glued sheet even after exact stabilizer corrections.",
-  "verification": "Original-law product Haar involution and signed conditional covariance; analytic area action price; 2438925 exact quaternion, center-curvature and torus-parity checks. Original-law weighted mismatch remains unverified.",
+  "priority": "Track B: exact literal triadic torsion at the first positive residual",
+  "summary": "Every named divided-Pfaffian matching product has exact order nine at n=m+1 for all triadic m≥9. The denominator-free descent pays all larger powers; 931 exact correction coordinates pay the m=27 transition. The detected five-generator image for m≥27 is A/9⊕(A/3)^4.",
+  "verification": "Invariant differential descent and analytic exponent-mask separation; 116004 exact fixture assertions including 10500 independent expanded corrected cut evaluations. Internal evidence, no external review or priority claim.",
   "blockers": [
-    "No source-weighted bound on stabilizer-corrected relative holonomy mismatch or nonflat dense slab contributions.",
-    "No control of ordinary projected exterior-mean covariance or absolute low physical stress spectrum."
+    "Proportional residual n=m+m/9 remains unproved.",
+    "Complete higher-scale Smith form, originality and primary physical mass gap remain unresolved."
   ],
-  "next_step": "Test a genuinely Wilson-specific weighted relay for mismatched holonomies, or a continuous gauge exchange that avoids the exact coordinate surgery while paying the original source error.",
+  "next_step": "Use actual higher-order or mixed-characteristic residual descent only if it proves preservation of all literal cuts; alternate with the primary Wilson holonomy-weighted relay and ambient covariance.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-projected-slab-holonomy-switch.md",
-    "continuation/verify-wilson-projected-slab-holonomy-switch-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-FIRST-POSITIVE-RESIDUAL-2026-12-20.md",
+    "continuation/verify-paper-ii-triadic-first-residual-2026-12-20.mjs",
+    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-FIRST-RESIDUAL-REPAIR-2026-12-20.json"
   ]
 }
