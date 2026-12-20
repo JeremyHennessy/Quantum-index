@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T05:15:48.786Z",
-  "finished_utc": "2026-12-20T05:16:59.597Z",
-  "base_commit": "af5e4a9c23e11980390c21bd40bea6573d5f4709",
-  "disposition": "falsified",
-  "priority": "Track A A1 / D1",
-  "summary": "Two genuine local positive affine families have identical complete joint analytic ground pressures and identical inverse-first budgets, but the original signed shell is critical and inverse fifth divergent in one, strictly gapped in the other.",
-  "verification": "3,822 exact Clifford, signed transition and matrix checks, in addition to analytic filling, pressure equality and shell Jacobian. It is an independent local comparator, not compact Wilson.",
+  "started_utc": "2026-12-20T05:30:37.293Z",
+  "finished_utc": "2026-12-20T05:32:02.686Z",
+  "base_commit": "8ccdf2cf8f7aa3029e8739e5ba825963dd7c8458",
+  "disposition": "advance",
+  "priority": "Track A C/D1 actual compact magnetic dynamics",
+  "summary": "The actual Wilson plaquette-band moving connection vanishes at order s², so its commutator cannot supply the first possible fourth-order signed source. Across distinct second-order branches the fixed-period dissipative inverse fifth has a finite explicit limit governed by the normalized magnetic fourth-order block alone.",
+  "verification": "33,032 exact complement connection, signed Taylor and Gibbs coefficient checks. The argument controls only the indicated compact regulator/period and perturbative band.",
   "blockers": [
-    "Static affine equation of state does not resolve unchanged Wilson neutral source.",
-    "Time-dependent interacting soft-shell estimate, original inverse-5/2 and continuum shared threshold open."
+    "Fourth-order magnetic block not evaluated; equal second-order rates and all other common thermal energies are unpaid.",
+    "No near-isotropic uniformity, physical inverse-5/2, dense threshold, or continuum construction."
   ],
-  "next_step": "Use genuinely time-resolved source-specific dynamical bounds in the unchanged Wilson state, rather than higher static derivatives.",
+  "next_step": "Evaluate a genuinely independent fourth-order magnetic channel or pass to uniform original-mode estimates; explicitly retain equal-rate clusters.",
   "evidence_paths": [
-    "continuation/2026-12-20-affine-isopressure-signed-shell.md",
-    "continuation/verify-affine-isopressure-signed-shell-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-band-flat-connection.md",
+    "continuation/verify-wilson-band-flat-connection-2026-12-20.mjs"
   ]
 }
