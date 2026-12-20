@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T17:15:08.319Z",
-  "finished_utc": "2026-12-20T17:18:05.627Z",
-  "base_commit": "e20439a2e2b3890398723f2f39049ac4332adf20",
+  "started_utc": "2026-12-20T17:29:51.823Z",
+  "finished_utc": "2026-12-20T17:31:32.629Z",
+  "base_commit": "aaf1db94aaaec32b471fcd78bbdb974cfd725e3b",
   "disposition": "advance",
-  "priority": "C/D1: natural-energy tails for the original Wilson magnetic source",
-  "summary": "Site-reflection dissemination and weighted Hamiltonian heat control pay joint exponential κw moments on the actual even-box vacuum/cold law; local vacuum graph clipping is exponentially small at natural cutoff L. Mixed Ward prefactor improves to additive log κ length.",
-  "verification": "Analytic reflection, global heat and local form estimates; 66,962 internally replayed arithmetic/geometry checks, not a spectral simulation.",
+  "priority": "C/D1: full homogeneous Wilson rare-source clipping debit",
+  "summary": "Uniform natural-energy tails and real-time locality bound the complete original normalized sum of removed plaquette tails at finite resolution. The calibrated moving clipping error is inverse-fifth summable, without a box-size loss.",
+  "verification": "Analytic cutoff functional calculus, state-weighted spatial split and exact positive Bohr pairing; 39,521 internal numerical arithmetic checks, not a Wilson spectral simulation.",
   "blockers": [
-    "Connected absolute physical infrared stress, relative moving precision, full continuum normalization and dense threshold remain open."
+    "Connected ordinary retained physical stress still unbounded at low frequency. Actual calibration, continuum construction and a dense-family common gap remain open."
   ],
-  "next_step": "Use the measured natural-energy tail to control one actual connected normalized low-band term without discarding correlated exterior means.",
+  "next_step": "Test the original connected ordinary rest source with the paid rare-tail removed only in the explicit weighted comparison.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-natural-energy-magnetic-chessboard.md",
-    "continuation/verify-wilson-natural-energy-magnetic-chessboard-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-volume-uniform-rest-tail-clipping.md",
+    "continuation/verify-wilson-volume-uniform-rest-tail-clipping-2026-12-20.mjs"
   ]
 }
