@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T14:14:54.120Z",
-  "finished_utc": "2026-12-20T14:16:12.828Z",
-  "base_commit": "4b61733668ef89d500ef2f820064d8e25d8add2b",
+  "started_utc": "2026-12-20T14:30:41.827Z",
+  "finished_utc": "2026-12-20T14:33:39.307Z",
+  "base_commit": "ff467bae5cbda62dd6b9f27f84a695d3dd86c86e",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual Wilson reverse band and unchanged source transport",
-  "summary": "Reverse factorial control for the lifted reduced band establishes two-way unchanged-source window bounds at fixed regulator with summable compression error.",
-  "verification": "Analytic graph and separated Sylvester proofs; 28,560 exact rational checks across 357 signed block fixtures.",
+  "priority": "Track B: structural transport of full literal invariant-input torsion",
+  "summary": "Five bounded-exponent literal torsion witnesses persist at every seven-power scale, by Frobenius contraction in the complete multigraded bracket ring and explicit mod-49 lifts.",
+  "verification": "495-column base rank replay, 1,542 exact arithmetic checks across ten scales, analytic ideal-contraction and Smith-slot argument with theorem attribution.",
   "blockers": [
-    "No upper bound on the genuinely interacting reduced low source with surviving exterior correlations; no native finite-period, continuum or common gap claim."
+    "Exact higher-scale order-7 versus order-49 split and scientific priority remain unknown. No physical mass-gap advance in this batch."
   ],
-  "next_step": "Test the surviving reduced signed source against a genuinely connected mechanism; do not further optimize the already summable local transport error.",
+  "next_step": "Track A: seek a true connected interacting estimate for the surviving reduced normalized stress. Track B: test mixed-characteristic lift for exact orders, not larger modular rank alone.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-two-way-schur-source-window.md",
-    "continuation/verify-wilson-two-way-schur-source-window-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-FROBENIUS-TRANSPORT-2026-12-20.md",
+    "continuation/verify-paper-ii-divided-pfaffian-frobenius-transport-2026-12-20.mjs"
   ]
 }
