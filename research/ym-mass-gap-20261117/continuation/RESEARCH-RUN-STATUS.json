@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T04:14:43.831Z",
-  "finished_utc": "2026-12-20T04:16:32.305Z",
-  "base_commit": "fcd262096c6a5f211e95ee0ebf8bb5599a73537f",
-  "disposition": "falsified",
+  "started_utc": "2026-12-20T04:29:56.214Z",
+  "finished_utc": "2026-12-20T04:31:02.318Z",
+  "base_commit": "e8b37700f2b11b314e47a7168edcf49495d46709",
+  "disposition": "advance",
   "priority": "Track A A2 / D1",
-  "summary": "Original normalized Wilson overlap for the wrap-free tree-aligned slab swap is at most 1/8 plus a chessboard error; three spatial center bits suffice. A source-envelope form and a sampled-plane mean action debit follow. No physical spectral estimate follows.",
-  "verification": "50,761 exact finite orbit, involution, weighted-overlap and noncommuting quaternion-sign checks. Native compact estimate follows analytically from exact center symmetry and the cited Wilson joint estimate.",
+  "summary": "Exact center registration yields a normalized, reversible source-weighted signed switch and explicit odds for seam marks. It removes the fixed discrete sign mismatch, but does not suppress the neutral continuous winding cost or control the physical low-energy stress weight.",
+  "verification": "21,155 exact rational orbit, parity, reversibility and signed overlap assertions; analytical flat coherent limit checked against the existing exact tree coordinates.",
   "blockers": [
-    "Relative continuous holonomy and actual source-weighted neutral exceptional contribution remain unpaid.",
-    "Original normalized physical inverse-5/2 moment, dense common threshold, and continuum construction remain open."
+    "No source-relative bound on the residual neutral seam and its rare or coherent components.",
+    "No original normalized inverse-5/2 estimate, common threshold, or continuum construction."
   ],
-  "next_step": "Separate relative center labels exactly in a registered quotient only if it yields a signed normalized neutral estimate; otherwise return to unchanged neutral transfer and the signed Maxwell benchmark.",
+  "next_step": "Pivot to the unchanged neutral transfer and seek an actual signed rest-shell cancellation beyond the Maxwell benchmark, rather than optimize center or generic near-overlap.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-aligned-seam-center-overlap.md",
-    "continuation/verify-wilson-aligned-seam-center-overlap-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-center-registered-neutral-swap.md",
+    "continuation/verify-wilson-center-registered-swap-2026-12-20.mjs"
   ]
 }
