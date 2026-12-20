@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T19:30:34.036Z",
-  "finished_utc": "2026-12-20T19:36:28.347Z",
-  "base_commit": "444693dc0eea6d3ea3852488df11d33d06964fbf",
+  "started_utc": "2026-12-20T19:45:49.343Z",
+  "finished_utc": "2026-12-20T19:49:55.974Z",
+  "base_commit": "c000a20e1e6eaa92d54c6270ee3124cea9ad7545",
   "disposition": "advance",
-  "priority": "Track B: full mixed-characteristic persistence theorem for the literal triadic equal-degree class",
-  "summary": "Proved exact order nine for every m=n=3^ell, ell≥2, in the six-label literal quotient. The m=81 dual transports to every higher scale by a fixed finite Cartier module.",
-  "verification": "124 closed module generators, 26 independent literal transition replays, 16,890 terminal congruences, explicit modulo-729 target stabilization and prior exact ninefold annihilator. Scratch basis regenerated identically; no external review.",
+  "priority": "Track A C/D1: original-law relative action of dense separated Wilson rotations",
+  "summary": "Bounded the exact center-induced projected action rectangle in L², with a quadratic squared-angle cost and the complete signed-source envelope. The bound applies to separated dense prescribed physical sheets at small fixed amplitude along the logarithmic path.",
+  "verification": "Analytic normalized compact density comparison, exact center score Hessian and original-law sign-switch estimates; 30994 exact finite orbit, Haar-ratio and row fixture checks.",
   "blockers": [
-    "Positive-residual degrees, higher-scale full Smith form and scientific priority remain open.",
-    "No change to absolute normalized stress or physical mass-gap obligations."
+    "No estimate for the continuous SO(3) response or field-dependent aligned maps.",
+    "No absolute normalized physical stress moment, dense gap or continuum construction."
   ],
-  "next_step": "Return to Track A; separately extend the mixed-characteristic analysis to residual degrees without assuming the same state space.",
+  "next_step": "Use the continuous projected problem and the actual normalized stress, rather than further center-orbit refinement. Test a Wilson-specific retained-source comparison at physical separation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-ALL-SCALE-CARTIER-DUAL-2026-12-20.md",
-    "continuation/verify-paper-ii-triadic-cartier-closure-2026-12-20.mjs",
-    "continuation/verify-paper-ii-triadic-cartier-terminals-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-relative-projected-action-cross-influence.md",
+    "continuation/verify-wilson-relative-projected-action-cross-influence-2026-12-20.mjs"
   ]
 }
