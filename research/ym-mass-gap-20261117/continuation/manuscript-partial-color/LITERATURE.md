@@ -1,5 +1,9 @@
 # Theorem-level literature audit, initial verified comparison
 
+## December 20: exact graph-spline cycle comparison
+
+[Native theta and full cycle audit](PAPER-II-GRAPH-SPLINE-THETA-PRIORITY-2026-12-20.md) credits graph incidence and cycle syzygy constructions, and distinguishes their invariant strand from the literal eleven-cut matching complex by exact kernels and dimensions. Readiness B unchanged.
+
 ## December 19: binary powers already determine ordinary quartet ranks
 
 [Quartet rank comparison](PAPER-II-B2-QUARTET-BINARY-PRIORITY-2026-12-19.md) verifies the exact four-label multidegree and opposite-edge minima, then derives every ordinary rank in that sector from Emsalem–Iarrobino (as stated in Migliore–Miró-Roig–Nagel Theorem 3.3). It explicitly covers the three-cut rank in the previous quartet deformation at nonzero parameter. The binary theorem does not determine relative Smith orders or relations among coupled six-carrier sectors; no originality/readiness claim for B.2.

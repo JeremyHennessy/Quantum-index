@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T02:29:41.599Z",
-  "finished_utc": "2026-12-20T02:31:25.226Z",
-  "base_commit": "2b491f1e9bd7b2e4bb6653cddb2c1cc8ad4972c5",
+  "started_utc": "2026-12-20T02:44:29.501Z",
+  "finished_utc": "2026-12-20T02:46:18.267Z",
+  "base_commit": "6b24f9303d182a52a8aaa18dd04d8ccfee31e6bc",
   "disposition": "advance",
-  "priority": "A2/D1 native connected magnetic exterior",
-  "summary": "Proved exact disconnected two-replica cancellation and a geometric occupied-union spatial tail for repeated exterior plaquettes in the native second magnetic derivative.",
-  "verification": "Full Gauss-block swap and Schatten bound reviewed analytically; 9127005 exact weighted-chain assertions including 1303647 disconnected switches.",
+  "priority": "Track B theorem-level priority",
+  "summary": "Compared generalized graph splines and the real powered bracket complex at the same grade, proved the full balanced cycle map injective independently of B.2, and exhibited an exact shared-column obstruction to independently solving cycles.",
+  "verification": "Read original Gilbert–Tymoczko–Viel Theorem 6.3 / Corollary 6.4 and Rose §§1–2; independent native bracket ranks 99,99,165 from exact maximal modular minors; rational structural argument preserved.",
   "blockers": [
-    "Nonzero-coupling magnetic histories and physical-scale uniformity",
-    "Complete normalized signed stress response and inverse-5/2 moment"
+    "Closest full six-capped separately powered higher resolution still unresolved",
+    "No external originality or mass-gap conclusion"
   ],
-  "next_step": "Seek a finite-coupling connected magnetic-history estimate with explicit admissible scale or pivot from perturbative coefficients; resume theorem-level Track B comparison in its next batch.",
+  "next_step": "Resume Track A finite-coupling connected comparison if available; for B compare with literal powered-minor strand resolutions rather than graph cycle syzygies.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-second-magnetic-exterior-switch.md",
-    "continuation/verify-wilson-second-magnetic-exterior-switch-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-GRAPH-SPLINE-THETA-PRIORITY-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-graph-spline-theta-2026-12-20.mjs"
   ]
 }
