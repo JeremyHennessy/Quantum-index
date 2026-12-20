@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T01:02:00.186Z",
-  "finished_utc": "2026-12-20T01:03:18.526Z",
-  "base_commit": "b60d8db849ffc9f86d5d04e4eb536b3762a750ce",
+  "started_utc": "2026-12-20T01:15:32.160Z",
+  "finished_utc": "2026-12-20T01:16:38.762Z",
+  "base_commit": "6ec26785aee3b56064f9bc611b19434ed1783217",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual scalar stress in the first magnetic Wilson plaquette band",
-  "summary": "The fourth-order moving-band connection cancels exactly. A single radial derivative of fourth-order Wilson hopping now tests quadratic-splitting thermal marks, with an explicit gapped counterexample to any deduction from second order alone.",
-  "verification": "Exact polar-transport and common electric eigenspaces; 65,703 exact comparator and coefficient assertions.",
+  "priority": "Track B Paper I: independent primary-source comparison to a signed magnetic Hamiltonian oracle",
+  "summary": "An actual SU(2) plaquette witness at every fused-color cutoff gives a strictly positive second-order return through removed states, absent from exponentiating the compressed generator. The published signed oracle does not imply original-step Wilson deletion.",
+  "verification": "Read Draper arXiv:2608.17115v1 §§2, 4, 8, 9; exact physical SU(2) Clebsch–Gordan and positive-transfer calculation; 24,576 exact matrix assertions.",
   "blockers": [
-    "Actual off-diagonal fourth-order hopping, finer splits, and all physical-scale inverse-moment limits remain unbounded."
+    "No uniform physical-scale comparison or worldwide priority determination. Manuscript readiness B."
   ],
-  "next_step": "Seek a decisive actual connected fourth-order hopping witness, or pivot to physical source-weighted comparison rather than further Taylor orders.",
+  "next_step": "Return to Track A; in the next Track B batch examine rigorous energy-window truncation criteria with the actual native source and exact clock held fixed.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-fourth-order-stress-connection.md",
-    "continuation/verify-wilson-fourth-order-stress-connection-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-MAGNETIC-ORACLE-NATIVE-TRANSFER-PRIORITY-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-magnetic-oracle-native-transfer-2026-12-20.mjs"
   ]
 }
