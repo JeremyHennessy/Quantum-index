@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T22:45:07.409Z",
-  "finished_utc": "2026-12-20T22:47:00.499Z",
-  "base_commit": "70f0c43940f00332c0a66cf6ceb58553fab13b8a",
-  "disposition": "advance",
-  "priority": "C/D1: nearly complete Wilson curvature retention without raw-holonomy reconstruction",
-  "summary": "A fixed quota of genuinely hidden links per winding line gives uniform raw Haar mixing after dense exact coarsened retention, and inverse joint inclusion weights recover original signed two-marker products at unchanged normalization. The hidden quota order is necessary for fine worst-case comparison.",
-  "verification": "Analytic original Wilson conditioning and finite-mask identities; 11804 exact assertions. No Wilson simulation, physical low-energy weight, or priority claim.",
+  "started_utc": "2026-12-20T23:00:13.970Z",
+  "finished_utc": "2026-12-20T23:02:06.192Z",
+  "base_commit": "46335bbcdcb1377ace549fd64782ba2612b16acd",
+  "disposition": "falsified",
+  "priority": "C/D1: test positive local covariance weights on actual thermally typical Wilson exteriors",
+  "summary": "For two incident signed plaquette sources the conditional covariance has both order-one signs with volume-uniform positive actual Wilson probability at weak coupling. The gamma radial term and negative tangent configurations are both retained.",
+  "verification": "Analytic compact conditional law, natural-scale ambient moment and conditional cap construction; 984 finite geometry/quadrature checks. No ambient simulation, physical spectral estimate, or originality claim.",
   "blockers": [
-    "Mutual covariance of continuous retained markers at fixed physical separation",
-    "Physical scalar inverse moment and dense common mass gap"
+    "Averaged signed propagation and continuous exterior-mean covariance at physical separation",
+    "Normalized inverse-5/2 moment, dense threshold and continuum construction"
   ],
-  "next_step": "Do not optimize raw holonomy further without a bridge. Pivot to a continuous signed-field propagation or collective-response bound on the retained covariance.",
+  "next_step": "Test a signed connected comparison that averages both local signs and actually controls the exterior response, rather than assuming entrywise positivity.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-fixed-quota-ribbon-retention.md",
-    "continuation/verify-wilson-fixed-quota-ribbon-retention-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-typical-signed-star-covariance.md",
+    "continuation/verify-wilson-typical-signed-star-covariance-2026-12-20.mjs"
   ]
 }
