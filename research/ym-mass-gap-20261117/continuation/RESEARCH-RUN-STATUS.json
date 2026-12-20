@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T11:59:44.066Z",
-  "finished_utc": "2026-12-20T12:00:57.533Z",
-  "base_commit": "814b15ba02990f5dc5fd2571d634a902287551fb",
-  "disposition": "falsified",
-  "priority": "Track A test whether the first native defect terms can be handled separately",
-  "summary": "Constructed a strictly positive discrete transfer with an actual centered bounded signed bond derivative, uniform defect dwell, and a paid full inverse-fifth moment; dropping any of the first three native signed orders causes a spurious divergence.",
-  "verification": "27648 exact rational checks and analytical three-state spectral/defect computation.",
+  "started_utc": "2026-12-20T12:14:53.510Z",
+  "finished_utc": "2026-12-20T12:17:01.835Z",
+  "base_commit": "c134c861d15f83d9e5a1f44bd1061e063322ccc7",
+  "disposition": "advance",
+  "priority": "Track A sharp scale criterion for retaining the complete vacuum source in a form comparison",
+  "summary": "Proved a sharp squared band loss O(ε²b) for a fixed signed source supported above a reference threshold. An isospectral positive Markov pair with identical vacuum/observable and bounded inverse fourth falsifies weaker relative-error rates for the inverse fifth.",
+  "verification": "17380 rational checks, analytic form-domain Sylvester argument and strict Markov generator signs.",
   "blockers": [
-    "Comparator does not compute actual Wilson stress or establish its cancellation.",
-    "Ambient source weight, physical running-path estimate and common gap remain unpaid."
+    "No suitable Wilson reference and certified relative form error at the required window resolution yet.",
+    "No complete physical stress estimate, continuum proof, or mass gap."
   ],
-  "next_step": "Pivot away from separate excursion Taylor bounds and test the unchanged signed Wilson source jointly through a genuine interacting estimate.",
+  "next_step": "Investigate a Wilson-specific off-diagonal form gain across the physical soft/hard split rather than whole-kernel norm approximation.",
   "evidence_paths": [
-    "continuation/2026-12-20-native-defect-source-order-cancellations.md",
-    "continuation/verify-native-defect-source-order-cancellations-2026-12-20.mjs"
+    "continuation/2026-12-20-signed-source-relative-form-band-threshold.md",
+    "continuation/verify-signed-source-relative-form-band-threshold-2026-12-20.mjs"
   ]
 }
