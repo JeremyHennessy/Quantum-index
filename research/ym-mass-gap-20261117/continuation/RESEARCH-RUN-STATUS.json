@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T20:45:49.285Z",
-  "finished_utc": "2026-12-20T20:51:13.617Z",
-  "base_commit": "f4e6b2674ab70b133e7dc0b5b7de88c000089873",
+  "started_utc": "2026-12-20T20:59:49.332Z",
+  "finished_utc": "2026-12-20T21:04:33.102Z",
+  "base_commit": "b035f4094a82f2b89abdd2b35bbba4fd97074085",
   "disposition": "advance",
-  "priority": "Track A C/D1: original source-weighted relative holonomy relay",
-  "summary": "Bounded the exact reflected holonomy contribution by the original charged-sector marked operator moments and original source norms. A positive last-block winding comparison proves uniform-period flux suppression at nonzero anisotropic Wilson strength.",
-  "verification": "Exact reflection disintegration and Fourier/trace norm bounds, positive native bridge change of variables, and 109258 independent integer algebra/topology assertions.",
+  "priority": "Track A C/D1: full cut sign information at weak isotropic physical collars",
+  "summary": "Mixed projected replicas suppress the full inner cut sign record against full exterior signed traces in total variation and a source-weighted conditional norm. At fixed physical separation this pays the curvature-bit stress contribution beyond every polynomial and leaves at most three additional relative-holonomy bits.",
+  "verification": "Original-law conditional Haar switch with winding debit, exact outside sign preservation and conditional Hilbert-space duality; 1222752 integer cochain and probability fixture assertions.",
   "blockers": [
-    "No isotropic weak-coupling bound for source-weighted charged sectors or continuous neutral exterior means.",
-    "No physical inverse-5/2 moment, dense threshold, or continuum construction."
+    "Ordinary continuous projected exterior covariance and the weak-isotropic relative-holonomy response remain unpaid.",
+    "No physical inverse-5/2 moment, dense threshold or continuum existence."
   ],
-  "next_step": "Attack the surviving neutral projected covariance or obtain an original weak-isotropic bound on the charged source without transferring the small-flag anisotropic regime.",
+  "next_step": "Use the reduced continuous SO(3) and relative-holonomy response; seek an actual source-specific physical covariance bound without redoing sign-curl suppression.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-holonomy-stress-sector-bound.md",
-    "continuation/verify-wilson-holonomy-stress-sector-bound-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-projected-collar-sign-capacity.md",
+    "continuation/verify-wilson-projected-collar-sign-capacity-2026-12-20.mjs"
   ]
 }
