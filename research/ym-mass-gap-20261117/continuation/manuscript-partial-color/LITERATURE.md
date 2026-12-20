@@ -398,3 +398,6 @@ The [compact-group audit](COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-
 
 
 **December 20, fixed-register clock and best approximants.** [Audit and exact proof](PAPER-I-SPLIT-TREE-SAME-CLOCK-RESOLUTION-2026-12-20.md) credits Mathur's Eqs. (33)–(36), Raychowdhury–Stryker's Eq. (90), and Burbano–Bauer's transported electric operators (293)–(296). It quantifies the fixed register's failure to approximate a crossed soft projector at the original kinetic period. Classification: a nontrivial exact consequence of established recoupling, not a priority claim for the interacting result. Frozen manuscript/readiness unchanged.
+
+
+**December 20, quadratic triadic residual.** [Exact fixed-residual literal detector](PAPER-II-TRIADIC-SQUARED-RESIDUAL-2026-12-20.md) credits Olver's classical transvectants, HMSV bracket straightening and loop Gram precedents. It establishes fifteen distinct minimal directions at fixed +2 under all fifteen literal cuts, not a proportional-degree or full Smith result. Nontrivial relative extension, worldwide priority and actual order distribution unresolved.

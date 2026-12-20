@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T23:15:14.705Z",
-  "finished_utc": "2026-12-20T23:17:03.206Z",
-  "base_commit": "559a31c08108641055a99fba84d35175454625b9",
+  "started_utc": "2026-12-20T23:30:48.466Z",
+  "finished_utc": "2026-12-20T23:32:45.806Z",
+  "base_commit": "85e03d51ee06a6137a1b164f7b2991c430b77681",
   "disposition": "advance",
-  "priority": "C/D1: actual averaged signed Wilson star and exterior covariance",
-  "summary": "Microscopic Wilson limit gives opposite averaged conditional signs in perpendicular and coplanar star geometries; exact exterior predictor compensation restores positive full covariance in both. Exact rational Fourier interval certifies the distinction.",
-  "verification": "Original Wilson periodic Gaussian chart and moment control, conditional rotor asymptotics and Wick identities; 73 exact integer and 24 Fourier checks. No physical-scale, priority or mass-gap claim.",
+  "priority": "Track B: actual literal mixed-cut classes at fixed triadic residual +2",
+  "summary": "Second invariant transvectants descend through every literal cut at large triadic scale. An invertible disjoint-matching evaluation separates fifteen minimal matching-square generators of the named span, each nonzero and killed by nine.",
+  "verification": "Analytic mod-81 descent and mask separation with pinned equal-degree functional; 1801 exact Gram and rank assertions. No physical spectrum or worldwide priority inference.",
   "blockers": [
-    "A signed interacting mechanism surviving refinement at fixed physical separation",
-    "Absolute scalar inverse moment, dense threshold and continuum existence"
+    "Exact order-three versus order-nine distribution at +2, proportional residual and complete quotient",
+    "Track A physical covariance, missing stress inverse moment and common threshold"
   ],
-  "next_step": "Test a truly multiscale signed comparison that preserves the exterior predictor; do not optimize the microscopic averaging constant.",
+  "next_step": "Return to the physical-scale connected signed source; Track B next needs a proportional residual or order-nine detector rather than another small fixed-degree recount.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-averaged-star-sign.md",
-    "continuation/verify-wilson-averaged-star-sign-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-SQUARED-RESIDUAL-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-triadic-squared-residual-2026-12-20.mjs"
   ]
 }
