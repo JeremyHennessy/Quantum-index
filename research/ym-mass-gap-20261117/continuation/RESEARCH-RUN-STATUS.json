@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T08:44:32.932Z",
-  "finished_utc": "2026-12-20T08:46:30.913Z",
-  "base_commit": "3a9fcd140ea565efaa6e2d89d502db8a56dda49d",
+  "started_utc": "2026-12-20T09:00:04.589Z",
+  "finished_utc": "2026-12-20T09:01:30.082Z",
+  "base_commit": "a490214e93eae05321d4e32eb3791e9ccc0ac282",
   "disposition": "advance",
-  "priority": "Track B complete all-pair degree-eight 7-local arithmetic",
-  "summary": "The two remaining characters complete the localized quotient: free rank 74, five order-seven factors and ten order-49 factors, with no higher factors. Direct unprojected reduction agrees.",
-  "verification": "2,475 literal projected or unprojected columns, 21,329 new exact primitive integer reductions, exact cycle-trace dimensions, and unprojected modulo-2401 verification.",
+  "priority": "D1 actual Wilson signed center covariance on frustrated affine fibers",
+  "summary": "Conditioning on replica intersection and disagreement gives an exact signed null-cycle character formula on every SO(3) background. The original conditional variance is bounded source-wise by the minimum supported null-cycle size, rather than the full connected union.",
+  "verification": "101376 exact affine-weight and covariance checks; direct orbit/partition check, massive disagreement with singleton classes, and disconnected paired wrapping test proved analytically.",
   "blockers": [
-    "Finite degree and prime only; scientific priority/growing grade are open.",
-    "Track A physical spatial stress bound, dense threshold and continuum existence remain open."
+    "Actual Wilson probability and signed source weight of large forced classes is not yet bounded.",
+    "Ambient covariance of retained SO(3) means and the physical spatial inverse moment remain open."
   ],
-  "next_step": "Return to Track A; do not proliferate further isolated finite grades absent a general statement or decisive priority comparison.",
+  "next_step": "Estimate the source-weighted minimal-cycle or forced-class event under the actual Wilson law, and separately attack the undifferenced adjoint conditional means; never use the center-conditional result as ambient decay.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-COMPLETE-LOCAL-SMITH-2026-12-20.md",
-    "continuation/verify-paper-ii-b2-full-pair-complete-local-smith-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-affine-center-covariance.md",
+    "continuation/verify-wilson-affine-center-covariance-2026-12-20.mjs"
   ]
 }
