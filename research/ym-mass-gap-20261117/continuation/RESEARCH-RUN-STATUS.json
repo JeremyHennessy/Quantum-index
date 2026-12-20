@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T12:30:43Z",
-  "finished_utc": "2026-12-20T12:32:32Z",
-  "base_commit": "ccc2774e79839593561ddddb408bbcd4c173ec6c",
+  "started_utc": "2026-12-20T12:45:29Z",
+  "finished_utc": "2026-12-20T12:48:41Z",
+  "base_commit": "f5c49a379e8256e7165760e58a084bc7addfde2d",
   "disposition": "advance",
-  "priority": "C/D1 native comparison and source threshold circularity",
-  "summary": "Global relative convergence to uniformly source-dark references already forces a scalar spectral threshold. The original native signed source instead admits a three-residual heat test with summable cubic truncation error and a positive gapless validation.",
-  "verification": "Exact rational arithmetic, 2632 assertions: 34 blocks and 330 noncommuting vector fixtures. No Wilson simulation, thermal closure or continuum proof.",
+  "priority": "Track B: classify local matching-power torsion and test literal survival",
+  "summary": "The matching-power submodule has nine order-p factors and one order-p² factor, with an order-27 exception at p=3. The odd p≥5 divided witness belongs to the reduced ambient polynomial cut ideal; its invariant-input lift or exclusion remains open.",
+  "verification": "Combinatorial determinant proof with 114,453 exact checks, ten valuation stencil and ten direct polynomial cases. Classical bracket framework externally attributed; novelty and external referee review not complete.",
   "blockers": [
-    "No interacting upper bound for the coherent original-step Wilson residual at long physical times.",
-    "No fixed-period thermal transfer, uniform physical normalization, common threshold or continuum construction."
+    "Full invariant-input cut membership of the divided witness is unverified.",
+    "Full moving-degree Smith quotient and priority are unresolved; no mass-gap consequence."
   ],
-  "next_step": "Test a specific independently constructible Wilson magnetic reference for cancellation of the three combined native transfer differences, or pivot if only generic closeness remains.",
+  "next_step": "Check exact literal invariant-input membership of the divided Pfaffian in one already verified finite degree without assuming ambient membership descends to invariants.",
   "evidence_paths": [
-    "continuation/2026-12-20-native-coherent-residual.md",
-    "continuation/verify-native-coherent-residual-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-MATCHING-POWER-EXACT-LOCAL-FACTORS-2026-12-20.md",
+    "continuation/verify-paper-ii-matching-power-exact-local-factors-2026-12-20.mjs"
   ]
 }
