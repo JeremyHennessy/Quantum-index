@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T13:45:49.337Z",
-  "finished_utc": "2026-12-20T13:47:39.342Z",
-  "base_commit": "36b72b9eb128cd9467cc45d846c11fd84bfae2fe",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: unchanged normalized stress through quadratic Schur clock response",
-  "summary": "Exact reversible Gaussian control falsifies static Schur plus linear clock as a source certificate: retained weight is order omega^4, with bounded inverse fourth but divergent inverse fifth.",
-  "verification": "17,874 rational checks of 993 exact soft eigenlines, analytic first-chaos and bounded-mark proofs, no Wilson simulation.",
+  "started_utc": "2026-12-20T14:00:34.936Z",
+  "finished_utc": "2026-12-20T14:01:59.450Z",
+  "base_commit": "1e0587da47e908648ac57e5c3a3f33aa5dca8a00",
+  "disposition": "advance",
+  "priority": "Track A C/D1: actual high-spin-suppressed quadratic clock leakage",
+  "summary": "Proved original-band clock metric identity and rank-free leakage bound for a fixed patch; a moving cutoff pays the inverse-fifth hard-reference leakage term at fixed spatial regulator.",
+  "verification": "Operator-form derivation, separated semigroup sandwich and 8,568 exact rational checks on 357 noncommuting finite blocks.",
   "blockers": [
-    "No actual connected Wilson bound on quadratic clock/source cross-band form, inverse fifth, fixed-period thermal response, common gap or continuum existence."
+    "No decomposition or suppression of the actual retained low-energy stress; no common thermal, isotropic, dense threshold or continuum claim."
   ],
-  "next_step": "Test a Wilson-specific source-weighted bound on the quadratic clock response or the original connected dynamics; do not infer source weight from counting.",
+  "next_step": "Target the original signed source's retained low component and physical exterior covariance; no more optimization of the high-spin clock alone.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-schur-linear-clock-false-darkness.md",
-    "continuation/verify-wilson-schur-linear-clock-false-darkness-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-factorial-quadratic-clock-leakage.md",
+    "continuation/verify-wilson-factorial-quadratic-clock-leakage-2026-12-20.mjs"
   ]
 }
