@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T07:30:03.730Z",
-  "finished_utc": "2026-12-20T07:31:11.557Z",
-  "base_commit": "c3d9bbe75e1ed634e2815d2d3ffdb6cdf54f7f14",
+  "started_utc": "2026-12-20T07:44:24.264Z",
+  "finished_utc": "2026-12-20T07:45:32.143Z",
+  "base_commit": "dc161de05f5e48f3d37589c065cb25dfc470e827",
   "disposition": "advance",
-  "priority": "A / D1: remove anisotropic time step without turning off magnetic Hamiltonian interaction",
-  "summary": "An explicit all-link clock passes the actual Wilson block bound to a nonzero magnetic Hamiltonian regime at fixed spatial spacing. The signed vacuum inverse fifth is finite uniformly in the family of spatial volumes.",
-  "verification": "Integral Bessel inequality, fixed-spatial-volume norm-resolvent proof and conserved-Hamiltonian reduction; 13,793 exact fixture checks.",
+  "priority": "D1 exact native midpoint source under time refinement",
+  "summary": "The all-label electric derivative is dominated by the original electric defect. The exact moving-vacuum equation then proves norm convergence of the complete signed source and convergence of its native midpoint inverse fifth with a bounded-energy cutoff.",
+  "verification": "176515 exact checks; analytic checks of boundary terms, moving vacuum, norm-resolvent spectral calculus and exact midpoint normalization.",
   "blockers": [
-    "Strong-electric interval only; spatial continuum, physical running path and hot near-degenerate differences remain open."
+    "Small magnetic coupling and fixed spatial spacing only",
+    "No ultraviolet uniform-integrability claim for the raw uncut finite-step midpoint factor",
+    "Physical running coupling, full thermal soft response, dense continuum threshold and null exclusion remain open."
   ],
-  "next_step": "Seek a replacement for the small unmarked flag condition along the physical spatial running path rather than optimize small-κ constants.",
+  "next_step": "Seek a Wilson-specific connected gain at physical spatial scales; do not optimize the small strong-electric interval or infer physical decay from this source identification.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-hamiltonian-time-refinement-stress.md",
-    "continuation/verify-wilson-hamiltonian-time-refinement-stress-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-native-midpoint-time-limit.md",
+    "continuation/verify-wilson-native-midpoint-time-limit-2026-12-20.mjs"
   ]
 }
