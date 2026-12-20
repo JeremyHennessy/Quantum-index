@@ -1,6 +1,6 @@
 # The five divided-Pfaffian obstructions survive every seven-power scaling
 
-Track B · additive Paper II · base `ff467bae5cbda62dd6b9f27f84a695d3dd86c86e`. At every literal all-fifteen degree (m=7^j, n=8cdot7^{j-1}), (jge1), five explicit divided-Pfaffian classes killed by 49 are independent in the full cokernel modulo seven. Thus **at least five** p-local torsion factors of orders 7 or 49 occur at every such degree. This is a structural transport of the [verified degree-eight finite obstruction](PAPER-II-DIVIDED-PFAFFIAN-LITERAL-SURVIVAL-2026-12-20.md), not a new census, an originality determination, or a physical Yang–Mills result.
+Track B · additive Paper II · base `ff467bae5cbda62dd6b9f27f84a695d3dd86c86e`. At every literal all-fifteen degree `m=7^j`, `n=8·7^(j−1)`, `j≥1`, five explicit divided-Pfaffian classes killed by 49 are independent in the full cokernel modulo seven. Thus **at least five** p-local torsion factors of orders 7 or 49 occur at every such degree. This is a structural transport of the [verified degree-eight finite obstruction](PAPER-II-DIVIDED-PFAFFIAN-LITERAL-SURVIVAL-2026-12-20.md), not a new census, an originality determination, or a physical Yang–Mills result.
 
 ## 1. Frobenius contraction in the full invariant ring
 
