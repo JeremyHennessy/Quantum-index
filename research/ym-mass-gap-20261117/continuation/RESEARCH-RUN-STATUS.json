@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T05:45:07.296Z",
-  "finished_utc": "2026-12-20T05:46:07.363Z",
-  "base_commit": "8a2d30fdd1537ccc420b0f71cdec1603942b9af4",
+  "started_utc": "2026-12-20T06:00:34.188Z",
+  "finished_utc": "2026-12-20T06:01:50.649Z",
+  "base_commit": "c14afc378a80d261b46be9158ef80c1b66c6a840",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual compact magnetic dynamics",
-  "summary": "Translation, cubic symmetry and boundary reflection show all equal second-order rates in the actual first plaquette band have no positive-frequency signed source. Therefore the full intra-band dissipative inverse fifth has the finite fixed-regulator magnetic-small limit from the distinct-branch formula.",
-  "verification": "33,761 exact momentum-symbol, boundary parity, repeated-pole and representation checks; analytic finite-band exhaustion. This is not a physical-scale bound.",
+  "priority": "Track A C/D1 original Wilson first band uniform shrinking window",
+  "summary": "Proved volume-uniform exponential smallness (up to an explicit polynomial) of the whole dissipative intra-band inverse fifth for the actual first Wilson band with fixed thermal period and 0<|s|≤c L^-8. This uses analytic remainders, allowed-pair rate separation and the original normalized pressure.",
+  "verification": "18,420 exact checks of the secular separation inequalities and thermal scaling in addition to the analytic compact calculation; no physical continuum inference.",
   "blockers": [
-    "Larger and overlapping bands and common thermal energies remain open.",
-    "No control uniform in volume, near physical isotropy, absolute stress inverse-5/2, dense threshold, or continuum limits."
+    "The shrinking magnetic window does not control fixed nonzero magnetic coupling or physical isotropy.",
+    "Higher common-energy bands, forward susceptibility, vacuum stress inverse-5/2 and continuum threshold remain open."
   ],
-  "next_step": "Seek an analogous genuinely magnetic selection in the next coupled band or a quantitative uniform estimate for allowed first-band transitions along the physical path; avoid more isolated symmetry cases.",
+  "next_step": "Pivot from isolated low-density first-band refinements to source-local control of populated Wilson bands, unless the perturbation window can be enlarged by a true connected estimate.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-first-band-equal-rate-dark.md",
-    "continuation/verify-wilson-first-band-equal-rate-dark-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-first-band-joint-window.md",
+    "continuation/verify-wilson-first-band-joint-window-2026-12-20.mjs"
   ]
 }
