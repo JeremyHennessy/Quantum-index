@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T11:45:46.616Z",
-  "finished_utc": "2026-12-20T11:48:51.781Z",
-  "base_commit": "ce9fc9d313a1942c17580e39a8d4e54ec5f76443",
-  "disposition": "advance",
-  "priority": "Track B genuine whole-image obstruction at actual six-carrier literal prime-power cutoffs",
-  "summary": "Established a valuation filter valid for every one of the fifteen cuts and computed one exact p-local scalar quotient using distinct literal invariants attaining p and a unit.",
-  "verification": "26998 exact arithmetic checks of all-cut coefficient supports, exact valuations and unique orientations; analytic at every prime power m≥7.",
+  "started_utc": "2026-12-20T11:59:44.066Z",
+  "finished_utc": "2026-12-20T12:00:57.533Z",
+  "base_commit": "814b15ba02990f5dc5fd2571d634a902287551fb",
+  "disposition": "falsified",
+  "priority": "Track A test whether the first native defect terms can be handled separately",
+  "summary": "Constructed a strictly positive discrete transfer with an actual centered bounded signed bond derivative, uniform defect dwell, and a paid full inverse-fifth moment; dropping any of the first three native signed orders causes a spurious divergence.",
+  "verification": "27648 exact rational checks and analytical three-state spectral/defect computation.",
   "blockers": [
-    "The scalar quotient can come from a free summand and does not certify whole-cokernel torsion.",
-    "Global local Smith and worldwide priority remain open; no Track A spectral claim."
+    "Comparator does not compute actual Wilson stress or establish its cancellation.",
+    "Ambient source weight, physical running-path estimate and common gap remain unpaid."
   ],
-  "next_step": "Find an actual saturation witness inside the ambient invariant lattice or a global rank argument, not a new isolated coordinate.",
+  "next_step": "Pivot away from separate excursion Taylor bounds and test the unchanged signed Wilson source jointly through a genuine interacting estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-FULL-PAIR-COEFFICIENT-FILTRATION-2026-12-20.md",
-    "continuation/verify-paper-ii-full-pair-coefficient-filtration-2026-12-20.mjs"
+    "continuation/2026-12-20-native-defect-source-order-cancellations.md",
+    "continuation/verify-native-defect-source-order-cancellations-2026-12-20.mjs"
   ]
 }
