@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T21:59:33.497Z",
-  "finished_utc": "2026-12-20T22:01:41.714Z",
-  "base_commit": "18e313245d2eb6f1ef0053521e0dd4b0974609c6",
-  "disposition": "advance",
-  "priority": "C/D1: raw projected holonomy probability and signed source overlap",
-  "summary": "Conditionally independent Wilson links along checkerboard winding lines yield a uniform relative product-Haar density estimate. A narrow-ribbon raw angle plateau is exponentially rare in the selected line count, despite bounded action infimum. Signed plaquette sources are handled termwise after freezing their own intersecting link.",
-  "verification": "Analytic staple decomposition and SU(2) harmonic contraction; fixture passed 1148358 quaternion, geometry and numerical Bessel checks. No Wilson sampling, physical renormalization, or priority claim.",
+  "started_utc": "2026-12-20T22:15:35.298Z",
+  "finished_utc": "2026-12-20T22:17:07.975Z",
+  "base_commit": "d0e80f5bd2cc52c4f6cd08fb9487f6f66cc8de5e",
+  "disposition": "falsification",
+  "priority": "C/D1: exact projected curvature observation versus the conditional raw-holonomy bridge",
+  "summary": "Four recorded adjacent projected plaquette traces and the previous fixed exterior recover each omitted projected link almost surely. Exact curvature refinement destroys the conditional Haar comparison; three readings are insufficient for the individual link.",
+  "verification": "Original Wilson staple geometry, projective sign/known norm proof and 87,676 finite exact arithmetic checks, including ambiguous and coherent controls. No physical spectral inference.",
   "blockers": [
-    "Continuous projected link-field covariance and renormalized physical stress coupling",
-    "Absolute low physical scalar inverse moment and common threshold"
+    "Physically normalized covariance of the actual retained continuous bridge",
+    "Absolute low physical scalar inverse moment, dense threshold and continuum construction"
   ],
-  "next_step": "Use the original projected local curvature source or a justified physically normalized collective readout; do not import the bare perimeter error into the absolute stress bound.",
+  "next_step": "Use a specified coarser observable with proved signed source control; do not iterate raw-Haar control through a separating exact curvature observation.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-raw-ribbon-holonomy-haar.md",
-    "continuation/verify-wilson-raw-ribbon-holonomy-haar-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-four-plaquette-reconstruction.md",
+    "continuation/verify-wilson-four-plaquette-reconstruction-2026-12-20.mjs"
   ]
 }
