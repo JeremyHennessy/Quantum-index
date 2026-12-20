@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T04:45:17.508Z",
-  "finished_utc": "2026-12-20T04:46:24.866Z",
-  "base_commit": "fdfc5c0085bd33aba46190fa042407f9c8e88241",
-  "disposition": "falsified",
-  "priority": "Track A A1 / D1",
-  "summary": "In the actual free transverse Maxwell comparator, fixed fractional neutral stress-shell attenuation by arbitrary bilocal finite-measure primitives requires both total variation of order at least eta^-1 and first spatial moment of order at least eta^-2. A compact screened inverse curl attains both orders; its correction is not the unchanged stress source.",
-  "verification": "3,225 exact moment and independent radial Fourier/residual quadrature checks; analytic two-photon and Wick-grade proof with explicit kernel.",
+  "started_utc": "2026-12-20T05:00:25.919Z",
+  "finished_utc": "2026-12-20T05:02:08.465Z",
+  "base_commit": "7eea96a186f52c194d9d00cfb754152622c31ef4",
+  "disposition": "advance",
+  "priority": "Track B / literal powered-minor priority",
+  "summary": "At n=8 and 9 the actual thickened projective diagonal has zero invariant sections in carrier degree, even though the unsaturated native quotient has 118 established at n=8 and at least 98 at n=9. Projective saturation cannot recover the capped result.",
+  "verification": "521 exact standard-graded multiplication and native multiplicity checks; Cartwright–Sturmfels Theorem 2.1 and Cook Theorem 1.1 read at their source. Chart and orientation were checked analytically.",
   "blockers": [
-    "No interacting gain beyond the Maxwell critical shell for the unchanged normalized source.",
-    "The original inverse-5/2 target, dense common threshold, and continuum theory are open."
+    "Literal unsaturated powered-minor rank priority unresolved; readiness B.",
+    "Original physical stress inverse moment, dense threshold and continuum construction unchanged."
   ],
-  "next_step": "Do not tune Maxwell-derived source corrections; quantify an interacting-only signed cancellation or genuine local gain for the unchanged Wilson scalar.",
+  "next_step": "Compare an actual unsaturated powered-minor resolution in the six carrier multidegrees; return primary attention to the unchanged signed physical stress.",
   "evidence_paths": [
-    "continuation/2026-12-20-maxwell-finite-range-stress-primitive.md",
-    "continuation/verify-maxwell-finite-range-primitive-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-POWERED-DIAGONAL-SATURATION-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-powered-diagonal-saturation-2026-12-20.mjs"
   ]
 }
