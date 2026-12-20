@@ -1,0 +1,37 @@
+# Exact local cooling from electric Gauss loops, without a small global heat trace
+
+Track A A2/D1 · December 20 UTC. This establishes a sharp uniform local cooling benchmark on the actual native compact Wilson transfer at **zero spatial magnetic coupling**. It counts every physical electric state with the complete original Gibbs denominator. No interacting, fixed-physical-scale or scalar stress moment conclusion is drawn.
+
+## 1. Positive Gauss trace and component removal
+
+Fix an even periodic cubic spatial torus of side L≥6, electric coupling β>0, and integer native period N. For the normalized one-link Wilson convolution k_β let t_j=I_(j+1)(β)/I₁(β), d_j=j+1. On the physical Gauss space the electric transfer is the restriction of ⊗_e k_β. Its vacuum is the product constant. An assigned set of link labels j_e contributes to the exact heat trace
+
+    [Π_e t_(j_e)^N] · Π_vertex dim Inv(⊗_incident V_(j_e)^(±)).
+
+Here duals are assigned according to orientation. This is Peter–Weyl followed by the gauge projection at each vertex: left and right index slots are distinct, and at a vertex only the invariant tensor space remains. All terms are nonnegative. Each connected component of nontrivial links has minimum degree two in any nonzero summand, since one nontrivial incident carrier cannot form an invariant with only trivial carriers. The components are vertex-disjoint and their weights factor, including after setting the labels of every touching exterior edge to zero.
+
+For a specified connected component C the probability that it is exactly present equals w(C) · Z_(off vertices(C))/Z, where w(C) sums only positive labels on C. Since assignments supported off those vertices embed by zero extension with the identical weights, the ratio is at most one. Set q_N=Σ_(j≥1)d_j² t_j^N. Bounding each intertwiner dimension by its ambient dimension gives w(C)≤q_N^|C|. The connected link sets of size k containing a fixed edge number at most 100^(k−1): traverse a deterministic spanning tree twice in the link graph (maximum degree 10) and recover the set from its visited edges. The cubic torus has girth four and no length-four windings at L≥6. Thus for 100q_N<1,
+    Pr(j_e>0) ≤ 100³ q_N^4 / (1−100q_N).
+This estimate is independent of volume and can be used when the full trace is exponentially large. For each fixed β, q_N tends to zero because the one-link spectrum is trace class with simple maximal eigenvalue and a strict gap to its next eigenvalue. A geometric estimate is q_N≤q_1(1−Δ)^(N−1).
+
+## 2. Sharp leading term and trace norm on the true local state
+
+Each component of exactly four edges is a unit plaquette cycle; the two-valent Gauss constraints require one common nonzero label, with one invariant at each vertex. Its exact total weight is w_N=Σ_(j≥1)t_j^(4N). The restricted-to-complement partition ratio above is exactly the probability that all edges touching the four plaquette vertices are trivial. A finite union bound using the preceding one-edge estimate makes this ratio 1−O(q_N^4) uniformly in the torus. The four plaquettes incident to a particular edge give mutually exclusive events that one of them is its exact component; all larger components containing that edge cost O(q_N^5) for 100 q_N≤1/2. It follows that
+    Pr(j_e>0)=4 w_N+O(q_N^5),
+as q_N→0, uniformly in L. In the error we used w_N≤q_N^4. The leading contribution is a gauge-closed loop, not four independent arbitrary link excitations.
+
+Regard the physical Gibbs state as a density on the ambient link Hilbert space supported on the original invariant subspace. It commutes with every link-representation projection because K and the genuine gauge projection do. Its restriction ρ_F to any finite edge region F is therefore block diagonal separating the rank-one all-trivial vector Ω_F from its complement, with trace-square convention unnecessary:
+    ||ρ_F−|Ω_F><Ω_F|||_1 = 2 Pr(at least one j_e>0 on F) ≤ C |F| q_N^4.
+The bound can be capped at 2. For one edge the leading trace-norm coefficient is 8 w_N. This is an actual *local* trace bound despite extensive common thermal energies; it is not a product-state assumption on the physical Hilbert space. A finite region can grow subject to the explicit linear size debit; no fixed physical scale follows when β depends on the mesh.
+
+## 3. Original magnetic marked comparison on the same step
+
+At s=0 write B=v^(-1/2)Σ_p χ₁(U_p). The positive oriented magnetic response of B on any bounded Borel frequency test f differs between the true physical Gibbs state and true vacuum by at most C ||f||∞ q_N^4, uniformly in volume. Indeed real-time evolution under −log K/h is supported on the original link support because the generator is a sum of commuting one-link terms in the kinematic space. More directly each one-plaquette positive spectral response is a linear functional of ρ_F on the four links, with norm at most 4||f||∞: the reduced state is stationary under the four-link generator, and in each local initial-energy block the spectral sum of transitions is bounded by ||χ₁(U_p)||². The functional exists equally for the vacuum and the full Gibbs restriction. Restriction to the gauge space agrees with the ambient evaluation because the full mark and time evolution preserve that space. Distinct plaquettes have zero cross term on each frequency test under an independent center sign on a link belonging to just one of the two plaquettes, while the states and generator are unchanged. The remaining 3v diagonal terms cancel the volume normalization.
+
+The actual native derivative with respect to magnetic s at zero is (V K+K V)/2. In the [original five-duration detector](2026-12-19-wilson-fixed-period-block-band.md) its pair kernel relative to the positive B measure is (1+r)²/2 times [K_(2n)(r)−K_n(r)]/(1−r)² with N≥7n, λ_b=r λ_a. This multiplier is bounded by 14n², so the same exact-clock detector with thermal or vacuum weights differs by at most C n² q_N^4; for the vacuum comparison use the *same N and n kernel* rather than replacing the return term with an infinite-time kernel. No stationarity assumption about high common energies has been added. The pure radial scalar derivative at s=0 is instead electric diagonal and has no strictly positive-frequency signal. We report this nontrivial magnetic benchmark, not an artificial promotion to the complete stress.
+
+## 4. Boundary and next step
+
+At nonzero s linkwise labels and every independent center sign are no longer conserved. The positive support-component decomposition and cross-plaquette selection used here therefore do **not** transfer by plugging an interacting Gibbs state into the formulas. For an interacting analogue one must control actual spacetime magnetic histories changing the labels, keep signed recoupling or bound a suitable absolute polymer norm, and charge the ambient ground-state dressing jointly. The [earlier ordered Hamiltonian local calibration](2026-12-17-wilson-three-harmonic-vacuum-calibration.md) uses a known strong-electric gap and dressing; the estimate here is an elementary original-step comparison with the closed-loop leading coefficient. It gives no gain over Maxwell at physical weak coupling. The inverse fifth, fourth-dimensional continuum and dense threshold are open.
+
+[Replay](verify-wilson-electric-gauss-local-cooling-2026-12-20.mjs): 437,935 exact graph incidence and toy Gauss trace assertions; analytic factorization and counting supply the actual bound.
