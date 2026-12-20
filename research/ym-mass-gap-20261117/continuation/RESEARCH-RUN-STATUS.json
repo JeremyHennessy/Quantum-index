@@ -1,22 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T17:45:21.572456+00:00",
-  "finished_utc": "2026-12-20T17:49:44.555Z",
-  "base_commit": "4f805659ce562a90d64a21bd41e7bbc4855729df",
-  "disposition": "advance",
-  "priority": "Track B: exact triadic quotient and divided-Pfaffian witness depth",
-  "summary": "Complete local Smith forms at degrees nine and ten; 15 named degree-ten classes span five independent order-nine directions inside the order-81 slots, not split order-nine factors.",
-  "verification": "Native exact projected rational ranks and unprojected modular elimination mod 81,243,729, plus target- and triple-augmented image cardinalities. m=27 attempt incomplete; no external review.",
+  "started_utc": "2026-12-20T18:00:45.969Z",
+  "finished_utc": "2026-12-20T18:02:59.659Z",
+  "base_commit": "56259c1e6a4579ee1deedfeb450782c521973949",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: joint physical Bohr frequency and thermal excitation control",
+  "summary": "Bounded original scalar in a gapped cubic model has a sharp ordinary thermal shell of order beta exp(-beta Delta) r^2; fixed-resolution cooling does not control the inverse fifth.",
+  "verification": "Analytic Fock pairing plus regular coarea and ordered-limit argument; 1915087 internal fixture assertions; no Wilson estimate or external review.",
   "blockers": [
-    "Higher-scale mixed-characteristic triadic survival and originality remain open.",
-    "No change to physical stress/gap obligations."
+    "No source-specific Wilson estimate for populated near-degenerate physical differences.",
+    "Absolute normalized connected vacuum stress, inverse fifth, and dense physical threshold remain open."
   ],
-  "next_step": "Return to Track A ordinary connected physical stress; later for Track B pursue a bounded mixed-characteristic certificate rather than extrapolating the base.",
+  "next_step": "Test a Wilson-specific low-frequency/common-energy estimate or an original-period comparison with a summable calibrated cooling error; no further rare-field optimization.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-LITERAL-SMITH-AND-WITNESS-DEPTH-2026-12-20.md",
-    "continuation/verify-paper-ii-triadic-rational-n9-2026-12-20.mjs",
-    "continuation/verify-paper-ii-triadic-rational-n10-2026-12-20.mjs",
-    "continuation/verify-paper-ii-triadic-local-image-2026-12-20.mjs"
+    "continuation/2026-12-20-gapped-ordinary-thermal-bohr-weight.md",
+    "continuation/verify-gapped-ordinary-thermal-bohr-weight-2026-12-20.mjs"
   ]
 }
