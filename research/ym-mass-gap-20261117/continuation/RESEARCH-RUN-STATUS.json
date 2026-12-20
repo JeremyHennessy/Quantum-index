@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T23:00:13.970Z",
-  "finished_utc": "2026-12-20T23:02:06.192Z",
-  "base_commit": "46335bbcdcb1377ace549fd64782ba2612b16acd",
-  "disposition": "falsified",
-  "priority": "C/D1: test positive local covariance weights on actual thermally typical Wilson exteriors",
-  "summary": "For two incident signed plaquette sources the conditional covariance has both order-one signs with volume-uniform positive actual Wilson probability at weak coupling. The gamma radial term and negative tangent configurations are both retained.",
-  "verification": "Analytic compact conditional law, natural-scale ambient moment and conditional cap construction; 984 finite geometry/quadrature checks. No ambient simulation, physical spectral estimate, or originality claim.",
+  "started_utc": "2026-12-20T23:15:14.705Z",
+  "finished_utc": "2026-12-20T23:17:03.206Z",
+  "base_commit": "559a31c08108641055a99fba84d35175454625b9",
+  "disposition": "advance",
+  "priority": "C/D1: actual averaged signed Wilson star and exterior covariance",
+  "summary": "Microscopic Wilson limit gives opposite averaged conditional signs in perpendicular and coplanar star geometries; exact exterior predictor compensation restores positive full covariance in both. Exact rational Fourier interval certifies the distinction.",
+  "verification": "Original Wilson periodic Gaussian chart and moment control, conditional rotor asymptotics and Wick identities; 73 exact integer and 24 Fourier checks. No physical-scale, priority or mass-gap claim.",
   "blockers": [
-    "Averaged signed propagation and continuous exterior-mean covariance at physical separation",
-    "Normalized inverse-5/2 moment, dense threshold and continuum construction"
+    "A signed interacting mechanism surviving refinement at fixed physical separation",
+    "Absolute scalar inverse moment, dense threshold and continuum existence"
   ],
-  "next_step": "Test a signed connected comparison that averages both local signs and actually controls the exterior response, rather than assuming entrywise positivity.",
+  "next_step": "Test a truly multiscale signed comparison that preserves the exterior predictor; do not optimize the microscopic averaging constant.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-typical-signed-star-covariance.md",
-    "continuation/verify-wilson-typical-signed-star-covariance-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-averaged-star-sign.md",
+    "continuation/verify-wilson-averaged-star-sign-2026-12-20.mjs"
   ]
 }
