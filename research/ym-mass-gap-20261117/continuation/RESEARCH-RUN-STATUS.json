@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T09:15:35.057Z",
-  "finished_utc": "2026-12-20T09:16:51.599Z",
-  "base_commit": "59c7dfa8cd51a450eb800213930820b8c5bbc881",
+  "started_utc": "2026-12-20T09:30:11.873Z",
+  "finished_utc": "2026-12-20T09:31:38.386Z",
+  "base_commit": "f90d1a85d846ea5f320410a657a497a50f4cff0a",
   "disposition": "advance",
-  "priority": "D1 actual source-weighted conditional center covariance",
-  "summary": "A cross-component affine center covariance requires both marked components to wrap; a rank-six character constraint reduces the ambient conditional winding cost to two anchored area factors, and gives a logarithmic topology prefactor for row sums.",
-  "verification": "1641941 exact checks; actual Wilson joint occupation bound reused without replica independence.",
+  "priority": "B/C/D1 finite nonlinear comparison of the actual retained Wilson action",
+  "summary": "Proved a finite-amplitude source-weighted density-ratio bound for center-integration corrections to dense sign-equivariant projected-field shifts, including real zero-trace crossings.",
+  "verification": "73981 exact checks; analytic original-law chessboard and correlated-color Hölder bound, keeping both density factors distinct.",
   "blockers": [
-    "Retained signed SO(3) mean covariance and the original physical inverse moment remain open."
+    "No bound on the ordinary retained adjoint action/source correlations or the physical inverse-5/2 moment.",
+    "Physical perturbation envelopes and relative source-normalization costs have to be independently established."
   ],
-  "next_step": "Pivot from center wrapping estimates to an interacting bound for the complete retained signed SO(3) means at physical separation.",
+  "next_step": "Attack the unchanged retained action and signed scalar source dynamics at physical scale; do not optimize center rarity as a substitute.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-two-wrapping-debit.md",
-    "continuation/verify-wilson-two-wrapping-debit-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-finite-retained-action-shift.md",
+    "continuation/verify-wilson-finite-retained-action-shift-2026-12-20.mjs"
   ]
 }
