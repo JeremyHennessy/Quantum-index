@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T10:29:55.981Z",
-  "finished_utc": "2026-12-20T10:31:11.160Z",
-  "base_commit": "442b4259fd87977cdfe8ae29d5128ac31d157b6e",
-  "disposition": "advance",
-  "priority": "Track A actual low-band concentration for families of coherent center defects",
-  "summary": "Proved product native slab costs and exponential count moments in every low physical state for disjoint changing plaquettes, and bounded unknown-location large connected contours and translated double walls by explicit entropy.",
-  "verification": "11557 exact multi-defect checks; native spectral union/probability identities and deterministic animal enumeration.",
+  "started_utc": "2026-12-20T10:44:56.187Z",
+  "finished_utc": "2026-12-20T10:46:10.130Z",
+  "base_commit": "b8da4b976d2032d01ad0f2e365275699902ddde8",
+  "disposition": "falsified",
+  "priority": "Track A near-degenerate center-lift dynamics and signed source",
+  "summary": "Derived the exact conditioned Wilson orbit chain. Slow sign transmission is sharp on a near-degenerate strip, yet cancels from the homogeneous spatial marker and is dark to the temporal mark.",
+  "verification": "8592 exact cycle enumeration checks plus analytic finite Haar disintegration, contraction and native strip embedding.",
   "blockers": [
-    "Near-degenerate signed lift pairs and dominant adjoint dynamics are not excluded.",
-    "Complete signed normalized inverse moment and dense physical threshold remain open."
+    "The local conditioned line is not a physical spectral line, and the retained adjoint/ambient contribution is uncontrolled.",
+    "The complete signed normalized inverse moment and common physical gap remain open."
   ],
-  "next_step": "Investigate actually source-bright near-degenerate lifts or retained common-energy propagation without presuming positive static gain.",
+  "next_step": "Pivot from pointwise center rates to unchanged signed source dynamics of the retained adjoint sector.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-multiple-defect-low-band-count.md",
-    "continuation/verify-wilson-multiple-defect-low-band-count-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-near-degenerate-orbit-chain.md",
+    "continuation/verify-wilson-near-degenerate-orbit-chain-2026-12-20.mjs"
   ]
 }
