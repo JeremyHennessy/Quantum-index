@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T07:59:38.322Z",
-  "finished_utc": "2026-12-20T08:00:50.033Z",
-  "base_commit": "019ce6ce903ef57684fef85e9e4beb3ceb744da9",
+  "started_utc": "2026-12-20T08:15:53.775Z",
+  "finished_utc": "2026-12-20T08:18:18.351Z",
+  "base_commit": "a26c442bb04e86d6fbbdd35ca9889248478217b6",
   "disposition": "advance",
-  "priority": "D1 full native midpoint vacuum stress under time refinement",
-  "summary": "An all-spin electric estimate and the retained K smoothing in the exact native vacuum equation identify the whole midpoint vector in norm. Its total mass and uncut inverse fifth pass time refinement in the strong-electric vacuum regime.",
-  "verification": "39994 exact arithmetic checks; analytic checks of magnetic label shifts, closed inverse-square-root domain, polar normalization and exact midpoint clock.",
+  "priority": "Track B exact all-pair 7-local quotient in both audited characters",
+  "summary": "The exact rational rank is 73 in both audited characters. This exhausts the certified 7-local pivot census and rules out hidden higher 7-adic factors in those two finite sectors.",
+  "verification": "990 literal projected columns, 24,662 exact primitive integer reductions, both modulo-2401 Smith censuses and independent SU(2) permutation dimension calculation.",
   "blockers": [
-    "Small magnetic coupling at fixed spatial spacing; no jointly uniform spatial refinement.",
-    "Physical running coupling, finite-period low-frequency response, dense continuum threshold and null exclusion remain open."
+    "The two remaining sign sectors, growing-grade behavior and priority are not decided by this work.",
+    "Track A physical spatial stress bound, dense threshold and continuum existence remain open."
   ],
-  "next_step": "Use the completed vacuum source identification as fixed-regulator input; pivot to a distinct Wilson-specific connected mechanism on the physical spatial path, not more cutoff or small-coupling optimizations.",
+  "next_step": "Return to Track A and test a genuinely interacting physical-scale connected mechanism. Keep this finite Track B classification separate from physics and preserve readiness B.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-native-full-midpoint-time-limit.md",
-    "continuation/verify-wilson-native-full-midpoint-time-limit-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-LOCAL-SMITH-2026-12-20.md",
+    "continuation/verify-paper-ii-b2-full-pair-local-smith-2026-12-20.mjs"
   ]
 }
