@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T01:30:22.816Z",
-  "finished_utc": "2026-12-20T01:32:22.841Z",
-  "base_commit": "f8ad67da310272f2f17e26a0ac7cde3503562b35",
+  "started_utc": "2026-12-20T01:45:29.402Z",
+  "finished_utc": "2026-12-20T01:46:19.619Z",
+  "base_commit": "aff78ceb80f07ea8467dc9ea1a07cfb26cccd57a",
   "disposition": "advance",
-  "priority": "Track A C/D1: volume-uniform original Wilson thermal normalization beyond finite magnetic bands",
-  "summary": "A local tilted-kernel bound and physical Gauss trace lower bound give exponential normalized heat capacity at fixed period on an explicit nonzero magnetic interval. Original scalar detector contributions touching any polynomial-size selected bounded-energy sector vanish as volume grows.",
-  "verification": "Exact compact Wilson transfer, local Rayleigh and spatial color Hölder proof, physical character lower bound and positive detector; 120,046 exact arithmetic assertions.",
+  "priority": "Track A C/D1: control the entire low energy-density sector without rank restriction",
+  "summary": "The actual finite-period Wilson detector receives exponentially small weight from all pairs with any endpoint of sufficiently low vacuum-relative energy density, at explicit nonzero magnetic coupling. High common energies remain essential.",
+  "verification": "Independent finite-period positive tilt upper and Gauss pressure lower, original marked row normalization, gapped product negative control, and 834 exact arithmetic assertions.",
   "blockers": [
-    "The thermally populated complementary sector, physical isotropic refinement, original normalized inverse moment and dense common threshold remain open."
+    "No control of the high-common-energy sector, the physical isotropic limits, or the original inverse fifth moment."
   ],
-  "next_step": "Seek a local source-weighted estimate or ordered cooling for the populated complement at fixed physical resolution rather than refine isolated-band Taylor coefficients.",
+  "next_step": "Work on a local heating/cooling comparison for high common energies at fixed physical resolution; stop extending low-density cuts unless they control the complement.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-direct-thermal-band-entropy.md",
-    "continuation/verify-wilson-direct-thermal-band-entropy-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-low-energy-density-thermal-cut.md",
+    "continuation/verify-wilson-low-energy-density-thermal-cut-2026-12-20.mjs"
   ]
 }
