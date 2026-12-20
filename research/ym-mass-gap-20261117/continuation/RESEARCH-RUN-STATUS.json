@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T14:45:34.937Z",
-  "finished_utc": "2026-12-20T14:47:32.151Z",
-  "base_commit": "188472f7f5febee65f2f06eb41e94baef87efc34",
+  "started_utc": "2026-12-20T15:00:57.728Z",
+  "finished_utc": "2026-12-20T15:02:55.714Z",
+  "base_commit": "cebb15cd31a3b26390b46b80bee978729118ae4b",
   "disposition": "falsified",
-  "priority": "Track A C/D1: spatial reflection of an unchanged positive forward energy band",
-  "summary": "Positive compact energy bands can violate far spatial reflection positivity in Maxwell and gapped Gaussian quadratic sources; finite-range contact repair cannot restore it.",
-  "verification": "Analytic bounded moment representation, Abel analytic continuation and genuine quadratic pair phase-space support; 2,368 exact rational controls.",
+  "priority": "Track A C/D1: quantitative two-port debit for non-sharp spatial positivity",
+  "summary": "An exact two-site reflection inequality forces tail mass of local-signal order in magnetic Maxwell and gapped quadratic comparators.",
+  "verification": "Analytic Fourier identity and quantitative phase-space boxes; 792 rational checks across 99 separations.",
   "blockers": [
-    "Actual connected interacting stress, inverse moment and common threshold remain open."
+    "Actual signed connected Wilson covariance, physical inverse fifth and common threshold remain open."
   ],
-  "next_step": "Use genuine signed Wilson connected dynamics or a quantitatively justified non-sharp tail; do not assume sharp-band spatial screening positivity.",
+  "next_step": "Pivot away from generic spatial positivity after sharp and non-sharp controls; test an interacting mechanism with original signs and exterior means retained.",
   "evidence_paths": [
-    "continuation/2026-12-20-sharp-physical-band-no-positive-spatial-screening.md",
-    "continuation/verify-sharp-physical-band-no-positive-spatial-screening-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-spatial-reflection-tail-debit.md",
+    "continuation/verify-wilson-spatial-reflection-tail-debit-2026-12-20.mjs"
   ]
 }
