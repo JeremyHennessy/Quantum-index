@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T15:30:44.270Z",
-  "finished_utc": "2026-12-20T15:32:01.910Z",
-  "base_commit": "bf4487db1eea9291f71970a8e93046ab4b635a3e",
+  "started_utc": "2026-12-20T15:45:59.620Z",
+  "finished_utc": "2026-12-20T15:47:11.790Z",
+  "base_commit": "a6ad7b27e75feb721a7c666b9a34f706e347812c",
   "disposition": "advance",
-  "priority": "Track A C/D1: true Wilson average of signed reflected front",
-  "summary": "The original leading reflected cross-front is an exact positive matrix of exterior-conditioned current means at arbitrary site-reflected separation, with all arm interference.",
-  "verification": "Analytic unique-midpoint/geodesic factoring, full Wilson path conditioning and vacuum limit; 3,885 exact internal checks.",
+  "priority": "Track B: exact integral annihilator of the transported full-cut Pfaffian class",
+  "summary": "Four-label divided cofactors give integral sevenfold membership. Combined with base/Frobenius survival, all fifteen named lifts span a direct (Z/7)^5 at every seven-power scale.",
+  "verification": "Exact Plücker/cofactor proofs, quotient retraction and 13,561 rational/integer checks on 240 instances.",
   "blockers": [
-    "No connected upper bound on the current covariance or full physical band; no common gap or continuum claim."
+    "Other Smith factors and scientific priority remain open. No mass-gap or external-review claim."
   ],
-  "next_step": "Target a Wilson-specific bound on the size of the conditioned geodesic current with all routes retained, or pivot to an independent signed dynamical mechanism.",
+  "next_step": "Track A: test quantitative size of actual reflected boundary-current covariance. Track B: distinguish full scaled quotient factors from the now-exact summand.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-reflected-force-front-boundary-gram.md",
-    "continuation/verify-wilson-reflected-force-front-boundary-gram-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-EXACT-SEVEN-SUMMAND-2026-12-20.md",
+    "continuation/verify-paper-ii-divided-pfaffian-exact-seven-summand-2026-12-20.mjs"
   ]
 }
