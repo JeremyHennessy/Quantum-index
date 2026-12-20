@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T19:45:49.343Z",
-  "finished_utc": "2026-12-20T19:49:55.974Z",
-  "base_commit": "c000a20e1e6eaa92d54c6270ee3124cea9ad7545",
+  "started_utc": "2026-12-20T20:00:07Z",
+  "finished_utc": "2026-12-20T20:03:43.273Z",
+  "base_commit": "f0c3cb4ff2738e3742c1e82cbb670e0e4e29a268",
   "disposition": "advance",
-  "priority": "Track A C/D1: original-law relative action of dense separated Wilson rotations",
-  "summary": "Bounded the exact center-induced projected action rectangle in L², with a quadratic squared-angle cost and the complete signed-source envelope. The bound applies to separated dense prescribed physical sheets at small fixed amplitude along the logarithmic path.",
-  "verification": "Analytic normalized compact density comparison, exact center score Hessian and original-law sign-switch estimates; 30994 exact finite orbit, Haar-ratio and row fixture checks.",
+  "priority": "Track A C/D1: unchanged Wilson stress-source localization in the continuous projection",
+  "summary": "Two original Wilson copies sharing only the projected collar support an exact conditional switch. The full signed projected source is approximated by its local SO(3) conditional mean at controlled physical precision, with weighted rare-event and winding costs.",
+  "verification": "Conditional Hilbert-space duality, closed-component exactness and original-law density preservation, plus 1461680 exact cochain, product-weight and conditional-variance fixture assertions; internal only.",
   "blockers": [
-    "No estimate for the continuous SO(3) response or field-dependent aligned maps.",
-    "No absolute normalized physical stress moment, dense gap or continuum construction."
+    "The ordinary continuous projected covariance of the two localized marks is not bounded.",
+    "No physical Bohr inequality, inverse-5/2 moment, dense spectral gap or continuum construction."
   ],
-  "next_step": "Use the continuous projected problem and the actual normalized stress, rather than further center-orbit refinement. Test a Wilson-specific retained-source comparison at physical separation.",
+  "next_step": "Test an actual two-local-marker correlation mechanism for the surviving continuous projected Wilson field; do not revisit center-only localization.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-relative-projected-action-cross-influence.md",
-    "continuation/verify-wilson-relative-projected-action-cross-influence-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-mixed-projection-source-localization.md",
+    "continuation/verify-wilson-mixed-projection-source-localization-2026-12-20.mjs"
   ]
 }
