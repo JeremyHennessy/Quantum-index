@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T14:30:41.827Z",
-  "finished_utc": "2026-12-20T14:33:39.307Z",
-  "base_commit": "ff467bae5cbda62dd6b9f27f84a695d3dd86c86e",
-  "disposition": "advance",
-  "priority": "Track B: structural transport of full literal invariant-input torsion",
-  "summary": "Five bounded-exponent literal torsion witnesses persist at every seven-power scale, by Frobenius contraction in the complete multigraded bracket ring and explicit mod-49 lifts.",
-  "verification": "495-column base rank replay, 1,542 exact arithmetic checks across ten scales, analytic ideal-contraction and Smith-slot argument with theorem attribution.",
+  "started_utc": "2026-12-20T14:45:34.937Z",
+  "finished_utc": "2026-12-20T14:47:32.151Z",
+  "base_commit": "188472f7f5febee65f2f06eb41e94baef87efc34",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: spatial reflection of an unchanged positive forward energy band",
+  "summary": "Positive compact energy bands can violate far spatial reflection positivity in Maxwell and gapped Gaussian quadratic sources; finite-range contact repair cannot restore it.",
+  "verification": "Analytic bounded moment representation, Abel analytic continuation and genuine quadratic pair phase-space support; 2,368 exact rational controls.",
   "blockers": [
-    "Exact higher-scale order-7 versus order-49 split and scientific priority remain unknown. No physical mass-gap advance in this batch."
+    "Actual connected interacting stress, inverse moment and common threshold remain open."
   ],
-  "next_step": "Track A: seek a true connected interacting estimate for the surviving reduced normalized stress. Track B: test mixed-characteristic lift for exact orders, not larger modular rank alone.",
+  "next_step": "Use genuine signed Wilson connected dynamics or a quantitatively justified non-sharp tail; do not assume sharp-band spatial screening positivity.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-FROBENIUS-TRANSPORT-2026-12-20.md",
-    "continuation/verify-paper-ii-divided-pfaffian-frobenius-transport-2026-12-20.mjs"
+    "continuation/2026-12-20-sharp-physical-band-no-positive-spatial-screening.md",
+    "continuation/verify-sharp-physical-band-no-positive-spatial-screening-2026-12-20.mjs"
   ]
 }
