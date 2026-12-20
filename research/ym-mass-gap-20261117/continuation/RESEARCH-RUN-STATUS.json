@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T15:15:08.454Z",
-  "finished_utc": "2026-12-20T15:16:57.312Z",
-  "base_commit": "f77902a6bdd41063bf6248fcf2f0d779bf5c0b1a",
+  "started_utc": "2026-12-20T15:30:44.270Z",
+  "finished_utc": "2026-12-20T15:32:01.910Z",
+  "base_commit": "bf4487db1eea9291f71970a8e93046ab4b635a3e",
   "disposition": "advance",
-  "priority": "Track A C/D1: original signed Wilson mixed-force propagation",
-  "summary": "Computed the first separated retarded coefficient as a signed geodesic Hessian chain and exhibited both signs at arbitrary distances in actual low-curvature noncommuting Wilson fields.",
-  "verification": "Analytic quaternion commutator induction and 4,299 exact shortest-path and signed derivative checks.",
+  "priority": "Track A C/D1: true Wilson average of signed reflected front",
+  "summary": "The original leading reflected cross-front is an exact positive matrix of exterior-conditioned current means at arbitrary site-reflected separation, with all arm interference.",
+  "verification": "Analytic unique-midpoint/geodesic factoring, full Wilson path conditioning and vacuum limit; 3,885 exact internal checks.",
   "blockers": [
-    "No ensemble-weighted cancellation, late-time stress decay, inverse fifth or gap result."
+    "No connected upper bound on the current covariance or full physical band; no common gap or continuum claim."
   ],
-  "next_step": "Test a genuine signed ensemble average or source-weighted influence bound; do not optimize the absolute force cone or pointwise sign.",
+  "next_step": "Target a Wilson-specific bound on the size of the conditioned geodesic current with all routes retained, or pivot to an independent signed dynamical mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-signed-shortest-force-front.md",
-    "continuation/verify-wilson-signed-shortest-force-front-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-reflected-force-front-boundary-gram.md",
+    "continuation/verify-wilson-reflected-force-front-boundary-gram-2026-12-20.mjs"
   ]
 }
