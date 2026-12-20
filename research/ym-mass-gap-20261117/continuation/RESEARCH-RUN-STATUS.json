@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T12:14:53.510Z",
-  "finished_utc": "2026-12-20T12:17:01.835Z",
-  "base_commit": "c134c861d15f83d9e5a1f44bd1061e063322ccc7",
+  "started_utc": "2026-12-20T12:30:43Z",
+  "finished_utc": "2026-12-20T12:32:32Z",
+  "base_commit": "ccc2774e79839593561ddddb408bbcd4c173ec6c",
   "disposition": "advance",
-  "priority": "Track A sharp scale criterion for retaining the complete vacuum source in a form comparison",
-  "summary": "Proved a sharp squared band loss O(ε²b) for a fixed signed source supported above a reference threshold. An isospectral positive Markov pair with identical vacuum/observable and bounded inverse fourth falsifies weaker relative-error rates for the inverse fifth.",
-  "verification": "17380 rational checks, analytic form-domain Sylvester argument and strict Markov generator signs.",
+  "priority": "C/D1 native comparison and source threshold circularity",
+  "summary": "Global relative convergence to uniformly source-dark references already forces a scalar spectral threshold. The original native signed source instead admits a three-residual heat test with summable cubic truncation error and a positive gapless validation.",
+  "verification": "Exact rational arithmetic, 2632 assertions: 34 blocks and 330 noncommuting vector fixtures. No Wilson simulation, thermal closure or continuum proof.",
   "blockers": [
-    "No suitable Wilson reference and certified relative form error at the required window resolution yet.",
-    "No complete physical stress estimate, continuum proof, or mass gap."
+    "No interacting upper bound for the coherent original-step Wilson residual at long physical times.",
+    "No fixed-period thermal transfer, uniform physical normalization, common threshold or continuum construction."
   ],
-  "next_step": "Investigate a Wilson-specific off-diagonal form gain across the physical soft/hard split rather than whole-kernel norm approximation.",
+  "next_step": "Test a specific independently constructible Wilson magnetic reference for cancellation of the three combined native transfer differences, or pivot if only generic closeness remains.",
   "evidence_paths": [
-    "continuation/2026-12-20-signed-source-relative-form-band-threshold.md",
-    "continuation/verify-signed-source-relative-form-band-threshold-2026-12-20.mjs"
+    "continuation/2026-12-20-native-coherent-residual.md",
+    "continuation/verify-native-coherent-residual-2026-12-20.mjs"
   ]
 }
