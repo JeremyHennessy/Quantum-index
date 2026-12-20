@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T03:15:40.705Z",
-  "finished_utc": "2026-12-20T03:17:08.699Z",
-  "base_commit": "40113c5b46bc17c5b111bf4677614bbadf4af028",
-  "disposition": "falsified",
-  "priority": "A2/D1 isotropic challenge to native positive block bridges",
-  "summary": "True isotropic Wilson closure moments are a_beta^k and imply long open spatial footprint crossings. This falsifies extending the known anisotropic flag proof via typical-field connection probabilities, not a physical gap.",
-  "verification": "Linked exact original-law chessboard probability and conditional flag bound; 75579 exact crossing/binomial assertions including 74954 planar patterns.",
+  "started_utc": "2026-12-20T03:29:50.432Z",
+  "finished_utc": "2026-12-20T03:31:48.987Z",
+  "base_commit": "ce96b52b6f379b0ddb25b0d3765091d011535cc9",
+  "disposition": "advance",
+  "priority": "A2/D1 actual signed native anisotropic source",
+  "summary": "Pays the original finite-period forward scalar midpoint band at nonzero anisotropic magnetic coupling by forced-support bridge switching and positive exact slot conversion, including electric and magnetic marks and all thermal energies.",
+  "verification": "Separate spatial support/clock proof and 47880 exact original-slot spectral and centering identities.",
   "blockers": [
-    "Dense original neutral and collective magnetic contribution",
-    "Source-relative or signed physical bridge bound and inverse-5/2 moment"
+    "Dense interacting physical isotropic sector unchanged",
+    "Uniform physical normalization and continuum stress moment open"
   ],
-  "next_step": "Pivot from absolute Haar reset flags to source-relative comparisons on normalized interacting bridges, or controlled signed cancellation of the retained neutral means.",
+  "next_step": "Pivot to interacting neutral source-relative comparisons at isotropy; do not optimize the completed anisotropic benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-isotropic-reset-flag-percolation.md",
-    "continuation/verify-wilson-isotropic-reset-flag-percolation-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-anisotropic-native-scalar-shell.md",
+    "continuation/verify-wilson-anisotropic-native-scalar-shell-2026-12-20.mjs"
   ]
 }
