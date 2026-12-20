@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T16:15:51.340Z",
-  "finished_utc": "2026-12-20T16:18:08.156Z",
-  "base_commit": "54b9b95f95efd8ae3922d1caa57e304b8257569d",
-  "disposition": "advance",
-  "priority": "C/D1: actual Wilson axial weak-angle stress-current contraction",
-  "summary": "A two-sided vacuum shift gives squared directional loss c/κ per axial plaquette at Hamiltonian scaling; improves the reflected first coefficient without rare large angles.",
-  "verification": "Direct path-shift and six-pair argument; 102,500 independent algebraic checks, not a physical spectrum calculation or external referee review.",
+  "started_utc": "2026-12-20T16:29:37.604Z",
+  "finished_utc": "2026-12-20T16:31:57.707Z",
+  "base_commit": "49e92dbc9a3eae328367fe5c9fed739795b6f75a",
+  "disposition": "falsified",
+  "priority": "C/D1: extra signed cancellation at the first nonunique shortest Wilson front",
+  "summary": "The actual two-route diamond contrast is bounded by five Wilson defects, preserving common stems and endpoint weights. In the unit tangent diagnostic the true weak vacuum has cross term 1−O(κ⁻¹), not additional cancellation.",
+  "verification": "Analytic ground-state bump variational estimate and path transport identities; 129,072 internally replayed quaternion/link-graph checks. Not external review or spectral simulation.",
   "blockers": [
-    "Nonunique signed front sums, later-time propagation, original normalized full low-energy stress and common mass gap remain open."
+    "Original signed stress normalization, physical source overlap, long-time/positive-frequency aggregate and common gap remain unresolved."
   ],
-  "next_step": "Bound the first two-route signed reflected Gram with shared active variables rather than reusing a one-route product.",
+  "next_step": "Return to a connected actual-source estimate for signed magnetic/electric contributions in the positive frequency window, rather than refining fixed retarded jets.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-weak-angle-first-front.md",
-    "continuation/verify-wilson-weak-angle-first-front-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-first-front-diamond-coherence.md",
+    "continuation/verify-wilson-first-front-diamond-coherence-2026-12-20.mjs"
   ]
 }
