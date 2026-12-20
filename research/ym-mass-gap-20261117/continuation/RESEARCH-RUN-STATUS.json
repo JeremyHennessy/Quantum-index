@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T01:15:32.160Z",
-  "finished_utc": "2026-12-20T01:16:38.762Z",
-  "base_commit": "6ec26785aee3b56064f9bc611b19434ed1783217",
+  "started_utc": "2026-12-20T01:30:22.816Z",
+  "finished_utc": "2026-12-20T01:32:22.841Z",
+  "base_commit": "f8ad67da310272f2f17e26a0ac7cde3503562b35",
   "disposition": "advance",
-  "priority": "Track B Paper I: independent primary-source comparison to a signed magnetic Hamiltonian oracle",
-  "summary": "An actual SU(2) plaquette witness at every fused-color cutoff gives a strictly positive second-order return through removed states, absent from exponentiating the compressed generator. The published signed oracle does not imply original-step Wilson deletion.",
-  "verification": "Read Draper arXiv:2608.17115v1 §§2, 4, 8, 9; exact physical SU(2) Clebsch–Gordan and positive-transfer calculation; 24,576 exact matrix assertions.",
+  "priority": "Track A C/D1: volume-uniform original Wilson thermal normalization beyond finite magnetic bands",
+  "summary": "A local tilted-kernel bound and physical Gauss trace lower bound give exponential normalized heat capacity at fixed period on an explicit nonzero magnetic interval. Original scalar detector contributions touching any polynomial-size selected bounded-energy sector vanish as volume grows.",
+  "verification": "Exact compact Wilson transfer, local Rayleigh and spatial color Hölder proof, physical character lower bound and positive detector; 120,046 exact arithmetic assertions.",
   "blockers": [
-    "No uniform physical-scale comparison or worldwide priority determination. Manuscript readiness B."
+    "The thermally populated complementary sector, physical isotropic refinement, original normalized inverse moment and dense common threshold remain open."
   ],
-  "next_step": "Return to Track A; in the next Track B batch examine rigorous energy-window truncation criteria with the actual native source and exact clock held fixed.",
+  "next_step": "Seek a local source-weighted estimate or ordered cooling for the populated complement at fixed physical resolution rather than refine isolated-band Taylor coefficients.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-MAGNETIC-ORACLE-NATIVE-TRANSFER-PRIORITY-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-magnetic-oracle-native-transfer-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-direct-thermal-band-entropy.md",
+    "continuation/verify-wilson-direct-thermal-band-entropy-2026-12-20.mjs"
   ]
 }
