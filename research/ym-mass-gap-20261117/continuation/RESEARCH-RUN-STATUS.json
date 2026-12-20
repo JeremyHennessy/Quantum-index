@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T00:15:25.540Z",
-  "finished_utc": "2026-12-20T00:16:44.619Z",
-  "base_commit": "9287609e6f249630c49a41c210ead5ed671525af",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 axial screening of the actual signed source",
-  "summary": "A strictly positive, finite-range, hypercubic Gaussian comparator screens every orthogonal time character at the same axial rate. Exact signed native five-duration test does not cancel the surviving spatial term.",
-  "verification": "Analytic tensor precision, Mehler transfer through each axis, and 61,320 exact rational covariance and detector checks.",
+  "started_utc": "2026-12-20T00:35:03.233Z",
+  "finished_utc": "2026-12-20T00:36:34.544Z",
+  "base_commit": "ba12619d457a1ae942176a6671ed752c05a96c4f",
+  "disposition": "advance",
+  "priority": "Track A C/D1 actual compact magnetic neutral-band dynamics",
+  "summary": "The actual Wilson magnetic factor induces strictly positive second-order hopping between edge-sharing plaquette states; nonsharing hops cancel. The first electric band splits with an explicit quadratic momentum edge.",
+  "verification": "Analytic Gauss-space perturbation, exact link parity and Haar/Clebsch–Gordan weights. 1,111,112 exact geometry and rational assertions; no full spectrum simulation.",
   "blockers": [
-    "Actual Wilson joint signed propagation and the original normalized absolute stress moment remain unproved."
+    "No volume/coupling-uniform remainder toward the isotropic theory, no complete signed stress overlap, and no inverse-5/2 moment."
   ],
-  "next_step": "Work on Wilson-specific source dynamics; do not use temporal character labels and hypercubic symmetry alone as a spatial screening estimate.",
+  "next_step": "Target a stable marked Wilson estimate that retains neutral transitions and survives the physical limits; do not equate this band’s dispersion with the full physical spectrum.",
   "evidence_paths": [
-    "continuation/2026-12-20-hypercubic-spatial-screening-countertest.md",
-    "continuation/verify-hypercubic-spatial-screening-countertest-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-magnetic-plaquette-band-hopping.md",
+    "continuation/verify-wilson-magnetic-plaquette-band-hopping-2026-12-20.mjs"
   ]
 }
