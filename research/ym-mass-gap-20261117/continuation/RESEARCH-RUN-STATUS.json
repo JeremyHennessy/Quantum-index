@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T02:14:39.571Z",
-  "finished_utc": "2026-12-20T02:15:48.656Z",
-  "base_commit": "e6549f6f53150f6ae9d631163dab099d1463c446",
+  "started_utc": "2026-12-20T02:29:41.599Z",
+  "finished_utc": "2026-12-20T02:31:25.226Z",
+  "base_commit": "2b491f1e9bd7b2e4bb6653cddb2c1cc8ad4972c5",
   "disposition": "advance",
-  "priority": "A2/D1 native Wilson local cooling",
-  "summary": "Exact original-step first magnetic derivative of local Gibbs-to-vacuum cooling, uniform in spatial volume at fixed electric coupling; no nonzero-coupling or stress-spectrum estimate.",
-  "verification": "Analytic Gauss projection, center selection, exact product derivative and Schatten bound; 197568 independent exact arithmetic fixture checks.",
+  "priority": "A2/D1 native connected magnetic exterior",
+  "summary": "Proved exact disconnected two-replica cancellation and a geometric occupied-union spatial tail for repeated exterior plaquettes in the native second magnetic derivative.",
+  "verification": "Full Gauss-block swap and Schatten bound reviewed analytically; 9127005 exact weighted-chain assertions including 1303647 disconnected switches.",
   "blockers": [
-    "Connected nonlinear magnetic history control at nonzero coupling",
-    "Full signed physically normalized stress response and inverse-5/2 moment"
+    "Nonzero-coupling magnetic histories and physical-scale uniformity",
+    "Complete normalized signed stress response and inverse-5/2 moment"
   ],
-  "next_step": "Test a connected two-insertion estimate on the exact native transfer, removing distant repeated-plaquette effects by a proved normalization cancellation or pivot if not uniform.",
+  "next_step": "Seek a finite-coupling connected magnetic-history estimate with explicit admissible scale or pivot from perturbative coefficients; resume theorem-level Track B comparison in its next batch.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-electric-first-magnetic-cooling.md",
-    "continuation/verify-wilson-electric-first-magnetic-cooling-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-second-magnetic-exterior-switch.md",
+    "continuation/verify-wilson-second-magnetic-exterior-switch-2026-12-20.mjs"
   ]
 }
