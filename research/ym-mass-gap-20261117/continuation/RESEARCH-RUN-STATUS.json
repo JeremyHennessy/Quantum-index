@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T14:00:34.936Z",
-  "finished_utc": "2026-12-20T14:01:59.450Z",
-  "base_commit": "1e0587da47e908648ac57e5c3a3f33aa5dca8a00",
+  "started_utc": "2026-12-20T14:14:54.120Z",
+  "finished_utc": "2026-12-20T14:16:12.828Z",
+  "base_commit": "4b61733668ef89d500ef2f820064d8e25d8add2b",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual high-spin-suppressed quadratic clock leakage",
-  "summary": "Proved original-band clock metric identity and rank-free leakage bound for a fixed patch; a moving cutoff pays the inverse-fifth hard-reference leakage term at fixed spatial regulator.",
-  "verification": "Operator-form derivation, separated semigroup sandwich and 8,568 exact rational checks on 357 noncommuting finite blocks.",
+  "priority": "Track A C/D1 actual Wilson reverse band and unchanged source transport",
+  "summary": "Reverse factorial control for the lifted reduced band establishes two-way unchanged-source window bounds at fixed regulator with summable compression error.",
+  "verification": "Analytic graph and separated Sylvester proofs; 28,560 exact rational checks across 357 signed block fixtures.",
   "blockers": [
-    "No decomposition or suppression of the actual retained low-energy stress; no common thermal, isotropic, dense threshold or continuum claim."
+    "No upper bound on the genuinely interacting reduced low source with surviving exterior correlations; no native finite-period, continuum or common gap claim."
   ],
-  "next_step": "Target the original signed source's retained low component and physical exterior covariance; no more optimization of the high-spin clock alone.",
+  "next_step": "Test the surviving reduced signed source against a genuinely connected mechanism; do not further optimize the already summable local transport error.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-factorial-quadratic-clock-leakage.md",
-    "continuation/verify-wilson-factorial-quadratic-clock-leakage-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-two-way-schur-source-window.md",
+    "continuation/verify-wilson-two-way-schur-source-window-2026-12-20.mjs"
   ]
 }
