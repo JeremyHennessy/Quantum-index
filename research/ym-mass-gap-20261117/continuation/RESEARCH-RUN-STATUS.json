@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T03:00:32.509Z",
-  "finished_utc": "2026-12-20T03:02:22.873Z",
-  "base_commit": "9f178b53280451c53f862007329ed1e5729764f8",
-  "disposition": "advance",
-  "priority": "A2/D1 actual finite-interaction bridge",
-  "summary": "Exact normalized electric block-bridge flags give exponential space/time clustering and a dense original-transfer threshold for a quantified nonzero anisotropic magnetic interval at any fixed electric coupling.",
-  "verification": "Analytic positivity, conditional independent flags, exact exchange, and spectral-density argument; 30019 exact independent normalization/switch checks including 10000 disconnected pairs.",
+  "started_utc": "2026-12-20T03:15:40.705Z",
+  "finished_utc": "2026-12-20T03:17:08.699Z",
+  "base_commit": "40113c5b46bc17c5b111bf4677614bbadf4af028",
+  "disposition": "falsified",
+  "priority": "A2/D1 isotropic challenge to native positive block bridges",
+  "summary": "True isotropic Wilson closure moments are a_beta^k and imply long open spatial footprint crossings. This falsifies extending the known anisotropic flag proof via typical-field connection probabilities, not a physical gap.",
+  "verification": "Linked exact original-law chessboard probability and conditional flag bound; 75579 exact crossing/binomial assertions including 74954 planar patterns.",
   "blockers": [
-    "Explicit anisotropic interval does not include s comparable to β on physical path",
-    "Physically normalized native stress signal and continuum inverse-5/2 moment remain open"
+    "Dense original neutral and collective magnetic contribution",
+    "Source-relative or signed physical bridge bound and inverse-5/2 moment"
   ],
-  "next_step": "Test whether any Wilson-specific normalized bridge bound controls the magnetic footprint near isotropy; if flags saturate, pivot to dynamically relative or coarse-field source control instead of optimizing the elementary constants.",
+  "next_step": "Pivot from absolute Haar reset flags to source-relative comparisons on normalized interacting bridges, or controlled signed cancellation of the retained neutral means.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-block-bridge-finite-magnetic-cooling.md",
-    "continuation/verify-wilson-block-bridge-finite-magnetic-cooling-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-isotropic-reset-flag-percolation.md",
+    "continuation/verify-wilson-isotropic-reset-flag-percolation-2026-12-20.mjs"
   ]
 }
