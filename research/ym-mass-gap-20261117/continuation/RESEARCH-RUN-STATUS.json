@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T15:45:59.620Z",
-  "finished_utc": "2026-12-20T15:47:11.790Z",
-  "base_commit": "a6ad7b27e75feb721a7c666b9a34f706e347812c",
+  "started_utc": "2026-12-20T16:00:42.629Z",
+  "finished_utc": "2026-12-20T16:02:14.691Z",
+  "base_commit": "602c51739a2b86a6c1bb8c1aca73070a3eb58dcb",
   "disposition": "advance",
-  "priority": "Track B: exact integral annihilator of the transported full-cut Pfaffian class",
-  "summary": "Four-label divided cofactors give integral sevenfold membership. Combined with base/Frobenius survival, all fifteen named lifts span a direct (Z/7)^5 at every seven-power scale.",
-  "verification": "Exact Plücker/cofactor proofs, quotient retraction and 13,561 rational/integer checks on 240 instances.",
+  "priority": "Track A C/D1: actual angular contraction of reflected boundary current",
+  "summary": "Three consecutive Wilson Hessians contract the full axial tangent plane with uniform true-vacuum conditional probability, giving fixed-regulator exponential decay for the first reflected coefficient.",
+  "verification": "Exact SU(2) three-squeeze identity, vacuum Feynman–Kac comparison, iterated conditional bound and 10,234 exact internal checks.",
   "blockers": [
-    "Other Smith factors and scientific priority remain open. No mass-gap or external-review claim."
+    "Rare-angle rate may vanish too fast in physical refinement; multiple routes, full time/thermal stress response and mass gap remain open."
   ],
-  "next_step": "Track A: test quantitative size of actual reflected boundary-current covariance. Track B: distinguish full scaled quotient factors from the now-exact summand.",
+  "next_step": "Test actual weak-field angular and source-weighted contraction without discarding retained exteriors or assuming independent curvature.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-EXACT-SEVEN-SUMMAND-2026-12-20.md",
-    "continuation/verify-paper-ii-divided-pfaffian-exact-seven-summand-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-axis-current-first-front-contraction.md",
+    "continuation/verify-wilson-axis-current-first-front-contraction-2026-12-20.mjs"
   ]
 }
