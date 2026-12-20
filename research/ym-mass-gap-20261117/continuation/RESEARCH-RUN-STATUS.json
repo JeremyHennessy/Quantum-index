@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T18:59:28.303Z",
-  "finished_utc": "2026-12-20T19:02:03.267Z",
-  "base_commit": "df2f1a8e08bfa084f3bf89e824e28d8a8ccb8552",
+  "started_utc": "2026-12-20T19:14:26.385Z",
+  "finished_utc": "2026-12-20T19:17:12.489Z",
+  "base_commit": "41b0ff351c39e63be49873bf9d0c8a378288d10a",
   "disposition": "advance",
-  "priority": "Track A A2/C/D1: complete original-step second magnetic cooling derivative",
-  "summary": "Combined the existing time-separated exterior switch with new near-insertion longest-seam and hybrid-heat bounds. The full second magnetic derivative of a bounded local observable cools exponentially at fixed native coupling, uniformly in spatial volume.",
-  "verification": "Analytic physical trace and normalized clock argument, local hybrid component deletion and finite-volume analytic ground-state identification. 19199 exact internal replay assertions including both-excited transitions.",
+  "priority": "Track A A2/C/D1: original-clock signed cooling at nonzero native magnetic strength",
+  "summary": "Proved an exponential, volume-uniform finite-period/vacuum comparison for the complete signed native slot score by switching a common core between two exact Gibbs laws with different caps.",
+  "verification": "Actual Wilson fine-bridge factorization and original trace insertion; 4533605 exact fixture assertions including 995328 disconnected two-period switches and a nonzero connected cap effect.",
   "blockers": [
-    "No Cauchy or linked control for the complete finite-magnetic signed stress.",
-    "No physical weak-isotropic calibration, inverse fifth, continuum limit or dense common threshold."
+    "The positive flags percolate on the weak-isotropic path; the relative dense-sector Wilson bridge is not paid.",
+    "No physical source calibration, absolute isotropic inverse fifth, continuum limit or dense common threshold."
   ],
-  "next_step": "Pivot from Taylor orders to finite-magnetic original signed-source control. Use actual normalized interacting comparison; do not extrapolate from the full quadratic derivative.",
+  "next_step": "Seek a relative source-specific comparison in the dense native weak-isotropic regime, not further optimization of positive flag or cooling constants. Maintain separate manuscript work.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-complete-second-magnetic-local-cooling.md",
-    "continuation/verify-wilson-complete-second-magnetic-local-cooling-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-native-marked-period-comparison.md",
+    "continuation/verify-wilson-native-marked-period-comparison-2026-12-20.mjs"
   ]
 }
