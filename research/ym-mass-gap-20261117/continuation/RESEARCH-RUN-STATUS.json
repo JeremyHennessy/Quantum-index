@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T21:16:05.685Z",
-  "finished_utc": "2026-12-20T21:18:25.985Z",
-  "base_commit": "3e10f32112efdf1d8cf74b3601b877b029d30b2a",
+  "started_utc": "2026-12-20T21:30:15.119Z",
+  "finished_utc": "2026-12-20T21:32:34.330Z",
+  "base_commit": "1ec4be26388c81d229f3a3d92c15eb5ea81dd73b",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "In the original weak-isotropic Wilson torus, three narrow one-arc projected ribbons suffice for a weighted rare-disagreement bound on the relative cut holonomy. The original collar sign bound combines with it, leaving only the continuous projected covariance in the enlarged geometry.",
-  "verification": "Exact finite-cochain and source-weight fixture passed 1434925 assertions, including both lateral boundary and nonexact winding alternatives. Internal proof review only.",
+  "priority": "Track B: Paper I native Wilson deletion priority",
+  "summary": "Compared published high-flux fragmentation hypotheses and exhibited an exact gauge-invariant SU(2) theta strand crossing every low proper-color cutoff with equal native electric eigenvalues and magnetic matrix element 1/[(n+1)(n+2)]. The conventional nonresonant denominator is unavailable on this strand.",
+  "verification": "Primary v4 paper sections and equations inspected. Independent exact Racah-sum replay passed 21052 checks across two magnetic labels, both mirrors, n=0..64 and multiple original periods. Internal only.",
   "blockers": [
-    "Continuous projected covariance at physical separation",
-    "Unchanged normalized physical trace inverse moment and dense threshold"
+    "Worldwide priority and external verification remain unresolved; readiness B.",
+    "No estimate of interacting absolute normalized scalar source weight or inverse moment."
   ],
-  "next_step": "Bound the original projected exterior-mean covariance with coherent continuous curvature retained, or falsify the proposed interacting mechanism.",
+  "next_step": "Return to Track A and test a source-weighted bound on the ordinary projected exterior means or the resonant sector, retaining original normalization.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-projected-ribbon-holonomy.md",
-    "continuation/verify-wilson-projected-ribbon-holonomy-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-RESONANT-THETA-FRAGMENTATION-PRIORITY-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-paper-i-resonant-theta-2026-12-20.mjs"
   ]
 }

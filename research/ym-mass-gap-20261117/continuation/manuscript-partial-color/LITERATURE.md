@@ -1,5 +1,7 @@
 # Theorem-level literature audit, initial verified comparison
 
+**December 20 UTC, high-flux fragmentation comparison:** The [resonant theta audit](PAPER-I-RESONANT-THETA-FRAGMENTATION-PRIORITY-2026-12-20.md) credits Ciavarella–Hariprakash–Halimeh–Bauer [v4 §§2.1–2.3, Eqs. (12), (36), (68)](https://arxiv.org/html/2508.00061v4). Their perturbative high-flux truncation denominator is not supplied by a low proper-color threshold: two admissible SU(2) theta vectors have exactly the same electric convolution weight and a first-order crossing amplitude 1/[(n+1)(n+2)] for every cutoff. This is a distinct finite-regulator nonimplication, not a priority certification or a full interacting estimate.
+
 ## December 20: exact graph-spline cycle comparison
 
 [Native theta and full cycle audit](PAPER-II-GRAPH-SPLINE-THETA-PRIORITY-2026-12-20.md) credits graph incidence and cycle syzygy constructions, and distinguishes their invariant strand from the literal eleven-cut matching complex by exact kernels and dimensions. Readiness B unchanged.
