@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T20:59:49.332Z",
-  "finished_utc": "2026-12-20T21:04:33.102Z",
-  "base_commit": "b035f4094a82f2b89abdd2b35bbba4fd97074085",
+  "started_utc": "2026-12-20T21:16:05.685Z",
+  "finished_utc": "2026-12-20T21:18:25.985Z",
+  "base_commit": "3e10f32112efdf1d8cf74b3601b877b029d30b2a",
   "disposition": "advance",
-  "priority": "Track A C/D1: full cut sign information at weak isotropic physical collars",
-  "summary": "Mixed projected replicas suppress the full inner cut sign record against full exterior signed traces in total variation and a source-weighted conditional norm. At fixed physical separation this pays the curvature-bit stress contribution beyond every polynomial and leaves at most three additional relative-holonomy bits.",
-  "verification": "Original-law conditional Haar switch with winding debit, exact outside sign preservation and conditional Hilbert-space duality; 1222752 integer cochain and probability fixture assertions.",
+  "priority": "C/D1",
+  "summary": "In the original weak-isotropic Wilson torus, three narrow one-arc projected ribbons suffice for a weighted rare-disagreement bound on the relative cut holonomy. The original collar sign bound combines with it, leaving only the continuous projected covariance in the enlarged geometry.",
+  "verification": "Exact finite-cochain and source-weight fixture passed 1434925 assertions, including both lateral boundary and nonexact winding alternatives. Internal proof review only.",
   "blockers": [
-    "Ordinary continuous projected exterior covariance and the weak-isotropic relative-holonomy response remain unpaid.",
-    "No physical inverse-5/2 moment, dense threshold or continuum existence."
+    "Continuous projected covariance at physical separation",
+    "Unchanged normalized physical trace inverse moment and dense threshold"
   ],
-  "next_step": "Use the reduced continuous SO(3) and relative-holonomy response; seek an actual source-specific physical covariance bound without redoing sign-curl suppression.",
+  "next_step": "Bound the original projected exterior-mean covariance with coherent continuous curvature retained, or falsify the proposed interacting mechanism.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-projected-collar-sign-capacity.md",
-    "continuation/verify-wilson-projected-collar-sign-capacity-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-projected-ribbon-holonomy.md",
+    "continuation/verify-wilson-projected-ribbon-holonomy-2026-12-20.mjs"
   ]
 }
