@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T04:00:19.996Z",
-  "finished_utc": "2026-12-20T04:01:47.210Z",
-  "base_commit": "c2df100898ad6db6c3ba6fdb1d636aa287e28b2e",
-  "disposition": "advance",
-  "priority": "A2/D1 gauge-aligned original Wilson seam",
-  "summary": "Constructed an exact Haar-preserving gauge-aligned exchange, extracted its surviving Wilson seam debit, and proved a sharp flat winding action obstruction even under optimal alignment.",
-  "verification": "Exact forest Haar reconstruction, two-sided trace/deficit inequality and gauge-invariant holonomy lower bound; 40800 independent exact quaternion/Cartan checks.",
+  "started_utc": "2026-12-20T04:14:43.831Z",
+  "finished_utc": "2026-12-20T04:16:32.305Z",
+  "base_commit": "fcd262096c6a5f211e95ee0ebf8bb5599a73537f",
+  "disposition": "falsified",
+  "priority": "Track A A2 / D1",
+  "summary": "Original normalized Wilson overlap for the wrap-free tree-aligned slab swap is at most 1/8 plus a chessboard error; three spatial center bits suffice. A source-envelope form and a sampled-plane mean action debit follow. No physical spectral estimate follows.",
+  "verification": "50,761 exact finite orbit, involution, weighted-overlap and noncommuting quaternion-sign checks. Native compact estimate follows analytically from exact center symmetry and the cited Wilson joint estimate.",
   "blockers": [
-    "Actual interacting source-weighted seam cost and winding/exterior mean comparison",
-    "Physical inverse-5/2 and continuum mass-gap scope"
+    "Relative continuous holonomy and actual source-weighted neutral exceptional contribution remain unpaid.",
+    "Original normalized physical inverse-5/2 moment, dense common threshold, and continuum construction remain open."
   ],
-  "next_step": "Compare the normalized scalar response against the holonomy-dependent part of an aligned seam without deleting physical winding or replacing the ordinary adjoint sector.",
+  "next_step": "Separate relative center labels exactly in a registered quotient only if it yields a signed normalized neutral estimate; otherwise return to unchanged neutral transfer and the signed Maxwell benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-aligned-seam-winding-debit.md",
-    "continuation/verify-wilson-aligned-seam-winding-debit-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-aligned-seam-center-overlap.md",
+    "continuation/verify-wilson-aligned-seam-center-overlap-2026-12-20.mjs"
   ]
 }
