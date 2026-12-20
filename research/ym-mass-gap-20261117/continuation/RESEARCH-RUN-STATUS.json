@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T16:45:35.456Z",
-  "finished_utc": "2026-12-20T16:50:40.050Z",
-  "base_commit": "9620e32498a1616d6056c4eec7b3b11e6e22a05f",
+  "started_utc": "2026-12-20T17:00:35.446Z",
+  "finished_utc": "2026-12-20T17:03:08.794Z",
+  "base_commit": "cfd512a6b85f77cdf1840fa61a7cde409d10671f",
   "disposition": "advance",
-  "priority": "Track B: exact primitive Pfaffian and literal torsion across odd prime powers",
-  "summary": "Analytic odd-prime content and Frobenius scale law for every even carrier count; full literal bases prove split 1- and 5-dimensional summands at five tested primes and exact order nine for the checked triadic seed.",
-  "verification": "123,311 assertions for independent determinant/Pfaffian/valuation replay; exact literal modular reductions, plus independent dense/sparse local 3/9/27/81 checks. Classical attribution retained; not external review.",
+  "priority": "C/D1: local vacuum-relative kinetic budget and original finite-window magneto-electric term",
+  "summary": "Actual Wilson vacuum local form removes the previous volume prefactor at electric endpoints. Exact rest cancellation plus inversion bounds the signed mixed conservation error by Cκ|θ|²r⁻⁵ at positive resolution.",
+  "verification": "Analytic compact ground-state identity, electric endpoint algebra and finite-window Ward argument; 595,887 internally replayed periodic-ground-state and signed-array checks, not a spectral simulation.",
   "blockers": [
-    "Higher-scale triadic order, untested primes' literal quotient survival, wider quotient factors and manuscript priority remain open.",
-    "No Track A physical stress or mass-gap result changes."
+    "Absolute stress low-frequency share, uniform relative moving-source precision, continuum normalization and dense mass gap remain open."
   ],
-  "next_step": "Return to Track A original normalized positive-frequency signed stress; later Track B consider mixed-characteristic triadic lifts only after reviewing manuscript priority.",
+  "next_step": "Seek a source-sensitive relative bound using the new local vacuum energy form, not another spatial Taylor estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ODD-PRIME-PFAFFIAN-CONTENT-2026-12-20.md",
-    "continuation/verify-paper-ii-odd-prime-pfaffian-content-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-vacuum-local-energy-and-quadratic-ward.md",
+    "continuation/verify-wilson-vacuum-local-energy-and-quadratic-ward-2026-12-20.mjs"
   ]
 }
