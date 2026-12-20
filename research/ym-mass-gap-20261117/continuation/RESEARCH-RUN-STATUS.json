@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-19T23:45:10.429Z",
-  "finished_utc": "2026-12-19T23:45:43.726Z",
-  "base_commit": "dd5d160d216489937faa0edb91d1be0a4a73a8da",
-  "disposition": "falsified",
-  "priority": "Track A C/D1 actual retained exterior contribution",
-  "summary": "Wilson single-plane conditional smoothing moves all separated plane-supported covariance into exterior means exactly, even with temporal symmetrization. Innovation reduction cannot provide infrared decay.",
-  "verification": "Actual plaquette-incidence factorization and orthogonal projection; 124,851 exact comparator checks, including independent pair conditioning and nonzero contact controls.",
+  "started_utc": "2026-12-19T23:59:41.966Z",
+  "finished_utc": "2026-12-20T00:01:19.989Z",
+  "base_commit": "af1df6fa0f952bf41fd38f02612c889622ce454f",
+  "disposition": "advance",
+  "priority": "Track B original-step marked Wilson deletion: theorem-level comparison",
+  "summary": "Verified bounds of Tomboulis–Yaffe and fusion charge precedents; a full compact comparator proves relative marked information is not implied by arbitrarily close pointwise kernels and identical unmarked traces.",
+  "verification": "Read original Appendix III and fusion Sections 5.1/5.5; analytic compact comparator with a common positive infinite tail, 5,787 exact Laurent-weight and dyadic checks.",
   "blockers": [
-    "No dynamical estimate on retained correlations, screened mismatch, or complete original inverse-5/2 moment.",
-    "Overlapping or physically thick source strips need separate control."
+    "Full originality not established; readiness B unchanged.",
+    "No new estimate for the original interacting infrared stress signal."
   ],
-  "next_step": "Pivot from conditional phase smoothing alone to an axial dynamics estimate on retained fields, or a source-specific inequality for the unchanged transfer.",
+  "next_step": "Compare sector-specific operator-form prior results; return primary attention to unchanged physical stress and axial retained dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-19-wilson-exterior-exact-contact.md",
-    "continuation/verify-wilson-exterior-exact-contact-2026-12-19.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-POINTWISE-TRANSFER-PRIORITY-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-pointwise-transfer-priority-2026-12-20.mjs"
   ]
 }
