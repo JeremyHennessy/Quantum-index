@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T13:29:56Z",
-  "finished_utc": "2026-12-20T13:32:44Z",
-  "base_commit": "85ee5a9adbe482c9dada0f58550d8b76d7ead2c5",
-  "disposition": "advance",
-  "priority": "Track B literal cut torsion identification; Track A connected bound remains open",
-  "summary": "The divided Pfaffian at m=7,n=8 supplies a five-dimensional summand accounting for all order-seven factors of the full literal invariant-input cut quotient. Its ambient-ideal membership and invariant-input nonmembership are independently tested. No new physical connected bound was established.",
-  "verification": "Reconstructed 495 genuine cut columns, increased residue rank 280 to 285 with fifteen divided-Pfaffian products, verified 7/49/343 memberships and exact polynomial ambient identity.",
+  "started_utc": "2026-12-20T13:45:49.337Z",
+  "finished_utc": "2026-12-20T13:47:39.342Z",
+  "base_commit": "36b72b9eb128cd9467cc45d846c11fd84bfae2fe",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: unchanged normalized stress through quadratic Schur clock response",
+  "summary": "Exact reversible Gaussian control falsifies static Schur plus linear clock as a source certificate: retained weight is order omega^4, with bounded inverse fourth but divergent inverse fifth.",
+  "verification": "17,874 rational checks of 993 exact soft eigenlines, analytic first-chaos and bounded-mark proofs, no Wilson simulation.",
   "blockers": [
-    "Growing-degree invariant-input survival and originality review remain open.",
-    "No connected vacuum-preserving physical-scale Wilson stress bound."
+    "No actual connected Wilson bound on quadratic clock/source cross-band form, inverse fifth, fixed-period thermal response, common gap or continuum existence."
   ],
-  "next_step": "Return to actual-vacuum connected stress dynamics; separately seek a structural lift of the finite divided-Pfaffian result to growing literal degrees.",
+  "next_step": "Test a Wilson-specific source-weighted bound on the quadratic clock response or the original connected dynamics; do not infer source weight from counting.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-LITERAL-SURVIVAL-2026-12-20.md",
-    "continuation/verify-paper-ii-divided-pfaffian-literal-survival-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-schur-linear-clock-false-darkness.md",
+    "continuation/verify-wilson-schur-linear-clock-false-darkness-2026-12-20.mjs"
   ]
 }
