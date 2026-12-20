@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T09:44:35.535Z",
-  "finished_utc": "2026-12-20T09:46:02.294Z",
-  "base_commit": "25bdcdb4d443758558ff1988b63079bf6ed401aa",
-  "disposition": "advance",
-  "priority": "Track B structural interpretation of all-pair mixed-power arithmetic",
-  "summary": "Established uniform rational rank 15 and characteristic-p image rank 5 for matching-power submodules at every sufficiently large prime-power literal cutoff, forcing ten bad-prime directions in that submodule only.",
-  "verification": "505 exact arithmetic checks; strict evaluation diagonal dominance and integral graphical straightening/Frobenius rank proof.",
+  "started_utc": "2026-12-20T10:00:27.131Z",
+  "finished_utc": "2026-12-20T10:02:16.248Z",
+  "base_commit": "855db8a4ad831cef7046ede3932ac730a8ed1c5b",
+  "disposition": "falsified",
+  "priority": "Track A ordinary retained action curvature and signed stress coupling",
+  "summary": "The actual projected Wilson action has arbitrarily small exact quotient curvature in a horizontal coherent direction on genuinely regular nonflat fields; the original retained signed Euclidean plaquette response sees this direction. Uniform static Hessian coercivity after excluding only singular and strong fields is falsified.",
+  "verification": "107163 exact checks; analytic sign-link sum, orbit geometry, and axis covariance calculation.",
   "blockers": [
-    "Does not settle the rank drop or invariant factors after all other generators are included, or external scientific priority.",
-    "Track A original inverse-5/2 moment and common threshold remain open."
+    "No positive uniform measure of the coherent neighborhoods and no physical transfer low-energy conclusion.",
+    "The complete normalized native stress inverse moment and dense mass threshold remain open."
   ],
-  "next_step": "Compare full pair-image saturation to this submodule without extrapolating the degree-eight count; keep original physical source estimates as the next primary track.",
+  "next_step": "Use a vacuum/state-weighted dynamical retained-source method, rather than an all-state static action lower bound.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MATCHING-POWER-FROBENIUS-DEFICIT-2026-12-20.md",
-    "continuation/verify-paper-ii-matching-power-frobenius-deficit-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-regular-coherent-soft-direction.md",
+    "continuation/verify-wilson-regular-coherent-soft-direction-2026-12-20.mjs"
   ]
 }
