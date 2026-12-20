@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T16:00:42.629Z",
-  "finished_utc": "2026-12-20T16:02:14.691Z",
-  "base_commit": "602c51739a2b86a6c1bb8c1aca73070a3eb58dcb",
+  "started_utc": "2026-12-20T16:15:51.340Z",
+  "finished_utc": "2026-12-20T16:18:08.156Z",
+  "base_commit": "54b9b95f95efd8ae3922d1caa57e304b8257569d",
   "disposition": "advance",
-  "priority": "Track A C/D1: actual angular contraction of reflected boundary current",
-  "summary": "Three consecutive Wilson Hessians contract the full axial tangent plane with uniform true-vacuum conditional probability, giving fixed-regulator exponential decay for the first reflected coefficient.",
-  "verification": "Exact SU(2) three-squeeze identity, vacuum Feynman–Kac comparison, iterated conditional bound and 10,234 exact internal checks.",
+  "priority": "C/D1: actual Wilson axial weak-angle stress-current contraction",
+  "summary": "A two-sided vacuum shift gives squared directional loss c/κ per axial plaquette at Hamiltonian scaling; improves the reflected first coefficient without rare large angles.",
+  "verification": "Direct path-shift and six-pair argument; 102,500 independent algebraic checks, not a physical spectrum calculation or external referee review.",
   "blockers": [
-    "Rare-angle rate may vanish too fast in physical refinement; multiple routes, full time/thermal stress response and mass gap remain open."
+    "Nonunique signed front sums, later-time propagation, original normalized full low-energy stress and common mass gap remain open."
   ],
-  "next_step": "Test actual weak-field angular and source-weighted contraction without discarding retained exteriors or assuming independent curvature.",
+  "next_step": "Bound the first two-route signed reflected Gram with shared active variables rather than reusing a one-route product.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-axis-current-first-front-contraction.md",
-    "continuation/verify-wilson-axis-current-first-front-contraction-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-weak-angle-first-front.md",
+    "continuation/verify-wilson-weak-angle-first-front-2026-12-20.mjs"
   ]
 }
