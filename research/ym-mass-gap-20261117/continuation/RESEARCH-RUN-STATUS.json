@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T07:00:00.614Z",
-  "finished_utc": "2026-12-20T07:01:39.654Z",
-  "base_commit": "cb0caa74ef3231b1ff8927263001e4517816ade8",
+  "started_utc": "2026-12-20T07:15:19.441Z",
+  "finished_utc": "2026-12-20T07:17:02.281Z",
+  "base_commit": "dce11170bc0d538a1d9db21b62003a12920fe85e",
   "disposition": "advance",
-  "priority": "B / full-pair integral torsion survival",
-  "summary": "Both explicit eleven-cut order-49 classes retain exact order after adding the four omitted cuts, by nonmembership of both order-seven bottoms modulo 49 in the full literal image.",
-  "verification": "990 exact projected generators, unimodular ballot coordinates, staged modular pivot replay at 49 and 343, plus rank check at 101.",
+  "priority": "A / D1: exact original signed stress under finite magnetic native bridges",
+  "summary": "Retaining and exchanging the marked fine bridges extends the actual interacting anisotropic comparison to the signed native electric and magnetic score and pays its cutoff vacuum inverse fifth uniformly in exterior volume.",
+  "verification": "Two-copy marked bridge proof and exact native trace conversion; 4,320,262 fixture assertions including 1,440,000 disconnected fine-coordinate switches.",
   "blockers": [
-    "Full growing-grade theorem and scientific priority unresolved. Readiness B preserved. No Track A mass-gap implication."
+    "No isotropic running-path or continuum conclusion. No finite-period inverse-fifth estimate or new common physical threshold."
   ],
-  "next_step": "Return to Track A finite-magnetic physical path; for Track B retain the full-pair survival certificate for theorem-level originality comparison.",
+  "next_step": "Look for genuinely interacting replacement of the small unmarked flag path probability on the physical coupling path.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-ORDER49-SURVIVAL-2026-12-20.md",
-    "continuation/verify-paper-ii-b2-full-pair-order49-survival-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-native-signed-fine-mark-bridge.md",
+    "continuation/verify-wilson-native-signed-fine-mark-bridge-2026-12-20.mjs"
   ]
 }
