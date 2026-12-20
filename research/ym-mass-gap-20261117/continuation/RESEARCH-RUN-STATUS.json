@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T07:15:19.441Z",
-  "finished_utc": "2026-12-20T07:17:02.281Z",
-  "base_commit": "dce11170bc0d538a1d9db21b62003a12920fe85e",
+  "started_utc": "2026-12-20T07:30:03.730Z",
+  "finished_utc": "2026-12-20T07:31:11.557Z",
+  "base_commit": "c3d9bbe75e1ed634e2815d2d3ffdb6cdf54f7f14",
   "disposition": "advance",
-  "priority": "A / D1: exact original signed stress under finite magnetic native bridges",
-  "summary": "Retaining and exchanging the marked fine bridges extends the actual interacting anisotropic comparison to the signed native electric and magnetic score and pays its cutoff vacuum inverse fifth uniformly in exterior volume.",
-  "verification": "Two-copy marked bridge proof and exact native trace conversion; 4,320,262 fixture assertions including 1,440,000 disconnected fine-coordinate switches.",
+  "priority": "A / D1: remove anisotropic time step without turning off magnetic Hamiltonian interaction",
+  "summary": "An explicit all-link clock passes the actual Wilson block bound to a nonzero magnetic Hamiltonian regime at fixed spatial spacing. The signed vacuum inverse fifth is finite uniformly in the family of spatial volumes.",
+  "verification": "Integral Bessel inequality, fixed-spatial-volume norm-resolvent proof and conserved-Hamiltonian reduction; 13,793 exact fixture checks.",
   "blockers": [
-    "No isotropic running-path or continuum conclusion. No finite-period inverse-fifth estimate or new common physical threshold."
+    "Strong-electric interval only; spatial continuum, physical running path and hot near-degenerate differences remain open."
   ],
-  "next_step": "Look for genuinely interacting replacement of the small unmarked flag path probability on the physical coupling path.",
+  "next_step": "Seek a replacement for the small unmarked flag condition along the physical spatial running path rather than optimize small-κ constants.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-native-signed-fine-mark-bridge.md",
-    "continuation/verify-wilson-native-signed-fine-mark-bridge-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-hamiltonian-time-refinement-stress.md",
+    "continuation/verify-wilson-hamiltonian-time-refinement-stress-2026-12-20.mjs"
   ]
 }
