@@ -4,7 +4,7 @@
   "started_utc": "2026-12-20T22:15:35.298Z",
   "finished_utc": "2026-12-20T22:17:07.975Z",
   "base_commit": "d0e80f5bd2cc52c4f6cd08fb9487f6f66cc8de5e",
-  "disposition": "falsification",
+  "disposition": "falsified",
   "priority": "C/D1: exact projected curvature observation versus the conditional raw-holonomy bridge",
   "summary": "Four recorded adjacent projected plaquette traces and the previous fixed exterior recover each omitted projected link almost surely. Exact curvature refinement destroys the conditional Haar comparison; three readings are insufficient for the individual link.",
   "verification": "Original Wilson staple geometry, projective sign/known norm proof and 87,676 finite exact arithmetic checks, including ambiguous and coherent controls. No physical spectral inference.",
