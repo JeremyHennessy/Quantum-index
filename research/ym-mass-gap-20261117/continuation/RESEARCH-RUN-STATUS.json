@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T12:59:21Z",
-  "finished_utc": "2026-12-20T13:01:07Z",
-  "base_commit": "2923af112e22cbf98a06b52cc94330722ea0f8e6",
+  "started_utc": "2026-12-20T13:14:51Z",
+  "finished_utc": "2026-12-20T13:16:21Z",
+  "base_commit": "5aa5b340bf3f820549d341a92d8e34e4bbf221b0",
   "disposition": "falsified",
-  "priority": "C/D1: test of frozen magnetic reference for the complete native signed source",
-  "summary": "On a true compact SU(2) Wilson plaquette, the unchanged signed midpoint source is nonzero at the soft edge of the magnetic-only reference and has reference shell mass asymptotic up to constants to b^(3/2), even with a gapped full transfer. The hard-reference premise fails.",
-  "verification": "Analytic smoothing and eigenvector derivative argument with 2,481 exact rational fixture checks; independently distinct uncentered insertion and polar-frame formulas. No continuum simulation.",
+  "priority": "C/D1 bare electric comparison on the true vacuum complement",
+  "summary": "An actual extensive gapped compact Wilson product develops a false exponentially soft stress line under bare electric compression away from the interacting vacuum. The exact signed source sees that artifact and its reference inverse fifth diverges with volume; the actual gap and moment are uniform.",
+  "verification": "Exact rank-one Stieltjes argument and native tensor source normalization; 10,328 rational checks of root bracketing and overlap scaling, not a numerical Wilson simulation.",
   "blockers": [
-    "A physically useful Wilson reference must retain electric transport or pay source-weighted soft correction without circularity.",
-    "Original finite-temperature weight, physical refinement and dense threshold remain open."
+    "No connected vacuum-preserving Wilson estimate on complete physically normalized signed stress.",
+    "Same-period thermal and spatial continuum tests and a common dense threshold remain open."
   ],
-  "next_step": "Test a concrete electric-retaining Wilson reference for joint signed cancellation without changing the full source, or pivot away from reference comparison if its source remains bright.",
+  "next_step": "Pivot from bare references to a connected, actual-vacuum signed dynamical estimate jointly controlling conditional and exterior terms.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-frozen-magnetic-reference-falsification.md",
-    "continuation/verify-wilson-frozen-magnetic-reference-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-compressed-electric-vacuum-false-soft-line.md",
+    "continuation/verify-wilson-compressed-electric-vacuum-false-soft-line-2026-12-20.mjs"
   ]
 }
