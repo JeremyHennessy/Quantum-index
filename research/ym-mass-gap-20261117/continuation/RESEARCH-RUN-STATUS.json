@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T22:15:35.298Z",
-  "finished_utc": "2026-12-20T22:17:07.975Z",
-  "base_commit": "d0e80f5bd2cc52c4f6cd08fb9487f6f66cc8de5e",
-  "disposition": "falsified",
-  "priority": "C/D1: exact projected curvature observation versus the conditional raw-holonomy bridge",
-  "summary": "Four recorded adjacent projected plaquette traces and the previous fixed exterior recover each omitted projected link almost surely. Exact curvature refinement destroys the conditional Haar comparison; three readings are insufficient for the individual link.",
-  "verification": "Original Wilson staple geometry, projective sign/known norm proof and 87,676 finite exact arithmetic checks, including ambiguous and coherent controls. No physical spectral inference.",
+  "started_utc": "2026-12-20T22:30:50.741Z",
+  "finished_utc": "2026-12-20T22:32:42.638Z",
+  "base_commit": "910ebb4d73c4f009deead2c684ca5ecf43fef514",
+  "disposition": "advance",
+  "priority": "Track B: fixed-register truncation comparison at the original Wilson kinetic period",
+  "summary": "For a crossed soft window of rank r in an exact physical fixed-link block of dimension d, the diagonal hard cutoff error is at least 1−r/d and arbitrary diagonal coefficients err by at least (1−r/d)^2/2; exact rank-one extrema. The original kinetic period preserves the relative norm discrepancy.",
+  "verification": "Primary point-splitting/recoupling citations, analytic proof and 147725 exact factorial and weight checks; internal only, no physical low-energy or priority inference.",
   "blockers": [
-    "Physically normalized covariance of the actual retained continuous bridge",
-    "Absolute low physical scalar inverse moment, dense threshold and continuum construction"
+    "Interacting full Wilson signed-source and low physical band comparison; global originality not established",
+    "Track A absolute normalized low stress weight, dense threshold and continuum limit"
   ],
-  "next_step": "Use a specified coarser observable with proved signed source control; do not iterate raw-Haar control through a separating exact curvature observation.",
+  "next_step": "Return to Track A with a specified coarser curvature retention and direct normalized signed-source control; do not substitute a fixed register or raw holonomy randomization.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-four-plaquette-reconstruction.md",
-    "continuation/verify-wilson-four-plaquette-reconstruction-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SPLIT-TREE-SAME-CLOCK-RESOLUTION-2026-12-20.md",
+    "continuation/manuscript-partial-color/verify-paper-i-split-tree-same-clock-2026-12-20.mjs"
   ]
 }

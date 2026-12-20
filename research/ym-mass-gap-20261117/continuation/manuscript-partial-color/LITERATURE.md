@@ -395,3 +395,6 @@ The [compact-group audit](COMPACT-GROUP-REFLECTED-WILSON-DELETION-FLOOR-2026-12-
 ### December 18 UTC: sharp two-blank placement for one signed midpoint defect
 
 [Additive comparison](PAPER-I-TWO-BLANK-EXPONENT-2026-12-18.md) uses Brown–Kosaki trace Jensen, Hansen–Pedersen Theorem 2.4, Corollary 2.5 and Remark 2.6 Eq. (8), plus Schatten Hölder. Draper–Gupta Eqs. (47c)–(48), (53c)–(54) supply a different literal measurement slot unless the projector conjugation is verified. Two adjacent unmarked gaps pay a sharp capped sum of powers of the correctly measured occupation, with fixed positive marks giving saturation. Direct consequence and finite comparison, not standalone originality or a substitute for the Wilson input. Frozen manuscript and readiness B unchanged.
+
+
+**December 20, fixed-register clock and best approximants.** [Audit and exact proof](PAPER-I-SPLIT-TREE-SAME-CLOCK-RESOLUTION-2026-12-20.md) credits Mathur's Eqs. (33)–(36), Raychowdhury–Stryker's Eq. (90), and Burbano–Bauer's transported electric operators (293)–(296). It quantifies the fixed register's failure to approximate a crossed soft projector at the original kinetic period. Classification: a nontrivial exact consequence of established recoupling, not a priority claim for the interacting result. Frozen manuscript/readiness unchanged.
