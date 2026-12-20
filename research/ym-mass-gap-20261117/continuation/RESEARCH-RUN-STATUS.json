@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T05:30:37.293Z",
-  "finished_utc": "2026-12-20T05:32:02.686Z",
-  "base_commit": "8ccdf2cf8f7aa3029e8739e5ba825963dd7c8458",
+  "started_utc": "2026-12-20T05:45:07.296Z",
+  "finished_utc": "2026-12-20T05:46:07.363Z",
+  "base_commit": "8a2d30fdd1537ccc420b0f71cdec1603942b9af4",
   "disposition": "advance",
   "priority": "Track A C/D1 actual compact magnetic dynamics",
-  "summary": "The actual Wilson plaquette-band moving connection vanishes at order s², so its commutator cannot supply the first possible fourth-order signed source. Across distinct second-order branches the fixed-period dissipative inverse fifth has a finite explicit limit governed by the normalized magnetic fourth-order block alone.",
-  "verification": "33,032 exact complement connection, signed Taylor and Gibbs coefficient checks. The argument controls only the indicated compact regulator/period and perturbative band.",
+  "summary": "Translation, cubic symmetry and boundary reflection show all equal second-order rates in the actual first plaquette band have no positive-frequency signed source. Therefore the full intra-band dissipative inverse fifth has the finite fixed-regulator magnetic-small limit from the distinct-branch formula.",
+  "verification": "33,761 exact momentum-symbol, boundary parity, repeated-pole and representation checks; analytic finite-band exhaustion. This is not a physical-scale bound.",
   "blockers": [
-    "Fourth-order magnetic block not evaluated; equal second-order rates and all other common thermal energies are unpaid.",
-    "No near-isotropic uniformity, physical inverse-5/2, dense threshold, or continuum construction."
+    "Larger and overlapping bands and common thermal energies remain open.",
+    "No control uniform in volume, near physical isotropy, absolute stress inverse-5/2, dense threshold, or continuum limits."
   ],
-  "next_step": "Evaluate a genuinely independent fourth-order magnetic channel or pass to uniform original-mode estimates; explicitly retain equal-rate clusters.",
+  "next_step": "Seek an analogous genuinely magnetic selection in the next coupled band or a quantitative uniform estimate for allowed first-band transitions along the physical path; avoid more isolated symmetry cases.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-band-flat-connection.md",
-    "continuation/verify-wilson-band-flat-connection-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-first-band-equal-rate-dark.md",
+    "continuation/verify-wilson-first-band-equal-rate-dark-2026-12-20.mjs"
   ]
 }
