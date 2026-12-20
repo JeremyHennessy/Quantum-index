@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T04:29:56.214Z",
-  "finished_utc": "2026-12-20T04:31:02.318Z",
-  "base_commit": "e8b37700f2b11b314e47a7168edcf49495d46709",
-  "disposition": "advance",
-  "priority": "Track A A2 / D1",
-  "summary": "Exact center registration yields a normalized, reversible source-weighted signed switch and explicit odds for seam marks. It removes the fixed discrete sign mismatch, but does not suppress the neutral continuous winding cost or control the physical low-energy stress weight.",
-  "verification": "21,155 exact rational orbit, parity, reversibility and signed overlap assertions; analytical flat coherent limit checked against the existing exact tree coordinates.",
+  "started_utc": "2026-12-20T04:45:17.508Z",
+  "finished_utc": "2026-12-20T04:46:24.866Z",
+  "base_commit": "fdfc5c0085bd33aba46190fa042407f9c8e88241",
+  "disposition": "falsified",
+  "priority": "Track A A1 / D1",
+  "summary": "In the actual free transverse Maxwell comparator, fixed fractional neutral stress-shell attenuation by arbitrary bilocal finite-measure primitives requires both total variation of order at least eta^-1 and first spatial moment of order at least eta^-2. A compact screened inverse curl attains both orders; its correction is not the unchanged stress source.",
+  "verification": "3,225 exact moment and independent radial Fourier/residual quadrature checks; analytic two-photon and Wick-grade proof with explicit kernel.",
   "blockers": [
-    "No source-relative bound on the residual neutral seam and its rare or coherent components.",
-    "No original normalized inverse-5/2 estimate, common threshold, or continuum construction."
+    "No interacting gain beyond the Maxwell critical shell for the unchanged normalized source.",
+    "The original inverse-5/2 target, dense common threshold, and continuum theory are open."
   ],
-  "next_step": "Pivot to the unchanged neutral transfer and seek an actual signed rest-shell cancellation beyond the Maxwell benchmark, rather than optimize center or generic near-overlap.",
+  "next_step": "Do not tune Maxwell-derived source corrections; quantify an interacting-only signed cancellation or genuine local gain for the unchanged Wilson scalar.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-center-registered-neutral-swap.md",
-    "continuation/verify-wilson-center-registered-swap-2026-12-20.mjs"
+    "continuation/2026-12-20-maxwell-finite-range-stress-primitive.md",
+    "continuation/verify-maxwell-finite-range-primitive-2026-12-20.mjs"
   ]
 }
