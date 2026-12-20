@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T13:14:51Z",
-  "finished_utc": "2026-12-20T13:16:21Z",
-  "base_commit": "5aa5b340bf3f820549d341a92d8e34e4bbf221b0",
-  "disposition": "falsified",
-  "priority": "C/D1 bare electric comparison on the true vacuum complement",
-  "summary": "An actual extensive gapped compact Wilson product develops a false exponentially soft stress line under bare electric compression away from the interacting vacuum. The exact signed source sees that artifact and its reference inverse fifth diverges with volume; the actual gap and moment are uniform.",
-  "verification": "Exact rank-one Stieltjes argument and native tensor source normalization; 10,328 rational checks of root bracketing and overlap scaling, not a numerical Wilson simulation.",
+  "started_utc": "2026-12-20T13:29:56Z",
+  "finished_utc": "2026-12-20T13:32:44Z",
+  "base_commit": "85ee5a9adbe482c9dada0f58550d8b76d7ead2c5",
+  "disposition": "advance",
+  "priority": "Track B literal cut torsion identification; Track A connected bound remains open",
+  "summary": "The divided Pfaffian at m=7,n=8 supplies a five-dimensional summand accounting for all order-seven factors of the full literal invariant-input cut quotient. Its ambient-ideal membership and invariant-input nonmembership are independently tested. No new physical connected bound was established.",
+  "verification": "Reconstructed 495 genuine cut columns, increased residue rank 280 to 285 with fifteen divided-Pfaffian products, verified 7/49/343 memberships and exact polynomial ambient identity.",
   "blockers": [
-    "No connected vacuum-preserving Wilson estimate on complete physically normalized signed stress.",
-    "Same-period thermal and spatial continuum tests and a common dense threshold remain open."
+    "Growing-degree invariant-input survival and originality review remain open.",
+    "No connected vacuum-preserving physical-scale Wilson stress bound."
   ],
-  "next_step": "Pivot from bare references to a connected, actual-vacuum signed dynamical estimate jointly controlling conditional and exterior terms.",
+  "next_step": "Return to actual-vacuum connected stress dynamics; separately seek a structural lift of the finite divided-Pfaffian result to growing literal degrees.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-compressed-electric-vacuum-false-soft-line.md",
-    "continuation/verify-wilson-compressed-electric-vacuum-false-soft-line-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-DIVIDED-PFAFFIAN-LITERAL-SURVIVAL-2026-12-20.md",
+    "continuation/verify-paper-ii-divided-pfaffian-literal-survival-2026-12-20.mjs"
   ]
 }
