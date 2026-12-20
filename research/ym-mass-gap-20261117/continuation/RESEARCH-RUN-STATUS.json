@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T11:00:26.136Z",
-  "finished_utc": "2026-12-20T11:02:10.822Z",
-  "base_commit": "a82405d5fd576899f501be1874311efe93fbed49",
-  "disposition": "advance",
-  "priority": "Track A actual even-center Wilson transfer along collective flat adjoint holonomies",
-  "summary": "Obtained the first nonzero relative seam coefficient as a winding tensor variance, with no quadratic loss and a strictly positive fixed-regulator estimate for distinct common-Weyl tangent directions.",
-  "verification": "67509 integer checks and analytic full Wilson wire expansion, exact parity projection, L² remainder and seven-record variance certificate.",
+  "started_utc": "2026-12-20T11:14:47.016Z",
+  "finished_utc": "2026-12-20T11:15:57.728Z",
+  "base_commit": "12c0ac138292e6476e8ecc4a3d89dd0ec939c484",
+  "disposition": "falsified",
+  "priority": "Track A verify whether the flat even-winding quartic rule persists at nonflat endpoints",
+  "summary": "The normalized original even-winding Wilson transfer is quadratically sensitive on generic curved physical tangents. Fixed-regulator positivity survives arbitrarily weak nonflatness but no uniform ellipticity follows.",
+  "verification": "57829 exact rational and integer checks; analytic normalized Gram identity, doubled winding words and root gauge tangent reconstruction.",
   "blockers": [
-    "Uniform physical-scale bound and complete stress-source overlap not proved.",
-    "Ambient adjoint covariance, original inverse-5/2 moment and common threshold remain open."
+    "Affinity at a fixed endpoint is not an original stress spectral estimate.",
+    "No running-path lower metric or connected exterior mean/source bound."
   ],
-  "next_step": "Determine what source-weighted part of the even winding covariance survives actual nonflat endpoints and full temporal gluing.",
+  "next_step": "Stop extrapolating pointwise seam geometry; test the actual signed source against an ambient physical transfer estimate.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-even-winding-flat-affinity.md",
-    "continuation/verify-wilson-even-winding-flat-affinity-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-curved-even-seam-metric.md",
+    "continuation/verify-wilson-curved-even-seam-metric-2026-12-20.mjs"
   ]
 }
