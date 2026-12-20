@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T03:45:22.686Z",
-  "finished_utc": "2026-12-20T03:46:48.088Z",
-  "base_commit": "899d61532642cc5f7104e5292851d8572038fd76",
-  "disposition": "falsified",
-  "priority": "A2/D1 relative isotropic normalized replica seam",
-  "summary": "Exact Wilson law plus independent site gauge invariance give transverse-area vanishing overlap between genuine doubled law and raw slab exchange. Falsifies unaligned normalized-seam transport; gauge-aligned source weights untested.",
-  "verification": "Analytic Haar conditioning, original site-reflection dissemination, Haar cap and majority bounds; 3318 exact noncommuting finite-group and arithmetic checks.",
+  "started_utc": "2026-12-20T04:00:19.996Z",
+  "finished_utc": "2026-12-20T04:01:47.210Z",
+  "base_commit": "c2df100898ad6db6c3ba6fdb1d636aa287e28b2e",
+  "disposition": "advance",
+  "priority": "A2/D1 gauge-aligned original Wilson seam",
+  "summary": "Constructed an exact Haar-preserving gauge-aligned exchange, extracted its surviving Wilson seam debit, and proved a sharp flat winding action obstruction even under optimal alignment.",
+  "verification": "Exact forest Haar reconstruction, two-sided trace/deficit inequality and gauge-invariant holonomy lower bound; 40800 independent exact quaternion/Cartan checks.",
   "blockers": [
-    "Gauge-covariant relative switch with seam holonomy",
-    "Dense retained source covariance and physical inverse-5/2 bound"
+    "Actual interacting source-weighted seam cost and winding/exterior mean comparison",
+    "Physical inverse-5/2 and continuum mass-gap scope"
   ],
-  "next_step": "Assess a gauge-equivariant boundary move which aligns endpoint frames without conditioning away physical relative holonomies; charge the residual jointly for the signed stress source.",
+  "next_step": "Compare the normalized scalar response against the holonomy-dependent part of an aligned seam without deleting physical winding or replacing the ordinary adjoint sector.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-unaligned-replica-interface-overlap.md",
-    "continuation/verify-wilson-unaligned-replica-interface-overlap-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-aligned-seam-winding-debit.md",
+    "continuation/verify-wilson-aligned-seam-winding-debit-2026-12-20.mjs"
   ]
 }
