@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T15:00:57.728Z",
-  "finished_utc": "2026-12-20T15:02:55.714Z",
-  "base_commit": "cebb15cd31a3b26390b46b80bee978729118ae4b",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: quantitative two-port debit for non-sharp spatial positivity",
-  "summary": "An exact two-site reflection inequality forces tail mass of local-signal order in magnetic Maxwell and gapped quadratic comparators.",
-  "verification": "Analytic Fourier identity and quantitative phase-space boxes; 792 rational checks across 99 separations.",
+  "started_utc": "2026-12-20T15:15:08.454Z",
+  "finished_utc": "2026-12-20T15:16:57.312Z",
+  "base_commit": "f77902a6bdd41063bf6248fcf2f0d779bf5c0b1a",
+  "disposition": "advance",
+  "priority": "Track A C/D1: original signed Wilson mixed-force propagation",
+  "summary": "Computed the first separated retarded coefficient as a signed geodesic Hessian chain and exhibited both signs at arbitrary distances in actual low-curvature noncommuting Wilson fields.",
+  "verification": "Analytic quaternion commutator induction and 4,299 exact shortest-path and signed derivative checks.",
   "blockers": [
-    "Actual signed connected Wilson covariance, physical inverse fifth and common threshold remain open."
+    "No ensemble-weighted cancellation, late-time stress decay, inverse fifth or gap result."
   ],
-  "next_step": "Pivot away from generic spatial positivity after sharp and non-sharp controls; test an interacting mechanism with original signs and exterior means retained.",
+  "next_step": "Test a genuine signed ensemble average or source-weighted influence bound; do not optimize the absolute force cone or pointwise sign.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-spatial-reflection-tail-debit.md",
-    "continuation/verify-wilson-spatial-reflection-tail-debit-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-signed-shortest-force-front.md",
+    "continuation/verify-wilson-signed-shortest-force-front-2026-12-20.mjs"
   ]
 }
