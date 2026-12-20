@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T12:45:29Z",
-  "finished_utc": "2026-12-20T12:48:41Z",
-  "base_commit": "f5c49a379e8256e7165760e58a084bc7addfde2d",
-  "disposition": "advance",
-  "priority": "Track B: classify local matching-power torsion and test literal survival",
-  "summary": "The matching-power submodule has nine order-p factors and one order-p² factor, with an order-27 exception at p=3. The odd p≥5 divided witness belongs to the reduced ambient polynomial cut ideal; its invariant-input lift or exclusion remains open.",
-  "verification": "Combinatorial determinant proof with 114,453 exact checks, ten valuation stencil and ten direct polynomial cases. Classical bracket framework externally attributed; novelty and external referee review not complete.",
+  "started_utc": "2026-12-20T12:59:21Z",
+  "finished_utc": "2026-12-20T13:01:07Z",
+  "base_commit": "2923af112e22cbf98a06b52cc94330722ea0f8e6",
+  "disposition": "falsified",
+  "priority": "C/D1: test of frozen magnetic reference for the complete native signed source",
+  "summary": "On a true compact SU(2) Wilson plaquette, the unchanged signed midpoint source is nonzero at the soft edge of the magnetic-only reference and has reference shell mass asymptotic up to constants to b^(3/2), even with a gapped full transfer. The hard-reference premise fails.",
+  "verification": "Analytic smoothing and eigenvector derivative argument with 2,481 exact rational fixture checks; independently distinct uncentered insertion and polar-frame formulas. No continuum simulation.",
   "blockers": [
-    "Full invariant-input cut membership of the divided witness is unverified.",
-    "Full moving-degree Smith quotient and priority are unresolved; no mass-gap consequence."
+    "A physically useful Wilson reference must retain electric transport or pay source-weighted soft correction without circularity.",
+    "Original finite-temperature weight, physical refinement and dense threshold remain open."
   ],
-  "next_step": "Check exact literal invariant-input membership of the divided Pfaffian in one already verified finite degree without assuming ambient membership descends to invariants.",
+  "next_step": "Test a concrete electric-retaining Wilson reference for joint signed cancellation without changing the full source, or pivot away from reference comparison if its source remains bright.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-MATCHING-POWER-EXACT-LOCAL-FACTORS-2026-12-20.md",
-    "continuation/verify-paper-ii-matching-power-exact-local-factors-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-frozen-magnetic-reference-falsification.md",
+    "continuation/verify-wilson-frozen-magnetic-reference-2026-12-20.mjs"
   ]
 }
