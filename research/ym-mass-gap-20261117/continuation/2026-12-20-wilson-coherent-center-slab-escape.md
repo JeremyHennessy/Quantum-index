@@ -1,0 +1,31 @@
+# Native Wilson physical escape for a coherent center defect
+
+Track A C/D1 · actual original-step isotropic SU(2) vacuum transfer at fixed finite spatial regulator. A slab switch proves a **physical low-energy exclusion for a prescribed collective sign defect**, even for the stripe of two walls that evades the [earlier one-link escape test](2026-12-19-wilson-native-bridge-escape.md). The key is to pay the temporal change only at the two ends of an arbitrarily long native slab, not separately at every slice. This gives a statement about the original physical transfer, not an update algorithm.
+
+## 1. State cutoff and native path measure
+
+Let P=e^(−hH) be the gauge-invariant vacuum Doob transform of the original positive Wilson transfer, stationary in π, with original time step h. Credit the original [positive transfer construction](https://bib-pubdb1.desy.de/record/396349); the switch below uses its original compact Wilson path, not a subdivision or a change of generator. For a fixed set S of spatial links write C=δS for the spatial plaquettes with an odd number of S links. For b>0 set
+`A={U : −Σ_(p∈C) tr(U_p)/2 ≥ b}.`
+The event depends on genuine gauge-invariant original plaquette traces. Neither independence of plaquettes nor positivity of expansion terms is assumed. Let K=1_A P 1_A on the gauge-invariant space. K is a positive self-adjoint operator with nonnegative integral kernel.
+
+In K^n the two endpoint slices are in A, as are the n−1 interior slices. Augment every original transfer edge by its temporal links (as in the previous native escape); the conditional Wilson bridge density has full spatial action at each interior slice, fixed half weights on its endpoints, and the original temporal action. Vacuum factors are only at the two fixed endpoints. Conditional on both full endpoint fields, multiply every S-link by −1 on each interior slice, leaving all temporal links untouched. This is a Haar-measure-preserving bijection of the entire conditioned bridge domain, independent of the configurations to which it is applied.
+
+At each interior slice precisely the plaquettes in C flip their fundamental signs, increasing the Wilson exponent by at least 2βb on A, with no assumptions on the adjoint magnitudes. A temporal plaquette on a strip with both spatial slices transformed contains either two flipped copies of the same spatial link or no flips; its real trace is unchanged even with nontrivial temporal links. On the two boundary strips at most 2|S| temporal plaquettes in total flip; each loses at most 2β in the exponent. Therefore an original path of n≥2 steps, with all interior states in A, has switch gain at least 2β b(n−1)−4β|S|. The image need not obey the original event; bounding it by the full original bridge integral gives the actual kernel domination
+`0≤K^n(U,U')≤exp[4β|S|−2βb(n−1)] P^n(U,U').`
+For n=2 the two boundary strips are still distinct. This inequality holds with any endpoints, inserting zeros at endpoints outside A, and the vacuum factors and original normalization cancel exactly.
+
+Nonnegative kernels give the operator norm bound by taking |f|,|g| in the quadratic pairing and using ||P^n||≤1. Self-adjoint positivity gives ||K^n||=||K||^n. Taking the n-th root and sending n→∞ at the fixed regulator, with S fixed, removes the boundary term:
+`||1_A P 1_A|| ≤ exp(−2βb).`
+This is an original one-step conclusion. It does not require any statement about physical mixing of the full theory or the rate at which the boundary prefactor disappears in a simultaneous mesh/volume limit; the norm of the fixed operator has already been bounded separately on each regulator.
+
+## 2. Actual physical implications and a surviving control
+
+For f supported on A, the vacuum-relative form obeys `<f,Hf> ≥ (2βb/h)||f||²` (extended form sense), from Jensen applied to the spectral measure of a unit f. For E_η=1_[0,η](H), the order P≥e^(−hη)E_η gives
+`||1_A E_η||² = ||E_η 1_A||² ≤ exp(hη−2βb).`
+This bounds the squared mass of every low physical state on A, not only the static probability of A. For a centered or uncentered bounded mark M *before centering* supported on A, the positive-spectrum band of its vacuum vector has weight ≤exp(hη−2βb) π(A)||M||∞²; centering only removes the vacuum atom when the band excludes zero. A finite prescribed union pays the sum of these localization probabilities by the pointwise union bound; a large or adaptive family requires actual entropy, and no union over all S is taken here.
+
+For an explicit coherent example take the earlier stripe of x-links with negative center sign, all other links +I, of thickness 2≤k≤L−2 in y at every x,z. Set S to that strip. Then C is its two xy walls, of size 2L², all with negative half trace. Take b=L² so A contains a full neighborhood. Each individual spatial staple sum is on its mean link's nonnegative ray (at most two negative adjacent faces), so the earlier uniform one-link misalignment and negative-staple criteria do not cover it. The exact native compression bound on this whole prescribed event is exp(−2βL²). It does not assert that all neutral collective excitations have this form, that fields can be made center positive by a single admissible switch, or that the sign choice occurs independently of exterior.
+
+For a history of **deterministically prescribed** sets S_t on the interior, the same pointwise energy accounting incurs at most 2β Σ_(adjacent t) |S_t △ S_(t+1)| in temporal exponent, with S at both endpoint times empty. A field-dependent choice is not automatically injective and cannot use this refinement without paying multiplicity. Near-aligned adjoint backgrounds, adapted shifts, frustrated profiles stable under all sign changes, and the complete signed stress source remain unbounded. Even the bound on a fixed A is frequency-independent as η→0. Maxwell can have no such defect and yet carry soft weight; log-soft and hidden-state controls remain. No inverse moment or mass gap follows.
+
+[Exact replay](verify-wilson-coherent-center-slab-escape-2026-12-20.mjs): 27193 exact slab-switch checks, including telescoping interior temporal signs, boundary penalties and the stripe's distinct two-wall/locally aligned geometry. The full compact path bijection, operator norm and low-band comparison are analytical and not numerical Wilson sampling or external review.
