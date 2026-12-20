@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T03:29:50.432Z",
-  "finished_utc": "2026-12-20T03:31:48.987Z",
-  "base_commit": "ce96b52b6f379b0ddb25b0d3765091d011535cc9",
-  "disposition": "advance",
-  "priority": "A2/D1 actual signed native anisotropic source",
-  "summary": "Pays the original finite-period forward scalar midpoint band at nonzero anisotropic magnetic coupling by forced-support bridge switching and positive exact slot conversion, including electric and magnetic marks and all thermal energies.",
-  "verification": "Separate spatial support/clock proof and 47880 exact original-slot spectral and centering identities.",
+  "started_utc": "2026-12-20T03:45:22.686Z",
+  "finished_utc": "2026-12-20T03:46:48.088Z",
+  "base_commit": "899d61532642cc5f7104e5292851d8572038fd76",
+  "disposition": "falsified",
+  "priority": "A2/D1 relative isotropic normalized replica seam",
+  "summary": "Exact Wilson law plus independent site gauge invariance give transverse-area vanishing overlap between genuine doubled law and raw slab exchange. Falsifies unaligned normalized-seam transport; gauge-aligned source weights untested.",
+  "verification": "Analytic Haar conditioning, original site-reflection dissemination, Haar cap and majority bounds; 3318 exact noncommuting finite-group and arithmetic checks.",
   "blockers": [
-    "Dense interacting physical isotropic sector unchanged",
-    "Uniform physical normalization and continuum stress moment open"
+    "Gauge-covariant relative switch with seam holonomy",
+    "Dense retained source covariance and physical inverse-5/2 bound"
   ],
-  "next_step": "Pivot to interacting neutral source-relative comparisons at isotropy; do not optimize the completed anisotropic benchmark.",
+  "next_step": "Assess a gauge-equivariant boundary move which aligns endpoint frames without conditioning away physical relative holonomies; charge the residual jointly for the signed stress source.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-anisotropic-native-scalar-shell.md",
-    "continuation/verify-wilson-anisotropic-native-scalar-shell-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-unaligned-replica-interface-overlap.md",
+    "continuation/verify-wilson-unaligned-replica-interface-overlap-2026-12-20.mjs"
   ]
 }
