@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T21:30:15.119Z",
-  "finished_utc": "2026-12-20T21:32:34.330Z",
-  "base_commit": "1ec4be26388c81d229f3a3d92c15eb5ea81dd73b",
-  "disposition": "advance",
-  "priority": "Track B: Paper I native Wilson deletion priority",
-  "summary": "Compared published high-flux fragmentation hypotheses and exhibited an exact gauge-invariant SU(2) theta strand crossing every low proper-color cutoff with equal native electric eigenvalues and magnetic matrix element 1/[(n+1)(n+2)]. The conventional nonresonant denominator is unavailable on this strand.",
-  "verification": "Primary v4 paper sections and equations inspected. Independent exact Racah-sum replay passed 21052 checks across two magnetic labels, both mirrors, n=0..64 and multiple original periods. Internal only.",
+  "started_utc": "2026-12-20T21:44:39.895Z",
+  "finished_utc": "2026-12-20T21:47:23.994Z",
+  "base_commit": "6712047bb3257f3a4b31f16702959b4a7fff5f71",
+  "disposition": "falsified",
+  "priority": "C/D1: continuous projected ribbon energy-only suppression",
+  "summary": "Matched original Wilson action upper and lower bounds for a continuous projected winding plateau inside a narrow one-arc ribbon with trivial end collars. The infimum scales as beta times the squared angle divided by logarithmic transverse capacity cost denominator; along logarithmic refinement the price remains bounded, ruling out a diverging bare-action barrier alone.",
+  "verification": "Compact strip telescoping and lower bound valid for all non-Abelian fields and both lift signs. Explicit Cartan competitors saturate the scaling. Fixture passed 135190 finite checks with exact quaternion-unit geometry and numerical discrete Fourier/profile envelope tests.",
   "blockers": [
-    "Worldwide priority and external verification remain unresolved; readiness B.",
-    "No estimate of interacting absolute normalized scalar source weight or inverse moment."
+    "Conditional free-energy and probability of coherent ordinary ribbon fields remain unbounded.",
+    "Actual normalized stress source weight, inverse moment and dense threshold remain open."
   ],
-  "next_step": "Return to Track A and test a source-weighted bound on the ordinary projected exterior means or the resonant sector, retaining original normalization.",
+  "next_step": "Study a conditional free-energy or source-weighted response that integrates the remaining continuous ribbon and collar fields, without treating this variational capacity as a correlation probability.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-RESONANT-THETA-FRAGMENTATION-PRIORITY-2026-12-20.md",
-    "continuation/manuscript-partial-color/verify-paper-i-resonant-theta-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-projected-ribbon-action-capacity.md",
+    "continuation/verify-wilson-projected-ribbon-capacity-2026-12-20.mjs"
   ]
 }
