@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T11:14:47.016Z",
-  "finished_utc": "2026-12-20T11:15:57.728Z",
-  "base_commit": "12c0ac138292e6476e8ecc4a3d89dd0ec939c484",
-  "disposition": "falsified",
-  "priority": "Track A verify whether the flat even-winding quartic rule persists at nonflat endpoints",
-  "summary": "The normalized original even-winding Wilson transfer is quadratically sensitive on generic curved physical tangents. Fixed-regulator positivity survives arbitrarily weak nonflatness but no uniform ellipticity follows.",
-  "verification": "57829 exact rational and integer checks; analytic normalized Gram identity, doubled winding words and root gauge tangent reconstruction.",
+  "started_utc": "2026-12-20T11:30:07.472Z",
+  "finished_utc": "2026-12-20T11:31:48.396Z",
+  "base_commit": "febffc48d7bcb89caecb348e3020639b86cb0e06",
+  "disposition": "advance",
+  "priority": "Track A exact native Wilson first return with original signed marked transfer",
+  "summary": "Summed first-return defect paths, proved multiplicative clock comparison, and bounded the cubic signed vacuum source dressing remainder in the actual inverse-fifth norm.",
+  "verification": "16848 exact arithmetic checks; analytic compression, two-energy dressing and spectral Bessel control.",
   "blockers": [
-    "Affinity at a fixed endpoint is not an original stress spectral estimate.",
-    "No running-path lower metric or connected exterior mean/source bound."
+    "First three coherent signed dressed terms remain unpaid.",
+    "No low-frequency thermal bound, continuum running-path bound or common mass gap."
   ],
-  "next_step": "Stop extrapolating pointwise seam geometry; test the actual signed source against an ambient physical transfer estimate.",
+  "next_step": "Keep the coherent dressed source and look for genuine cancellation with the ordinary retained source, rather than improving the compensated remainder order.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-curved-even-seam-metric.md",
-    "continuation/verify-wilson-curved-even-seam-metric-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-native-defect-first-return.md",
+    "continuation/verify-wilson-native-defect-first-return-2026-12-20.mjs"
   ]
 }
