@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T06:45:09.397Z",
-  "finished_utc": "2026-12-20T06:46:40.337Z",
-  "base_commit": "5d7eeb1275b4abb7173e775f53d6f86f91c24ff8",
+  "started_utc": "2026-12-20T07:00:00.614Z",
+  "finished_utc": "2026-12-20T07:01:39.654Z",
+  "base_commit": "cb0caa74ef3231b1ff8927263001e4517816ade8",
   "disposition": "advance",
-  "priority": "B / literal integral pair powers and prior matching straightening",
-  "summary": "A capacitated marked matching factor proves degreewise equality of every literal equal-degree pair cut with an ordinary matching ideal power over the integers, extending the single-plane six-point characteristic-zero proof.",
-  "verification": "Integral Plücker and max-flow proof using precisely attributed Kempe/HMSV inputs; 2,782 replayed graphs, 323,844 assertions.",
+  "priority": "B / full-pair integral torsion survival",
+  "summary": "Both explicit eleven-cut order-49 classes retain exact order after adding the four omitted cuts, by nonmembership of both order-seven bottoms modulo 49 in the full literal image.",
+  "verification": "990 exact projected generators, unimodular ballot coordinates, staged modular pivot replay at 49 and 343, plus rank check at 101.",
   "blockers": [
-    "No new mixed-power rank or torsion computation. Standalone contribution priority unresolved; readiness B unchanged.",
-    "Track A physical moment and mass gap remain open."
+    "Full growing-grade theorem and scientific priority unresolved. Readiness B preserved. No Track A mass-gap implication."
   ],
-  "next_step": "Use the exact integral translation to compare mixed labelled ideal ranks and torsion rather than ambient or projective saturation results.",
+  "next_step": "Return to Track A finite-magnetic physical path; for Track B retain the full-pair survival certificate for theorem-level originality comparison.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-INTEGRAL-MARKED-KEMPE-FACTOR-2026-12-20.md",
-    "continuation/verify-paper-ii-integral-marked-kempe-factor-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FULL-PAIR-ORDER49-SURVIVAL-2026-12-20.md",
+    "continuation/verify-paper-ii-b2-full-pair-order49-survival-2026-12-20.mjs"
   ]
 }
