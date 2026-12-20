@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T06:15:04.657Z",
-  "finished_utc": "2026-12-20T06:16:38.047Z",
-  "base_commit": "b253f453bc171b6349ebacc035236640443fc294",
+  "started_utc": "2026-12-20T06:29:36.307Z",
+  "finished_utc": "2026-12-20T06:30:44.364Z",
+  "base_commit": "36a45fcc2e8e4903b94895a84cf603df584d553e",
   "disposition": "falsified",
-  "priority": "A / C–D1: test all-band extension of weak-magnetic thermal bound",
-  "summary": "An explicit transverse electric resonance in the compact Gauss-invariant theory has a nonzero native signed-source block and contributes at least c|s|^-4 to the fixed-regulator dissipative inverse fifth.",
-  "verification": "Analytic compact Haar/representation and complete-block argument, with 41 exact integer checks of the crossing, derivative and witness norm.",
+  "priority": "A / C–D1: high common-energy crossings and electric averaging",
+  "summary": "Actual Gauss-invariant high-spin Wilson crossings recur at arbitrarily weak electric coupling. Positive-density electric averaging at any fixed member of the sequence still has a divergent weak-magnetic inverse fifth.",
+  "verification": "Uniform Laplace argument for Bessel ratios and derivatives, full-block detuning with unchanged signed mark; 4,107 exact checks of radical brackets and carrier weights.",
   "blockers": [
-    "No volume-uniform estimate for populated physical bands, physical running-path inverse fifth, or mass-gap proof."
+    "Actual finite-magnetic physical running path, volume and period uniformity, normalized inverse fifth and gap remain open."
   ],
-  "next_step": "Do not extrapolate first-band darkness. Seek source-weighted connected estimates on the original finite-magnetic physical path.",
+  "next_step": "Pivot from perturbative isolated bands to finite-magnetic connected source estimates in the actual law.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-source-bright-electric-resonance.md",
-    "continuation/verify-wilson-source-bright-electric-resonance-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-weak-electric-resonance-sequence.md",
+    "continuation/verify-wilson-weak-electric-resonance-sequence-2026-12-20.mjs"
   ]
 }
