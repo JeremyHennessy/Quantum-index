@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T00:45:22.191Z",
-  "finished_utc": "2026-12-20T00:46:29.759Z",
-  "base_commit": "9a1c9c52e38dbca1846ee6d08f889aecb5ad0d43",
+  "started_utc": "2026-12-20T01:02:00.186Z",
+  "finished_utc": "2026-12-20T01:03:18.526Z",
+  "base_commit": "b60d8db849ffc9f86d5d04e4eb536b3762a750ce",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual scalar source overlap in the Wilson magnetic plaquette band",
-  "summary": "At weak magnetic coupling the unchanged scalar mark sees the vacuum-to-uniform plaquette excitation, but its second-order intra-band block follows the same adjacency as the transfer; off-diagonal transitions are O(s^4) on even tori.",
-  "verification": "Analytic exact sign involution, vacuum perturbation and transported spectral comparison; 44,568 exact rational and center-parity assertions.",
+  "priority": "Track A C/D1 actual scalar stress in the first magnetic Wilson plaquette band",
+  "summary": "The fourth-order moving-band connection cancels exactly. A single radial derivative of fourth-order Wilson hopping now tests quadratic-splitting thermal marks, with an explicit gapped counterexample to any deduction from second order alone.",
+  "verification": "Exact polar-transport and common electric eigenspaces; 65,703 exact comparator and coefficient assertions.",
   "blockers": [
-    "No bound on higher-order true soft transitions, marked states outside this band, or isotropic/refinement limit."
+    "Actual off-diagonal fourth-order hopping, finer splits, and all physical-scale inverse-moment limits remain unbounded."
   ],
-  "next_step": "Test the first possible independent fourth-order marked operator or a replacement estimate that holds at physical coupling and volume.",
+  "next_step": "Seek a decisive actual connected fourth-order hopping witness, or pivot to physical source-weighted comparison rather than further Taylor orders.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-plaquette-band-stress-selection.md",
-    "continuation/verify-wilson-plaquette-band-stress-selection-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-fourth-order-stress-connection.md",
+    "continuation/verify-wilson-fourth-order-stress-connection-2026-12-20.mjs"
   ]
 }
