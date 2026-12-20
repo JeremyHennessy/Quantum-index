@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T02:00:41.765Z",
-  "finished_utc": "2026-12-20T02:01:53.242Z",
-  "base_commit": "9f26d3cfa47339302dc953e0e5a4c2d504e899cb",
+  "started_utc": "2026-12-20T02:14:39.571Z",
+  "finished_utc": "2026-12-20T02:15:48.656Z",
+  "base_commit": "e6549f6f53150f6ae9d631163dab099d1463c446",
   "disposition": "advance",
-  "priority": "Track A A2/D1: local exact-clock electric Gauss cooling benchmark",
-  "summary": "Positive electric Gauss component removal proves a sharp local trace norm benchmark and pays all thermal spectators for the original homogeneous magnetic mark at zero spatial magnetic coupling.",
-  "verification": "Peter–Weyl and exact connected Gauss support decomposition with full trace denominator, exact marked kernel and 437,935 arithmetic assertions.",
+  "priority": "A2/D1 native Wilson local cooling",
+  "summary": "Exact original-step first magnetic derivative of local Gibbs-to-vacuum cooling, uniform in spatial volume at fixed electric coupling; no nonzero-coupling or stress-spectrum estimate.",
+  "verification": "Analytic Gauss projection, center selection, exact product derivative and Schatten bound; 197568 independent exact arithmetic fixture checks.",
   "blockers": [
-    "Nonzero magnetic coupling changes the labels and mixes spatial marks. Interacting local cooling and the physical low-frequency inverse moment remain open."
+    "Connected nonlinear magnetic history control at nonzero coupling",
+    "Full signed physically normalized stress response and inverse-5/2 moment"
   ],
-  "next_step": "Seek an actual spacetime polymer admission and a local comparison for the dressed magnetic Gibbs and vacuum states; do not use the static electric factorization as an interacting assumption.",
+  "next_step": "Test a connected two-insertion estimate on the exact native transfer, removing distant repeated-plaquette effects by a proved normalization cancellation or pivot if not uniform.",
   "evidence_paths": [
-    "continuation/2026-12-20-wilson-electric-gauss-local-cooling.md",
-    "continuation/verify-wilson-electric-gauss-local-cooling-2026-12-20.mjs"
+    "continuation/2026-12-20-wilson-electric-first-magnetic-cooling.md",
+    "continuation/verify-wilson-electric-first-magnetic-cooling-2026-12-20.mjs"
   ]
 }
