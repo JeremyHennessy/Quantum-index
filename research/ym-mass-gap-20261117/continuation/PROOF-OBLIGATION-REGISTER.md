@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Current C/D1 timelike thermal floor:** [Massive two-to-two rest scattering](2026-12-21-rest-timelike-two-particle-thermal-floor.md) has commutator shell of order (eta^2 B^{-5/2}e^{-2Bm}) at exact rest and all common energies, even with vacuum threshold (4m), spatial clustering and complete zero-frequency deletion. Fixed-physical-block clustering alone does not control the thermal rest source; a native near-degeneracy estimate or exact vacuum comparison is still required.
+**Current C/D1 timelike thermal floor:** [Massive two-to-two rest scattering](2026-12-21-rest-timelike-two-particle-thermal-floor.md) has commutator shell of order \(\eta^2 B^{-5/2}e^{-2Bm}\) at exact rest and all common energies, even with vacuum threshold \(4m\), spatial clustering and complete zero-frequency deletion. Fixed-physical-block clustering alone does not control the thermal rest source; a native near-degeneracy estimate or exact vacuum comparison is still required.
 
 **Current C/D1 gapped crossover control:** [Massive Proca cone](2026-12-21-proca-microscopic-cone-crossover.md) matches the exact signed Maxwell logarithm through radius \(R\) with weighted error \(O((amR)^2)\) while \(amR\le1\), despite a \(2m\) vacuum score threshold. Its crossover is at fixed physical inverse mass. This rules out inferring an infrared threshold or its absence from the shrinking cone; fixed physical interacting source control remains unpaid.
 
