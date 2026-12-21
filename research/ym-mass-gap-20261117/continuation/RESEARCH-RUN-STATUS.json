@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T19:59:44.459Z",
-  "finished_utc": "2026-12-21T20:01:35.711Z",
-  "base_commit": "c7cbf6c9226f4fe800d62553b70c9524286f0614",
+  "started_utc": "2026-12-21T20:15:48.847Z",
+  "finished_utc": "2026-12-21T20:18:27.048Z",
+  "base_commit": "53525872d91b0f1d1c1385bacd61869450fe540f",
   "disposition": "advance",
-  "priority": "B1 — Narrow the manuscript originality assessment to the repeated native midpoint pressure",
-  "summary": "Uniform original-period bad-action pressure subsumes the true low-band and qualified same-period blank/defect inputs on their stated scopes. A gapped control shares all single-seam occupation ratios but separates the repeated pressure.",
-  "verification": "Frozen Theorem 2 audit; Draper–Gupta §§3.2–3.3 and Hansen–Pedersen trace Jensen; analytic pressure transfer and 187742 exact projector, trace word and gapped tensor checks. Internal only.",
+  "priority": "A3 — Pay a two-way source-weighted comparison cost for actual nonuniform Wilson coupling changes",
+  "summary": "A native generalized chessboard bound prices signed changes by occupied space–time tile amplitudes and gives two-way original-period likelihood and local normalized marked analyticity, retaining nonflat fields and exterior correlations.",
+  "verification": "Analytic site RP and original Wilson pressure; 189404 exact interior-tile and normalized likelihood checks. Internal only.",
   "blockers": [
-    "No published theorem identified here proving the identical interacting isotropic Wilson repeated pressure; worldwide priority and readiness remain unresolved. Track A spectral target unchanged."
+    "Need a source-relevant physical-scale replacement with a summable support debit, or direct suppression of the unchanged near-degenerate signal; continuum and dense gap remain open."
   ],
-  "next_step": "Compare the literal exposed all-seam pressure with a primary interacting chessboard result; do not add further ordinary marginal fixtures. Continue the primary infrared work on the next eligible pass.",
+  "next_step": "Apply the comparison only to an explicit source-relevant replacement with bounded support debt, or move directly to the unchanged low-frequency sector.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-REPEATED-NATIVE-PRESSURE-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-repeated-native-pressure-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-supported-signed-coupling-profile.md",
+    "continuation/verify-wilson-supported-signed-coupling-profile-2026-12-21.mjs"
   ]
 }
