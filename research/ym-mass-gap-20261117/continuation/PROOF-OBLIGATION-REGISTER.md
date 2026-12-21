@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 actual source-weighted coherent exception:** [Native stress debit of thin coherent tubes](2026-12-21-wilson-coherent-tube-native-stress-debit.md) pays the explicit extreme endpoint families with an exp(−cV) original-period amplitude cost, all common energies and the unchanged signed mark. Broad retained neutral fields and the deepest frequency bands remain open.
+
 **Current C/D1 exact Wilson coherent stop rule:** [Coherent curvature projective debit](2026-12-21-wilson-coherent-curvature-projective-debit.md) gives exponentially small even-center seam affinity on near-identity coherent links with O(β⁻¹) plaquette action, paying the angular entropy by a spanning tree. Worst-endpoint projective contraction fails; actual stress-weighted influence remains unanswered.
 
 **Current C/D1 interacting thermal control:** [Quartic neutral thermal clock](2026-12-21-quartic-neutral-thermal-clock.md) pays every dissipative positive difference in the interacting reduced model via detailed balance, including excited near-degeneracies. With the same volume normalization the cold inverse fifth still scales as g⁻² from the true vacuum. The actual Wilson source/clock residual and calibration remain open.

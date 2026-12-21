@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T11:14:35.399Z",
-  "finished_utc": "2026-12-21T11:16:28.755Z",
-  "base_commit": "823dafe7d71acc6dcad433a70f67c289e4d0fee4",
+  "started_utc": "2026-12-21T11:30:02.357Z",
+  "finished_utc": "2026-12-21T11:31:32.096Z",
+  "base_commit": "f78ec38c398c098e137bea2dfb4219eb90228abc",
   "disposition": "advance",
-  "priority": "Track B1: distinguish coherent observable from one-basis site-singlet measurements",
-  "summary": "One complete binary-recoupling probability record cannot determine simultaneous proper-cut survival on any nontrivial equal-carrier fibre. Two honest lattice states have identical statistics even for every observable preserving the chosen pair weight, but different survival probabilities.",
-  "verification": "Racah centralizer theorem and compact invariant lifting; exact modular rank-increase checks for four independently known finite excluded ranks. The prior anisotropic site-singlet readout is credited and its unrestricted scope preserved.",
+  "priority": "Track A C/D1: actual stress-weighted rare coherent endpoints",
+  "summary": "Thin gauge-orbit tubes around the explicit coherent Wilson worst endpoints have an exponentially small debit for the unchanged signed native stress in every fixed forward or dissipative band, uniformly over all original thermal periods and common energies.",
+  "verification": "Exact Wilson conditional Haar shell bound, disjoint-plaquette density estimate and original-period two-mark trace; 459,508 exact finite fixture assertions.",
   "blockers": [
-    "No uniform quantitative ambiguity bound or full original isotropic transfer priority result; manuscript readiness B."
+    "No bound on the broader retained neutral response or unrestricted exterior covariance; fixed-band error cannot pay the dyadic inverse fifth by itself."
   ],
-  "next_step": "Audit quantitative same-period proper-cut defect against genuine prior interacting coherent insertions, not only an information-limited readout.",
+  "next_step": "Bound the broad retained source-weighted overlap and signed exterior contribution, without imposing thin radial shells on typical fields.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ONE-RECOUPLING-BASIS-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-one-recoupling-basis-priority-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-coherent-tube-native-stress-debit.md",
+    "continuation/verify-wilson-coherent-tube-native-stress-debit-2026-12-21.mjs"
   ]
 }
