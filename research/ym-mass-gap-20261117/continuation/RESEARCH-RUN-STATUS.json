@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T21:30:51.499Z",
-  "finished_utc": "2026-12-21T21:31:50.189Z",
-  "base_commit": "de1416a9fce7b54d240a70122847272e99806bb8",
+  "started_utc": "2026-12-21T21:45:54.225Z",
+  "finished_utc": "2026-12-21T21:47:26.879Z",
+  "base_commit": "35fbc1d876773213dd40fe8a3586d604f65126d1",
   "disposition": "falsified",
-  "priority": "A2 — Test whether soft native strip transmission forces three-slice persistence",
-  "summary": "A genuine alternating Wilson strip stays soft with no small-field slices; its exact paired signed marks nevertheless remove the leading bright term, leaving only a polynomial conditional inverse-fifth envelope.",
-  "verification": "Original alternating compact orbit and exact two-step marked trace; 54000 exact determinant/commutator assertions and 1584 numerical amplitude/dispersion controls. Internal only.",
+  "priority": "A1 — Test ambient stress reconstruction from original-period readout accuracy",
+  "summary": "A uniform-gap local Hamiltonian supports two positive, plateau-free source measures with identical selected Matsubara readings, static susceptibility and f-sum and arbitrarily close full Euclidean correlators, but opposite inverse-fifth outcomes.",
+  "verification": "Exact native scalar KMS transform, positive partial-fraction construction and fixed onsite Hamiltonian realization; 11088 exact rational replay checks. Internal only.",
   "blockers": [
-    "No physical spectral comparison or unrestricted ambient signed response bound; no inference about the inverse-5/2 moment or gap."
+    "This is a scope falsification, not an interacting Wilson soft-weight estimate; actual unchanged physical mass gap and inverse moment remain open."
   ],
-  "next_step": "Pivot from prescribed strip dynamics to an ambient physical source mechanism. Do not infer persistent small fields from a slow transfer.",
+  "next_step": "Do not keep improving uniform Euclidean errors alone. Seek a Wilson-specific source dynamical inequality with an infrared-controlled norm; keep the manuscript priority work separate.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-alternating-strip-signed-return.md",
-    "continuation/verify-wilson-alternating-strip-signed-return-2026-12-21.mjs"
+    "continuation/2026-12-21-stress-matsubara-inverse-moment-instability.md",
+    "continuation/verify-stress-matsubara-inverse-moment-instability-2026-12-21.mjs"
   ]
 }
