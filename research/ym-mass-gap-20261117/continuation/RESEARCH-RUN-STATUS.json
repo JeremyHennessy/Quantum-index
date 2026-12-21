@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T09:14:34.052Z",
-  "finished_utc": "2026-12-21T09:16:17.459Z",
-  "base_commit": "7b9a09917d50221fd7573cb2b48dd0009c823e30",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: neutral cross interference",
-  "summary": "The actual compact Wilson vacuum has nonzero adjacent-face cross covariance and energy-weighted pairing; substituting the independent-face denominator falsely yields both leading terms zero.",
-  "verification": "Ground-state identity and exact Haar/strong-electric coefficient derivation; 22051 arithmetic, gradient and full-torus boundary checks.",
+  "started_utc": "2026-12-21T09:30:08.538Z",
+  "finished_utc": "2026-12-21T09:33:40.676Z",
+  "base_commit": "3d9dceb96ddc4393fe6b40640ed2b290cda01005",
+  "disposition": "advance",
+  "priority": "Track B1, with Track A original-step cutoff application",
+  "summary": "An actual isotropic Wilson midpoint whole-band bound controls simultaneous high proper-subset colors by two Gauss-constrained Bessel tails per star, normalized with a local Jensen comparison and no volume or rank factor.",
+  "verification": "Exact operator and representation derivation; 79819 finite fixture checks; theorem-level comparison with Draper–Gupta, Liang–Qian and Tong et al.",
   "blockers": [
-    "Fixed finite volume and strong electric only; no signed long-distance shell gain, thermal comparison, or inverse-5/2 control."
+    "Same-period thermal high-cut source weight and broad retained neutral propagation still uncontrolled; no mass-gap or originality certification."
   ],
-  "next_step": "Keep genuine correlated representation propagation. Seek a Wilson-specific normalized neutral shell bound instead of exact cross cancellation or refinements of the local coefficient.",
+  "next_step": "Return to the unchanged normalized low neutral source at the original period; high-color deletion alone cannot pay its possible spectral weight.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-shared-edge-neutral-cross.md",
-    "continuation/verify-wilson-shared-edge-neutral-cross-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-NATIVE-HIGH-PROPER-COLOR-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-native-high-proper-color-2026-12-21.mjs"
   ]
 }
