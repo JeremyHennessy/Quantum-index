@@ -1,14 +1,15 @@
 {
-  "schema": 1,
   "schema_version": 1,
   "started_utc": "2026-12-21T12:45:48.154Z",
   "finished_utc": "2026-12-21T12:47:10.529Z",
   "base_commit": "241ce0052c047a6852614923c3f94b6c5a72d8ff",
-  "disposition": "FALSIFIED_GENERIC_MICROSCOPIC_THRESHOLD_INFERENCE",
+  "disposition": "falsified",
   "priority": "Track A C/D1: physical crossover falsification",
   "summary": "Fixed-gap Proca reproduces the full signed Maxwell cone log uniformly until physical inverse-mass scale; shrinking cone cannot diagnose threshold.",
   "verification": "Analytic heat-derivative and Fock spectral support proof; 734,944 independent-formula/angle numerical checks (not enclosures).",
-  "blockers": "Full normalized interacting Wilson low-frequency weight and continuum/dense-state controls unpaid.",
+  "blockers": [
+    "Full normalized interacting Wilson low-frequency weight and continuum/dense-state controls unpaid."
+  ],
   "next_step": "Test a non-Abelian fixed-physical-block estimate on the retained two-source law, including near-degenerate differences at all common energies.",
   "evidence_paths": [
     "continuation/2026-12-21-proca-microscopic-cone-crossover.md",
