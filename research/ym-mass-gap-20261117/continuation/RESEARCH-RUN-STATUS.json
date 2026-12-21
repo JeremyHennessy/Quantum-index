@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T21:00:58.590Z",
-  "finished_utc": "2026-12-21T21:02:29.610Z",
-  "base_commit": "7c230a58a1ef79674c2d2f377f34a7678745e56b",
-  "disposition": "falsified",
-  "priority": "A2 — Test signed cancellation at the surviving native center-orbit resonance",
-  "summary": "An exponentially small imbalance on the actual compact Wilson strip orbit makes the native signed spatial/temporal conditional line bright at gap-sized frequency, even though the exactly balanced orbit is dark.",
-  "verification": "Exact Gauss-invariant Wilson orbit embedding and original marked transfer; 270750 integer commutator/determinant identities and 1208 floating-point amplitude/scale checks. Internal only.",
+  "started_utc": "2026-12-21T21:14:43.551Z",
+  "finished_utc": "2026-12-21T21:16:14.510Z",
+  "base_commit": "cd6f3c7bd737dfd2c19fd69d91e9859de5b36829",
+  "disposition": "advance",
+  "priority": "A2 — Bound the original Wilson occurrence weight of a coherent imbalanced strip",
+  "summary": "The actual periodic Wilson law pays one native Haar slab per nonadjacent time slice. Three persistent small imbalances beat the earlier bright-strip inverse-moment envelope without assuming independence of the exterior.",
+  "verification": "Exact native cut incidence, SU(2) Haar density and actual original-period marked pressure; 3392230 integer structural and scale checks. Internal only.",
   "blockers": [
-    "No Wilson probability bound for the rare coherent imbalanced orbit and no comparison of its conditional line to the physical spectral measure; the inverse-5/2 moment remains open."
+    "Unknown whether more general time-inhomogeneous or physical signed low-energy responses are carried by persistent rare strips; physical inverse moment and gap still open."
   ],
-  "next_step": "Retire pointwise static-strip cancellation. Consider actual coupled imbalance/coherent-coupling probability or an ambient physical-source mechanism.",
+  "next_step": "Do not optimize the static strip. Establish a dynamical persistence implication in original physical source weight or switch to an ambient estimate.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-bright-near-neutral-orbit.md",
-    "continuation/verify-wilson-bright-near-neutral-orbit-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-strip-resonance-anticoncentration.md",
+    "continuation/verify-wilson-strip-resonance-anticoncentration-2026-12-21.mjs"
   ]
 }
