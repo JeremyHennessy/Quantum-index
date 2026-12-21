@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T07:30:53.771Z",
-  "finished_utc": "2026-12-21T07:33:03.876Z",
-  "base_commit": "62f7c0ddd56d7a809e8e8f6a3485d4b44649eb42",
-  "disposition": "advance",
-  "priority": "Manuscript B1 — Wilson deletion priority",
-  "summary": "Credit prior Wilson chessboard simultaneous holonomy moments and prove a precise nonimplication: no probability mixture of the same local twists realizes a nonzero finite proper-color cutoff, even after the actual Wilson half-step and Gauss sandwich. The J=0 exception is exact.",
-  "verification": "Analytic Schur moment uniqueness on physical crossing-plaquette products, exact centralization and SU(2) variation asymptotic; 5872 separate finite numerical checks; primary literature compared in exact section scope.",
+  "started_utc": "2026-12-21T07:44:30.327Z",
+  "finished_utc": "2026-12-21T07:46:20.534Z",
+  "base_commit": "bf05bb6bbd49bc1d5d8ced9440611423a58828d5",
+  "disposition": "falsified",
+  "priority": "C/D1",
+  "summary": "In the actual compact two-square chamber, the optimal one-plaquette exponential residual variance remains positive in chamber energy units even after weighting by the centered magnetic stress representative in the trial law. Exact constants are derived for both norms; no claim on the actual vacuum source.",
+  "verification": "Analytic conditional Haar and gamma moment limits with all escaping parameter regimes excluded; 24018 separately executed finite numerical checks. Primary one-plaquette variational references credited.",
   "blockers": [
-    "Interacting Wilson-weighted original-step estimate still needs direct precedent verification; no priority claim.",
-    "Track A physical inverse moment and dense threshold unchanged."
+    "Absolute unchanged connected scalar response and inverse-5/2 remain unpaid.",
+    "No source-specific control on the true weak-coupling vacuum at fixed physical separation."
   ],
-  "next_step": "Return to Track A unchanged stress source and seek actual low-energy weighted control; for Track B compare directly to any prior signed partial-rotation bounds rather than positive event dissemination.",
+  "next_step": "Pivot to exact retained magnetic dynamics or a direct unchanged-vacuum inequality, not another scalar one-plaquette trial residual.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-LOCAL-TWIST-CHESSBOARD-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-local-twist-priority-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-two-face-source-weighted-jastrow-obstruction.md",
+    "continuation/verify-wilson-two-face-source-weighted-jastrow-2026-12-21.mjs"
   ]
 }
