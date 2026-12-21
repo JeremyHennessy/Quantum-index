@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T06:59:34.840Z",
-  "finished_utc": "2026-12-21T07:01:28.685Z",
-  "base_commit": "1aa310b2d4e4e3ca1c7078da5a4def7466e421bf",
+  "started_utc": "2026-12-21T07:15:57.543Z",
+  "finished_utc": "2026-12-21T07:17:58.953Z",
+  "base_commit": "75d2d3c54ec075395b3b2ddb09fe9d04a0ea9eae",
   "disposition": "falsified",
-  "priority": "Track A C/D1: test product-gap continuity toward weak bare coupling",
-  "summary": "Exact physical Wilson plaquette coherence is invisible to all proper face supports but costs a magnetic-order bounded perturbation for any straddling independent-cell reference controlled by electric local form budgets.",
-  "verification": "Haar omitted-link partial trace, true compact magnetic contrast, and optimized two-state form bound; 6970 structural and arithmetic checks. No claim about vacuum overlaps, continuum, or a gapless spectrum.",
+  "priority": "C/D1",
+  "summary": "For the actual compact SU(2) Wilson Hamiltonian, every overlapping one-plaquette exponential reference has pointwise residual at least 2κ floor(L/4)^3 after any constant shift on the stated weak-bare path. No statement about source-weighted or physical spectral control.",
+  "verification": "Exact compact product-rule, Lie derivative and packing proof; separately executed 321205 finite arithmetic checks; primary variational precedent credited.",
   "blockers": [
-    "Original weak-coupling signed connected vacuum response and normalization remain unpaid",
-    "Neither a correlated reference with controlled error nor a direct source bound has been established"
+    "Unchanged normalized low-energy scalar weight and inverse-5/2 moment remain uncontrolled.",
+    "No source-weighted interacting estimate for the retained correlated field."
   ],
-  "next_step": "Use actual correlated magnetic dynamics rather than product-cell stability or fixed-exterior stitching. Quantify the unchanged normalized source against the existing sharp Maxwell shell.",
+  "next_step": "Pivot away from pointwise reference residuals to actual retained magnetic source dynamics or a normalized source-weighted estimate.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-plaquette-coherence-product-bridge.md",
-    "continuation/verify-wilson-plaquette-coherence-bridge-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-plaquette-jastrow-residual.md",
+    "continuation/verify-wilson-plaquette-jastrow-residual-2026-12-21.mjs"
   ]
 }
