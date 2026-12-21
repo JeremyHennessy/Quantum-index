@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T03:00:28.819Z",
-  "finished_utc": "2026-12-21T03:02:33.327Z",
-  "base_commit": "0710dfd8ea317c1c795bac0c5ebe4abb89da15a2",
+  "started_utc": "2026-12-21T03:15:36.423Z",
+  "finished_utc": "2026-12-21T03:16:53.800Z",
+  "base_commit": "a19d29f75df289d55f5de4c09ce34fb04f277069",
   "disposition": "advance",
-  "priority": "C/D1: source-selective joint cooling of the original Wilson magnetic-frequency window",
-  "summary": "A locally vacuum-annihilating source forces one Gauss-excited marked polymer. The resulting activation bound plus analyticity in the true noncommuting remainder implies joint dissipative inverse-fifth vanishing on the complete proportional window at Bg small, uniformly in volume.",
-  "verification": "Analytic marked connected expansion with component physical electric floor, complex-remainder susceptibility, full signed thermal pair-array bounds and 7670 exact arithmetic controls.",
+  "priority": "C/D1: original signed inverse fifth on every fixed algebraic submagnetic band",
+  "summary": "Finite-order uniform normal form and three exact off-electric form solves extend the source-activated bound to integration from a g^p to b g for any fixed p>1, under explicit sufficient logarithmic cooling rates.",
+  "verification": "Finite-order support/domain argument, same-spectrum signed pair array, activated covariance and 59535 exact exponent/tail assertions; no common-energy cutoff.",
   "blockers": [
-    "Below proportional magnetic frequency, the singular integral is not bounded by this proof",
-    "No fixed-g cooling, calibrated continuum vacuum suppression, or dense physical gap"
+    "Uncovered frequencies (0,a g^p), where even all algebraic tests can miss a soft tail",
+    "Fixed-coupling cooling, continuum-normalized vacuum estimate and common physical gap remain open"
   ],
-  "next_step": "Seek a true interacting normalized source estimate below the proportional window or pivot to signed vacuum dynamics if the exact commutator division defeats summability.",
+  "next_step": "Pivot from raising the normal-form order to an interacting signed vacuum shell bound or genuine retained-sector physical comparison.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-joint-thermal-window-cooling.md",
-    "continuation/verify-wilson-joint-thermal-window-cooling-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-algebraic-band-cooling.md",
+    "continuation/verify-wilson-algebraic-band-cooling-2026-12-21.mjs"
   ]
 }
