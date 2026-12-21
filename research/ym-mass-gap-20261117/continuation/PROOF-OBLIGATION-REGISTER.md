@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current Track B1 mixed-basis limitation:** [Open angular versus native singleton cutoff](manuscript-partial-color/PAPER-I-OPEN-ANGULAR-NATIVE-COLOUR-2026-12-21.md) compares the exact published one-plaquette Hamiltonian and proves the true soft weight is of order g³ times cutoff dimension while angular ℓ=0 has unit weight. Prior radial reduction credited; no same-period isotropic or originality closure.
+
 **Current Track B1 native high-color complement:** [High proper-subset tail](manuscript-partial-color/PAPER-I-NATIVE-HIGH-PROPER-COLOR-2026-12-21.md) proves an original isotropic midpoint, vacuum-normalized whole-band bound with the exact Gauss-balanced Bessel product and a local Jensen price. It complements low-cut deletion; the broad retained neutral band, same-period high-cut signed thermal bound, and priority remain open.
 
 **Current C/D1 neutral dynamics:** [Shared-edge dynamic neutral return](2026-12-21-wilson-shared-edge-dynamic-return.md) computes the full leading original-vacuum cross resolvent. The true shared-link channels give a strictly positive coefficient at every fixed Euclidean time and for every inverse power; the independent-face denominator falsely cancels it at all times. Fixed torus, strong electric only: pivot from local retiming to the unchanged weak-bare long-distance source.
