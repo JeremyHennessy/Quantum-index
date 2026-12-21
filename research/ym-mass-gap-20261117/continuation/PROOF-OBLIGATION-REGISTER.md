@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current A1/A3 finite coupling pulse:** [Exact mean-pressure separation](2026-12-21-wilson-finite-pulse-mean-separation.md) compares a nonzero-mean pulse with its actual homogeneous shifted Gibbs loop and bounds residual entropy. For the original rest source, the best all-shape quadratic temporal-primitive coefficient is exactly the ordinary first-moment f-sum, not an infrared bound. The static source is retained separately; no inverse moment or gap follows.
+
 **Current B1 native source placement:** [Co-located signed source legs](manuscript-partial-color/PAPER-I-COLOCATED-SIGNED-SOURCE-LEGS-2026-12-21.md) uses the original midpoint pressure to pay polynomially scaled coordinate marks that meet on opposite sides of one true native low-color edit. The resulting mixed one-step defect is quadratic in the two actual tail costs, with unchanged period and denominator. Ordinary factorization, prior split-site occupations, and dissemination are separately credited. No full stress, priority or readiness change.
 
 **Current C/D1 ambient Euclidean stability falsifier:** [Fixed positive-source Matsubara control](2026-12-21-stress-matsubara-inverse-moment-instability.md) matches any finite exact readouts, plateau-subtracted static susceptibility and the first moment, with arbitrarily small uniform original-period errors. It changes the inverse-fifth conclusion on the same uniformly gapped strictly onsite Hamiltonian. Exact infinite data uniqueness is unaffected. A native soft-weight bound is still necessary.
