@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 original-period thermal transport:** [Closed spin path bound](2026-12-21-wilson-closed-thermal-spin-path.md) pays a uniform-in-exterior-volume fixed-patch factorial thermal tail at fixed β,N and bounds the original-frequency deletion error for bounded local insertions at all common energies with one cutoff. The unchanged retained scalar, growing-period constants, extensive normalized source and physical refinement remain open.
+
 **Current Track B1 mixed-basis limitation:** [Open angular versus native singleton cutoff](manuscript-partial-color/PAPER-I-OPEN-ANGULAR-NATIVE-COLOUR-2026-12-21.md) compares the exact published one-plaquette Hamiltonian and proves the true soft weight is of order g³ times cutoff dimension while angular ℓ=0 has unit weight. Prior radial reduction credited; no same-period isotropic or originality closure.
 
 **Current Track B1 native high-color complement:** [High proper-subset tail](manuscript-partial-color/PAPER-I-NATIVE-HIGH-PROPER-COLOR-2026-12-21.md) proves an original isotropic midpoint, vacuum-normalized whole-band bound with the exact Gauss-balanced Bessel product and a local Jensen price. It complements low-cut deletion; the broad retained neutral band, same-period high-cut signed thermal bound, and priority remain open.

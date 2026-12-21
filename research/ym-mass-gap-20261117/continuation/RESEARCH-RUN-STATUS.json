@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T10:00:22.591Z",
-  "finished_utc": "2026-12-21T10:02:49.040Z",
-  "base_commit": "0bff33e560ef52fd2cfd02f828bd82886670bd5f",
+  "started_utc": "2026-12-21T10:15:35.403Z",
+  "finished_utc": "2026-12-21T10:18:05.491Z",
+  "base_commit": "392c3aeb600c99ba3648c263e4d5cea6c116ddf7",
   "disposition": "advance",
-  "priority": "Track B1: distinguish exact mixed-basis angular retention from native proper-color deletion",
-  "summary": "In the published exact open-cell Hamiltonian the physical conjugation angular label is always zero, yet genuine singleton soft-color vacuum weight is sharply of order g³ times the cutoff dimension; a complete bounded Hamiltonian band obeys the corresponding upper bound.",
-  "verification": "Analytic weighted eigen-equation, spectral band and Haar-cap argument; 2098 numerical Jacobi cross-checks; exact Appendix A/B and Draper–Gupta overlap comparison.",
+  "priority": "Track A C/D1: all-common-energy original-isotropic thermal spin/source debit",
+  "summary": "Closed Wilson spin paths and gauge-positive exterior normalization bound fixed-patch thermal high-label occupation by exp(−2n log n+O(n)) at original periods N≥2, uniformly in exterior volume for fixed regulators. A single cutoff pays the local original-frequency source error across all common energies.",
+  "verification": "Exact original transfer polar/Dyson and twisted Gauss trace derivations; 17471 bounded exact integer-path and finite matrix checks; independent physical normalization review.",
   "blockers": [
-    "Open one-cell Hamiltonian only; does not establish original isotropic same-period deletion originality, continuum source behavior or mass gap."
+    "Constants depend on β, N and patch; no complete extensive normalized source, physical-scale retained neutral bound or mass-gap result."
   ],
-  "next_step": "Return to Track A cross-scale dynamics of the unchanged physical neutral sector; do not treat angular labels or one-cell scaling as physical source suppression.",
+  "next_step": "Use the original-period fixed-cut transport only to remove the demonstrably small high-spin leg; tackle the intact doubly retained normalized source, not cutoff sharpening.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-OPEN-ANGULAR-NATIVE-COLOUR-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-open-angular-native-colour-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-closed-thermal-spin-path.md",
+    "continuation/verify-wilson-closed-thermal-spin-path-2026-12-21.mjs"
   ]
 }
