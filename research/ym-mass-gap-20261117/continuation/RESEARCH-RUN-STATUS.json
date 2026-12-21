@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T23:44:38.823Z",
-  "finished_utc": "2026-12-20T23:46:30.846Z",
-  "base_commit": "30d1e65c62cb3d4127a30b262c1db8aa5b12939e",
-  "disposition": "falsified",
-  "priority": "C/D1: shifted multiscale conditional sweeps and retained normalized neutral modes",
-  "summary": "Exact signed two-source ledger for arbitrary original-law conditional projections. Shifted Maxwell tilings retain a gauge-invariant low-band quadratic signal at relative debit bounded by the squared physical width budget; local equilibration and collar overlap alone cannot supply physical-scale contraction.",
-  "verification": "Analytic noncommuting telescoping, exact Dirichlet and second-chaos comparison; 16018 exact replay assertions; massive Gaussian comparison also retains its low band. No actual Wilson infrared estimate.",
+  "started_utc": "2026-12-20T23:59:35.231Z",
+  "finished_utc": "2026-12-21T00:02:10.015Z",
+  "base_commit": "39cf09efa951a61670a4586fead637a3a0bf147b",
+  "disposition": "advance",
+  "priority": "Track B: complete family-level 3-adic detector ceiling and saturated quadratic residual basis",
+  "summary": "The degree-two invariant apolar pairing has exactly fifteen valuation-one factors. Every constant-coefficient invariant differential detector feeding the fixed equal-degree functional sees precisely the actual residual span modulo three and is blind to all threefold multiples. No order-nine or physical inference.",
+  "verification": "Integral partial-trace proof via characteristic-zero Schur and exact mask descent; 201827 exact raw-pairing, partial-trace and basis assertions.",
   "blockers": [
-    "Connected physical transfer of the original normalized signed Wilson stress, including exterior means and common thermal energies",
-    "Missing inverse-5/2 stress moment, dense-family threshold and continuum existence"
+    "Order-nine directions in the actual residual +2 quotient need a new functional or a literal relation, not more differential symbols",
+    "Track A: interacting retained-field transport, absolute stress moment and common physical threshold"
   ],
-  "next_step": "Pivot from shifted microscopic block sweeps to a Wilson-specific comparison coupling the actual retained predictors on physical shells.",
+  "next_step": "Return to actual interacting normalized retained-source transport. For Track B, pivot from constant-coefficient invariant symbols to a quotient-level functional or relation.",
   "evidence_paths": [
-    "continuation/2026-12-20-shifted-scale-retained-neutral-obstruction.md",
-    "continuation/verify-shifted-scale-retained-neutral-obstruction-2026-12-20.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-SQUARED-DERIVATIVE-CEILING-2026-12-21.md",
+    "continuation/verify-paper-ii-triadic-squared-derivative-ceiling-2026-12-21.mjs"
   ]
 }
