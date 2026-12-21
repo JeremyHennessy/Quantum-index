@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T07:44:30.327Z",
-  "finished_utc": "2026-12-21T07:46:20.534Z",
-  "base_commit": "bf05bb6bbd49bc1d5d8ced9440611423a58828d5",
-  "disposition": "falsified",
+  "started_utc": "2026-12-21T08:00:42.165Z",
+  "finished_utc": "2026-12-21T08:05:11.888Z",
+  "base_commit": "51f7756c4b277a527f2120cac315bf15cd8b0b11",
+  "disposition": "advance",
   "priority": "C/D1",
-  "summary": "In the actual compact two-square chamber, the optimal one-plaquette exponential residual variance remains positive in chamber energy units even after weighting by the centered magnetic stress representative in the trial law. Exact constants are derived for both norms; no claim on the actual vacuum source.",
-  "verification": "Analytic conditional Haar and gamma moment limits with all escaping parameter regimes excluded; 24018 separately executed finite numerical checks. Primary one-plaquette variational references credited.",
+  "summary": "Volume-uniform estimates for the actual Wilson vacuum and complete low spectral subspace exclude narrowly clustered relative-holonomy words of unknown center with private factors, including both orderings of the original signed source mask. This is a restricted stratum bound, not absolute low-energy decay.",
+  "verification": "Exact compact vacuum equation, local form, fiber Sobolev and ordered-pair proof; 133413 finite independent arithmetic checks including a repeated-link counterexample.",
   "blockers": [
-    "Absolute unchanged connected scalar response and inverse-5/2 remain unpaid.",
-    "No source-specific control on the true weak-coupling vacuum at fixed physical separation."
+    "Broad ordinary neutral configurations and unchanged scalar inverse moment remain open.",
+    "The private-link geometry excludes reused-factor and generic jointly constrained coarse words; no absolute low-frequency bound."
   ],
-  "next_step": "Pivot to exact retained magnetic dynamics or a direct unchanged-vacuum inequality, not another scalar one-plaquette trial residual.",
+  "next_step": "Seek an interacting signed estimate for the broad retained component without imposing a narrow cluster, or study its magnetic dynamics directly.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-two-face-source-weighted-jastrow-obstruction.md",
-    "continuation/verify-wilson-two-face-source-weighted-jastrow-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-vacuum-coherent-fibre-cluster-debit.md",
+    "continuation/verify-wilson-vacuum-coherent-fibre-cluster-2026-12-21.mjs"
   ]
 }
