@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T17:00:17.803Z",
-  "finished_utc": "2026-12-21T17:02:22.131Z",
-  "base_commit": "01ab777647c81d3394d05b04f1d049ea5f64e480",
-  "disposition": "falsified",
-  "priority": "A1 — Falsify orientation-only interior cancellation at original physical Maxwell frequencies",
-  "summary": "Exact six-channel Maxwell shell Gram has five coercive directions and only the conserved scalar energy null. The signed scalar coefficient 8/3 is independent of cubic angular errors, physical thermal weights and orientation remixing.",
-  "verification": "4,865 exact transverse and angular checks; derived full signed pair amplitudes at exact spatial spacing and the fourth-order angular correction. Not interacting Wilson data.",
+  "started_utc": "2026-12-21T17:15:28.444Z",
+  "finished_utc": "2026-12-21T17:17:33.115Z",
+  "base_commit": "08c01e3e7179512465a47f5a4eea825de2681ca9",
+  "disposition": "advance",
+  "priority": "B1 / M1 — Periodic stability attribution and original-period improvement",
+  "summary": "A retained wrap-seam spanning tree and periodic recursion replace an area-sized Wilson partition log loss by 6 log(2+β). The same-period midpoint estimates now need log(2+β)/V bounded, rather than log(2+β)/N.",
+  "verification": "64,916 exact incidence/Haar leaf checks; inspected Faria da Veiga–O’Carroll periodic Eq. (72), §§6.2/6.5 and Chatterjee's free-edge count against the full periodic proof.",
   "blockers": [
-    "A Wilson-specific source-weight change or genuine spatial cancellation still required.",
-    "No bound on scalar inverse-5/2 moment or common threshold."
+    "Exact combined manuscript priority and referee verification remain open.",
+    "No direct control of the interacting stress inverse moment or dense physical gap."
   ],
-  "next_step": "Use normalized original scalar sum and target actual dynamics; rule out retuning constant face/electric weights as a proof route.",
+  "next_step": "Keep the stronger finite-period input additive and use remaining Track A cycles for absolute interacting stress rather than pressure normalization.",
   "evidence_paths": [
-    "continuation/2026-12-21-maxwell-six-orientation-interior-shell-gram.md",
-    "continuation/verify-maxwell-six-orientation-interior-shell-gram-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-PERIODIC-SEAM-TREE-ACTION-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-periodic-seam-tree-action-2026-12-21.mjs"
   ]
 }
