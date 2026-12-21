@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T06:15:25.654Z",
-  "finished_utc": "2026-12-21T06:17:37.259Z",
-  "base_commit": "f25adc9dad982de169e3bf61d3897f7a566d68fc",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: conditional stitching versus retained neutral covariance",
-  "summary": "Exact shared-exterior collar exchange in the original Wilson law preserves the law, but all separated signed covariance is already in the retained means. A fixed-spatial Wilson Hamiltonian midpoint form bound and exact transverse Maxwell quadratic loss quantify why small innovation does not suppress soft retained fields.",
-  "verification": "Original Wilson factorization, physical thermal spectral-pair tangent bound and explicit transverse Gaussian bridge calculation. 9549 finite integer/thermal/Gaussian checks; no Wilson continuum simulation or external review.",
+  "started_utc": "2026-12-21T06:29:56.444Z",
+  "finished_utc": "2026-12-21T06:32:21.904Z",
+  "base_commit": "7a8d222c40962a673f61841a888ff75ff1d09eed",
+  "disposition": "advance",
+  "priority": "Track B1: exact theorem-level comparison for low spin, whole-band and signed Wilson deletion",
+  "summary": "Found a rigorous polynomial lower floor contradicting the fixed-coupling-exponential rate in Cherrington v1 Conjecture 5.2 for its allowed all-trivial component. A separate proper restriction leaves a nonempty cube-surface heat-kernel sum. Neither is a kinetic-midpoint Wilson partial-color bound; frozen theorem priority remains unresolved.",
+  "verification": "Primary preprint Eqs. 14/40/45/51 and source coefficients checked; compact character and Schur calculations; 1058 finite numerical assertions; no external review.",
   "blockers": [
-    "No actual interacting bound on the retained neutral covariance",
-    "No calibrated complete normalized stress inverse-5/2 moment or physical threshold"
+    "No global originality certification for original-period Wilson midpoint bound",
+    "No implication for the physical normalized stress moment or common gap"
   ],
-  "next_step": "Pivot from fixed-exterior stitching to interacting signed magnetic dynamics on retained values or a direct unchanged vacuum source inequality, using the sharp transverse shell benchmark.",
+  "next_step": "Return to the original interacting low physical signed stress problem via retained-value magnetic dynamics or a direct vacuum source inequality; avoid stand-alone boundary swap. In Track B, keep explicit distinction between prior dual conjecture, high-electric truncation and the actual midpoint theorem.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-conditional-stitch.md",
-    "continuation/verify-wilson-conditional-stitch-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-HEAT-KERNEL-LOW-SPIN-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-heat-kernel-low-spin-2026-12-21.mjs"
   ]
 }
