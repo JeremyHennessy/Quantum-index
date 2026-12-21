@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T07:15:57.543Z",
-  "finished_utc": "2026-12-21T07:17:58.953Z",
-  "base_commit": "75d2d3c54ec075395b3b2ddb09fe9d04a0ea9eae",
-  "disposition": "falsified",
-  "priority": "C/D1",
-  "summary": "For the actual compact SU(2) Wilson Hamiltonian, every overlapping one-plaquette exponential reference has pointwise residual at least 2κ floor(L/4)^3 after any constant shift on the stated weak-bare path. No statement about source-weighted or physical spectral control.",
-  "verification": "Exact compact product-rule, Lie derivative and packing proof; separately executed 321205 finite arithmetic checks; primary variational precedent credited.",
+  "started_utc": "2026-12-21T07:30:53.771Z",
+  "finished_utc": "2026-12-21T07:33:03.876Z",
+  "base_commit": "62f7c0ddd56d7a809e8e8f6a3485d4b44649eb42",
+  "disposition": "advance",
+  "priority": "Manuscript B1 — Wilson deletion priority",
+  "summary": "Credit prior Wilson chessboard simultaneous holonomy moments and prove a precise nonimplication: no probability mixture of the same local twists realizes a nonzero finite proper-color cutoff, even after the actual Wilson half-step and Gauss sandwich. The J=0 exception is exact.",
+  "verification": "Analytic Schur moment uniqueness on physical crossing-plaquette products, exact centralization and SU(2) variation asymptotic; 5872 separate finite numerical checks; primary literature compared in exact section scope.",
   "blockers": [
-    "Unchanged normalized low-energy scalar weight and inverse-5/2 moment remain uncontrolled.",
-    "No source-weighted interacting estimate for the retained correlated field."
+    "Interacting Wilson-weighted original-step estimate still needs direct precedent verification; no priority claim.",
+    "Track A physical inverse moment and dense threshold unchanged."
   ],
-  "next_step": "Pivot away from pointwise reference residuals to actual retained magnetic source dynamics or a normalized source-weighted estimate.",
+  "next_step": "Return to Track A unchanged stress source and seek actual low-energy weighted control; for Track B compare directly to any prior signed partial-rotation bounds rather than positive event dissemination.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-plaquette-jastrow-residual.md",
-    "continuation/verify-wilson-plaquette-jastrow-residual-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-LOCAL-TWIST-CHESSBOARD-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-local-twist-priority-2026-12-21.mjs"
   ]
 }
