@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T00:15:19.021Z",
-  "finished_utc": "2026-12-21T00:17:41.768Z",
-  "base_commit": "42d82f69acc764cfc2e8361f5843213a443677ad",
+  "started_utc": "2026-12-21T00:29:29.539Z",
+  "finished_utc": "2026-12-21T00:31:04.456Z",
+  "base_commit": "afb8c39c691c7b1ad01b0edc30a66c59557d5046",
   "disposition": "advance",
-  "priority": "C/D1: quadratic original-source transport on nonzero common-energy Wilson windows",
-  "summary": "A first derivative of the interacting Schur graph cancels the leading source lift error. Exact reconstruction and Duhamel bounds transport both original signed source legs at quadratic bandwidth error, keeping positive common anchors and their actual Boltzmann weight.",
-  "verification": "Analytic forward/reverse Schur identities with actual local spin floors. Ninety noncommuting rational blocks and 5400 exact entries, including native clock and source-matrix checks. No full Wilson spectrum computed.",
+  "priority": "C/D1: disjoint positive-frequency bookkeeping across all original common-energy bands",
+  "summary": "An exact two-leg Hilbert–Schmidt ledger retains the Gibbs weights and spectral labels, counts each small positive difference once, and yields a summable inverse-fifth transport discrepancy with adaptive true Wilson cutoffs and explicit source norms at fixed regulator.",
+  "verification": "Analytic rectangular-source and direct-sum estimate, original trace normalization, and 59750 exact fixture assertions. The retained spectral weight and a uniform physical source bound are not established.",
   "blockers": [
-    "No upper bound on the unchanged surviving source or its correlated exterior predictors",
-    "No volume/physical-mesh uniform sum of common-energy windows or thermal inverse moment, no dense threshold"
+    "The unchanged surviving retained stress, including correlated exterior predictors, is not bounded",
+    "The explicit weighted source norm needs a uniform physical-scale estimate; no reduced Gibbs equivalence, spectral threshold or continuum proof"
   ],
-  "next_step": "Use the dressed matrix comparison to approach original source-weighted common-energy sums or establish a truly interacting upper bound on the retained neutral signal; do not optimize higher graph terms in isolation.",
+  "next_step": "Use the weighted source error with a Wilson-specific retained-packet bound and actual spatial/physical normalization; stop optimizing graph bookkeeping without paying surviving signal.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-dressed-common-energy-schur-lift.md",
-    "continuation/verify-wilson-dressed-common-energy-schur-lift-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-all-common-energy-dressed-debit.md",
+    "continuation/verify-wilson-all-common-energy-dressed-debit-2026-12-21.mjs"
   ]
 }
