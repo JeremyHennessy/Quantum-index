@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T11:45:20.603Z",
-  "finished_utc": "2026-12-21T11:48:15.393Z",
-  "base_commit": "c84d4b0ba483d330378d91c5f8d013944cb706c9",
-  "disposition": "advance",
-  "priority": "Track A B/C/D1: dense physical-duration bridge transport of both native scalar legs",
-  "summary": "Exact dense conditional Bessel elimination on the original Wilson bridge plus a two-block stability bound pays both normalized signed source legs at the original common energies, including a summable dyadic bridge-score truncation cost.",
-  "verification": "46,880 exact integer checks of bridge normalization and two-block traces; verified original compact path identity and retained Bessel derivative hypotheses. No Wilson simulation or external review.",
+  "started_utc": "2026-12-21T12:00:31.462Z",
+  "finished_utc": "2026-12-21T12:02:31.621Z",
+  "base_commit": "044574257c6a34d2e3176b243855be95c1506d8c",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: test retained physical bridge cancellations against the complete signed Maxwell scalar",
+  "summary": "Exact Maxwell endpoint kernels split into equal off-diagonal positive-frequency amplitudes and opposite conserved thermal plateaus at every bridge duration. The original critical inverse-fifth shell survives all faithful/reflection-based combinations.",
+  "verification": "63,339 exact rational Mehler, Fock coefficient and same-period Wick checks, with separate derivations in eigenbasis and conditional time coordinates.",
   "blockers": [
-    "No upper bound on the retained coupled Wilson response, correlated exterior means or unmodified inverse-5/2 moment.",
-    "No common threshold, null exclusion or constructive continuum claim."
+    "No bound on interacting retained Wilson low-energy source weight or its exterior covariance.",
+    "No inverse-5/2, dense positive threshold, or continuum construction claim."
   ],
-  "next_step": "Bound the actual doubly retained signed covariance in the unchanged coupled Wilson bridge law; require a gain over Maxwell rather than further approximating the source.",
+  "next_step": "Move past generic bridge conditioning and conserved-mode cancellations. Test an actual interacting neutral link or magnetic transition inequality with a non-Gaussian gain on positive physical differences.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-dense-bridge-source-error.md",
-    "continuation/verify-wilson-dense-bridge-source-error-2026-12-21.mjs"
+    "continuation/2026-12-21-maxwell-bridge-two-channel-obstruction.md",
+    "continuation/verify-maxwell-bridge-two-channel-obstruction-2026-12-21.mjs"
   ]
 }

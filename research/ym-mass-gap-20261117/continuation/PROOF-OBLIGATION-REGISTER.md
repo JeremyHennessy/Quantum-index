@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 bridge cancellation control:** [Two retained Maxwell endpoint channels](2026-12-21-maxwell-bridge-two-channel-obstruction.md) each carry exactly half the original off-diagonal amplitude at all common energies and bridge depths. The opposite conserved diagonals cancel only the thermal plateau, leaving the critical inverse-fifth shell. A true interacting gain on the retained positive-frequency component is still required.
+
 **Current B/C/D1 dense bridge transport:** [Two-leg original-frequency stability](2026-12-21-wilson-dense-bridge-source-error.md) pays a summable inverse-fifth **source-truncation error** for complete normalized signed Wilson marks inside physical-duration bridges. The original Gibbs/transfer law, common energies, and correlated exterior are all retained. The retained scalar shell, inverse-5/2 moment, and dense threshold remain open.
 
 **Current C/D1 actual source-weighted coherent exception:** [Native stress debit of thin coherent tubes](2026-12-21-wilson-coherent-tube-native-stress-debit.md) pays the explicit extreme endpoint families with an exp(−cV) original-period amplitude cost, all common energies and the unchanged signed mark. Broad retained neutral fields and the deepest frequency bands remain open.
