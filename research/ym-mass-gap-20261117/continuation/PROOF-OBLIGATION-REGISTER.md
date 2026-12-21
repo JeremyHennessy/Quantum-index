@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 charged overlap upgrade:** [Moving charged intervals](2026-12-21-wilson-charged-midpoint-bounded-overlap.md) remove the external partner-cell factor in the all-common-energy charged-return estimate. The local inverse-fifth error is now summable through \(r=\eta^{2+\epsilon}\), with all original weights and phases. Charge-sector orthogonality alone cannot pay the volume-coherent neutral return.
+
 **Current C/D1 charged midpoint thermal cut:** [Ultra-near resonant return](2026-12-21-wilson-thermal-charged-midpoint-resonance-debit.md) suppresses a smooth charged intermediate region around the exact pair midpoint at every original common thermal energy. The local inverse-fifth error is summable at radius \(r=\eta^{3+\epsilon}\) by native Casimir moments and KMS. Coherent normalized spatial summation and the wider middle band remain unpaid; do not transfer the finite-time center cone to this narrower cut.
 
 **Current C/D1 intermediate center force cone:** [Two Wilson quenches](2026-12-21-wilson-center-two-quench-cone.md) propagate the actual center intermediate mark at the original force velocity and bound its smooth finite-time outside-cone contribution without a volume factor or thermal cutoff. The inside-cone signed response and sharp-window smoothing costs remain unpaid.
