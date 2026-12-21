@@ -1,5 +1,7 @@
 # Theorem-level literature audit, initial verified comparison
 
+**December 21 UTC, whole fixed-link fibre and energy-cutoff comparison:** [Exact energy-only audit](PAPER-I-ENERGY-ONLY-FIBRE-PRIORITY-2026-12-21.md) credits dressed-site singlet bases and explicit Euclidean braiding readouts, plus finite-interval reference-energy Hamiltonian truncation. It computes the precise loss for simultaneous proper-subset survival from electric link data alone and shows isospectral positive transfers can differ after that deletion. The simple diagnostic is a consequence of the existing rank bounds; the interacting isotropic proper-color defect remains the priority question. Readiness B.
+
 **December 20 UTC, high-flux fragmentation comparison:** The [resonant theta audit](PAPER-I-RESONANT-THETA-FRAGMENTATION-PRIORITY-2026-12-20.md) credits Ciavarella–Hariprakash–Halimeh–Bauer [v4 §§2.1–2.3, Eqs. (12), (36), (68)](https://arxiv.org/html/2508.00061v4). Their perturbative high-flux truncation denominator is not supplied by a low proper-color threshold: two admissible SU(2) theta vectors have exactly the same electric convolution weight and a first-order crossing amplitude 1/[(n+1)(n+2)] for every cutoff. This is a distinct finite-regulator nonimplication, not a priority certification or a full interacting estimate.
 
 ## December 20: exact graph-spline cycle comparison

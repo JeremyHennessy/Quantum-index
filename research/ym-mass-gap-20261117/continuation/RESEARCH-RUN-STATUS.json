@@ -1,20 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T03:15:36.423Z",
-  "finished_utc": "2026-12-21T03:16:53.800Z",
-  "base_commit": "a19d29f75df289d55f5de4c09ce34fb04f277069",
+  "started_utc": "2026-12-21T03:29:58.464Z",
+  "finished_utc": "2026-12-21T03:32:02.378Z",
+  "base_commit": "f98fcae38d1b6bf1d2ed4abe07d5d96a011bb90c",
   "disposition": "advance",
-  "priority": "C/D1: original signed inverse fifth on every fixed algebraic submagnetic band",
-  "summary": "Finite-order uniform normal form and three exact off-electric form solves extend the source-activated bound to integration from a g^p to b g for any fixed p>1, under explicit sufficient logarithmic cooling rates.",
-  "verification": "Finite-order support/domain argument, same-spectrum signed pair array, activated covariance and 59535 exact exponent/tail assertions; no common-energy cutoff.",
+  "priority": "Track B: theorem-level distinction from reference-energy and dressed-site truncation",
+  "summary": "Verified primary precedents and proved exact energy-only common-kernel approximation limits and an isospectral deletion counterexample. Credited full singlet and Euclidean braiding readouts; the actual interacting isotropic defect remains separate, global priority unresolved.",
+  "verification": "Primary-source equations checked; exact fixed-label Peter–Weyl embedding, projection minimax and product tests, and 35643 finite arithmetic assertions.",
   "blockers": [
-    "Uncovered frequencies (0,a g^p), where even all algebraic tests can miss a soft tail",
-    "Fixed-coupling cooling, continuum-normalized vacuum estimate and common physical gap remain open"
+    "No worldwide mathematical priority or independent external referee decision",
+    "Track A retains the unpaid lower tail and vacuum-normalized physical infrared estimate"
   ],
-  "next_step": "Pivot from raising the normal-form order to an interacting signed vacuum shell bound or genuine retained-sector physical comparison.",
+  "next_step": "Return to genuine signed vacuum or below-algebraic-band physical comparison; avoid more fixed-temperature resonance or generic energy-record examples.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-algebraic-band-cooling.md",
-    "continuation/verify-wilson-algebraic-band-cooling-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ENERGY-ONLY-FIBRE-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-energy-only-fibre-priority-2026-12-21.mjs",
+    "continuation/manuscript-partial-color/LITERATURE.md"
   ]
 }
