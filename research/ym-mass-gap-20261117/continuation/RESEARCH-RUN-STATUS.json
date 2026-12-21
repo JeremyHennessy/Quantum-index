@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T19:45:46.714Z",
-  "finished_utc": "2026-12-21T19:47:20.319Z",
-  "base_commit": "1687ff96f7c4679f816c05b44f133137e56fb41d",
+  "started_utc": "2026-12-21T19:59:44.459Z",
+  "finished_utc": "2026-12-21T20:01:35.711Z",
+  "base_commit": "c7cbf6c9226f4fe800d62553b70c9524286f0614",
   "disposition": "advance",
-  "priority": "A1/D1 — Control time differences of the full coherent normalized Wilson magnetic sum",
-  "summary": "Actual original-period Gauss-projected Wilson rest source: self-bounded gradient plus fractional pressure cost gives a volume-uniform increment inequality and microscopic averaging error. The spectral kernel vanishes quadratically at the original thermal endpoint.",
-  "verification": "Analytic form, exact original-period Hölder and Bohr decomposition; 46876 exact incidence, coherent stencil, and KMS structural checks. Internal only.",
+  "priority": "B1 — Narrow the manuscript originality assessment to the repeated native midpoint pressure",
+  "summary": "Uniform original-period bad-action pressure subsumes the true low-band and qualified same-period blank/defect inputs on their stated scopes. A gapped control shares all single-seam occupation ratios but separates the repeated pressure.",
+  "verification": "Frozen Theorem 2 audit; Draper–Gupta §§3.2–3.3 and Hansen–Pedersen trace Jensen; analytic pressure transfer and 187742 exact projector, trace word and gapped tensor checks. Internal only.",
   "blockers": [
-    "Absolute normalized neutral low-frequency weight, thermal-vacuum state difference, inverse-5/2 moment and continuum mass gap remain open."
+    "No published theorem identified here proving the identical interacting isotropic Wilson repeated pressure; worldwide priority and readiness remain unresolved. Track A spectral target unchanged."
   ],
-  "next_step": "Use this source error bound in a genuine state comparison or estimate actual near-degeneracy; no further increment-only reformulation.",
+  "next_step": "Compare the literal exposed all-seam pressure with a primary interacting chessboard result; do not add further ordinary marginal fixtures. Continue the primary infrared work on the next eligible pass.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-coherent-magnetic-increments.md",
-    "continuation/verify-wilson-coherent-magnetic-increments-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-REPEATED-NATIVE-PRESSURE-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-repeated-native-pressure-2026-12-21.mjs"
   ]
 }
