@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current A1/A3 compact countertest:** [Rare and ordinary soft rotor response](2026-12-21-compact-rotor-rare-ordinary-soft-control.md) combines an actual high-cap floor, compact ellipticity and true signed stress with nonvanishing weight below an exponentially small energy. It excludes generic pointwise upgrades by these ingredients, not a Wilson-specific transport estimate.
+
 **Current A3/D1 rare mixed response:** [Two-sided Wilson susceptibility window](2026-12-21-wilson-rare-signed-susceptibility-window.md) pays the absolute rare/ordinary signed cross form averaged over actual perturbed vacua, in inverse first down to zero. Rarity and averaging do not control a pointwise susceptibility spike at the original coupling or pay inverse fifth.
 
 **Current Track B proportional scope:** [Divided matching maps and depth obstruction](manuscript-partial-color/PAPER-II-PROPORTIONAL-DIVIDED-DETECTOR-DEPTH-2026-12-21.md) proves genuine mixed literal-cut descent modulo nine. At ternary depth seven and above the map kills the threefold targets already modulo 81 before any dual pairing. Actual proportional order nine remains unresolved.

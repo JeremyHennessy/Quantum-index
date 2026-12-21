@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T04:45:46.121Z",
-  "finished_utc": "2026-12-21T04:48:29.552Z",
-  "base_commit": "6cf9445533c8296c0571780da2497bd315ac3ed0",
-  "disposition": "advance",
-  "priority": "Track A A3/D1: actual signed rare/ordinary susceptibility across a two-sided Wilson window",
-  "summary": "Uniform actual vacuum rarity survives both signs of a fixed local perturbation and pays the absolute connected signed rare/ordinary cross form in a parameter-averaged inverse-first norm. It also controls an endpoint energy derivative comparison; it does not control the spectral response at the undeformed coupling.",
-  "verification": "Analytic local fibre, heat-weight and physical susceptibility proof; 19236 exact arithmetic checks including the thin-spike positive-transfer countertest.",
+  "started_utc": "2026-12-21T05:00:24.732Z",
+  "finished_utc": "2026-12-21T05:02:52.216Z",
+  "base_commit": "44dd8a8c0de425a572bca907784c3d803485d77a",
+  "disposition": "falsified",
+  "priority": "Track A A1/A3/D1: test whether compact ellipticity and a true signed source repair the rare-floor comparison at the original parameter",
+  "summary": "An explicit smooth compact SU(2) loop rotor has a true high-cap Dirichlet floor and exponentially small rare norm, yet the unchanged signed potential-minus-kinetic mark has order-one physical weight below an exponentially small frequency and the raw rare part separately fails inverse fifth.",
+  "verification": "Exact ground transform plus signed source identity, actual spectral projection form bound and radial Laplace asymptotics; 3109 geometry and quadrature checks. The potential is not the Wilson action.",
   "blockers": [
-    "No pointwise infrared estimate on the unmodified Wilson vacuum",
-    "First inverse moment is weaker than the first missing inverse fifth",
-    "Exterior coherent dynamics and physical refinement remain unpaid"
+    "Actual Wilson ordinary neutral dynamics remains unpaid",
+    "No prescribed-coupling inverse fifth, continuum construction, or dense gap"
   ],
-  "next_step": "Address pointwise Wilson low energy using a different dynamical mechanism; rare deformations alone admit susceptibility concentration.",
+  "next_step": "Do not repeat rare-floor variations; identify a Wilson-specific transport or normalized source-overlap inequality that excludes the ordinary metastable obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-rare-signed-susceptibility-window.md",
-    "continuation/verify-wilson-rare-signed-susceptibility-window-2026-12-21.mjs"
+    "continuation/2026-12-21-compact-rotor-rare-ordinary-soft-control.md",
+    "continuation/verify-compact-rotor-rare-ordinary-soft-control-2026-12-21.mjs"
   ]
 }
