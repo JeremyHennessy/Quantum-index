@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 actual intermediate-energy cut:** [Wilson center increments](2026-12-21-wilson-center-intermediate-energy-debit.md) represent the unchanged rest source exactly on every positive shell and pay extreme intermediate increments at every common absolute energy. Per-link errors are \(O(\eta+R_0+\kappa^2/R)\) in amplitude before the detailed-balance multiplier. The coherent spatial sum and middle increments remain unpaid; a general norm-only tail cannot improve the far power.
+
 **Current C/D1 actual affine-energy commutator obstruction:** [Wilson hot/cold plaquette debit](2026-12-21-wilson-affine-energy-commutator-debit.md) proves an extensive necessary global bounded residual for \(S=cH+dI+i[H,A]+R\) in the actual compact Hamiltonian. The explicit product trial keeps every unselected plaquette, and the hot center trace stays on the full physical sector. Full stationary block subtraction and the positive near-degenerate source estimate remain separate.
 
 **Current C/D1 timelike thermal floor:** [Massive two-to-two rest scattering](2026-12-21-rest-timelike-two-particle-thermal-floor.md) has commutator shell of order \(\eta^2 B^{-5/2}e^{-2Bm}\) at exact rest and all common energies, even with vacuum threshold \(4m\), spatial clustering and complete zero-frequency deletion. Fixed-physical-block clustering alone does not control the thermal rest source; a native near-degeneracy estimate or exact vacuum comparison is still required.

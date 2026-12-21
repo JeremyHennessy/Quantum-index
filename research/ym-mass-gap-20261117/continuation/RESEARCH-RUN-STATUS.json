@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T13:29:46.715Z",
-  "finished_utc": "2026-12-21T13:31:47.305Z",
-  "base_commit": "22aa1f8ed65c64ea5e379b9f48c2cecc82c36675",
+  "started_utc": "2026-12-21T13:44:37.440Z",
+  "finished_utc": "2026-12-21T13:46:39.351Z",
+  "base_commit": "1da6fbce1bf1019299bd77067d3acf6328d20210",
   "disposition": "advance",
-  "priority": "Track A C/D1 actual Wilson finite-regulator signed commutator obstruction",
-  "summary": "Hot physical trace and a disjoint-plaquette variational trial force an extensive residual for global affine-energy commutator ansatz. Original positive-band response is not determined.",
-  "verification": "Analytic gauge/heat trace and variational proof plus 122,434 incidence, character, and small-matrix checks.",
+  "priority": "Track A C/D1 original-period actual compact Wilson energy-increment contributions",
+  "summary": "Exact physical center identity plus ordered Sylvester estimates localizes extreme intermediate increments on the whole signed original rest shell at all common energies.",
+  "verification": "Analytic actual Wilson operator and Gibbs shell bounds plus 12,000 exact rational reflection and cell tests; norm-only 1/R counterexample.",
   "blockers": [
-    "Source-weighted nonzero thermal bands, isotropic physical refinement and vacuum/dense threshold remain open."
+    "Volume-uniform coherent summation and the middle intermediate band remain unpaid; no isotropic refinement or mass gap."
   ],
-  "next_step": "Test a genuine one-period estimate on the off-diagonal source after subtracting the exact stationary compression, not a global affine or virial ansatz.",
+  "next_step": "Test a genuinely Wilson-specific signed cancellation or connected bound on the retained middle increment sum, with original normalization.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-affine-energy-commutator-debit.md",
-    "continuation/verify-wilson-affine-energy-commutator-debit-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-center-intermediate-energy-debit.md",
+    "continuation/verify-wilson-center-intermediate-energy-debit-2026-12-21.mjs"
   ]
 }
