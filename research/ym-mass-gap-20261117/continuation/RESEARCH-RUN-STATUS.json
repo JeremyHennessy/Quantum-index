@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T16:14:56.952Z",
-  "finished_utc": "2026-12-21T16:17:43.283Z",
-  "base_commit": "5a7b00745aac1672a64a8630634269f611939e6a",
+  "started_utc": "2026-12-21T16:30:56.302Z",
+  "finished_utc": "2026-12-21T16:32:48.180Z",
+  "base_commit": "599aa5ebb44a3cee17b6c9b5fc9e4ab72ec38758",
   "disposition": "advance",
-  "priority": "B2 — Literal eleven-cut rank versus quantum straightening",
-  "summary": "The known free ambient quantum basis does not preserve the selected powered-cut rank. Two literal B.2 crossing cuts gain at least 2q−|δ−ε|+1 removed dimensions in the generic deformation.",
-  "verification": "220,502 exact integer checks; matched Lenagan–Rigal Proposition 3.2.4 and Lenagan–Russell §1 crossing relation to the original grade, with a first-order specialization proof.",
+  "priority": "A1/A2 — Native boundary-charge control of the physical two-copy block state",
+  "summary": "Derived an exact original Wilson magnetic sum rule and a volume-free bound for squared boundary highest-weight mismatches in the canonical paired thermal state.",
+  "verification": "4,889 exact and scalar checks; proof uses SU(2) fundamental selection, bounded clipping, and the authentic Gibbs square-root inequality. No referee release.",
   "blockers": [
-    "Does not decide quantum rank of the entire eleven-cut sum or a braided physical construction.",
-    "Worldwide priority and external manuscript readiness remain unresolved."
+    "Matched and near-matched neutral source weight still open.",
+    "Signed charge cross terms cannot be reconstructed from the diagonal probabilities.",
+    "Raw cut area does not give fixed physical control."
   ],
-  "next_step": "Integrate this exact source boundary into the priority map; keep Track A primary and do not broaden the frozen paper.",
+  "next_step": "Pivot from bare cutoff/charge estimates to a Wilson-specific inside-sector stress cancellation or an actual low-frequency upper bound.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-QUANTUM-STRAIGHTENING-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-quantum-straightening-priority-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-doubled-boundary-charge-fsum.md",
+    "continuation/verify-wilson-doubled-boundary-charge-fsum-2026-12-21.mjs"
   ]
 }
