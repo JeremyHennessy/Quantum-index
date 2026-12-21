@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T02:44:36.185Z",
-  "finished_utc": "2026-12-21T02:46:29.192Z",
-  "base_commit": "1a7adb84fca2e8e7b95ff5f6380a37b27a291dec",
+  "started_utc": "2026-12-21T03:00:28.819Z",
+  "finished_utc": "2026-12-21T03:02:33.327Z",
+  "base_commit": "0710dfd8ea317c1c795bac0c5ebe4abb89da15a2",
   "disposition": "advance",
-  "priority": "C/D1: genuinely joint finite-coupling/strip-length bright Wilson window",
-  "summary": "At fixed sufficiently large finite B a compact interior slope window survives at all strip lengths under actual local Wilson dynamics and the full Gauss Gibbs measure. The original signed measure has forward weight at least order g^4 and dissipative weight at least order g^5 on frequencies proportional to g.",
-  "verification": "Gibbs endpoint covariance analyticity, finite-slow-time local Duhamel comparison, compact smooth filter transfer, signed same-state pair-array comparison and 17003 exact finite arithmetic controls.",
+  "priority": "C/D1: source-selective joint cooling of the original Wilson magnetic-frequency window",
+  "summary": "A locally vacuum-annihilating source forces one Gauss-excited marked polymer. The resulting activation bound plus analyticity in the true noncommuting remainder implies joint dissipative inverse-fifth vanishing on the complete proportional window at Bg small, uniformly in volume.",
+  "verification": "Analytic marked connected expansion with component physical electric floor, complex-remainder susceptibility, full signed thermal pair-array bounds and 7670 exact arithmetic controls.",
   "blockers": [
-    "No uniform cooling limit B→∞ or higher-dimensional physical refinement",
-    "No absolute vacuum low-frequency upper bound, inverse-5/2 proof or dense physical gap"
+    "Below proportional magnetic frequency, the singular integral is not bounded by this proof",
+    "No fixed-g cooling, calibrated continuum vacuum suppression, or dense physical gap"
   ],
-  "next_step": "Seek actual source-selective joint cooling or signed vacuum shell control beyond Maxwell rather than another fixed-B thermal resonance.",
+  "next_step": "Seek a true interacting normalized source estimate below the proportional window or pivot to signed vacuum dynamics if the exact commutator division defeats summability.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-joint-strip-bright-window.md",
-    "continuation/verify-wilson-joint-strip-bright-window-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-joint-thermal-window-cooling.md",
+    "continuation/verify-wilson-joint-thermal-window-cooling-2026-12-21.mjs"
   ]
 }
