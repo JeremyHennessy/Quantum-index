@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-20T23:59:35.231Z",
-  "finished_utc": "2026-12-21T00:02:10.015Z",
-  "base_commit": "39cf09efa951a61670a4586fead637a3a0bf147b",
+  "started_utc": "2026-12-21T00:15:19.021Z",
+  "finished_utc": "2026-12-21T00:17:41.768Z",
+  "base_commit": "42d82f69acc764cfc2e8361f5843213a443677ad",
   "disposition": "advance",
-  "priority": "Track B: complete family-level 3-adic detector ceiling and saturated quadratic residual basis",
-  "summary": "The degree-two invariant apolar pairing has exactly fifteen valuation-one factors. Every constant-coefficient invariant differential detector feeding the fixed equal-degree functional sees precisely the actual residual span modulo three and is blind to all threefold multiples. No order-nine or physical inference.",
-  "verification": "Integral partial-trace proof via characteristic-zero Schur and exact mask descent; 201827 exact raw-pairing, partial-trace and basis assertions.",
+  "priority": "C/D1: quadratic original-source transport on nonzero common-energy Wilson windows",
+  "summary": "A first derivative of the interacting Schur graph cancels the leading source lift error. Exact reconstruction and Duhamel bounds transport both original signed source legs at quadratic bandwidth error, keeping positive common anchors and their actual Boltzmann weight.",
+  "verification": "Analytic forward/reverse Schur identities with actual local spin floors. Ninety noncommuting rational blocks and 5400 exact entries, including native clock and source-matrix checks. No full Wilson spectrum computed.",
   "blockers": [
-    "Order-nine directions in the actual residual +2 quotient need a new functional or a literal relation, not more differential symbols",
-    "Track A: interacting retained-field transport, absolute stress moment and common physical threshold"
+    "No upper bound on the unchanged surviving source or its correlated exterior predictors",
+    "No volume/physical-mesh uniform sum of common-energy windows or thermal inverse moment, no dense threshold"
   ],
-  "next_step": "Return to actual interacting normalized retained-source transport. For Track B, pivot from constant-coefficient invariant symbols to a quotient-level functional or relation.",
+  "next_step": "Use the dressed matrix comparison to approach original source-weighted common-energy sums or establish a truly interacting upper bound on the retained neutral signal; do not optimize higher graph terms in isolation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-SQUARED-DERIVATIVE-CEILING-2026-12-21.md",
-    "continuation/verify-paper-ii-triadic-squared-derivative-ceiling-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-dressed-common-energy-schur-lift.md",
+    "continuation/verify-wilson-dressed-common-energy-schur-lift-2026-12-21.mjs"
   ]
 }
