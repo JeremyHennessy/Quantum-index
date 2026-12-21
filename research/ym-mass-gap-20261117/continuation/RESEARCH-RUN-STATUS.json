@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T03:29:58.464Z",
-  "finished_utc": "2026-12-21T03:32:02.378Z",
-  "base_commit": "f98fcae38d1b6bf1d2ed4abe07d5d96a011bb90c",
+  "started_utc": "2026-12-21T03:45:30.840Z",
+  "finished_utc": "2026-12-21T03:47:10.622Z",
+  "base_commit": "d4e2228871e597839aceee9d51705fd562bc138e",
   "disposition": "advance",
-  "priority": "Track B: theorem-level distinction from reference-energy and dressed-site truncation",
-  "summary": "Verified primary precedents and proved exact energy-only common-kernel approximation limits and an isospectral deletion counterexample. Credited full singlet and Euclidean braiding readouts; the actual interacting isotropic defect remains separate, global priority unresolved.",
-  "verification": "Primary-source equations checked; exact fixed-label Peter–Weyl embedding, projection minimax and product tests, and 35643 finite arithmetic assertions.",
+  "priority": "C/D1: actual arbitrarily cold and ground-state Wilson source on fixed algebraic windows",
+  "summary": "A true-state mean electric occupation bound via the variational principle, then actual bounded commutator comparison to vacuum-preserving local dynamics, pays the complete signed forward and dissipative inverse fifth on any fixed algebraic band at B≥c/g and in the ground state.",
+  "verification": "Volume-uniform occupation bound, retained vacuum-annihilation with exact state, support-count loss, original physical pair array and 180204 finite exponent/incidence controls.",
   "blockers": [
-    "No worldwide mathematical priority or independent external referee decision",
-    "Track A retains the unpaid lower tail and vacuum-normalized physical infrared estimate"
+    "Uncovered interval below every selected band at fixed g; no physical continuum or isotropic-transfer normalization",
+    "No absolute near-zero connected vacuum bound or common dense threshold"
   ],
-  "next_step": "Return to genuine signed vacuum or below-algebraic-band physical comparison; avoid more fixed-temperature resonance or generic energy-record examples.",
+  "next_step": "Seek actual Wilson control for the discarded near-zero region with a different mechanism, or construct decisive fixed-physical-scale signed vacuum decay beyond Maxwell.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ENERGY-ONLY-FIBRE-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-energy-only-fibre-priority-2026-12-21.mjs",
-    "continuation/manuscript-partial-color/LITERATURE.md"
+    "continuation/2026-12-21-wilson-cold-vacuum-algebraic-bands.md",
+    "continuation/verify-wilson-cold-vacuum-algebraic-bands-2026-12-21.mjs"
   ]
 }
