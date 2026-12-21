@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T18:00:16.936Z",
-  "finished_utc": "2026-12-21T18:02:02.413Z",
-  "base_commit": "b8a73d621dc33580dc6237adaefd1d52165ee5a1",
+  "started_utc": "2026-12-21T18:15:43.597Z",
+  "finished_utc": "2026-12-21T18:17:43.391Z",
+  "base_commit": "88cc979fc80d6f8abe76fab1173bde0defd6b213",
   "disposition": "advance",
-  "priority": "B1 — Originality of whole-window preservation versus prior flux truncation",
-  "summary": "Adapted the prior subsystem/Sylvester technique to high proper-color deletion in the actual SU(2) Wilson spatial Hamiltonian. Generic whole-window preservation is not the novelty; low proper color at the original isotropic midpoint remains distinct.",
-  "verification": "Reviewed Liang–Qian v3 Theorem 1 and Corollary 1, including the proof mechanism; analytic non-Abelian cut comparison, 740,114 exact fixture checks; internal only.",
+  "priority": "A1/A3 — Source-weighted finite-resolution averaging of the unchanged Wilson readout",
+  "summary": "Controls finite physical cut-clock averaging in the complete original two-leg stress with the same-state force-cone error instead of a raw boundary mismatch penalty; exact pinching fails even at vanishing auxiliary mismatch.",
+  "verification": "Analytic original-state positive-form comparison plus 38,802 exact countermodel assertions. Internal verification, not external refereeing.",
   "blockers": [
-    "No low proper-color original-step estimate follows; no signed original-period result, physical refinement or scientific priority conclusion.",
-    "Manuscript readiness B and full stress moment remain open."
+    "Near-matched auxiliary sectors and all genuinely low physical stress weight remain unestimated.",
+    "No physical inverse-5/2 moment, common threshold or continuum gap follows."
   ],
-  "next_step": "Keep the whole-window method credited and isolate the genuine low proper-color original-transfer estimate; on Track A return to retained neutral physical-scale stress.",
+  "next_step": "Use the finite-resolution clock only for a specified neutral interior band; pursue a genuine interacting estimate of the retained signal or disprove a concrete source-specific cancellation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-HAMILTONIAN-PROPER-COLOR-WHOLE-WINDOW-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-hamiltonian-proper-color-whole-window-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-source-weighted-cut-clock-averaging.md",
+    "continuation/verify-wilson-source-weighted-cut-clock-averaging-2026-12-21.mjs"
   ]
 }
