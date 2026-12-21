@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T08:45:17.511Z",
-  "finished_utc": "2026-12-21T08:49:20.711Z",
-  "base_commit": "7662be10c974347dbd592f6c8230c221ffcaa6bb",
+  "started_utc": "2026-12-21T08:59:40.292Z",
+  "finished_utc": "2026-12-21T09:02:41.103Z",
+  "base_commit": "78ef23b04827d6e77bc9ddff40685bc4614fcb00",
   "disposition": "advance",
-  "priority": "C/D1",
-  "summary": "Compute the exact actual-vacuum Wilson star Gram for charged directional forces, prove uniform order-one lattice band saturation and near-zero one-leg control, and rule out using the bare charge floor as a representative charged energy.",
-  "verification": "Exact quaternion, gauge-sector, true-ground-state and charged moment arguments; 10107 finite checks.",
+  "priority": "Manuscript symmetry-isotype embedding",
+  "summary": "Determine exact orientation signs and the homogeneous odd-label center obstruction, then construct a center-trivial cubic scalar zero-momentum periodic survivor space by changing only three winding lines and using actual near-equal cut isotypes.",
+  "verification": "Classical spin-network and center-sector precedents read; exact bilinear, tensor and translation proof; 3011408 finite checks.",
   "blockers": [
-    "Neutral connected return and absolute infrared scalar source remain open.",
-    "Charged band is in lattice Hamiltonian units and not a physical neutral gap."
+    "Original local rank fraction and scientific priority unresolved.",
+    "No Wilson energy or scalar-source overlap bound follows."
   ],
-  "next_step": "Work on the connected neutral force commutator without treating the lower charged endpoint or bare color phases as a physical cancellation.",
+  "next_step": "Return to Track A's actual connected neutral force return; for Track B retain this as a distinct lattice embedding rather than evidence of a new invariant-ring theorem.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-charged-force-star-band.md",
-    "continuation/verify-wilson-charged-force-star-band-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-ODD-CARRIER-PERIODIC-EMBEDDING-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-odd-carrier-periodic-embedding-2026-12-21.mjs"
   ]
 }
