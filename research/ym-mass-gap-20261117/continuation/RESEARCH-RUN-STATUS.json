@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T05:00:24.732Z",
-  "finished_utc": "2026-12-21T05:02:52.216Z",
-  "base_commit": "44dd8a8c0de425a572bca907784c3d803485d77a",
-  "disposition": "falsified",
-  "priority": "Track A A1/A3/D1: test whether compact ellipticity and a true signed source repair the rare-floor comparison at the original parameter",
-  "summary": "An explicit smooth compact SU(2) loop rotor has a true high-cap Dirichlet floor and exponentially small rare norm, yet the unchanged signed potential-minus-kinetic mark has order-one physical weight below an exponentially small frequency and the raw rare part separately fails inverse fifth.",
-  "verification": "Exact ground transform plus signed source identity, actual spectral projection form bound and radial Laplace asymptotics; 3109 geometry and quadrature checks. The potential is not the Wilson action.",
+  "started_utc": "2026-12-21T05:15:18.344Z",
+  "finished_utc": "2026-12-21T05:17:06.858Z",
+  "base_commit": "0bef3929457ce1b348d1f98e7d094a2238ea5937",
+  "disposition": "advance",
+  "priority": "Track A A3/D1: retained exterior information in the complete signed Wilson mark",
+  "summary": "On the original finite isotropic periodic Wilson law, a two-condition center switch controls the true retained mark’s sensitivity to distant projected links by an exponentially small footprint error. The connected covariance of the ordinary local predictors remains open.",
+  "verification": "Compactly supported dual-chain switch, two original-law marginals and conditional projection identity; 24032 exact assertions including 3584 nontrivial switches with distinct exterior weights. Not a Wilson simulation or external review.",
   "blockers": [
-    "Actual Wilson ordinary neutral dynamics remains unpaid",
-    "No prescribed-coupling inverse fifth, continuum construction, or dense gap"
+    "No connected decay for ordinary retained local means",
+    "No physical inverse fifth, continuum construction, or dense gap"
   ],
-  "next_step": "Do not repeat rare-floor variations; identify a Wilson-specific transport or normalized source-overlap inequality that excludes the ordinary metastable obstruction.",
+  "next_step": "Test a connected ordinary-field estimate for the actual retained signed local predictors; do not add center-only footprint refinements.",
   "evidence_paths": [
-    "continuation/2026-12-21-compact-rotor-rare-ordinary-soft-control.md",
-    "continuation/verify-compact-rotor-rare-ordinary-soft-control-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-retained-local-sign-footprint.md",
+    "continuation/verify-wilson-retained-local-sign-footprint-2026-12-21.mjs"
   ]
 }

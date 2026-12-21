@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current A3 retained-source footprint:** [Shared local projection switch](2026-12-21-wilson-retained-local-sign-footprint.md) gives exponential localization of the full projected-link conditional mean in the original Wilson law, including frustrated lifts and signed coefficient norms. This pays distant information in the sign correction, not the covariance of the ordinary local means.
+
 **Current A1/A3 compact countertest:** [Rare and ordinary soft rotor response](2026-12-21-compact-rotor-rare-ordinary-soft-control.md) combines an actual high-cap floor, compact ellipticity and true signed stress with nonvanishing weight below an exponentially small energy. It excludes generic pointwise upgrades by these ingredients, not a Wilson-specific transport estimate.
 
 **Current A3/D1 rare mixed response:** [Two-sided Wilson susceptibility window](2026-12-21-wilson-rare-signed-susceptibility-window.md) pays the absolute rare/ordinary signed cross form averaged over actual perturbed vacua, in inverse first down to zero. Rarity and averaging do not control a pointwise susceptibility spike at the original coupling or pay inverse fifth.
