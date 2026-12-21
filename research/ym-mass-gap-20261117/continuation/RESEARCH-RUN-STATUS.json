@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T19:30:17.516Z",
-  "finished_utc": "2026-12-21T19:33:17.640Z",
-  "base_commit": "b60bc5d112b49a1f6864d404320db65cca1e6b91",
+  "started_utc": "2026-12-21T19:45:46.714Z",
+  "finished_utc": "2026-12-21T19:47:20.319Z",
+  "base_commit": "1687ff96f7c4679f816c05b44f133137e56fb41d",
   "disposition": "advance",
-  "priority": "A1 — Pay fixed-time magnetic source moments on the original Wilson law",
-  "summary": "An exact Gibbs Schatten comparison bounds the instantaneous plaquette root increment without a volume factor. This promotes the established time-block bound to original fixed-time exponential source moments and temporal continuity, also for the fixed-regulator vacuum.",
-  "verification": "Analytic conjugated-form/exterior-power and Gibbs comparison; 20,878 exact scalar checks and 15,360 labeled floating-point matrix smoke checks. Internal only.",
+  "priority": "A1/D1 — Control time differences of the full coherent normalized Wilson magnetic sum",
+  "summary": "Actual original-period Gauss-projected Wilson rest source: self-bounded gradient plus fractional pressure cost gives a volume-uniform increment inequality and microscopic averaging error. The spectral kernel vanishes quadratically at the original thermal endpoint.",
+  "verification": "Analytic form, exact original-period Hölder and Bohr decomposition; 46876 exact incidence, coherent stencil, and KMS structural checks. Internal only.",
   "blockers": [
-    "Complete coherent exact-rest neutral response, physical Gibbs-vacuum difference, and inverse-5/2 moment remain open."
+    "Absolute normalized neutral low-frequency weight, thermal-vacuum state difference, inverse-5/2 moment and continuum mass gap remain open."
   ],
-  "next_step": "Use the paid instantaneous magnetic norms for a source-specific thermal-vacuum comparison or connected interior estimate, without additional window substitutions.",
+  "next_step": "Use this source error bound in a genuine state comparison or estimate actual near-degeneracy; no further increment-only reformulation.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-fixed-time-magnetic-increment.md",
-    "continuation/verify-wilson-fixed-time-magnetic-increment-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-coherent-magnetic-increments.md",
+    "continuation/verify-wilson-coherent-magnetic-increments-2026-12-21.mjs"
   ]
 }
