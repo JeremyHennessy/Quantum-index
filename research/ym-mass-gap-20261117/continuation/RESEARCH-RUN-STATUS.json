@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T12:59:31.157Z",
-  "finished_utc": "2026-12-21T13:01:17.486Z",
-  "base_commit": "7a6d96656e217cc2c4c7877b91ad904da911b598",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: original-period timelike rest threshold versus spatial clustering",
-  "summary": "A single massive source has a two-to-two timelike rest shell at every fixed period, despite exponential spatial decay and a four-particle vacuum threshold. Derived sharp comparator cooling cost.",
-  "verification": "Exact two-pair phase space, all common energies, thermal Wick and KMS derivation; 50,630 numerical/arithmetic checks, not enclosures.",
+  "started_utc": "2026-12-21T13:15:31.669Z",
+  "finished_utc": "2026-12-21T13:18:02.763Z",
+  "base_commit": "171d28fb06db369bc4a02514bec8d23e22017952",
+  "disposition": "advance",
+  "priority": "Track B1: full local density-matrix priority and restriction certificate",
+  "summary": "Two full-rank invariant n=3 states agree on all 20 full triple reductions but differ on simultaneous survival; eight averaged columns reduce to five whose excluded restriction is injective.",
+  "verification": "Independent triple/weight multiplicities, 34 distinct basis leads, 102 exact integer vector relations and nonzero restriction minor 230898 mod 1000003; prior-work comparison scoped.",
   "blockers": [
-    "Unchanged normalized interacting Wilson low-frequency source weight and valid vacuum comparison remain unproved."
+    "Higher-spin triple multiplicities, quantitative asymptotic separation and interacting midpoint originality unresolved."
   ],
-  "next_step": "Seek a native signed Wilson matrix-element bound that suppresses near-equal interacting common energies or a noncircular vacuum comparison in the correct limit order.",
+  "next_step": "Return to Track A: seek a native signed Wilson near-degeneracy bound in the unchanged physical source or an exact vacuum comparison.",
   "evidence_paths": [
-    "continuation/2026-12-21-rest-timelike-two-particle-thermal-floor.md",
-    "continuation/verify-rest-timelike-two-particle-thermal-floor-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-FULL-TRIPLE-MARGINALS-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-full-triple-marginals-priority-2026-12-21.mjs"
   ]
 }
