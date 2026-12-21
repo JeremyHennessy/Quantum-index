@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T20:15:48.847Z",
-  "finished_utc": "2026-12-21T20:18:27.048Z",
-  "base_commit": "53525872d91b0f1d1c1385bacd61869450fe540f",
+  "started_utc": "2026-12-21T20:30:22.553Z",
+  "finished_utc": "2026-12-21T20:31:27.854Z",
+  "base_commit": "0c3094ce357a131639784bafb0fd48e82f43d4bc",
   "disposition": "advance",
-  "priority": "A3 — Pay a two-way source-weighted comparison cost for actual nonuniform Wilson coupling changes",
-  "summary": "A native generalized chessboard bound prices signed changes by occupied space–time tile amplitudes and gives two-way original-period likelihood and local normalized marked analyticity, retaining nonflat fields and exterior correlations.",
-  "verification": "Analytic site RP and original Wilson pressure; 189404 exact interior-tile and normalized likelihood checks. Internal only.",
+  "priority": "A3 — Pay nonlinear cancellation-sensitive magnetic path comparison",
+  "summary": "Original-period time-dependent Wilson propagator conjugation gives a two-way likelihood bound from the squared temporal primitive. A dense bounded oscillatory change is controlled on a fixed physical output domain after the ordered time limit.",
+  "verification": "Analytic nonautonomous exterior powers, scalar trace Hölder/Jensen and native pressure; 87330 exact primitive, scalar trace Hölder, and coupling-guard assertions. Internal only.",
   "blockers": [
-    "Need a source-relevant physical-scale replacement with a summable support debit, or direct suppression of the unchanged near-degenerate signal; continuum and dense gap remain open."
+    "No justified balancing of the ordinary physical trace source, no isotropic limiting comparison, and no inverse-5/2 estimate or physical gap."
   ],
-  "next_step": "Apply the comparison only to an explicit source-relevant replacement with bounded support debt, or move directly to the unchanged low-frequency sector.",
+  "next_step": "Use the comparison only for a proposed source-bearing construction with a proved temporal cancellation at the actual clock; otherwise pivot to unmodified neutral near-degeneracy.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-supported-signed-coupling-profile.md",
-    "continuation/verify-wilson-supported-signed-coupling-profile-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-balanced-temporal-edits.md",
+    "continuation/verify-wilson-balanced-temporal-edits-2026-12-21.mjs"
   ]
 }
