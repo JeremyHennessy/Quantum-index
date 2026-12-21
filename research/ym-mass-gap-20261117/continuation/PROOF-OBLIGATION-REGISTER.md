@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current Track B1 all-cut measurement scope:** [All proper-cut marginals](manuscript-partial-color/PAPER-I-ALL-PROPER-CUT-MARGINALS-PRIORITY-2026-12-21.md) do not determine the simultaneous survivor on four exact latticed singlet fibres. Universal second-moment Gauss identity and nonzero restriction minors certify the difference, even for permutation-invariant states with identical two-carrier reductions. The interacting transfer novelty remains open.
+
 **Current C/D1 bridge cancellation control:** [Two retained Maxwell endpoint channels](2026-12-21-maxwell-bridge-two-channel-obstruction.md) each carry exactly half the original off-diagonal amplitude at all common energies and bridge depths. The opposite conserved diagonals cancel only the thermal plateau, leaving the critical inverse-fifth shell. A true interacting gain on the retained positive-frequency component is still required.
 
 **Current B/C/D1 dense bridge transport:** [Two-leg original-frequency stability](2026-12-21-wilson-dense-bridge-source-error.md) pays a summable inverse-fifth **source-truncation error** for complete normalized signed Wilson marks inside physical-duration bridges. The original Gibbs/transfer law, common energies, and correlated exterior are all retained. The retained scalar shell, inverse-5/2 moment, and dense threshold remain open.

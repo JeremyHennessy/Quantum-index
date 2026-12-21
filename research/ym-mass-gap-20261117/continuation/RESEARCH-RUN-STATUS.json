@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T12:00:31.462Z",
-  "finished_utc": "2026-12-21T12:02:31.621Z",
-  "base_commit": "044574257c6a34d2e3176b243855be95c1506d8c",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: test retained physical bridge cancellations against the complete signed Maxwell scalar",
-  "summary": "Exact Maxwell endpoint kernels split into equal off-diagonal positive-frequency amplitudes and opposite conserved thermal plateaus at every bridge duration. The original critical inverse-fifth shell survives all faithful/reflection-based combinations.",
-  "verification": "63,339 exact rational Mehler, Fock coefficient and same-period Wick checks, with separate derivations in eigenbasis and conditional time coordinates.",
+  "started_utc": "2026-12-21T12:14:27.533Z",
+  "finished_utc": "2026-12-21T12:18:13.163Z",
+  "base_commit": "63a768b6b2d2bf386f568925221ec244c274228d",
+  "disposition": "advance",
+  "priority": "Track B: test the all-cut marginal scope against actual site-singlet and recoupling prior art",
+  "summary": "Even all proper-cut spin distributions fail to determine simultaneous soft-cut survival in four exact six-carrier SU(2) fibres. An exact second Casimir moment dependency and nonzero restriction minors establish the distinction.",
+  "verification": "Four independent nonzero integer minor residues (ranks 5, 8, 10, 13), certified upper rank from a noncommuting Gauss identity, and complete state-separation proof. Reviewed primary source sections, not external referee review.",
   "blockers": [
-    "No bound on interacting retained Wilson low-energy source weight or its exterior covariance.",
-    "No inverse-5/2, dense positive threshold, or continuum construction claim."
+    "No asymptotic measurement-loss constant or hypothesis-free dynamical statement.",
+    "Originality of the interacting isotropic Wilson midpoint defect remains unresolved."
   ],
-  "next_step": "Move past generic bridge conditioning and conserved-mode cancellations. Test an actual interacting neutral link or magnetic transition inequality with a non-Gaussian gain on positive physical differences.",
+  "next_step": "Return to Track A’s actual retained neutral dynamics; for the next Track B pass compare an authenticated correct-slot original-period interacting source estimate with the closest prior transfer truncation theorem.",
   "evidence_paths": [
-    "continuation/2026-12-21-maxwell-bridge-two-channel-obstruction.md",
-    "continuation/verify-maxwell-bridge-two-channel-obstruction-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ALL-PROPER-CUT-MARGINALS-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-all-proper-cut-marginals-priority-2026-12-21.mjs"
   ]
 }
