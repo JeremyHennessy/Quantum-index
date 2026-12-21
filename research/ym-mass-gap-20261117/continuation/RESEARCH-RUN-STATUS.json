@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T21:45:54.225Z",
-  "finished_utc": "2026-12-21T21:47:26.879Z",
-  "base_commit": "35fbc1d876773213dd40fe8a3586d604f65126d1",
-  "disposition": "falsified",
-  "priority": "A1 — Test ambient stress reconstruction from original-period readout accuracy",
-  "summary": "A uniform-gap local Hamiltonian supports two positive, plateau-free source measures with identical selected Matsubara readings, static susceptibility and f-sum and arbitrarily close full Euclidean correlators, but opposite inverse-fifth outcomes.",
-  "verification": "Exact native scalar KMS transform, positive partial-fraction construction and fixed onsite Hamiltonian realization; 11088 exact rational replay checks. Internal only.",
+  "started_utc": "2026-12-21T22:00:54.569Z",
+  "finished_utc": "2026-12-21T22:02:32.325Z",
+  "base_commit": "d5756fa0c926ba940768f366f51503abba072996",
+  "disposition": "advance",
+  "priority": "B1 — Compare actual signed source placement with prior thermal projector statements",
+  "summary": "The established native compact-root pressure gives a two-leg same-slot signed source bound for polynomially scaled coordinate marks, with a quadratic marked deletion defect at the original normalization.",
+  "verification": "Actual integer-seam Gram trace, native positive pressure and original Schatten factors; 540225 exact rational/integer checks. Internal only.",
   "blockers": [
-    "This is a scope falsification, not an interacting Wilson soft-weight estimate; actual unchanged physical mass gap and inverse moment remain open."
+    "Not the complete physical stress source; worldwide originality and external review unresolved; manuscript readiness B."
   ],
-  "next_step": "Do not keep improving uniform Euclidean errors alone. Seek a Wilson-specific source dynamical inequality with an infrared-controlled norm; keep the manuscript priority work separate.",
+  "next_step": "Return to Track A and test a genuine physical near-degeneracy estimate, not another finite-information or strip-only surrogate.",
   "evidence_paths": [
-    "continuation/2026-12-21-stress-matsubara-inverse-moment-instability.md",
-    "continuation/verify-stress-matsubara-inverse-moment-instability-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-COLOCATED-SIGNED-SOURCE-LEGS-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-colocated-signed-source-legs-2026-12-21.mjs"
   ]
 }
