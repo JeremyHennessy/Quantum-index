@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 fixed-physical block readout:** [Purified full stress probe](2026-12-21-wilson-full-stress-fixed-block-purified-readout.md) replaces global dynamics by actual block dynamics with volume-free error for the full signed thermal source. The remaining positive local control explicitly needs the original two-copy Gibbs reduction; on one copy exact agreement can be insufficient. Inside-cone infrared gain is not proved.
+
 **Current C/D1 full-source thermal spatial exterior:** [Local fourth-moment retarded cone](2026-12-21-wilson-full-source-local-moment-retarded-cone.md) replaces the previous total-energy electric prefactor with true local Gibbs moments. The actual full signed Hamiltonian source has a volume-uniform outside-cone bound at fixed physical resolution, with all weights present. This does not control the inside connected low-frequency signal or finite-step continuum.
 
 **Current C/D1 charged overlap upgrade:** [Moving charged intervals](2026-12-21-wilson-charged-midpoint-bounded-overlap.md) remove the external partner-cell factor in the all-common-energy charged-return estimate. The local inverse-fifth error is now summable through \(r=\eta^{2+\epsilon}\), with all original weights and phases. Charge-sector orthogonality alone cannot pay the volume-coherent neutral return.

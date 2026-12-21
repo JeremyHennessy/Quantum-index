@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T15:15:06.753Z",
-  "finished_utc": "2026-12-21T15:17:25.004Z",
-  "base_commit": "6e3a06950b7fbaa2218f9cecdf1a15259f9fd986",
+  "started_utc": "2026-12-21T15:30:28.045Z",
+  "finished_utc": "2026-12-21T15:32:35.763Z",
+  "base_commit": "330869b0848dbbc85c1362b5a1a5079e378c499e",
   "disposition": "advance",
-  "priority": "Track B1 primary-source priority of the exact interacting isotropic midpoint theorem",
-  "summary": "Theorem-level map separates prior transfer, root, projector and truncation steps from the quantitative native midpoint input; richer separate data still cannot determine the signed edit.",
-  "verification": "Precise primary-source locators and 16,059 exact finite trace checks; no independent external peer review or worldwide priority.",
+  "priority": "Track A C/D1 fixed-physical block full signed original thermal readout",
+  "summary": "Full electric and magnetic dynamics localize on a fixed-size physical block without big-volume loss; original two-copy Gibbs state still required for the inside-cone diagnostic.",
+  "verification": "Actual Wilson Duhamel, original local Gibbs fourth moments, detailed-balance multiplier and canonical purification counterexample; 6,169 supporting checks.",
   "blockers": [
-    "Closest matching interacting exposed-midpoint pressure estimate and independent review of native bound not yet established; readiness B."
+    "Actual interacting two-copy reduced-state bound, inside-cone spectral smallness, native finite-step continuum and dense threshold remain open."
   ],
-  "next_step": "Return Track A to fixed-physical inside-cone source response; for Track B isolate priority solely at the native midpoint pressure inequality.",
+  "next_step": "Estimate the source-weighted two-copy block reduction in the actual Wilson law without inferring it from one-copy marginals or another Gibbs state.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-NATIVE-MIDPOINT-PRIORITY-MAP-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-native-midpoint-priority-map-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-full-stress-fixed-block-purified-readout.md",
+    "continuation/verify-wilson-full-stress-fixed-block-purified-readout-2026-12-21.mjs"
   ]
 }
