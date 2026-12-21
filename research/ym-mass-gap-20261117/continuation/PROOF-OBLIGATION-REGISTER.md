@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current B2 full-centralizer priority:** [Full Racah versus threshold](manuscript-partial-color/PAPER-II-B2-RACAH-GENERATION-PRIORITY-2026-12-21.md) maps the published all-rank Racah theorem to the actual eleven unthresholded cuts. Gauss equations recover all other pairs; the hard-threshold family instead preserves a proper common survivor already at n=8. Irreducibility therefore does not determine literal survivor rank. Readiness B.
+
 **Current A1/A3/C/D1 volume-first cooling falsifier:** [Positive interacting chain falsifier](2026-12-21-positive-chain-source-cooling-counterexample.md) gives a unique uniformly gapped vacuum and strictly positive kernels but an order-one difference for the same centered one-site signed source at fixed time. An extensive competing thermal sector defeats the local comparison. Not Wilson and not a plateau-subtracted frequency result; pivot to the native signed shell or prove actual Wilson sector suppression.
 
 **Current A1/A3 retained-channel cooling test:** [Two-slice Wilson comparison](2026-12-21-wilson-two-slice-retained-bridge-comparison.md) bounds the true fixed-regulator conditional channel and isolates a source-compressed joint likelihood sufficient for local cooling without requiring global heat-trace smallness. Verified massive product control cancels unmarked pressure exactly; the interacting source-local bound remains unpaid.

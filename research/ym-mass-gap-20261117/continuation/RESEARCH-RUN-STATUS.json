@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T23:31:38.793Z",
-  "finished_utc": "2026-12-21T23:33:05.988Z",
-  "base_commit": "4cf969ba211aef0f78be1b46e5d924a46d5cb026",
-  "disposition": "falsified",
-  "priority": "A1/A3/C/D1 — Volume-first source-local cooling",
-  "summary": "Strictly positive interacting local transfer, unique vacuum and uniform vacuum gap do not imply volume-uniform cooling of an unchanged centered local signed source; the competing thermal sector leaves an order-one two-slice difference.",
-  "verification": "Analytic Perron transfer, min-max and original-period Duhamel bounds; 866 exact arithmetic checks. Internal only.",
+  "started_utc": "2026-12-21T23:45:06.890Z",
+  "finished_utc": "2026-12-21T23:46:50.566Z",
+  "base_commit": "fb152dfd67732494e50512e2109795588b0ab83a",
+  "disposition": "advance",
+  "priority": "B2 — all-rank Racah centralizer versus unchanged eleven threshold cuts",
+  "summary": "Established theorem-level prior scope and an exact Gauss-complement reconstruction for 34 actual subfamilies; full Casimir irreducibility does not give the threshold survivor rank.",
+  "verification": "Corollary 5.5 and Theorem 5.6 checked in the primary source; 2061 exact incidence and singlet-weight checks; internal only.",
   "blockers": [
-    "This is not the Wilson model. No sector suppression or complete low-positive-frequency normalized Wilson bound was proved."
+    "The literal powered-minor eleven-cut priority and the physical inverse moment remain open."
   ],
-  "next_step": "Pivot from abstract cooling to native signed physical shell control or a Wilson-specific estimate on competing source-bearing sectors.",
+  "next_step": "Return to the native Wilson signed soft-shell estimate; for B2 seek a prior actual threshold-strand resolution rather than another centralizer presentation.",
   "evidence_paths": [
-    "continuation/2026-12-21-positive-chain-source-cooling-counterexample.md",
-    "continuation/verify-positive-chain-source-cooling-counterexample-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-RACAH-GENERATION-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-racah-generation-2026-12-21.mjs"
   ]
 }
