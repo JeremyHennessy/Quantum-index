@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T00:45:52.544Z",
-  "finished_utc": "2026-12-21T00:48:22.106Z",
-  "base_commit": "f9d9cba8953c814b332a43d500b9d0e88a82859c",
-  "disposition": "advance",
-  "priority": "C/D1: pay the spatial sum of exact Wilson transport errors",
-  "summary": "Matched one-link lifts and original kinetic occupation control all three terms of the summed signed magnetic-source transport without an extensive operator norm, at all original common energies and fixed spatial regulator.",
-  "verification": "Physical Gauss-space operator bound, exact SU(2) link support, original Gibbs weights, and 78481 integer assertions; bounded marks and growing cutoffs only.",
+  "started_utc": "2026-12-21T01:00:54.205Z",
+  "finished_utc": "2026-12-21T01:03:06.091Z",
+  "base_commit": "81559ce665967fd8639f775e03b50174133f341d",
+  "disposition": "falsified",
+  "priority": "C/D1: test exact finite source verification as evidence for retained infrared weight",
+  "summary": "Two positive relativistic conserved-tensor models agree on arbitrary finite eligible exact positive-time checks and the weaker Ward budget, with arbitrarily close off-contact covariances, but have opposite inverse-5/2 mass-square moments.",
+  "verification": "Analytic Gram compensation, explicit reflection-positive scalar mixture and conserved differential mark, sharp logarithmic long-distance trace, and 5460 exact rational fixture assertions. Non-Wilson control only.",
   "blockers": [
-    "The absolute retained low-positive-frequency stress weight including correlated exterior contributions is unpaid",
-    "No common compressed transfer, unbounded electric comparison or physical refinement estimate"
+    "An interacting Wilson-specific uniformly weighted estimate on the unchanged retained low-energy signal remains open",
+    "A conserved improvement tensor is not the physical stress tensor; no Wilson counterexample or threshold is implied"
   ],
-  "next_step": "Stop optimizing transport; seek an interacting upper bound on the signed retained response.",
+  "next_step": "Pivot from finite diagnostic and transport accuracy to the first genuine interacting infinite-scale signed shell bound or a physical coupled propagation estimate.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-occupied-link-signed-source-transport.md",
-    "continuation/verify-wilson-occupied-link-signed-source-transport-2026-12-21.mjs"
+    "continuation/2026-12-21-positive-time-finite-audit-hidden-trace.md",
+    "continuation/verify-positive-time-finite-audit-hidden-trace-2026-12-21.mjs"
   ]
 }
