@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T18:29:45.332Z",
-  "finished_utc": "2026-12-21T18:30:54.937Z",
-  "base_commit": "7a4f71e1f619808f7cd2da2a47a6668b26694b80",
+  "started_utc": "2026-12-21T18:44:47.358Z",
+  "finished_utc": "2026-12-21T18:46:44.581Z",
+  "base_commit": "d104448a81137945846ed67bcce91f622af83386",
   "disposition": "falsified",
-  "priority": "A1 — Falsify causal-size spatial windows as exact-rest substitutes",
-  "summary": "In the authentic massive improved scalar trace, exact rest has no positive subthreshold response, but a normalized spatial window of radius comparable to inverse frequency has an order-frequency thermal shell. Derived the complete joint fixed-period profile and distinct orders of limits.",
-  "verification": "Analytic on-shell and dominated-convergence proof; 62,307 exact algebra checks and 2,759 labeled numerical smoke checks. Internal only.",
+  "priority": "A1 — Test all frequency-dependent causal windows retaining low momentum",
+  "summary": "A compactness argument plus the exact massive thermal shell proves uniform order-frequency leakage even for arbitrary signed, shell-dependent compact windows retaining a fixed low-momentum fraction. Exact rest remains identically zero in the comparator.",
+  "verification": "Analytic Hilbert–Schmidt compactness and on-shell Bose estimate; 44,422 exact rational fixture checks. Internal only.",
   "blockers": [
-    "Window-created spacelike thermal signal requires actual signed rest projection or a justified subtraction.",
-    "No quantitative bound for the unchanged Wilson interior, exact rest thermal near-degeneracies, or physical inverse moment."
+    "No interacting Wilson estimate for the exact signed rest interior or finite-period timelike near-degeneracies.",
+    "The normalized inverse-5/2 mass-squared moment and dense threshold remain open."
   ],
-  "next_step": "Do not replace the exact rest source by a finite positive spatial window. Seek an actual connected signed spatial cancellation or a source-specific spacelike correction before any comparison.",
+  "next_step": "Pivot from source windows to signed exact-rest interacting dynamics; keep substantive Track B originality checks active.",
   "evidence_paths": [
-    "continuation/2026-12-21-massive-exact-rest-versus-finite-spatial-window.md",
-    "continuation/verify-massive-exact-rest-versus-finite-spatial-window-2026-12-21.mjs"
+    "continuation/2026-12-21-causal-window-shape-robust.md",
+    "continuation/verify-causal-window-shape-robust-2026-12-21.mjs"
   ]
 }
