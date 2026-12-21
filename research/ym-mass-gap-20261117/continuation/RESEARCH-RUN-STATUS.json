@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T11:00:32.613Z",
-  "finished_utc": "2026-12-21T11:02:51.430Z",
-  "base_commit": "6629c7548d31c740855d9807a970bb9973e39fdb",
-  "disposition": "falsified",
-  "priority": "Track A C/D1: actual compact Wilson coherent endpoint comparison",
-  "summary": "The exact even-center Wilson step has exponentially small cross affinity on a coherent curvature family whose links tend to identity and whose plaquette action is O(beta^-1). Spanning-tree entropy matching costs only one root factor; worst-endpoint projective contraction cannot be uniform.",
-  "verification": "Exact quaternion plaquette debit, Haar cap/tree integration and positive-kernel cross ratio; 43,960 floating-point algebra assertions with all eight flat center twists.",
+  "started_utc": "2026-12-21T11:14:35.399Z",
+  "finished_utc": "2026-12-21T11:16:28.755Z",
+  "base_commit": "823dafe7d71acc6dcad433a70f67c289e4d0fee4",
+  "disposition": "advance",
+  "priority": "Track B1: distinguish coherent observable from one-basis site-singlet measurements",
+  "summary": "One complete binary-recoupling probability record cannot determine simultaneous proper-cut survival on any nontrivial equal-carrier fibre. Two honest lattice states have identical statistics even for every observable preserving the chosen pair weight, but different survival probabilities.",
+  "verification": "Racah centralizer theorem and compact invariant lifting; exact modular rank-increase checks for four independently known finite excluded ranks. The prior anisotropic site-singlet readout is credited and its unrestricted scope preserved.",
   "blockers": [
-    "No original stress overlap or probability bound for the coherent endpoints, no nonlocal source-weighted decay, and no positive physical gap implication."
+    "No uniform quantitative ambiguity bound or full original isotropic transfer priority result; manuscript readiness B."
   ],
-  "next_step": "Abandon worst-endpoint comparison and estimate the same quotient with the actual normalized stress weight or prove negligible influence of coherent atypical endpoint families.",
+  "next_step": "Audit quantitative same-period proper-cut defect against genuine prior interacting coherent insertions, not only an information-limited readout.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-coherent-curvature-projective-debit.md",
-    "continuation/verify-wilson-coherent-curvature-projective-debit-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-ONE-RECOUPLING-BASIS-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-one-recoupling-basis-priority-2026-12-21.mjs"
   ]
 }
