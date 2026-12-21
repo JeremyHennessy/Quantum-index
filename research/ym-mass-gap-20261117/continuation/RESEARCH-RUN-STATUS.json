@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T14:46:00.979Z",
-  "finished_utc": "2026-12-21T14:47:17.701Z",
-  "base_commit": "87c4803b4e496a6a075279cc252bb56c3a749791",
+  "started_utc": "2026-12-21T15:00:11.173Z",
+  "finished_utc": "2026-12-21T15:02:39.271Z",
+  "base_commit": "21ef336ec8c7ecd6cfdb84f3607e5a02de4a95eb",
   "disposition": "advance",
-  "priority": "Track A C/D1 all-common-energy charged midpoint in the actual signed Wilson source",
-  "summary": "Actual charged intervals have bounded overlap and remove the external partner-cell factor, making the local inverse-fifth error summable through the wider midpoint cut.",
-  "verification": "Native charged-source factorization, positive trace-square overlap proof and 11,561 exact interval, Gram and coherence checks.",
+  "priority": "Track A C/D1 original full signed thermal source, volume-uniform exterior",
+  "summary": "An exact mixed-product identity replaces total Gibbs energy by actual local fourth moments in the electric–electric endpoint, giving a full signed retarded outside-cone bound at original period.",
+  "verification": "Stationary local form, original Gauss Gibbs moment and existing force cone; 62,400 exact integer identities; physical exterior scales stated.",
   "blockers": [
-    "Wider intermediate bands and coherent neutral spatial sum still uncontrolled; finite-step physical limit remains open."
+    "Inside-cone coherent neutral low-frequency response, original finite-step isotropic comparison and continuum/dense gap remain open."
   ],
-  "next_step": "Attack the neutral connected return after charged-sector recombination, not a further radius optimization or an inference from outgoing charge orthogonality.",
+  "next_step": "Use this full actual spatial exterior to isolate the fixed physical interior neutral contribution and test a cancellation stronger than Maxwell, not another retarded-tail prefactor.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-charged-midpoint-bounded-overlap.md",
-    "continuation/verify-wilson-charged-midpoint-bounded-overlap-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-full-source-local-moment-retarded-cone.md",
+    "continuation/verify-wilson-full-source-local-moment-retarded-cone-2026-12-21.mjs"
   ]
 }
