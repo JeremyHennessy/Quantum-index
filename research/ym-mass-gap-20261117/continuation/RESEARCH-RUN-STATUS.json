@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T21:14:43.551Z",
-  "finished_utc": "2026-12-21T21:16:14.510Z",
-  "base_commit": "cd6f3c7bd737dfd2c19fd69d91e9859de5b36829",
-  "disposition": "advance",
-  "priority": "A2 — Bound the original Wilson occurrence weight of a coherent imbalanced strip",
-  "summary": "The actual periodic Wilson law pays one native Haar slab per nonadjacent time slice. Three persistent small imbalances beat the earlier bright-strip inverse-moment envelope without assuming independence of the exterior.",
-  "verification": "Exact native cut incidence, SU(2) Haar density and actual original-period marked pressure; 3392230 integer structural and scale checks. Internal only.",
+  "started_utc": "2026-12-21T21:30:51.499Z",
+  "finished_utc": "2026-12-21T21:31:50.189Z",
+  "base_commit": "de1416a9fce7b54d240a70122847272e99806bb8",
+  "disposition": "falsified",
+  "priority": "A2 — Test whether soft native strip transmission forces three-slice persistence",
+  "summary": "A genuine alternating Wilson strip stays soft with no small-field slices; its exact paired signed marks nevertheless remove the leading bright term, leaving only a polynomial conditional inverse-fifth envelope.",
+  "verification": "Original alternating compact orbit and exact two-step marked trace; 54000 exact determinant/commutator assertions and 1584 numerical amplitude/dispersion controls. Internal only.",
   "blockers": [
-    "Unknown whether more general time-inhomogeneous or physical signed low-energy responses are carried by persistent rare strips; physical inverse moment and gap still open."
+    "No physical spectral comparison or unrestricted ambient signed response bound; no inference about the inverse-5/2 moment or gap."
   ],
-  "next_step": "Do not optimize the static strip. Establish a dynamical persistence implication in original physical source weight or switch to an ambient estimate.",
+  "next_step": "Pivot from prescribed strip dynamics to an ambient physical source mechanism. Do not infer persistent small fields from a slow transfer.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-strip-resonance-anticoncentration.md",
-    "continuation/verify-wilson-strip-resonance-anticoncentration-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-alternating-strip-signed-return.md",
+    "continuation/verify-wilson-alternating-strip-signed-return-2026-12-21.mjs"
   ]
 }
