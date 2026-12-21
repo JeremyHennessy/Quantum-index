@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T19:01:03.444Z",
-  "finished_utc": "2026-12-21T19:03:06.288Z",
-  "base_commit": "f463b1424e3cf2455982e8e23444067f854419fa",
-  "disposition": "advance",
-  "priority": "B1 — Distinguish prior band-restricted imaginary time from the full signed Gibbs response",
-  "summary": "Fang–Tong’s proof directly yields signed semigroup control inside the original band. A gapped local product counterexample keeps the entire growing low band exactly while removing virtually all of a true soft finite-period source at common normalization.",
-  "verification": "Direct Duhamel/source telescoping and analytic product spectral counting; 7,905 exact rational assertions. Internal only.",
+  "started_utc": "2026-12-21T19:14:53.188Z",
+  "finished_utc": "2026-12-21T19:16:54.682Z",
+  "base_commit": "983dfbeee4eca26f87f56dc453d1681c7b87d553",
+  "disposition": "falsified",
+  "priority": "A2 — Test exact-rest suppression under one fixed interacting, spatially clustering gapped dynamics",
+  "summary": "One exponentially local cubic model with exact onsite retarded response has tunable soft thermal rest lines and either outcome for the inverse fifth. An explicit logarithmic endpoint survives plateau subtraction and does not move the model or period with the shell.",
+  "verification": "Analytic Gibbs factorization, clustering and exact rest lines; 25,911 exact integer/rational checks. Internal only.",
   "blockers": [
-    "Native interacting low proper-color midpoint priority remains unresolved; the all-energy original stress weight remains unpaid."
+    "No bound on actual Wilson near-degenerate matrix elements, the inverse-5/2 scalar moment, or the dense physical threshold."
   ],
-  "next_step": "Return to the actual interacting exact-rest positive stress response, retaining genuinely timelike near-degeneracies and both exterior contributions.",
+  "next_step": "Pivot from locality-only implications to the source-specific Wilson neutral return or a justified ordered vacuum comparison.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-PRIOR-BAND-SEMIGROUP-SIGNED-THERMAL-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-prior-band-semigroup-signed-thermal-2026-12-21.mjs"
+    "continuation/2026-12-21-fixed-thermal-rare-pattern-lines.md",
+    "continuation/verify-fixed-thermal-rare-pattern-lines-2026-12-21.mjs"
   ]
 }
