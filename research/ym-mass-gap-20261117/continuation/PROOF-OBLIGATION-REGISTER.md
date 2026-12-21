@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 charged midpoint thermal cut:** [Ultra-near resonant return](2026-12-21-wilson-thermal-charged-midpoint-resonance-debit.md) suppresses a smooth charged intermediate region around the exact pair midpoint at every original common thermal energy. The local inverse-fifth error is summable at radius \(r=\eta^{3+\epsilon}\) by native Casimir moments and KMS. Coherent normalized spatial summation and the wider middle band remain unpaid; do not transfer the finite-time center cone to this narrower cut.
+
 **Current C/D1 intermediate center force cone:** [Two Wilson quenches](2026-12-21-wilson-center-two-quench-cone.md) propagate the actual center intermediate mark at the original force velocity and bound its smooth finite-time outside-cone contribution without a volume factor or thermal cutoff. The inside-cone signed response and sharp-window smoothing costs remain unpaid.
 
 **Current C/D1 actual intermediate-energy cut:** [Wilson center increments](2026-12-21-wilson-center-intermediate-energy-debit.md) represent the unchanged rest source exactly on every positive shell and pay extreme intermediate increments at every common absolute energy. Per-link errors are \(O(\eta+R_0+\kappa^2/R)\) in amplitude before the detailed-balance multiplier. The coherent spatial sum and middle increments remain unpaid; a general norm-only tail cannot improve the far power.

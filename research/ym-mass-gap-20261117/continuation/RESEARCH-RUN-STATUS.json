@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T14:15:31.234Z",
-  "finished_utc": "2026-12-21T14:17:23.900Z",
-  "base_commit": "eab8ef7089a4957e7a3f34f01c859ba915fe4c6f",
+  "started_utc": "2026-12-21T14:30:17.179Z",
+  "finished_utc": "2026-12-21T14:33:27.922Z",
+  "base_commit": "d55b9690d4c68dd6d83e770d7db9e2d961f0a230",
   "disposition": "advance",
-  "priority": "Track B1 interacting Wilson midpoint scope versus sequential and Hamiltonian truncation prior art",
-  "summary": "Actual individually qualified layers combine on adjacent links into one positive same-period Wilson edit with proportional whole-band preservation; near lines rule out exact joint-hard inference.",
-  "verification": "Analytic quantum union, midpoint Schatten and min–max derivations with precise prior attribution; 8,211 exact rational checks.",
+  "priority": "Track A C/D1 actual original-period resonant charged return inside the source",
+  "summary": "Exact midpoint cancellation bounds the all-common-energy ultra-near charged contribution in a source-weighted local norm; the broad middle and coherent rest sum remain open.",
+  "verification": "Actual Wilson commutator and thermal fourth moment, separated symbol and cell Schatten proof, 19,960,718 rational/arithmetic cell and exponent checks.",
   "blockers": [
-    "Scientific originality of the underlying interacting layer bounds, exact joint hard-cut angles and full physical scalar decay remain open."
+    "No volume-uniform rest error or broader charged/neutral spectral estimate; no physical threshold or isotropic continuum result."
   ],
-  "next_step": "Return to Track A: control actual inside-cone signed spectral density rather than more projector architecture.",
+  "next_step": "Treat the broader near-degenerate external shell through a connected spatial estimate for the same scalar, avoiding an attempt to transfer a fixed-time cone to these narrow windows.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ADJACENT-LAYER-SEQUENTIAL-WILSON-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-adjacent-layer-sequential-wilson-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-thermal-charged-midpoint-resonance-debit.md",
+    "continuation/verify-wilson-thermal-charged-midpoint-resonance-debit-2026-12-21.mjs"
   ]
 }
