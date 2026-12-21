@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T02:15:45.486Z",
-  "finished_utc": "2026-12-21T02:18:38.733Z",
-  "base_commit": "3d88b4ef0a8ded7c764ede682991a4de808a14f1",
+  "started_utc": "2026-12-21T02:29:53.854Z",
+  "finished_utc": "2026-12-21T02:32:22.769Z",
+  "base_commit": "dac33c6459f5e42bc4146fce2a682805afcaee08",
   "disposition": "advance",
-  "priority": "C/D1: test actual cross-cut magnetic interactions against the retained thermal resonance",
-  "summary": "Equal-strength genuine crossing faces do not erase a higher Casimir resonance in the full signed Wilson Hamiltonian. Exact parity and matched same-link returns preserve a nonzero commutator witness on the complete physical band at every finite strip length.",
-  "verification": "Analytic full-band Gauss-space proof, nonzero normalized Haar witness and original Gibbs weights, and 10173 exact rational checks. Fixed finite volume only for thermal limit.",
+  "priority": "C/D1: reproduce the crossing-face thermal resonance with populated common energies",
+  "summary": "Local electric Gibbs collars and an all-band slope-moment estimate yield a volume-uniform-in-size lower bound on the ordered weak-magnetic dissipative inverse fifth, with the genuine crossing faces and full signed source.",
+  "verification": "Exact local Fourier coefficients, direct populated-spectator witness, electric Gauss two-copy clustering, fixed-size positive-band limit, and 12722 rational arithmetic assertions. Coupling taken to zero first.",
   "blockers": [
-    "The full Gibbs normalization and volume-dependent perturbation scale are not paid uniformly",
-    "Physical vacuum infrared weight and full cubical continuum/gap remain open"
+    "A joint coupling-volume or fixed nonzero-coupling estimate is not established",
+    "Physical continuum and the absolute vacuum low-frequency upper bound remain open"
   ],
-  "next_step": "Do not infer volume-uniform bright weight from a globally bounded kinetic band; pay source-weighted locally populated resonances or pivot to an interacting vacuum shell.",
+  "next_step": "Use local dynamical cohomology or a genuine interacting vacuum inequality, rather than repeating isolated thermal witnesses.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-crossing-face-bright-resonance.md",
-    "continuation/verify-wilson-crossing-face-bright-resonance-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-populated-crossing-resonance-all-bands.md",
+    "continuation/verify-wilson-populated-crossing-resonance-all-bands-2026-12-21.mjs"
   ]
 }

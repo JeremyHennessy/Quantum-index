@@ -1,0 +1,48 @@
+# Populated crossing-face Wilson resonances without a globally low-energy cut
+
+Track A C/D1 · base dac33c6459f5e42bc4146fce2a682805afcaee08. Keep the [actual connected magnetic strip](2026-12-21-wilson-crossing-face-bright-resonance.md), with equal crossing and chamber couplings and no restriction on connector sectors. For every sufficiently cold fixed finite inverse temperature B, the **ordered** weak-magnetic dissipative inverse-fifth liminf has a strictly positive lower bound independent of strip length. The analogous |g|-rescaled forward liminf is also positive uniformly in strip length. We retain all populated common electric energies; the old fixed global K=216 band's Boltzmann penalty is not used. This is an ordered g→0 at each finite size, *then* size-uniform lower result. It gives no joint volume/coupling perturbation radius, no fixed nonzero-coupling conclusion, and no physical vacuum mass-gap conclusion.
+
+## 1. Exactly local coefficients on all electric bands
+
+Use electric energy units, H_N=K+gV, and the complete normalized signed scalar (K−gV)/sqrt(N); its unchanged positive-frequency representative is −2gV/sqrt(N). The integer charged electric operator K is the sum of all link Casimirs (Gauss projected only as appropriate). Let α_t(X)=exp(itK)Xexp(−itK), E(X) its 2π-period average, and I(X) the weak operator integral of i(t−π)α_t(X)/(2π). Its Fourier multiplier is 1/(E_i−E_j) for distinct integer labels and zero otherwise. These maps are bounded on a bounded input and preserve its link support and gauge invariance. This is the [electric local cohomology interface](2026-12-15-wilson-uncut-submagnetic-rest-bound.md), related to but not deduced from the bounded-spin [prethermal normal form](https://arxiv.org/abs/1509.05386).
+
+Set A=E(V), C=(1/2) E([I(V),V]), D=[A,C], and F=[A,D]. On **each** exact physical energy subspace P_E of K, A is the true first-order compression and C=PVQ(E−QKQ)^(-1)QVP, as follows by expanding the matrix elements of the commutator and using the opposite inverse denominators on its two terms. A and C are Hermitian and commute with K. D is anti-Hermitian and F is Hermitian. Disjoint supports commute, so C is a sum of bounded overlapping two-face terms, D of bounded connected three-face terms, and F of bounded connected four-face terms, with constants uniform in N. No estimate based on the extensive operator norm of V is used at this stage.
+
+## 2. Put the exact bright witness in thermally populated local regions
+
+Fix a chamber i. Use a collar of four chambers in both chain directions, clipped at physical ends. The event G_i requires that every longitudinal link incident on at least one chamber in the collar (including i) have trivial label. This is a legitimate projection in the electric reference Gibbs law ρ_K=exp(−BK)/Z_N^K; it is not imposed on the interacting evolution. Each such link is counted in at most ten G_i failure events. A nontrivial link costs at least 3, so
+
+    (1/N) Σ_i [1−Tr(ρ_K G_i)] ≤ (10/(3N)) Tr(ρ_K K)
+                              ≤ (60/B) log R(B/2),
+
+where R(t) is the single unconstrained-link heat trace, there are at most 9N links, the normalized electric constant state gives Z_N^K(B)≥1, and the last step is the usual heat-trace secant at B/2. At B sufficiently large the average Tr(ρ_K G_i) is at least 1/2, uniformly in N. It says nothing about all connectors being trivial at once.
+
+Choose a single global electric eigenbasis by joint longitudinal labels; in each sector isolate and use the Haar eigenbasis for every chamber with trivial boundary connector pairs, and retain an arbitrary true physical electric eigenbasis for the remaining factor. The local factorization here is exact: a trivial link representation contributes a rank-one constant and no common endpoint charge constraint. Conditional on G_i all collar chambers factor. In this common basis, at chamber i take the two normalized states ψ=(1,6,7) and φ=(2,6,6) of energy 216, with all other collar chambers in their electric vacuum. The exterior is **any** unchanged electric spectator eigenstate of the actual remaining sector.
+
+The matrix element of D for this ordered pair equals the [nonzero exact crossing-face witness](2026-12-21-wilson-crossing-face-bright-resonance.md), with squared modulus d_*². Indeed, a term of D not touching the active chamber has zero entry, since ψ⊥φ there. Every connected three-face term touching it is entirely in the chosen collar (including any edges at its boundary). Therefore it has the same entry as for vacuum spectators. This uses the actual magnetic crossing terms in D, not a tagged disconnected evolution or a product assumption for the exterior. For different i the selected ordered basis pairs are disjoint because their changed local factor is different. Given G_i their lower-end Boltzmann weight, after tracing out all unchanged spectators, is e^(−216B)/Z_ch(B)^(L_i), where Z_ch(B) is the true single-chamber electric partition function and L_i≤9. It follows that
+
+    χ_N := (1/N) Tr(ρ_K D*D)
+         ≥ c_B := d_*² e^(−216B)/(2 Z_ch(B)^9) > 0.
+
+This does not insert the global factor e^(−216B)/Z_N^K from an isolated energy band. Here 216 is the local excitation energy, and spectator energies can be arbitrarily large.
+
+## 3. Prevent the bright coefficient from escaping to extensive slope differences
+
+The electric Gauss law on the strip is precisely a positive mixture over vertex-connected occupied-link components. Peter–Weyl factors give the product of normalized component densities conditional on those components; each weight satisfies w(C)≤q_B^|C| with q_B=Σ_(j≥1)(j+1)²exp[−B j(j+2)]. This is the same [two-copy electric Gauss clustering proof](2026-12-20-wilson-electric-gauss-two-copy-clustering.md) with the Hamiltonian heat multipliers substituted. On disjoint finite supports, to compare the true joint density with its independent-copy product, swap the colors of whole two-copy occupied clusters meeting the second support when they do not connect the first. Component deletion and the bounded line-graph degree bound a connecting cluster's probability by a geometric rooted sum for q_B sufficiently small. For the bounded four-face supports here this gives C exp(−c dist) for the full trace-norm discrepancy, including exterior-mean correlations. Overlapping supports use the bounded operator norm cap. Summing these connected covariances over all local terms of F costs O(N), not an extensive square; distances on the decorated strip have uniformly bounded-width growth. Since ρ_K commutes with A, Tr(ρ_K F)=Tr(ρ_K[A,D])=0 exactly. Therefore
+
+    m_2,N := (1/N) Tr(ρ_K F²) ≤ C_B
+
+uniformly in N. A constant may be any valid positive upper bound, and may be enlarged.
+
+Diagonalize A within each electric band of K to define its slope labels α and the symmetric weighted measure of Δα on the original all-band pairs, with entries e^(−BE)|D_ab|²/(N Z_N^K). Its total mass is χ_N, its second moment is m_2,N, and zero slope difference contributes exactly zero by the commutator definition D=[A,C]. Taking R_B²=2 C_B/c_B, at least c_B/2 of its mass lies in 0<|Δα|≤R_B; symmetry gives at least c_B/4 on the positive side. This uses normalized thermal moments of local coefficients, not a maximum bound on the extensive A spectrum.
+
+## 4. Carry the bound to the true signed physical measure in the stated order
+
+At each fixed N and on each finite electric band P_E, analytic band transport as in the crossing-face result gives split-slope positive frequency |g||Δα|[1+O_N,E(|g|)] and signed cross block −2g² C_ab/sqrt(N) to leading order, with a harmless sign exchange for negative g. The full original Gibbs factor is e^(−BE)/Z_N^K in the forward case and B e^(−BE) ω/Z_N^K to leading order in the dissipative case. Per selected slope pair D_ab=(α_a−α_b) C_ab. Consequently the inverse-fifth limiting contribution is 4B times the symmetric measure restricted to positive Δα, weighted by (Δα)^−6; for the |g|-rescaled forward case the corresponding factor is 4 times (Δα)^−7. For any finite list of original bands these are actual limiting sub-sums of the positive physical measure; for small enough |g| the tested differences are inside (0,1]. Sum that finite list first, then increase the list by monotone convergence. There is no need for uniform perturbative errors across the unbounded original energies. In particular
+
+    inf_N liminf_(g→0) ∫_(0,1] ω^(-5) μ_diss,N,g(dω) ≥ B c_B/R_B^6 > 0,
+    inf_N liminf_(g→0) |g| ∫_(0,1] ω^(-5) μ_fwd,N,g(dω) ≥ c_B/R_B^7 > 0.
+
+No finiteness of either full inverse moment at fixed g is claimed. At g=0 the actual dissipative mark is stationary, so this is a real uniform obstruction in the indicated weak-coupling order even with genuine crossing faces and with thermally populated spectators. It does **not** justify interchanging N and g or establish a positive limiting response at fixed g. The next nonredundant question is whether a local dynamical argument pays an explicit joint g/β/physical-shell error or genuine vacuum suppression, not another globally low-band witness. Maxwell and logarithmically soft vacuum counterchecks remain separate, as do the physical continuum, stress normalization, and common dense-family threshold.
+
+[Exact replay](verify-wilson-populated-crossing-resonance-all-bands-2026-12-21.mjs) passed 12,722 rational assertions for the commutator coefficient and sign, Gibbs-trace centering, collar occupation counting and the bounded-slope weighted extraction. The true compact model, exact witness, clustering and ordered spectral limits are established by the analytic argument, not numerical extrapolation.
