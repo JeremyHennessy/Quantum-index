@@ -1,0 +1,50 @@
+# A genuinely magnetic crossing face does not cancel a signed Wilson thermal resonance
+
+Track A C/D1 · base 3d88b4ef0a8ded7c764ede682991a4de808a14f1. The [connector-only chamber model](2026-12-21-wilson-connected-chamber-thermal-cooling-threshold.md) factored exactly after a local neutral-label event. Here complete Wilson magnetic plaquettes **cross** every interface and mix connector representations. In the full physical Hamiltonian at any fixed finite chain length, a higher Casimir band still has a nonzero second-order bright block of the *complete* signed homogeneous source. The proof retains all degenerate band states, not a two-state truncation or a frozen connector. It is an electric-dominated decorated strip benchmark; no absolute vacuum estimate, full cubic fixed-strength result, or volume-uniform thermal expansion is claimed.
+
+## 1. Geometry, original source and exact band interface
+
+Put the open two-square chambers of the [exact raw-Haar calculation](2026-12-21-wilson-hamiltonian-two-square-bright-resonance.md) in parallel transverse planes. In each chamber choose the same one of the three edges on its outer b path. For each pair of consecutive chambers add the two longitudinal links joining the endpoints of the chosen edges. The resulting complete unit rectangle is a magnetic plaquette across the interface. Include **all** these plaquettes as well as each chamber's two original squares, with the same coefficient g. Every link has the same positive Casimir coefficient, set to one. This is a subgraph of a cubic strip, not a truncation of the magnetic action on a filled cube. Gauge projection is at every vertex. The standard [fundamental spin-network holonomy action](https://arxiv.org/pdf/1006.2451#page=8) and the recoupling calculation in the chamber result apply directly.
+
+Write H=K+gV for the full compact Hamiltonian, V=V₀+B, with V₀ the two faces per chamber and B the sum of the true crossing faces, all fundamental traces. The only difference between the signed source (K−gV)/sqrt(N) and −2gV/sqrt(N) is stationary H/sqrt(N); the magnetic representative includes B. Let P be the **full** physical K=216 band, Q=1−P. This is isolated finite-rank by integer link Casimirs and compact resolvent on any fixed finite graph. Its analytic canonical compression is
+
+    U_g* H U_g = 216 I + g A + g² C + O_N(g³),
+    A=PVP,  C=PVQ(216−QKQ)^(-1)QVP,
+    U_g* V U_g = A+2g C+O_N(g²).
+
+These are the same bounded-perturbation identities as previously, without projecting away any physical labels before computing C.
+
+Let ψ and φ have active left-chamber labels (a,b,c)=(1,6,7) and (2,6,6), respectively, and zero on all other chambers and longitudinal links. They are exact gauge-invariant states of energy 216. Use normalized Haar vectors in the argument. In the isolated active chamber, the entire energy-216 band also contains the two reflected triples (6,1,7),(6,2,6). In the raw orthogonal basis, the blocks of A₀=PV₀P acting on the isolated band are [[0,2/7],[3/8,0]]. The two diagonal entries of the V₀ second-order return on each block are 3281/1249920 and −11073/407680; there are no off-diagonal entries in this chamber block. These numbers follow from the exact one-trace coefficients, summing all single-face intermediates with denominators 216−K. Thus the isolated [A₀,C₀₀] entry from ψ to φ in raw coefficients is 1693969/151656960. The Haar normalization multiplies by 4/sqrt(21), so the squared witness is 2869530972961/30187281490329600. Returns using internal faces of passive chambers are scalar vacuum returns on the active band, and cannot change this entry: one such face first creates a 12-energy excitation, and only the same passive chamber's return survives vacuum projection; both legs in that chamber give a fixed scalar. A mixed active/passive two-leg internal term does not survive projection to the passive vacua. Also A₀ψ and A₀φ stay in the active band with every passive chamber vacuum, since a single passive face raises the energy by 12.
+
+## 2. Crossing-face terms, including their signs
+
+Each crossing face flips the two longitudinal parities for its own interface and no others. The actual integer K changes for either witness under an adjacent crossing face are +24 or −4: the b=6 edge changes to b±1 and the other three initially trivial edges become fundamental, so the changes are (2b+3)+9 or (−2b−1)+9. A nonadjacent crossing face instead changes K by +12. In particular
+
+    P B ψ = P B φ = 0.
+
+This detuning is why the earlier energy-96 chamber witness with b=4 cannot be reused on this interface (one crossing branch there is exactly resonant). It does not discard the genuine resonance between ψ and φ.
+
+Let S be the subspace with all longitudinal links trivial and passive chambers vacuum, at original energy 216. The mixed V₀/B parts of C cannot contribute when both test vectors are in S, by longitudinal parity; two *different* crossing faces also have distinct longitudinal parity footprints. The term [PBP,C] between ψ and φ is identically zero by the two vanishing vectors above and self-adjointness. For the remaining same-crossing face return on S, a nonadjacent face contributes the scalar −1/12, since its action from vacuum has unit squared norm and energy cost 12. An adjacent face on b=6 contributes exactly
+
+    (4/7)/(-24) + (3/7)/4 = 1/12
+
+on both ψ and φ, after projection back to S. Here is the source of these probabilities, not a spectator independence assumption. With the passive edge and the longitudinal factors returned to their constant state, the external product is integrated as an independent Haar holonomy in the matrix element. On the active attached link, both left and right rotations can be absorbed into this Haar integration. The compressed return with intermediate representation b′ is therefore scalar on the Peter–Weyl b space. Its trace is computed by expanding the fundamental factor times D^b into the single Clebsch–Gordan block b′: for the normalized basis sqrt(b+1)D^b, summing over the old and fundamental matrix indices gives (b+1)(b′+1); the independent external Haar matrix contracts the fundamental indices with factor 1/2. Dividing by the dimension (b+1)² gives (b′+1)/[2(b+1)]. The energy denominator is constant inside each of those two intermediate blocks because the original state has fixed K=216 and other active links are unchanged. Projecting back to S preserves the specified Haar vector. This proves the stated identical return, not merely the absence of one off-diagonal entry.
+
+It follows that on the tested matrix element the two C_BB terms in [A₀,C_BB] cancel: use A₀ψ,A₀φ∈S and the same scalar for both witnesses. All mixed terms have been included or excluded by their exact projections. The full coupled commutator [A,C] has the same nonzero normalized witness above at every N. The original interacting band therefore contains **at least one pair of distinct first magnetic slope groups** with nonzero C cross block; no enumeration of the full degenerate band or its magnetic spectrum is needed for that implication.
+
+## 3. Original thermal measure, and the cost of increasing volume
+
+For slopes α>α′ of A the true positive frequency is |g|(α−α′)[1+O_N(|g|)], with low/high order chosen according to the sign of g. In their true transported eigenspaces the cross entry of V is g C across the limiting slope projections plus O_N(g²) by subtracting the off-diagonal part of the exact H identity from U_g* V U_g. The complete signed source cross entry is therefore −2g² C/sqrt(N)+O_N(g³). At every fixed B_time>0 the original normalized thermal population difference is
+
+    (B_time exp(−216 B_time)/Z_N(0)) ω [1+O_N(|g|)].
+
+Consequently the sum over these distinct-slope bands of the full dissipative inverse fifth tends to
+
+    [4 B_time exp(−216 B_time)/(N Z_N(0))]
+       × Σ_(α>α′) ||P_α C P_α′||_HS²/(α−α′)^4  > 0.
+
+The original forward contribution of the same pairs has a strictly positive |g| times inverse-fifth limit. No whole-measure finiteness is asserted. The vacuum gap stays positive for each fixed N for sufficiently small |g| by minmax (K has the unique constant vacuum and lowest possible positive energy at least 3, and V is bounded). The original dissipative source vanishes at g=0, and its positive mass tends to zero as g→0 at fixed N by the bounded representative.
+
+A useful normalization check: ||PVP||≤576, independent of N, on **this fixed global** energy band. For a face p, let Q_p be the indicator that at least one of its four links has nontrivial spin. Multiplying the four-spin-zero sector by a fundamental face trace raises K by exactly 12, so PV_pP=PQ_p V_p Q_pP also on the output side. Then ∑Q_p≤(4/3)K because each occupied link costs at least 3 and touches at most four faces. Summing quadratic forms with ||V_p||≤2 gives ||PVP||≤(8/3)216. For the slope sum, ||[A,C]||_HS²=2Σ_(α>α′)(α−α′)²||P_α C P_α′||_HS²; using α−α′≤1152 gives a lower constant for the sum from the exact witness. Even with this uniform **block** constant, the full thermal coefficient still has 1/(N Z_N(0)) and the analytic neighborhoods may shrink with N. Thus the previous volume-uniform cooling law of locally tagged independent blocks does **not** follow when true faces cross the cut. This is a verified interacting benchmark, not a substitution of a global low-energy trace for a volume-uniform source estimate.
+
+[Exact replay](verify-wilson-crossing-face-bright-resonance-2026-12-21.mjs) passed 10,173 rational assertions checking the entire isolated energy shell, Haar weights, crossing detuning and return, connector parity and the normalized lower constant. The full graph argument is analytic; the fixture does not diagonalize the growing physical band. Next decisive test: in the genuine interacting geometry control the thermal weight of **locally populated** near-resonant configurations and common energies, or turn to the absolute vacuum signed shell. Maxwell, log-soft, retained exterior/neutral modes and physical normalization remain separate controls.
