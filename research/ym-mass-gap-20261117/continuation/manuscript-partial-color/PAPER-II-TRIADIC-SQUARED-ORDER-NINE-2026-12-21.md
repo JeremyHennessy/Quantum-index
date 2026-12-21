@@ -1,0 +1,42 @@
+# All fifteen triadic +2 matching-square directions have exact order nine
+
+Track B · additive Paper II · base 5647f675342d194a608244c736bb6e065c2f46cb. Let A=Z_(3), m=3^ℓ≥243, n=m+2, and N_(m,n) the six-carrier invariant bracket lattice modulo the sum of all fifteen **literal** powered-pair images. With Θ_m=Pf(([ij]^m))/27 as before, let S be the image of Θ_m R₂ in that quotient. Then
+
+    S ≅ (A/9)^15,
+
+with the fifteen matching squares Θ_m M_Q² as a free A/9 basis. In particular each has exact order nine. This does not assert a splitting in the full quotient, the full Smith form, or any assertion for m<243 or for the proportional residual. Physical obligations are unchanged.
+
+The [raw invariant-symbol ceiling](PAPER-II-TRIADIC-SQUARED-DERIVATIVE-CEILING-2026-12-21.md) is correct: the undivided constant-coefficient detector loses one digit. The new step is an **integral divided map on the invariant lattice and on every cut's mixed-degree invariant lattice**, although division by three would not be integral on the full ambient polynomial tensor. In modulus 81 we do not divide a residue by three.
+
+## 1. First ternary digit forces derivative divisibility on the inputs that matter
+
+Let U be an SL₂-invariant polynomial over A, with each local binary degree d_i≡2 mod 3. It may be mixed: in the cut application two labels have degree 2 and four have degree m+2. Let D be any equivariant constant-coefficient combination over A with exactly two derivatives in the variables at each site (including matching transvectants). Reduce mod 3, and write E=Σ_i x_i ∂_(y_i) for the unipotent infinitesimal action. The reduction of U lies in ker E, since invariance holds before reduction.
+
+On the full degree-d_i binary space over F₃, the ordered monomials indexed by y-exponent 3j, 3j+1, 3j+2 form consecutive length-three E_i chains: the coefficients of x_i ∂_(y_i) are 0,1,2, the latter two units. Because d_i≡2, no chain is truncated. For the tensor space with diagonal E this implies ker E=im E². To see freeness without any modular semisimplicity, choose one site and write its chains as a, E_1 a, E_1² a. For any vector-space basis v on the other sites the three tensors (E_1+E_rest)^k(a⊗v), k=0,1,2, are related to E_1^k a⊗v by a block-triangular matrix with identity diagonal (ordered by degree in E_1). They are a basis over F₃. In that basis E acts in full length-three chains because E³=0, by characteristic three and commutativity across sites.
+
+On a monomial x_i^a y_i^(d_i−a), a term ∂_(x_i)^δ∂_(y_i)^(2−δ), δ=0,1,2, can be nonzero mod 3 only if the two residues of the original exponents dominate δ and 2−δ, respectively. The residues sum to exactly 2: they are each in [0,2] and have sum congruent to 2. Hence they must equal the derivative counts. The resulting exponents are both multiples of three at every site. Consequently the **whole ambient image of D modulo 3** lies in ker E. As D commutes with E and U=E²V for some ambient V modulo 3, D U=E² D V=0 modulo 3. This proves coefficientwise divisibility, not just divisibility after pairing with an invariant symbol. The quotient D U/3 is invariant over A since it is invariant over Q and has A-integral coefficients. The same reasoning applies to every mixed tuple with residue 2. The analogous elementary length-p argument works for all residues p−1 at an odd prime p, but does not by itself give torsion at another prime.
+
+## 2. Verify all literal cuts after genuine division
+
+For a perfect matching P use D_P=∏_(ij∈P) Ω_ij²/2!, with Ω_ij the alternating two-site operator. These operators are equivariant over A, and the factorial denominators are units. Define T_P(U)=D_P(U)/3 on the invariant lattice by Section 1. For a literal cut [ij]^m U, Leibniz splits the no-hit term [ij]^m D_P U from terms with a factor m (differentiation of a power, even when several derivatives hit it). For the cut input U, the degrees at i,j are exactly 2 and all other degrees are m+2, so Section 1 also makes D_P U/3 integral. After dividing the Leibniz identity integrally, the first term is an ordinary equal-degree cut; all other coefficients are multiples of m/3, divisible by 81 for m≥243. The [unchanged equal-degree sparse dual ℓ_m](PAPER-II-TRIADIC-ALL-SCALE-CARTIER-DUAL-2026-12-20.md) therefore annihilates every literal cut after T_P, giving actual functionals N_(m,m+2)→A/81. This uses no saturation of the cut image.
+
+## 3. Detect the entire span, not just the named generators separately
+
+For m≥2187 every sampled t_i is divisible by m/9 and hence by 243. Expand D_P(Θ_m M_Q²) at each sample, working **modulo 243 before division**. As in the [matched-mask calculation](PAPER-II-TRIADIC-SQUARED-RESIDUAL-2026-12-20.md), mismatched low masks use a coefficient of Θ_m with an exponent not divisible by three (or outside range). The established distinct-block estimate puts its valuation at least ℓ−2≥5, so it is zero mod 243. For matching masks the falling factorials give the exact residual multipliers mod 243. Thus for the same integral coefficient weight list lifting ℓ_m, the pre-division evaluation equals η_m^lift G_(P,Q) mod 243, where η_m^lift lifts ℓ_m(Θ_m) mod 81 and G_(P,Q)=8·3^(number of alternating cycles). Because G/3 is integral, **after actual division** the mod-81 value is
+
+    ℓ_m(T_P(Θ_m M_Q²)) = η_m (G_(P,Q)/3) in A/81.
+
+The matrix G/3 is invertible mod 3 by the disjoint-matching adjacency calculation (on that reduction its square, up to units, is I+J with J²=0). It is therefore invertible mod 9. The scalar η_m has valuation two since 3η_m=54 mod 81, so division of the resulting values in 9A/81 by 9 identifies an invertible 15×15 pairing into A/9. This recovers a whole extra digit, not merely fifteen separate nonzero residues. The earlier integer cofactor identity kills every product by nine. Together with the already-proved matching-square A-basis of R₂, this proves exactly the stated S.
+
+For m=243 and 729 the simple modulus-243 mask discard is not justified. The exact replay below evaluates the complete masks instead. It computes each Pfaffian coefficient modulo 6561 **before** conversion to a Θ coefficient mod 243 (6561=27·243), keeps every signed derivative term, and acts on all 431 integral dual weights. The raw matrices have entries divisible by 27, and dividing those entries by 27 gives a matrix invertible modulo three for both scales, hence modulo nine. This is precisely the same A/9 pairing after the two honest integer divisions. The first symbolic scale 2187 is checked by both methods with exact equality mod 243 before division. A nonzero residue after multiplication by three follows, with no extrapolation from base-scale tests.
+
+## 4. Verification, attribution, and boundaries
+
+[Exact coefficient replay](../verify-paper-ii-triadic-squared-order-nine-2026-12-21.mjs) passed 669,655 assertions with ranks 15 at 243, 729, 2187. It independently forms the fifteen signed Pfaffian matchings, all derivative masks, binomial coefficients, and matrix ranks; it checks the full sample sums at the two exceptional scales. [Independent raising-chain replay](../verify-paper-ii-triangular-raising-division-2026-12-21.mjs) passed 3,804 checks, including mixed-degree tensor ranks and the exact Frobenius image condition. The analytic proof supplies the general integrality, full literal-cut descent, and scale extension.
+
+Run from the continuation directory:
+
+    node verify-paper-ii-triadic-squared-order-nine-2026-12-21.mjs manuscript-partial-color/PAPER-II-TRIADIC-SCALED-DUALS-2026-12-20.json
+    node verify-paper-ii-triangular-raising-division-2026-12-21.mjs
+
+The previously audited [Olver transvectants](https://www.cambridge.org/core/books/abs/classical-invariant-theory/transvectants/F2AEF478F284CE3C389DF7AC2BC4BB14) supply the ordinary operators, and [Howard–Millson–Snowden–Vakil](https://arxiv.org/abs/0909.3230) covers classical bracket straightening and invariant relations. The elementary modular raising calculation is not asserted as a new representation-theoretic principle. The new scoped result here is that division descends over the original unsaturated cuts and closes the exact order distribution in this span. No external refereeing or global priority certification is claimed; frozen manuscript and readiness B remain unchanged. Next meaningful Track B test: whether the quotient-level divided mechanism survives n=m+m/9, where the local low digits differ.

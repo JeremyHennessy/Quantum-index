@@ -1,20 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T01:00:54.205Z",
-  "finished_utc": "2026-12-21T01:03:06.091Z",
-  "base_commit": "81559ce665967fd8639f775e03b50174133f341d",
-  "disposition": "falsified",
-  "priority": "C/D1: test exact finite source verification as evidence for retained infrared weight",
-  "summary": "Two positive relativistic conserved-tensor models agree on arbitrary finite eligible exact positive-time checks and the weaker Ward budget, with arbitrarily close off-contact covariances, but have opposite inverse-5/2 mass-square moments.",
-  "verification": "Analytic Gram compensation, explicit reflection-positive scalar mixture and conserved differential mark, sharp logarithmic long-distance trace, and 5460 exact rational fixture assertions. Non-Wilson control only.",
+  "started_utc": "2026-12-21T01:14:26.668Z",
+  "finished_utc": "2026-12-21T01:18:04.236Z",
+  "base_commit": "5647f675342d194a608244c736bb6e065c2f46cb",
+  "disposition": "advance",
+  "priority": "Track B Paper II: determine the actual +2 order-nine distribution",
+  "summary": "All fifteen matching-square directions form (A/9)^15 in the original literal six-carrier quotient for every triadic m≥243. An integral divided derivative on invariant and mixed-cut lattices recovers the lost digit.",
+  "verification": "Self-contained modular raising and descent proof; exact exceptional-scale arithmetic and independent rank checks (673459 assertions total). No global novelty or external review claim.",
   "blockers": [
-    "An interacting Wilson-specific uniformly weighted estimate on the unchanged retained low-energy signal remains open",
-    "A conserved improvement tensor is not the physical stress tensor; no Wilson counterexample or threshold is implied"
+    "Full quotient splitting/Smith form and proportional residual remain open",
+    "No advancement of the physical stress inverse moment or mass gap"
   ],
-  "next_step": "Pivot from finite diagnostic and transport accuracy to the first genuine interacting infinite-scale signed shell bound or a physical coupled propagation estimate.",
+  "next_step": "Return to Track A physical low-shell weight; later test proportional residual using quotient-level division rather than more constant-symbol detectors.",
   "evidence_paths": [
-    "continuation/2026-12-21-positive-time-finite-audit-hidden-trace.md",
-    "continuation/verify-positive-time-finite-audit-hidden-trace-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-TRIADIC-SQUARED-ORDER-NINE-2026-12-21.md",
+    "continuation/verify-paper-ii-triadic-squared-order-nine-2026-12-21.mjs",
+    "continuation/verify-paper-ii-triangular-raising-division-2026-12-21.mjs"
   ]
 }
