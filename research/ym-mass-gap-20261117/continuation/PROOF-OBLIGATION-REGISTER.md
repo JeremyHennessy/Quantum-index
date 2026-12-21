@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 gapped crossover control:** [Massive Proca cone](2026-12-21-proca-microscopic-cone-crossover.md) matches the exact signed Maxwell logarithm through radius \(R\) with weighted error \(O((amR)^2)\) while \(amR\le1\), despite a \(2m\) vacuum score threshold. Its crossover is at fixed physical inverse mass. This rules out inferring an infrared threshold or its absence from the shrinking cone; fixed physical interacting source control remains unpaid.
+
 **Current C/D1 actual microscopic crossover:** [Signed Wilson cone logarithm](2026-12-21-wilson-signed-microscopic-cone-log.md) proves a positive Maxwell coefficient for the unchanged thermal plaquette stencil on a growing cone in the original compact law with both exterior covariance terms included. Its radius shrinks physically; the held-open issue is a genuinely interacting improvement outside that cone.
 
 **Current Track B1 all-cut measurement scope:** [All proper-cut marginals](manuscript-partial-color/PAPER-I-ALL-PROPER-CUT-MARGINALS-PRIORITY-2026-12-21.md) do not determine the simultaneous survivor on four exact latticed singlet fibres. Universal second-moment Gauss identity and nonzero restriction minors certify the difference, even for permutation-invariant states with identical two-carrier reductions. The interacting transfer novelty remains open.
