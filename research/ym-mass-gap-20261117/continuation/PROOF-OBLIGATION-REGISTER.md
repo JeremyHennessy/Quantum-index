@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current A3/D1 rare mixed response:** [Two-sided Wilson susceptibility window](2026-12-21-wilson-rare-signed-susceptibility-window.md) pays the absolute rare/ordinary signed cross form averaged over actual perturbed vacua, in inverse first down to zero. Rarity and averaging do not control a pointwise susceptibility spike at the original coupling or pay inverse fifth.
+
 **Current Track B proportional scope:** [Divided matching maps and depth obstruction](manuscript-partial-color/PAPER-II-PROPORTIONAL-DIVIDED-DETECTOR-DEPTH-2026-12-21.md) proves genuine mixed literal-cut descent modulo nine. At ternary depth seven and above the map kills the threefold targets already modulo 81 before any dual pairing. Actual proportional order nine remains unresolved.
 
 **Current A1/D1 spatial falsification:** [Integrated Maxwell spatial tail](2026-12-21-maxwell-integrated-spatial-tail.md) gives the same positive inverse-cubic coefficient with sharp energy and positive-time cutoffs. The unchanged full signed sum still incurs a constant cost on each large spatial annulus. The conditional Euclidean radial criterion does not supply an interacting Wilson decay gain.

@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T04:30:23.459Z",
-  "finished_utc": "2026-12-21T04:35:50.007Z",
-  "base_commit": "de834663e73464ec043e35f56a940496b9095a3e",
+  "started_utc": "2026-12-21T04:45:46.121Z",
+  "finished_utc": "2026-12-21T04:48:29.552Z",
+  "base_commit": "6cf9445533c8296c0571780da2497bd315ac3ed0",
   "disposition": "advance",
-  "priority": "Track B Paper II: genuine divided maps on the literal proportional residual quotient",
-  "summary": "Legendre-normalized matching maps are integral after one further division and descend on actual literal cuts modulo nine. Every such map kills the threefold targets modulo 81 at depth seven and above, so the former equal-degree pairing cannot establish proportional order nine.",
-  "verification": "Analytic modular raising-chain, mixed Hasse cut and full coefficient-filtration proofs; 5900 independent arithmetic checks. No decision on true target order, no physical gain and no external priority claim.",
+  "priority": "Track A A3/D1: actual signed rare/ordinary susceptibility across a two-sided Wilson window",
+  "summary": "Uniform actual vacuum rarity survives both signs of a fixed local perturbation and pays the absolute connected signed rare/ordinary cross form in a parameter-averaged inverse-first norm. It also controls an endpoint energy derivative comparison; it does not control the spectral response at the undeformed coupling.",
+  "verification": "Analytic local fibre, heat-weight and physical susceptibility proof; 19236 exact arithmetic checks including the thin-spike positive-transfer countertest.",
   "blockers": [
-    "Actual proportional quotient order unresolved",
-    "Matching divided maps lose precision and target at high depth",
-    "Manuscript originality and independent external review remain open"
+    "No pointwise infrared estimate on the unmodified Wilson vacuum",
+    "First inverse moment is weaker than the first missing inverse fifth",
+    "Exterior coherent dynamics and physical refinement remain unpaid"
   ],
-  "next_step": "Pivot to a genuine noncoarse full quotient dual or a different quotient operation; resume Track A unchanged Wilson source next.",
+  "next_step": "Address pointwise Wilson low energy using a different dynamical mechanism; rare deformations alone admit susceptibility concentration.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-PROPORTIONAL-DIVIDED-DETECTOR-DEPTH-2026-12-21.md",
-    "continuation/verify-paper-ii-proportional-divided-detector-depth-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-rare-signed-susceptibility-window.md",
+    "continuation/verify-wilson-rare-signed-susceptibility-window-2026-12-21.mjs"
   ]
 }
