@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T05:44:59.105Z",
-  "finished_utc": "2026-12-21T05:48:14.298Z",
-  "base_commit": "acfe89068debca266850210a071992c52c019c54",
-  "disposition": "falsified",
-  "priority": "Track A A3/D1: non-frame obstruction to unconditioned neutral seam exchange",
-  "summary": "An original Gibbs plaquette reading makes strict slab swaps asymptotically lose overlap in the full interacting Wilson Hamiltonian at fixed spatial regulator. Exact transverse Maxwell overlap vanishes even when only one physical mode is swapped, with a sharp rotation scale. This rejects the comparison mechanism, not the mass gap.",
-  "verification": "Thermal spectral convexity and exact local form commutator, compact Haar marginal bound; independent integer determinant and finite refinement replay (1,682,526 assertions, 546 finite parameter settings, 300 numerical scaling checks).",
+  "started_utc": "2026-12-21T05:59:44.639Z",
+  "finished_utc": "2026-12-21T06:02:31.226Z",
+  "base_commit": "081499275c5f970244c3339bf10d48e06c481b5c",
+  "disposition": "advance",
+  "priority": "Track B1: exact original-period soft proper-color density threshold and theorem-level priority",
+  "summary": "Extended the exact interacting Wilson partial-color deletion to weighted thresholds of local averages of incompatible cutoff tests, with the original kinetic midpoint and all paid signed windows intact. Published conditional-moment Chernoff, magnetic-site probabilities and whole-window high-electric bounds are prior; priority of the interacting midpoint estimate is not settled.",
+  "verification": "Analytic positive product expansion and norm congruences; 3292 independent finite noncommuting, Schatten, threshold, and support assertions. Examined primary theorem/equation references and preserved the frozen manuscript.",
   "blockers": [
-    "No bound for the genuine stitched or retained-value covariance",
-    "Original isotropic interacting continuum stress inverse fifth and dense threshold are open"
+    "No novelty certificate for the interacting Wilson midpoint input",
+    "No low-energy tail or continuum consequence for the original signed stress"
   ],
-  "next_step": "Use actual neutral conditional innovations or a signed connected estimate without an unconditioned slab swap; continue Track B interacting proper-color priority comparison.",
+  "next_step": "Return to Track A ordinary neutral covariance with a conditioned or source-weighted stitch; for Track B seek nearest prior interacting original-clock low-color joint upper estimates, not another abstract operator corollary.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-neutral-seam-overlap.md",
-    "continuation/verify-wilson-neutral-seam-overlap-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SOFT-DENSITY-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-soft-density-2026-12-21.mjs"
   ]
 }
