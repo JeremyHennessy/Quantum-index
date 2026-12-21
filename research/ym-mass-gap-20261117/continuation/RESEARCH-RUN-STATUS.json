@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T17:30:24.407Z",
-  "finished_utc": "2026-12-21T17:34:00.895Z",
-  "base_commit": "1cca4cee06455ab8f5abc5bbcc2ba07e36d3d3c4",
+  "started_utc": "2026-12-21T17:44:57.274Z",
+  "finished_utc": "2026-12-21T17:46:26.951Z",
+  "base_commit": "b5f8ea4f41f2c447a63d2a9b4e59d7c9ea3401d2",
   "disposition": "advance",
-  "priority": "A2 — Actual interacting periodic plaquette band and exact signed-source cancellation",
-  "summary": "Derived the full first physical plaquette-band magnetic adjacency, even-coupling fourth-order stress bound, and exact darkness of the split zero-state-momentum singlet/doublet.",
-  "verification": "1,620,030 exact combinatorial and rational checks; analytic SU(2) Haar and equivariant Kato proof. Not external refereeing.",
+  "priority": "A2 — Repeated physical first-band slopes at all momenta",
+  "summary": "Classified every repeated second-order slope in the genuine compact Wilson first plaquette band; each is exactly stationary or scalar-dark, yielding a fixed-volume bound on the full within-band dissipative inverse fifth.",
+  "verification": "Analytic Fourier incidence, cubic little-group representations and equivariant transport; 393,048 fixture assertions including exact matrix and phase checks. Internal only.",
   "blockers": [
-    "Other same-transfer-momentum channels, repeated second-order groups and high common energies remain unpaid.",
-    "The expansion is fixed-volume strong-electric; no physical weak-bare path or dense gap follows."
+    "Symmetry-allowed slope differences shrink as L^-1; no uniform source numerator bound was established.",
+    "Other original thermal bands, physical refinement, neutral source weight and the full inverse-5/2 moment remain open."
   ],
-  "next_step": "Determine whether the even-coupling signed-stress improvement survives at nonzero state momenta with repeated slopes and under volume control; do not extrapolate the exact dark subspace.",
+  "next_step": "Pivot from repeated strong-electric band refinements to the unchanged fixed-physical weak-bare retained neutral source, keeping the finite-band theorem as an exact benchmark.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-periodic-first-plaquette-band-stress.md",
-    "continuation/verify-wilson-periodic-first-plaquette-band-stress-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-first-band-all-momentum-selection.md",
+    "continuation/verify-wilson-first-band-all-momentum-selection-2026-12-21.mjs"
   ]
 }

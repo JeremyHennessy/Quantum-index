@@ -1,0 +1,36 @@
+# Every repeated first-plaquette slope is scalar-dark or exactly stationary
+
+December 21 UTC · Track A, A2/C/D1. Same genuine compact SU(2) Wilson Hamiltonian, even spatial periodic side \(L\ge6\), fixed finite volume, continuous time, and physical Gauss sector as the [first-band calculation](2026-12-21-wilson-periodic-first-plaquette-band-stress.md). No high common energies outside this band are estimated here. The term “first band” means the full continuation of the bare kinetic eigenvalue 12, not an independently truncated dynamics.
+
+**Result.** At every state momentum, equal second-order slopes in this band either remain exactly degenerate or belong to exact inequivalent symmetry sectors and cannot carry homogeneous scalar stress between them. Thus all positive physical frequency pairs wholly inside the first band with nonzero scalar weight have a nonzero order-\(g^2\) splitting. At fixed torus and original period the first-band dissipative inverse-fifth moment stays bounded as \(g\to0\). This removes the repeated-slope hole in the previous restricted calculation. It does not yield a volume-uniform bound, the full thermal moment, or a weak-bare physical gap.
+
+## Actual momentum symbol
+
+Use the face-normal index \(i=1,2,3\) and Fourier phases at the plaquette centers \(x+(\mathbf 1-e_i)/2\). In the unsigned edge–face incidence matrix, an oriented edge of type \(i\) and a face of normal \(j\ne i\) meet at two displacements \(\pm e_\ell/2\), where \(\ell\) is the remaining axis. Edges of type \(i=j\) do not lie in that face. Thus the Hermitian face adjacency symbol is \(M(k)^2-4I\), where, writing \(c_j=2\cos(k_j/2)\) with representatives \(-\pi<k_j\le\pi\),
+\[
+M(k)=
+\begin{pmatrix}0&c_3&c_2\\ c_3&0&c_1\\c_2&c_1&0\end{pmatrix}.
+\]
+The diagonal subtraction is four because a face has four edges; any two different faces share at most one edge. The exact slope matrix \(C(k)\) is the previously verified scalar plus \(-[M(k)^2-4I]/84\). All \(c_j\) are nonnegative.
+
+## Exhaustion of slope degeneracies and their exact resolution
+
+The characteristic polynomial of \(M\) is \(x^3-Sx-2p\), where \(S=c_1^2+c_2^2+c_3^2\), \(p=c_1c_2c_3\). Its discriminant is \(4(S^3-27p^2)\); equality holds only when the three squares are equal, by arithmetic–geometric mean. A pair of opposite nonzero eigenvalues instead forces the third eigenvalue to be zero by the trace, hence \(p=0\). The following cases exhaust repetitions of the squared eigenvalues.
+
+* **Interior, equal cosines.** All \(|k_j|\) are equal. Coordinate reflections reduce to the common nonnegative \(k_j\) without crossing a Brillouin face. At that momentum the coordinate permutations act as the ordinary three-axis permutation representation on the exact face-centered Bloch carriers, because an unoriented SU(2) fundamental trace equals its reversed trace. Its trivial line and irreducible standard doublet have squared eigenvalues \(4c^2\) and \(c^2\), respectively. The entire interacting band retains these two irreducibles; in particular the doublet remains exactly degenerate. The homogeneous scalar is dark between the irreducibles, even if their energies were to coincide.
+* **Boundary with exactly one \(c_j=0\).** The reflection about axis \(j\) (sending \(x_j\) to \(-x_j\)) preserves the momentum because \(k_j=\pi\) modulo \(2\pi\). Its phase is \(+1\) for face normal \(j\) and \(-1\) on the other two orientations: the representative momentum winds by \(2\pi\) on sites with half-integer face coordinate, not on integer face coordinates. \(M^2\) on the \(+1\) line equals \(S\); on the \(-1\) plane it is the real rank-one outer product of the other two edge-incidence coefficients, with eigenvalues \(S,0\). Hence the equal slopes lie in different reflection sectors and are exactly dark, even if higher coefficients split their energies. Within the negative plane the slopes are distinct.
+* **Two or three \(c_j=0\).** For two such axes the two commuting axial reflections have distinct joint characters on all three orientations: normal to either reflected axis gives one plus sign, while the remaining orientation gets two minus signs. This is enough to force every off-diagonal pair dark irrespective of the slopes. The same argument applies with three such axes. The case \(M=0\) presents no exception.
+
+All these are symmetries of the original compact Hamiltonian and original stress, not auxiliary electric labels. Translations, reflections and coordinate permutations commute with the isolated spectral projection and its parallel transport because the latter solves the unique commutator ODE; see [Kato, Ch. II §4](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf#page=122). Thus the characters/irreducibles on the bare band prove statements for its actual moving copy. The homogeneous stress has zero transfer momentum, so cross-momentum matrix elements do not add missing pairs.
+
+## Inverse-fifth consequence and its quantitative boundary
+
+The actual transported normalized source on all off-diagonal energy pairs is \(-2gA'(g)/\sqrt{L^3}\). As previously proved, subtraction of the stationary \(4(A(g)-12I)\) in \(2gA'\) leaves \(4g^4D+O(g^6)\), using evenness under the genuine link-center change of variables. For distinct slopes, amplitude is \(O(g^4)\), positive physical frequency is comparable to \(g^2\), and the difference of the original Gibbs weights is \(O(\omega)\). Therefore \((p_\alpha-p_\gamma)|S_{\alpha\gamma}|^2/\omega^5=O(1)\) for the finite sum inside this first band. Both equal-slope possibilities above contribute identically zero at positive frequency. This does not extend to the forward measure without the Gibbs difference or to other clusters.
+
+The slope comparisons are not volume uniform even in a symmetry-allowed block. At \(k=(\pi-2\pi/L,0,0)\), the \(y,z\) swap leaves a two-dimensional even subspace. There \(M\) has matrix \(\left(\begin{smallmatrix}0&2\sqrt2\\2\sqrt2&c_1\end{smallmatrix}\right)\), so the slope difference of the two even states is
+\[
+ \frac{c_1\sqrt{c_1^2+32}}{84},\qquad c_1=2\sin(\pi/L).
+\]
+This is of order \(L^{-1}\). Both states have the same character under the entire momentum stabilizer in the cubic point group at this sequence: the only free actions on the transverse coordinates are sign changes and interchange, and both even states are fixed by them. Exactly at \(k_1=\pi\) they instead have different axial reflection signs. This does not show positive stress weight near the boundary; it shows that selection rules or a uniform slope denominator alone cannot control it. The fitting near-boundary source numerator, high common energies, fixed-physical refinement and the unchanged interacting neutral source are unpaid. Pivot from this restricted regime rather than extrapolate it; Maxwell, gapped thermal soft transitions and hidden-state controls remain applicable to the actual infrared objective.
+
+[Replay](verify-wilson-first-band-all-momentum-selection-2026-12-21.mjs): 393,048 assertions, including exact face displacement convolution, exact half-site reflection phase parity, integer matrix identities and a numerical slope trend check. Slot classification, original-operator equivariance and the physical source estimate are analytic; this is internal verification, not external refereeing or a novelty claim.
