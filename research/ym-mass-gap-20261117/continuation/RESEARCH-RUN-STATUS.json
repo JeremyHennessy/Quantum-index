@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T10:44:35.787Z",
-  "finished_utc": "2026-12-21T10:46:17.914Z",
-  "base_commit": "ed5d832b2219204b13cc4e61f1e2995be0f9393a",
+  "started_utc": "2026-12-21T11:00:32.613Z",
+  "finished_utc": "2026-12-21T11:02:51.430Z",
+  "base_commit": "6629c7548d31c740855d9807a970bb9973e39fdb",
   "disposition": "falsified",
-  "priority": "Track A C/D1: all-common-energy neutral stress normalization",
-  "summary": "For the interacting quartic constant-mode model, detailed balance and the exact double clock control every positive energy difference at finite temperature, including excited near-degeneracies. The scaled inverse fifth still grows like g^-2 when cold, from the vacuum itself.",
-  "verification": "Exact spectral/logarithmic-mean proof and weighted heat-trace estimates; 23,205 exact arithmetic assertions; published leading model credited.",
+  "priority": "Track A C/D1: actual compact Wilson coherent endpoint comparison",
+  "summary": "The exact even-center Wilson step has exponentially small cross affinity on a coherent curvature family whose links tend to identity and whose plaquette action is O(beta^-1). Spanning-tree entropy matching costs only one root factor; worst-endpoint projective contraction cannot be uniform.",
+  "verification": "Exact quaternion plaquette debit, Haar cap/tree integration and positive-kernel cross ratio; 43,960 floating-point algebra assertions with all eight flat center twists.",
   "blockers": [
-    "No full original Wilson source-to-clock or physical normalization comparison; no continuum, gap, or forward-measure inference."
+    "No original stress overlap or probability bound for the coherent endpoints, no nonlocal source-weighted decay, and no positive physical gap implication."
   ],
-  "next_step": "Pivot from reduced-model clock identities to an original compact Wilson estimate of the complete, jointly retained signed stress or the residual of a rigorously justified clock.",
+  "next_step": "Abandon worst-endpoint comparison and estimate the same quotient with the actual normalized stress weight or prove negligible influence of coherent atypical endpoint families.",
   "evidence_paths": [
-    "continuation/2026-12-21-quartic-neutral-thermal-clock.md",
-    "continuation/verify-quartic-neutral-thermal-clock-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-coherent-curvature-projective-debit.md",
+    "continuation/verify-wilson-coherent-curvature-projective-debit-2026-12-21.mjs"
   ]
 }
