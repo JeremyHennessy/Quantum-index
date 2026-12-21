@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T22:15:04.904Z",
-  "finished_utc": "2026-12-21T22:16:36.380Z",
-  "base_commit": "c8d5de41e933a11701b78cdcf184aae3e63dbdec",
+  "started_utc": "2026-12-21T22:30:32.999Z",
+  "finished_utc": "2026-12-21T22:31:47.784Z",
+  "base_commit": "eab9e6e345b3e910a97489a28173f574addc217a",
   "disposition": "advance",
-  "priority": "A1/A3 — Separate the true static pressure from a finite temporal Wilson pulse",
-  "summary": "A homogeneous finite pulse factors into exact original-period mean pressure and a controlled temporal residual; its sharp uniform quadratic primitive coefficient on the unchanged physical rest source is exactly the f-sum.",
-  "verification": "Original Gauss-sector propagated similarity and KMS/Parseval calculation; 204220 exact fixture checks. Internal only.",
+  "priority": "A1/A3 — Test if spatially supported deformations retain the exact original rest source",
+  "summary": "The exact spectrum-level mixed spatial calibration retains rest at every positive difference; any patch-only reconstruction must price its spatial mean and coherent volume. The actual support certificate retains that cost.",
+  "verification": "Original Gauss-sector translation projection and native patch support counting; 268736 exact Cauchy/cyclic/circulant checks and a gapped-vacuum thermal control. Internal only.",
   "blockers": [
-    "Nonlinear pulse control alone gives no bound on the unchanged inverse-fifth or physical spectral threshold."
+    "No actual bound on the mixed global-leg soft response, inverse moment or physical gap."
   ],
-  "next_step": "Stop optimizing uniform primitive budgets; pursue a Wilson-specific physical soft-weight estimate beyond nonzero-harmonic errors.",
+  "next_step": "Stop reshaping local support alone; test a genuine ambient soft-weight estimate or resume substantive scoped manuscript attribution.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-finite-pulse-mean-separation.md",
-    "continuation/verify-wilson-finite-pulse-mean-separation-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-spatial-patch-rest-calibration.md",
+    "continuation/verify-wilson-spatial-patch-rest-calibration-2026-12-21.mjs"
   ]
 }
