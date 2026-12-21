@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T04:00:47.934Z",
-  "finished_utc": "2026-12-21T04:02:59.940Z",
-  "base_commit": "66868e3af1f2fcb2e85f50ec5a1838493ea21633",
+  "started_utc": "2026-12-21T04:15:39.355Z",
+  "finished_utc": "2026-12-21T04:17:32.437Z",
+  "base_commit": "168fcd9e3ca77ee0e125373b26ebfd4b9c5bbf54",
   "disposition": "falsified",
-  "priority": "Track A A1/D1: price the entire proposed finite scalar clock-correction mechanism",
-  "summary": "Exact same-pair Maxwell reduction plus orthogonal-polynomial evaluation gives a uniform sharp correction-order rate and a necessary logarithmic degree budget for the modified vacuum dyadic sum. Fixed-order correction cannot certify unchanged source decay.",
-  "verification": "Actual original Maxwell clock; uniform vacuum/thermal normalized shell-density comparison; analytic Legendre reproducing kernel and 6121 exact rational witness checks.",
+  "priority": "Track A A1/D1: integrated signed spatial cancellation of the unchanged scalar",
+  "summary": "The exact Maxwell inverse-fifth spatial response has the same positive inverse-cubic tail with sharp and shifted time cutoffs; every large dyadic spatial annulus retains a nonzero cost.",
+  "verification": "Independent radial Fourier and positive-time derivations with matching coefficients and 267 numerical quadrature and normalization checks; conditional radial criterion keeps full continuum scalar normalization.",
   "blockers": [
-    "A gapless comparator can pass a sufficiently retuned source test; no unchanged native Wilson bound supplied",
-    "The near-zero physical Wilson vacuum response and common dense gap remain unpaid"
+    "No strict interacting decay gain on the original normalized Wilson observable",
+    "Rotational scalar continuum reconstruction, exterior means, and physical limit control still required"
   ],
-  "next_step": "Seek genuinely interacting connected cancellation in the ordinary-field signed vacuum source without a shell-dependent mark; do not add clock directions.",
+  "next_step": "Pivot from Maxwell cancellation variants to an actual finite-regulator Wilson estimate on the joint ordinary-field source and retained collar, or Track B priority if no decisive new premise.",
   "evidence_paths": [
-    "continuation/2026-12-21-maxwell-clock-tower-annular-cost.md",
-    "continuation/verify-maxwell-clock-tower-annular-cost-2026-12-21.mjs"
+    "continuation/2026-12-21-maxwell-integrated-spatial-tail.md",
+    "continuation/verify-maxwell-integrated-spatial-tail-2026-12-21.mjs"
   ]
 }

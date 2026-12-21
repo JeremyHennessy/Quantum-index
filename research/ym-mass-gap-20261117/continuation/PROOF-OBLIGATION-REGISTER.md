@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current A1/D1 spatial falsification:** [Integrated Maxwell spatial tail](2026-12-21-maxwell-integrated-spatial-tail.md) gives the same positive inverse-cubic coefficient with sharp energy and positive-time cutoffs. The unchanged full signed sum still incurs a constant cost on each large spatial annulus. The conditional Euclidean radial criterion does not supply an interacting Wilson decay gain.
+
 **Current A1/D1 falsification:** [Entire Maxwell clock-tower cost](2026-12-21-maxwell-clock-tower-annular-cost.md) proves the optimal annular residual decays geometrically in correction order with exact exterior-chart base approaching 3. No fixed order clears the gapless inverse fifth; a growing shell-adaptive tower and divergent coefficients can only repair a modified scalar, not the unchanged source.
 
 **Current C/D1 cold vacuum:** [Vacuum and arbitrarily cold algebraic bands](2026-12-21-wilson-cold-vacuum-algebraic-bands.md) removes the upper limit on B and reaches the actual ordered Hamiltonian ground state for each fixed algebraic frequency band, still uniformly in volume. The absolute continuum vacuum and the uncovered near-zero interval are not controlled.
