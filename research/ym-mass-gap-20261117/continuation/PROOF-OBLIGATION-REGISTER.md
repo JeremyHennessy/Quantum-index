@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 interacting thermal control:** [Quartic neutral thermal clock](2026-12-21-quartic-neutral-thermal-clock.md) pays every dissipative positive difference in the interacting reduced model via detailed balance, including excited near-degeneracies. With the same volume normalization the cold inverse fifth still scales as g⁻² from the true vacuum. The actual Wilson source/clock residual and calibration remain open.
+
 **Current C/D1 non-Gaussian collective control:** [Quartic neutral stress](2026-12-21-quartic-neutral-stress-scaling.md) gives the exact signed-source double-commutator and inverse fifth proportional to g⁻² under homogeneous volume normalization, despite a positive fixed-model gap and vanishing ordinary source mass. No full Wilson projection is asserted; an actual source-weighted comparison is still needed.
 
 **Current C/D1 original-period thermal transport:** [Closed spin path bound](2026-12-21-wilson-closed-thermal-spin-path.md) pays a uniform-in-exterior-volume fixed-patch factorial thermal tail at fixed β,N and bounds the original-frequency deletion error for bounded local insertions at all common energies with one cutoff. The unchanged retained scalar, growing-period constants, extensive normalized source and physical refinement remain open.
