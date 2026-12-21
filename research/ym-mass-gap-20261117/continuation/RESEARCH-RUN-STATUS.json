@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T10:15:35.403Z",
-  "finished_utc": "2026-12-21T10:18:05.491Z",
-  "base_commit": "392c3aeb600c99ba3648c263e4d5cea6c116ddf7",
-  "disposition": "advance",
-  "priority": "Track A C/D1: all-common-energy original-isotropic thermal spin/source debit",
-  "summary": "Closed Wilson spin paths and gauge-positive exterior normalization bound fixed-patch thermal high-label occupation by exp(−2n log n+O(n)) at original periods N≥2, uniformly in exterior volume for fixed regulators. A single cutoff pays the local original-frequency source error across all common energies.",
-  "verification": "Exact original transfer polar/Dyson and twisted Gauss trace derivations; 17471 bounded exact integer-path and finite matrix checks; independent physical normalization review.",
+  "started_utc": "2026-12-21T10:30:25.971Z",
+  "finished_utc": "2026-12-21T10:32:34.544Z",
+  "base_commit": "95319292c5b959ef425589d1cf4b7b39cbfa4b2e",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: interacting collective neutral source control",
+  "summary": "In the established confining nonabelian constant-mode Hamiltonian, the literal centered electric-minus-magnetic source equals minus the squared physical clock applied to the centered radius, divided by 12a. Its volume-normalized inverse fifth grows exactly like g^-2 despite vanishing ordinary weight at fixed volume.",
+  "verification": "Exact dilation, operator-domain and double-commutator derivation; 660 symbolic assertions on 220 independent polynomial inputs; prior small-box dynamics attributed.",
   "blockers": [
-    "Constants depend on β, N and patch; no complete extensive normalized source, physical-scale retained neutral bound or mass-gap result."
+    "No relative projection or calibration from the original full Wilson stress source to this model; no original-period or continuum spectral claim."
   ],
-  "next_step": "Use the original-period fixed-cut transport only to remove the demonstrably small high-spin leg; tackle the intact doubly retained normalized source, not cutoff sharpening.",
+  "next_step": "Require a Wilson-specific physically normalized projection/cancellation controlling nonconstant modes, not spectral confinement or a fixed reduced gap alone.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-closed-thermal-spin-path.md",
-    "continuation/verify-wilson-closed-thermal-spin-path-2026-12-21.mjs"
+    "continuation/2026-12-21-quartic-neutral-stress-scaling.md",
+    "continuation/verify-quartic-neutral-stress-scaling-2026-12-21.mjs"
   ]
 }

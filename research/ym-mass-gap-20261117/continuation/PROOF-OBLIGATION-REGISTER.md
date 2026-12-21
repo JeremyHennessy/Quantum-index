@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current C/D1 non-Gaussian collective control:** [Quartic neutral stress](2026-12-21-quartic-neutral-stress-scaling.md) gives the exact signed-source double-commutator and inverse fifth proportional to g⁻² under homogeneous volume normalization, despite a positive fixed-model gap and vanishing ordinary source mass. No full Wilson projection is asserted; an actual source-weighted comparison is still needed.
+
 **Current C/D1 original-period thermal transport:** [Closed spin path bound](2026-12-21-wilson-closed-thermal-spin-path.md) pays a uniform-in-exterior-volume fixed-patch factorial thermal tail at fixed β,N and bounds the original-frequency deletion error for bounded local insertions at all common energies with one cutoff. The unchanged retained scalar, growing-period constants, extensive normalized source and physical refinement remain open.
 
 **Current Track B1 mixed-basis limitation:** [Open angular versus native singleton cutoff](manuscript-partial-color/PAPER-I-OPEN-ANGULAR-NATIVE-COLOUR-2026-12-21.md) compares the exact published one-plaquette Hamiltonian and proves the true soft weight is of order g³ times cutoff dimension while angular ℓ=0 has unit weight. Prior radial reduction credited; no same-period isotropic or originality closure.
