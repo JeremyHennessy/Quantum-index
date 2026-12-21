@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current B1 whole-window priority:** [Exact high proper-color Hamiltonian comparison](manuscript-partial-color/PAPER-I-HAMILTONIAN-PROPER-COLOR-WHOLE-WINDOW-2026-12-21.md) adapts Liang–Qian's excision and Sylvester argument to the actual SU(2) single-star cut using Gauss-balanced Casimir and one-step fundamental fusion. Credit whole-window containment and Ritz methodology; low-color original isotropic midpoint and signed Gibbs priority remain unresolved. Readiness B.
+
 **Current C/D1 fixed-physical block readout:** [Positive two-leg estimate](2026-12-21-wilson-positive-two-leg-block-stress.md) keeps the original Gibbs state. The [boundary-action debit](2026-12-21-wilson-purified-cut-boundary-debit.md) controls the auxiliary clock, and the [native boundary-charge sum rule](2026-12-21-wilson-doubled-boundary-charge-fsum.md) pays squared copy-to-copy label mismatch from actual mixed plaquettes. Neither pays matched neutral stress, and individual charge cross terms are signed. A physically normalized interior estimate is still missing.
 
 **Current C/D1 full-source thermal spatial exterior:** [Local fourth-moment retarded cone](2026-12-21-wilson-full-source-local-moment-retarded-cone.md) replaces the previous total-energy electric prefactor with true local Gibbs moments. The actual full signed Hamiltonian source has a volume-uniform outside-cone bound at fixed physical resolution, with all weights present. This does not control the inside connected low-frequency signal or finite-step continuum.

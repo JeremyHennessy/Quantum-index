@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T17:44:57.274Z",
-  "finished_utc": "2026-12-21T17:46:26.951Z",
-  "base_commit": "b5f8ea4f41f2c447a63d2a9b4e59d7c9ea3401d2",
+  "started_utc": "2026-12-21T18:00:16.936Z",
+  "finished_utc": "2026-12-21T18:02:02.413Z",
+  "base_commit": "b8a73d621dc33580dc6237adaefd1d52165ee5a1",
   "disposition": "advance",
-  "priority": "A2 — Repeated physical first-band slopes at all momenta",
-  "summary": "Classified every repeated second-order slope in the genuine compact Wilson first plaquette band; each is exactly stationary or scalar-dark, yielding a fixed-volume bound on the full within-band dissipative inverse fifth.",
-  "verification": "Analytic Fourier incidence, cubic little-group representations and equivariant transport; 393,048 fixture assertions including exact matrix and phase checks. Internal only.",
+  "priority": "B1 — Originality of whole-window preservation versus prior flux truncation",
+  "summary": "Adapted the prior subsystem/Sylvester technique to high proper-color deletion in the actual SU(2) Wilson spatial Hamiltonian. Generic whole-window preservation is not the novelty; low proper color at the original isotropic midpoint remains distinct.",
+  "verification": "Reviewed Liang–Qian v3 Theorem 1 and Corollary 1, including the proof mechanism; analytic non-Abelian cut comparison, 740,114 exact fixture checks; internal only.",
   "blockers": [
-    "Symmetry-allowed slope differences shrink as L^-1; no uniform source numerator bound was established.",
-    "Other original thermal bands, physical refinement, neutral source weight and the full inverse-5/2 moment remain open."
+    "No low proper-color original-step estimate follows; no signed original-period result, physical refinement or scientific priority conclusion.",
+    "Manuscript readiness B and full stress moment remain open."
   ],
-  "next_step": "Pivot from repeated strong-electric band refinements to the unchanged fixed-physical weak-bare retained neutral source, keeping the finite-band theorem as an exact benchmark.",
+  "next_step": "Keep the whole-window method credited and isolate the genuine low proper-color original-transfer estimate; on Track A return to retained neutral physical-scale stress.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-first-band-all-momentum-selection.md",
-    "continuation/verify-wilson-first-band-all-momentum-selection-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-HAMILTONIAN-PROPER-COLOR-WHOLE-WINDOW-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-hamiltonian-proper-color-whole-window-2026-12-21.mjs"
   ]
 }
