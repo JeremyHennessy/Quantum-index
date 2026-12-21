@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T09:30:08.538Z",
-  "finished_utc": "2026-12-21T09:33:40.676Z",
-  "base_commit": "3d9dceb96ddc4393fe6b40640ed2b290cda01005",
-  "disposition": "advance",
-  "priority": "Track B1, with Track A original-step cutoff application",
-  "summary": "An actual isotropic Wilson midpoint whole-band bound controls simultaneous high proper-subset colors by two Gauss-constrained Bessel tails per star, normalized with a local Jensen comparison and no volume or rank factor.",
-  "verification": "Exact operator and representation derivation; 79819 finite fixture checks; theorem-level comparison with Draper–Gupta, Liang–Qian and Tong et al.",
+  "started_utc": "2026-12-21T09:44:35.536Z",
+  "finished_utc": "2026-12-21T09:47:27.377Z",
+  "base_commit": "16f191e058e02d8acc2f15b8a905e0cd6d205a72",
+  "disposition": "falsified",
+  "priority": "Track A / C–D1: time-dependent shared-edge neutral cross response",
+  "summary": "The original compact Wilson vacuum has a positive leading shared-edge coefficient at every fixed Euclidean time and for every inverse power. A common independent-face denominator falsely predicts cancellation of the whole response.",
+  "verification": "Centered-resolvent derivation, positive time convolutions and 12356 exact rational checks, including direct power moments and inverse fifth.",
   "blockers": [
-    "Same-period thermal high-cut source weight and broad retained neutral propagation still uncontrolled; no mass-gap or originality certification."
+    "Fixed-volume strong-electric result; weak-bare infrared, same-period thermal weights and continuum remain open."
   ],
-  "next_step": "Return to the unchanged normalized low neutral source at the original period; high-color deletion alone cannot pay its possible spectral weight.",
+  "next_step": "Pivot from local retiming to a weak-bare long-distance signed neutral estimate retaining exterior and conditional terms.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-NATIVE-HIGH-PROPER-COLOR-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-native-high-proper-color-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-shared-edge-dynamic-return.md",
+    "continuation/verify-wilson-shared-edge-dynamic-return-2026-12-21.mjs"
   ]
 }

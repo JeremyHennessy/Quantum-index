@@ -4,7 +4,7 @@
 
 **Current Track B1 native high-color complement:** [High proper-subset tail](manuscript-partial-color/PAPER-I-NATIVE-HIGH-PROPER-COLOR-2026-12-21.md) proves an original isotropic midpoint, vacuum-normalized whole-band bound with the exact Gauss-balanced Bessel product and a local Jensen price. It complements low-cut deletion; the broad retained neutral band, same-period high-cut signed thermal bound, and priority remain open.
 
-**Current C/D1 neutral interference:** [Shared-edge cross term](2026-12-21-wilson-shared-edge-neutral-cross.md) is nonzero in the actual finite-volume strong-electric Wilson vacuum: exact singlet/triplet denominators produce positive connected zeroth and first cross moments where the independent-face denominator gives zero. This falsifies an exact neutral cancellation, not an infrared estimate.
+**Current C/D1 neutral dynamics:** [Shared-edge dynamic neutral return](2026-12-21-wilson-shared-edge-dynamic-return.md) computes the full leading original-vacuum cross resolvent. The true shared-link channels give a strictly positive coefficient at every fixed Euclidean time and for every inverse power; the independent-face denominator falsely cancels it at all times. Fixed torus, strong electric only: pivot from local retiming to the unchanged weak-bare long-distance source.
 
 **Current Track B symmetry scope:** [Odd-carrier periodic embedding](manuscript-partial-color/PAPER-II-ODD-CARRIER-PERIODIC-EMBEDDING-2026-12-21.md) tracks reversal signs, proves the homogeneous odd/odd center obstruction, and repairs it with three winding label changes and exact translation averaging. No energy or originality inference.
 
