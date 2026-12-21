@@ -2,6 +2,8 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
+**Current Track B1 temporal source:** [Gaussian midpoint attribution and estimate](manuscript-partial-color/PAPER-I-GAUSSIAN-TEMPORAL-MIDPOINT-PRIORITY-2026-12-21.md) gives a genuine same-period allocation for signed temporal Wilson packets from their true source moments plus explicit Gaussian cost. The ingredient inequalities are prior; no physical infrared or originality conclusion.
+
 **Current A3 retained-source footprint:** [Shared local projection switch](2026-12-21-wilson-retained-local-sign-footprint.md) gives exponential localization of the full projected-link conditional mean in the original Wilson law, including frustrated lifts and signed coefficient norms. This pays distant information in the sign correction, not the covariance of the ordinary local means.
 
 **Current A1/A3 compact countertest:** [Rare and ordinary soft rotor response](2026-12-21-compact-rotor-rare-ordinary-soft-control.md) combines an actual high-cap floor, compact ellipticity and true signed stress with nonvanishing weight below an exponentially small energy. It excludes generic pointwise upgrades by these ingredients, not a Wilson-specific transport estimate.

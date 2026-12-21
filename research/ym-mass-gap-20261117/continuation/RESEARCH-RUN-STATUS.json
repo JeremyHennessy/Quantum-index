@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T05:15:18.344Z",
-  "finished_utc": "2026-12-21T05:17:06.858Z",
-  "base_commit": "0bef3929457ce1b348d1f98e7d094a2238ea5937",
+  "started_utc": "2026-12-21T05:30:28.266Z",
+  "finished_utc": "2026-12-21T05:33:30.869Z",
+  "base_commit": "cf514abe80f3bb44e0df9aa57828eac73db81382",
   "disposition": "advance",
-  "priority": "Track A A3/D1: retained exterior information in the complete signed Wilson mark",
-  "summary": "On the original finite isotropic periodic Wilson law, a two-condition center switch controls the true retained mark’s sensitivity to distant projected links by an exponentially small footprint error. The connected covariance of the ordinary local predictors remains open.",
-  "verification": "Compactly supported dual-chain switch, two original-law marginals and conditional projection identity; 24032 exact assertions including 3584 nontrivial switches with distinct exterior weights. Not a Wilson simulation or external review.",
+  "priority": "Track B1: original-period signed temporal Wilson source and closest prior claims",
+  "summary": "Real quaternion Gaussian midpoint realizes exact signed SU(2) temporal action packets and gives an original-period Schatten bound with their true absolute moment and explicit Gaussian cost. Standard decoupling and trace inequalities are prior; independent originality remains unresolved.",
+  "verification": "Analytic Gaussian disintegration, gauge intertwining, Araki–Lieb–Thirring and Hölder with 6008 independent finite checks. Compared the primary published source formulas and distinguished prior site-projector measurements.",
   "blockers": [
-    "No connected decay for ordinary retained local means",
-    "No physical inverse fifth, continuum construction, or dense gap"
+    "No estimate of the true source moment along the prescribed physical path",
+    "No absolute infrared estimate, standalone originality or external review"
   ],
-  "next_step": "Test a connected ordinary-field estimate for the actual retained signed local predictors; do not add center-only footprint refinements.",
+  "next_step": "Return to Track A ordinary retained neutral propagation; for Track B compare the repeated isotropic proper-color defect itself against closest interacting estimates.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-retained-local-sign-footprint.md",
-    "continuation/verify-wilson-retained-local-sign-footprint-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-GAUSSIAN-TEMPORAL-MIDPOINT-PRIORITY-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-gaussian-temporal-midpoint-2026-12-21.mjs"
   ]
 }
