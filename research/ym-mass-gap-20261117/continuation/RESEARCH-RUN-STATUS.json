@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T08:00:42.165Z",
-  "finished_utc": "2026-12-21T08:05:11.888Z",
-  "base_commit": "51f7756c4b277a527f2120cac315bf15cd8b0b11",
+  "started_utc": "2026-12-21T08:14:31.196Z",
+  "finished_utc": "2026-12-21T08:17:38.370Z",
+  "base_commit": "c254c54c78d0b2da9701e5af62e02e0b6fbd6351",
   "disposition": "advance",
   "priority": "C/D1",
-  "summary": "Volume-uniform estimates for the actual Wilson vacuum and complete low spectral subspace exclude narrowly clustered relative-holonomy words of unknown center with private factors, including both orderings of the original signed source mask. This is a restricted stratum bound, not absolute low-energy decay.",
-  "verification": "Exact compact vacuum equation, local form, fiber Sobolev and ordered-pair proof; 133413 finite independent arithmetic checks including a repeated-link counterexample.",
+  "summary": "Correct the shifted-metric prefactor and realize the unchanged vacuum signed stress by an exact local-charge inverse-frequency commutator on the original low band. Prove volume-uniform truncation error smaller than any mesh power at each fixed positive physical shell with shrinking support.",
+  "verification": "Charged-sector denominator and compact exact source algebra; published unbounded-on-site locality framework; retarded shell estimate; 198874 separate finite checks.",
   "blockers": [
-    "Broad ordinary neutral configurations and unchanged scalar inverse moment remain open.",
-    "The private-link geometry excludes reused-factor and generic jointly constrained coarse words; no absolute low-frequency bound."
+    "Retained neutral commutator response, near-zero uniformity, inverse-5/2 moment and continuum gap remain open.",
+    "No all-common-energy thermal or isotropic finite-step claim."
   ],
-  "next_step": "Seek an interacting signed estimate for the broad retained component without imposing a narrow cluster, or study its magnetic dynamics directly.",
+  "next_step": "Work on an interacting upper bound for the neutral connected charged-force commutator within the physical vacuum, rather than retiming or eliminating the intermediary again.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-vacuum-coherent-fibre-cluster-debit.md",
-    "continuation/verify-wilson-vacuum-coherent-fibre-cluster-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-exact-charged-force-localization.md",
+    "continuation/verify-wilson-exact-charged-force-localization-2026-12-21.mjs"
   ]
 }
