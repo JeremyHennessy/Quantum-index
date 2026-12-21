@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T22:45:43.980Z",
-  "finished_utc": "2026-12-21T22:47:12.035Z",
-  "base_commit": "6c8dcd608ad6050d3f3e322ee3340b9f92b25e7f",
-  "disposition": "falsified",
-  "priority": "A2/C/D1 — Test exact symmetry and analytic signed-source suppression at same-sector thermal near-degeneracies",
-  "summary": "The actual Wilson line cost reduces to a squared between-branch rotation divided by a squared frequency. An affine parity-even uniformly gapped control exhibits a quartic thermal splitting and inverse-fifth divergence.",
-  "verification": "Actual Wilson eigenvector differentiation; analytical Schur reduction, exact integer noncommutation, six direct numerical eigenvector/source cross-checks. Internal.",
+  "started_utc": "2026-12-21T23:00:50.570Z",
+  "finished_utc": "2026-12-21T23:02:04.715Z",
+  "base_commit": "48d43ca2c8434e90bca2a93831895cc0d9aae220",
+  "disposition": "advance",
+  "priority": "B1 — Original-period native mixed coordinate marks across incompatible weighted soft-color layers",
+  "summary": "The existing native pressure now bounds a signed two-leg defect at the exact slot of a sequential weighted-density edit, including noncommuting overlapping layers.",
+  "verification": "Positive congruence and Hölder proof, primary-source comparison, 10074 exact finite loss/threshold/decomposition checks. Internal.",
   "blockers": [
-    "No interacting in-sector rotation or other normalized soft spectral estimate along physical refinement."
+    "Electric or full physical stress not covered; foundational native-pressure priority unresolved."
   ],
-  "next_step": "Investigate an actual Wilson-weighted control on collective same-sector mixing, or advance substantive Track B attribution; do not enumerate more stand-alone finite clusters.",
+  "next_step": "Return to Track A ambient physical soft weight; constrain subsequent B1 originality work to the foundational native bridge rather than recombining abstract variants.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-thermal-branch-rotation-criterion.md",
-    "continuation/verify-wilson-thermal-branch-rotation-criterion-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SIGNED-SOFT-LAYERS-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-signed-soft-layers-2026-12-21.mjs"
   ]
 }
