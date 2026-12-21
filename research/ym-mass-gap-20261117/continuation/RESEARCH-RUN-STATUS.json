@@ -1,20 +1,21 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T01:45:42.693Z",
-  "finished_utc": "2026-12-21T01:47:37.985Z",
-  "base_commit": "dabe8e875eb5c30fde6dcc033504796a9b68e733",
-  "disposition": "advance",
-  "priority": "C/D1: source-resolved cooling of an actual extensive gauge resonance",
-  "summary": "Exact local neutral-sector probability and tagged Gauss factorization preserve the bright Wilson chamber line uniformly in a connected graph with a uniform vacuum gap. Forward and dissipative inverse-fifth cooling laws separate sharply.",
-  "verification": "Analytic full-state population bound, uncoupled magnetic support with charged connectors retained, actual Bohr weights, and 7288 exact rational fixture assertions. Tagged contribution only.",
+  "started_utc": "2026-12-21T01:59:51.174Z",
+  "finished_utc": "2026-12-21T02:06:19.040Z",
+  "base_commit": "87c04be740e8b2ad3ff7ce6bf06cf41ab1f8342a",
+  "disposition": "falsified",
+  "priority": "Track B Paper II: test exact proportional residual transport",
+  "summary": "Naive coarse lifting of the fixed-degree detector fails: all fifteen projected triples lie in the projected full literal module at q=3; five raw descendant contractions have unit-rank leakage at all q≥27. Exact two-carry descent bounds the genuine higher-scale decision problem.",
+  "verification": "All 14,700 literal spanning columns processed over A/81; five independent coefficient products checked at 671 positions; separate cyclic and direct coefficient arithmetic verified leakage determinant 41 modulo 81 at three scales and analytic stabilization.",
   "blockers": [
-    "No bound with genuine magnetic faces crossing the chamber cut",
-    "Absolute interacting vacuum low-energy weight, full physical continuum and common threshold remain open"
+    "Order in the full proportional quotient remains unproved; no scale-uniform repaired detector",
+    "Physical mass gap and manuscript external priority unchanged"
   ],
-  "next_step": "Do not optimize chamber cooling; seek genuine cross-cut magnetic suppression or a direct interacting physical-scale vacuum signed-shell bound.",
+  "next_step": "Change the coefficient support or use the genuine two-carry module for a mixed detector. Return to Track A connected physical source on the next primary cycle.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-connected-chamber-thermal-cooling-threshold.md",
-    "continuation/verify-wilson-connected-chamber-thermal-cooling-threshold-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-PROPORTIONAL-RESIDUAL-CARTIER-OBSTRUCTION-2026-12-21.md",
+    "continuation/verify-paper-ii-proportional-residual-unit-leakage-2026-12-21.mjs",
+    "continuation/verify-paper-ii-proportional-residual-coarse-module-2026-12-21.mjs"
   ]
 }
