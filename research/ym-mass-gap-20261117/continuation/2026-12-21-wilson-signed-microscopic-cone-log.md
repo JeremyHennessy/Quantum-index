@@ -1,0 +1,51 @@
+# A signed Maxwell logarithm persists in a growing cone of the actual Wilson law
+
+December 21 UTC · Track A C/D1 · actual 4D finite isotropic compact SU(2) Wilson law. This is a **microscopic crossover obstruction**: at increasing weak bare coupling the unchanged bounded-footprint signed plaquette source has a positive critical covariance sum on a growing cone, with an explicit Maxwell leading coefficient. Both conditional fluctuations and the correlated exterior means are included. This is not an interacting upper bound at fixed physical separation or a divergent physical mass moment.
+
+## 1. The actual covariance with its exterior intact
+
+Use the existing [conditioned Wilson chart and harmonic equipartition](2026-12-02-actual-wilson-equipartition-and-harmonic-mean.md) at weak bare coupling \(\beta\), even torus side \(N\ge H^2\), \(H=\lfloor\beta^\eta\rfloor\), fixed \(0<\eta<1/120\). The same \(H\)-box and its true exterior can be used for both stencils, whose bounded footprints are in its central fixed fraction. The mark \(F_x\) is the translate of a fixed real signed sum of literal terms \(\beta(1-\Re U_p)\); allow a bounded number of bounded-offset plaquettes, including terms at incident temporal slots. Constants subtracted in the native density score do not affect covariance. Write \(c_{\mu\nu}\) for the sum of the coefficients in each of the six orientations. Require \(c\ne0\). The result thus includes common-orientation scaling and fixed time/space sign choices with nonzero net orientation coefficients. Carry any separately prescribed physical calibration outside these bare covariances; no identification with a different full continuum readout is assumed.
+
+In the good-exterior Gaussian reference the scaled linear face curls are \(B_p+X_p\), with \(B_p\) the conditional harmonic mean and \(X\) centered with three independent colors and common conditional covariance \(P_I\). The established mean-value and equipartition bounds imply for every central face \(p\)
+\[
+  \mathbb E[{\bf1}_{\rm good}|B_p|^2]
+  \le C e_\beta,\qquad
+  e_\beta=H^{-1}+\sqrt{\log\beta/H+\beta^{-1/5}}+H^4\beta^{-1/5}
+             +\text{exponentially small tails}.
+\]
+All expectations of exterior values here are over their **actual Wilson marginal**. In the same good exterior average the sixth moments of the central \(B_p\)'s are uniformly bounded. In detail, conditional Jensen bounds \(|B_p|^6\) by the exact Gaussian sixth moment of \(B_p+X_p\). On the chart, the prior relative likelihood comparison and the pointwise compact-action quadratic expansion bound that moment after averaging by \(C\mathbb E[1+(\beta(1-\Re U_p))^3]\). This is uniformly bounded by the [original Wilson exponential moments](2026-12-17-wilson-staple-exception-chessboard.md), since \(N\ge H^2\). Off the chart use the established uniform Gaussian complement with polynomial moment/forcing bounds. The true bad-exterior error costs at most a polynomial in \(\beta\) times its exponential probability. Consequently \(\mathbb E[{\bf1}_{\rm good}|B_p|^4]\le C e_\beta^{1/2}\) by Cauchy–Schwarz. This is why the undifferenced mean can be retained in a quadratic test rather than suppressed by differencing.
+
+The actual one-mark means and two-mark products differ from the good-exterior Gaussian quadratic references by \(O(H^4\beta^{-1/5}+\beta^{-1/5})+\text{tails}\), uniformly for these stencils. To see it explicitly, on the chart the fixed number of face actions each equals \(|B_p+X_p|^2/2+O(\beta^{-1/5})\) in thermal units. Compare using the relative chart error and uniform first and second moments, not an absolute total-variation comparison of unbounded scores. On the complement use the same polynomial/exponential budgets (for the Gaussian fourth moments as above; the literal compact score is also deterministically \(O(\beta)\)). Thus Wick expansion applies with the errors just stated.
+
+For two individual faces the conditional covariance of \(|B+X|^2/2\) has centered Wick term \(3(P_I)_{pq}^2/2\) and shift term \((P_I)_{pq} B_p\cdot B_q\). The latter costs \(C e_\beta\) uniformly, since \(|(P_I)_{pq}|\le1\). In the covariance of the two conditional means, their deterministic Gaussian variance parts cancel; the covariance of the two squared harmonic means costs \(C e_\beta^{1/2}\), not zero. Exponentially small good-event normalization differences can be absorbed into the errors. The [Dirichlet/full-lattice projection comparison](2026-12-02-actual-ambient-wilson-curvature-high-pass-covariance.md) gives \(O(H^{-4})\) for each undifferenced central entry, by applying its cutoff potential calculation to the single face basis vectors. Thus the actual ambient covariance differs from the signed sum of the full-lattice centered Wick entries by \(O_\eta(H^{-1/5})\). Here \(e_\beta=O_\eta(H^{-2/5})\): use \(H^4\beta^{-1/5}\ll H^{-20}\) when \(\eta<1/120\), and absorb the fixed logarithm into the gap between \(1/2\) and \(2/5\). All constants for stencils may be taken proportional to the square of the sum of absolute coefficients in this comparison. The partition comparison uses the existing proved SU(2) chart, not just the [leading free-energy result of Chatterjee](https://arxiv.org/abs/1602.01222).
+
+## 2. Why the signs cannot cancel in this cone
+
+For the infinite-lattice curl covariance \(P_\infty\), the low Fourier symbol is the continuum \(d\,d^*/|k|^2\) on two-forms plus a degree-one remainder with corresponding differentiated symbol bounds. Indeed the lattice incidence symbols are \(e^{ik_j}-1=ik_j+O(k_j^2)\); the denominator is \(|k|^2+O(|k|^4)\). For a smooth cutoff around zero the dyadic Fourier estimate of a homogeneous-order-one remainder is \(O((1+|x|)^{-5})\) in four dimensions. Away from zero the lattice symbol is smooth on the torus. The homogeneous comparison distribution off the origin is computed from \(G(x)=1/(4\pi^2|x|^2)\); cutting it smoothly in momentum does not change this leading spatial homogeneous term (integration by parts on high-frequency dyadic annuli gives \(O(|x|^{-m})\) for \(m>4\)). Bounded relative face offsets also cost \(O(|x|^{-5})\). Let \(L_x=I-2 x x^{\mathsf T}/|x|^2\) be the Euclidean reflection. For distinct anchors the leading full matrix, with orientation sign convention fixed on both translates, is
+\[
+ (P_\infty)_{ab}(x)=\frac{(\wedge^2 L_x)_{ab}}{\pi^2 |x|^4}
+                      +O(|x|^{-5}).
+\]
+This follows by differentiating \(G\): the basic kernel is \(-\partial_\mu\partial_\rho G\), combined with the four antisymmetric Kronecker terms. In the corresponding two-by-two minors of \(L_x\) the rank-one quadratic terms cancel. On the time axis the temporal-spatial entries are negative on the diagonal, purely spatial entries positive, and all cross-orientation entries zero in the leading matrix.
+
+At \(x=(t,y)\), \(|y|_\infty\le t/8\), let \(b=|y|^2/|x|^2\le3/64\). The elementwise squared matrix \(J_x=(\wedge^2 L_x)^{\circ2}\) is symmetric and doubly stochastic by orthogonality. Its diagonals are \([1-2(x_\mu^2+x_\nu^2)/|x|^2]^2\), each at least \((1-2b)^2\). This gives \(c^{\mathsf T}J_x c\ge[2(1-2b)^2-1]\|c\|_2^2\ge\|c\|_2^2/2\) by the row-sum bound even for arbitrary signed real \(c\), and an upper bound \(\|c\|_2^2\). The Wick square is taken **inside** the full signed quadratic form; off-diagonal coefficients are not assumed favorable. In particular the actual result from §1 is, uniformly in this cone with \(1\ll t\le R=\lfloor H^{1/64}\rfloor\),
+\[
+ \operatorname{Cov}_{\rm Wilson}(F_0,F_{(t,y)})
+    = \frac{3}{2\pi^4|x|^8}\,c^{\mathsf T}J_xc
+      +O_F(t^{-9}+H^{-1/5}).
+\]
+The same expansion applies in either sign convention for all occurrences of a given orientation once a stencil is fixed. The explicit leading term ensures positivity for sufficiently large \(t\le R\) as \(\beta\to\infty\) for a fixed \(F\) with \(c\ne0\).
+
+## 3. The accumulated critical debit and what it rules out
+
+For \(t\) in that range sum the covariance times \(t^4\) over \(y\) in the cone, then sum over \(t\). The result is
+\[
+ \sum_{t=t_0}^R t^4\!\!\sum_{|y|_\infty\le t/8}\!
+              \operatorname{Cov}_{\rm Wilson}(F_0,F_{(t,y)})
+     = \gamma(c)\log R+O_F(1),\qquad \gamma(c)>0 .
+\]
+In the leading term use the Riemann sum for \(z=y/t\) in \([-1/8,1/8]^3\). Its smooth integrand is \(3c^{\mathsf T}J_{(1,z)}c/[2\pi^4(1+|z|^2)^4]\); the integral is \(\gamma(c)\). Uniform \(O(1/t)\) Riemann precision before the harmonic \(1/t\) factor gives a summable error. The lattice-offset error sums as \(\sum O(t^{-2})\); the interacting ambient error costs \(O_F(H^{-1/5}R^8)=o(1)\). Bounded initial \(t\) can change only the constant. A dyadic lattice annulus inside this regime therefore pays an asymptotically positive critical cost even for the unchanged signed orientation combination. This establishes a quantitative necessary crossover: a non-Abelian improvement over the Maxwell exponent cannot be obtained uniformly across this growing bare microscopic cone merely by exact local conditioning, temporal-versus-spatial score signs, or discarding the exterior predictor. The predictor has been paid in this regime and did not produce a cancellation.
+
+At logarithmic bare coupling the longest distance proved is \(aR\), which **shrinks to zero** in physical units. The sum is cone-restricted, not the zero-spatial-momentum positive spectral measure; no claim about signs outside it, about the native source normalization after refinement, or about a global infrared inverse fifth follows. A gapped interacting continuum can have Maxwell-like short-distance behavior, so this argument also cannot disprove a gap. The alternate mechanisms of log-soft tails, hidden low states, and coherent neutral propagation beyond the chart remain open. The next interacting test should explain the crossover **beyond** the controlled cone rather than further shrinking its exponent or dropping marks.
+
+The [exact fixture](verify-wilson-signed-microscopic-cone-log-2026-12-21.mjs) checks 14,174,018 integer identities/inequalities for the four-dimensional kernel, exterior-square reflection, uniform signed cone lower bound and power budget. It does not sample an interacting ensemble or replace the conditional comparison proof.

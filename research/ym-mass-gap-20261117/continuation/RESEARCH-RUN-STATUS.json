@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T12:14:27.533Z",
-  "finished_utc": "2026-12-21T12:18:13.163Z",
-  "base_commit": "63a768b6b2d2bf386f568925221ec244c274228d",
+  "started_utc": "2026-12-21T12:30:43.936Z",
+  "finished_utc": "2026-12-21T12:34:26.897Z",
+  "base_commit": "6df03f7d7857ecd9c8a416393a31c9cd9458044e",
   "disposition": "advance",
-  "priority": "Track B: test the all-cut marginal scope against actual site-singlet and recoupling prior art",
-  "summary": "Even all proper-cut spin distributions fail to determine simultaneous soft-cut survival in four exact six-carrier SU(2) fibres. An exact second Casimir moment dependency and nonzero restriction minors establish the distinction.",
-  "verification": "Four independent nonzero integer minor residues (ranks 5, 8, 10, 13), certified upper rank from a noncommuting Gauss identity, and complete state-separation proof. Reviewed primary source sections, not external referee review.",
+  "priority": "Track A C/D1: actual weak-Wilson signed stress crossover against Maxwell",
+  "summary": "The actual periodic Wilson covariance of the signed nonzero local plaquette stencil retains a positive Maxwell coefficient and logarithmic critical sum on a growing microscopic cone, even after controlling both correlated harmonic means and conditional fluctuations.",
+  "verification": "14,174,018 exact integer cone and tensor checks; quantitative conditioned chart and original-law moment transport, explicit continuum multiplier and cone Riemann sum. No Wilson simulation or external review.",
   "blockers": [
-    "No asymptotic measurement-loss constant or hypothesis-free dynamical statement.",
-    "Originality of the interacting isotropic Wilson midpoint defect remains unresolved."
+    "Cone radius shrinks in physical units on the running-coupling path.",
+    "No control of the full homogeneous positive-frequency response, inverse-5/2 moment or mass gap."
   ],
-  "next_step": "Return to Track A’s actual retained neutral dynamics; for the next Track B pass compare an authenticated correct-slot original-period interacting source estimate with the closest prior transfer truncation theorem.",
+  "next_step": "Identify an interacting source-growth or covariance mechanism outside the proved microscopic cone that can change the critical shell before a fixed physical separation.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-ALL-PROPER-CUT-MARGINALS-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-all-proper-cut-marginals-priority-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-signed-microscopic-cone-log.md",
+    "continuation/verify-wilson-signed-microscopic-cone-log-2026-12-21.mjs"
   ]
 }
