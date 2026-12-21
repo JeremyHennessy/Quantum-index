@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T16:30:56.302Z",
-  "finished_utc": "2026-12-21T16:32:48.180Z",
-  "base_commit": "599aa5ebb44a3cee17b6c9b5fc9e4ab72ec38758",
+  "started_utc": "2026-12-21T16:45:22.679Z",
+  "finished_utc": "2026-12-21T16:49:34.391Z",
+  "base_commit": "d81cfcaf4775547f5eba68cd0aead9ada0011703",
   "disposition": "advance",
-  "priority": "A1/A2 — Native boundary-charge control of the physical two-copy block state",
-  "summary": "Derived an exact original Wilson magnetic sum rule and a volume-free bound for squared boundary highest-weight mismatches in the canonical paired thermal state.",
-  "verification": "4,889 exact and scalar checks; proof uses SU(2) fundamental selection, bounded clipping, and the authentic Gibbs square-root inequality. No referee release.",
+  "priority": "A1/A2 — Wilson-specific isolation of the retained interior magnetic face signal",
+  "summary": "Opposite shared plaquette link center flips cancel every other plaquette exactly. A central magnetic echo measures the isolated physical shell with quadratic perturbation error and original weights.",
+  "verification": "291,734 exact incidence/sign/central-finite-difference checks; constant-frequency-shell accuracy proved by bounded interaction Duhamel, not referee review.",
   "blockers": [
-    "Matched and near-matched neutral source weight still open.",
-    "Signed charge cross terms cannot be reconstructed from the diagonal probabilities.",
-    "Raw cut area does not give fixed physical control."
+    "Actual interior echo amplitudes and their normalized coherent spatial sum remain unpaid.",
+    "Low spectral moment and dense physical threshold remain open."
   ],
-  "next_step": "Pivot from bare cutoff/charge estimates to a Wilson-specific inside-sector stress cancellation or an actual low-frequency upper bound.",
+  "next_step": "Use the exact single-face intervention to test a genuine Wilson interaction cancellation between spatially separated interior probes; do not optimize the echo difference step.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-doubled-boundary-charge-fsum.md",
-    "continuation/verify-wilson-doubled-boundary-charge-fsum-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-opposite-center-interior-face-echo.md",
+    "continuation/verify-wilson-opposite-center-interior-face-echo-2026-12-21.mjs"
   ]
 }
