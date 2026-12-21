@@ -90,7 +90,7 @@
 
 **Current Track B proportional scope:** [Divided matching maps and depth obstruction](manuscript-partial-color/PAPER-II-PROPORTIONAL-DIVIDED-DETECTOR-DEPTH-2026-12-21.md) proves genuine mixed literal-cut descent modulo nine. At ternary depth seven and above the map kills the threefold targets already modulo 81 before any dual pairing. Actual proportional order nine remains unresolved.
 
-**Current A1/D1 spatial falsification:** [Integrated Maxwell spatial tail](2026-12-21-maxwell-integrated-spatial-tail.md) gives the same positive inverse-cubic coefficient with sharp energy and positive-time cutoffs. The unchanged full signed sum still incurs a constant cost on each large spatial annulus. The conditional Euclidean radial criterion does not supply an interacting Wilson decay gain.
+**Current A1/D1 spatial falsification:** [Six-orientation physical shell Gram](2026-12-21-maxwell-six-orientation-interior-shell-gram.md) has exactly the conserved-energy null line and a fixed positive signed scalar coefficient in the massless comparator. Constant orientation mixing cannot cancel the complete scalar. [Integrated spatial tail](2026-12-21-maxwell-integrated-spatial-tail.md) also retains the critical nonzero annulus cost; no interacting Wilson decay follows.
 
 **Current A1/D1 falsification:** [Entire Maxwell clock-tower cost](2026-12-21-maxwell-clock-tower-annular-cost.md) proves the optimal annular residual decays geometrically in correction order with exact exterior-chart base approaching 3. No fixed order clears the gapless inverse fifth; a growing shell-adaptive tower and divergent coefficients can only repair a modified scalar, not the unchanged source.
 

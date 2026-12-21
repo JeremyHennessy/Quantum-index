@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T16:45:22.679Z",
-  "finished_utc": "2026-12-21T16:49:34.391Z",
-  "base_commit": "d81cfcaf4775547f5eba68cd0aead9ada0011703",
-  "disposition": "advance",
-  "priority": "A1/A2 — Wilson-specific isolation of the retained interior magnetic face signal",
-  "summary": "Opposite shared plaquette link center flips cancel every other plaquette exactly. A central magnetic echo measures the isolated physical shell with quadratic perturbation error and original weights.",
-  "verification": "291,734 exact incidence/sign/central-finite-difference checks; constant-frequency-shell accuracy proved by bounded interaction Duhamel, not referee review.",
+  "started_utc": "2026-12-21T17:00:17.803Z",
+  "finished_utc": "2026-12-21T17:02:22.131Z",
+  "base_commit": "01ab777647c81d3394d05b04f1d049ea5f64e480",
+  "disposition": "falsified",
+  "priority": "A1 — Falsify orientation-only interior cancellation at original physical Maxwell frequencies",
+  "summary": "Exact six-channel Maxwell shell Gram has five coercive directions and only the conserved scalar energy null. The signed scalar coefficient 8/3 is independent of cubic angular errors, physical thermal weights and orientation remixing.",
+  "verification": "4,865 exact transverse and angular checks; derived full signed pair amplitudes at exact spatial spacing and the fourth-order angular correction. Not interacting Wilson data.",
   "blockers": [
-    "Actual interior echo amplitudes and their normalized coherent spatial sum remain unpaid.",
-    "Low spectral moment and dense physical threshold remain open."
+    "A Wilson-specific source-weight change or genuine spatial cancellation still required.",
+    "No bound on scalar inverse-5/2 moment or common threshold."
   ],
-  "next_step": "Use the exact single-face intervention to test a genuine Wilson interaction cancellation between spatially separated interior probes; do not optimize the echo difference step.",
+  "next_step": "Use normalized original scalar sum and target actual dynamics; rule out retuning constant face/electric weights as a proof route.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-opposite-center-interior-face-echo.md",
-    "continuation/verify-wilson-opposite-center-interior-face-echo-2026-12-21.mjs"
+    "continuation/2026-12-21-maxwell-six-orientation-interior-shell-gram.md",
+    "continuation/verify-maxwell-six-orientation-interior-shell-gram-2026-12-21.mjs"
   ]
 }
