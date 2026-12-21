@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T13:44:37.440Z",
-  "finished_utc": "2026-12-21T13:46:39.351Z",
-  "base_commit": "1da6fbce1bf1019299bd77067d3acf6328d20210",
+  "started_utc": "2026-12-21T14:00:05.173Z",
+  "finished_utc": "2026-12-21T14:01:54.880Z",
+  "base_commit": "b21148eaf77a920ed860932ba0ae4a91afb8d670",
   "disposition": "advance",
-  "priority": "Track A C/D1 original-period actual compact Wilson energy-increment contributions",
-  "summary": "Exact physical center identity plus ordered Sylvester estimates localizes extreme intermediate increments on the whole signed original rest shell at all common energies.",
-  "verification": "Analytic actual Wilson operator and Gibbs shell bounds plus 12,000 exact rational reflection and cell tests; norm-only 1/R counterexample.",
+  "priority": "Track A C/D1 original-period coherent spatial sum for smoothed intermediate center marks",
+  "summary": "Two exact local quenches extend the all-spin force velocity to the center-filtered mark and pay its outside-cone spatial sum with original volume/period.",
+  "verification": "Two Duhamel comparisons and exact original spectral/filter identities; 12 exact integer chain tests independently verify added delays.",
   "blockers": [
-    "Volume-uniform coherent summation and the middle intermediate band remain unpaid; no isotropic refinement or mass gap."
+    "Inside-cone stress spectral smallness, sharp-cut approximation costs and finite-step physical limit remain open."
   ],
-  "next_step": "Test a genuinely Wilson-specific signed cancellation or connected bound on the retained middle increment sum, with original normalization.",
+  "next_step": "Attack the genuine inside-cone diagonal or signed cancellation of the Wilson intermediate mark, not its already paid spatial exterior.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-center-intermediate-energy-debit.md",
-    "continuation/verify-wilson-center-intermediate-energy-debit-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-center-two-quench-cone.md",
+    "continuation/verify-wilson-center-two-quench-cone-2026-12-21.mjs"
   ]
 }
