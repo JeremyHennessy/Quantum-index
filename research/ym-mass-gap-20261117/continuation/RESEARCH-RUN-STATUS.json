@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T08:14:31.196Z",
-  "finished_utc": "2026-12-21T08:17:38.370Z",
-  "base_commit": "c254c54c78d0b2da9701e5af62e02e0b6fbd6351",
-  "disposition": "advance",
+  "started_utc": "2026-12-21T08:29:56.566Z",
+  "finished_utc": "2026-12-21T08:32:50.685Z",
+  "base_commit": "8673ab8871366354919d864a8778e200951816d0",
+  "disposition": "falsified",
   "priority": "C/D1",
-  "summary": "Correct the shifted-metric prefactor and realize the unchanged vacuum signed stress by an exact local-charge inverse-frequency commutator on the original low band. Prove volume-uniform truncation error smaller than any mesh power at each fixed positive physical shell with shrinking support.",
-  "verification": "Charged-sector denominator and compact exact source algebra; published unbounded-on-site locality framework; retarded shell estimate; 198874 separate finite checks.",
+  "summary": "An exact transverse Maxwell-plus-adjoint oscillator comparator satisfies kinetic commutation, genuine derivative force, a charged gap and the corrected return identity, while the normalized return preserves the original signed Maxwell critical η^5 shell. The compact Wilson-specific cancellation remains open.",
+  "verification": "Analytic compact-symmetry oscillator algebra, exact two-polarization spectral coefficient and sharp thermodynamic shell; 685 independent arithmetic/numerical checks; limitations distinguished from actual Wilson.",
   "blockers": [
-    "Retained neutral commutator response, near-zero uniformity, inverse-5/2 moment and continuum gap remain open.",
-    "No all-common-energy thermal or isotropic finite-step claim."
+    "Absolute original neutral source near zero and inverse-5/2 remain open.",
+    "A proof must use Wilson-specific data beyond exact charged elimination and locality."
   ],
-  "next_step": "Work on an interacting upper bound for the neutral connected charged-force commutator within the physical vacuum, rather than retiming or eliminating the intermediary again.",
+  "next_step": "Test the joint sign/commutator of actual nonlinear Wilson force terms or their retained interacting correlations, not another adjustment of the inverse filter.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-exact-charged-force-localization.md",
-    "continuation/verify-wilson-exact-charged-force-localization-2026-12-21.mjs"
+    "continuation/2026-12-21-maxwell-exact-covariant-force-return.md",
+    "continuation/verify-maxwell-exact-covariant-force-return-2026-12-21.mjs"
   ]
 }
