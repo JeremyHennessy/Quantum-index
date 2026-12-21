@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T17:15:28.444Z",
-  "finished_utc": "2026-12-21T17:17:33.115Z",
-  "base_commit": "08c01e3e7179512465a47f5a4eea825de2681ca9",
+  "started_utc": "2026-12-21T17:30:24.407Z",
+  "finished_utc": "2026-12-21T17:34:00.895Z",
+  "base_commit": "1cca4cee06455ab8f5abc5bbcc2ba07e36d3d3c4",
   "disposition": "advance",
-  "priority": "B1 / M1 — Periodic stability attribution and original-period improvement",
-  "summary": "A retained wrap-seam spanning tree and periodic recursion replace an area-sized Wilson partition log loss by 6 log(2+β). The same-period midpoint estimates now need log(2+β)/V bounded, rather than log(2+β)/N.",
-  "verification": "64,916 exact incidence/Haar leaf checks; inspected Faria da Veiga–O’Carroll periodic Eq. (72), §§6.2/6.5 and Chatterjee's free-edge count against the full periodic proof.",
+  "priority": "A2 — Actual interacting periodic plaquette band and exact signed-source cancellation",
+  "summary": "Derived the full first physical plaquette-band magnetic adjacency, even-coupling fourth-order stress bound, and exact darkness of the split zero-state-momentum singlet/doublet.",
+  "verification": "1,620,030 exact combinatorial and rational checks; analytic SU(2) Haar and equivariant Kato proof. Not external refereeing.",
   "blockers": [
-    "Exact combined manuscript priority and referee verification remain open.",
-    "No direct control of the interacting stress inverse moment or dense physical gap."
+    "Other same-transfer-momentum channels, repeated second-order groups and high common energies remain unpaid.",
+    "The expansion is fixed-volume strong-electric; no physical weak-bare path or dense gap follows."
   ],
-  "next_step": "Keep the stronger finite-period input additive and use remaining Track A cycles for absolute interacting stress rather than pressure normalization.",
+  "next_step": "Determine whether the even-coupling signed-stress improvement survives at nonzero state momenta with repeated slopes and under volume control; do not extrapolate the exact dark subspace.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-PERIODIC-SEAM-TREE-ACTION-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-periodic-seam-tree-action-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-periodic-first-plaquette-band-stress.md",
+    "continuation/verify-wilson-periodic-first-plaquette-band-stress-2026-12-21.mjs"
   ]
 }
