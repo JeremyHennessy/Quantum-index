@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T15:00:11.173Z",
-  "finished_utc": "2026-12-21T15:02:39.271Z",
-  "base_commit": "21ef336ec8c7ecd6cfdb84f3607e5a02de4a95eb",
+  "started_utc": "2026-12-21T15:15:06.753Z",
+  "finished_utc": "2026-12-21T15:17:25.004Z",
+  "base_commit": "6e3a06950b7fbaa2218f9cecdf1a15259f9fd986",
   "disposition": "advance",
-  "priority": "Track A C/D1 original full signed thermal source, volume-uniform exterior",
-  "summary": "An exact mixed-product identity replaces total Gibbs energy by actual local fourth moments in the electric–electric endpoint, giving a full signed retarded outside-cone bound at original period.",
-  "verification": "Stationary local form, original Gauss Gibbs moment and existing force cone; 62,400 exact integer identities; physical exterior scales stated.",
+  "priority": "Track B1 primary-source priority of the exact interacting isotropic midpoint theorem",
+  "summary": "Theorem-level map separates prior transfer, root, projector and truncation steps from the quantitative native midpoint input; richer separate data still cannot determine the signed edit.",
+  "verification": "Precise primary-source locators and 16,059 exact finite trace checks; no independent external peer review or worldwide priority.",
   "blockers": [
-    "Inside-cone coherent neutral low-frequency response, original finite-step isotropic comparison and continuum/dense gap remain open."
+    "Closest matching interacting exposed-midpoint pressure estimate and independent review of native bound not yet established; readiness B."
   ],
-  "next_step": "Use this full actual spatial exterior to isolate the fixed physical interior neutral contribution and test a cancellation stronger than Maxwell, not another retarded-tail prefactor.",
+  "next_step": "Return Track A to fixed-physical inside-cone source response; for Track B isolate priority solely at the native midpoint pressure inequality.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-full-source-local-moment-retarded-cone.md",
-    "continuation/verify-wilson-full-source-local-moment-retarded-cone-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-NATIVE-MIDPOINT-PRIORITY-MAP-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-native-midpoint-priority-map-2026-12-21.mjs"
   ]
 }
