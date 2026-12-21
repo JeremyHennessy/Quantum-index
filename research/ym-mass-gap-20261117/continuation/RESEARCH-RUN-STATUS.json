@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T22:30:32.999Z",
-  "finished_utc": "2026-12-21T22:31:47.784Z",
-  "base_commit": "eab9e6e345b3e910a97489a28173f574addc217a",
-  "disposition": "advance",
-  "priority": "A1/A3 — Test if spatially supported deformations retain the exact original rest source",
-  "summary": "The exact spectrum-level mixed spatial calibration retains rest at every positive difference; any patch-only reconstruction must price its spatial mean and coherent volume. The actual support certificate retains that cost.",
-  "verification": "Original Gauss-sector translation projection and native patch support counting; 268736 exact Cauchy/cyclic/circulant checks and a gapped-vacuum thermal control. Internal only.",
+  "started_utc": "2026-12-21T22:45:43.980Z",
+  "finished_utc": "2026-12-21T22:47:12.035Z",
+  "base_commit": "6c8dcd608ad6050d3f3e322ee3340b9f92b25e7f",
+  "disposition": "falsified",
+  "priority": "A2/C/D1 — Test exact symmetry and analytic signed-source suppression at same-sector thermal near-degeneracies",
+  "summary": "The actual Wilson line cost reduces to a squared between-branch rotation divided by a squared frequency. An affine parity-even uniformly gapped control exhibits a quartic thermal splitting and inverse-fifth divergence.",
+  "verification": "Actual Wilson eigenvector differentiation; analytical Schur reduction, exact integer noncommutation, six direct numerical eigenvector/source cross-checks. Internal.",
   "blockers": [
-    "No actual bound on the mixed global-leg soft response, inverse moment or physical gap."
+    "No interacting in-sector rotation or other normalized soft spectral estimate along physical refinement."
   ],
-  "next_step": "Stop reshaping local support alone; test a genuine ambient soft-weight estimate or resume substantive scoped manuscript attribution.",
+  "next_step": "Investigate an actual Wilson-weighted control on collective same-sector mixing, or advance substantive Track B attribution; do not enumerate more stand-alone finite clusters.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-spatial-patch-rest-calibration.md",
-    "continuation/verify-wilson-spatial-patch-rest-calibration-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-thermal-branch-rotation-criterion.md",
+    "continuation/verify-wilson-thermal-branch-rotation-criterion-2026-12-21.mjs"
   ]
 }
