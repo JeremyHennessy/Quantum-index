@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T18:44:47.358Z",
-  "finished_utc": "2026-12-21T18:46:44.581Z",
-  "base_commit": "d104448a81137945846ed67bcce91f622af83386",
-  "disposition": "falsified",
-  "priority": "A1 — Test all frequency-dependent causal windows retaining low momentum",
-  "summary": "A compactness argument plus the exact massive thermal shell proves uniform order-frequency leakage even for arbitrary signed, shell-dependent compact windows retaining a fixed low-momentum fraction. Exact rest remains identically zero in the comparator.",
-  "verification": "Analytic Hilbert–Schmidt compactness and on-shell Bose estimate; 44,422 exact rational fixture checks. Internal only.",
+  "started_utc": "2026-12-21T19:01:03.444Z",
+  "finished_utc": "2026-12-21T19:03:06.288Z",
+  "base_commit": "f463b1424e3cf2455982e8e23444067f854419fa",
+  "disposition": "advance",
+  "priority": "B1 — Distinguish prior band-restricted imaginary time from the full signed Gibbs response",
+  "summary": "Fang–Tong’s proof directly yields signed semigroup control inside the original band. A gapped local product counterexample keeps the entire growing low band exactly while removing virtually all of a true soft finite-period source at common normalization.",
+  "verification": "Direct Duhamel/source telescoping and analytic product spectral counting; 7,905 exact rational assertions. Internal only.",
   "blockers": [
-    "No interacting Wilson estimate for the exact signed rest interior or finite-period timelike near-degeneracies.",
-    "The normalized inverse-5/2 mass-squared moment and dense threshold remain open."
+    "Native interacting low proper-color midpoint priority remains unresolved; the all-energy original stress weight remains unpaid."
   ],
-  "next_step": "Pivot from source windows to signed exact-rest interacting dynamics; keep substantive Track B originality checks active.",
+  "next_step": "Return to the actual interacting exact-rest positive stress response, retaining genuinely timelike near-degeneracies and both exterior contributions.",
   "evidence_paths": [
-    "continuation/2026-12-21-causal-window-shape-robust.md",
-    "continuation/verify-causal-window-shape-robust-2026-12-21.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-PRIOR-BAND-SEMIGROUP-SIGNED-THERMAL-2026-12-21.md",
+    "continuation/manuscript-partial-color/verify-paper-i-prior-band-semigroup-signed-thermal-2026-12-21.mjs"
   ]
 }
