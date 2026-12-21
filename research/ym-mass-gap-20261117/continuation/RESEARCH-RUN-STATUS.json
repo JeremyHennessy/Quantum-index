@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T12:45:48.154Z",
-  "finished_utc": "2026-12-21T12:47:10.529Z",
-  "base_commit": "241ce0052c047a6852614923c3f94b6c5a72d8ff",
+  "started_utc": "2026-12-21T12:59:31.157Z",
+  "finished_utc": "2026-12-21T13:01:17.486Z",
+  "base_commit": "7a6d96656e217cc2c4c7877b91ad904da911b598",
   "disposition": "falsified",
-  "priority": "Track A C/D1: physical crossover falsification",
-  "summary": "Fixed-gap Proca reproduces the full signed Maxwell cone log uniformly until physical inverse-mass scale; shrinking cone cannot diagnose threshold.",
-  "verification": "Analytic heat-derivative and Fock spectral support proof; 734,944 independent-formula/angle numerical checks (not enclosures).",
+  "priority": "Track A C/D1: original-period timelike rest threshold versus spatial clustering",
+  "summary": "A single massive source has a two-to-two timelike rest shell at every fixed period, despite exponential spatial decay and a four-particle vacuum threshold. Derived sharp comparator cooling cost.",
+  "verification": "Exact two-pair phase space, all common energies, thermal Wick and KMS derivation; 50,630 numerical/arithmetic checks, not enclosures.",
   "blockers": [
-    "Full normalized interacting Wilson low-frequency weight and continuum/dense-state controls unpaid."
+    "Unchanged normalized interacting Wilson low-frequency source weight and valid vacuum comparison remain unproved."
   ],
-  "next_step": "Test a non-Abelian fixed-physical-block estimate on the retained two-source law, including near-degenerate differences at all common energies.",
+  "next_step": "Seek a native signed Wilson matrix-element bound that suppresses near-equal interacting common energies or a noncircular vacuum comparison in the correct limit order.",
   "evidence_paths": [
-    "continuation/2026-12-21-proca-microscopic-cone-crossover.md",
-    "continuation/verify-proca-microscopic-cone-crossover-2026-12-21.mjs"
+    "continuation/2026-12-21-rest-timelike-two-particle-thermal-floor.md",
+    "continuation/verify-rest-timelike-two-particle-thermal-floor-2026-12-21.mjs"
   ]
 }
