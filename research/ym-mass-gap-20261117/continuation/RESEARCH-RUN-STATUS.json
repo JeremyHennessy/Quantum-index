@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T08:59:40.292Z",
-  "finished_utc": "2026-12-21T09:02:41.103Z",
-  "base_commit": "78ef23b04827d6e77bc9ddff40685bc4614fcb00",
-  "disposition": "advance",
-  "priority": "Manuscript symmetry-isotype embedding",
-  "summary": "Determine exact orientation signs and the homogeneous odd-label center obstruction, then construct a center-trivial cubic scalar zero-momentum periodic survivor space by changing only three winding lines and using actual near-equal cut isotypes.",
-  "verification": "Classical spin-network and center-sector precedents read; exact bilinear, tensor and translation proof; 3011408 finite checks.",
+  "started_utc": "2026-12-21T09:14:34.052Z",
+  "finished_utc": "2026-12-21T09:16:17.459Z",
+  "base_commit": "7b9a09917d50221fd7573cb2b48dd0009c823e30",
+  "disposition": "falsified",
+  "priority": "Track A C/D1: neutral cross interference",
+  "summary": "The actual compact Wilson vacuum has nonzero adjacent-face cross covariance and energy-weighted pairing; substituting the independent-face denominator falsely yields both leading terms zero.",
+  "verification": "Ground-state identity and exact Haar/strong-electric coefficient derivation; 22051 arithmetic, gradient and full-torus boundary checks.",
   "blockers": [
-    "Original local rank fraction and scientific priority unresolved.",
-    "No Wilson energy or scalar-source overlap bound follows."
+    "Fixed finite volume and strong electric only; no signed long-distance shell gain, thermal comparison, or inverse-5/2 control."
   ],
-  "next_step": "Return to Track A's actual connected neutral force return; for Track B retain this as a distinct lattice embedding rather than evidence of a new invariant-ring theorem.",
+  "next_step": "Keep genuine correlated representation propagation. Seek a Wilson-specific normalized neutral shell bound instead of exact cross cancellation or refinements of the local coefficient.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-ODD-CARRIER-PERIODIC-EMBEDDING-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-odd-carrier-periodic-embedding-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-shared-edge-neutral-cross.md",
+    "continuation/verify-wilson-shared-edge-neutral-cross-2026-12-21.mjs"
   ]
 }
