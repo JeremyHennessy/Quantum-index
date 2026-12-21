@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T13:15:31.669Z",
-  "finished_utc": "2026-12-21T13:18:02.763Z",
-  "base_commit": "171d28fb06db369bc4a02514bec8d23e22017952",
+  "started_utc": "2026-12-21T13:29:46.715Z",
+  "finished_utc": "2026-12-21T13:31:47.305Z",
+  "base_commit": "22aa1f8ed65c64ea5e379b9f48c2cecc82c36675",
   "disposition": "advance",
-  "priority": "Track B1: full local density-matrix priority and restriction certificate",
-  "summary": "Two full-rank invariant n=3 states agree on all 20 full triple reductions but differ on simultaneous survival; eight averaged columns reduce to five whose excluded restriction is injective.",
-  "verification": "Independent triple/weight multiplicities, 34 distinct basis leads, 102 exact integer vector relations and nonzero restriction minor 230898 mod 1000003; prior-work comparison scoped.",
+  "priority": "Track A C/D1 actual Wilson finite-regulator signed commutator obstruction",
+  "summary": "Hot physical trace and a disjoint-plaquette variational trial force an extensive residual for global affine-energy commutator ansatz. Original positive-band response is not determined.",
+  "verification": "Analytic gauge/heat trace and variational proof plus 122,434 incidence, character, and small-matrix checks.",
   "blockers": [
-    "Higher-spin triple multiplicities, quantitative asymptotic separation and interacting midpoint originality unresolved."
+    "Source-weighted nonzero thermal bands, isotropic physical refinement and vacuum/dense threshold remain open."
   ],
-  "next_step": "Return to Track A: seek a native signed Wilson near-degeneracy bound in the unchanged physical source or an exact vacuum comparison.",
+  "next_step": "Test a genuine one-period estimate on the off-diagonal source after subtracting the exact stationary compression, not a global affine or virial ansatz.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-FULL-TRIPLE-MARGINALS-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-full-triple-marginals-priority-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-affine-energy-commutator-debit.md",
+    "continuation/verify-wilson-affine-energy-commutator-debit-2026-12-21.mjs"
   ]
 }
