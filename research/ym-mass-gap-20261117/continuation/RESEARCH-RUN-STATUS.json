@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T23:15:54.860Z",
-  "finished_utc": "2026-12-21T23:18:07.332Z",
-  "base_commit": "09139fd5145f0147eaf8df3f37a8dc802c944b23",
-  "disposition": "advance",
-  "priority": "A1/A3/C/D1 — Original-law conditional channel and source-local cooling test",
-  "summary": "Compared the actual fixed-regulator Wilson two-slice channel and isolated a source-compressed joint likelihood test without assuming small global heat trace; a gapped product comparison remains uniform despite divergent global pressure.",
-  "verification": "Native trace/Doob kernel and Schur proof; 26877 exact rational tensor-cell checks and primary attribution. Internal only.",
+  "started_utc": "2026-12-21T23:31:38.793Z",
+  "finished_utc": "2026-12-21T23:33:05.988Z",
+  "base_commit": "4cf969ba211aef0f78be1b46e5d924a46d5cb026",
+  "disposition": "falsified",
+  "priority": "A1/A3/C/D1 — Volume-first source-local cooling",
+  "summary": "Strictly positive interacting local transfer, unique vacuum and uniform vacuum gap do not imply volume-uniform cooling of an unchanged centered local signed source; the competing thermal sector leaves an order-one two-slice difference.",
+  "verification": "Analytic Perron transfer, min-max and original-period Duhamel bounds; 866 exact arithmetic checks. Internal only.",
   "blockers": [
-    "No uniform interacting bound on the source-relevant compressed likelihood or original physical soft response."
+    "This is not the Wilson model. No sector suppression or complete low-positive-frequency normalized Wilson bound was proved."
   ],
-  "next_step": "Seek non-product Wilson cancellation of exterior pressure only if it bounds the actual normalized source at physical resolution; otherwise pivot to a direct dynamical shell inequality.",
+  "next_step": "Pivot from abstract cooling to native signed physical shell control or a Wilson-specific estimate on competing source-bearing sectors.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-two-slice-retained-bridge-comparison.md",
-    "continuation/verify-wilson-two-slice-retained-bridge-comparison-2026-12-21.mjs"
+    "continuation/2026-12-21-positive-chain-source-cooling-counterexample.md",
+    "continuation/verify-positive-chain-source-cooling-counterexample-2026-12-21.mjs"
   ]
 }
