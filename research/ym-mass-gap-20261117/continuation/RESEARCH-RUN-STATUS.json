@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T03:45:30.840Z",
-  "finished_utc": "2026-12-21T03:47:10.622Z",
-  "base_commit": "d4e2228871e597839aceee9d51705fd562bc138e",
-  "disposition": "advance",
-  "priority": "C/D1: actual arbitrarily cold and ground-state Wilson source on fixed algebraic windows",
-  "summary": "A true-state mean electric occupation bound via the variational principle, then actual bounded commutator comparison to vacuum-preserving local dynamics, pays the complete signed forward and dissipative inverse fifth on any fixed algebraic band at B≥c/g and in the ground state.",
-  "verification": "Volume-uniform occupation bound, retained vacuum-annihilation with exact state, support-count loss, original physical pair array and 180204 finite exponent/incidence controls.",
+  "started_utc": "2026-12-21T04:00:47.934Z",
+  "finished_utc": "2026-12-21T04:02:59.940Z",
+  "base_commit": "66868e3af1f2fcb2e85f50ec5a1838493ea21633",
+  "disposition": "falsified",
+  "priority": "Track A A1/D1: price the entire proposed finite scalar clock-correction mechanism",
+  "summary": "Exact same-pair Maxwell reduction plus orthogonal-polynomial evaluation gives a uniform sharp correction-order rate and a necessary logarithmic degree budget for the modified vacuum dyadic sum. Fixed-order correction cannot certify unchanged source decay.",
+  "verification": "Actual original Maxwell clock; uniform vacuum/thermal normalized shell-density comparison; analytic Legendre reproducing kernel and 6121 exact rational witness checks.",
   "blockers": [
-    "Uncovered interval below every selected band at fixed g; no physical continuum or isotropic-transfer normalization",
-    "No absolute near-zero connected vacuum bound or common dense threshold"
+    "A gapless comparator can pass a sufficiently retuned source test; no unchanged native Wilson bound supplied",
+    "The near-zero physical Wilson vacuum response and common dense gap remain unpaid"
   ],
-  "next_step": "Seek actual Wilson control for the discarded near-zero region with a different mechanism, or construct decisive fixed-physical-scale signed vacuum decay beyond Maxwell.",
+  "next_step": "Seek genuinely interacting connected cancellation in the ordinary-field signed vacuum source without a shell-dependent mark; do not add clock directions.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-cold-vacuum-algebraic-bands.md",
-    "continuation/verify-wilson-cold-vacuum-algebraic-bands-2026-12-21.mjs"
+    "continuation/2026-12-21-maxwell-clock-tower-annular-cost.md",
+    "continuation/verify-maxwell-clock-tower-annular-cost-2026-12-21.mjs"
   ]
 }
