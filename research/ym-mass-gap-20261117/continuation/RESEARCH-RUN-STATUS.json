@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T15:30:28.045Z",
-  "finished_utc": "2026-12-21T15:32:35.763Z",
-  "base_commit": "330869b0848dbbc85c1362b5a1a5079e378c499e",
+  "started_utc": "2026-12-21T15:45:20.883Z",
+  "finished_utc": "2026-12-21T15:46:55.338Z",
+  "base_commit": "741e5449c5feb460d949804f9d51942d33cedb67",
   "disposition": "advance",
-  "priority": "Track A C/D1 fixed-physical block full signed original thermal readout",
-  "summary": "Full electric and magnetic dynamics localize on a fixed-size physical block without big-volume loss; original two-copy Gibbs state still required for the inside-cone diagnostic.",
-  "verification": "Actual Wilson Duhamel, original local Gibbs fourth moments, detailed-balance multiplier and canonical purification counterexample; 6,169 supporting checks.",
+  "priority": "A1/A3 — Positive full signed Wilson fixed-block estimate",
+  "summary": "Squared the native midpoint filter before localization. Positive same-state block readout gives two-sided amplitude enclosure, half local time support and exact cut-stationary subtraction.",
+  "verification": "5,081 matrix and scalar checks; analytic kernel factorization, midpoint Hilbert–Schmidt triangle, and unmodified KMS split. Not referee verification.",
   "blockers": [
-    "Actual interacting two-copy reduced-state bound, inside-cone spectral smallness, native finite-step continuum and dense threshold remain open."
+    "Actual interacting nonstationary two-copy block contribution remains unbounded.",
+    "Inverse-5/2 moment, dense threshold and continuum existence remain open."
   ],
-  "next_step": "Estimate the source-weighted two-copy block reduction in the actual Wilson law without inferring it from one-copy marginals or another Gibbs state.",
+  "next_step": "Estimate the actual normalized nonstationary block remainder in the original Gibbs purification or prove an inside-cone cancellation; do not optimize localization again.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-full-stress-fixed-block-purified-readout.md",
-    "continuation/verify-wilson-full-stress-fixed-block-purified-readout-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-positive-two-leg-block-stress.md",
+    "continuation/verify-wilson-positive-two-leg-block-stress-2026-12-21.mjs"
   ]
 }
