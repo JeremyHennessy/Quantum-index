@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "schema_version": 1,
-  "started_utc": "2026-12-21T02:29:53.854Z",
-  "finished_utc": "2026-12-21T02:32:22.769Z",
-  "base_commit": "dac33c6459f5e42bc4146fce2a682805afcaee08",
+  "started_utc": "2026-12-21T02:44:36.185Z",
+  "finished_utc": "2026-12-21T02:46:29.192Z",
+  "base_commit": "1a7adb84fca2e8e7b95ff5f6380a37b27a291dec",
   "disposition": "advance",
-  "priority": "C/D1: reproduce the crossing-face thermal resonance with populated common energies",
-  "summary": "Local electric Gibbs collars and an all-band slope-moment estimate yield a volume-uniform-in-size lower bound on the ordered weak-magnetic dissipative inverse fifth, with the genuine crossing faces and full signed source.",
-  "verification": "Exact local Fourier coefficients, direct populated-spectator witness, electric Gauss two-copy clustering, fixed-size positive-band limit, and 12722 rational arithmetic assertions. Coupling taken to zero first.",
+  "priority": "C/D1: genuinely joint finite-coupling/strip-length bright Wilson window",
+  "summary": "At fixed sufficiently large finite B a compact interior slope window survives at all strip lengths under actual local Wilson dynamics and the full Gauss Gibbs measure. The original signed measure has forward weight at least order g^4 and dissipative weight at least order g^5 on frequencies proportional to g.",
+  "verification": "Gibbs endpoint covariance analyticity, finite-slow-time local Duhamel comparison, compact smooth filter transfer, signed same-state pair-array comparison and 17003 exact finite arithmetic controls.",
   "blockers": [
-    "A joint coupling-volume or fixed nonzero-coupling estimate is not established",
-    "Physical continuum and the absolute vacuum low-frequency upper bound remain open"
+    "No uniform cooling limit B→∞ or higher-dimensional physical refinement",
+    "No absolute vacuum low-frequency upper bound, inverse-5/2 proof or dense physical gap"
   ],
-  "next_step": "Use local dynamical cohomology or a genuine interacting vacuum inequality, rather than repeating isolated thermal witnesses.",
+  "next_step": "Seek actual source-selective joint cooling or signed vacuum shell control beyond Maxwell rather than another fixed-B thermal resonance.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-populated-crossing-resonance-all-bands.md",
-    "continuation/verify-wilson-populated-crossing-resonance-all-bands-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-joint-strip-bright-window.md",
+    "continuation/verify-wilson-joint-strip-bright-window-2026-12-21.mjs"
   ]
 }

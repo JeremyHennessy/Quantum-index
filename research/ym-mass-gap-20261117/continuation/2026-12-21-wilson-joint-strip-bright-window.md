@@ -1,0 +1,56 @@
+# Finite-coupling bright thermal window uniformly in the connected Wilson strip
+
+December 21, 2026 UTC · Track A C/D1 · base 1a7adb84fca2e8e7b95ff5f6380a37b27a291dec. Ordered spatial-lattice SU(2) Wilson **Hamiltonian** in electric units, fixed spatial regulator and bounded transverse width. Equal chamber and crossing-face magnetic couplings, full physical Gauss trace, no cut on common electric or physical energies.
+
+**Result.** For every sufficiently large **fixed, finite** inverse temperature B there exist 0<a_B<b_B<∞ and g_B,h_B>0, independent of strip length N (in the family of the preceding witness), such that for every 0<g≤g_B the complete original signed scalar S satisfies
+
+    μ_fwd,S([a_B g,b_B g]) ≥ h_B g^4,
+    μ_diss,S([a_B g,b_B g]) ≥ (B a_B h_B/2) g^5.
+
+The forward measure uses lower-state Gibbs weight; the dissipative measure is (1−exp(−Bω)) times it on ω>0. The normalization includes 1/sqrt(N) once in S. In particular the dissipative inverse-fifth integral has a strictly positive lower bound at arbitrarily large or jointly increasing N, without taking g to zero first. Reduce g_B to ensure B a_B g≤1 and b_B g≤1. There is no uniformity in B→∞, no isotropic finite-step transfer claim, no physical continuum calibration and no assertion of a vacuum spectral edge.
+
+## 1. Find a compact interior window in the slope dynamics
+
+Use H=K+gV, A=E(V), C=E([I(V),V])/2 and D=[A,C] in the [preceding populated witness](2026-12-21-wilson-populated-crossing-resonance-all-bands.md). Write ω_0 for the electric Gibbs state at the same B. The connected-strip proof gives N^−1 ω_0(D*D)≥c_B>0 and N^−1 ω_0([A,D]^2)≤M_B uniformly in N. The same electric clustering (or the zero-interaction case of the full Gauss polymer bound) yields Var_0(C)/N≤L_B; enlarge L_B,M_B to be positive. All constants are for the genuine connected Wilson geometry.
+
+Let ν_C place N^−1 times the lower-index electric Gibbs weight times |C_ij|² at x=α_j−α_i, the difference in A slopes inside one K band. Center C by ω_0(C) only to remove the extensive mean contribution at x=0. Since [K,C]=0, [K,A]=0, the weights are equal at reversed nonzero slope and ν_C is symmetric. The preceding D measure is x²ν_C; its moment of order two is that of [A,D]. Choose a>0 small so (2a)²L_B≤c_B/8, and R>2a large so M_B/R²≤c_B/8. The first inequality controls the entire near-zero x² mass, not just a discrete atom. The second controls the unbounded slope tail. Therefore
+
+    ν_C([2a,R]) ≥ 3c_B/(8R²) =: k_B.
+
+Indeed the mass of x²ν_C on that positive interval is ≥3c_B/8 by symmetry; endpoint overlaps can only improve the lower bound. Fix any real smooth 0≤f≤1 supported in [a,2R], equal to 1 on [2a,R]. Its Fourier transform is integrable. We transfer only this fixed smooth test, not all discontinuous bands or the singular inverse test.
+
+## 2. Forward covariance converges jointly in length and coupling
+
+The [uncut fifth-order normal form](2026-12-15-wilson-uncut-submagnetic-rest-bound.md) gives the exact gauge-invariant unitary H'=K+D_poly+R_6, where D_poly=gA+g²C+O_loc(g³), [K,D_poly]=0 and R_6=O_loc(g^6). In the local bounded interaction norms the parent bounds hold with any preassigned finite size exponent by shrinking g; connected supports are produced by the commutator expansion. Write ω_g for the true rotated Gibbs state at the original period B. There is no replacement of this state by the global electric Gibbs state in trace norm.
+
+Two uniform local ingredients suffice:
+
+* **Gibbs continuity of fluctuation densities.** For bounded gauge-invariant interaction sums P,Q with size-weighted norms at the exponent used in the [Gauss polymer proof](2026-12-15-wilson-gauss-polymer-source-shell.md), the ordered covariance density N^−1[ω_g(PQ)−ω_g(P)ω_g(Q)] has magnitude ≤C_B||P||_loc||Q||_loc. For the same fixed P,Q (which may be a family with bounded norms), the difference from the electric state is at most C_B g ||P||_loc||Q||_loc. To see the difference rather than only boundedness, apply the proof's vertex-overlap gas to Tr(P_G e^(−B(K+wT))e^(uP)e^(vQ)), T=(H'−K)/g. The two endpoint exponentials retain the P-before-Q order on overlaps. Interleavings between disjoint groups still factor: within each family the multiplicity factorial is unchanged, and distinct groups commute. The complex scalar log branch from the convergent gas is bounded by O(N) on a w disk of radius independent of g and N (B fixed, T bounded), and fixed u,v disks after normalizing P,Q. The coefficient ∂u∂v log at 0 is the ordered connected covariance. Cauchy in the three variables gives the asserted difference between w=g and w=0 inside half that disk, and the uniform bound. Heat defects are kept on all unused links. This is the same connected estimate, including correlated exterior means, not a factorization approximation on the physical Gauss subspace.
+
+* **Rescaled local dynamics.** For each fixed T_0, the interaction-picture perturbation at times s with |s|≤T_0 in the slow clock is A+O_loc(g): E_g(s)=α_(s/g)((D_poly−gA+R_6)/g), and α is conjugation by the edge-on-site K. Norms, supports and gauge invariance are preserved even when the time dependence is only strong. Since C and each of its overlapping two-face terms commute with K, the Heisenberg image of each term at t/g is its bounded interaction-picture image; the reference image is τ^A_t. The local Duhamel difference of each term is O_(T_0)(g): compare with τ^A at intermediate times, sum commutators against E_g(s), using the bounded local interaction norm and the iterated overlap bound. The same chains, pairing overlapping supports with their exponential size bounds, give exponential localization in distance for both evolutions for |t|≤T_0. Equivalently one can truncate both dynamics on a radius-r collar and estimate the first chain reaching its complement by C_(T_0)e^(−κr). The rate κ can be chosen larger than the fixed Gauss-polymer size exponent times the strip's linear volume-growth constant, by using a higher fixed input interaction exponent. Telescoping these restricted images gives gauge-invariant localized terms; the difference has successive terms bounded by C_(T_0) min(g,e^(−κr)). Only O(r+1) anchor positions are incident to any given vertex for a radius-r term, and the support is O(r+1) vertices even at an end. Summing this sequence with the Gauss-polymer size weight gives o_(T_0)(1) in that norm and a bounded norm for each time image, uniformly in N. The full tensor-product chains can be proved before restriction to the invariant space, as in the normal form. No gauge-constrained tensor factorization in real time is assumed.
+
+These steps use the standard overlap-chain and local-approximation mechanism (see [Nachtergaele–Sims–Young](https://arxiv.org/abs/1810.02428)) and the analytic activity criterion used in the original polymer proof (see [Ueltschi](https://arxiv.org/abs/math-ph/0304003)). The above size-vs-radius argument is specific to a bounded-width strip; one cannot use it unchanged on expanding cubic boxes.
+
+Use the characteristic function N^−1[ω_g(C τ^(H')_(t/g)(C))−ω_g(C)^2]. Its sign corresponds to upper minus lower physical energy: in an exact energy basis the entry is |C_ij|² exp(it(E_j−E_i)/g). Its difference from the corresponding A time with ω_0 is o_(T_0)(1) for |t|≤T_0 by the two ingredients. For all t it is bounded by Var_g(C)/N (Cauchy–Schwarz and stationarity); the reference is bounded the same way. Thus first truncate the Fourier integral of f in time, then send g→0 with uniform errors for the truncated interval, and finally remove the time tail. This proves
+
+    sup_N | (1/N) ∫ f(ω/g) dν_raw,C,H',B(ω) − ∫ f(x) ν_C(dx) | → 0.
+
+Here ν_raw has neither 1/N nor detailed balance. Centering only changes the zero atom and f(0)=0. This Fourier step uses a forward covariance rather than a commutator divided by g; a plain O(g) bound for a commutator would not suffice after that division. It neither discards arbitrarily high common energies nor asks eigenvectors to depend uniformly on g.
+
+## 3. Carry both original signed legs through the actual physical window
+
+With W=−V, the signed source identities in the normal form read on a positive transition, omitting the diagonal H' and the common 1/sqrt(N),
+
+    S'_ij = 2 Q_ij + 2 J_ij + 2ω² X_ij + 2ω(E_2)_ij + 2(E_1+E_0)_ij,
+
+with harmless orientation convention for the sign of E_2. Q=H'−D_poly, [H',Q]=[D_poly,R_6]=O_loc(g^7), J=−g²C+O_loc(g³), X=O_loc(g), and E_i=O_loc(g^6). All amplitudes are in the exact H' spectrum. Only one commutator of Q is used. Apply the static variance inequality to each bounded term (complex or anti-self-adjoint terms by real/imaginary parts, or the ordered covariance bound above). The forward norm of its centered pair array on the window is at most its fluctuation norm per sqrt(N). On a g≤ω≤2Rg the identity gives
+
+    || S'/g² + 2C/sqrt(N) ||_(forward,f) = O_B,a,R(g).
+
+For the Q term use the exact ω division only on this window: g^7/(a g g²)=g^4/a. Centering or omitting the diagonal has no effect. The twice-inverted off-electric term costs g(2Rg)²/g²=O(g), and the remaining error estimates are smaller or O(g). This is a comparison in one common positive pair array, not a comparison of separate artificial spectra. By Section 2 the f-weighted norm of C/sqrt(N) is ≥sqrt(k_B/2) for all sufficiently small g uniformly in N. The reverse triangle inequality gives, for instance, h_B=k_B/2 after reducing g_B. The original state and measure are recovered by unitary conjugation. Detailed balance on the window and 1−exp(−y)≥y/2 for 0≤y≤1 give the dissipative inequality stated above, with a_B=a, b_B=2R. These imply respective lower bounds B a_B h_B/(2 b_B^5) and h_B/b_B^5 for the dissipative inverse fifth and g times the forward inverse fifth on (0,1].
+
+## Verification and scope
+
+The new estimate rules out removing the resonance just by making the system extensive at fixed sufficiently large B and tiny g. It does not prove divergence at any one g or persistence as B grows: the original local witness has Boltzmann weight proportional to e^(−216B). Equal Gibbs weights were used only within reference K bands; original true positive differences use their true asymmetric weights. The proof is compatible with a genuinely gapped vacuum with thermal transitions and does not exclude Maxwell, logarithmically improved vacuum tails, hidden neutral low states or surviving coherent curvature in the physical continuum. The filter comparison is in absolute bounded-frequency fluctuation densities; it is not an inverse-moment comparison and cannot control rare events after singular normalization outside this window. It uses no Wilson-loop clipping/perimeter argument. Next decisive target is a joint cooling bound for the unchanged vacuum-normalized signal, or a signed vacuum shell upper estimate beating the Maxwell borderline. More fixed-temperature bright windows alone cannot settle D1.
+
+[Exact finite arithmetic controls](verify-wilson-joint-strip-bright-window-2026-12-21.mjs) check the paired signed slope extraction, full near-zero cutoff debit, and the separated g powers. They are not a simulation of the full model or a substitute for the locality and complex Gibbs proof.
