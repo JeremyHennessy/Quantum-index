@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T15:45:20.883Z",
-  "finished_utc": "2026-12-21T15:46:55.338Z",
-  "base_commit": "741e5449c5feb460d949804f9d51942d33cedb67",
+  "started_utc": "2026-12-21T15:59:55.213Z",
+  "finished_utc": "2026-12-21T16:01:28.739Z",
+  "base_commit": "77cc33ae438eb4ed4fda002e2b1add64bd5fc012",
   "disposition": "advance",
-  "priority": "A1/A3 — Positive full signed Wilson fixed-block estimate",
-  "summary": "Squared the native midpoint filter before localization. Positive same-state block readout gives two-sided amplitude enclosure, half local time support and exact cut-stationary subtraction.",
-  "verification": "5,081 matrix and scalar checks; analytic kernel factorization, midpoint Hilbert–Schmidt triangle, and unmodified KMS split. Not referee verification.",
+  "priority": "A1/A3 — Native boundary-action control of the original two-copy block state",
+  "summary": "Bounded the exact cut-clock commutator of the original Gauss Gibbs square root by a single sum of native thermal boundary plaquette actions. All enclosing-volume and squared-boundary-norm factors are absent.",
+  "verification": "15,741 checks (5,741 exact matrix, incidence and quaternion; 10,000 scalar); proof uses the original thermal double commutator and pointwise rotor derivatives, not independent refereeing.",
   "blockers": [
-    "Actual interacting nonstationary two-copy block contribution remains unbounded.",
-    "Inverse-5/2 moment, dense threshold and continuum existence remain open."
+    "Matched and near-matched neutral weight not bounded.",
+    "Raw area estimate insufficient at fixed physical separation; full unbounded signed source needs a weighted estimate."
   ],
-  "next_step": "Estimate the actual normalized nonstationary block remainder in the original Gibbs purification or prove an inside-cone cancellation; do not optimize localization again.",
+  "next_step": "Pursue the original paired-state stress weight at matched and near-matched block frequencies or a true inside-cone cancellation; do not treat auxiliary clock drift as physical.",
   "evidence_paths": [
-    "continuation/2026-12-21-wilson-positive-two-leg-block-stress.md",
-    "continuation/verify-wilson-positive-two-leg-block-stress-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-purified-cut-boundary-debit.md",
+    "continuation/verify-wilson-purified-cut-boundary-debit-2026-12-21.mjs"
   ]
 }

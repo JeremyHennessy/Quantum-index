@@ -2,7 +2,7 @@
 
 **Shared operating guide:** [Unified research plan and completed-cycle receipt contract](UNIFIED-RESEARCH-OPERATING-PLAN.md). The companion reads this register and guide at the same exact research checkpoint.
 
-**Current C/D1 fixed-physical block readout:** [Positive two-leg estimate](2026-12-21-wilson-positive-two-leg-block-stress.md) improves the [original purified block comparison](2026-12-21-wilson-full-stress-fixed-block-purified-readout.md): half local time support, two-sided amplitude enclosure, squared error at zero proxy, exact subtraction of cut-stationary components. The independently needed original two-copy Gibbs reduction and its nonstationary stress remain uncontrolled; no inside-cone infrared gain.
+**Current C/D1 fixed-physical block readout:** [Positive two-leg estimate](2026-12-21-wilson-positive-two-leg-block-stress.md) keeps the original Gibbs state and exactly rejects cut-stationary terms. [Native boundary-action debit](2026-12-21-wilson-purified-cut-boundary-debit.md) bounds the original square-root state's cut-clock mismatch by a single thermal boundary-action sum, not total volume or squared area. Raw area still fails at fixed physical resolution; matched and near-matched source-weighted neutral stress remain unpaid.
 
 **Current C/D1 full-source thermal spatial exterior:** [Local fourth-moment retarded cone](2026-12-21-wilson-full-source-local-moment-retarded-cone.md) replaces the previous total-energy electric prefactor with true local Gibbs moments. The actual full signed Hamiltonian source has a volume-uniform outside-cone bound at fixed physical resolution, with all weights present. This does not control the inside connected low-frequency signal or finite-step continuum.
 
