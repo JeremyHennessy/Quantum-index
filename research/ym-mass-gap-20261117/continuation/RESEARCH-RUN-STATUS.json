@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T23:00:50.570Z",
-  "finished_utc": "2026-12-21T23:02:04.715Z",
-  "base_commit": "48d43ca2c8434e90bca2a93831895cc0d9aae220",
+  "started_utc": "2026-12-21T23:15:54.860Z",
+  "finished_utc": "2026-12-21T23:18:07.332Z",
+  "base_commit": "09139fd5145f0147eaf8df3f37a8dc802c944b23",
   "disposition": "advance",
-  "priority": "B1 — Original-period native mixed coordinate marks across incompatible weighted soft-color layers",
-  "summary": "The existing native pressure now bounds a signed two-leg defect at the exact slot of a sequential weighted-density edit, including noncommuting overlapping layers.",
-  "verification": "Positive congruence and Hölder proof, primary-source comparison, 10074 exact finite loss/threshold/decomposition checks. Internal.",
+  "priority": "A1/A3/C/D1 — Original-law conditional channel and source-local cooling test",
+  "summary": "Compared the actual fixed-regulator Wilson two-slice channel and isolated a source-compressed joint likelihood test without assuming small global heat trace; a gapped product comparison remains uniform despite divergent global pressure.",
+  "verification": "Native trace/Doob kernel and Schur proof; 26877 exact rational tensor-cell checks and primary attribution. Internal only.",
   "blockers": [
-    "Electric or full physical stress not covered; foundational native-pressure priority unresolved."
+    "No uniform interacting bound on the source-relevant compressed likelihood or original physical soft response."
   ],
-  "next_step": "Return to Track A ambient physical soft weight; constrain subsequent B1 originality work to the foundational native bridge rather than recombining abstract variants.",
+  "next_step": "Seek non-product Wilson cancellation of exterior pressure only if it bounds the actual normalized source at physical resolution; otherwise pivot to a direct dynamical shell inequality.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-SIGNED-SOFT-LAYERS-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-i-signed-soft-layers-2026-12-21.mjs"
+    "continuation/2026-12-21-wilson-two-slice-retained-bridge-comparison.md",
+    "continuation/verify-wilson-two-slice-retained-bridge-comparison-2026-12-21.mjs"
   ]
 }
