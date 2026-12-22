@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-21T23:45:06.890Z",
-  "finished_utc": "2026-12-21T23:46:50.566Z",
-  "base_commit": "fb152dfd67732494e50512e2109795588b0ab83a",
+  "started_utc": "2026-12-22T00:00:33.123Z",
+  "finished_utc": "2026-12-22T00:02:54.245Z",
+  "base_commit": "3abf32b063a4dcd5cae0ae071d2f576f98ce7b7f",
   "disposition": "advance",
-  "priority": "B2 — all-rank Racah centralizer versus unchanged eleven threshold cuts",
-  "summary": "Established theorem-level prior scope and an exact Gauss-complement reconstruction for 34 actual subfamilies; full Casimir irreducibility does not give the threshold survivor rank.",
-  "verification": "Corollary 5.5 and Theorem 5.6 checked in the primary source; 2061 exact incidence and singlet-weight checks; internal only.",
+  "priority": "A1/A3/C/D1 — original law center-blind full-rest source debit",
+  "summary": "A smooth even plaquette mark agrees exactly with the native source on ordinary fields. Paid the complete signed difference by an exponentially small original-period energy-weighted estimate, uniformly in volume.",
+  "verification": "Original spectral double commutator, known native exponential plaquette tail and explicit physical calibration; 22715 exact arithmetic checks. Internal only.",
   "blockers": [
-    "The literal powered-minor eleven-cut priority and the physical inverse moment remain open."
+    "No interacting bound for the retained even source, no calibration proved on the target physical path, and no positive spectral threshold."
   ],
-  "next_step": "Return to the native Wilson signed soft-shell estimate; for B2 seek a prior actual threshold-strand resolution rather than another centralizer presentation.",
+  "next_step": "Use unchanged Wilson dynamics to estimate the resolved even neutral source; do not optimize the rare branch again or project out its full exterior dynamics.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-RACAH-GENERATION-PRIORITY-2026-12-21.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-racah-generation-2026-12-21.mjs"
+    "continuation/2026-12-22-wilson-center-blind-rest-fsum.md",
+    "continuation/verify-wilson-center-blind-rest-fsum-2026-12-22.mjs"
   ]
 }
