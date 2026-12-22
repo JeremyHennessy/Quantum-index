@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T01:59:29.391Z",
-  "finished_utc": "2026-12-22T02:02:59.835Z",
-  "base_commit": "bc4599995fea44a8f4340f85b0ff117fcdc56665",
+  "started_utc": "2026-12-22T02:14:55.771Z",
+  "finished_utc": "2026-12-22T02:16:54.872Z",
+  "base_commit": "05decc781b41f0c4eec9a5bc002a5696f37e64ed",
   "disposition": "advance",
   "priority": "A1/A3/C",
-  "summary": "Finite nonzero magnetic Wilson cooling for bounded local source footprints and complete normalized Euclidean rest covariance, uniform in spatial volume at different original periods. Uses a matched-arc switch and explicitly small positive open-group probabilities, not a global heat trace.",
-  "verification": "Analytic proof for native and continuous time under stated smallness; 66,053 exact internal controls, including 16,384 two-period switches. Not external review.",
+  "summary": "Genuine finite nonzero near-electric native Wilson thermal-to-vacuum comparison in local trace norm, using one-step translated likelihood and controlled representation tails. No assumption that the off-diagonal block is determined by bare coordinate data.",
+  "verification": "99,226 exact internal multiplication-translation, path ratio, difference and cutoff controls; analytic proofs use the native block comparison. No external review.",
   "blockers": [
-    "Open-group rarity is not established on the physical isotropic weak-bare trajectory.",
-    "Finite-period small Euclidean error does not bound the physical inverse fifth or dense-family energy threshold."
+    "No controlled constants on the physical isotropic path or growing fixed-physical-scale link blocks.",
+    "Full signed stress dynamics, inverse-fifth spectral sum and dense-family threshold remain unpaid."
   ],
-  "next_step": "Test a source-weighted replacement for unconditional block-flag subcriticality on an actual weak-bare physical block, or discard this approach if surviving neutral transmission supplies a lower obstruction.",
+  "next_step": "Seek a physical-scale source-weighted boundary estimate rather than improving the restricted local trace rate.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-two-circle-local-cooling.md",
-    "continuation/verify-wilson-two-circle-local-cooling-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-native-local-quantum-cooling.md",
+    "continuation/verify-wilson-native-local-quantum-cooling-2026-12-22.mjs"
   ]
 }
