@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T02:14:55.771Z",
-  "finished_utc": "2026-12-22T02:16:54.872Z",
-  "base_commit": "05decc781b41f0c4eec9a5bc002a5696f37e64ed",
+  "started_utc": "2026-12-22T02:31:06.738Z",
+  "finished_utc": "2026-12-22T02:32:35.869Z",
+  "base_commit": "c1b08b530f4cf230ae3be9c0b24c4ca84dba4b7c",
   "disposition": "advance",
   "priority": "A1/A3/C",
-  "summary": "Genuine finite nonzero near-electric native Wilson thermal-to-vacuum comparison in local trace norm, using one-step translated likelihood and controlled representation tails. No assumption that the off-diagonal block is determined by bare coordinate data.",
-  "verification": "99,226 exact internal multiplication-translation, path ratio, difference and cutoff controls; analytic proofs use the native block comparison. No external review.",
+  "summary": "Actual native near-electric Wilson comparison controls the joint total representation grade and exponential-weighted local trace norm on some growing supports, with a support-versus-buffer cost and all original Gauss/partition weights retained.",
+  "verification": "Analytic translation and positive moment proofs plus 6,487 exact internal character, correlated-mixture, multigrade and tail checks. Not external review.",
   "blockers": [
-    "No controlled constants on the physical isotropic path or growing fixed-physical-scale link blocks.",
-    "Full signed stress dynamics, inverse-fifth spectral sum and dense-family threshold remain unpaid."
+    "The support-volume cost and bare-parameter dependence do not survive the target 3D physical block on the original trajectory.",
+    "The full time-dependent stress response, inverse fifth and common threshold remain open."
   ],
-  "next_step": "Seek a physical-scale source-weighted boundary estimate rather than improving the restricted local trace rate.",
+  "next_step": "Pivot away from stronger generic local-state norms: assess original-source-specific physical control or advance the pending theorem-level originality audit.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-native-local-quantum-cooling.md",
-    "continuation/verify-wilson-native-local-quantum-cooling-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-joint-spin-weighted-cooling.md",
+    "continuation/verify-wilson-joint-spin-weighted-cooling-2026-12-22.mjs"
   ]
 }
