@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T03:00:20.307Z",
-  "finished_utc": "2026-12-22T03:01:23.916Z",
-  "base_commit": "50f170d7269b7c0ba325c7245bd39bf82792d08b",
+  "started_utc": "2026-12-22T03:15:35.027Z",
+  "finished_utc": "2026-12-22T03:16:52.251Z",
+  "base_commit": "5de631a7e5eb42b5f0b20c2080d2d0864d820d38",
   "disposition": "falsified",
-  "priority": "A2/D1 actual signed stress correction",
-  "summary": "The actual Wilson bright shell excludes a tight bounded second primitive and any uniformly bounded third primitive retaining a fixed fraction of the original signal. Real-time filter gain and horizon scales are sharp on that shell.",
-  "verification": "42103 rational line and detailed-balance checks; exact original-law argument, parent upper/lower and explicit band-limited construction",
+  "priority": "A2/D1 genuine hard-versus-soft correction",
+  "summary": "Arbitrarily many actual hard Wilson bands force any fixed-degree second primitive that significantly corrects the populated soft shell to have divergent hard-band norm.",
+  "verification": "27196 exact character-energy and moving-node interpolation checks; original Gauss trace hard-cluster lower bound and soft-window interpolation",
   "blockers": [
-    "Full fixed-physical-scale normalized source suppression, lower frequencies, physical continuum calibration, inverse moment and common threshold remain open."
+    "Neither the physical scaling nor the absolute normalized soft-sector upper bound is paid."
   ],
-  "next_step": "Do not try bounded time derivatives alone; seek Wilson-specific suppression of the populated near-degenerate source in physical units.",
+  "next_step": "Pivot from derivative corrections to suppressing the original populated neutral source under genuine physical-scale dynamics.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-bright-primitive-debit.md",
-    "continuation/verify-wilson-bright-primitive-debit-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-hard-band-stress-correction-obstruction.md",
+    "continuation/verify-wilson-hard-band-stress-correction-obstruction-2026-12-22.mjs"
   ]
 }
