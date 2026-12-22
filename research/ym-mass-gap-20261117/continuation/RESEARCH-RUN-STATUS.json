@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T02:31:06.738Z",
-  "finished_utc": "2026-12-22T02:32:35.869Z",
-  "base_commit": "c1b08b530f4cf230ae3be9c0b24c4ca84dba4b7c",
+  "started_utc": "2026-12-22T02:45:00.000Z",
+  "finished_utc": "2026-12-22T02:48:01.929Z",
+  "base_commit": "a23a46633244324d738354934a9fd7986eab2ae2",
   "disposition": "advance",
-  "priority": "A1/A3/C",
-  "summary": "Actual native near-electric Wilson comparison controls the joint total representation grade and exponential-weighted local trace norm on some growing supports, with a support-versus-buffer cost and all original Gauss/partition weights retained.",
-  "verification": "Analytic translation and positive moment proofs plus 6,487 exact internal character, correlated-mixture, multigrade and tail checks. Not external review.",
+  "priority": "B2 — literal-cut conditioning",
+  "summary": "The actual five-cut star has quadratically many exponentially small positive penalty modes and no uniformly accurate polynomial-length sequence of hard deletions.",
+  "verification": "23371 exact incidence, multiplicity and rational spectral checks; analytic reduction to the pinned hereditary theorem and extensive-angle result, with an explicit full-frame counterexample to the inference.",
   "blockers": [
-    "The support-volume cost and bare-parameter dependence do not survive the target 3D physical block on the original trajectory.",
-    "The full time-dependent stress response, inverse fifth and common threshold remain open."
+    "Full eleven-cut distance to the matching-relation kernel, native Wilson low-frequency source weight, and independent originality review remain open."
   ],
-  "next_step": "Pivot away from stronger generic local-state norms: assess original-source-specific physical control or advance the pending theorem-level originality audit.",
+  "next_step": "Return to the actual unchanged signed Wilson source at fixed physical scale; do not infer a physical energy from the cut penalty.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-joint-spin-weighted-cooling.md",
-    "continuation/verify-wilson-joint-spin-weighted-cooling-2026-12-22.mjs"
+    "continuation/manuscript-partial-color/PAPER-II-B2-FIVE-CUT-SOFT-PENALTY-2026-12-22.md",
+    "continuation/manuscript-partial-color/verify-paper-ii-b2-five-cut-soft-penalty-2026-12-22.mjs"
   ]
 }
