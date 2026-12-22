@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T02:45:00.000Z",
-  "finished_utc": "2026-12-22T02:48:01.929Z",
-  "base_commit": "a23a46633244324d738354934a9fd7986eab2ae2",
-  "disposition": "advance",
-  "priority": "B2 — literal-cut conditioning",
-  "summary": "The actual five-cut star has quadratically many exponentially small positive penalty modes and no uniformly accurate polynomial-length sequence of hard deletions.",
-  "verification": "23371 exact incidence, multiplicity and rational spectral checks; analytic reduction to the pinned hereditary theorem and extensive-angle result, with an explicit full-frame counterexample to the inference.",
+  "started_utc": "2026-12-22T03:00:20.307Z",
+  "finished_utc": "2026-12-22T03:01:23.916Z",
+  "base_commit": "50f170d7269b7c0ba325c7245bd39bf82792d08b",
+  "disposition": "falsified",
+  "priority": "A2/D1 actual signed stress correction",
+  "summary": "The actual Wilson bright shell excludes a tight bounded second primitive and any uniformly bounded third primitive retaining a fixed fraction of the original signal. Real-time filter gain and horizon scales are sharp on that shell.",
+  "verification": "42103 rational line and detailed-balance checks; exact original-law argument, parent upper/lower and explicit band-limited construction",
   "blockers": [
-    "Full eleven-cut distance to the matching-relation kernel, native Wilson low-frequency source weight, and independent originality review remain open."
+    "Full fixed-physical-scale normalized source suppression, lower frequencies, physical continuum calibration, inverse moment and common threshold remain open."
   ],
-  "next_step": "Return to the actual unchanged signed Wilson source at fixed physical scale; do not infer a physical energy from the cut penalty.",
+  "next_step": "Do not try bounded time derivatives alone; seek Wilson-specific suppression of the populated near-degenerate source in physical units.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-II-B2-FIVE-CUT-SOFT-PENALTY-2026-12-22.md",
-    "continuation/manuscript-partial-color/verify-paper-ii-b2-five-cut-soft-penalty-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-bright-primitive-debit.md",
+    "continuation/verify-wilson-bright-primitive-debit-2026-12-22.mjs"
   ]
 }
