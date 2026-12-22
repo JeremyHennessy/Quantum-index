@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T00:59:57.694Z",
-  "finished_utc": "2026-12-22T01:02:54.951Z",
-  "base_commit": "f4caafe87e9c0027daf687fc86ab7de342635656",
+  "started_utc": "2026-12-22T01:15:53.885Z",
+  "finished_utc": "2026-12-22T01:18:26.249Z",
+  "base_commit": "1d9e7fa24c847d39739b00fe4c63b39001a472af",
   "disposition": "advance",
-  "priority": "A2/C/D1 — actual magnetic return within a fixed elementary-label neutral block",
-  "summary": "On the complete periodic spatial Wilson Hamiltonian two cross quadrants give an exact nonzero second-order neutral mixing term between a pair-singlet and pair-spin-one state with identical labels on every elementary link; the actual fixed-time Dyson coefficient is also strictly nonzero.",
-  "verification": "Analytic Gauss geometry, signed virtual denominators, independent spinor Haar recoupling and original-time Duhamel; 470358 exact internal assertions. No external review.",
+  "priority": "A2/C/D1",
+  "summary": "Bounded actual marked signed-source inverse-fifth weight on a quadratic frequency window of the full finite Wilson Hamiltonian cluster. The bound permits internal collisions and retains the full Gibbs denominator; it is not a bound on the unmarked source or the physical weak-bare limit.",
+  "verification": "Analytic path/commutator proof and 45,579 exact internal checks of periodic cochain, return arithmetic and rational energy-pair identities. Not external review.",
   "blockers": [
-    "Strong-electric expansion at fixed finite regulator, no uniform physical weak-bare limit.",
-    "A bare-channel source entry does not establish a Bohr line, source weight in a populated physical band, spectral decay or the missing inverse moment."
+    "Complete unchanged normalized source and cross terms at fixed physical separation remain unpaid.",
+    "No bound at arbitrarily smaller frequencies, along continuum refinement, or for a dense physical family."
   ],
-  "next_step": "Test a physical-band or calibrated source mechanism rather than compute more bare return coefficients; account for stationary subtraction and the actual mixed thermal or vacuum state.",
+  "next_step": "Pivot from further bare-shell improvements to a source-specific original-period estimate on the full retained exterior/cross term at fixed physical separation.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-root-neutral-magnetic-return.md",
-    "continuation/verify-wilson-root-neutral-magnetic-return-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-marked-neutral-frequency.md",
+    "continuation/verify-wilson-marked-neutral-frequency-2026-12-22.mjs"
   ]
 }
