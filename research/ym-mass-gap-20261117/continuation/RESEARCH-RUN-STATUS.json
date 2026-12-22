@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T00:14:54.831Z",
-  "finished_utc": "2026-12-22T00:17:08.736Z",
-  "base_commit": "9f194f4f60d0f0b41c40b45fbee954076e02cc9f",
-  "disposition": "advance",
-  "priority": "A1/A3/C — joint continuous-time rare field crossings on the actual Wilson slab",
-  "summary": "Paid arbitrary deterministic plaquette intervals in one original-period trace and used dyadic witnesses to bound connected exceptional components formed at different times in one slab, uniformly in spatial volume.",
-  "verification": "Original Dirichlet heat/Schatten, trace Hölder, joint native magnetic tails and full dyadic chaining; 46912 exact arithmetic checks. Internal only.",
+  "started_utc": "2026-12-22T00:30:11.465Z",
+  "finished_utc": "2026-12-22T00:32:17.379Z",
+  "base_commit": "0ac5684f64633989b4d1f269e7b64cf945bb0612",
+  "disposition": "falsified",
+  "priority": "A2/C/D1 — simultaneous cooling and finite-box neutral near-ties",
+  "summary": "An exactly volume-normalized massive scalar source gives positive true rest transitions at scale L^-2 and a finite-box inverse-fifth lower bound c L^3 exp(-2B)/B, without a thermodynamic density approximation.",
+  "verification": "Analytic direct occupied-mode matrix elements, exact original Gibbs weights and cutoff scaling; 1937310 exact arithmetic checks. Internal only.",
   "blockers": [
-    "No bound on the original ordinary center-even low-frequency signal or on the signature of composed slabs at fixed physical separation."
+    "This is a comparator, not a Wilson realization. The original Wilson low-positive-frequency bound or qualified vacuum-first comparison is still missing."
   ],
-  "next_step": "Pivot from rare-component screening to the original-law ordinary neutral response or a calibrated physical slab coupling.",
+  "next_step": "Target an interacting Wilson-specific source projection or spectral-cooling estimate; do not use generic logarithmic cooling or additional free finite-size examples as an advance on the gap.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-joint-slab-sign-crossing.md",
-    "continuation/verify-wilson-joint-slab-sign-crossing-2026-12-22.mjs"
+    "continuation/2026-12-22-finite-box-rest-thermal-near-ties.md",
+    "continuation/verify-finite-box-rest-thermal-near-ties-2026-12-22.mjs"
   ]
 }
