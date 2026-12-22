@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T00:30:11.465Z",
-  "finished_utc": "2026-12-22T00:32:17.379Z",
-  "base_commit": "0ac5684f64633989b4d1f269e7b64cf945bb0612",
-  "disposition": "falsified",
-  "priority": "A2/C/D1 — simultaneous cooling and finite-box neutral near-ties",
-  "summary": "An exactly volume-normalized massive scalar source gives positive true rest transitions at scale L^-2 and a finite-box inverse-fifth lower bound c L^3 exp(-2B)/B, without a thermodynamic density approximation.",
-  "verification": "Analytic direct occupied-mode matrix elements, exact original Gibbs weights and cutoff scaling; 1937310 exact arithmetic checks. Internal only.",
+  "started_utc": "2026-12-22T00:45:14.947Z",
+  "finished_utc": "2026-12-22T00:48:35.556Z",
+  "base_commit": "a9881cb3328882ea7134be3a446c91417d5fa8a2",
+  "disposition": "advance",
+  "priority": "B1 with A2/C neutral-sector scope check — native midpoint operator versus temporal face labels",
+  "summary": "Exact temporal character filters reproduce elementary midpoint link labels; every proper subset with at least two carriers on each side has an actual periodic four-carrier block where all joint label-only filters miss the partial-color projector by at least one half in operator norm.",
+  "verification": "Schur convolution, exact periodic gauge-space embedding, common-root projector and dense-range comparison; 488613 exact internal checks; primary duality theorem comparison, no external review.",
   "blockers": [
-    "This is a comparator, not a Wilson realization. The original Wilson low-positive-frequency bound or qualified vacuum-first comparison is still missing."
+    "The test states are not claimed to be physically light, or to have significant overlap with the full stress source. Originality remains unresolved."
   ],
-  "next_step": "Target an interacting Wilson-specific source projection or spectral-cooling estimate; do not use generic logarithmic cooling or additional free finite-size examples as an advance on the gap.",
+  "next_step": "Estimate actual interacting source weight inside the elementary-label-indistinguishable neutral sector, retaining its magnetic dynamics; keep the frozen manuscript and readiness B unchanged.",
   "evidence_paths": [
-    "continuation/2026-12-22-finite-box-rest-thermal-near-ties.md",
-    "continuation/verify-finite-box-rest-thermal-near-ties-2026-12-22.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-TEMPORAL-LABEL-COLLECTIVE-SEPARATION-2026-12-22.md",
+    "continuation/manuscript-partial-color/verify-paper-i-temporal-label-collective-separation-2026-12-22.mjs"
   ]
 }
