@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T01:44:54.202Z",
-  "finished_utc": "2026-12-22T01:48:40.163Z",
-  "base_commit": "a49ca0905d18935e14a884c95170e9914b078689",
-  "disposition": "falsified",
-  "priority": "A1/A2/D1",
-  "summary": "Actual Wilson connected-strip bright band is uniformly sixth-order in original-period Euclidean time contrast but carries an order-one lower bound in the dissipative inverse fifth. Exact relative conditional even-path likeness at fixed strip length does not remedy the spectral precision gap.",
-  "verification": "Gauge cochain, conditional density and quadratic frequency sensitivity controlled with 79,777 exact internal checks; proofs reuse the established full Gauss strip bright window and activity expansion. No external review.",
+  "started_utc": "2026-12-22T01:59:29.391Z",
+  "finished_utc": "2026-12-22T02:02:59.835Z",
+  "base_commit": "bc4599995fea44a8f4340f85b0ff117fcdc56665",
+  "disposition": "advance",
+  "priority": "A1/A3/C",
+  "summary": "Finite nonzero magnetic Wilson cooling for bounded local source footprints and complete normalized Euclidean rest covariance, uniform in spatial volume at different original periods. Uses a matched-arc switch and explicitly small positive open-group probabilities, not a global heat trace.",
+  "verification": "Analytic proof for native and continuous time under stated smallness; 66,053 exact internal controls, including 16,384 two-period switches. Not external review.",
   "blockers": [
-    "No normalized interacting infrared gain on the original weak-bare trajectory.",
-    "Retained exterior and full-source common-energy weights remain unpaid at the required singular precision."
+    "Open-group rarity is not established on the physical isotropic weak-bare trajectory.",
+    "Finite-period small Euclidean error does not bound the physical inverse fifth or dense-family energy threshold."
   ],
-  "next_step": "Pivot from small-magnetic-coupling precision tests to an original-law fixed-physical-scale signed bound or a coupled source-resolved cooling estimate.",
+  "next_step": "Test a source-weighted replacement for unconditional block-flag subcriticality on an actual weak-bare physical block, or discard this approach if surviving neutral transmission supplies a lower obstruction.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-bright-seam-precision.md",
-    "continuation/verify-wilson-bright-seam-precision-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-two-circle-local-cooling.md",
+    "continuation/verify-wilson-two-circle-local-cooling-2026-12-22.mjs"
   ]
 }
