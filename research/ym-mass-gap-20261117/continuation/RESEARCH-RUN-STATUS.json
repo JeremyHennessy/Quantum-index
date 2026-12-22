@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T01:30:39.958Z",
-  "finished_utc": "2026-12-22T01:33:18.931Z",
-  "base_commit": "6d136c62b09f8a54d275f7493ee3f64c4e3ccc6a",
-  "disposition": "advance",
-  "priority": "B1",
-  "summary": "Genuine SU(2) Wilson one-step relative physical norm separates sharp partial-color projections from positive mixtures of the same local twists, with minimum error tending to one half uniformly as the number of stars or cutoff grows. Does not bound source-specific Gibbs errors or prove worldwide priority.",
-  "verification": "Proof from the native crossing plaquette test and same-parity character comparison. 306,029 exact internal rational/integer checks; no external review.",
+  "started_utc": "2026-12-22T01:44:54.202Z",
+  "finished_utc": "2026-12-22T01:48:40.163Z",
+  "base_commit": "a49ca0905d18935e14a884c95170e9914b078689",
+  "disposition": "falsified",
+  "priority": "A1/A2/D1",
+  "summary": "Actual Wilson connected-strip bright band is uniformly sixth-order in original-period Euclidean time contrast but carries an order-one lower bound in the dissipative inverse fifth. Exact relative conditional even-path likeness at fixed strip length does not remedy the spectral precision gap.",
+  "verification": "Gauge cochain, conditional density and quadratic frequency sensitivity controlled with 79,777 exact internal checks; proofs reuse the established full Gauss strip bright window and activity expansion. No external review.",
   "blockers": [
-    "Full originality assessment remains open; some primary references were not accessible in full.",
-    "Track A unchanged: normalized retained exterior contribution and actual weak-bare inverse moment remain unpaid."
+    "No normalized interacting infrared gain on the original weak-bare trajectory.",
+    "Retained exterior and full-source common-energy weights remain unpaid at the required singular precision."
   ],
-  "next_step": "Return Track A priority to a fixed-physical-scale interacting bound on the full unchanged signed source, including the exterior means.",
+  "next_step": "Pivot from small-magnetic-coupling precision tests to an original-law fixed-physical-scale signed bound or a coupled source-resolved cooling estimate.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-POSITIVE-TWIST-APPROXIMATION-2026-12-22.md",
-    "continuation/manuscript-partial-color/verify-paper-i-positive-twist-approximation-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-bright-seam-precision.md",
+    "continuation/verify-wilson-bright-seam-precision-2026-12-22.mjs"
   ]
 }
