@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T03:59:23.745Z",
-  "finished_utc": "2026-12-22T04:00:32.500Z",
-  "base_commit": "4455b29fcd083ed564886a614847414705fb230a",
+  "started_utc": "2026-12-22T04:14:36.525Z",
+  "finished_utc": "2026-12-22T04:16:28.142Z",
+  "base_commit": "e3cdc8ade556f8c45bf17e430dc976c5b7bcdd96",
   "disposition": "advance",
-  "priority": "A2/D1 connected quartic magnetic root dynamics",
-  "summary": "The full fourth-order non-scalar root coefficient has only active single faces and link-connected pairs. Its operator norm is uniform after removing its scalar part.",
-  "verification": "64522 exact periodic face-incidence and additive-block checks; exact two-factor total-shell parallel transport and uniform local resolvent Cauchy estimate",
+  "priority": "A2/D1: exact connected quartic neutral-root operator reduction",
+  "summary": "The full root quartic lies in the real degree-two pair-Casimir span. Six entries reconstruct it; three components decide all leading true root-window stress transitions.",
+  "verification": "Analytical tensor-rank, conjugation and Jacobi support checks; 96,166 exact geometry and algebra assertions, not external review or Wilson amplitude evaluation.",
   "blockers": [
-    "Nearby nonzero stress matrix entries and the uniform finite-coupling/physical remainder are still open."
+    "Actual noncommuting quartic coefficients not evaluated",
+    "Fixed physical scale, finite-coupling remainder and full inverse-5/2 moment remain open"
   ],
-  "next_step": "Compute or decisively test the noncommuting connected quartic part for a real neighboring channel.",
+  "next_step": "Evaluate six localized root matrix entries or compute a direct noncommuting component, retaining all connected face terms.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-neutral-root-connected-quartic.md",
-    "continuation/verify-wilson-neutral-root-connected-quartic-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-neutral-root-quartic-casimir.md",
+    "continuation/verify-wilson-neutral-root-quartic-casimir-2026-12-22.mjs"
   ]
 }
