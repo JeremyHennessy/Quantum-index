@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T05:00:52.877Z",
-  "finished_utc": "2026-12-22T05:02:40.455Z",
-  "base_commit": "d1654fb30014780521ee18a738e9537426a41adb",
+  "started_utc": "2026-12-22T05:15:58.838Z",
+  "finished_utc": "2026-12-22T05:17:00.523Z",
+  "base_commit": "7bca837b41db570bd9716b5f3e0b8c3c173dd820",
   "disposition": "advance",
-  "priority": "A2/D1: actual thermal neutral spectral block weight",
-  "summary": "A bulk-spin commutator bound gives quantitative off-diagonal root stress weight. Translated true spectral rectangles and exact fixed-period Gibbs weights give a positive dissipative inverse-fifth lower bound and a divergent forward inverse fifth at fixed regulator.",
-  "verification": "Exact coupled-spin trace recurrence, Gram correction, Gibbs/Bessel argument, and 28,119 independent integer recoupling/commutator assertions. No external peer review.",
+  "priority": "B1: robust signed local twist variation at the original Wilson midpoint",
+  "summary": "An averaged k-cut witness on actual crossing plaquette states gives a growing total-variation requirement for arbitrary correlated signed measures approximating the sharp cut, even with nonzero uniform relative error.",
+  "verification": "Dense physical midpoint and exact moment proof; absolute variation duality; 79,254 exact integer assertions comparing independent alternating and factored evaluations. Internal verification only.",
   "blockers": [
-    "Explicit Boltzmann/partition weight may vanish at cooling or larger volume",
-    "No uniform finite-g radius, isotropic physical source comparison, upper bounds on complete spectral tails or common threshold"
+    "Full theorem-level originality comparison and independent referee review remain open",
+    "Physical low-energy source bound, inverse moment and common threshold remain unproved"
   ],
-  "next_step": "Test the necessary cooling/population control in the required limit or pursue an independent physical-scale source estimate; don't refine the same finite-label selection rule.",
+  "next_step": "Return to primary physical source work: test actual cooling/population against near-degeneracy in the required limit without assuming the fixed-regulator witness survives.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-neutral-root-populated-inverse-band.md",
-    "continuation/verify-wilson-neutral-root-populated-inverse-band-2026-12-22.mjs"
+    "continuation/manuscript-partial-color/PAPER-I-SIGNED-TWIST-ROBUST-VARIATION-2026-12-22.md",
+    "continuation/manuscript-partial-color/verify-paper-i-signed-twist-robust-variation-2026-12-22.mjs"
   ]
 }
