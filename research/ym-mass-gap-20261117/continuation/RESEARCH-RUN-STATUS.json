@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T03:30:42.689Z",
-  "finished_utc": "2026-12-22T03:32:06.760Z",
-  "base_commit": "193a6c066663a31269a79bfe487831355907908e",
+  "started_utc": "2026-12-22T03:44:58.337Z",
+  "finished_utc": "2026-12-22T03:46:11.574Z",
+  "base_commit": "7678d2a6b81059b970311b9ecc808dbd51a655f8",
   "disposition": "advance",
-  "priority": "A2/C whole neutral root dynamics",
-  "summary": "The actual second-order root Hamiltonian is the sum of two explicit pair Casimirs. It has a simple spectrum with quantitative spacings and produces distinct root-supported windows in the entire interacting cluster.",
-  "verification": "47952 exact root contraction, active-face energy and spectral-gap inequalities; exact short-loop contraction and full-cluster quasimode argument",
+  "priority": "A2/D1 actual quartic neutral stress selection",
+  "summary": "The true fourth-order source has spin bandwidth two; quadratic mixing gives geometric relative tails between distant high-spin root channels in exact disjoint-energy windows.",
+  "verification": "29344 exact cut, support and channel-distance checks; ungauged tensor-rank audit, Neumann tail and unchanged-source packet estimate",
   "blockers": [
-    "Signed stress transition amplitudes, other common thermal states, and physical scaling remain unpaid."
+    "Adjacent, low-spin, and non-root source contributions; fixed physical scaling and full inverse moment remain open."
   ],
-  "next_step": "Use the now separated crossed-pair windows to test the first noncommuting signed source coefficient.",
+  "next_step": "Evaluate a genuinely neighboring root coefficient or prove its selection rule, then address the full source rather than optimizing distant tails.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-neutral-root-quadratic-spectrum.md",
-    "continuation/verify-wilson-neutral-root-quadratic-spectrum-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-neutral-root-stress-channel-tail.md",
+    "continuation/verify-wilson-neutral-root-stress-channel-tail-2026-12-22.mjs"
   ]
 }
