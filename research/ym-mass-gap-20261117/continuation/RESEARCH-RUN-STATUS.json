@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T03:15:35.027Z",
-  "finished_utc": "2026-12-22T03:16:52.251Z",
-  "base_commit": "5de631a7e5eb42b5f0b20c2080d2d0864d820d38",
-  "disposition": "falsified",
-  "priority": "A2/D1 genuine hard-versus-soft correction",
-  "summary": "Arbitrarily many actual hard Wilson bands force any fixed-degree second primitive that significantly corrects the populated soft shell to have divergent hard-band norm.",
-  "verification": "27196 exact character-energy and moving-node interpolation checks; original Gauss trace hard-cluster lower bound and soft-window interpolation",
+  "started_utc": "2026-12-22T03:30:42.689Z",
+  "finished_utc": "2026-12-22T03:32:06.760Z",
+  "base_commit": "193a6c066663a31269a79bfe487831355907908e",
+  "disposition": "advance",
+  "priority": "A2/C whole neutral root dynamics",
+  "summary": "The actual second-order root Hamiltonian is the sum of two explicit pair Casimirs. It has a simple spectrum with quantitative spacings and produces distinct root-supported windows in the entire interacting cluster.",
+  "verification": "47952 exact root contraction, active-face energy and spectral-gap inequalities; exact short-loop contraction and full-cluster quasimode argument",
   "blockers": [
-    "Neither the physical scaling nor the absolute normalized soft-sector upper bound is paid."
+    "Signed stress transition amplitudes, other common thermal states, and physical scaling remain unpaid."
   ],
-  "next_step": "Pivot from derivative corrections to suppressing the original populated neutral source under genuine physical-scale dynamics.",
+  "next_step": "Use the now separated crossed-pair windows to test the first noncommuting signed source coefficient.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-hard-band-stress-correction-obstruction.md",
-    "continuation/verify-wilson-hard-band-stress-correction-obstruction-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-neutral-root-quadratic-spectrum.md",
+    "continuation/verify-wilson-neutral-root-quadratic-spectrum-2026-12-22.mjs"
   ]
 }
