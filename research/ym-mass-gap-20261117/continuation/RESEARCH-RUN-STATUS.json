@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T00:45:14.947Z",
-  "finished_utc": "2026-12-22T00:48:35.556Z",
-  "base_commit": "a9881cb3328882ea7134be3a446c91417d5fa8a2",
+  "started_utc": "2026-12-22T00:59:57.694Z",
+  "finished_utc": "2026-12-22T01:02:54.951Z",
+  "base_commit": "f4caafe87e9c0027daf687fc86ab7de342635656",
   "disposition": "advance",
-  "priority": "B1 with A2/C neutral-sector scope check — native midpoint operator versus temporal face labels",
-  "summary": "Exact temporal character filters reproduce elementary midpoint link labels; every proper subset with at least two carriers on each side has an actual periodic four-carrier block where all joint label-only filters miss the partial-color projector by at least one half in operator norm.",
-  "verification": "Schur convolution, exact periodic gauge-space embedding, common-root projector and dense-range comparison; 488613 exact internal checks; primary duality theorem comparison, no external review.",
+  "priority": "A2/C/D1 — actual magnetic return within a fixed elementary-label neutral block",
+  "summary": "On the complete periodic spatial Wilson Hamiltonian two cross quadrants give an exact nonzero second-order neutral mixing term between a pair-singlet and pair-spin-one state with identical labels on every elementary link; the actual fixed-time Dyson coefficient is also strictly nonzero.",
+  "verification": "Analytic Gauss geometry, signed virtual denominators, independent spinor Haar recoupling and original-time Duhamel; 470358 exact internal assertions. No external review.",
   "blockers": [
-    "The test states are not claimed to be physically light, or to have significant overlap with the full stress source. Originality remains unresolved."
+    "Strong-electric expansion at fixed finite regulator, no uniform physical weak-bare limit.",
+    "A bare-channel source entry does not establish a Bohr line, source weight in a populated physical band, spectral decay or the missing inverse moment."
   ],
-  "next_step": "Estimate actual interacting source weight inside the elementary-label-indistinguishable neutral sector, retaining its magnetic dynamics; keep the frozen manuscript and readiness B unchanged.",
+  "next_step": "Test a physical-band or calibrated source mechanism rather than compute more bare return coefficients; account for stationary subtraction and the actual mixed thermal or vacuum state.",
   "evidence_paths": [
-    "continuation/manuscript-partial-color/PAPER-I-TEMPORAL-LABEL-COLLECTIVE-SEPARATION-2026-12-22.md",
-    "continuation/manuscript-partial-color/verify-paper-i-temporal-label-collective-separation-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-root-neutral-magnetic-return.md",
+    "continuation/verify-wilson-root-neutral-magnetic-return-2026-12-22.mjs"
   ]
 }
