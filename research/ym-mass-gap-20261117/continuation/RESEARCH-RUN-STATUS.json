@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T04:30:27.384Z",
-  "finished_utc": "2026-12-22T04:32:16.279Z",
-  "base_commit": "d388bf02b1f29b17b115481ae9c33169c3c097fd",
+  "started_utc": "2026-12-22T04:44:32.901Z",
+  "finished_utc": "2026-12-22T04:46:58.115Z",
+  "base_commit": "81534a6944e80e8fc06fef822ae83770b657646b",
   "disposition": "advance",
-  "priority": "A2/D1: evaluate a complete neutral-root quartic coefficient",
-  "summary": "Connected pairs cannot affect either pure quadratic Casimir coefficient. The two original-square terms give an exact positive Y-squared coefficient, proving the full quartic has nonzero two-step crossed-spin entries.",
-  "verification": "Rank and geometric exclusion proof, exact rational short-chain eigenvector recursion independent of self-energy derivation, and 71,793 geometry/arithmetic assertions. Not external review.",
+  "priority": "A2/D1: actual surviving neutral signed-source overlap",
+  "summary": "The pure crossed-quadrant quartic coefficient is at least order D^-4 and the commuting identity would require order D^-6. The full Wilson quartic therefore has a nonzero original signed stress entry between selected disjoint true quadratic windows.",
+  "verification": "Exact rank localization and fusion probabilities, independent phase-insensitive interpolation and 1,362 rational finite path assertions; not external review.",
   "blockers": [
-    "Commutation with actual quadratic F not decided",
-    "Complete normalized signed source at fixed physical scale, inverse-5/2 moment, and common gap open"
+    "Which root windows, size and thermal population of the transition are unquantified",
+    "No full spectral rectangle, fixed physical separation, inverse-5/2 moment, continuum construction or common threshold"
   ],
-  "next_step": "Evaluate the pure X-squared coefficient of a single crossed quadrant and compare with b_D^2 c_Y^2/a_D^2 in the required polynomial-in-F relation (c_Y^2 denotes the coefficient of Y squared).",
+  "next_step": "Seek a quantitative source-weighted spectral rectangle or thermal population estimate, not another quartic selection rule.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-neutral-root-quartic-second-step.md",
-    "continuation/verify-wilson-neutral-root-quartic-second-step-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-neutral-root-true-signed-transition.md",
+    "continuation/verify-wilson-neutral-root-true-signed-transition-2026-12-22.mjs"
   ]
 }
