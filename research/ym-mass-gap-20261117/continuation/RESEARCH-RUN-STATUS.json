@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-22T04:44:32.901Z",
-  "finished_utc": "2026-12-22T04:46:58.115Z",
-  "base_commit": "81534a6944e80e8fc06fef822ae83770b657646b",
+  "started_utc": "2026-12-22T05:00:52.877Z",
+  "finished_utc": "2026-12-22T05:02:40.455Z",
+  "base_commit": "d1654fb30014780521ee18a738e9537426a41adb",
   "disposition": "advance",
-  "priority": "A2/D1: actual surviving neutral signed-source overlap",
-  "summary": "The pure crossed-quadrant quartic coefficient is at least order D^-4 and the commuting identity would require order D^-6. The full Wilson quartic therefore has a nonzero original signed stress entry between selected disjoint true quadratic windows.",
-  "verification": "Exact rank localization and fusion probabilities, independent phase-insensitive interpolation and 1,362 rational finite path assertions; not external review.",
+  "priority": "A2/D1: actual thermal neutral spectral block weight",
+  "summary": "A bulk-spin commutator bound gives quantitative off-diagonal root stress weight. Translated true spectral rectangles and exact fixed-period Gibbs weights give a positive dissipative inverse-fifth lower bound and a divergent forward inverse fifth at fixed regulator.",
+  "verification": "Exact coupled-spin trace recurrence, Gram correction, Gibbs/Bessel argument, and 28,119 independent integer recoupling/commutator assertions. No external peer review.",
   "blockers": [
-    "Which root windows, size and thermal population of the transition are unquantified",
-    "No full spectral rectangle, fixed physical separation, inverse-5/2 moment, continuum construction or common threshold"
+    "Explicit Boltzmann/partition weight may vanish at cooling or larger volume",
+    "No uniform finite-g radius, isotropic physical source comparison, upper bounds on complete spectral tails or common threshold"
   ],
-  "next_step": "Seek a quantitative source-weighted spectral rectangle or thermal population estimate, not another quartic selection rule.",
+  "next_step": "Test the necessary cooling/population control in the required limit or pursue an independent physical-scale source estimate; don't refine the same finite-label selection rule.",
   "evidence_paths": [
-    "continuation/2026-12-22-wilson-neutral-root-true-signed-transition.md",
-    "continuation/verify-wilson-neutral-root-true-signed-transition-2026-12-22.mjs"
+    "continuation/2026-12-22-wilson-neutral-root-populated-inverse-band.md",
+    "continuation/verify-wilson-neutral-root-populated-inverse-band-2026-12-22.mjs"
   ]
 }
