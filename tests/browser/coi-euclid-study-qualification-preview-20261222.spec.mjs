@@ -84,14 +84,42 @@ test('test-only Euclid study scope and primary source links within existing card
       }
       await card.scrollIntoViewIfNeeded();
       // Wait for the actual card to settle; do not hide the header or alter CSS.
-      await expect.poll(()=>card.evaluate(async n=>{
-        const get=()=>{const r=n.getBoundingClientRect();return [r.top,r.bottom,scrollY];};
-        const a=get();
-        for(let i=0;i<3;i++)await new Promise(resolve=>requestAnimationFrame(resolve));
-        const b=get();
-        const h=document.querySelector('.site-header').getBoundingClientRect().bottom;
-        return a.every((v,i)=>Math.abs(v-b[i])<1)&&b[0]>=h&&b[1]<=innerHeight;
-      }),{timeout:10000}).toBe(true);
+      // Diagnostic-only follow-up: retain the exact visibility predicate.
+      // Capture both scrollports so a timeout distinguishes moving geometry,
+      // header overlap, viewport overflow and clipping by the sticky detail pane.
+      let lastGeometry;
+      try {
+        await expect.poll(async()=>{
+          lastGeometry=await card.evaluate(async n=>{
+            const get=()=>{const r=n.getBoundingClientRect();return [r.top,r.bottom,scrollY];};
+            const a=get();
+            for(let i=0;i<3;i++)await new Promise(resolve=>requestAnimationFrame(resolve));
+            const b=get();
+            const h=document.querySelector('.site-header').getBoundingClientRect().bottom;
+            const pane=document.querySelector('#programmeDetail');
+            const pr=pane.getBoundingClientRect();
+            const stable=a.every((v,i)=>Math.abs(v-b[i])<1);
+            const belowHeader=b[0]>=h;
+            const withinViewport=b[1]<=innerHeight;
+            return {
+              a,b,h,innerHeight,stable,belowHeader,withinViewport,
+              pane:{top:pr.top,bottom:pr.bottom,clientHeight:pane.clientHeight,
+                scrollHeight:pane.scrollHeight,scrollTop:pane.scrollTop,
+                overflowY:getComputedStyle(pane).overflowY},
+              passed:stable&&belowHeader&&withinViewport
+            };
+          });
+          return lastGeometry.passed;
+        },{timeout:10000}).toBe(true);
+      } catch(error) {
+        // Attach the exact last predicate sample, not a new post-failure layout.
+        const diagnostic={studyId:s.id,width,project:info.project.name,lastGeometry};
+        console.log('COI_QUALIFICATION_GEOMETRY '+JSON.stringify(diagnostic));
+        await info.attach('qualification-geometry-'+s.id+'-'+width,{
+          body:JSON.stringify(diagnostic,null,2),contentType:'application/json'
+        });
+        throw error;
+      }
       const shot=info.outputPath('qualification-'+s.id+'-'+width+'.png');
       await page.screenshot({path:shot,fullPage:false});
       await info.attach('qualification-'+s.id+'-'+width,{path:shot,contentType:'image/png'});
