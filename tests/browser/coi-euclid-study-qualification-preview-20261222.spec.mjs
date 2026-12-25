@@ -89,6 +89,7 @@ test('test-only Euclid study scope and primary source links within existing card
       // header overlap, viewport overflow and clipping by the sticky detail pane.
       let lastGeometry;
       let attemptedHeaderClearance=false;
+      let attemptedMobileClearance=false;
       try {
         await expect.poll(async()=>{
           lastGeometry=await card.evaluate(async n=>{
@@ -122,6 +123,21 @@ test('test-only Euclid study scope and primary source links within existing card
               const shift=Math.ceil(h+8-r.top);
               if(shift>0&&getComputedStyle(pane).position==='sticky'&&pane.scrollTop>=shift&&r.bottom+shift<=Math.min(pr.bottom,innerHeight)){
                 pane.scrollBy({top:-shift,behavior:'instant'});
+              }
+            });
+          }
+          // December 24 Chromium mobile: bottom 844.421875, viewport 844.
+          // The detail pane has no internal scroll range. Use the document
+          // scrollport once when there is space, keeping the strict predicate.
+          if(width===390&&!attemptedMobileClearance&&lastGeometry.stable&&lastGeometry.belowHeader&&!lastGeometry.withinViewport){
+            attemptedMobileClearance=true;
+            await card.evaluate(n=>{
+              const r=n.getBoundingClientRect(),pane=document.querySelector('#programmeDetail');
+              const h=document.querySelector('.site-header').getBoundingClientRect().bottom;
+              const shift=Math.ceil(r.bottom-innerHeight)+8;
+              const doc=document.scrollingElement;
+              if(r.bottom>innerHeight&&getComputedStyle(pane).position!=='sticky'&&pane.scrollHeight<=pane.clientHeight&&r.top-shift>=h&&doc.scrollHeight-doc.clientHeight-doc.scrollTop>=shift){
+                window.scrollBy({top:shift,behavior:'instant'});
               }
             });
           }
