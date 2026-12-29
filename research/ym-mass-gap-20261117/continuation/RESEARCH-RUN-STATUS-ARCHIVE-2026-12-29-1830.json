@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T18:30:10.585Z",
+  "finished_utc": "2026-12-29T18:37:03.200Z",
+  "base_commit": "a749f799ef57e2eaf1ec3a46df70fde608160c3c",
+  "disposition": "advance",
+  "priority": "D1/C actual periodic neutral sector fixed-box collapse and original signed-source compression; Paper I exact compact-group uncertainty antecedent",
+  "summary": "Actual fixed finite periodic Wilson flat geometry dist≤C_L W^1/4 with sharp coherent quartic example; full compact IMS gives E0≥e_*−C_Lκ^-1/8 including singular flat ranks. Exact tree quotient and Fourier/winding heat trace give center zero-point minimum, actual gauge-invariant center-even scalar trial families show genuine native excitation collapse at fixed L. Exact two-sided original magnetic coupling secants control full coherent low-band compression and original centered vacuum signed-source weight ≤C_L(δ+κ^-1/8). This is not fixed-physical joint refinement. Paper I deterministic Haar cap credited directly to Alagic–Russell theorem; actual zero-spatial anisotropic Wilson counter proves classical cap+root not enough for isotropic interacting suppression.",
+  "verification": "Independent analytic checks of torus relator geometry, quaternion flat control, sharp quartic family, singular normal IMS, quotient kinetic and Fourier minimum, nine harmonic directions, symmetry projection/trial upper and exact source compression; root 290 exact+38 numerical, independent replay 12,030 exact and 4,080 numerical curl/heat/compression checks (3,255+225+600). Separate full primary theorem-level priority audit and five radial diagnostics replayed; known small-volume Lüscher antecedents credited, no novelty. No actual full physical lattice simulation, no external review.",
+  "blockers": [
+    "Fixed L then κ→∞ does not establish growing physical volume/logarithmic coupling, C_L not uniform and squared physical source calibration not paid",
+    "No ordered E_rest, physical inverse fifth, zero atom exclusion or dense common mass threshold",
+    "Native scalar spectral collapse and small source overlap distinct, no inference of low physical state count or source lower",
+    "Paper I/II worldwide originality/readiness B, all-group existence open"
+  ],
+  "next_step": "Investigate actual source-specific connected/local uniform physical-volume response rather than another fixed-box rate optimization; preserve complete signed stress, collective exterior means, physical clock and ordered rest. Continue theorem-level priority audit of interacting marked pressure and cap-aware hereditary theorem.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1830/ROOT-FIXED-TORUS-FLAT-DISTANCE-AND-LOW-SOURCE-RATE.md",
+    "continuation/recovery/2026-12-29/1830/ROOT-REPLAY-NEUTRAL.log",
+    "continuation/recovery/2026-12-29/1830/ROOT-REPLAY-PRIORITY.log",
+    "continuation/recovery/2026-12-29/1830/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1830/neutral-dynamics/fixture.py",
+    "continuation/recovery/2026-12-29/1830/neutral-dynamics/proof.md",
+    "continuation/recovery/2026-12-29/1830/neutral-dynamics/results.json",
+    "continuation/recovery/2026-12-29/1830/priority/PAPER-I-COMPACT-GROUP-OPERATOR-UNCERTAINTY-PRIORITY.md",
+    "continuation/recovery/2026-12-29/1830/priority/verify-haar-uncertainty.log",
+    "continuation/recovery/2026-12-29/1830/priority/verify-haar-uncertainty.py",
+    "continuation/recovery/2026-12-29/1830/verify-flat-rate.log",
+    "continuation/recovery/2026-12-29/1830/verify-flat-rate.py"
+  ]
+}

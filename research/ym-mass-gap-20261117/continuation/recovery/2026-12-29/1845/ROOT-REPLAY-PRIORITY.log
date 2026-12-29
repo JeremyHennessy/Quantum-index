@@ -1,0 +1,6 @@
+p 2.5 strict PSD majorant gap 0.0023826634328068449996186886 proved lower 0.00214140625
+even p 2 gap A-Bstrict -0.0001200016
+even p 4 gap A-Bstrict -0.063040021600384
+even p 6 gap A-Bstrict -0.9627601215043201
+even p 8 gap A-Bstrict -5.043553947827217
+All exact analytic inequalities consistent with high precision diagonalization.

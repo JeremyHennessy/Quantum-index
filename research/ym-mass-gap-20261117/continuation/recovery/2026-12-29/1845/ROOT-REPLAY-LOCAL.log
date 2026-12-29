@@ -1,0 +1,259 @@
+{
+  "exact_checks": 12000,
+  "numerical_checks": 204,
+  "rows": [
+    {
+      "L": 3,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 15.0,
+      "E0": 191.3585452764342,
+      "derivative": 17.71838382189205,
+      "curvature": 7.0084026578918195
+    },
+    {
+      "L": 3,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 15.0,
+      "E0": 191.8752160549041,
+      "derivative": 17.766223708787415,
+      "curvature": 7.0552042255239105
+    },
+    {
+      "L": 3,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 15.0,
+      "E0": 192.597464326866,
+      "derivative": 17.833098548783887,
+      "curvature": 7.162923181650127
+    },
+    {
+      "L": 3,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 15.0,
+      "E0": 191.3585452764342,
+      "derivative": 17.718383821892054,
+      "curvature": 6.849827688441072
+    },
+    {
+      "L": 3,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 15.0,
+      "E0": 191.8752160549041,
+      "derivative": 17.766223708787415,
+      "curvature": 6.896166515039012
+    },
+    {
+      "L": 3,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 15.0,
+      "E0": 192.597464326866,
+      "derivative": 17.833098548783887,
+      "curvature": 6.9973726886203655
+    },
+    {
+      "L": 3,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 28.243701141875647,
+      "E0": 191.3585452764342,
+      "derivative": 4.798769700582469,
+      "curvature": 10.308142733599523
+    },
+    {
+      "L": 3,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 28.243701141875647,
+      "E0": 191.8752160549041,
+      "derivative": 4.8040616326847685,
+      "curvature": 10.417192983983337
+    },
+    {
+      "L": 3,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 28.243701141875647,
+      "E0": 192.597464326866,
+      "derivative": 4.868587459502224,
+      "curvature": 10.652565479894403
+    },
+    {
+      "L": 4,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 36.0,
+      "E0": 457.017752031729,
+      "derivative": 42.84541425297461,
+      "curvature": 18.000147434048095
+    },
+    {
+      "L": 4,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 36.0,
+      "E0": 457.39534659062855,
+      "derivative": 42.88081374287142,
+      "curvature": 18.031197771508772
+    },
+    {
+      "L": 4,
+      "profile": 0,
+      "balanced": true,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 36.0,
+      "E0": 457.89034782096,
+      "derivative": 42.927220108214996,
+      "curvature": 18.12277088636725
+    },
+    {
+      "L": 4,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 36.0,
+      "E0": 457.017752031729,
+      "derivative": 42.84541425297461,
+      "curvature": 17.74330446370274
+    },
+    {
+      "L": 4,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 36.0,
+      "E0": 457.39534659062855,
+      "derivative": 42.88081374287142,
+      "curvature": 17.775966443816856
+    },
+    {
+      "L": 4,
+      "profile": 1,
+      "balanced": true,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 36.0,
+      "E0": 457.89034782096,
+      "derivative": 42.927220108214996,
+      "curvature": 17.866961889608206
+    },
+    {
+      "L": 4,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": 61.38841394027585,
+      "E0": 457.017752031729,
+      "derivative": 6.485746301363845,
+      "curvature": 23.32550618031115
+    },
+    {
+      "L": 4,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        0.21,
+        0.41,
+        0.7
+      ],
+      "S2": 61.38841394027585,
+      "E0": 457.39534659062855,
+      "derivative": 6.49748924323589,
+      "curvature": 23.395025772792167
+    },
+    {
+      "L": 4,
+      "profile": 2,
+      "balanced": false,
+      "theta": [
+        3.141592653589793,
+        0.4,
+        0.0
+      ],
+      "S2": 61.38841394027585,
+      "E0": 457.89034782096,
+      "derivative": 6.49455538530542,
+      "curvature": 23.488618140856637
+    }
+  ],
+  "scope": "Exact rational secants; actual finite covariant curl matrix weighted by local plaquette profiles, including both noncentral and central holonomies. No full compact numerical spectral claim."
+}

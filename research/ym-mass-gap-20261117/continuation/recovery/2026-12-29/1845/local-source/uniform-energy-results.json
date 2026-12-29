@@ -1,0 +1,5 @@
+{
+  "exact_stereographic_checks": 39000,
+  "numeric_matrix_checks": 1500,
+  "scope": "Exact round metric from quaternion chart and finite positive matrix rank/inverse-square-root bounds; no stochastic compact Wilson numerical claim."
+}
