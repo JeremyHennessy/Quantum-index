@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T22:45:43.573Z",
+  "finished_utc": "2026-12-29T22:52:21.581Z",
+  "base_commit": "3289dab74d05a9c24ae54e4e9775beb424a75edc",
+  "disposition": "advance",
+  "priority": "D1 actual fractional spatial moment sign/summability; positive temporal cone and local neutral soft-line falsification",
+  "summary": "Actual odd-contact commutator locality and harmonic temporal RP give alternating cross moment signs on every fractional interval (2k−1,2k+1), uniform axial absolute sums and 3D squared row tail C/R for 1<p<3. Exact actual regularized resolvent ordering, positive temporal smear cone cannot exceed inverse-first singularity; signed reconstruction requires diverging reference norm. Coherent rational Gaussian full RP comparator cancels arbitrarily many odd contacts and local quantum Ising+fast spin countermodel pays native contact/RP/physical inverse-fourth yet uncut inverse-fifth diverges. Generalized-free matched-moment low tail also persists in limit. Primary NSY locality theorem does not automatically relate exact Wilson log and KS due n log n vs n² high energies.",
+  "verification": "Independent Track A and internal referee reviewed fractional hierarchy, resolvent, cone and coherent/local countermodels. Root 481 structural numerical/exact assertions, independent 126 rational assertions through 31 cancellations; primary NSY theorem checked. No actual continuum simulation or external peer review.",
+  "blockers": [
+    "All derivative and finite contact tests insufficient for true full source inverse fifth; abstract local slow-neutral models preserve them. Actual Wilson-specific magnetic low-frequency suppression, complete physical normalization, and ambient conditional history covariance unpaid.",
+    "Continuum E_rest, stationary atom, common dense threshold, all-group existence and worldwide manuscript priority unresolved."
+  ],
+  "next_step": "Pivot from spectral reconstruction using derivative/contact moment hierarchy to actual Wilson-specific non-Abelian magnetic dynamics and source-overlap suppression of collective low neutral states. Use previous charged local filter and exact retained history identities only if they yield new interacting estimates.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2245/COHERENT-RATIONAL-RP-ALL-ODD-CONTACT-FALSIFIER.md",
+    "continuation/recovery/2026-12-29/2245/ACTUAL-FRACTIONAL-SPATIAL-MOMENT-HIERARCHY.md",
+    "continuation/recovery/2026-12-29/2245/PAPER-I-NSY-EXACT-WILSON-LOG-VS-KS.md",
+    "continuation/recovery/2026-12-29/2245/verify-fractional-contact.py",
+    "continuation/recovery/2026-12-29/2245/verify-fractional-contact.log",
+    "continuation/recovery/2026-12-29/2245/ROOT-VERIFICATION.md"
+  ]
+}
