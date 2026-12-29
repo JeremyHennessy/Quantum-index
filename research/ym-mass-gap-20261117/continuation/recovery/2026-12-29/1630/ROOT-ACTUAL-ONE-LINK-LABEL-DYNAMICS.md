@@ -1,0 +1,55 @@
+# Actual one-link neutral label compression is a positive birth-death form, but loses the original signed source
+
+Cycle 2026-12-29 16:30 UTC; base e1aa187dfcd62bcb9afccd1e9831029cf89776a6. Track A, C/D1. This is the actual finite compact spatial SU(2) Wilson Hamiltonian in the time-refined convention H=K/(2κ)+κW, K=Σ_e(-Δ_e) with unit S³ Casimir n(n+2), W=Σ_p(1−χ_p/2). It makes no assertion for the finite-step isotropic transfer without its time-refinement comparison. The vacuum ψ is the actual positive normalized simple ground state on the connected compact link configuration space (elliptic positivity); it is gauge invariant by uniqueness. D=H−E0≥0 on the physical subspace. The established vacuum-first finite-regulator order is used only for this regulated law. No physical-scale or uniform coupling conclusion follows.
+
+## Actual positive partial-label form
+Let P_n be the central Peter–Weyl projection on a fixed link e to highest weight n, commuting with K and Gauss. Put ψ_n=P_nψ, p_n=||ψ_n||². Retain only the one vector ψ_n in each nonzero label fiber, S=closure span{ψ_n}, P its orthogonal projection. These are not all physical multiplicity states; P depends on the actual interacting vacuum. SU(2) multiplication by a fundamental matrix element changes n by ±1, and all plaquettes not containing e preserve n. Thus P_n D P_m=0 for |n−m|>1. ψ_n is real because the characters defining P_n are real and ψ is real. Smoothness and commutation with K give the finite cut vector ψ_{≤n} in Dom H. From Dψ=0,
+ c_n := −〈ψ_n,Dψ_{n+1}〉 = 〈ψ_{≤n},Dψ_{≤n}〉 ≥0.
+If both sides of the cut have positive probability, c_n>0 by vacuum uniqueness. P_0ψ is nonzero, since it averages positive ψ over link e. Hence there cannot be an internal gap in positive p_n. Zero terminal probabilities simply give no edges. This exact positivity uses the path topology of the single-link label graph; it does not assert stoquasticity of the spin-network Hamiltonian, entrywise positivity of several-label fibers, or positivity of individual magnetic cycle terms.
+
+For finite label support f, let Uf=Σ f_n ψ_n, isometry from ℓ²(p) over nonzero labels. The diagonal relation from Dψ=0 and the nearest-neighbor matrix entries imply
+ q(Uf)=〈Uf,D Uf〉=Σ_n c_n |f_{n+1}−f_n|².
+The closed form on S is the restriction of the original D form (dense: finite-support vectors). In this convention the associated self-adjoint compression D_S is a reversible birth-death form with edge conductances c_n, and 1 lies in its null space. Formula holds on finite support and for bounded f with finite label cuts; no assertion about an unrelated Markov update rate. One may use the closed restriction directly without assuming finite-support form core or uniqueness of abstract boundary extension. For e incident to m plaquettes, bounded fundamental multiplication gives c_n≤mκ√(p_np_{n+1}). In the previous actual native electric moment regime E n(n+2)≤Cκ, local kinetic mark A_e=n(n+2)/(2κ) has q((A_e−EA_e)ψ)≤C m, by the same double-commutator sum (polynomial label caps pass through smooth ψ). Combined with the established actual nonzero native local mark variance, this only pays a native first-moment budget, not a small-frequency upper bound.
+
+## Dynamical limitation, full source
+For z>0 and any original vector r, the variational resolvent identity yields
+ 〈r,(D+z)^−1 r〉 = sup_{v∈Dom D^1/2} [2 Re〈r,v〉−q(v)−z||v||²]
+ ≥ 〈Pr,(D_S+z)^−1 Pr〉.
+This is the opposite direction from the upper estimate needed for D1. Equality for a given r requires the true optimizer (D+z)^−1r in S; the missing multiplicity vectors cannot be discarded. Even knowing every label probability and edge conductance does not establish a full source upper bound. In finite block language the Schur correction to the reduced inverse denominator is subtractive and the source itself has a complementary component. These are ordinary variational principles, credited as such. The exact actual reduction and failure below are finite Wilson-specific applications, not global novelty claims.
+
+### Actual two adjacent plaquettes: rigorous leading discarded amplitude
+Take an open graph consisting of two congruent squares sharing the single link e, with six remaining boundary links, SU(2) Haar on every link. Orient plaquettes oppositely along e. χ1,χ2 denote fundamental plaquette traces and χb the six-link outer boundary trace. Kχi=12χi, Kχb=18χb, ∫χi=∫χb=0, ||χi||²=||χb||²=1, 〈χ1,χ2〉=0 (integrate private links). In suitable oriented coordinates χ1=χ(sA), χ2=χ(s^−1B) and χb=χ(AB), with s link e and A,B products of three disjoint exterior links. The exact Haar formulas are
+ P0χi=0, P0χi²=1, P0χ1χ2=χb/2.
+P1χi=χi. They follow from the matrix-element orthogonality integral, or fourth-sphere coordinate second moments; fixture independently integrates quaternion monomials.
+
+Write t=κ² and L=2κH−2κ² (#plaquettes)=K−tF with F=χ1+χ2. At t=0 constant 1 is the isolated normalized simple lowest eigenvector; F bounded. Analytic perturbation of that isolated eigenvector is justified by the resolvent contour, including in K graph norm from (K−z)^−1 and bounded Neumann expansion. With normalized positive sign,
+ ψ=1+t φ1+t² φ2+O(t³), φ1=F/12,
+ λ=−t²/6+O(t³), Kφ2=Fφ1−1/6.
+Norm conservation gives 〈1,φ2〉=−||φ1||²/2=−1/144. Taking P0 using the exact Haar identities gives P0φ2=−1/144+χb/216 (K positive on mean-zero and inverse unique). Thus P0ψ=1+t²(−1/144+χb/216)+O(t³). These are actual strong-electric finite-graph analytic expansions, not finite-dimensional truncation or extrapolated simulations. Standard analytic projection argument: Kato, 1949, General Theory of Regular Perturbation, Eq. (13), https://academic.oup.com/ptp/article-pdf/4/4/514/5217944/4-4-514.pdf#page=3.
+
+First, S is not invariant under H. Since P0 and P1 commute K, and the scalar part drops in this off-diagonal block,
+ P0 L P1ψ = −t² (2+χb)/12 + O(t³).
+The vector ψ0=1+O(t²), so Q0=P0−|ψ0〉〈ψ0|/p0 leaves
+ Q0 H P1ψ=−κ³χb/24+O(κ⁵).
+The compressed reversible birth-death form has lost genuine magnetic multiplicity transitions within the same retained label. It is not an exact closed physical evolution; the full Schur correction is nonzero. This proves strict lower resolvent comparison for some label sources (choose the compressed resolvent source corresponding to a test vector with nonzero QD leakage), not every possible label source.
+
+Second, the *complete* centered homogeneous rest source has a discarded component already at equal time, with no invented operator substituted. Let Rψ=b[(κW−〈κW〉)−(T−〈T〉)]ψ, T=K/(2κ), and any actual nonzero scalar calibration b (allowed κ-dependent). On the original vacuum Rψ=−2b(T−〈T〉)ψ by Hψ=E0ψ. The scalar center is in S. From the expansion,
+ P0 Tψ=κ³ χb/24+O(κ⁵),
+ Q0 Rψ=−bκ³ χb/12+O(|b|κ⁵).
+Meanwhile ||Rψ||=√2 |b|κ+O(|b|κ³). Consequently
+ ||(I−P)Rψ||² / ||Rψ||² ≥ κ⁴/288·(1+O(κ²))
+ as κ↓0, with a strictly positive omitted fraction for all sufficiently small nonzero κ (equivalently liminf of the scaled ratio ≥1/288). This lower bound is invariant under the common nonzero source calibration. It does not say the omitted fraction persists at logarithmic weak coupling; nor does it specify the physical nonzero-frequency measure within either component. The mechanism is a true gauge-invariant boundary-loop excitation of the surviving n=0 multiplicity, generated by two neighboring magnetic transitions. Even an exact one-link reversible process is not a full physical source process.
+
+## Decision and limitations
+The single-label positive mechanism is legitimate as a variational *lower* diagnostic; its appealing positivity cannot replace the missing physical-sector/source upper bound. The actual source loss is traced to a nontrivial neutral loop even inside the n=0 fiber, not merely a generic missing vector or a hand-selected high color. It remains unpaid whether source-relative multiplicity leakage can be controlled in the true weak-coupling fixed-physical-scale law, or whether retained low source weight has stronger decay than the Ward budget. Thermal near-ties, Maxwell, log-soft, coherent curvature and rare relative-error controls remain unchanged. No inverse fifth, no D1 closure, no common gap or continuum claim; no original-theorem priority assertion. Pivot to dynamics of retained multiplicity variables or source-specific elimination, not finer one-link atom exponents.
+
+## Actual weak-coupling native retained mean of the *full* original source (periodic isotropic cubic lattice)
+There is also a direct advance in the joint electric/fixed-time magnetic moment regime of the prior 15:00 Hessian result, now on the symmetric finite periodic cube: the full source conditional mean on a single link cannot be canceled by other electric terms. Put T=Σ_e A_e with commuting electric marks, N=#links. The unique vacuum is invariant under lattice translations and signed spatial axis permutations. Consequently Cov(T,A_e)=Var(T)/N for every link (same value by edge transitivity, sum over e equals Var(T)). The prior actual Hessian/Bochner estimate gives Var(T)=Var(κW)≥cN in the stated weak-coupling native regime; previous electric exponential moments give Var(A_e)≤C. Both are actual-law, not independent-copy or Gaussian assumptions.
+
+For r=Rψ=−2b(T−ET)ψ and single-label P as above, the retained mean vector Pr corresponds to f_r(n)=−2b(E[T|n]−ET), where the conditional expectation is the commuting joint electric label measurement in the original vacuum. Since A_e is a deterministic function of n,
+ |Cov(f_r(n),A_e)|=2|b|Var(T)/N≥2c|b|.
+ Cauchy therefore gives ||Pr||²=Var(f_r)≥4c² |b|²/C.
+This is a full-source native equal-time retained-mean lower bound, not merely a lower bound for a local constituent. In the exact aligned two-copy diagnostic of the previous cycle, conditioning on even this one physical link label loses at least this much variance of the signed kinetic representative. The source representation change is valid on the original vacuum only. It does not license using that identity on the altered comparison state. At fixed native z>0, the genuine full source variational resolvent has the lower bound
+ 〈r,(D+z)^−1r〉 ≥ |〈r,(A_e−EA_e)ψ〉|² /
+ [q((A_e−EA_e)ψ)+z Var(A_e)] ≥ c'|b|²/(1+z)
+ by the first-moment estimate above. This lower bound is not a mass-gap obstruction in the continuum: it pays no upper estimate and chooses no fixed physical band. It is per link, not an extensive sum (nonorthogonal label-conditioned vectors may share their fluctuations). If the physical normalization b tends to zero, the lower bound may vanish. What it establishes is that, in the actual native weak-coupling symmetric vacuum, cancellation by other kinetic links cannot make the single-link retained conditional mean of the homogeneous source identically zero or uniformly o(|b|) in norm. This directly addresses the compensation caveat in the 16:15 aligned sector comparison. Assumptions inherited: 15:00 actual compact Hessian lower and native electric moment regime; not a new claim about arbitrary volumes or prescribed physical-limit calibration.

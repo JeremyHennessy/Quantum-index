@@ -1,0 +1,43 @@
+# Exact aligned physical replica coupling preserving local marginal statistics still loses sector-mean covariance
+
+Complement to ROOT-DRESSED-BOUNDARY-SOURCE-BAND.md. Same actual compact Wilson vacuum ψ and physical link partition into F and exterior. The direct-sum physical representation decomposition and actual boundary probabilities p_λ use tuples of boundary irreps. This gives an explicit alternative to conditioning two independent replicas on rare label agreement: sample the shared label with its *original* weight, not squared conditional weight. It is a legitimate comparison state on doubled physical Hilbert space, no altered actual dynamics inferred.
+
+## 1. Construct aligned state and its exact local protection
+
+Let P_λ be matching physical boundary sector projector, ψ_λ=P_λ ψ/√p_λ for p_λ>0. Define ordinary one-copy dephased ρ_d=Σ p_λ |ψ_λ><ψ_λ| and correlated aligned two-copy density
+    ρ_align=Σ p_λ |ψ_λ⊗ψ_λ><ψ_λ⊗ψ_λ|.
+Both one-copy density marginals are exactly ρ_d. For any bounded gauge-invariant operator local to either side and invariant under its boundary group, it is block diagonal in these labels. So its expectation, and indeed any finite product of such operators, in ρ_d equals the original pure vacuum. This protects the entire separately local block-diagonal algebra, not the full Hamiltonian/source time evolution (crossing interactions change labels). Independent original vacuum copies have the tiny exact matching probability from earlier; this correlated aligned state matches with probability one, preserving that restricted algebra's one-copy marginal without forcing the p²-biased distribution. It is not a symmetry of the full interacting doubled vacuum.
+
+Exact physical label entropy cost: the orthogonal sector states have orthogonal supports, hence
+    D(ρ_align || ρ_d⊗ρ_d)=Σ p_λ log(1/p_λ)=H(p).
+Since every tuple mass p_λ≤p_* for the chosen one marginal, H(p)≥−log p_*≥(1/2)logκ−2loglog(2+κ)−C in the exponential moment regime (or (1/7)logκ−C from the elementary atom bound). This is physical gauge-invariant boundary-label information, not the ordinary coordinate gauge-alignment KL of the previous study. The pure original doubled vacuum Ψ=ψ⊗ψ is far as a state:
+    <ψ,ρ_d ψ>=Σp_λ²≤p_*,
+    <Ψ,ρ_align Ψ>=Σp_λ³≤p_*².
+Projector tests imply norm trace discrepancies ≥2(1−p_*) and ≥2(1−p_*²), respectively. More generally a joint state having both exact pure ψ one-copy marginals must be the product (positive density supported on ψ⊗H and H⊗ψ), so nontrivial quantum alignment cannot preserve both entire pure state marginals. These facts do not preclude a restricted-source comparison or a source-relative operator channel; they quantify exactly what this comparison changes.
+
+## 2. Exact retained label covariance and lost source fluctuation
+
+For real commuting bounded observables A local F and B local exterior (each physical boundary-invariant), m_A(λ)=<ψ_λ,Aψ_λ> etc. Algebraic direct sum gives
+    Cov_ψ(A,B)= Σp_λ Cov_{ψ_λ}(A,B) + Cov_p(m_A,m_B).
+The cross-copy aligned expectation Tr ρ_align A^(1)B^(2)=Σp_λ m_A m_B, so the difference between original two-region same-copy expectation and aligned cross-copy computes exactly the conditioned within-sector covariance; it does not compute the full connected covariance unless sector-mean covariance is paid. No assertion of factorization or no entanglement of ψ_λ within the physical sector.
+
+For any selfadjoint block-diagonal observable A with finite vacuum second moment, independent actual replicas have (1/2)E(A^1−A^2)²=Var_ψ A, while
+    (1/2)Tr ρ_align (A^1−A^2)²=Σp_λ Var_{ψ_λ} A
+      =Var_ψ A−Var_p m_A.
+(The formula passes from bounded spectral caps by positive moment convergence for appropriate unbounded observables.) Thus replacing independent copies by this exact alignment discards precisely the retained sector-mean variance, even though each local one-copy expectation is unchanged.
+
+## 3. Actual electric-source countercontrol with a nonvanishing lost part
+
+For a cut with exactly one selected link e at an ordinary mixed boundary vertex, partial label n at that vertex is precisely the link's highest weight. The genuine local electric energy A_e=N_e(N_e+2)/(2κ) is gauge invariant, acts within F, commutes the label, and is *determined by the shared exact label*. This is an actual source constituent, not a different model. Therefore on ρ_align the difference A_e^1−A_e^2 is identically zero. In independent original copies it is not negligible in the native energy normalization.
+
+To prove a uniform actual lower bound in the earlier joint electric/fixed-time magnetic exponential regime, use the weighted exposed-plaquette atom inequality p_n≤C(n+1)^2κ^-3/2 proved in the companion note, not its supremum-with-logs alone. Put X=n(n+2)/κ. Actual <X>≤C by kinetic pressure, finite higher moments by prior electric tail. On any interval of width 2δ about E X with 0≤X≤C+1, n≤C'√κ, and its realizable integer labels number at most C''√(δκ)+2 because (n+1)^2/κ is spaced quadratically. On this range p_n≤C'''/√κ. Thus P(|X−EX|≤δ)≤C₄√δ+C₄/√κ. Choose fixed positive δ small, then κ large, so probability ≤1/2. Hence Var_ψ X≥δ²/2 and Var_ψ A_e≥δ²/8>c. This argument uses the true actual vacuum per-link statistics; no extrapolation to prescribed local gap or a full source moment. In contrast aligned variance of K_e^1−K_e^2 is exactly zero. The missing contribution is entirely physical shared-label variance of the local conditional mean, not a gauge-coordinate artifact.
+
+This is a new *positive construction* of an aligned physical copy law preserving restricted local marginals plus its exact source-relative failure on one genuine local electric observable. It proves that imposing exact boundary agreement by correlation is not alone a legitimate replacement of the true original signed source law, even if it avoids the rare-match penalty. It does not establish an obstruction for all possible dressed source-specific aligned channels; in particular the nonstatic homogeneous rest source has magnetic representative and its retained sector-mean variance still needs actual control. No inference from electric label fluctuations to low physical frequency, no physical inverse fifth, no mass gap, no continuum statement. Next target: actual *retained physical sector means and conditioned multiplicity dynamics*, not arbitrary seaming of raw coordinates or optimization of p_*.
+
+## 4. Complete-electric alignment countercheck for the actual rest vacuum vector
+
+There is an exact connection to the homogeneous rest source, without identifying electric labels with physical excitation energies. Let T=aK be total original kinetic energy and V=κW. Because Hψ=E0ψ,
+    (V−EV)ψ=−(T−ET)ψ,
+so the complete centered signed source S=b(V−T) on the original vacuum is equivalently 2b(V−EV)ψ or −2b(T−ET)ψ. Applying any actual nonzero-energy spectral filter preserves that vector equality. The partial-boundary-sector projection commutes with T, and an aligned conditional replica comparison would remove exactly Var_λ E[T|λ] from its equal-time kinetic representative variance. No lower bound on that term for a single partial-boundary cut follows from the local A_e result; other kinetic energies can compensate.
+
+As a diagnostic extreme, instead condition on the full joint link highest-weight tuple (all link Casimirs commute and preserve Gauss). Then T is a deterministic function of that tuple. The exact aligned mixture across replicas has T^1−T^2=0 on its support, and entirely removes the native exact-rest *kinetic representative* odd-source norm. Independent original vacua give ||(T^1−T^2)Ψ||²=2 Var_ψ T=2 Var_ψ V. This is genuinely nonzero (bounded compact V nonconstant and ψ>0), and the earlier actual variance lower at 15:00 gives order at least N before calibration; nonzero alone suffices for normalized comparison. Thus a strategy of progressively imposing exact alignment of *all* electric sectors cannot in general preserve the original source vector. The identity between V and −T representatives is a property of the original pure eigenstate, NOT of the artificial aligned density; their difference on the latter need not vanish and cannot be discarded as a stationary term. This diagnostic concerns an equal-time state comparison and original vacuum norm, not comparison of actual filtered dynamics under that artificial state, and not a claim that electric alignment alone sets physical energies. It explains why any useful partial alignment must explicitly account for full retained sector-mean/kinetic-magnetic covariance rather than assuming ever more matching is harmless.

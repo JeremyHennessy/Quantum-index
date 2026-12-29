@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T15:00:18.511357Z",
+  "finished_utc": "2026-12-29T15:09:16Z",
+  "base_commit": "e1aa187dfcd62bcb9afccd1e9831029cf89776a6",
+  "disposition": "advance",
+  "priority": "A1/C vacuum-first relative whole-path control; A2/D1 actual vacuum Hessian cross budget; B1 native midpoint priority",
+  "summary": "Actual Gauss-projected ordered-time Wilson path density relative to vacuum stationary path on every finite observed temporal window is uniformly 1±2ε(B−T), yielding relative rare-event control and additive signed conditional-mean L² debit at arbitrarily cold finite regulator. Actual vacuum ground-transform Bochner evaluation establishes global Hess square density, positive mixed spatial divergence/kinetic covariance and low-band weighted Hess control; independent root adds native source total-weight lower bound. Paper I proves strict proper-cut nonconservation and distinct single/repeated trace, compares global-sector literature.",
+  "verification": "60,005 exact rational finite path checks; distinct internal referee conditional pass; 30,870+100 algebraic checks rerun; root integration identity review; B1 actual geometric all62 subsets on three boxes plus independent graph replay and primary theorem comparison. None is simulation or external peer review.",
+  "blockers": [
+    "Prescribed fixed-period/isotropic continuum equivalence and fixed-physical-scale near-zero vacuum weight open",
+    "Collected Hessian/conditional score constraints do not control full source connected collective mode",
+    "D1 inverse fifth, D2 common dense threshold, E existence open",
+    "Existing remote research synchronization requires approval; latest authentic remote receipt/register unchanged; no competing scheduler or publication",
+    "Originality worldwide unresolved; readiness B"
+  ],
+  "next_step": "Use actual vacuum mixed covariance/Bochner and conditioned neutral dynamics to try centered Hess/source low-frequency suppression at physical separation, or show precisely why collective modes survive. Do not optimize finite-box cooling. Continue Paper I/II limited primary comparison per current owner guide.",
+  "local_evidence_paths": [
+    "PROOF.md",
+    "REFEREE.md",
+    "verify.py",
+    "verify.log",
+    "hessian/proof.md",
+    "hessian/ROOT-REVIEW.md",
+    "hessian/fixture.js",
+    "hessian/results.json",
+    "paperI/REVIEW.md",
+    "paperI/SOURCES.md",
+    "paperI/verify.py",
+    "paperI/verify.log",
+    "REGISTER-PATCH-DRAFT.md"
+  ],
+  "remote_receipt_updated": false,
+  "remote_branch_at_end": "e1aa187dfcd62bcb9afccd1e9831029cf89776a6"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scheduled_utc": "2026-12-29T16:15:00Z",
+  "started_utc": "2026-12-29T16:15:40.521285Z",
+  "finished_utc": "2026-12-29T16:23:47Z",
+  "base_commit": "e1aa187dfcd62bcb9afccd1e9831029cf89776a6",
+  "disposition": "advance",
+  "priority": "A2/C complete vacuum source relative boundary dressing and aligned physical sectors/retained plane; Paper I historical joint pressure",
+  "summary": "Stronger exact boundary atom bound O(log²κ/√κ) in prior exponential regime and relative mismatch bound for arbitrary full or filtered nonzero vacuum source vector; finite-charge replica dressing cannot retain it with bounded norm and bounded charge. Exact positive sector-aligned construction preserves restricted local marginals but loses retained means; genuine local electric variance lost, diagnostic all-electric alignment removes original rest kinetic representative. Actual compact conditional checkerboard plane cross-retained covariance lower in fixed-plane weak κ then large limit after building physical root calibration; three-link actual common-exterior thermal example. Decisive Mack 1980 joint plaquette threshold antecedent verified; ordinary interacting weighted pressure attributed to standard adaptations, actual positive-root proper midpoint distinct candidate.",
+  "verification": "15,275 exact source-relative/CG/alignment checks; separate internal reviewer; 4,763 exact plane counts and42 numerical oscillator tests independently replayed; root analytic fixed-L spectral/pressure and three-link review; primary Mack printed p8 Eq3.9 visual independent inspection, 2025 full text and simultaneous chessboard comparison by independent priority review. No full compact lattice simulation or external peer review.",
+  "blockers": [
+    "True dressed broad-boundary source-preserving dynamics or actual retained exterior mean control unpaid",
+    "Conditional plane ordered κ→∞ first, no typical exterior probability or prescribed physical logarithmic coupling",
+    "Physical inverse fifth, dense common gap, continuum all compact simple groups unproved",
+    "Historic remote branch/receipt unchanged: synchronization pending existing approval",
+    "Readiness B; ordinary pressure prior paid, specific native midpoint priority worldwide unresolved"
+  ],
+  "next_step": "Pivot from counting labels to actual retained sector means/interacting multiplicity dynamics or genuine source-preserving conditional covariance; avoid additional bare geometry or cap optimization. Preserve exact historical priority correction and frozen manuscript.",
+  "local_evidence_paths": [
+    "ROOT-DRESSED-BOUNDARY-SOURCE-BAND.md",
+    "ROOT-ALIGNED-SECTOR-COMPARISON.md",
+    "ROOT-REFEREE.md",
+    "verify-source-relative.py",
+    "verify-source-relative.log",
+    "retained-plane/proof.md",
+    "retained-plane/three-link-supplement.md",
+    "retained-plane/ROOT-REVIEW.md",
+    "retained-plane/fixture.py",
+    "PAPER-I-HISTORICAL-JOINT-PRESSURE-PRIORITY.md",
+    "PAPER-I-ROOT-HISTORICAL-CHECK.md",
+    "REGISTER-PATCH-DRAFT.md"
+  ],
+  "remote_receipt_updated": false,
+  "remote_branch_at_end": "e1aa187dfcd62bcb9afccd1e9831029cf89776a6"
+}
