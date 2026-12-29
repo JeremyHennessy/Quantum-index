@@ -1,0 +1,2 @@
+PASS 7936 exact proper-cut checks, seed 1589218981 base min 1 max 849 positive shift 5095
+PASS literal rank increment arithmetic; no new rank calculation or Wilson simulation
