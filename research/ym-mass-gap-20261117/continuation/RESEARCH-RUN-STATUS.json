@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T23:30:50.964Z",
-  "finished_utc": "2026-12-29T23:37:08.167Z",
-  "base_commit": "f90e9408269d083949700edcbd41cd269f613138",
+  "started_utc": "2026-12-29T23:44:40.426Z",
+  "finished_utc": "2026-12-29T23:49:52.328Z",
+  "base_commit": "c2bbde2e1368a8d115c69bb98d664e7fa2ade749",
   "disposition": "advance",
-  "priority": "D1 original scalar even return and actual source mobility; B2 finite subgroup scope",
-  "summary": "Actual compact even cubic return equals 8 times six-edge exterior Wilson contour sum plus local Oκ^-1 remainder; central conditional innovation shrinks while retained exterior variance remains nonzero. Wider private link block has nonzero actual innovation and a native partial bound; exterior means unpaid. Two cold Bianchi-exact fields have V6/V→16 versus 12 even at physical source scaling. Source-specific scalar angular mobility has nondegenerate inverse-first and twice-native-D differentiated inverse fifth plus coherent upward spectral/cross-escape trace; original low trace response not suppressed. Kostant fixed finite subgroup compression aliases high genuine SU(2) singlets. Exact all-four-trace plus exterior conditional calibration has uniform L² obstruction; local trace-preserving angular innovation is natively controlled, leaving actual relative-color conditional means.",
-  "verification": "Separate Track A and internal referee verified identities, private block, scalar Gram, force/odd/cross trace and divergence. Root 10975 exact rational structural checks; Track A 1824 additional checks. Primary Kostant sources verified. No external review, continuum simulation or mass gap.",
+  "priority": "D1 actual relative ground-gradient mobility and retained angular means; B2 coherent intertwiner comparison",
+  "summary": "Actual low-band ground-gradient relative anti-concentration on exterior determinant and near-commuting color configurations now paid using correct-sign weighted Bochner with explicit N, localized raw-gradient Sobolev and exact global tangent Gram. Adaptive max-wedge/tube GN proves D_K≥c/[κ(1+κN+δ)^2]D on entire genuine Pδ, not volume-free, and D_K≤CκD. Double-well control disproves lifting ordinary thermal tails to relative gradient tails; uniform mobility form comparison alone cannot eliminate high-low source cancellation. Exact trace-conditioned angular mixed score identity retains both interacting Hessian and score products. Classical closure does not imply exact joint-cut survival.",
+  "verification": "Independent referee checked Bochner sign, raw-gradient weighting and sharper adaptive tube comparison, Track A independently derived angular identity and hot-gradient falsifier. Root 5000 rational structural checks and primary Livine–Speziale review. No external review or continuum simulation.",
   "blockers": [
-    "Actual physically normalized ambient retained six-edge exterior response, relative ground-gradient mobility comparison, original signed stress inverse fifth and E_rest open.",
-    "Scalar derivative surrogate needs two native D factors; native upward trace does not exclude light states. No dense common threshold, all-group existence, or worldwide priority certification."
+    "Finite-regulator comparison vanishes ~a^6 κ^-3 at fixed physical side. No original physical source inverse fifth or E_rest; actual retained angular mean and high-low D_K source term uncontrolled.",
+    "No uniform dense common threshold, all-group continuum construction, or certified manuscript originality."
   ],
-  "next_step": "Investigate the actual relative-color conditional means after trace-preserving angular integration, and complete V6 versus V physical low-band covariance/mobility comparison; do not assume independent colors, pointwise proportionality, or discard retained exterior means.",
+  "next_step": "Study original source cross-band D_K V high-to-low cancellation and actual retained relative-color V6 response; use explicit conditional Hessian/score terms and seek genuine interacting source-specific upper estimate, not further tiny frame exponent improvements.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2330/ACTUAL-EVEN-RETURN-LONGER-WILSON-LOOP.md",
-    "continuation/recovery/2026-12-29/2330/ACTUAL-SCALAR-ANGULAR-DIVERGENCE-AND-BAND-ESCAPE.md",
-    "continuation/recovery/2026-12-29/2330/PAPER-II-KOSTANT-FINITE-SUBGROUP-PROJECTOR-ALIAS.md",
-    "continuation/recovery/2026-12-29/2330/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2330/verify-even-scalar.py",
-    "continuation/recovery/2026-12-29/2330/verify-even-scalar.log"
+    "continuation/recovery/2026-12-29/2345/ACTUAL-RELATIVE-GROUND-GRADIENT-MOBILITY.md",
+    "continuation/recovery/2026-12-29/2345/ACTUAL-TRACE-CONDITIONED-RELATIVE-COLOR-RESPONSE.md",
+    "continuation/recovery/2026-12-29/2345/PAPER-II-LIVINE-SPEZIALE-COHERENT-CLOSURE-VS-EXACT-CUTS.md",
+    "continuation/recovery/2026-12-29/2345/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.py",
+    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.log"
   ]
 }
