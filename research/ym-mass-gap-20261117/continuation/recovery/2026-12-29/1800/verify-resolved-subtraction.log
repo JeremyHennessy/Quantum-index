@@ -1,0 +1,1 @@
+PASS 1296 exact rational partial-fraction, derivative, cancellation and coefficient checks; 1395 numerical kernel/tail checks. Numeric checks are diagnostic; analytic positivity proof controls all x.
