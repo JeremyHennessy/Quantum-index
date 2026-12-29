@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T21:00:36.893Z",
+  "finished_utc": "2026-12-29T21:07:47.980Z",
+  "base_commit": "cd4d8e5514d641305326f396e0f8dee8c369b2b3",
+  "disposition": "advance",
+  "priority": "D1 actual local Euclidean signed-source and charged-rotation removal; surviving neutral ground-Hessian compensation",
+  "summary": "Complete actual local signed Wilson source (arbitrary polynomial spatial profile) represented by real finite temporal triangular coordinate marks with literal spatial support, exact original positive-delay covariance to arbitrary calibrated polynomial accuracy, site-plane reflection positivity, finite-period exterior-mean identity. Exact stationary Doob vertical Brownian removal preserves full neutral residual mark covariance with exponentially weighted force durations and joint source-local moment, including coherent exterior means. Actual soft physical gradient requires positive interacting log-vacuum Hessian compensation of kinematic adjoint gap; weighted inverse-cubed response identifies inverse-fifth obstruction. Paper II Haar random high entanglement with all 25 positive soft occupations distinguished from deterministic simultaneous kernel.",
+  "verification": "Separate internal referee verified actual charged triangle, coherent-band tail/centering, spatial site-plane RP conditions, residual diffusion factorization, gauge increments/source covariance, moment and exterior IBP, scaled Bochner and countermodels. Separate 31,808 triangle and frame checks; root 7,869 independent algebra, quadrature and CG checks; primary Li–Han–Ruan–Zeng theorem-level comparison. No external referee, simulation or continuum conclusion.",
+  "blockers": [
+    "Actual neutral residual connected path covariance at fixed physical separation, boundary conditional means, and source-gradient-weighted Hessian upper remain unpaid; ordinary moment/rare probability and kinematic charge gap insufficient.",
+    "No continuum E_rest bound, stationary atom exclusion, physical inverse fifth, common dense threshold/all-group existence or worldwide novelty."
+  ],
+  "next_step": "Attack actual source-specific neutral reflection-plane conditional means with the original coordinate slab and residual return kernel, or source-gradient-weighted interacting Hessian upper; no repeat of charged-only control.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2100/ACTUAL-EUCLIDEAN-TRIANGULAR-NEUTRAL-SOURCE.md",
+    "continuation/recovery/2026-12-29/2100/ACTUAL-VERTICAL-BROWNIAN-NEUTRAL-RETURN.md",
+    "continuation/recovery/2026-12-29/2100/ACTUAL-SOFT-NEUTRAL-GROUND-HESSIAN.md",
+    "continuation/recovery/2026-12-29/2100/PAPER-B-RANDOM-INVARIANT-TENSOR-CUT-CONTRAST.md",
+    "continuation/recovery/2026-12-29/2100/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2100/verify-neutral-path-split.py",
+    "continuation/recovery/2026-12-29/2100/verify-neutral-path-split.log"
+  ]
+}
