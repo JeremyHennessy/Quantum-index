@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T17:15:20Z",
+  "finished_utc": "2026-12-29T17:22:25Z",
+  "base_commit": "ef40874a65222f55ca227e230897a2e53df0f916",
+  "disposition": "advance",
+  "priority": "C/D1 actual finite-circle retained soft-spatial source-weight budget and relative-form/temporal-charge limits; Paper II exact cap contraction",
+  "summary": "Exact original nonstatic signed root temporal f-sum and full Gauss PSD transverse transfer give positive all-common spatial anchor \u222bS_L(d)\u03bd\u2264P\u03c7\u2212local variance; near-detuning mass upper C max(1/L,min(1,\u03b7))P\u03c7, explicit positive resolved subtraction. Actual prior unweighted Kubo coupling average strengthens soft spatial native weight to O(h\u00b2) at physical-scale L,B,\u03b7. Actual fixed-grid gauge-singlet high irrep relative-source bound fails; low-band entropy estimate cannot pass naive time refinement, full-seam temporal charge selection exact but equal opposite-charge spatial \u03bb permitted. Exact uncapped weighted power top degree3r\u22123 and strict all-equal capped contraction difference establish nonimplication of ordinary fat-point theorem.",
+  "verification": "Separate internal referee checked f-sum signs, profile factors, PSD trace, all-common detunings, null endpoint and Kubo average/static deductions, 20,196 root rational/structural and cosh checks. Relative form and charge proof root review, 10,000 exact factorial and 2,515 numeric Bessel/Jensen fixture checks replayed. Paper II exact small rational Gr\u00f6bner fixtures, root 21,855 exact module/layer counts and independent analytic sl2 proof, primary fat-point article scan. Not external peer review or unconditioned physical-limit simulation.",
+  "blockers": [
+    "Physical normalized E_rest, low frequency temporal inverse fifth and common threshold unpaid; averaged spatial detuning O(h\u00b2) insufficient at physical calibration and not canonical coupling",
+    "Pointwise-kernel-to-source form invalid at finite time grid even in actual singlet; low-band estimate density constant diverges, not proof of continuous failure; charge selection does not exclude cross-charge exact spatial detuning",
+    "Originality of capped theorem beyond reviewed ordinary priors not established worldwide, readiness B; no frozen edits",
+    "Full continuum existence/all compact simple groups remain open"
+  ],
+  "next_step": "Target actual source-weighted continuum-time relative estimate or a quantitative same-law resolved subtraction that gives new physical-unit upper rather than averaged native/spatial control. Keep full source normalization and both propagation terms; no conditional/open weak-limit expansion or ordinary rank growth.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1715/PAPER-II-FAT-POINT-UNCAPPED-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-29/1715/REGISTER-PATCH-DRAFT.md",
+    "continuation/recovery/2026-12-29/1715/ROOT-ACTUAL-FINITE-CIRCLE-RETAINED-SOFT-SPATIAL-SOURCE-BUDGET.md",
+    "continuation/recovery/2026-12-29/1715/ROOT-PAPER-II-POWER-IDEAL-REFEREE.md",
+    "continuation/recovery/2026-12-29/1715/ROOT-REPLAY-UNcapped.log",
+    "continuation/recovery/2026-12-29/1715/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1715/retained-relative-source/charge-supplement.md",
+    "continuation/recovery/2026-12-29/1715/retained-relative-source/fixture.py",
+    "continuation/recovery/2026-12-29/1715/retained-relative-source/proof.md",
+    "continuation/recovery/2026-12-29/1715/retained-relative-source/results.json",
+    "continuation/recovery/2026-12-29/1715/verify-power-layer-bound.log",
+    "continuation/recovery/2026-12-29/1715/verify-power-layer-bound.py",
+    "continuation/recovery/2026-12-29/1715/verify-retained-spatial-budget.log",
+    "continuation/recovery/2026-12-29/1715/verify-retained-spatial-budget.py",
+    "continuation/recovery/2026-12-29/1715/verify-uncapped-socle.log",
+    "continuation/recovery/2026-12-29/1715/verify-uncapped-socle.py"
+  ]
+}

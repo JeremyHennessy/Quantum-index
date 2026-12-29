@@ -1,0 +1,6 @@
+PASS 10 periodic Fourier grids: 30 upper bounds, 60 positive kinetic polynomial lower checks, 70 virial/spectral moment checks
+latent V=16, K(0)/B=1.0, weighted mass=1.2765e-13, average spike central area=0.50200729
+latent V=64, K(0)/B=1.0, weighted mass=4.1155e-55, average spike central area=0.25010027
+latent V=256, K(0)/B=1.0, weighted mass=1.1118e-221, average spike central area=0.12500495
+latent V=1024, K(0)/B=1.0, weighted mass=1.4805e-888, average spike central area=0.062500233
+latent V=4096, K(0)/B=1.0, weighted mass=1.1635e-3556, average spike central area=0.031250005

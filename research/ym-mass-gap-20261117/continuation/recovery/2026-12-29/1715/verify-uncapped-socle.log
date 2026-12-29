@@ -1,0 +1,6 @@
+r 1 basis 1 top 0 predicted upper 0
+r 2 basis 11 top 3 predicted upper 3
+r 3 basis 83 top 6 predicted upper 6
+r 4 basis 300 top 9 predicted upper 9
+r 5 basis 937 top 12 predicted upper 12
+Exact layer length optimization passed for r=1..79.

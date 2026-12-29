@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-26T18:45:00Z",
+  "finished_utc": "2026-12-26T18:55:35.234879+00:00",
+  "base_commit": "864d93a7e356ccb6e9c0b29ba7a815ee26a4940e",
+  "disposition": "advance",
+  "priority": "A1/A2/C/D1 actual quantitative energy and unweighted nearby low-band Kubo; B2 standard covariant operator",
+  "summary": "Actual thermal energy and free energy density canonical Maxwell native limit quantitative \u03ba^-1/16 via exact covariant uncertainty and stereographic trial. Complete unweighted centered Kubo native limit in shrinking nearby log-coupling average; positive shrinking-shell bound C m^-2+O_m(\u03ba^-1/32 polylog), fixed degree; source-weighted charged coherent annihilation one-leg paid, no neutral return. Explicit positive canonical near-tie countercontrol, no prescribed coupling or inverse-fifth. Actual standard and sign-standard fat modules, standard cubic operator and coupled low-weight surjectivity \u03a9(n^4) isotypic rank.",
+  "verification": "Independent internal referee accepted energy trial, positive kinetic forms, trace nuclear compression, derivative completion, fixed moment quantitative debit, positive polynomial and nearby window and canonical latent spike. Exact 10 Fourier grids,30 upper/60 polynomial/70 moment checks;5 high-precision canonical 2-level spikes. B manifest12 verified;165 native cubic tests,532 grade controls,5 nonempty finite exact projected frontier ranks; n160 interrupted, not claimed. No remote writes.",
+  "blockers": [
+    "Prescribed theta=0, coherent neutral two-leg, calibrated inverse-(5/2), D1/D2/E open",
+    "High-weight residual and sign-standard coupling, full15 and originality unresolved; readiness B",
+    "Exact remote sync approval pending"
+  ],
+  "next_step": "Canonical physical neutral pair return/source-relative estimate; sign-standard covariant differential and top shift.",
+  "evidence_paths": [
+    "ym-20261226-1845/ROOT-ACTUAL-WEAK-BARE-ENERGY-AND-UNWEIGHTED-COUPLING-AVERAGE.md",
+    "ym-20261226-1845/REGISTER-PATCH-DRAFT.md",
+    "ym-20261226-1845/ROOT-ADAPTED-UNCERTAINTY-QUANTITATIVE-ENERGY-AND-LOCAL-MOMENT-DEBIT.md",
+    "ym-20261226-1845/STANDARD-AND-SIGN-STANDARD-EXACT-FAT-COVARIANT-MODULES.md",
+    "ym-20261226-1845/INDEPENDENT-ACTUAL-SOURCE-WEIGHTED-CHARGED-ANNIHILATION-AND-LATENT-SPIKE.md",
+    "ym-20261226-1845/ACTUAL-STANDARD-CUBIC-MATRIX-AND-COUPLED-LOW-WEIGHT-ONTO.md",
+    "ym-20261226-1845/NEXT-CYCLE.md",
+    "ym-20261226-1845/VERIFICATION-AND-NEXT-B.md",
+    "ym-20261226-1845/verify-energy-virial-and-canonical-spike.log",
+    "ym-20261226-1845/SHA256SUMS",
+    "ym-20261226-1845/TRACKB-FINAL-SHA256SUMS"
+  ],
+  "local_only": true,
+  "sha256": "8ab3e3ff3c7bd73e69ddd4d34f330a922cda8a5fb686a33532970922a91c3f76"
+}

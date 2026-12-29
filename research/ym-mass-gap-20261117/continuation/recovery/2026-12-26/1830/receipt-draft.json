@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-26T18:30:00Z",
+  "finished_utc": "2026-12-26T18:40:40.424493+00:00",
+  "base_commit": "864d93a7e356ccb6e9c0b29ba7a815ee26a4940e",
+  "disposition": "advance",
+  "priority": "A1/A2/C/D1 actual positive native full-stress current-weighted measure limit and coherent mixed hierarchy; B2 alternating coupled cap",
+  "summary": "Actual all fixed even coherent F-J Kubo moments vanish; F current fsum lower/upper actual. Complete signed J d\u00b2-weighted positive Kubo measure has exact transverse native weak limit and no zero atom; weight on any shrinking native band o(1), but no calibration, rate or inverse bound. Independent explicit positive latent trace-free quartic comparator retains unweighted root near-tie despite local and current-weighted suppression. B actual alternating principal determinant and q\u2265(d+1)^(280d), all16 offsets d1/d2 exact finite grade root exclusion, full15 unresolved.",
+  "verification": "Independent internal referee verified actual local normal order, gauge-positive virial and fixed domain harmonic curvature proof, moment constants, compact support weak limit and limitations. Exact 375 periodic link orientations, 3 nonflat polynomial third differences, 36 exact Weyl algebra cases /108 identities. Track B 15-file evidence manifest verified: 228 entries,896 symbolic inequalities,512 grades,646 exact coefficient signs,64 determinant comparisons. No remote writes.",
+  "blockers": [
+    "No quantitative original positive unweighted physical low shell or calibrated inverse-(5/2); D1/D2/E open",
+    "High-weight residual, remaining permutation sectors and originality unresolved; readiness B",
+    "Exact remote synchronization approval pending"
+  ],
+  "next_step": "Uniform shrinking-band source-relevant rate or distinct low-Bohr mechanism; high-weight symmetric/alternating and remaining sectors.",
+  "evidence_paths": [
+    "ym-20261226-1830/ROOT-ACTUAL-POSITIVE-SIGNED-STRESS-NATIVE-FSUM-SPECTRAL-LIMIT.md",
+    "ym-20261226-1830/VERIFICATION-AND-SCOPE-B.md",
+    "ym-20261226-1830/REGISTER-PATCH-DRAFT.md",
+    "ym-20261226-1830/ROOT-ACTUAL-COHERENT-EVEN-FORCE-SIGNED-FSUM-AND-FOURTH-MOMENT.md",
+    "ym-20261226-1830/ALTERNATING-ALL-DEFECT-PRINCIPAL-CAP-AND-RELATIVE-FRONTIER.md",
+    "ym-20261226-1830/INDEPENDENT-REFEREE-COHERENT-LATENT-NEGATIVE-CONTROL.md",
+    "ym-20261226-1830/ALTERNATING-D1-D2-EXACT-FINITE-GRADE-ROOT-EXCLUSION.md",
+    "ym-20261226-1830/ROOT-ALL-FIXED-EVEN-MIXED-MOMENTS-AND-NATIVE-SPECTRAL-SEPARATION.md",
+    "ym-20261226-1830/NEXT-CYCLE.md",
+    "ym-20261226-1830/verify-coherent-force-coefficients.log",
+    "ym-20261226-1830/verify-harmonic-commutator-hierarchy.log",
+    "ym-20261226-1830/SHA256SUMS",
+    "ym-20261226-1830/TRACKB-FINAL-SHA256SUMS"
+  ],
+  "local_only": true,
+  "sha256": "f9592709a5b9e98c15c4af734990bfb6a4fa68508763c2d696bc65aa5dea7039"
+}
