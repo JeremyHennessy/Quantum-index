@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T21:15:51.297Z",
+  "finished_utc": "2026-12-29T21:23:26.618Z",
+  "base_commit": "43e5b7e4b8d0d4639c62459cdf698d527f9f7df2",
+  "disposition": "advance",
+  "priority": "D1 exact separated equal-time original signed moments; actual pointwise mixed ground-Hessian dynamics and exceptional boundary cost",
+  "summary": "Exact original equal-time separated signed local source and multi-mark moments represented by residual exponentially weighted force paths without low-band projection, original site-plane RP away contact. Actual mixed log-vacuum Hessian at distinct anchors equals conditional covariance of residual future force integrals minus explicit local mixed-potential contact resolvent, linking soft gradient compensation to exterior process. Source-weighted exceptional exterior means paid after physical calibration for p≤a^K,K>8 in admitted stationary or vacuum-first regime; typical neutral correlation still open. Primary Paget–Wildon Hermite reciprocity exact invariant counts do not transfer natural pair exclusion: reciprocal O(n²) vs original cubic symmetric survivor; previous isotype theorem not repeated as new.",
+  "verification": "Independent internal referee derived nested charged resolvents, improper expectation, distinct anchors, mixed central insertion, pointwise conditional Hessian and sign, rare boundary and countermodels. Root 4,491 actual exact checks; independent local response reviewer plane-contact and bounded gauge invariant non-ground controls. Prior primary isotype proofs credited; primary Paget–Wildon full paper compared. No external referee or continuum simulation.",
+  "blockers": [
+    "Actual coherent neutral typical boundary covariance and source-gradient-weighted positive Hessian compensation remain open; same-anchor Hessian/contact and transverse plane debit unpaid.",
+    "Physical continuum rest, stationary atom exclusion, inverse fifth, common dense threshold, all-group existence and worldwide originality remain unresolved."
+  ],
+  "next_step": "Exploit actual pointwise mixed-Hessian force covariance minus local contact and exact separated-source RP to seek genuine Wilson-specific typical neutral covariance or plane/contact bound under original physical normalization.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2115/ACTUAL-EXACT-EQUAL-TIME-SEPARATED-SOURCE.md",
+    "continuation/recovery/2026-12-29/2115/ACTUAL-POINTWISE-MIXED-HESSIAN-RETURN.md",
+    "continuation/recovery/2026-12-29/2115/EXTERIOR-EXCEPTIONAL-CONTROL-AND-NEUTRAL-COUNTERMODELS.md",
+    "continuation/recovery/2026-12-29/2115/PAPER-B-HERMITE-RECIPROCITY-CUT-NONTRANSFER.md",
+    "continuation/recovery/2026-12-29/2115/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2115/verify-separated-equal-time.py",
+    "continuation/recovery/2026-12-29/2115/verify-separated-equal-time.log"
+  ]
+}

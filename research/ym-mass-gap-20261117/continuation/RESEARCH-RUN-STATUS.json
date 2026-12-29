@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T21:15:51.297Z",
-  "finished_utc": "2026-12-29T21:23:26.618Z",
-  "base_commit": "43e5b7e4b8d0d4639c62459cdf698d527f9f7df2",
+  "started_utc": "2026-12-29T21:29:56.003Z",
+  "finished_utc": "2026-12-29T21:38:06.097Z",
+  "base_commit": "c85174bc489dd87a8c1afad00c689b099708929d",
   "disposition": "advance",
-  "priority": "D1 exact separated equal-time original signed moments; actual pointwise mixed ground-Hessian dynamics and exceptional boundary cost",
-  "summary": "Exact original equal-time separated signed local source and multi-mark moments represented by residual exponentially weighted force paths without low-band projection, original site-plane RP away contact. Actual mixed log-vacuum Hessian at distinct anchors equals conditional covariance of residual future force integrals minus explicit local mixed-potential contact resolvent, linking soft gradient compensation to exterior process. Source-weighted exceptional exterior means paid after physical calibration for p≤a^K,K>8 in admitted stationary or vacuum-first regime; typical neutral correlation still open. Primary Paget–Wildon Hermite reciprocity exact invariant counts do not transfer natural pair exclusion: reciprocal O(n²) vs original cubic symmetric survivor; previous isotype theorem not repeated as new.",
-  "verification": "Independent internal referee derived nested charged resolvents, improper expectation, distinct anchors, mixed central insertion, pointwise conditional Hessian and sign, rare boundary and countermodels. Root 4,491 actual exact checks; independent local response reviewer plane-contact and bounded gauge invariant non-ground controls. Prior primary isotype proofs credited; primary Paget–Wildon full paper compared. No external referee or continuum simulation.",
+  "priority": "A2/D1 complete actual endpoint mixed-Hessian dynamics, deterministic matrix and coherent-band budget, adaptive obstruction",
+  "summary": "On even periodic lattice bipartite opposite endpoint frames remove previously missing same-link/diagonal Hess representation, exact full mixed covariance-minus-contact, same-link kinetic scalar estimator, stationary residual martingale/Riccati. Actual dense deterministic force integral covariance O(κ² I), Hess expected square O(I), vacuum score joint thermal subGaussian and deterministic true low-band kinetic budget O(rank+δ), signed density-weighted Hess trace ≤δ||Q||². Actual homogeneous soft-source gradient covariance spread over independent gauge-anchor blocks proves deterministic rank-o(N) projection cannot capture it. Jaffe–Janssens RP primary theorem credited; geometric Haar midpoint distinct from actual kinetic square root, strictly positive bounded arbitrary seam marking need not preserve transfer positivity.",
+  "verification": "Separate internal referee verified all endpoint frames, contact, martingale, exact moment/Gram, deterministic and adaptive limitations. Independent researcher 13,696 bipartite quaternion checks; root 4,006 exact and numerical algebraic diagnostics (quaternions, reversible resolvents, smooth circle IBP, Bessel signs). Primary RP theorem full text reviewed. No external referee or actual continuum simulation.",
   "blockers": [
-    "Actual coherent neutral typical boundary covariance and source-gradient-weighted positive Hessian compensation remain open; same-anchor Hessian/contact and transverse plane debit unpaid.",
-    "Physical continuum rest, stationary atom exclusion, inverse fifth, common dense threshold, all-group existence and worldwide originality remain unresolved."
+    "Actual adaptive source-gradient weighted coherent conditional covariance and relative endpoint transport remain unpaid; deterministic matrix moments cannot replace it, contact bound Oκ too large.",
+    "Physical continuum rest, stationary atom exclusion, inverse fifth, common dense threshold/all-group existence and worldwide priority unresolved."
   ],
-  "next_step": "Exploit actual pointwise mixed-Hessian force covariance minus local contact and exact separated-source RP to seek genuine Wilson-specific typical neutral covariance or plane/contact bound under original physical normalization.",
+  "next_step": "Seek a gauge-covariant source-specific weighted covariance estimate using actual full mixed Hess/Riccati, endpoint transport or actual interacting neutral dynamics, not fixed rank mode approximation or charged-only reduction.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2115/ACTUAL-EXACT-EQUAL-TIME-SEPARATED-SOURCE.md",
-    "continuation/recovery/2026-12-29/2115/ACTUAL-POINTWISE-MIXED-HESSIAN-RETURN.md",
-    "continuation/recovery/2026-12-29/2115/EXTERIOR-EXCEPTIONAL-CONTROL-AND-NEUTRAL-COUNTERMODELS.md",
-    "continuation/recovery/2026-12-29/2115/PAPER-B-HERMITE-RECIPROCITY-CUT-NONTRANSFER.md",
-    "continuation/recovery/2026-12-29/2115/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2115/verify-separated-equal-time.py",
-    "continuation/recovery/2026-12-29/2115/verify-separated-equal-time.log"
+    "continuation/recovery/2026-12-29/2130/ACTUAL-COMPLETE-BIPARTITE-HESSIAN-RICCATI.md",
+    "continuation/recovery/2026-12-29/2130/ACTUAL-DENSE-DETERMINISTIC-SCORE-HESSIAN-BUDGET.md",
+    "continuation/recovery/2026-12-29/2130/PAPER-I-REFLECTION-POSITIVE-DOUBLES-MIDPOINT.md",
+    "continuation/recovery/2026-12-29/2130/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2130/verify-bipartite-hessian-budget.py",
+    "continuation/recovery/2026-12-29/2130/verify-bipartite-hessian-budget.log"
   ]
 }
