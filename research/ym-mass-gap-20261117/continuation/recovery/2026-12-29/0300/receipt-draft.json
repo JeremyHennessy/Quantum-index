@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T02:59:40.683Z",
+  "finished_utc": "2026-12-29T03:05:14.344892+00:00",
+  "base_commit": "edc19bf35ec57d5ce4cc060e25188fcc0dc69996",
+  "disposition": "advance",
+  "priority": "P1 actual original joint oscillatory source pressure and relative grade obstruction; P3 canonical paw compatibility",
+  "summary": "Actual named-plaquette pressure through original FK/wedge/H\u00f6lder removes \u03ba loss on joint resolved-frequency primitive mgf, including growing entire native band exceptional norm. Actual finite-time physical grade-current lower rules out supermesh relative operator norm grade-only approximation of nonzero smooth low-Bohr source. Paw normalized defect canonical on true H1, three exact polynomial compatibility maps; n24 first q3 diagnostic exact all 180 labelled paw graphs; general q unresolved.",
+  "verification": "Independent mathematical review, 7705 numerical structural pressure checks; 20890 exact grade and 2810 exact compatibility checks; char0 rank witness 3208\u21923228 independently at prime32719 and32749 with distinct evaluation samples. Internal only.",
+  "blockers": [
+    "Complete interacting typical low-Bohr source, exterior covariance, physical inverse fifth, continuum and shared threshold remain open",
+    "General paw q\u22653 and remaining moving 12\u201315 exactness; originality/readiness B",
+    "Existing synchronization approval pending"
+  ],
+  "next_step": "See NEXT-CYCLE.md",
+  "evidence_paths": [
+    "A-LOW-BOHR-RELATIVE-GRADE-APPROXIMATION.md",
+    "A-verify-low-bohr-grade.log",
+    "A-verify-low-bohr-grade.py",
+    "B-PAPER-II-PAW-CANONICAL-GLOBAL-OBSTRUCTION.md",
+    "B-canonical-paw-obstruction.log",
+    "B-paw-q3-endpoint.log",
+    "B-verify-canonical-paw-obstruction.py",
+    "B-verify-paw-q3-endpoint.py",
+    "NEXT-CYCLE.md",
+    "REGISTER-PATCH-DRAFT.md",
+    "ROOT-ACTUAL-JOINT-OSCILLATORY-WILSON-PRESSURE.md",
+    "verify-joint-pressure.log",
+    "verify-joint-pressure.py",
+    "verify-paw-q3-independent.log",
+    "verify-paw-q3-independent.py"
+  ],
+  "local_only": true,
+  "sha256": "7c6a7a8762dbff3bb8e0e6d7c5ac07b01d26480883af16e7a283258008a4076f"
+}

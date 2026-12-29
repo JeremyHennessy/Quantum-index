@@ -1,0 +1,5 @@
+Exact Newton degree/leading coefficient checks 20384
+Literal nonzero/scalar derivative-vs-normalized coefficient checks 1842
+Actual admitted middle block families (q<=44) 646
+Exact high/low/P1 translation and analytic middle admission checks 40368
+Independent 42-block exception inventory 42

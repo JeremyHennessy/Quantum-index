@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-28T22:30:46.568376+00:00",
+  "finished_utc": "2026-12-28T22:35:53.054571+00:00",
+  "base_commit": "edc19bf35ec57d5ce4cc060e25188fcc0dc69996",
+  "disposition": "advance",
+  "priority": "P1 actual interacting oscillatory source concentration and original slow Euclidean covariance lower; P3 BFS ordinary pressure exact precursor",
+  "summary": "Actual full original loop oscillatory mgf via periodic multiplication conjugation and dissipative exterior-power trace estimate, sub-Gaussian high-native Fourier population for gauge-invariant relative-loop/magnetic spatial profiles, source-weighted rare products. Actual sparse path paired-shift scores give full magnetic root slow Matsubara variance \u2265c/B, no actual low positive real Bohr lower. Independent retained spectator conditional-lower mechanism requires chart/response verification. P3 BFS 1978 corner distortion plus exact SU2 convolution pays heterogeneous ordinary interacting coordinate pressure, not original convolution-root midpoint pressure.",
+  "verification": "6,484 finite nonselfadjoint time-propagator, harmonic, Haar convolution and paired shift tests; actual analytic derivations internal. Primary BFS exact theorem reviewed independently; root located journal/archival source (full primary PDF inaccessible to root search). No external review.",
+  "blockers": [
+    "High native Matsubara population bound not gauge-covariant common orientation, low Bohr or complete physical source",
+    "Slow Euclidean covariance lower may arise from high native Bohr and cannot resolve physical gap",
+    "Original convolution-root rare pressure, physical inverse fifth D1/D2/E and manuscript originality open; prior sync pending"
+  ],
+  "next_step": "See NEXT-CYCLE.md",
+  "evidence_paths": [
+    "NEXT-CYCLE.md",
+    "PAPER-I-BFS-DISTORTION-ORDINARY-INTERACTING-PRESSURE.md",
+    "REGISTER-PATCH-DRAFT.md",
+    "ROOT-ACTUAL-OSCILLATORY-WILSON-SOURCE-CONCENTRATION.md",
+    "root-verify-oscillatory-pressure.log",
+    "root-verify-oscillatory-pressure.py"
+  ],
+  "local_only": true,
+  "sha256": "6826e805be2900b2f92fff68986095fe7154cd473feac471fab48c7d9f105ef1"
+}
