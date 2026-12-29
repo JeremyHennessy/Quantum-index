@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T19:44:36.576Z",
-  "finished_utc": "2026-12-29T19:49:38.784Z",
-  "base_commit": "67073111966212275899a57e8c4ebdb6af755b12",
+  "started_utc": "2026-12-29T20:00:02.432Z",
+  "finished_utc": "2026-12-29T20:05:39.421Z",
+  "base_commit": "9202a8a15e1c4c087608fac933ca1eefaa79d424",
   "disposition": "advance",
-  "priority": "D1/C actual whole-band source-weighted exceptional control and A2 uniform flat-holonomy scale; Paper II all-prime obstruction",
-  "summary": "Actual compact Wilson pointwise signed force bound plus extra magnetic q² tilt and real semigroup conjugation gives exponential multiplier norm on entire actual coherent low physical transfer band, no rank assumption; squared source-weighted rare-field tails vanish after homogeneous physical squared a^-5 multiplier beyond explicit growing cutoff. Typical coherent η floor remains. Uniform Fourier singularity yields exact 1/L flat holonomy Casimir scale/cusp; sharpened prior full Wilson IMS yields H≥e*+cΘ/L−C_Lκ^-1/8, explicit actual toron-only low physical band O(ω²) on sufficiently fast weak-coupling diagonal, not physical running curve. Paper II all-prime Frobenius relations ≥q+1 in literal three-cut subfamily, modular/integral limitation distinguished from known integral Frobenius powers and char0 exactness.",
-  "verification": "Independent mathematical derivation and separate referee of force-squared cancellation, conjugation, coherent projection, weighted tail and event scope; independent flat cusp/IMS verification, primary HTW theorem-level comparison; 3,658 exact Frobenius checks and numerical finite winding checks. No physical continuum simulation or external review.",
+  "priority": "D1/C actual η-free separated-band nonlinear source transport and B/C simultaneous connected typical-field geometry",
+  "summary": "Actual low-coherent-band mgf and connected-set count establish simultaneous curvature bounds on ALL connected supports, even adaptively selected: physically shrinking bad clusters and vanishing long-path bad fraction at fixed physical volume/log κ, with polynomial exceptional bound. Exact compact relative mismatch formula and weighted physical rare deletion, actual prescribed map typical mismatch unpaid. Ground-current form and Sylvester inversion yield η-free native entire high-output bound C(S2+δQ²)/B; true-time commutator, clipped-excess first positive moment, and genuinely non-Abelian fixed-stencil commutator correction transport C S2(κ^-2/B+√δ/κ). Hidden phase/angle comparators falsify inference to near-zero nonlinear mean. Paper I full native Wilson transfer nonbandedness on constant input strengthens previously credited Tong generator comparison.",
+  "verification": "Independent Track A derivations and separate referee of connected support counting, adaptive mismatch, force form, coherent separated-band Sylvester and dyadic summation, time integral and clipped energy norm, actual non-Abelian transported pair derivative. Root 5,102 quaternion/graph/matrix/dyadic fixture checks; independent 35,120 nonlinear force/commutator checks; no vacuum simulation. Primary Tong theorem scope and frozen actual transfer formulas checked. No external review.",
   "blockers": [
-    "Typical coherent root √(ηN) remains; physical inverse-frequency weighting not paid by rare tail.",
-    "Actual toron comparator at alternate fast diagonal does not qualify original full source or prescribed logarithmic coupling.",
-    "Inverse fifth, dense common threshold/all-group continuum and both manuscripts' priority/readiness unresolved."
+    "Typical prescribed composed map relative mismatch and coherent small-curvature accumulation remain unpaid despite connected roughness geometry.",
+    "Actual near-degenerate interior nonlinear source weight and normalized physical rest/inverse fifth remain open; high-output and first-moment bounds not inverse moments.",
+    "Common dense physical threshold/all-group continuum and two manuscript priority assessments unresolved."
   ],
-  "next_step": "Apply actual source-weighted coherent rare tail to a nonperturbative interacting typical-field bound or actual neutral dynamical spectral suppression at logarithmic coupling; no repetition of fixed-L benchmarks.",
+  "next_step": "Pivot to actual Wilson-specific interior low-energy collective neutral/source covariance or controlled typical dense map mismatch at physical normalization; avoid further separated-band optimizations absent relevance.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/1945/ROOT-ACTUAL-TORON-COHERENT-BAND.md",
-    "continuation/recovery/2026-12-29/1945/ACTUAL-COHERENT-BAND-SOURCE-TAIL.md",
-    "continuation/recovery/2026-12-29/1945/PAPER-II-ALL-PRIME-FROBENIUS-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-29/1945/SCALE-FAMILY-COHERENT-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-29/1945/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/1945/verify-toron-winding.py",
-    "continuation/recovery/2026-12-29/1945/verify-toron-winding.log"
+    "continuation/recovery/2026-12-29/2000/ROOT-ACTUAL-CONNECTED-TYPICAL-FIELD-GEOMETRY.md",
+    "continuation/recovery/2026-12-29/2000/ACTUAL-ETA-FREE-SOURCE-TRANSPORT.md",
+    "continuation/recovery/2026-12-29/2000/PAPER-I-FULL-WILSON-TRANSFER-NONBANDEDNESS.md",
+    "continuation/recovery/2026-12-29/2000/NONLINEAR-HIDDEN-CONDITIONAL-MEAN-CONTROL.md",
+    "continuation/recovery/2026-12-29/2000/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2000/verify-connected-transport.py",
+    "continuation/recovery/2026-12-29/2000/verify-connected-transport.log"
   ]
 }
