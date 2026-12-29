@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T17:44:39Z",
+  "finished_utc": "2026-12-29T17:51:27Z",
+  "base_commit": "c33f5fc232d9f51afa4f72ccb6b0d77a71e148be",
+  "disposition": "advance",
+  "priority": "D1/C direct analytic complete source tilt without shot-noise; actual temporal pulse pressure floor; Paper II A.2 noncentral proof",
+  "summary": "Direct full continuous retained linear complex tilt and Schwarz\u2013Pick eliminate artificial Poisson shot-noise in relative low absolute spatial band, with explicit finite-circle normalization and \u03ba fallback. Original physical H vacuum pulse analogue gives direct native temporal shell bound C/\u03b4; actual weighted first/second moment force/Bochner estimates prove raw pulse pressure curvature \u2265c/B, exposing required resolved spectral subtraction without assuming high-band convergence or actual soft mass lower. Actual one-bond marked count shot variance and continuum site-only Schur test show naive factorial subtraction fails as operator inequality. Paper II literal A.2 noncentral descent and final [bd] nonfree cancellation independently reconstructed.",
+  "verification": "Independent referee verified complex linear relative and finite-circle norms, Schwarz\u2013Pick, original-H ground-energy norm and pulse integral, weighted Bochner and pressure-floor bound. 999 exact and 1,692 numeric root checks. Actual shot/Schur 6,000 rational checks replayed. A.2 separate analytic review and 749,208 margins,277,440 monomial lifts,2,814 jet coefficients independently replayed. Internal review, no full rank replay, no physical lattice simulation or external priority.",
+  "blockers": [
+    "Physical E_rest, calibrated temporal inverse fifth, actual prescribed canonical log coupling and common physical threshold remain unpaid",
+    "Direct spatial soft relative form now shot-free but physically scaled soft-frequency coefficient still too large; actual raw temporal pulse pressure has c/B lower so cannot be used alone for B^-5 target",
+    "True high/native resolved subtraction or alternative interacting source estimate required; no physical soft shell lower inferred from raw pressure floor",
+    "Paper II separate A.3/C and prior finite certificates essential, worldwide priority/readiness B; full continuum and all groups remain open"
+  ],
+  "next_step": "Investigate justified same-law high/native spectral subtraction in actual original-H pulse pressure or another source-specific interacting mechanism beyond the proven raw pressure floor, preserving complete physical source and exact limit order. Avoid further generic spatial norm/Poisson optimization or unqualified comparator/rank expansion.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1745/PAPER-II-NONCENTRAL-LITERAL-DESCENT-INTERFACE.md",
+    "continuation/recovery/2026-12-29/1745/REGISTER-PATCH-DRAFT.md",
+    "continuation/recovery/2026-12-29/1745/ROOT-ACTUAL-LINEAR-ANALYTIC-TILT-SCHWARZ-BOUND.md",
+    "continuation/recovery/2026-12-29/1745/ROOT-REPLAY-A2.log",
+    "continuation/recovery/2026-12-29/1745/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1745/shot-obstruction/fixture.py",
+    "continuation/recovery/2026-12-29/1745/shot-obstruction/native-pulse-supplement.md",
+    "continuation/recovery/2026-12-29/1745/shot-obstruction/proof.md",
+    "continuation/recovery/2026-12-29/1745/shot-obstruction/results.json",
+    "continuation/recovery/2026-12-29/1745/verify-analytic-relative-pulses.log",
+    "continuation/recovery/2026-12-29/1745/verify-analytic-relative-pulses.py",
+    "continuation/recovery/2026-12-29/1745/verify-noncentral-division-interface.log",
+    "continuation/recovery/2026-12-29/1745/verify-noncentral-division-interface.py"
+  ]
+}
