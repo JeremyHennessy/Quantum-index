@@ -1,0 +1,1 @@
+PASS 290 exact quaternion, sharp toron residual and power checks; 38 numeric secant checks. Fixed-L proof analytic; no full lattice spectral simulation.

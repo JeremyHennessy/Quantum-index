@@ -1,0 +1,6 @@
+J 0 D 1 kernel norm² 0.9999999999999999 small cap repro mass / HS bound 1.0
+J 1 D 5 kernel norm² 5.000000000000002 small cap repro mass / HS bound 0.989258271518682
+J 4 D 55 kernel norm² 55.0 small cap repro mass / HS bound 0.9879781756469231
+J 8 D 285 kernel norm² 285.00000000000006 small cap repro mass / HS bound 0.988336588217235
+J 16 D 1785 kernel norm² 1785.0 small cap repro mass / HS bound 0.9887050404431929
+PW cap calculations consistent; comparator P·constant=constant and A·constant=constant are exact analytic.

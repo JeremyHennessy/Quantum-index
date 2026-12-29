@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T18:14:43.920Z",
+  "finished_utc": "2026-12-29T18:21:41.856Z",
+  "base_commit": "1310788306d78c1b6113f21b8006115fbfa29d34",
+  "disposition": "advance",
+  "priority": "D1/C actual ground entrance energy and unrestricted filtered pressure, diagonal transport and compact coherent counter; Paper II A.1/A.4 audit",
+  "summary": "Actual Wilson ground diffusion from every initial configuration obeys integrated potential entropy bound and one-sided path tail; compact heat chain proves osc log ψ≤CκN. Actual filtered G_r sup≤C_r√N and Γ(G_r)≤C_r N(D+η) when ηκ≤1, all r, removing previous coupling penalties but not extensive volume. Actual gauge invariant bump gives sharp weighted kinetic coefficient obstruction. Exact actual eigenstate/diagonal transport holds with multiplicity-free lower, while compact pure kinetic Gauss-loop moment construction falsifies arbitrary low-band coherent pointwise lower even as δ/η→0. Paper II A.1/A.4 filtration and exact finite-onset dependency reconstructed and checked without new full literal ranks.",
+  "verification": "Independent analytic review verified original actual heat/Harnack, entropy, gamma integration, weighted r1/r≥2 form, bump, drift distinction and full diagonal transport and pure kinetic counter. Root 784 exact recurrence/determinant checks; independent replay 18,000 exact algebra,80 gamma,88 heat,23,750 single rotor numeric diagnostics. Manuscript actual 40 prior tuples/120 neighboring ranks and 12 synthetic packed sparse elimination tests versus BigInt verified; independent derivation recorded and root reconstructed. 42/37/40 finite certificate dependency preserved.",
+  "blockers": [
+    "Actual coherent source relative comparison and calibrated physical low-energy upper unresolved, original-Wilson E_rest, inverse fifth and stationary atom open",
+    "Filtered coefficient has no κ but still volume N; broad interacting neutral magnetic dynamics required, no physical continuum or dense common threshold",
+    "Pure kinetic loop counterexample invalidates general pointwise claim, not specific source-weighted inequality on interacting law",
+    "Paper I/II originality/readiness B, not external review; all compact simple groups and full continuum existence open"
+  ],
+  "next_step": "Pivot to actual nonlinear neutral sector/source-specific direct form beyond weighted kinetic sup and generic filter comparison, retaining physical source and ordered continuum rest covariance. Audit precise theorem-level closest prior for cap-aware eleven-cut and actual midpoint results; avoid additional rank expansion.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1815/ROOT-DIAGONAL-TRANSPORT-AND-COHERENT-COUNTER.md",
+    "continuation/recovery/2026-12-29/1815/ROOT-REPLAY-ENTRANCE.log",
+    "continuation/recovery/2026-12-29/1815/ROOT-REPLAY-ONSET.log",
+    "continuation/recovery/2026-12-29/1815/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/PAPER-II-A1-A4-FINITE-ONSET-INTERFACE.md",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/source-alternate-receipt.json",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/source-alternate.mjs",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/source-whole.mjs",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/verify-packed-artificial.log",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/verify-packed-artificial.mjs",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/verify-receipt.log",
+    "continuation/recovery/2026-12-29/1815/paper-ii-onset/verify-receipt.mjs",
+    "continuation/recovery/2026-12-29/1815/verify-diagonal-transport.log",
+    "continuation/recovery/2026-12-29/1815/verify-diagonal-transport.py",
+    "continuation/recovery/2026-12-29/1815/weighted-dynamics/fixture.py",
+    "continuation/recovery/2026-12-29/1815/weighted-dynamics/proof.md",
+    "continuation/recovery/2026-12-29/1815/weighted-dynamics/results.json"
+  ]
+}
