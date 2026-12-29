@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T21:29:56.003Z",
-  "finished_utc": "2026-12-29T21:38:06.097Z",
-  "base_commit": "c85174bc489dd87a8c1afad00c689b099708929d",
-  "disposition": "advance",
-  "priority": "A2/D1 complete actual endpoint mixed-Hessian dynamics, deterministic matrix and coherent-band budget, adaptive obstruction",
-  "summary": "On even periodic lattice bipartite opposite endpoint frames remove previously missing same-link/diagonal Hess representation, exact full mixed covariance-minus-contact, same-link kinetic scalar estimator, stationary residual martingale/Riccati. Actual dense deterministic force integral covariance O(κ² I), Hess expected square O(I), vacuum score joint thermal subGaussian and deterministic true low-band kinetic budget O(rank+δ), signed density-weighted Hess trace ≤δ||Q||². Actual homogeneous soft-source gradient covariance spread over independent gauge-anchor blocks proves deterministic rank-o(N) projection cannot capture it. Jaffe–Janssens RP primary theorem credited; geometric Haar midpoint distinct from actual kinetic square root, strictly positive bounded arbitrary seam marking need not preserve transfer positivity.",
-  "verification": "Separate internal referee verified all endpoint frames, contact, martingale, exact moment/Gram, deterministic and adaptive limitations. Independent researcher 13,696 bipartite quaternion checks; root 4,006 exact and numerical algebraic diagnostics (quaternions, reversible resolvents, smooth circle IBP, Bessel signs). Primary RP theorem full text reviewed. No external referee or actual continuum simulation.",
+  "started_utc": "2026-12-29T21:44:55.054Z",
+  "finished_utc": "2026-12-29T21:50:21.303Z",
+  "base_commit": "5326281697eec027a9ac9403dfd01dd81f56aea8",
+  "disposition": "falsified",
+  "priority": "D1/A2 actual endpoint-force transport and normalized common-frame proxy falsification; strategic pivot",
+  "summary": "Actual adjacent-anchor joint residual adjoint sector lower 10/(21κ); transport mismatch order one at native charged time κ, weighted by actual Wilson curvature, magnetic gradient and actual future force. Full integrated residual left vs transported right force return squared mismatch between (15−o)κ² and (30+o)κ², entirely conditional fluctuation, not superpoly rare. Single replacement mean error Oκ; both contact/force substitutions yield exact proxy centered kinetic −D/(2γ'+D)V_c, suppressing actual physical low-frequency weight by O(aκ) amplitude if present; complete signed weight ratio tends1/4. Actual correction carries complementary true low-pass source, so mechanism falsified and pivot. Primary CORE theorem asymptotic remnant preservation does not imply original-period whole band via exact finite example.",
+  "verification": "Separate internal referee independently checked exact adjacent Gram, residual gap, contact Hess, two-sided integrated moment, rarity, conditional mean and source multiplier. Separate 38,912 geometry/quaternion checks; root 629 exact and high-precision structural checks. Primary Morningstar–Weinstein full paper consulted, exact comparison. No continuum simulation/external referee.",
   "blockers": [
-    "Actual adaptive source-gradient weighted coherent conditional covariance and relative endpoint transport remain unpaid; deterministic matrix moments cannot replace it, contact bound Oκ too large.",
-    "Physical continuum rest, stationary atom exclusion, inverse fifth, common dense threshold/all-group existence and worldwide priority unresolved."
+    "Actual signed contact/force neutral covariance and adaptive source-gradient weighted correction remain unpaid; small common-frame alignment is false.",
+    "Physical continuum E_rest, stationary atom exclusion, inverse fifth, common dense threshold/all-group existence and scientific priority remain unresolved."
   ],
-  "next_step": "Seek a gauge-covariant source-specific weighted covariance estimate using actual full mixed Hess/Riccati, endpoint transport or actual interacting neutral dynamics, not fixed rank mode approximation or charged-only reduction.",
+  "next_step": "Pivot from endpoint alignment to genuinely new interacting neutral mechanism; retain exact contact-force signed cancellation and original source, pursue source-specific neutral magnetic propagation or covariance estimate.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2130/ACTUAL-COMPLETE-BIPARTITE-HESSIAN-RICCATI.md",
-    "continuation/recovery/2026-12-29/2130/ACTUAL-DENSE-DETERMINISTIC-SCORE-HESSIAN-BUDGET.md",
-    "continuation/recovery/2026-12-29/2130/PAPER-I-REFLECTION-POSITIVE-DOUBLES-MIDPOINT.md",
-    "continuation/recovery/2026-12-29/2130/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2130/verify-bipartite-hessian-budget.py",
-    "continuation/recovery/2026-12-29/2130/verify-bipartite-hessian-budget.log"
+    "continuation/recovery/2026-12-29/2145/ACTUAL-FORCE-WEIGHTED-ENDPOINT-TRANSPORT-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-29/2145/ACTUAL-SAME-FRAME-PROXY-SPECTRAL-SOURCE-LOSS.md",
+    "continuation/recovery/2026-12-29/2145/PAPER-I-CORE-REMNANT-VS-ORIGINAL-PERIOD.md",
+    "continuation/recovery/2026-12-29/2145/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2145/verify-endpoint-obstruction.py",
+    "continuation/recovery/2026-12-29/2145/verify-endpoint-obstruction.log"
   ]
 }
