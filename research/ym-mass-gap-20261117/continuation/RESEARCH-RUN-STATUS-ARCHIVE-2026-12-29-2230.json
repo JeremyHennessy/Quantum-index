@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T22:29:59.718Z",
+  "finished_utc": "2026-12-29T22:38:19.605Z",
+  "base_commit": "0c574396cb5623baf775329fcaebc3cfa15bb6a1",
+  "disposition": "advance",
+  "priority": "D1/C actual source-gradient Hess directional summability and 3D squared tail; genuine distant Hess conditional-information bound",
+  "summary": "Actual spatial reflection positivity of temporal-difference marks and exact off-contact first-moment cancellation yield negative mixed second spectral moment, positive adaptive source Hess compressed kernels, axial absolute summability without eta floor and whole wrapped 3D squared row tail C/R. General zero-integral temporal mark bound min(||g||₂²,||g||₁²); actual adaptive positive Hess form and nonlinear nonabelian mark extension. Distant local charged filter gradients commute to superpolynomial accuracy, mixed true Hess weak covariance L1 controlled by original conditional mutual info without inverse densities; squared native Hess ≤Cκ⁶√I+superpoly. Maxwell/local RK controls and Derksen powered-arrangement nonimplication.",
+  "verification": "Independent Track A and internal referee reviewed all exact mathematical arguments including root time derivative and matrix row-tail extensions; root 1843 structural checks, independent 660 periodic checks, primary Derksen theorem checked. No actual continuum simulation or external peer review.",
+  "blockers": [
+    "Compressed Hess source directions and derivative-time filters do not control raw Hess, full low-energy inverse gradients or a^-5 normalization. Actual collective conditional history information and ambient covariance unpaid.",
+    "No physical inverse fifth, continuum E_rest, stationary atom exclusion, all-state common gap or scientific originality certification."
+  ],
+  "next_step": "Use the actual unfiltered source and the derivative-mark axial sign/summability to seek a quantitatively controlled reconstruction of low physical-frequency spectral weight, or a decisive neutral low-mode obstruction; investigate actual conditional boundary-history correlations without assuming equal-time Markov locality.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2230/verify-hessian-info-rp.log",
+    "continuation/recovery/2026-12-29/2230/ACTUAL-DISTANT-MIXED-HESSIAN-CONDITIONAL-INFORMATION.md",
+    "continuation/recovery/2026-12-29/2230/RICCATI-DISTANT-ROW-OBSTRUCTIONS.md",
+    "continuation/recovery/2026-12-29/2230/ACTUAL-ADAPTIVE-SOURCE-HESSIAN-SPATIAL-SUMMABILITY.md",
+    "continuation/recovery/2026-12-29/2230/verify-hessian-info-rp.py",
+    "continuation/recovery/2026-12-29/2230/PAPER-II-DERKSEN-ARRANGEMENT-LATTICE-POWER-RANK.md",
+    "continuation/recovery/2026-12-29/2230/ROOT-VERIFICATION.md"
+  ]
+}
