@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T19:30:48.115Z",
+  "finished_utc": "2026-12-29T19:34:48.163Z",
+  "base_commit": "f1869aa06d85138bd3ffcade26b1a9ff0fe31f9d",
+  "disposition": "advance",
+  "priority": "D1/C actual full retained dynamic spatial momentum order and native directional space-time; Paper II powered edge ideal priority",
+  "summary": "Actual finite-regulator site-mirror log-convexity plus source-relative pressure gives directional connected space-time bound C(||q||₂²/(1+r+t)+η||q||₁²), mixed transverse and nonzero temporal frequency controls. Actual positive retained Wilson spatial transfer yields time-smear diagonal Fourier monotonicity separately along each of three axes for every oriented plaquette. Rectangular Fejér and cutoff Stieltjes/dyadic low-shell estimates give Mδ(k)≤C min(δ+√(ηS)+ηS, δ(1+log(1/δ))+ηS, δ+ηN), S product inverse native momentum widths; removes volume floor away from all coordinate-zero planes under ηS→0. Exact coherent two-state countercontrols leave homogeneous physical root unpaid. Paper II powered graph cut quotient distinguished from unpowered CS theorem (corrected proof) and ordinary graph powers by exact same-degree survivor lower bound 914 at n=16.",
+  "verification": "Independent Track A derivation and 2,350 numerical mirror geometry controls; separate referee verified full positive-transfer eigenpair Fourier, zero/equal spectrum, transverse complex weights, axis order, Fejér rectangle, Stieltjes and dyadic bounds and coherent control. Root 7,343 exact/finite numerical Fourier, rectangle and CG checks; independent primary literature and same-cap invariant rank comparison. No continuum simulation, external review or publication.",
+  "blockers": [
+    "Exact homogeneous zero mode and physical shrinking momentum with ηS not controlled; coherent η floor survives positive reflection.",
+    "Physically normalized complete signed stress trace, temporal scale, inverse fifth, stationary atom, dense threshold and continuum all-group existence unpaid.",
+    "Originality of both manuscripts unresolved; readiness B."
+  ],
+  "next_step": "Pivot from ordered native nonzero-momentum estimates to Wilson-specific interacting collective zero-mode suppression with physical source normalization, beyond pressure and reflection alone; continue powered-minor theorem-level literature audit.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1930/ACTUAL-SPACETIME-DIRECTIONAL-RESPONSE.md",
+    "continuation/recovery/2026-12-29/1930/PAPER-II-POWERED-BINOMIAL-EDGE-IDEAL-PRIORITY.md",
+    "continuation/recovery/2026-12-29/1930/ROOT-ACTUAL-DYNAMIC-MOMENTUM-ORDER.md",
+    "continuation/recovery/2026-12-29/1930/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1930/verify-dynamic-momentum.py",
+    "continuation/recovery/2026-12-29/1930/verify-dynamic-momentum.log"
+  ]
+}

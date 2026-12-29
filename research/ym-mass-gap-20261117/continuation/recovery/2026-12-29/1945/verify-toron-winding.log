@@ -1,0 +1,2 @@
+PASS: winding finite grid checks; L*(Sθ−S0) = [np.float64(1.0696245401450142), np.float64(1.062342042569071), np.float64(1.0611236688564532), np.float64(1.060705148614943), np.float64(1.0604086322709918), np.float64(1.0603053197264671), np.float64(1.0602317154407501)] ; partial winding sum R64= 1.0437655175571945
+PASS: 3658 exact Frobenius binomial coefficient checks and admissible grade controls.
