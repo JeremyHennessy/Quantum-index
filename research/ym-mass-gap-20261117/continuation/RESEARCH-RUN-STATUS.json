@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T23:15:50.299Z",
-  "finished_utc": "2026-12-29T23:22:05.871Z",
-  "base_commit": "1136f69bc81529e71b0f19702edbb0316c1846e5",
+  "started_utc": "2026-12-29T23:30:50.964Z",
+  "finished_utc": "2026-12-29T23:37:08.167Z",
+  "base_commit": "f90e9408269d083949700edcbd41cd269f613138",
   "disposition": "advance",
-  "priority": "D1 actual exterior kinetic regeneration, improved projected mismatch and even scalar return",
-  "summary": "Exact six-edge regeneration ground form Oδ and dense coherent cancellation O(δ||q||∞+δ^1.5||q||₂), vacuum-to-low Oδ^1.5; native inverse-third of actual imbalance and physical inverse-fifth of one extra native derivative controlled. Face-swap parity rules out single-current scalar overlap exactly; even double current has positive actual energy form on all coherent low states and fixed native positive vacuum annulus, distinct full-V regeneration double mark has native band. Cubic even return decomposes into 128V−64/κ sum Vp²−4/κ force-square+local remainder. Exterior-only frame determinant small ball and global kinetic exception tend zero. Fixed fundamental calibrated Wilson Bessel relative accumulation compared to Zagrebnov ideal convergence.",
-  "verification": "Independent Track A and referee reviewed exact polarized forms, cubic selection, local current double action/stiffness, full outer private edge, dense derivative form and determinant tail. Root 3633 structural assertions, agent 2532; primary Zagrebnov and NIST checked. No actual continuum simulation or external referee.",
+  "priority": "D1 original scalar even return and actual source mobility; B2 finite subgroup scope",
+  "summary": "Actual compact even cubic return equals 8 times six-edge exterior Wilson contour sum plus local Oκ^-1 remainder; central conditional innovation shrinks while retained exterior variance remains nonzero. Wider private link block has nonzero actual innovation and a native partial bound; exterior means unpaid. Two cold Bianchi-exact fields have V6/V→16 versus 12 even at physical source scaling. Source-specific scalar angular mobility has nondegenerate inverse-first and twice-native-D differentiated inverse fifth plus coherent upward spectral/cross-escape trace; original low trace response not suppressed. Kostant fixed finite subgroup compression aliases high genuine SU(2) singlets. Exact all-four-trace plus exterior conditional calibration has uniform L² obstruction; local trace-preserving angular innovation is natively controlled, leaving actual relative-color conditional means.",
+  "verification": "Separate Track A and internal referee verified identities, private block, scalar Gram, force/odd/cross trace and divergence. Root 10975 exact rational structural checks; Track A 1824 additional checks. Primary Kostant sources verified. No external review, continuum simulation or mass gap.",
   "blockers": [
-    "The inverse fifth paid is one-extra-native-D differentiated imbalance, not original scalar; one-current marks are nonscalar. Scalar even return force-square and nonlinear corrections/physical normalization remain unpaid.",
-    "Genuine native annulus not fixed physical bounded energies; no E_rest, inverse fifth for original stress, all-state threshold/existence or worldwide originality certification."
+    "Actual physically normalized ambient retained six-edge exterior response, relative ground-gradient mobility comparison, original signed stress inverse fifth and E_rest open.",
+    "Scalar derivative surrogate needs two native D factors; native upward trace does not exclude light states. No dense common threshold, all-group existence, or worldwide priority certification."
   ],
-  "next_step": "Investigate precisely the even cubic scalar return force-square/plaquette-square decomposition and its actual low physical trace overlap; test source-weighted cancellation rather than returning to any single odd-current route.",
+  "next_step": "Investigate the actual relative-color conditional means after trace-preserving angular integration, and complete V6 versus V physical low-band covariance/mobility comparison; do not assume independent colors, pointwise proportionality, or discard retained exterior means.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2315/verify-kinetic-regeneration.log",
-    "continuation/recovery/2026-12-29/2315/PAPER-I-ZAGREBNOV-FIXED-TROTTER-IDEAL-VS-ACCUMULATED-WILSON.md",
-    "continuation/recovery/2026-12-29/2315/ACTUAL-EXTERIOR-REGENERATION-SCALAR-SELECTION-AND-DOUBLE-CURRENT.md",
-    "continuation/recovery/2026-12-29/2315/ACTUAL-FULL-SCALAR-EXTERIOR-REGENERATION-DOUBLE-MARK.md",
-    "continuation/recovery/2026-12-29/2315/verify-kinetic-regeneration.py",
-    "continuation/recovery/2026-12-29/2315/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-29/2330/ACTUAL-EVEN-RETURN-LONGER-WILSON-LOOP.md",
+    "continuation/recovery/2026-12-29/2330/ACTUAL-SCALAR-ANGULAR-DIVERGENCE-AND-BAND-ESCAPE.md",
+    "continuation/recovery/2026-12-29/2330/PAPER-II-KOSTANT-FINITE-SUBGROUP-PROJECTOR-ALIAS.md",
+    "continuation/recovery/2026-12-29/2330/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2330/verify-even-scalar.py",
+    "continuation/recovery/2026-12-29/2330/verify-even-scalar.log"
   ]
 }

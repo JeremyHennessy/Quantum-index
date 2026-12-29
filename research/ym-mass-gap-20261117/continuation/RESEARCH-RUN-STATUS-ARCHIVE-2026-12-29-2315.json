@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T23:15:50.299Z",
+  "finished_utc": "2026-12-29T23:22:05.871Z",
+  "base_commit": "1136f69bc81529e71b0f19702edbb0316c1846e5",
+  "disposition": "advance",
+  "priority": "D1 actual exterior kinetic regeneration, improved projected mismatch and even scalar return",
+  "summary": "Exact six-edge regeneration ground form Oδ and dense coherent cancellation O(δ||q||∞+δ^1.5||q||₂), vacuum-to-low Oδ^1.5; native inverse-third of actual imbalance and physical inverse-fifth of one extra native derivative controlled. Face-swap parity rules out single-current scalar overlap exactly; even double current has positive actual energy form on all coherent low states and fixed native positive vacuum annulus, distinct full-V regeneration double mark has native band. Cubic even return decomposes into 128V−64/κ sum Vp²−4/κ force-square+local remainder. Exterior-only frame determinant small ball and global kinetic exception tend zero. Fixed fundamental calibrated Wilson Bessel relative accumulation compared to Zagrebnov ideal convergence.",
+  "verification": "Independent Track A and referee reviewed exact polarized forms, cubic selection, local current double action/stiffness, full outer private edge, dense derivative form and determinant tail. Root 3633 structural assertions, agent 2532; primary Zagrebnov and NIST checked. No actual continuum simulation or external referee.",
+  "blockers": [
+    "The inverse fifth paid is one-extra-native-D differentiated imbalance, not original scalar; one-current marks are nonscalar. Scalar even return force-square and nonlinear corrections/physical normalization remain unpaid.",
+    "Genuine native annulus not fixed physical bounded energies; no E_rest, inverse fifth for original stress, all-state threshold/existence or worldwide originality certification."
+  ],
+  "next_step": "Investigate precisely the even cubic scalar return force-square/plaquette-square decomposition and its actual low physical trace overlap; test source-weighted cancellation rather than returning to any single odd-current route.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2315/verify-kinetic-regeneration.log",
+    "continuation/recovery/2026-12-29/2315/PAPER-I-ZAGREBNOV-FIXED-TROTTER-IDEAL-VS-ACCUMULATED-WILSON.md",
+    "continuation/recovery/2026-12-29/2315/ACTUAL-EXTERIOR-REGENERATION-SCALAR-SELECTION-AND-DOUBLE-CURRENT.md",
+    "continuation/recovery/2026-12-29/2315/ACTUAL-FULL-SCALAR-EXTERIOR-REGENERATION-DOUBLE-MARK.md",
+    "continuation/recovery/2026-12-29/2315/verify-kinetic-regeneration.py",
+    "continuation/recovery/2026-12-29/2315/ROOT-VERIFICATION.md"
+  ]
+}
