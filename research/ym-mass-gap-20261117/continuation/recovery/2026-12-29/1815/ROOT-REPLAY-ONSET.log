@@ -1,0 +1,13 @@
+{"count":40,"expected":40,"checks":120,"sums":[86731,42435,8348,1076],"rs":[35163,7272,1076],"maxD":23,"adverse":{"dims":[65,187,132,20],"ranks":[0,64,112,20,0],"H":[11,0,0]}}
+prime 10007 trial 0 columns 126 reference rank 95 actual source engines PASS
+prime 10007 trial 1 columns 126 reference rank 95 actual source engines PASS
+prime 10007 trial 2 columns 126 reference rank 95 actual source engines PASS
+prime 10007 trial 3 columns 126 reference rank 95 actual source engines PASS
+prime 65521 trial 0 columns 126 reference rank 95 actual source engines PASS
+prime 65521 trial 1 columns 126 reference rank 95 actual source engines PASS
+prime 65521 trial 2 columns 126 reference rank 95 actual source engines PASS
+prime 65521 trial 3 columns 126 reference rank 95 actual source engines PASS
+prime 32749 trial 0 columns 126 reference rank 95 actual source engines PASS
+prime 32749 trial 1 columns 126 reference rank 95 actual source engines PASS
+prime 32749 trial 2 columns 126 reference rank 95 actual source engines PASS
+prime 32749 trial 3 columns 126 reference rank 95 actual source engines PASS

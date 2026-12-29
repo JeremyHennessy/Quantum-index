@@ -1,0 +1,44 @@
+{
+  "exact_algebra_checks": 18000,
+  "gamma_quadrature_checks": 80,
+  "heat_character_checks": 88,
+  "compact_rotor_checks": 23750,
+  "rotor": [
+    {
+      "kappa": 1.0,
+      "E0": 0.8433601283990821,
+      "EV": 0.7041870348721274,
+      "osc_l": 1.2984557440179647,
+      "max_filtered_root": 0.5320181953989555
+    },
+    {
+      "kappa": 2.0,
+      "E0": 1.1666181410452243,
+      "EV": 0.7530090006427799,
+      "osc_l": 4.354815927343695,
+      "max_filtered_root": 1.0804703472123585
+    },
+    {
+      "kappa": 4.0,
+      "E0": 1.3347420695540464,
+      "EV": 0.7506524991513228,
+      "osc_l": 11.570395487593592,
+      "max_filtered_root": 1.4919705796847438
+    },
+    {
+      "kappa": 6.0,
+      "E0": 1.3901092326012512,
+      "EV": 0.7502727589001519,
+      "osc_l": 19.138282022789067,
+      "max_filtered_root": 1.649281636560969
+    },
+    {
+      "kappa": 8.0,
+      "E0": 1.4176827288820733,
+      "EV": 0.7501490324818669,
+      "osc_l": 26.852534477695755,
+      "max_filtered_root": 1.7675075425123552
+    }
+  ],
+  "scope": "Finite arithmetic, quadrature and single compact SU2 rotor numerical control; proof of original cubic bound above."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T17:59:31.297Z",
+  "finished_utc": "2026-12-29T18:05:59.424Z",
+  "base_commit": "9cd650de02e3626601b046a2d7966db7093f2f10",
+  "disposition": "advance",
+  "priority": "D1/C genuine resolved high-native spectral subtraction and actual filtered-source dynamics; Paper II hereditary link theorem",
+  "summary": "Exact original-H multiharmonic signed curvature combination has positive kernel, uniform low shell preservation, arbitrary-power fixed-native high-tail debit with polynomial coefficient cost. General Robin inverse proves every raw positive preserving pulse has c/B curvature floor. Actual Markov resolvent multiplication filters vacuum source with controlled recovered low multiplier and high suppression, exact pointwise source-weighted variance telescope and weighted gradient form; actual scalar pressure bound improved by one κ but radius still extensive. Paper II Appendix C and common-coordinate split independently reconstructed, with exact graph-supported counterexample to inference of hereditary from full exactness.",
+  "verification": "Independent analytic referee checked all exact kernel, filter, weighted variance and pressure identities plus radius caveat. Root 1,296 exact and 1,395 numerical checks; 17,380 exact and 96 numerical Robin/filter checks independently replayed. Separate Paper II referee and root replay 749,312 margins,22,176 interval cases,468 binomial determinants,184 orbit signs and exact full-chain/not-hereditary countercontrol. Maszczyk/Zharinov prior credited; no new full rank replay, external review or physical simulation.",
+  "blockers": [
+    "Physical calibration, E_rest, ordered physical inverse fifth, stationary atom and dense common threshold/all groups remain unpaid",
+    "No stronger interacting upper on signed residual; raw pressure cannot supply it, actual weighted kinetic amplitude and transported source test unresolved",
+    "Resolvent filter valid for vacuum, not excited-to-excited source; fixed native tail bound not uniform physical high-tail or continuum conclusion",
+    "Paper I/II worldwide priority unresolved/readiness B; exact prior finite certificates remain essential"
+  ],
+  "next_step": "Investigate actual source-weighted transported versus original resolvent test weights, or distinct interacting neutral dynamics if comparison requires missing soft covariance. Seek calibrated upper on original physical low response, not sharper raw pulse constants. Paper II remaining A.1/A.4 or finite-onset dependency and precise theorem-level priority audit.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1800/ROOT-REPLAY-FILTER.log",
+    "continuation/recovery/2026-12-29/1800/ROOT-REPLAY-HEREDITARY.log",
+    "continuation/recovery/2026-12-29/1800/ROOT-RESOLVED-PULSE-SUBTRACTION.md",
+    "continuation/recovery/2026-12-29/1800/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1800/filtered-source/fixture.py",
+    "continuation/recovery/2026-12-29/1800/filtered-source/proof.md",
+    "continuation/recovery/2026-12-29/1800/filtered-source/results.json",
+    "continuation/recovery/2026-12-29/1800/filtered-source/weighted-form-supplement.md",
+    "continuation/recovery/2026-12-29/1800/hereditary/PAPER-II-LITERAL-HEREDITARY-LINK-REFEREE.md",
+    "continuation/recovery/2026-12-29/1800/hereditary/verify-link-interface.log",
+    "continuation/recovery/2026-12-29/1800/hereditary/verify-link-interface.py",
+    "continuation/recovery/2026-12-29/1800/verify-resolved-subtraction.log",
+    "continuation/recovery/2026-12-29/1800/verify-resolved-subtraction.py"
+  ]
+}
