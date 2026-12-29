@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T21:59:42.068Z",
+  "finished_utc": "2026-12-29T22:09:20.544Z",
+  "base_commit": "c774d4da284d6208746bb8fc7f4213b1b8253857",
+  "disposition": "advance",
+  "priority": "D1 actual arbitrary signed conditional magnetic innovation; actual twist variational and original low-band distinction",
+  "summary": "Actual transported opposite-edge IBP yields volume-independent nondegenerate magnetic first moment for arbitrary signed plaquette q; new weighted divergence test gives actual ambient vacuum conditional variance lower c sum_{p touching E}q_p² for any unretained link set, even overlapping signed faces, and true low-band derivative witness O√δ. Actual deterministic two-sided product twist trial cost ≥κmL/481 from gauge-averaged corner/topology; true twist bracket only [0,2κL]. Twisted vacuum nearly orthogonal to whole original low band at logarithmic refinement, different Hamiltonian, not original neutral gap. Primary Audenaert block Schatten gives lower, not upper cut loss; exact positive matrix repeated-period countercontrol.",
+  "verification": "Independent internal referee checked transported opposite derivative, variance/divergence and low-band form, actual twist corner signs, topology and projection norm. Separate 1,184 finite geometry/gauge checks; root 817 structural and high-precision checks. Primary Audenaert theorem and prior actual f-sum credited. No actual continuum simulation or external review.",
+  "blockers": [
+    "Conditional lower is native equal-time, not actual connected propagation at physical scale. Typical neutral exterior means and physical long-time covariance unpaid.",
+    "Twist states different Hamiltonian, adaptive trial/neutral connection not established. Physical E_rest, stationary atom exclusion, inverse fifth, common dense threshold/all-group existence and scientific priority remain unresolved."
+  ],
+  "next_step": "Seek positive-delay actual neutral source-specific propagation or conditional exterior covariance beyond static innovation. Do not infer mass from twist orthogonality or native-band moments; endpoint small-transport proxy remains falsified.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2200/ACTUAL-ALL-PROFILE-NEUTRAL-CONDITIONAL-INNOVATION.md",
+    "continuation/recovery/2026-12-29/2200/ACTUAL-DETERMINISTIC-TWIST-NO-GO-AND-ORTHOGONALITY.md",
+    "continuation/recovery/2026-12-29/2200/PAPER-I-AUDENAERT-PSD-BLOCK-NORM-LOWER.md",
+    "continuation/recovery/2026-12-29/2200/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2200/verify-neutral-twist-innovation.py",
+    "continuation/recovery/2026-12-29/2200/verify-neutral-twist-innovation.log"
+  ]
+}

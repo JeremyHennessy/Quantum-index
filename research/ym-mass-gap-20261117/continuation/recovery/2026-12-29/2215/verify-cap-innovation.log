@@ -1,0 +1,2 @@
+PASS 9054 structural exact/geometry assertions; not Wilson simulation or constants calibration.
+PASS 11490 total assertions including actual center configuration and frozen-cap control.

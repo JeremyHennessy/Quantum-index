@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T21:59:42.068Z",
-  "finished_utc": "2026-12-29T22:09:20.544Z",
-  "base_commit": "c774d4da284d6208746bb8fc7f4213b1b8253857",
+  "started_utc": "2026-12-29T22:15:20.792Z",
+  "finished_utc": "2026-12-29T22:21:36.595Z",
+  "base_commit": "c23305f8c516e57b8f921f7bda0cdd128ed787fb",
   "disposition": "advance",
-  "priority": "D1 actual arbitrary signed conditional magnetic innovation; actual twist variational and original low-band distinction",
-  "summary": "Actual transported opposite-edge IBP yields volume-independent nondegenerate magnetic first moment for arbitrary signed plaquette q; new weighted divergence test gives actual ambient vacuum conditional variance lower c sum_{p touching E}q_p² for any unretained link set, even overlapping signed faces, and true low-band derivative witness O√δ. Actual deterministic two-sided product twist trial cost ≥κmL/481 from gauge-averaged corner/topology; true twist bracket only [0,2κL]. Twisted vacuum nearly orthogonal to whole original low band at logarithmic refinement, different Hamiltonian, not original neutral gap. Primary Audenaert block Schatten gives lower, not upper cut loss; exact positive matrix repeated-period countercontrol.",
-  "verification": "Independent internal referee checked transported opposite derivative, variance/divergence and low-band form, actual twist corner signs, topology and projection norm. Separate 1,184 finite geometry/gauge checks; root 817 structural and high-precision checks. Primary Audenaert theorem and prior actual f-sum credited. No actual continuum simulation or external review.",
+  "priority": "D1 actual typical-cap conditional innovation native dynamical upper and fractional moment; retained exterior mean spatial derivatives",
+  "summary": "Actual one-link typical-exterior cap Poincaré from semiconvex ground density and actual plaquette Chernoff gives uniform truncated innovation inverse-first and genuine local uncut fractional native inverse moment for small positive r0 by stitching full fiber exponential rate. Actual cap resampling has extra physical neutral frozen kernel on all-negative center field; cannot infer ambient gap. Actual retained local plaquette mean distant gradient controlled by original Hess row tail, no tail decay known. Prior static recovery versus original marked source nonimplication verified against Carlen–Vershynina.",
+  "verification": "Independent internal Track A and referee reviewed cap max, density ratio, residual, aggregate form and center kernel, operator order. Root 11,490 structural checks; agent 2,421 center/crossover checks; independent primary paper theorem comparison. No external referee, calibrated continuum calculation or originality certification.",
   "blockers": [
-    "Conditional lower is native equal-time, not actual connected propagation at physical scale. Typical neutral exterior means and physical long-time covariance unpaid.",
-    "Twist states different Hamiltonian, adaptive trial/neutral connection not established. Physical E_rest, stationary atom exclusion, inverse fifth, common dense threshold/all-group existence and scientific priority remain unresolved."
+    "Local/sparse native innovation fraction is not physically normalized complete scalar inverse fifth. Dense homogeneous rare residual and actual retained exterior correlations unpaid.",
+    "Frozen cap process has extra zero atoms, full conditional resampling inverse susceptibility unknown. Actual distant Hess row tail, common dense threshold, E_rest and all-group existence open."
   ],
-  "next_step": "Seek positive-delay actual neutral source-specific propagation or conditional exterior covariance beyond static innovation. Do not infer mass from twist orthogonality or native-band moments; endpoint small-transport proxy remains falsified.",
+  "next_step": "Pivot to actual retained exterior mean correlations and distant mixed Hess row propagation; use conditional coordinate identity and original Wilson magnetic dynamics, not further cap growth optimization or global stochastic-gap assumption.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2200/ACTUAL-ALL-PROFILE-NEUTRAL-CONDITIONAL-INNOVATION.md",
-    "continuation/recovery/2026-12-29/2200/ACTUAL-DETERMINISTIC-TWIST-NO-GO-AND-ORTHOGONALITY.md",
-    "continuation/recovery/2026-12-29/2200/PAPER-I-AUDENAERT-PSD-BLOCK-NORM-LOWER.md",
-    "continuation/recovery/2026-12-29/2200/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2200/verify-neutral-twist-innovation.py",
-    "continuation/recovery/2026-12-29/2200/verify-neutral-twist-innovation.log"
+    "continuation/recovery/2026-12-29/2215/verify-cap-innovation.log",
+    "continuation/recovery/2026-12-29/2215/verify-cap-innovation.py",
+    "continuation/recovery/2026-12-29/2215/ACTUAL-TYPICAL-CAP-CONDITIONAL-INNOVATION-DYNAMICS.md",
+    "continuation/recovery/2026-12-29/2215/PAPER-I-PETZ-STATIC-RECOVERY-SOURCE-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-29/2215/ACTUAL-RETAINED-MEAN-SPATIAL-INFLUENCE.md",
+    "continuation/recovery/2026-12-29/2215/CONDITIONAL-RESAMPLING-NEUTRAL-FALSIFICATION.md",
+    "continuation/recovery/2026-12-29/2215/ROOT-VERIFICATION.md"
   ]
 }
