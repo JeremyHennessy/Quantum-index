@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T16:45:22Z",
+  "finished_utc": "2026-12-29T16:51:13Z",
+  "base_commit": "e96a3e4297b28db582cf79498da6a2ee657fb0b7",
+  "disposition": "advance",
+  "priority": "D1/E_rest actual complete energy-weighted vacuum rest thermodynamic band interface; full cubic retained aggregation and Paper I interacting midpoint",
+  "summary": "Positive time-square second derivative of actual complete vacuum source has integrable real-time retarded kernel and summable spatial tail. For fixed κ and locally convergent vacuum sequence, positive energy-weighted globally aggregated rest response converges and gives vague convergence on fixed positive native bands, without unweighted covariance assumption. Full cubic conditional periodic plane source with exact collective rotor removed has undiluted retained cross covariance; actual retained transverse conditional transfer and source insertions derived. Paper I complete repeated native pressure assembly reconstructed and interacting Tomboulis–Yaffe precedent credited.",
+  "verification": "Separate internal referee checked transform, spatial sum, monotone integral and weighted Laplace limit. Root 4,100 exact rational and 9 numerical quadrature checks; conditional cubic 730 exact graph/quotient and 29 numerical oscillator checks independently replayed; 10,600 exact repeated rarity/Schatten exponent checks. Primary article indexed exact equations read, full PDF unavailable. Not external peer review or ambient lattice simulation.",
+  "blockers": [
+    "Prescribed physical calibration/continuum limit order and actual unweighted complete vacuum E_rest remain open; spatial tail native bound insufficient at fixed physical mesh",
+    "Low-frequency weighted atom or invisible unweighted source weight not excluded; inverse fifth, dense common threshold and all-group continuum unproved",
+    "Full cubic conditional ordered κ limit lacks actual ambient transverse histories' source-weighted probability and prescribed log coupling; finite conditional spatial transfer mixing too weak",
+    "Paper I interacting proper-color assembly remains candidate for originality; readiness B, frozen manuscript unchanged"
+  ],
+  "next_step": "Seek a genuine interacting physical-unit bound on the complete normalized within-cone real-time aggregated source or an actual uniform low-native-weight estimate that transfers to the prescribed physical continuum and prevents hidden collective weight; do not equate fixed-cutoff positive-band convergence with E_rest. B2/actual interacting priority review bounded.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1645/PAPER-I-INTERACTING-MIDPOINT-ASSEMBLY-REFEREE.md",
+    "continuation/recovery/2026-12-29/1645/REGISTER-PATCH-DRAFT.md",
+    "continuation/recovery/2026-12-29/1645/ROOT-ACTUAL-VACUUM-REST-WEIGHTED-THERMODYNAMIC-LIMIT.md",
+    "continuation/recovery/2026-12-29/1645/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1645/spatial-aggregation/fixture.py",
+    "continuation/recovery/2026-12-29/1645/spatial-aggregation/proof.md",
+    "continuation/recovery/2026-12-29/1645/spatial-aggregation/results.json",
+    "continuation/recovery/2026-12-29/1645/spatial-aggregation/transverse-transfer-supplement.md",
+    "continuation/recovery/2026-12-29/1645/verify-midpoint-pressure.log",
+    "continuation/recovery/2026-12-29/1645/verify-midpoint-pressure.py",
+    "continuation/recovery/2026-12-29/1645/verify-rest-sine-weighted.log",
+    "continuation/recovery/2026-12-29/1645/verify-rest-sine-weighted.py"
+  ]
+}

@@ -1,0 +1,7 @@
+Vertices, edges, triangles: 11 22 4
+Perfect matchings: [('Xb', 'Yd', 'ac'), ('Xc', 'Yd', 'ab'), ('Xd', 'Yb', 'ac'), ('Xd', 'Yc', 'ab')]
+Explicit cycle (closes via edge in no triangle): ('Xa', 'Yc', 'Xd', 'Yb') ('Xa', 'Yb')
+b1 = #edges - #vertices + 1 - #triangles = 8
+All degree shears n=8..299 distinct (formula applies all n≥8).
+Actual n=8 invariant dimensions by independent fusion-weight subtraction: 369 33 6 5
+Literal quotient union-bound ≥ 6 ; equivariant orbit closure kills entire degree.

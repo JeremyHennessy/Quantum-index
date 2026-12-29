@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T17:00:02Z",
+  "finished_utc": "2026-12-29T17:07:13Z",
+  "base_commit": "aae5bab50e9e557f7fd50333019ec2adaa31006c",
+  "disposition": "advance",
+  "priority": "C actual full Gauss retained transverse PSD transfer and D1 compact open-box inside-cone lower; Paper II packing-complex originality",
+  "summary": "Full Gauss integrated transverse-slice transfer after conditional x-link integration is exactly PSD, via positive type interior heat and commuting central cross kernels; continuous native time at fixed regulator and source bond positivity paid. Actual whole compact open box with physical gauge quotient and exact transverse spectrum realizes \u03b4^5 low magnetic-rest shell and t^-5 inside-cone root in ordered weak limit without rare exterior fixing, ruling out a geometry-only stronger amplitude bound. Paper II ordinary matching topology and GL-equivariant completion provably differ from literal capped powered ideal; primary KRW/Raicu audited.",
+  "verification": "Separate internal referee checked all Gauss seam and PSD/continuous-time steps, centered bond trace. Root 270,592 exact finite nonabelian comparator identities/congruence checks; independent open-box 635 integer graph and 10 eigen/shell +12 numeric inside-cone checks replayed. Paper II graph/fusion fixture and irreducible span proof; complete primary KRW and Raicu preprints reviewed. Internal proof review, not external peer review or simulation at prescribed physical limit.",
+  "blockers": [
+    "Actual retained full Gauss spatial transfer low-mode source upper under prescribed \u03ba and physical scale unpaid; fixed-regulator mixing exponentially insufficient",
+    "Actual full open-box ordered weak regime not prescribed logarithmic periodic continuum; no uniform weak-limit exchange, actual physical calibration and low weight suppressed beyond Maxwell not established",
+    "E_rest, inverse fifth, common dense physical threshold, full continuum/all groups open",
+    "Worldwide manuscript originality unresolved; readiness B, no frozen edits"
+  ],
+  "next_step": "Attack source-specific physical-scale upper in actual retained transverse positive transfer or different nonlinear neutral dynamics, with original complete source and prescribed coupling; avoid further ordered harmonic comparator expansions. Preserve actual low-source counterexample and continue bounded theorem-priority audit.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1700/PAPER-II-PACKING-COMPLEX-PRIORITY.md",
+    "continuation/recovery/2026-12-29/1700/REGISTER-PATCH-DRAFT.md",
+    "continuation/recovery/2026-12-29/1700/ROOT-ACTUAL-GAUSS-RETAINED-TRANSVERSE-POSITIVE-TRANSFER.md",
+    "continuation/recovery/2026-12-29/1700/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/1700/open-box-source/fixture.py",
+    "continuation/recovery/2026-12-29/1700/open-box-source/inside-check.py",
+    "continuation/recovery/2026-12-29/1700/open-box-source/inside-cone-supplement.md",
+    "continuation/recovery/2026-12-29/1700/open-box-source/inside-results.json",
+    "continuation/recovery/2026-12-29/1700/open-box-source/proof.md",
+    "continuation/recovery/2026-12-29/1700/open-box-source/results.json",
+    "continuation/recovery/2026-12-29/1700/verify-plain-matching.log",
+    "continuation/recovery/2026-12-29/1700/verify-plain-matching.py",
+    "continuation/recovery/2026-12-29/1700/verify-retained-positive-kernel.log",
+    "continuation/recovery/2026-12-29/1700/verify-retained-positive-kernel.py"
+  ]
+}
