@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T22:15:20.792Z",
-  "finished_utc": "2026-12-29T22:21:36.595Z",
-  "base_commit": "c23305f8c516e57b8f921f7bda0cdd128ed787fb",
+  "started_utc": "2026-12-29T22:29:59.718Z",
+  "finished_utc": "2026-12-29T22:38:19.605Z",
+  "base_commit": "0c574396cb5623baf775329fcaebc3cfa15bb6a1",
   "disposition": "advance",
-  "priority": "D1 actual typical-cap conditional innovation native dynamical upper and fractional moment; retained exterior mean spatial derivatives",
-  "summary": "Actual one-link typical-exterior cap Poincaré from semiconvex ground density and actual plaquette Chernoff gives uniform truncated innovation inverse-first and genuine local uncut fractional native inverse moment for small positive r0 by stitching full fiber exponential rate. Actual cap resampling has extra physical neutral frozen kernel on all-negative center field; cannot infer ambient gap. Actual retained local plaquette mean distant gradient controlled by original Hess row tail, no tail decay known. Prior static recovery versus original marked source nonimplication verified against Carlen–Vershynina.",
-  "verification": "Independent internal Track A and referee reviewed cap max, density ratio, residual, aggregate form and center kernel, operator order. Root 11,490 structural checks; agent 2,421 center/crossover checks; independent primary paper theorem comparison. No external referee, calibrated continuum calculation or originality certification.",
+  "priority": "D1/C actual source-gradient Hess directional summability and 3D squared tail; genuine distant Hess conditional-information bound",
+  "summary": "Actual spatial reflection positivity of temporal-difference marks and exact off-contact first-moment cancellation yield negative mixed second spectral moment, positive adaptive source Hess compressed kernels, axial absolute summability without eta floor and whole wrapped 3D squared row tail C/R. General zero-integral temporal mark bound min(||g||₂²,||g||₁²); actual adaptive positive Hess form and nonlinear nonabelian mark extension. Distant local charged filter gradients commute to superpolynomial accuracy, mixed true Hess weak covariance L1 controlled by original conditional mutual info without inverse densities; squared native Hess ≤Cκ⁶√I+superpoly. Maxwell/local RK controls and Derksen powered-arrangement nonimplication.",
+  "verification": "Independent Track A and internal referee reviewed all exact mathematical arguments including root time derivative and matrix row-tail extensions; root 1843 structural checks, independent 660 periodic checks, primary Derksen theorem checked. No actual continuum simulation or external peer review.",
   "blockers": [
-    "Local/sparse native innovation fraction is not physically normalized complete scalar inverse fifth. Dense homogeneous rare residual and actual retained exterior correlations unpaid.",
-    "Frozen cap process has extra zero atoms, full conditional resampling inverse susceptibility unknown. Actual distant Hess row tail, common dense threshold, E_rest and all-group existence open."
+    "Compressed Hess source directions and derivative-time filters do not control raw Hess, full low-energy inverse gradients or a^-5 normalization. Actual collective conditional history information and ambient covariance unpaid.",
+    "No physical inverse fifth, continuum E_rest, stationary atom exclusion, all-state common gap or scientific originality certification."
   ],
-  "next_step": "Pivot to actual retained exterior mean correlations and distant mixed Hess row propagation; use conditional coordinate identity and original Wilson magnetic dynamics, not further cap growth optimization or global stochastic-gap assumption.",
+  "next_step": "Use the actual unfiltered source and the derivative-mark axial sign/summability to seek a quantitatively controlled reconstruction of low physical-frequency spectral weight, or a decisive neutral low-mode obstruction; investigate actual conditional boundary-history correlations without assuming equal-time Markov locality.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2215/verify-cap-innovation.log",
-    "continuation/recovery/2026-12-29/2215/verify-cap-innovation.py",
-    "continuation/recovery/2026-12-29/2215/ACTUAL-TYPICAL-CAP-CONDITIONAL-INNOVATION-DYNAMICS.md",
-    "continuation/recovery/2026-12-29/2215/PAPER-I-PETZ-STATIC-RECOVERY-SOURCE-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-29/2215/ACTUAL-RETAINED-MEAN-SPATIAL-INFLUENCE.md",
-    "continuation/recovery/2026-12-29/2215/CONDITIONAL-RESAMPLING-NEUTRAL-FALSIFICATION.md",
-    "continuation/recovery/2026-12-29/2215/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-29/2230/verify-hessian-info-rp.log",
+    "continuation/recovery/2026-12-29/2230/ACTUAL-DISTANT-MIXED-HESSIAN-CONDITIONAL-INFORMATION.md",
+    "continuation/recovery/2026-12-29/2230/RICCATI-DISTANT-ROW-OBSTRUCTIONS.md",
+    "continuation/recovery/2026-12-29/2230/ACTUAL-ADAPTIVE-SOURCE-HESSIAN-SPATIAL-SUMMABILITY.md",
+    "continuation/recovery/2026-12-29/2230/verify-hessian-info-rp.py",
+    "continuation/recovery/2026-12-29/2230/PAPER-II-DERKSEN-ARRANGEMENT-LATTICE-POWER-RANK.md",
+    "continuation/recovery/2026-12-29/2230/ROOT-VERIFICATION.md"
   ]
 }
