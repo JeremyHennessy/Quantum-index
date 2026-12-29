@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T20:44:54.094Z",
+  "finished_utc": "2026-12-29T20:50:55.180Z",
+  "base_commit": "39ee6241f002d3e69acef312cb8c688919c4a229",
+  "disposition": "advance",
+  "priority": "D1 actual local charged-force return of complete physical source; uniform tilted dense compression",
+  "summary": "Exact vacuum-relative kinematic charged-sector Dirichlet threshold γ=2/(3κ) for adjoint spin, not physical neutral gap. Magnetic force commutator reciprocal spectral filtering gives exact electric derivative on entire true physical near-zero band; bounded gauge-neutral force returns localized on physically shrinking regions via original unbounded-onsite LR, full original homogeneous signed positive-delay and smooth resolved spectral readouts agree after physical normalization without assuming bounded covariance. Same dense Q retains true coherent low bands uniformly arbitrary w∈[1/2,3/2], preserves nonlinear ground-energy differences and physical readouts; Q itself fails coordinate positivity and projected original vacuum cannot be substituted. Multi-time polynomial marks at separated physical times preserved. Paper II MAT-free same exponents/pair counts yet triple-matching rank difference D_q.",
+  "verification": "Separate referee checked actual adjoint ground form, force spectral filter distribution/phase/domain, original LR localization Thm3.3/3.4(ii), full normalized source comparison, tilted Chernoff entropy and uniform preservation, positivity/ground substitution, finite multi-time readout. Root 2,922 charged spectral/graph fixture checks, independent 4,344 charged algebraic checks. Primary Tran–Tsujie theorem and exact prior rank formula compared. No continuum simulation or external review.",
+  "blockers": [
+    "Neutral connected force-return correlations at physical separation, E_rest boundedness, stationary atom and inverse fifth unresolved; charged sector cost or local support insufficient.",
+    "Dense compressed dynamics not coordinate positive; original projected vacuum not independently solved ground. Uniform energy agreement does not pay fixed-coupling curvature.",
+    "Common physical threshold/all-group existence and worldwide originality unresolved."
+  ],
+  "next_step": "Use physically shrinking bounded neutral force-return representative to attack complete original physical vacuum connected correlation, beyond charged orthogonality, with actual exterior means and physical source normalization.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2045/ACTUAL-CHARGED-FORCE-RETURN-LOCAL-REPRESENTATIVE.md",
+    "continuation/recovery/2026-12-29/2045/ACTUAL-UNIFORM-TILTED-DENSE-COMPRESSION.md",
+    "continuation/recovery/2026-12-29/2045/DENSE-POSITIVITY-AND-MULTITIME-TRANSFER.md",
+    "continuation/recovery/2026-12-29/2045/PAPER-II-MAT-ARRANGEMENT-TRIPLE-MATCHING.md",
+    "continuation/recovery/2026-12-29/2045/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2045/verify-charged-arrangement.py",
+    "continuation/recovery/2026-12-29/2045/verify-charged-arrangement.log"
+  ]
+}

@@ -1,25 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T20:44:54.094Z",
-  "finished_utc": "2026-12-29T20:50:55.180Z",
-  "base_commit": "39ee6241f002d3e69acef312cb8c688919c4a229",
+  "started_utc": "2026-12-29T21:00:36.893Z",
+  "finished_utc": "2026-12-29T21:07:47.980Z",
+  "base_commit": "cd4d8e5514d641305326f396e0f8dee8c369b2b3",
   "disposition": "advance",
-  "priority": "D1 actual local charged-force return of complete physical source; uniform tilted dense compression",
-  "summary": "Exact vacuum-relative kinematic charged-sector Dirichlet threshold γ=2/(3κ) for adjoint spin, not physical neutral gap. Magnetic force commutator reciprocal spectral filtering gives exact electric derivative on entire true physical near-zero band; bounded gauge-neutral force returns localized on physically shrinking regions via original unbounded-onsite LR, full original homogeneous signed positive-delay and smooth resolved spectral readouts agree after physical normalization without assuming bounded covariance. Same dense Q retains true coherent low bands uniformly arbitrary w∈[1/2,3/2], preserves nonlinear ground-energy differences and physical readouts; Q itself fails coordinate positivity and projected original vacuum cannot be substituted. Multi-time polynomial marks at separated physical times preserved. Paper II MAT-free same exponents/pair counts yet triple-matching rank difference D_q.",
-  "verification": "Separate referee checked actual adjoint ground form, force spectral filter distribution/phase/domain, original LR localization Thm3.3/3.4(ii), full normalized source comparison, tilted Chernoff entropy and uniform preservation, positivity/ground substitution, finite multi-time readout. Root 2,922 charged spectral/graph fixture checks, independent 4,344 charged algebraic checks. Primary Tran–Tsujie theorem and exact prior rank formula compared. No continuum simulation or external review.",
+  "priority": "D1 actual local Euclidean signed-source and charged-rotation removal; surviving neutral ground-Hessian compensation",
+  "summary": "Complete actual local signed Wilson source (arbitrary polynomial spatial profile) represented by real finite temporal triangular coordinate marks with literal spatial support, exact original positive-delay covariance to arbitrary calibrated polynomial accuracy, site-plane reflection positivity, finite-period exterior-mean identity. Exact stationary Doob vertical Brownian removal preserves full neutral residual mark covariance with exponentially weighted force durations and joint source-local moment, including coherent exterior means. Actual soft physical gradient requires positive interacting log-vacuum Hessian compensation of kinematic adjoint gap; weighted inverse-cubed response identifies inverse-fifth obstruction. Paper II Haar random high entanglement with all 25 positive soft occupations distinguished from deterministic simultaneous kernel.",
+  "verification": "Separate internal referee verified actual charged triangle, coherent-band tail/centering, spatial site-plane RP conditions, residual diffusion factorization, gauge increments/source covariance, moment and exterior IBP, scaled Bochner and countermodels. Separate 31,808 triangle and frame checks; root 7,869 independent algebra, quadrature and CG checks; primary Li–Han–Ruan–Zeng theorem-level comparison. No external referee, simulation or continuum conclusion.",
   "blockers": [
-    "Neutral connected force-return correlations at physical separation, E_rest boundedness, stationary atom and inverse fifth unresolved; charged sector cost or local support insufficient.",
-    "Dense compressed dynamics not coordinate positive; original projected vacuum not independently solved ground. Uniform energy agreement does not pay fixed-coupling curvature.",
-    "Common physical threshold/all-group existence and worldwide originality unresolved."
+    "Actual neutral residual connected path covariance at fixed physical separation, boundary conditional means, and source-gradient-weighted Hessian upper remain unpaid; ordinary moment/rare probability and kinematic charge gap insufficient.",
+    "No continuum E_rest bound, stationary atom exclusion, physical inverse fifth, common dense threshold/all-group existence or worldwide novelty."
   ],
-  "next_step": "Use physically shrinking bounded neutral force-return representative to attack complete original physical vacuum connected correlation, beyond charged orthogonality, with actual exterior means and physical source normalization.",
+  "next_step": "Attack actual source-specific neutral reflection-plane conditional means with the original coordinate slab and residual return kernel, or source-gradient-weighted interacting Hessian upper; no repeat of charged-only control.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2045/ACTUAL-CHARGED-FORCE-RETURN-LOCAL-REPRESENTATIVE.md",
-    "continuation/recovery/2026-12-29/2045/ACTUAL-UNIFORM-TILTED-DENSE-COMPRESSION.md",
-    "continuation/recovery/2026-12-29/2045/DENSE-POSITIVITY-AND-MULTITIME-TRANSFER.md",
-    "continuation/recovery/2026-12-29/2045/PAPER-II-MAT-ARRANGEMENT-TRIPLE-MATCHING.md",
-    "continuation/recovery/2026-12-29/2045/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2045/verify-charged-arrangement.py",
-    "continuation/recovery/2026-12-29/2045/verify-charged-arrangement.log"
+    "continuation/recovery/2026-12-29/2100/ACTUAL-EUCLIDEAN-TRIANGULAR-NEUTRAL-SOURCE.md",
+    "continuation/recovery/2026-12-29/2100/ACTUAL-VERTICAL-BROWNIAN-NEUTRAL-RETURN.md",
+    "continuation/recovery/2026-12-29/2100/ACTUAL-SOFT-NEUTRAL-GROUND-HESSIAN.md",
+    "continuation/recovery/2026-12-29/2100/PAPER-B-RANDOM-INVARIANT-TENSOR-CUT-CONTRAST.md",
+    "continuation/recovery/2026-12-29/2100/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2100/verify-neutral-path-split.py",
+    "continuation/recovery/2026-12-29/2100/verify-neutral-path-split.log"
   ]
 }
