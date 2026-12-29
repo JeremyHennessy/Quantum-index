@@ -1,25 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T20:00:02.432Z",
-  "finished_utc": "2026-12-29T20:05:39.421Z",
-  "base_commit": "9202a8a15e1c4c087608fac933ca1eefaa79d424",
+  "started_utc": "2026-12-29T20:14:46.493Z",
+  "finished_utc": "2026-12-29T20:22:03.585Z",
+  "base_commit": "40c126f58abbefec809880b884859de7232f525a",
   "disposition": "advance",
-  "priority": "D1/C actual η-free separated-band nonlinear source transport and B/C simultaneous connected typical-field geometry",
-  "summary": "Actual low-coherent-band mgf and connected-set count establish simultaneous curvature bounds on ALL connected supports, even adaptively selected: physically shrinking bad clusters and vanishing long-path bad fraction at fixed physical volume/log κ, with polynomial exceptional bound. Exact compact relative mismatch formula and weighted physical rare deletion, actual prescribed map typical mismatch unpaid. Ground-current form and Sylvester inversion yield η-free native entire high-output bound C(S2+δQ²)/B; true-time commutator, clipped-excess first positive moment, and genuinely non-Abelian fixed-stencil commutator correction transport C S2(κ^-2/B+√δ/κ). Hidden phase/angle comparators falsify inference to near-zero nonlinear mean. Paper I full native Wilson transfer nonbandedness on constant input strengthens previously credited Tong generator comparison.",
-  "verification": "Independent Track A derivations and separate referee of connected support counting, adaptive mismatch, force form, coherent separated-band Sylvester and dyadic summation, time integral and clipped energy norm, actual non-Abelian transported pair derivative. Root 5,102 quaternion/graph/matrix/dyadic fixture checks; independent 35,120 nonlinear force/commutator checks; no vacuum simulation. Primary Tong theorem scope and frozen actual transfer formulas checked. No external review.",
+  "priority": "A2 actual private proper-color cap and high-label neutral resonance; Paper II Koszul graph distinction",
+  "summary": "Actual coherent physical Hκ low band excludes joint small individual/partial-color spin caps with private selected faces via exact orbit PW kernel, Haar Chernoff and actual exponential source tails. Rank-free overlap decays polynomially in κ per selected mark below thermal threshold. Exact actual neutral spin-network high-label resonances at arbitrarily high n have normalized face amplitude approaching 1/2, local/total electric double commutator cancellation; packed invariant block of full electrically pinched action, exact extensive shell width and exponential multiplicities, uniform true H off-shell escape κ√J/2 detuning 6/κ. Actual low band excludes this specific sparse motif span using unused private-link caps; not entire shell or dense surviving states. Paper II distinguishes actual non-Koszul claw graph and pure-power ideal from selected capped strand via exact binary jet directness.",
+  "verification": "Separate referee verified private orbit PW cap with Gauss covariance, actual cutoff tail, exact high-label normalized CG (15 exact direct CG cases), all-face coordinate/detuning enumeration, pinched invariance, minmax and full H escape. Root 1,816 exact Wigner6j, Casimir, pack, dimension, binomial and resonance checks; separate 380 direct CG and 10,816 arithmetic fixtures. Primary LaClair theorem checked against graph. No physical continuum simulation, no external peer review.",
   "blockers": [
-    "Typical prescribed composed map relative mismatch and coherent small-curvature accumulation remain unpaid despite connected roughness geometry.",
-    "Actual near-degenerate interior nonlinear source weight and normalized physical rest/inverse fifth remain open; high-output and first-moment bounds not inverse moments.",
-    "Common dense physical threshold/all-group continuum and two manuscript priority assessments unresolved."
+    "Private-face/cap geometry cannot exclude dense surviving neutral modes; electric shell not actual physical H spectrum.",
+    "Actual normalized complete stress source/near-zero physical covariance, typical dense map and inverse fifth still unpaid.",
+    "Common positive threshold and all-group continuum, worldwide originality/readiness B unresolved."
   ],
-  "next_step": "Pivot to actual Wilson-specific interior low-energy collective neutral/source covariance or controlled typical dense map mismatch at physical normalization; avoid further separated-band optimizations absent relevance.",
+  "next_step": "Develop Wilson-specific actual vacuum-relative dynamics of dense high-label neutral sectors with no unused private faces and their scalar source overlap. Avoid repeating electric shell/local rank optimizations.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2000/ROOT-ACTUAL-CONNECTED-TYPICAL-FIELD-GEOMETRY.md",
-    "continuation/recovery/2026-12-29/2000/ACTUAL-ETA-FREE-SOURCE-TRANSPORT.md",
-    "continuation/recovery/2026-12-29/2000/PAPER-I-FULL-WILSON-TRANSFER-NONBANDEDNESS.md",
-    "continuation/recovery/2026-12-29/2000/NONLINEAR-HIDDEN-CONDITIONAL-MEAN-CONTROL.md",
-    "continuation/recovery/2026-12-29/2000/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2000/verify-connected-transport.py",
-    "continuation/recovery/2026-12-29/2000/verify-connected-transport.log"
+    "continuation/recovery/2026-12-29/2015/ROOT-ACTUAL-LOW-BAND-PRIVATE-COLOR-CAP.md",
+    "continuation/recovery/2026-12-29/2015/ACTUAL-RESONANT-NEUTRAL-SHELL-DYNAMICS.md",
+    "continuation/recovery/2026-12-29/2015/PAPER-II-KOSZUL-GRAPH-VERSUS-CAPPED-STRAND.md",
+    "continuation/recovery/2026-12-29/2015/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2015/verify-exact-neutral-caps.py",
+    "continuation/recovery/2026-12-29/2015/verify-exact-neutral-caps.log"
   ]
 }

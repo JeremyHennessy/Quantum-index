@@ -1,0 +1,2 @@
+PASS 472 exact Wigner 6j, Casimir, binomial, cap dimension and periodic motif packing checks; no physical ensemble simulation
+PASS 1816 total exact checks including all nonwrapping motif face/detuning patterns, both label swaps
