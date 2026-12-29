@@ -1,0 +1,198 @@
+{
+  "exact_counts": 730,
+  "numeric_checks": 29,
+  "scaling": [
+    {
+      "L": 8,
+      "t": 2.0,
+      "plane_C_times_t4": 0.025319551747816478,
+      "diag_times_t6": 0.03225390663312809,
+      "cross_fraction": 0.6815316187824136,
+      "full_engineering_h_minus5_cross": 11.780147261122188
+    },
+    {
+      "L": 8,
+      "t": 4.0,
+      "plane_C_times_t4": 0.009169880171249908,
+      "diag_times_t6": 0.016131729675571912,
+      "cross_fraction": 0.8900494787397187,
+      "full_engineering_h_minus5_cross": 0.34823027483847097
+    },
+    {
+      "L": 8,
+      "t": 8.0,
+      "plane_C_times_t4": 0.0002736261018841994,
+      "diag_times_t6": 0.0010224708535990384,
+      "cross_fraction": 0.9416133659125612,
+      "full_engineering_h_minus5_cross": 0.0006870666527912383
+    },
+    {
+      "L": 16,
+      "t": 4.0,
+      "plane_C_times_t4": 0.020986919418703117,
+      "diag_times_t6": 0.031198246707582998,
+      "cross_fraction": 0.9070902031726374,
+      "full_engineering_h_minus5_cross": 25.99189026062224
+    },
+    {
+      "L": 16,
+      "t": 8.0,
+      "plane_C_times_t4": 0.008281479138906903,
+      "diag_times_t6": 0.01684441157373343,
+      "cross_fraction": 0.968218970738804,
+      "full_engineering_h_minus5_cross": 0.6842270044217446
+    },
+    {
+      "L": 16,
+      "t": 16.0,
+      "plane_C_times_t4": 0.00022349582891771326,
+      "diag_times_t6": 0.0010150982889328137,
+      "cross_fraction": 0.9822581579694549,
+      "full_engineering_h_minus5_cross": 0.0011708298732083704
+    },
+    {
+      "L": 24,
+      "t": 6.0,
+      "plane_C_times_t4": 0.020402774241320903,
+      "diag_times_t6": 0.032169293175727386,
+      "cross_fraction": 0.9562024523462214,
+      "full_engineering_h_minus5_cross": 39.95480630111716
+    },
+    {
+      "L": 24,
+      "t": 12.0,
+      "plane_C_times_t4": 0.008133310803262609,
+      "diag_times_t6": 0.01716110571876097,
+      "cross_fraction": 0.9853473759761686,
+      "full_engineering_h_minus5_cross": 1.0258094666231596
+    },
+    {
+      "L": 24,
+      "t": 24.0,
+      "plane_C_times_t4": 0.0002152067319320799,
+      "diag_times_t6": 0.0010167650771746985,
+      "cross_fraction": 0.9917975746761033,
+      "full_engineering_h_minus5_cross": 0.0017075321182736575
+    },
+    {
+      "L": 32,
+      "t": 8.0,
+      "plane_C_times_t4": 0.02021914617294496,
+      "diag_times_t6": 0.032724684300712896,
+      "cross_fraction": 0.9747109404212708,
+      "full_engineering_h_minus5_cross": 53.815495286091284
+    },
+    {
+      "L": 32,
+      "t": 16.0,
+      "plane_C_times_t4": 0.008082368600520758,
+      "diag_times_t6": 0.017279689483345587,
+      "cross_fraction": 0.9916486378708377,
+      "full_engineering_h_minus5_cross": 1.367871114833312
+    },
+    {
+      "L": 32,
+      "t": 32.0,
+      "plane_C_times_t4": 0.0002123736944283698,
+      "diag_times_t6": 0.0010175135826464426,
+      "cross_fraction": 0.9953211455367494,
+      "full_engineering_h_minus5_cross": 0.0022547203074167106
+    },
+    {
+      "L": 48,
+      "t": 12.0,
+      "plane_C_times_t4": 0.020092964597494177,
+      "diag_times_t6": 0.03316404795783399,
+      "cross_fraction": 0.9885379836569865,
+      "full_engineering_h_minus5_cross": 81.35745007164665
+    },
+    {
+      "L": 48,
+      "t": 24.0,
+      "plane_C_times_t4": 0.008046258888272205,
+      "diag_times_t6": 0.017366541596837082,
+      "cross_fraction": 0.9962528864349881,
+      "full_engineering_h_minus5_cross": 2.052123812465757
+    },
+    {
+      "L": 48,
+      "t": 48.0,
+      "plane_C_times_t4": 0.00021037135737675644,
+      "diag_times_t6": 0.0010180970736133588,
+      "cross_fraction": 0.9978995124814872,
+      "full_engineering_h_minus5_cross": 0.0033588715994613432
+    },
+    {
+      "L": 64,
+      "t": 16.0,
+      "plane_C_times_t4": 0.020049694652209536,
+      "diag_times_t6": 0.03332410102150596,
+      "cross_fraction": 0.9935075185994958,
+      "full_engineering_h_minus5_cross": 108.78715157214155
+    },
+    {
+      "L": 64,
+      "t": 32.0,
+      "plane_C_times_t4": 0.008033674095218187,
+      "diag_times_t6": 0.017397342221252866,
+      "cross_fraction": 0.9978852027339452,
+      "full_engineering_h_minus5_cross": 2.7363616437607234
+    },
+    {
+      "L": 64,
+      "t": 64.0,
+      "plane_C_times_t4": 0.0002096746941067254,
+      "diag_times_t6": 0.0010183106209223167,
+      "cross_fraction": 0.9988143013991495,
+      "full_engineering_h_minus5_cross": 0.004467756439792838
+    },
+    {
+      "L": 96,
+      "t": 24.0,
+      "plane_C_times_t4": 0.02001905790779001,
+      "diag_times_t6": 0.03344014927919796,
+      "cross_fraction": 0.997099972686615,
+      "full_engineering_h_minus5_cross": 163.52052914642272
+    },
+    {
+      "L": 96,
+      "t": 48.0,
+      "plane_C_times_t4": 0.008024701789654882,
+      "diag_times_t6": 0.017419466864775694,
+      "cross_fraction": 0.9990578425601885,
+      "full_engineering_h_minus5_cross": 4.104776323666683
+    },
+    {
+      "L": 96,
+      "t": 96.0,
+      "plane_C_times_t4": 0.0002091783907283212,
+      "diag_times_t6": 0.0010184660623996464,
+      "cross_fraction": 0.9994716918890781,
+      "full_engineering_h_minus5_cross": 0.006690172162811835
+    },
+    {
+      "L": 128,
+      "t": 32.0,
+      "plane_C_times_t4": 0.020008387241430305,
+      "diag_times_t6": 0.033481087617955534,
+      "cross_fraction": 0.9983658665622381,
+      "full_engineering_h_minus5_cross": 218.18781277447124
+    },
+    {
+      "L": 128,
+      "t": 64.0,
+      "plane_C_times_t4": 0.008021564781187006,
+      "diag_times_t6": 0.01742723465387227,
+      "cross_fraction": 0.9994695927694311,
+      "full_engineering_h_minus5_cross": 5.4731503515146835
+    },
+    {
+      "L": 128,
+      "t": 128.0,
+      "plane_C_times_t4": 0.00020900494260930319,
+      "diag_times_t6": 0.0010185210349445244,
+      "cross_fraction": 0.9997025640172158,
+      "full_engineering_h_minus5_cross": 0.008914891819468434
+    }
+  ]
+}

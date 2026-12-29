@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T16:30:41Z",
+  "finished_utc": "2026-12-29T16:38:15Z",
+  "base_commit": "e1aa187dfcd62bcb9afccd1e9831029cf89776a6",
+  "disposition": "advance",
+  "priority": "A2/C actual full vacuum source retained label dynamics and conditional magnetic decimation; Paper I endpoint root priority",
+  "summary": "Exact actual one-link vacuum compression is a positive birth-death form despite magnetic signs, but finite adjacent-plaquette neutral boundary-loop transition shows strict multiplicity leakage and nonzero complete original signed stress-source loss. Actual symmetric weak-coupling periodic law gives nonzero retained full-source mean from a single link using prior extensive variance, no compensation. Actual aligned rotor retained interactions and exact compact conditional plane marked weak path limit; harmonic finite-period retained low source covariance at least 1/4 original low mode. Kent 1978 primary root antecedent and routine endpoint bridge established, interacting assembly candidate only.",
+  "verification": "2,422 exact root structural assertions + separate internal review of all root arguments; 44,478 exact Schur/source and 18 numeric covariance fixture checks replayed; 20,000 independent trace/squares lower checks; primary Kent printed p768 independently inspected; antipodal fixture β=1,3,6 replayed. Analytic actual fixed-L,B conditional path/moment argument reviewed. Not external verification or full lattice simulation.",
+  "blockers": [
+    "Actual physical continuum complete normalized rest covariance E_rest, full source low-energy upper, retained exterior under actual prescribed logarithmic coupling, inverse fifth, dense common threshold, continuum all groups unproved",
+    "Local single-label compression is a variational lower and physically unqualified reduction; conditional plane is not ambient and joint L,B,κ limit unpaid",
+    "Paper I prior free bridge paid; specific interacting marked midpoint originality and independent external review unresolved, readiness B"
+  ],
+  "next_step": "Latest owner guide prioritizes E_rest; obtain genuinely interacting fixed-physical-time complete spatially aggregated normalized vacuum rest covariance with both source terms and collective exterior mean retained, or falsify a concrete mechanism. Avoid bare label/cooling optimization. Continue bounded actual interacting midpoint priority audit.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/1630/verify-one-link-label.py",
+    "continuation/recovery/2026-12-29/1630/verify-endpoint-bridge.py",
+    "continuation/recovery/2026-12-29/1630/REGISTER-PATCH-DRAFT.md",
+    "continuation/recovery/2026-12-29/1630/ROOT-REPLAY-ENDPOINT.log",
+    "continuation/recovery/2026-12-29/1630/verify-endpoint-bridge.log",
+    "continuation/recovery/2026-12-29/1630/verify-one-link-label.log",
+    "continuation/recovery/2026-12-29/1630/PAPER-I-ENDPOINT-ROOT-BRIDGE-REFEREE.md",
+    "continuation/recovery/2026-12-29/1630/ROOT-ACTUAL-ONE-LINK-LABEL-DYNAMICS.md",
+    "continuation/recovery/2026-12-29/1630/ROOT-REFEREE.md",
+    "continuation/recovery/2026-12-29/1630/PAPER-I-ROOT-KENT-PRIMARY-CHECK.md",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/fixture.py",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/results.json",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/ROOT-FINITE-PERIOD-SUPPLEMENT.md",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/verify-root-squares.py",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/verify-root-squares.log",
+    "continuation/recovery/2026-12-29/1630/retained-dynamics/proof.md"
+  ]
+}
