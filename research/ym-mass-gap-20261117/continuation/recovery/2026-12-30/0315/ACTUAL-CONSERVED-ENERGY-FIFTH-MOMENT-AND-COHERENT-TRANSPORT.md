@@ -1,0 +1,24 @@
+# Actual original local energy-density fifth moment and coherent-band transport
+2026-12-30 03:15 cycle, independent Track A derivation plus root audit. Strengthens prior 00:15 first/third complete signed mixed Ward for the conserved-energy companion only; does NOT bound complete scalar low-weight. Preserve original clock, full interacting compact Wilson H=T+V and φ unique positive invariant vacuum, D=H−E0. Scaled orthonormal round derivatives g=κ round.
+
+Let h_x be the literal democratic site kinetic+magnetic sum, Σh_x=H, H_q=Σ q_x h_x with real deterministic q. Let q-gradient squared mean Σ bounded-stencil pairs (q_y−q_x)^2, comparable to nearest-neighbor Dirichlet by fixed lattice paths. Center vacuum vectors when needed. Actual [H,H_q]=C_q is skew first-order, because all T terms commute with one another and all V terms commute. It is finite-incidence sum of local [T_e,V_p] with weight difference q_p−q_e. These weights are bounded by finite local differences of q. Its scaled first-order coefficient b_q satisfies pointwise |b_q|²≤C Σ_p w_p V_p, weights nonnegative and Σ w_p≤C||∇q||², from |∇V_p|²≤CV_p and finite incidence. Zero-th coefficient fixed by Haar skew-adjointness (C_q=b_q·∇+div_Haar(b_q)/2).
+
+## Vacuum moments through native order five
+For m_k(A)=〈A_cφ,D^k A_cφ〉, odd moment double commutator formula is m_{2j+1}(A)=½〈[A_j*,[H,A_j]]〉 with A_j=ad_H^j A, using Hφ=E0φ. For m1(H_q), C_q=½Σ_xy(q_y−q_x)[h_x,h_y]. In 〈[H_q,C_q]〉 replace outer coefficient q_z by q_z−q_x because 〈[H,[h_x,h_y]]〉=0; all remaining terms overlapping finite stencil, so m1=¼Σ_xyz(q_y−q_x)(q_z−q_x)〈[h_z,[h_x,h_y]]〉. Local expectations uniform by prior actual weighted local score/Hessian bound (December30 00:00): scaled V first derivatives ≤C√V_p, fixed higher derivatives of order k≥2 ≤C_k κ^(1−k/2) bounded, scaled structure constants Oκ^−1/2, thermal moment and up to two IBPs. This gives m1(H_q)≤C||∇q||² (prior known).
+
+New m5: B_q=[H,C_q] self-adjoint order≤2. C_qφ=D H_qφ, B_qφ=D² H_qφ. Thus m3(H_q)=−½〈[C_q,[H,C_q]]〉, and m5(H_q)=½〈[B_q,[H,B_q]]〉. In scaled frames, commutator of order1 and order2 is order≤2; order2 against order3 is order≤4, leading scalar symbols commute, and finite stencil interaction requires overlapping supports. Every coefficient is local finite derivative/thermal polynomial with finite κ-independent local moments; each expectation order≤4 evaluated by integrating by parts at most twice, with at most second derivative on each φ and bounded weighted score/Hessian norms as already proved. Both linear coefficient factors are local q differences. Finite overlap and 2ab≤a²+b² ⇒ m3,m5≤C||∇q||². Cauchy-Schwarz moment interpolation gives m2,m4 same. All domains at fixed regulator smooth compact elliptic. Hence genuine complete energy companion high native tail ||P_(B,∞) H_q,c φ||²≤C B^−5||∇q||². Mixed positive-delay variation with literal signed J_w uses (1−e^−tD)≤tD and prior m1(J_w) ≤C||w||²:
+ |〈H_q,c φ,(e^−tD−1)J_w,c φ〉|≤Ct||∇q|| ||w||.
+For smooth fixed physical q=a^1.5 f(ax), ||∇q||²=O(a²). At native B=aΩ this is not a physical low-frequency bound after a^−5 source calibration. Homogeneous H_q is exactly conserved and annihilates centered vacuum; no inference on the surviving magnetic total.
+
+## Whole coherent physical spectral subspaces, not only vacuum
+In ground coordinates u=ψ/φ, μ=φ² Haar, C_q's polarized form is exact
+ 〈u,C_q^g v〉_μ=½ Eμ b_q·(bar u ∇v−v∇bar u).
+Follows from Haar skew and product rule; score and divergence terms cancel in the polarized expression. Original Dirichlet ||∇u||²=2〈u,Du〉. For an arbitrary coherent u in Pδ (not individual eigenvector), previously established single-face band moment E|ψ|² V_p≤C(1+δ)||ψ||² gives ||b_q u||≤C√(1+δ)||∇q|| ||u||. Therefore for δ≤1:
+ ||Pδ C_q Pδ||≤C√δ||∇q||.
+For Q_B=1_[B,2B](D), B≥2δ, opposite polarized input/output terms give
+ ||Q_B C_q Pδ||≤C[√B+√δ√(1+B)]||∇q||≤C'√B||∇q||.
+Since Q_B C_q Pδ=D_Q Q_B H_q Pδ−Q_B H_q Pδ D_P, solve separated Sylvester equation by Laplace integral, norm inverse ≤1/(B−δ). Hence
+ ||Q_B H_q Pδ||²≤C||∇q||²/B.
+Dyadic orthogonal sum on disjoint [2^jB0,2^(j+1)B0) gives ||P_≥B0 H_q Pδ||²≤C||∇q||²/B0. This actual energy-density coherent transport is gradient-paid, not an entrywise/projection rank bound, independent volume under prior moment assumptions. No bound on near-ties within Pδ; homogeneous total H diagonal exactly. The actual scalar source V−T=2V−H retains V and correlated collective means. A low atom λ=a, mass a has m1=a²,m3=a⁴,m5=a⁶ yet physical scaled mass a^−4, showing these estimates (even for smooth q) do not pay physical normalization. No E_rest or inverse fifth or gap.
+
+Independent Track A exact matrix sign test 3,993 assertions; root separately checked commutator algebra using an integer fixture and exact sums. Retain Maxwell, log-soft, hidden-state and source-normalization controls.
