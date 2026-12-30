@@ -1,0 +1,18 @@
+{
+  "pairSigns": [
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "mixedSliceDeterminantMod1009": "787",
+  "factorChecks": 17910,
+  "tilt": 585,
+  "ward": 46
+}
