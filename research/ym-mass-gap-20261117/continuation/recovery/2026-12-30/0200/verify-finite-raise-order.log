@@ -1,0 +1,9 @@
+axis 0 regime 1 exact scaled integer certificate (124, 288, 1347840, 275755104)
+axis 0 regime 2 exact scaled integer certificate (125, 576, 60228144, 892506240)
+axis 0 regime 3 exact scaled integer certificate (123, 288, 29883600, 427621512)
+axis 0 regime 4 exact scaled integer certificate (124, 288, 1955520, 322857360)
+axis 1 regime 1 exact scaled integer certificate (124, 144, 497664, 138508704)
+axis 1 regime 2 exact scaled integer certificate (125, 288, 28882224, 455448624)
+axis 1 regime 3 exact scaled integer certificate (123, 144, 16561584, 233976216)
+axis 1 regime 4 exact scaled integer certificate (124, 144, 957888, 171029808)
+PASS exact finite 8-regime positivity and 72-form assignment difference; 38 matchings

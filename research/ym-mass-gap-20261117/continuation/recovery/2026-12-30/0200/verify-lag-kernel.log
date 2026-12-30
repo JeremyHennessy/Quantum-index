@@ -1,0 +1,5 @@
+s 0.3 Gaussian variance 0.27716380873074314
+s 0.8 Gaussian variance 0.21435444142114937
+s 1.5 Gaussian variance 0.1090103798905513
+s 3.0 Gaussian variance 0.09382718571211657
+PASS 96 actual analytic lag kernel integral controls; no numerical Wilson vacuum

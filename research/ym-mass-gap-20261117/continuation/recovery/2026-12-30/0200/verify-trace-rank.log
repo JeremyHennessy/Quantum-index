@@ -1,0 +1,22 @@
+x 0.15 L 3 min face Jacobian singular value 0.2142428528562855
+x 0.15 L 4 min face Jacobian singular value 0.21424285285628547
+x 0.15 L 5 min face Jacobian singular value 0.2142428528562854
+x 0.15 L 6 min face Jacobian singular value 0.21424285285628542
+x 0.15 L 7 min face Jacobian singular value 0.21424285285628544
+x 0.15 L 8 min face Jacobian singular value 0.21424285285628547
+x 0.15 L 9 min face Jacobian singular value 0.21424285285628542
+x 0.4 L 3 min face Jacobian singular value 0.7838367176906169
+x 0.4 L 4 min face Jacobian singular value 0.7838367176906171
+x 0.4 L 5 min face Jacobian singular value 0.7838367176906168
+x 0.4 L 6 min face Jacobian singular value 0.7838367176906169
+x 0.4 L 7 min face Jacobian singular value 0.7838367176906168
+x 0.4 L 8 min face Jacobian singular value 0.7838367176906168
+x 0.4 L 9 min face Jacobian singular value 0.7838367176906167
+x 0.7 L 3 min face Jacobian singular value 1
+x 0.7 L 4 min face Jacobian singular value 1
+x 0.7 L 5 min face Jacobian singular value 1
+x 0.7 L 6 min face Jacobian singular value 1
+x 0.7 L 7 min face Jacobian singular value 1
+x 0.7 L 8 min face Jacobian singular value 1
+x 0.7 L 9 min face Jacobian singular value 1
+PASS 6089 actual quaternion Fourier radial/angular derivative full ranks; analytic proof covers all L
