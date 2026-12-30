@@ -1,0 +1,5 @@
+let checks=0;function ck(x){checks++;if(!x)throw Error("check "+checks)}
+const q=[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1],[-1,0,0,0],[0,-1,0,0],[0,0,-1,0],[0,0,0,-1]],B=q.map(v=>v.flatMap((x,i)=>v.map((y,j)=>4*x*y-+(i===j)))),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);for(let i=0;i<8;i++)for(let j=0;j<8;j++)ck(dot(B[i],B[j])===16*dot(q[i],q[j])**2-4);
+let seed=13579;function rnd(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%8}
+for(let trial=0;trial<60;trial++){let pairs=Array.from({length:8},()=>[B[rnd()],B[rnd()]]),n=pairs.length,means=[0,1].map(i=>Array.from({length:16},(_,k)=>pairs.reduce((s,v)=>s+v[i][k],0))),cent=pairs.map(v=>v.map((x,i)=>x.map((z,k)=>n*z-means[i][k]))),C=Array.from({length:16},(_,i)=>Array.from({length:16},(_,j)=>cent.reduce((s,v)=>s+v[0][i]*v[1][j],0)));let overlap=0;for(let a of cent)for(let b of cent)overlap+=dot(a[0],b[0])*dot(a[1],b[1]);ck(overlap===C.flat().reduce((s,x)=>s+x*x,0));}
+console.log("Exact even harmonic tensor/centered replica covariance checks",checks,"PASS");

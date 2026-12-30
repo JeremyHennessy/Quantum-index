@@ -1,0 +1,4 @@
+L 16 crossing variables 512 private selected links 384 min per variable 0
+L 32 crossing variables 2048 private selected links 3584 min per variable 1
+L 64 crossing variables 8192 private selected links 30720 min per variable 3
+exact geometry and second-moment checks 218882 PASS
