@@ -1,0 +1,2 @@
+{"checks":5235,"tested":1331,"thermal":{"total":40,"first":24,"second":24,"joint":16,"covariance":"1/25"},"scope":"exact finite Markov quotient and thermal two-arc relative-seam counterexample"}
+
