@@ -1,0 +1,38 @@
+# Paper II actual cubic deep mixed quotient rank via factorial-polynomial endpoint interpolation
+2026-12-30 10:15 UTC. Independent Track B derivation and root exact replay. First deep mixed-u sector with BOTH input pair indices unrestricted across a linear-size reduced degree, yielding cubic rather than quadratic gain over the broadened-root kernel sector. Actual target quotient is accounted for before polynomial inversion.
+
+## 1. Source domain
+Use n=8q+h, h∈0..7, q≥128, m=n−q,r=q+1,E=n−3r,N=n+r,N′=n+3r,C=floor(q/2)−3,m0=m−C,K0′=2m0−N′. Define reduced degree M=floor(q/10)−4, U=floor(q/24)−2, u0=ceil(13q/8), umax=u0+U, W=r+U, V=U+floor(M/2), t0=3q,vmax=umax+r. At each pure centered η order u∈[u0,umax] (ε order 2u), take ALL central raw pair monomials
+ [XZ]^(q−M) X0^(M−i) X1^i Z0^(M−j) Z1^j,
+ 0≤i,j≤M, with spectator Y weight y=2u−N/2−(M−i−j).
+The degree q central representation has anchors≤M because bracket is invariant. Its Fischer/CG coupled leaf spins J∈[E−2M,E+2M] obey previous locally automatic band. The actual source quotient has pure ε slots: c=(N−J)/2,L=2u−c,Mleaf=m0−c,a=max(0,J−Mleaf+1), 2a≤L≤min(J,Mleaf−1). Uniform inequalities: c∈[2r−M,2r+M], J≤E+2M<6q, 2u≤(N+J_min)/2=n−r−M and 2u≤m0−1. When a>0, L−2a≥2u+2m0−2−(3N+J)/2≥q/4−M+4. Spectator weight lies in ±E/2; these facts ensure genuine representatives and no forced higher-jet spillover. Distinct raw coefficients in the same u are independent monomials, while u differ in free pure coefficients. Dimension (U+1)(M+1)^2.
+
+## 2. Actual target quotient recovery before separating Y
+Use t∈[t0,t0+V], ε order 2t<m0. Raw target pair weight m_out=M−i−j+2(t−u)−r, in [dmin,dmax] with dmin=2(t−umax)−r−M,dmax=2(t−u0)−r+M. Output pair anchor k≤3r+M, m_out>0. On each anchor actual support truncated to [dmin,min(k,dmax)]. Lowest compatible target leaf J′ from max(|2k−E|,|4t−N′|) to K0′−2, compatible with E+2k ≥K0′−2. All these pure target slots free: a′ clipped zero, order 2t<m0 and J′≥|4t−N′|. Thus quotient-zero forces vanishing these target rows without pivot spillover. Their exact count B=min(k−q−C,4q+h−C−3−k,m0−2t). With M≤q/10−4, U≤q/24−2, V≤11q/120−4, dmin≥47q/30+5>q+C+1, dmax≤61q/30−13:
+ B_low=k−q−C≥k−dmin+1;
+ B_high≥q+h−C−6−M≥q/2−M−3≥2U+2M+1;
+ B_mag≥q+h−C−2V≥q/2+3−2V≥2U+2M+1.
+Hence B≥size of actual truncated support at every t,k. The prior compound PF/Jacobi lowest-spin minor theorem then recovers all raw output magnetic coefficients together (not only each fixed Y separately). The entire raw polynomial at each tested t is zero. Only now separate conserved Λ=i+j+2u (Y weight=Λ−M−N/2).
+
+## 3. Raw factorial identity and polynomial degree
+After multiplication by [XZ]^m, total determinant exponent m′=n−M. Write F=i+j, Λ=F+2u, output X1 and Z1 exponents A,Braw in [0,E], with A+Braw=S=m′+Λ−2r−2t. Let p and p′=t−u−p be derivative allocations in true T_X,T_Z. Put v=u+p, a=A+r+2(v−u), b_v=Braw+r+2(t−v)=m′+Λ−r−A−2v. Then a+b_v=m′+F. Expand bracket power m′; coefficient (-1)^(a−i) binom(m′,a−i). Actual mixed coefficient after removing positive row denominator A!(E−A)! Braw!(E−Braw)! and row sign (-1)^(A+r+t), column sign (-1)^(i+u), is
+ binom(r,v−u) binom(r,t−v) a!(n−a)! b_v!(n−b_v)! binom(m′,a−i).
+This is precisely the previous raw centered η symbol, now not restricting i. Factor
+ a!(n−a)! binom(m′,a−i)=m′! (a)↓i (n−a)↓(M−i)
+including the zero falling-product convention when the binomial is invalid. Define b=b_vmax; k=vmax−v, b_v=b+2k. All possible v∈[u0,vmax], so k∈[0,W]. Divide by common positive row factor m′! b!(n−b−2W)!. The residual b-factor is
+ P_k(b)=(b+1)↑(2k)(n−b−2W+1)↑(2W−2k)
+a polynomial of degree 2W. And a=m′+F−b−2k gives degree M. The full row is a polynomial in b of degree ≤M+2W for each fixed t,Λ. Every valid raw A yields zero, by §2. Always S∈[13q/4−M−2V−2,13q/4+M+2U+h], so 0<S<E and S+1≥M+2W+1. The raw A range is 0..S; b integer consecutive, b_min=r+2(t−vmax)≥0, b_max+2W=m′+Λ−r−2u0≤n+M+2U−r<n. All potentially nonzero intermediate a are in [0,n] (a=m′+F−b_v, b_v≤n+M+2U−r, b_v≥r+2(t−vmax)>M). Hence common denominators positive and polynomial zero at more than its degree: identically zero, for each tested t and fixed Λ.
+
+## 4. Endpoint interpolation and full simultaneous recovery
+Define for fixed Λ and u (only columns i with j=Λ−2u−i∈[0,M]),
+ P_u(z)=Σ_i s_(u,i) (m′+F+z)↓i (n−m′−F−z)↓(M−i),
+ and H_v(z)=Σ_u binom(r,v−u) P_u(z).
+Signs already absorbed into s; polynomial degree≤M. Evaluate the identically zero row polynomial at b=−l, for l=1..2U+M+1. P_k(−l)=0 for 2k≥l (first rising factorial hits 0), and nonzero for 0≤k<l/2 (second rising starts at n+l−2W+1>0). With K_l=floor((l−1)/2)≤V,
+ Σ_(k=0..K_l) binom(r,t−vmax+k) P_k(−l) H_(vmax−k)(l−2k)=0.
+Take rows t=t0..t0+K_l, columns v=vmax−K_l..vmax in increasing order. The binomial Toeplitz minor is strictly positive: common shift t0−vmax+K_l∈[0,r] (q≥128), so the ordered lattice path determinant has at least one disjoint family with identical up-step schedule; all nonintersecting path weights nonnegative, or use previous classical binomial PF result with matched shifts. Reverse k only changes determinant sign. Solve ALL active H values simultaneously; no assumption of raw different u being separable at fixed t.
+For k=0..U, use l=2k+z,z=1..M+1, all within tested l range. H_(vmax−k)(z)=0 for M+1 distinct z, hence H_(vmax−k) identically zero. This is v=u+r for u=umax down to u0; upper triangular in descending u with diagonal binom(r,r)=1. Thus all P_u identically zero. Falling-factorial polynomial basis indexed by i=0..M is independent: evaluate at a=0..M, term (a)↓i vanishes for i>a, diagonal i!(n−i)↓(M−i)>0. Any subset remains independent, so every s_(u,i)=0. Actual broad-target quotient injective on this ENTIRE domain.
+
+## 5. Cubic rank and justified, limited additivity
+**rank≥(U+1)(M+1)^2 = q³/2400+O(q²)**. At q128,h0 dimension324 (M8,U3). Because the actual map sends the entire previously closed near-root R (sum three broadened leaf powers, cf. 06:00 §3) into the broadened target ideal, F(R) is killed by exactly the further target quotient at m0 used here. Indeed T_X,T_Z differentiate only X,Z; leaf invariant factors survive all transfers and the spin projection commutes with their multiplication. Quotient recovery therefore annihilates every R image, not merely selected anchors. As F|R injective (05:30 theorem), this new domain is image-independent of ALL R, giving **rank≥(17/16+1/2400)q³+O(q²)** for their sum. This is first cubic improvement over precisely R by a deep fully mixed coefficient mechanism. Do NOT add to the stronger unrelated middle-band cubic lower bound 19591/8640, or to 06:00/10:00 complementary subspaces, without actual image independence in this quotient. Strongest overall numerical bound unchanged; new mechanism may permit a broader proof.
+
+Root independent exact replay: 1,056 q,h cases (q128..256 and 512/1024/4096, all h), 4,169,360 assertions incl actual truncated support, pure slots, row and factorial domains, shift capacity. Direct modular verification of entire evaluated-polynomial maps at q128,h0 and h7, p10007: 46 conserved Λ blocks, 648 total columns full rank, independently implemented exact arithmetic. Separate worker analytic derivation and 7,176 parameter cases. The analytic polynomial factorization, degree argument and strict binomial minor establish all-grade theorem, not extrapolation. Binomial total positivity/LGV, classical interpolation, invariant decomposition are not new in themselves; no completed theorem-level originality audit of this combined construction. Frozen manuscript unchanged, readiness B. Full thirteen-cut exactness and compatible cubic image across other already-proved domains remain open.
