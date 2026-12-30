@@ -1,0 +1,9 @@
+L 2 actual transverse rank 5 max frequency-square error 1.7763568394002505e-15
+L 3 actual transverse rank 28 max frequency-square error 5.329070518200751e-15
+L 4 actual transverse rank 81 max frequency-square error 8.881784197001252e-15
+L 5 actual transverse rank 176 max frequency-square error 1.9539925233402755e-14
+R 64 inverse-five octave 0.002968128839908659 limit 0.00329205434871951 relative difference 0.09839616072463875
+R 128 inverse-five octave 0.0031146595336777583 limit 0.00329205434871951 relative difference 0.05388574921636746
+R 256 inverse-five octave 0.0032049583533645164 limit 0.00329205434871951 relative difference 0.02645642693865935
+R 512 inverse-five octave 0.0032488210058468094 limit 0.00329205434871951 relative difference 0.013132633393345028
+PASS 302 cochain Hodge and octave checks; not a compact Wilson numerical simulation

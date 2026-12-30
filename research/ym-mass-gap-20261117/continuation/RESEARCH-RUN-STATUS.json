@@ -1,23 +1,32 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T00:45:32.568Z",
-  "finished_utc": "2026-12-30T00:52:51.225Z",
-  "base_commit": "0528ea58bf8d7d1df4ad09e5abf113666d9137cd",
+  "started_utc": "2026-12-30T01:00:42.879Z",
+  "finished_utc": "2026-12-30T01:08:04.488Z",
+  "base_commit": "515b2a90524b737e241c8f7f7f69c4189372fe07",
   "disposition": "advance",
-  "priority": "D1 exact original scalar memory obstruction and artificial cut-channel/Bohr incompatibility; B2 Racah scope",
-  "summary": "Actual artificial proper-color multiplicity channel finite cap gap≥c(1+K)^−8 independent lattice volume, fixed algebra scalar on each label block. Exact normalized relative source commutator with any nonzero physical Bohr filter is (1−e^-64s)/2 times full source, regardless common energy; cut mixing also genuine phase leakage. Actual radial Q-null vacuum/local scalar occupancy and frozen rotor bulk excitation despite boundary-only Q. Original homogeneous V cannot have both DV,D²V measurable V by cold equal-V regular coarea and actual analytic flat/hot centers. Scalar-compressed inverse-first resolvent is strictly lower for original source except at most one z>0, with positive high-z memory leading coefficient. No inverse-five bound. Racah centralizer comparison shows connected selected full Casimirs generate End of singlets, while literal low-cut kernel nonzero; ideal closure inequivalent.",
-  "verification": "Independent referee verified exact Racah branch formula, uniform graph lower, 251 numerical triple cases, 572 connected graph fixtures, actual CP and Bohr commutation. Track A verified actual conditional radial harmonic convergence/overlap, analytic source nonclosure/strict resolvent. Root 98530 structural/frozen-rotor checks and primary Crampé/Bianchi-Haggard review. No external review or continuum simulation.",
+  "priority": "D1 actual original-source infrared falsification on wrong coupling paths and cubic kinetic complement error; Paper I Feshbach priority",
+  "summary": "Genuine compact periodic Wilson at each fixed sufficiently large L: toron spread κEg→∞ from variable-metric IMS and IBP; actual log-coupling derivative plus m3(g)≤C_L(κ^-1Eg+κ^-2) forces limsup original signed inverse-fifth=∞, even below every fixed positive native cutoff. Tailored fast alternate diagonals have arbitrarily soft nonzero scalar overlap, though weights may disappear in the continuum. Separately actual compact open-box fixed-graph weighted harmonic limit and common superlog path give the ORDERED visible normalized Maxwell density 3E^4/(64π²)dE. Neither is prescribed coupling or periodic continuum gap disproof. Exact kinetic Feshbach complement with degree-two mixed Bohr source correction pays cubic error and inverse-fifth weighted squared sum uniformly to zero resolution at fixed clearance g per regulator and all common energies. Retained eigenproblem/source amplitude still unpaid. Primary Feshbach theorem comparison and identical spectrum/opposite signed marks counterexample.",
+  "verification": "Independent internal analytic referee and root reconstruction (fixed-chart variable-metric IMS, exact derivative and commutator, complete source normalization); 11,680 quaternion/commutator, 747 mixed-energy near-tie, 302 independent cubical Hodge, 750 separate tensor-mode, 5,130 exact rational Feshbach mark checks. No numerical compact vacuum simulation, external review, or originality certification.",
   "blockers": [
-    "Finite-cap artificial mixing not physical H; exact commutation error persists at every nonzero Bohr shell. Original scalar radial complement cannot be discarded, actual physical low-frequency amplitude remains unpaid.",
-    "Strict scalar resolvent defect is fixed-regulator inverse-first/high-z, not quantitative physical inverse fifth. E_rest, dense common threshold, continuum existence and worldwide originality unresolved."
+    "Prescribed periodic logarithmic coupling E_rest and low-frequency normalized source weight remain unpaid; fixed-L IMS constants and alternative fast/open paths cannot be transplanted.",
+    "Exact dressed Feshbach reduction still requires the growing actual common-energy retained spectrum and source metric; cubic approximation error is not retained amplitude or threshold. D2/E and both manuscript originality assessments remain open."
   ],
-  "next_step": "Pivot from artificial cut channel and scalar compression to actual complete interacting neutral transfer in dynamical complement, source-weighted multi-scale response or near-Bohr magnetic mixing. Do not optimize artificial gap, fixed rotor exponents or conditional component subtraction.",
+  "next_step": "Use the new actual periodic soft-source obstruction to rule out coupling-blind bounds, and attack prescribed physical-scale neutral dynamics via an actual Wilson estimate with quantified running-coupling dependence; use mixed-energy dressed source only when it reduces a genuine remaining spectral estimate. Avoid further fixed-L fast-diagonal refinements absent a log-path bridge.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0045/ACTUAL-CUT-MULTIPLICITY-CHANNEL-AND-BOHR-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0045/ACTUAL-SIMULTANEOUS-RADIAL-SCALAR-CLOSURE-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0045/PAPER-II-RACAH-CENTRALIZER-AND-LITERAL-CUT-KERNEL.md",
-    "continuation/recovery/2026-12-30/0045/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0045/verify-cut-channel-radial.py",
-    "continuation/recovery/2026-12-30/0045/verify-cut-channel-radial.log"
+    "continuation/recovery/2026-12-30/0100/ACTUAL-KINETIC-COMPLEMENT-CUBIC-SOURCE-ERROR.md",
+    "continuation/recovery/2026-12-30/0100/ACTUAL-NEUTRAL-TORON-INVERSE-FIFTH-FAST-DIAGONAL.md",
+    "continuation/recovery/2026-12-30/0100/ACTUAL-OPEN-WILSON-FAST-DIAGONAL-MAXWELL-SOURCE.md",
+    "continuation/recovery/2026-12-30/0100/PAPER-I-FESHBACH-EXACT-MARKED-SOURCE-COMPARISON.md",
+    "continuation/recovery/2026-12-30/0100/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.log",
+    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.py",
+    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.log",
+    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.py",
+    "continuation/recovery/2026-12-30/0100/verify-open-hodge.log",
+    "continuation/recovery/2026-12-30/0100/verify-open-hodge.py",
+    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.log",
+    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.py",
+    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.log",
+    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.py"
   ]
 }

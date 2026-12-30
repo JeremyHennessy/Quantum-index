@@ -1,0 +1,17 @@
+actual full-state finite matrix control error degree 0 slope 1.0112488160302415
+actual full-state finite matrix control error degree 1 slope 2.0072223549707986
+actual full-state finite matrix control error degree 2 slope 2.9948293236135126
+gap, degree0, degree1, degree2, inverse-five weighted cubic squared error:
+[[7.97668876e-01 8.89491769e-05 3.82903213e-06 1.07439403e-07
+  3.57448876e-14]
+ [3.98865649e-01 4.35196530e-05 9.44453040e-07 1.35953958e-08
+  1.83084059e-14]
+ [1.99440316e-01 2.15257170e-05 2.34477296e-07 1.70755684e-09
+  9.24028920e-15]
+ [9.97219941e-02 1.07049258e-05 5.84131149e-08 2.13890705e-10
+  4.63904997e-15]
+ [4.98614515e-02 5.33805489e-06 1.45774092e-08 2.67622686e-11
+  2.32392049e-15]
+ [2.49308388e-02 2.66543487e-06 3.64111323e-09 3.34684364e-12
+  1.16301788e-15]]
+PASS 747 checks; finite matrix controls only, not physical Wilson numerical evidence

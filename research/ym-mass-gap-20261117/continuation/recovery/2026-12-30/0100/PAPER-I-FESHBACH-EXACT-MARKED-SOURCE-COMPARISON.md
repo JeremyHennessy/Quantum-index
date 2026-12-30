@@ -1,0 +1,15 @@
+# Paper I priority audit: Feshbach spectral reduction versus native signed marks
+2026-12-30 01:00 UTC cycle; additive internal audit, frozen paper unchanged.
+
+Primary source: Geneviève Dusson, Israel Michael Sigal, Benjamin Stamm, *The Feshbach-Schur map and perturbation theory*, arXiv:2105.02058 (2021), [full primary text, pp.4–6](https://arxiv.org/pdf/2105.02058#page=4). Independently identified and inspected by the literature reviewer. Theorem 1.2, Corollary 1.3, equations (1.10)–(1.16), Proposition 1.4 and Lemma 2.1 establish exact nonlinear spectral elimination with invertible complement of H−λ and bounded Schur expression, eigenspace multiplicities and reconstruction of full eigenvectors. Their main Theorem 1.1 additionally imposes an isolated reference eigenvalue of finite multiplicity and quantitative form-smallness (1.3)–(1.5). These are abstract tools; no compact Wilson coupling estimate follows directly.
+
+For the manuscript's native midpoint B=JJ*=C^(1/2) M² C^(1/2), with P retained and Q discarded, A=PBP, X=PBQ, D=QBQ. For a true transfer eigenvalue λ>d=||D||, eliminate Q with exact
+ A−λP+X(λ−D)^−1 X*,
+ reconstructed full eigenvector R_λφ=[P+Q(λ−D)^−1 X*]φ.
+Here d=||QJ||²=||J*QJ||. The previously proved actual discarded native transfer defect provides the SMALLNESS of this complement; abstract Feshbach alone does not prove it. Gram factorization X=(PJ)(QJ)* gives XX*<=dA, so the positive Schur correction is <=d/(λ−d) A. This last result is an immediate abstract consequence, not a proposed new theorem of the manuscript. Normalize every reconstructed eigenvector by its actual norm; in a degenerate reduced kernel use the restricted metric R_λ*R_λ, not an unrestricted inverse square root. The exact original marked matrix between λ,μ uses R_λ* K R_μ, rather than a naively pinched K.
+
+Independently falsifiable nonimplication: B_±=[[1,±b],[±b,1]], 0<b<1, P=diag(1,0), Q=diag(0,1). Both B positive, with identical A=D=1, and same full spectrum {1±b} and exact Feshbach function 1−λ+b²/(λ−1) wherever λ≠1. For mark K=[[0,1],[1,0]], PKP=0 but normalized n-step signed traces are
+ Tr(K B_±^n)/Tr(B_±^n)=±[(1+b)^n−(1−b)^n]/[(1+b)^n+(1−b)^n]
+for each positive integer n. This follows by diagonalization in the σ_x basis; cyclic insertion at any seam yields the same mark. Exact reduced spectrum and even identical pinched source do not determine the original signed finite-period response. This is an ABSTRACT information obstruction, not actual Wilson data. The source reconstruction and complement clearance proved in this cycle explicitly respect this issue.
+
+Verdict: ordinary Feshbach is established prior art, and its Gram-order corollary is routine; the actual isotropic low proper-subset transfer defect, whole physical band retention, and same-period original signed-source error still require the model-specific proof and closest prior comparisons. The example demonstrates logical nonimplication, not worldwide novelty. Paper I and II readiness B, manuscript bytes unchanged; no submission or external review.
