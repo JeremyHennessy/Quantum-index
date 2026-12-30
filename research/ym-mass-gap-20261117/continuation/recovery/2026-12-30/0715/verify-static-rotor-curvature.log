@@ -1,0 +1,9 @@
+kappa=  32 k*(aligned-3)=-1.313329385665 k*(mismatch-aligned)=-0.374759194787 trunc_check=5.33e-15
+kappa=  64 k*(aligned-3)=-1.312913334209 k*(mismatch-aligned)=-0.374878756842 trunc_check=1.91e-14
+kappa= 128 k*(aligned-3)=-1.312706329653 k*(mismatch-aligned)=-0.374939170801 trunc_check=2.00e-14
+kappa= 256 k*(aligned-3)=-1.312603080732 k*(mismatch-aligned)=-0.374969533818 trunc_check=6.22e-15
+kappa= 512 k*(aligned-3)=-1.312551519426 k*(mismatch-aligned)=-0.374984753977 trunc_check=3.29e-14
+kappa=1024 k*(aligned-3)=-1.312525754362 k*(mismatch-aligned)=-0.374992373941 trunc_check=3.82e-14
+kappa=2048 k*(aligned-3)=-1.312512875667 k*(mismatch-aligned)=-0.374996185890 trunc_check=2.51e-13
+kappa=4096 k*(aligned-3)=-1.312506437573 k*(mismatch-aligned)=-0.374998093024 trunc_check=6.84e-14
+PASS radial truncation diagnostics (not rigorous eigenvalue proof), two static strengths and exact harmonic coefficient

@@ -1,23 +1,25 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T07:00:24.980Z",
-  "finished_utc": "2026-12-30T07:09:06.920Z",
-  "base_commit": "3fa9c413593d405c7ddebed181b02638ab1b23b4",
+  "started_utc": "2026-12-30T07:14:43.678Z",
+  "finished_utc": "2026-12-30T07:22:09.254Z",
+  "base_commit": "9c5aeacfa12920f968c2469f93ec9c8b29b233b8",
   "disposition": "advance",
-  "priority": "C/D1 exact complete raw-pad retained score contact and actual kinetic staple-history; B2 higher root-jet spillover",
-  "summary": "Actual compact Wilson unit-pad RN contact inserts X_e*X_e exactly, physical full signed kinetic source J_cφ=−κΣK_e,cφ. Nonoverlap covariance exactly original all-energy spectrum; actual conditional innovations exponentially paid at physical long delays and positive-density symmetry projection preserves source. Direct inverse-fifth contact criterion bypasses fourth-history term and charged cutoff; genuine low-pole residues retained, no ambient upper. Actual local native κG0→3−|η|² with coherent static mismatch canceled and positive local variance; Gaussian kinetic tracking retains exact critical low pole. Paper II proves same-valuation blind sector 65/48 q³ and all-minor pivot spillover, with shared multiroot directness budget; not actual kernel or improved total rank.",
-  "verification": "Root exact two-pad and source normalization proof separately checked by two internal Track A workers, forced bridge and coalescence dependencies audited, 7 symbolic contact/Gaussian identities, 1,673 exact rational spillover minors plus replacement determinants, 2,046,624 impossible same-valuation target slots, exact finite moving-grade blind counts q16–1024 all residues. Internal only.",
+  "priority": "Actual retained contact RP and nonlinear residual obstructions; additive opposite-root rank",
+  "summary": "Actual G0' = E[(p+−p−)·Y], Oκ^-1; complete active contact nonconstant and mean-square differentiable, hence negative native short-time reflection Hankel determinant. Conditional two-copy law also fails RP by reciprocal Gram of actual nonseparable half-posteriors; original positive Wilson transfer unaffected. Actual uniform near-c=4 static rotor κG0=3√c/2−21/(16κ)+Oκ^-2 shows cold nonlinear mismatch survives at order κ^-1 even when η=0; physical block Gaussian conditional soft-line nonvanishing. No actual ambient physical upper. Paper II genuine additive actual opposite-root top-anchor-dependent quotient injectivity, 17/216 q³ beyond prior R+V, combined 2827/1728 q³.",
+  "verification": "Two independent actual Track A derivations, root conditional message commutator/Gram/nonseparability/quasimode and virial audits; eight rotor strengths plus double cutoff (numeric check), exact rational and symbolic RP controls, physical block limit. Track B exact root 117,269 capacity cases,469,076 representative nonpivot coordinates, exact top bracket Leibniz and dimension integration; independent worker 6,303,493 asymmetric target positions and q16–512 capacities. No external review.",
   "blockers": [
-    "Actual connected physically normalized interacting contact kinetic covariance and nonlinear source residual beyond Maxwell; E_rest, inverse fifth, limiting stationary atom, thermal near ties, dense common threshold and all-group continuum open.",
-    "Complementary actual higher root-jet mixed coefficients and free/pivot cancellation, disjoint13 H1; both manuscripts originality/readiness B."
+    "Actual interacting long-delay physically normalized kinetic contact and static curvature residual; cannot use conditioned RP or fast fixed-physical-block elimination. E_rest, inverse fifth, limiting stationary atom, thermal near ties, dense common threshold and all-group continuum open.",
+    "Actual higher-jet mixed lower-k coupling and disjoint13 H1; originality/readiness B."
   ],
-  "next_step": "Actual interacting fixed physical scale suppression of retained kinetic contact (η² and complete source-normalized nonlinear remainder); exact higher-jet coupled image comparison rather than same-root leading valuation.",
+  "next_step": "Seek actual single-copy interacting long-distance source estimate paying both coherent kinetic and nonlinear curvature contact; Track B lower-output coupled jets rather than third-root top strip.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0700/verify-raw-contact-and-spillover.log",
-    "continuation/recovery/2026-12-30/0700/PAPER-II-HIGHER-ROOT-JET-SPILLOVER-AND-VALUATION-BLIND-SECTOR.md",
-    "continuation/recovery/2026-12-30/0700/ACTUAL-EXACT-RAW-PAD-CONTACT-SPECTRAL-REDUCTION.md",
-    "continuation/recovery/2026-12-30/0700/ACTUAL-RETAINED-CONTACT-HARMONIC-KINETIC-HISTORY.md",
-    "continuation/recovery/2026-12-30/0700/verify-raw-contact-and-spillover.py",
-    "continuation/recovery/2026-12-30/0700/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0715/verify-opposite-root-and-replica.log",
+    "continuation/recovery/2026-12-30/0715/verify-static-rotor-curvature.py",
+    "continuation/recovery/2026-12-30/0715/ACTUAL-STATIC-COMPACT-CONTACT-NONLINEAR-RESIDUAL.md",
+    "continuation/recovery/2026-12-30/0715/ACTUAL-RETAINED-CONTACT-TEMPORAL-RP-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0715/verify-static-rotor-curvature.log",
+    "continuation/recovery/2026-12-30/0715/verify-opposite-root-and-replica.py",
+    "continuation/recovery/2026-12-30/0715/PAPER-II-OPPOSITE-ROOT-ANCHOR-DEPENDENT-QUOTIENT-RANK.md",
+    "continuation/recovery/2026-12-30/0715/ROOT-VERIFICATION.md"
   ]
 }
