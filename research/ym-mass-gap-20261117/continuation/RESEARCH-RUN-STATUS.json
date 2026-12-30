@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-29T23:44:40.426Z",
-  "finished_utc": "2026-12-29T23:49:52.328Z",
-  "base_commit": "c2bbde2e1368a8d115c69bb98d664e7fa2ade749",
+  "started_utc": "2026-12-30T00:00:38.280Z",
+  "finished_utc": "2026-12-30T00:07:20.136Z",
+  "base_commit": "2c23dd421715ab455b1497f8d96dcafac0527bb6",
   "disposition": "advance",
-  "priority": "D1 actual relative ground-gradient mobility and retained angular means; B2 coherent intertwiner comparison",
-  "summary": "Actual low-band ground-gradient relative anti-concentration on exterior determinant and near-commuting color configurations now paid using correct-sign weighted Bochner with explicit N, localized raw-gradient Sobolev and exact global tangent Gram. Adaptive max-wedge/tube GN proves D_K≥c/[κ(1+κN+δ)^2]D on entire genuine Pδ, not volume-free, and D_K≤CκD. Double-well control disproves lifting ordinary thermal tails to relative gradient tails; uniform mobility form comparison alone cannot eliminate high-low source cancellation. Exact trace-conditioned angular mixed score identity retains both interacting Hessian and score products. Classical closure does not imply exact joint-cut survival.",
-  "verification": "Independent referee checked Bochner sign, raw-gradient weighting and sharper adaptive tube comparison, Track A independently derived angular identity and hot-gradient falsifier. Root 5000 rational structural checks and primary Livine–Speziale review. No external review or continuum simulation.",
+  "priority": "D1 original dynamic conditional source cross and uniform scalar mobility moments; B1 projective contraction scope",
+  "summary": "Exact actual equal-time angular conditional source cross localized, but compact original Wilson strong-electric perturbation yields nonzero dynamic and inverse-fifth CROSS at first order; fixed finite lattice spatial order ε^d for dynamic/inverse cross, nonuniform weak-coupling. Critical curvature-scaling massless Gaussian explicitly produces negative t^-3 innovation cross while complete rest t^-5, proving separate absolute decay unnecessary and false generically. Weighted local score/Hessian row control and local double-commutator give uniform m1,m2,m3 of actual scalar mobility image B_qφ, high native cross OΛ^-2 and extreme high→low bound; original intermediate coupling unpaid. Actual projected source rare gradient cost can vanish, but good stiffness shrinks. Actual gauge-projected Wilson one-step Birkhoff projective diameter ≥cβV, worst-case bound gives no physical contraction.",
+  "verification": "Independent Track A strong-electric recoupling/Duhamel/spatial expansion and 40 checks; independent referee weighted Hess, locality, scalar mobility m3 and spectral signs. Root 4406 exact rational/discrete and finite numerical structural checks; primary Gautier–Tudisco theorem verified, frozen baseline preserved. No external review or continuum claim.",
   "blockers": [
-    "Finite-regulator comparison vanishes ~a^6 κ^-3 at fixed physical side. No original physical source inverse fifth or E_rest; actual retained angular mean and high-low D_K source term uncontrolled.",
-    "No uniform dense common threshold, all-group continuum construction, or certified manuscript originality."
+    "Physical weak-coupling full signed normalized source cancellation and original low inverse-fifth/E_rest still unproved. Intermediate high→low D_K source coupling not controlled by image tail or form comparison.",
+    "No dense common threshold, full continuum/all-groups existence, or worldwide manuscript originality certification."
   ],
-  "next_step": "Study original source cross-band D_K V high-to-low cancellation and actual retained relative-color V6 response; use explicit conditional Hessian/score terms and seek genuine interacting source-specific upper estimate, not further tiny frame exponent improvements.",
+  "next_step": "Pivot to complete-source interacting neutral propagation or source-specific signed physical-shell cancellation. Do not separately demand absolute decay of innovations and retained means; exploit actual coherent total source identities and distinguish extreme high-side tail from intermediate low-energy dynamics.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-29/2345/ACTUAL-RELATIVE-GROUND-GRADIENT-MOBILITY.md",
-    "continuation/recovery/2026-12-29/2345/ACTUAL-TRACE-CONDITIONED-RELATIVE-COLOR-RESPONSE.md",
-    "continuation/recovery/2026-12-29/2345/PAPER-II-LIVINE-SPEZIALE-COHERENT-CLOSURE-VS-EXACT-CUTS.md",
-    "continuation/recovery/2026-12-29/2345/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.py",
-    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.log"
+    "continuation/recovery/2026-12-30/0000/ACTUAL-ANGULAR-CROSS-DYNAMIC-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0000/ACTUAL-SCALAR-MOBILITY-MOMENTS-AND-CROSS-TAIL.md",
+    "continuation/recovery/2026-12-30/0000/GAUSSIAN-CURVATURE-CONDITIONAL-CROSS-FALSIFIER.md",
+    "continuation/recovery/2026-12-30/0000/PAPER-I-BIRKHOFF-PROJECTIVE-CONTRACTION-WILSON.md",
+    "continuation/recovery/2026-12-30/0000/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0000/verify-dynamic-cross-moments.py",
+    "continuation/recovery/2026-12-30/0000/verify-dynamic-cross-moments.log"
   ]
 }

@@ -1,0 +1,33 @@
+# Actual scalar mobility image: stronger uniform native moments and high spectral cross tail
+00:00 UTC cycle; base 2c23dd421715ab455b1497f8d96dcafac0527bb6. Actual finite compact Wilson original H, φ positive vacuum, g=κg_round, D=H−E0 with original vacuum transform, μ=φ² Haar. V_q=Σ q_p V_p, centered F_q and S2=Σ q². Prior scalar b_q=Σ(K_ij V_q)K_ij, B_q=b_q·∇+½div_Haar b_q skew, B_qφ/φ=−D_K F_q. Prior inverse-first and m0(Bφ)≤CS2, relative low-band mobility comparison (explicit N² loss). This cycle proves additional SOURCE-SPECIFIC positive native moment bounds, not a replacement gap.
+
+## 1. Actual locally weighted score/Hessian row control
+X_i=κ^-1/2 L_i unit invariant scaled frame (link, color); s_i=X_i l, l=logφ. ∇_{X_i}X_i=0 and established semiconvex Hess_g l≥−C imply all even score moments:
+ 0=Eμ X_i(s_i^{2m−1})+2Eμ s_i^{2m}
+ ⇒ Eμ s_i^{2m}≤C(2m−1)/2 Eμ s_i^{2m−2}.
+Uniform fixed m, no volume dependence. Haar divergence-free L, actual ground equation [H,X_i]=−X_i V (kinetic commutes invariant derivative), so D s_i=−X_i V in ground coordinates. Actual weighted IBP with positive local thermal polynomial w=(1+Σ_{fixed stencil} V_p)^m:
+ Eμ w|∇_g s_i|²=−2Eμ w s_i X_i V−Eμ s_i ∇w·∇s_i.
+Cauchy absorb half gradient, using |∇w|²/w≤C_m thermal polynomial, local force Lp and actual all moments of V and scores (no independence). Therefore Eμ w|∇g s_i|²≤C_m uniformly even when i distant from weight stencil. Local scaled second derivatives X_jX_i φ/φ=X_j s_i+s_j s_i thus have weighted L² control for any such w. Use only fixed-degree/fixed-stencil weights, not arbitrary adaptive gradient-state weights. This improves former unweighted Hess row applicability to actual thermal-dependent commutator coefficients.
+
+## 2. Uniform m1 and m3 of scalar Bφ via finite-stencil commutators
+In g-frame coefficient of K=(M U)·∇ is √κ M U, bounded pointwise C√(V_i+V_j) and all fixed positive-order scaled derivatives bounded (polynomial compact quaternion coordinates, scaled derivative costs κ^-1/2). Exact KV_q=(a_j x_i−a_i x_j)·Σ q_r x_r with x_i=√κ Im(P_i) implies coefficient and all fixed derivatives bounded by C r_e (1+Σ local V)^m (r_e=||q_incident||₂; degree fixed). Same property for b_q, div b and B first-order; scaled V derivative first≤C√V, higher fixed derivatives bounded. Scaled Lie brackets constants Oκ^-1/2. H kinetic local order2, V order0. Finite differential commutators only enlarge supports fixed radius, nonoverlapping terms commute. Principal symbol order cancellation holds for scalar differential operators (not arbitrary matrices).
+Let C_q=[H,B_q] order≤2 selfadjoint. [H,C_q] order≤3. Double commutators [B_q,[H,B_q]] order≤2 and [C_q,[H,C_q]] order≤4, quadratic in profiles with finite-overlap local coefficients/derivatives bounded C r_e r_f times fixed thermal polynomials.
+With skew B,
+ m1(B_qφ)=−½〈φ,[B_q,[H,B_q]]φ〉,
+ m3(B_qφ)=½〈φ,[C_q,[H,C_q]]φ〉.
+Check spectral: Cφ=D Bφ, second double gives 2〈Cφ,D Cφ〉; finite smooth compact states. For order2 terms one integration by parts leaves products of first φ derivatives and coeff derivatives. Order4 terms integrate by parts at most twice to distribute derivatives of order≤2 onto both φ factors, including at most two coeff derivatives; invariant frames Haar-skew, order of frame factors preserved. The previous local polynomial-weighted Hess row and score moments bound each local scalar expectation ≤C r_e r_f by weighted Cauchy. Finite incidence gives sum≤C Σ r_e²≤C S2, not an ℓ1 volume loss. Hence
+ m1(B_qφ), m3(B_qφ)≤C S2, m2(B_qφ)=||D B_qφ||²≤sqrt(m1 m3)≤C S2.
+This is uniform for dense arbitrary signed profiles, no coherent η floor. Only fixed moments through order3 claimed; higher orders need higher weighted score derivatives not established.
+Original F_q has native m2≤CS2 already. Thus true high spectral CROSS of F_q and scalar mobility image −B_qφ above Λ>0:
+ |〈P_>Λ F_qφ,P_>Λ B_qφ〉|≤C S2/Λ²,
+stronger than m0-based Λ^-1/2 or m1-based Λ^-1. This is actual scalar source-specific upper of high-native spectral cross, not low mode suppression.
+
+## 3. Distinguish dangerous cross-block from high cross of image
+Actual low projection Pδ D_K F= Pδ D_K Pδ F+Pδ D_K Qδ F. The latter is not bounded by P_>Λ Bφ norm, because D_K mixes native energies. Nevertheless upper pointwise M≤Cκ I, spectral form Cauchy and original m3(F)≤CS2 give for Λ>δ:
+ ||Pδ D_K P_>Λ Fφ||≤Cκ sqrt(δ S2)/Λ
+in vacuum coordinates (projected original source and operator understood ground transformed). For δ=aΩ, ||q||₂=1, multiply a^-5/2: extreme native high Λ≫κ a^-2 is negligible. Intermediate band [δ,Λ] remains vast and unpaid; no conclusion from discarding it or assuming D_K commutes D. Uniform relative form comparison counterexample from 23:45 remains. Stronger native moment and tail of actual D_K F image is useful to control high pieces, but source-specific bound on near/intermediate-to-low remains the decisive missing estimate.
+
+For rare mobility bad gradient event and projected original source u=P_(0,δ] F (not normalized), S=2〈u,Du〉≤C S2 by prior m1. Choose adaptive tube radius r=a^M/[C(1+sqrt(A0))], A0=κ(1+κN+δ). Relative 23:45 tube estimate gives bad gradient ≤C a^M S2. After original squared norm a^-5 and physical generator clock a^-1, bad absolute source-gradient cost ≤C a^(M−6)→0 for M>6; good-frame mobility lower degrades by a^{4M} and no total physical gradient or source spectral estimate follows. This is the actual source-normalized rare-gradient payoff, not an assumed relative hot curvature tail. Do not demand D_K has global spectral gap: M>0 on Haar-a.e. nondegenerate configurations, but form closure across degeneracies not addressed; comparison only in original low span.
+Independent referee derived weighted score identity, moment commutator locality and signs/derivatives; root independently checked all-score recursion, spectral moment formula and support/fixed polynomial coefficients. No physical inverse fifth or mass-gap conclusion.
+
+Actual D_K is not exactly a spectral function of D in the full local differential algebra: D principal symbol ½|ξ|_g²; D_K principal ½Σ_e ξ_eᵀ M_e(U)ξ_e. M_e varies nontrivially with a private exterior link f; principal cubic Poisson bracket of these symbols includes ξ_f·∂_f(ξ_eᵀM_e ξ_e) nonzero generically. The other block's variation has distinct ξ_e ξ_f² monomial, lower score drift cannot cancel a cubic principal term. This does not prove nonzero particular low-high physical singlet matrix elements, but forbids assuming exact functional calculus/commutation. Weighted Hess proof also extends to deterministic dense score directions if actual independent-anchor gauge moment argument is supplied; not needed for uniform m3 above.

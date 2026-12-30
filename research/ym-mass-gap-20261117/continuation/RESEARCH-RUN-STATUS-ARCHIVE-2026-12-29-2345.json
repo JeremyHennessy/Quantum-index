@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-29T23:44:40.426Z",
+  "finished_utc": "2026-12-29T23:49:52.328Z",
+  "base_commit": "c2bbde2e1368a8d115c69bb98d664e7fa2ade749",
+  "disposition": "advance",
+  "priority": "D1 actual relative ground-gradient mobility and retained angular means; B2 coherent intertwiner comparison",
+  "summary": "Actual low-band ground-gradient relative anti-concentration on exterior determinant and near-commuting color configurations now paid using correct-sign weighted Bochner with explicit N, localized raw-gradient Sobolev and exact global tangent Gram. Adaptive max-wedge/tube GN proves D_K≥c/[κ(1+κN+δ)^2]D on entire genuine Pδ, not volume-free, and D_K≤CκD. Double-well control disproves lifting ordinary thermal tails to relative gradient tails; uniform mobility form comparison alone cannot eliminate high-low source cancellation. Exact trace-conditioned angular mixed score identity retains both interacting Hessian and score products. Classical closure does not imply exact joint-cut survival.",
+  "verification": "Independent referee checked Bochner sign, raw-gradient weighting and sharper adaptive tube comparison, Track A independently derived angular identity and hot-gradient falsifier. Root 5000 rational structural checks and primary Livine–Speziale review. No external review or continuum simulation.",
+  "blockers": [
+    "Finite-regulator comparison vanishes ~a^6 κ^-3 at fixed physical side. No original physical source inverse fifth or E_rest; actual retained angular mean and high-low D_K source term uncontrolled.",
+    "No uniform dense common threshold, all-group continuum construction, or certified manuscript originality."
+  ],
+  "next_step": "Study original source cross-band D_K V high-to-low cancellation and actual retained relative-color V6 response; use explicit conditional Hessian/score terms and seek genuine interacting source-specific upper estimate, not further tiny frame exponent improvements.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-29/2345/ACTUAL-RELATIVE-GROUND-GRADIENT-MOBILITY.md",
+    "continuation/recovery/2026-12-29/2345/ACTUAL-TRACE-CONDITIONED-RELATIVE-COLOR-RESPONSE.md",
+    "continuation/recovery/2026-12-29/2345/PAPER-II-LIVINE-SPEZIALE-COHERENT-CLOSURE-VS-EXACT-CUTS.md",
+    "continuation/recovery/2026-12-29/2345/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.py",
+    "continuation/recovery/2026-12-29/2345/verify-relative-mobility.log"
+  ]
+}

@@ -1,0 +1,8 @@
+4390 rational/discrete structural assertions passed
+finite L=32 m=0.01 t=0: mixed=2.82957469038, original=3.00005
+finite L=32 m=0.01 t=0.2: mixed=1.00547166701, original=1.07485314042
+finite L=32 m=0.01 t=1: mixed=0.0186315903775, original=0.0263158245584
+finite L=32 m=0.01 t=3: mixed=-0.000635733076353, original=8.9154407527e-05
+finite L=32 m=0.01 t=6: mixed=-0.000142191971536, original=2.47674663734e-06
+finite L=32 m=0.01 t=10: mixed=-6.94479051192e-05, original=1.68047974073e-07
+4406 total structural and finite numerical checks passed; massless tail proven analytically, not inferred numerically
