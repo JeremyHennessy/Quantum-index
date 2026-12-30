@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T00:29:36.787Z",
+  "finished_utc": "2026-12-30T00:39:18.633Z",
+  "base_commit": "1893aa39ce841ffdf92993971a2edecff1dd4058",
+  "disposition": "advance",
+  "priority": "D1 full all-cut source and relative shell inverse-five preservation at arbitrary common energy; B1 fusion theorem comparison",
+  "summary": "Actual 31 complementary proper cuts per vertex give exact complete neutral return B_cut/16=B_link−17ND/16 and identical local one-sided A across all common energies. Global compact Hardy R^-2≤8h on link/cut orbits pays ALL-energy electric current ≤CκV. Exact gauge-tree entropy trace ≤e^{CN}κ^{9/2}, high-common Gibbs cutoff at resolved ω. Hard and smooth relative intermediate shell compression with actual inverse-fifth weighted amplitude error summable over arbitrarily soft dyadic shells; retained interval still enormous, no spectral decay. Exact SU2 radial Q convexity and actual cold Gibbs/vacuum Q≈√κ, strict signed full V–R first cross, rare zero-grade amplification and local high intermediate third-moment improvement. Iohara reduced moving fusion loses six-carrier rank despite classical pair rules.",
+  "verification": "Independent referee verified Hardy, tree triangular elimination (4018 variables), all-cut combinatorics, smooth filter and dyadic Gibbs error. Track A verified 5253 radial coefficients and genuine thermal cross/Nash, current moments. Root 20623 exact rational/discrete tests and primary fusion theorem review. No external review or continuum simulation.",
+  "blockers": [
+    "Weighted approximation error now paid, but actual retained-shell inverse fifth/original stress low physical weight, full E_rest and zero-atom exclusion still unpaid; required smooth time scales not physically local.",
+    "High common cutoff at fixed positive resolution only; adaptive relative truncation not mass suppression. Dense common physical threshold, all-group continuum existence, worldwide manuscript originality open."
+  ],
+  "next_step": "Attack actual retained neutral relative-intermediate source dynamics at physical scaling, using exact one-sided grade current and all-cut return; seek source-weighted interacting upper of retained complete low-Bohr amplitudes without treating adaptive cutoff/error, thermal cross sign, or radial positivity as gap.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0030/ACTUAL-ALL-CUT-RETURN-HARDY-AND-RELATIVE-SHELL-COMPRESSION.md",
+    "continuation/recovery/2026-12-30/0030/ACTUAL-GAUSS-TREE-ENTROPY-AND-HIGH-COMMON-CUTOFF.md",
+    "continuation/recovery/2026-12-30/0030/ACTUAL-NEUTRAL-RADIAL-CONVEXITY-AND-SIGNED-CROSS.md",
+    "continuation/recovery/2026-12-30/0030/PAPER-I-IOHARA-REDUCED-FUSION-MOVING-LEVEL.md",
+    "continuation/recovery/2026-12-30/0030/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0030/verify-all-cut-shell-radial.py",
+    "continuation/recovery/2026-12-30/0030/verify-all-cut-shell-radial.log"
+  ]
+}

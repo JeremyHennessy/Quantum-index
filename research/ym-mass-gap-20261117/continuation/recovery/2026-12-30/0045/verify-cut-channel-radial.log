@@ -1,0 +1,6 @@
+243 unequal-label nonempty graphs, 12879 admissible upward graph edges
+kappa=100: frozen gap=1.9937338847, scalar weight=0.3738249490, Q/sqrt(kappa)=1.1215047015
+kappa=400: frozen gap=1.9984364975, scalar weight=0.3747068340, Q/sqrt(kappa)=1.1266602524
+kappa=1600: frozen gap=1.9996093124, scalar weight=0.3749267455, Q/sqrt(kappa)=1.1279494196
+kappa=6400: frozen gap=1.9999023398, scalar weight=0.3749816887, Q/sqrt(kappa)=1.1282717290
+98530 structural and frozen-rotor finite numerical checks passed; no continuum Wilson inference
