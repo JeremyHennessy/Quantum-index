@@ -1,28 +1,27 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T06:14:51.487Z",
-  "finished_utc": "2026-12-30T06:24:53.160Z",
-  "base_commit": "ce9c05dc7a163d638bfd8dda41715737fd379881",
+  "started_utc": "2026-12-30T06:30:04.552Z",
+  "finished_utc": "2026-12-30T06:41:06.167Z",
+  "base_commit": "f9fb48843dd85ec869b95b5f7c072b29fbf30b67",
   "disposition": "advance",
-  "priority": "Actual shifted charged-bottom derivative, orbit determinant full-Lp drift, short-charge-midpoint conditional susceptibility and additive cubic mixed rank",
-  "summary": "Actual symmetric two-star/chain minimum Gauss flow cancels selected edge exactly; charged floor γκ→√2 and shifted source inverse-first, ultra-bottom width Oκ^-4 derivative uniformly paid. Actual vertical derivative trace equals half orbit logdet derivative; uniform inverse-gap moments via variable killed Fisher positive-density anchors and heat/loop bounds give full Lp drift Oκ^-1/8 (bad configurations included). Exact covariant Witten gradient identity and low-state weighted IMS energy/local score products. Actual complete bounded-native-T midpoint O4 conditional mixed inverse-first uniformly paid using unitary path marks and exact delayed physical column; exterior mean/long charged time unpaid. Paper II actual additive cubic gain 11/288 q³ beyond exact prior R, combined lower 317/288 q³+O(q²) and complementary upper 979/288 q³+O(q²), not kernel size or full13.",
-  "verification": "Root exact 24 chain inversions, six SO3 determinant identities, near-reducible diagnostic and 1,000 quaternion Gram checks, 579 exact scale/finite midpoint checks; independent referee exact charge/orbit/Fisher/heat proof and worker IMS/conditional proof; root checked full-source matching and positivity scope. Paper II independent top-anchor/rational pole proof,1,053,640 capacities,1,308 direct factorial coefficient identities,85 exact prime ranks; worker 8,717 exact blocks and matching q16..1024 gain. No external review.",
+  "priority": "Actual full charged-time complete signed midpoint long-delay retained reduction; linear force Ward; lower recoupling block theorem",
+  "summary": "Actual entire all-charge-time O2/O4 path marks on ONE exterior factor, all mixed/overlap/fast-external errors physical long-delay integrated ≤CNκ^11 exp(-c r0/κ), including actual signed cross interference. Retained integral matches exact weighted positive native low-band two-return inverse5, controls desired physical subwindow at fixed or shrinking physical delay, not conversely absent UV tail. Actual retained linear force temporal Ward ordinary spectral ≤Cξ²/κ gives inverse-second primitive and plain charged inverse-third; stochastic transported neutral pair remains unbound. Actual weighted orbit Green scalar asymptotic and fixed-regulator projected scalar closure obstruction. Paper II actual literal top projection deficiency 75/256 q³, broad high deficiency 53/48 q³; full summed fixed source/target lower-recoupling triangular polynomial rank at all grades, geometric support capacity not actual cross-anchor rank.",
+  "verification": "Independent root+worker exact all-T nonoverlap/overlap, complete separated-stencil exterior, positive signed integrated spectral factors; 75 exact identities and 10 safe finite Hermitian diagnostics. Referee exact conditional RN current Ward and compact harmonic projection audit; actual matrix Green weighted interpolation. Track B root independently derived beta/Fourier endpoint signs, diagonal degree, capacities; 252 full summed blocks at prime1013, 4,743 exact shallow-boundary/entry identities; worker 126 at1009. No external review.",
   "blockers": [
-    "Middle low charged derivative projection, scalar centered score-return and Ward-centered variance, long-charge midpoint and retained exterior means; O2 and joint inverse fifth, E_rest, stationary atom, thermal near-ties, common threshold/all-group existence remain open.",
-    "Remaining complementary mixed rank and disjoint13 H1; no full thirteen-cut theorem or originality/readiness upgrade."
+    "Actual signed retained ambient neutral two-return covariance, covariant transported linear Ward extension, physical low inverse fifth/E_rest and stationary atom, thermal common-energy near ties, dense common threshold.",
+    "Cross-anchor and leaf-spin cancellations in full mixed lower bands and disjoint13 H1; originality/readiness B."
   ],
-  "next_step": "Actual interacting bound for retained exterior means and centered scalar return, exploiting orbit drift and paid conditional mixed terms only where justified, or decisive new mechanism. Track B structural remaining complement; avoid tuning small rank constants without closure.",
+  "next_step": "Actual interacting estimate on retained signed covariance itself, exploiting exact force-mean Ward only with covariant transport rigor; seek a noncircular source-specific spatial/temporal suppression or decisive obstruction. Track B cross-anchor/leaf mixing of actual lower blocks, not high top-strip optimization.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0615/ACTUAL-COVARIANT-WITTEN-AND-LOW-STATE-WEIGHTED-RETURN.md",
-    "continuation/recovery/2026-12-30/0615/ACTUAL-FIXED-CHARGED-TIME-MIDPOINT-CONDITIONAL-SUSCEPTIBILITY.md",
-    "continuation/recovery/2026-12-30/0615/ACTUAL-SYMMETRIC-CHARGE-FLOW-SHIFTED-SOURCE-AND-ORBIT-DRIFT.md",
-    "continuation/recovery/2026-12-30/0615/PAPER-II-ADDITIVE-CUBIC-MULTILEAF-TOP-ANCHOR-RANK.md",
-    "continuation/recovery/2026-12-30/0615/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0615/verify-cubic-mixed-rank.log",
-    "continuation/recovery/2026-12-30/0615/verify-cubic-mixed-rank.py",
-    "continuation/recovery/2026-12-30/0615/verify-gauge-flow-and-orbit-drift.log",
-    "continuation/recovery/2026-12-30/0615/verify-gauge-flow-and-orbit-drift.py",
-    "continuation/recovery/2026-12-30/0615/verify-weighted-return-and-midpoint.log",
-    "continuation/recovery/2026-12-30/0615/verify-weighted-return-and-midpoint.py"
+    "continuation/recovery/2026-12-30/0630/ACTUAL-ALL-CHARGED-TIME-TWO-RETURN-PHYSICAL-RETAINED-COVARIANCE.md",
+    "continuation/recovery/2026-12-30/0630/ACTUAL-ORBIT-GREEN-MATRIX-AND-RETURN-WEIGHTED-VERTICAL-FORM.md",
+    "continuation/recovery/2026-12-30/0630/ACTUAL-PROJECTED-LEAKAGE-SCALAR-CLOSURE-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0630/ACTUAL-RETAINED-LINEAR-FORCE-TEMPORAL-WARD.md",
+    "continuation/recovery/2026-12-30/0630/PAPER-II-ACTUAL-LOWER-RECOUPLING-BLOCK-AND-TOP-BAND-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0630/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0630/verify-lower-blocks-and-capacity.log",
+    "continuation/recovery/2026-12-30/0630/verify-lower-blocks-and-capacity.py",
+    "continuation/recovery/2026-12-30/0630/verify-two-return-and-force-ward.log",
+    "continuation/recovery/2026-12-30/0630/verify-two-return-and-force-ward.py"
   ]
 }

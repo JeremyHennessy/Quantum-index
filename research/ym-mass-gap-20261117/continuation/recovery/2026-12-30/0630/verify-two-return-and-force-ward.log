@@ -1,0 +1,2 @@
+PASS 75 exact signed inverse5, error powers, Ward Fourier and scalar-projection coefficient checks
+PASS 10 finite Hermitian safe low-projection Laplace and signed combination diagnostics; not Wilson simulation

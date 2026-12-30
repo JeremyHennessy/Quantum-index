@@ -1,0 +1,8 @@
+dimension 16 literal top deficit/q³ 0.984375 broad high deficit/q³ 0.72900390625
+dimension 32 literal top deficit/q³ 0.612060546875 broad high deficit/q³ 0.97015380859375
+dimension 64 literal top deficit/q³ 0.44561004638671875 broad high deficit/q³ 1.0495223999023438
+dimension 128 literal top deficit/q³ 0.36753177642822266 broad high deficit/q³ 1.0798063278198242
+dimension 256 literal top deficit/q³ 0.329806923866272 broad high deficit/q³ 1.0927108526229858
+dimension 512 literal top deficit/q³ 0.31127651035785675 broad high deficit/q³ 1.0986178368330002
+PASS 252 independent full summed fixed blocks p=r or r+2 triangular and lower rank at prime1013
+PASS 4743 exact shallow boundary sign and degree-polynomial entry identities
