@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T07:30:54.579Z",
-  "finished_utc": "2026-12-30T07:40:57.869Z",
-  "base_commit": "06b0c507c3df1f0423a8322b87b40107d0dc3123",
+  "started_utc": "2026-12-30T07:44:55.119Z",
+  "finished_utc": "2026-12-30T07:55:02.786Z",
+  "base_commit": "38f62eea651b91a117450ff794491965bb9f2c53",
   "disposition": "advance",
-  "priority": "Actual physical original-period thermal conditional contact and resolved positive Bohr window; lower central-band TP",
-  "summary": "Physical Gauss-projected trace with gauge seam spatial RP/chessboard pays fixed local deletion ratio exp(CB), yielding actual thermal good-block joint excursion/potential concentration and exponential extensive conditional contact mixing at fixed positive physical period and delays fixed fractions. Exact raw two-pad K inserts all thermal common energies, zero Bohr plateau removed, retained conditional term controls dissipative inverse5 above 8/B up to physical Ω; exponentially small conditional error. Ambient exterior/seam means and ultra-soft near ties unpaid. Driven actual compact rotor arbitrary-exterior odd tunnel and full periodic E4=11P/119808 pressure monotonicity falsifiers. Actual lower central-band total positivity gives coupled pair injectivity k≤r+q, expanded whole V 35/48, combined 101/54 preserving all old R+V+U; separate literal91/48 not additive.",
-  "verification": "Root physical trace/chessboard/thermal excursion/no-mask extension and exact finite-period kernel independently audited by referee; 25 kernel diagnostics and explicit near-tie scaling. Actual Wilson quartic exact rational linked cancellation, center/adjacency geometry L4,6,8, driven forcing exact; internal only. Track B analytic Cauchy–Binet/compound PF and root 2,168 actual modular lower-band projection checks,3,125,088 exact cap/support cases, worker608,736,768 capacities; exact dimension integrals.",
+  "priority": "Actual thermal arc/ring contact, exact Gauss quotient path domination and true upward charged return; double-Jacobi mixed rank",
+  "summary": "Time-local physical deletion exp(CT) uniform period; free longer heat event trace-order proves sharp thermal plaquette/current/score/contact norms and exp native good-block counts all arcs. Actual gauge seam reconstructed from connected generic exterior graph; exact unordered two-copy signed ring-label contraction pays stationary conditional contact covariance κ^-2 N exp(−c min arc) after pads, no active seam endpoints, uniform B weighted debit. H_res=H−G/(48κ) positive heat, actual charged Gibbs weight ≤CN exp(−B/(16κ)); multiplicative rare quotient-path equivalence, one-sided positive Bohr upper. True angular stack removes ALL downward/near-common charged intermediates with resolved exponentially small weighted error; retained three midpoint terms uncut Taylor remainder polyκ δ^7 N→0. Ambient neutral covariance and ultrasoft external error unpaid. Paper II genuine double-Jacobi selected-image opposite-root29/72, combined79/36 preserves prior.",
+  "verification": "Root and two independent Track A proofs; exact physical RP/trace order/killed bridge/label ring/charge character/energy-swap and Laplace remainder audits; 110 exact signed ring correlations, SU2 heat tail and constants. Track B 170 exact unequal-spin actual top overlap ranks prime65521,381,626 exact cap checks, exact integrals; worker127 exact prime1009 and30,746,580 asymmetric pivot checks. Internal only.",
   "blockers": [
-    "Actual ambient retained physically normalized covariance including seam, ultra-soft ω<8/B, E_rest, limiting atom, vacuum full inverse fifth/common threshold/all-group continuum. Fixed-period fraction assumption and compatible spatial tiling; no uniform cooling.",
-    "Actual remaining mixed lower-output cross-root image coupling and disjoint13 H1, both manuscripts originality/readiness B."
+    "Actual ambient physically normalized exterior covariance/neutral far-upper signed returns and external ultrasoft; E_rest, stationary atom, complete inverse fifth/common threshold/all-group continuum. No uncut reverse thermal comparison.",
+    "Actual remaining third-root lower-output image coupling and disjoint13 H1; originality/readiness B."
   ],
-  "next_step": "Obtain actual interacting upper on retained normalized physical delay covariance (including seam, static curvature and kinetic histories) beyond Maxwell, and separate ultra-soft near ties; B actual mixed image/spillover.",
+  "next_step": "Use stationary original-period contact and genuine charged upward decomposition to obtain actual interacting neutral covariance/low-weight upper beyond Maxwell; no conditional approximation shortcut. Track B actual lower-output cross-root images.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0730/ACTUAL-PERIODIC-WILSON-QUARTIC-PRESSURE-SIGN-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0730/ACTUAL-PHYSICAL-THERMAL-TRACE-CHESSBOARD-CONDITIONAL-CONTACT.md",
-    "continuation/recovery/2026-12-30/0730/verify-low-central-tp-and-thermal.py",
-    "continuation/recovery/2026-12-30/0730/ACTUAL-DRIVEN-CONDITIONAL-ROTOR-ODD-TUNNEL-CONTROL.md",
-    "continuation/recovery/2026-12-30/0730/PAPER-II-LOWER-CENTRAL-BAND-TOTAL-POSITIVITY-CLOSURE.md",
-    "continuation/recovery/2026-12-30/0730/verify-low-central-tp-and-thermal.log",
-    "continuation/recovery/2026-12-30/0730/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0745/verify-ring-charge-double-jacobi.py",
+    "continuation/recovery/2026-12-30/0745/ACTUAL-THERMAL-GAUSS-HEAT-DECONVOLUTION-AND-UPWARD-CHARGED-RETURNS.md",
+    "continuation/recovery/2026-12-30/0745/PAPER-II-DOUBLE-JACOBI-OPPOSITE-ROOT-IMAGE-RANK.md",
+    "continuation/recovery/2026-12-30/0745/verify-ring-charge-double-jacobi.log",
+    "continuation/recovery/2026-12-30/0745/ACTUAL-THERMAL-LOCAL-ARC-TRACE-ORDER-AND-STATIONARY-RING-CONTACT.md",
+    "continuation/recovery/2026-12-30/0745/ROOT-VERIFICATION.md"
   ]
 }

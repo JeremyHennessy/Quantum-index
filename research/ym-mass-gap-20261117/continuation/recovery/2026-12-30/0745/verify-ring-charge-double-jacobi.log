@@ -1,0 +1,5 @@
+PASS 110 exact signed twisted-ring label correlations
+PASS SU2 charge heat-trace tail diagnostics, exact Casimir gap 8/(48κ)=1/(6κ)
+PASS 170 exact unequal-spin actual top embedding overlap ranks modulo 65521
+PASS 381626 exact source/target lowest interval endpoints and caps
+PASS exact enlarged opposite-root gain29/72, combined79/36
