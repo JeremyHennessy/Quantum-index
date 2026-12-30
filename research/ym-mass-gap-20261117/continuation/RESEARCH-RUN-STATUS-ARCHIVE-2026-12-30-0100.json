@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T01:00:42.879Z",
+  "finished_utc": "2026-12-30T01:08:04.488Z",
+  "base_commit": "515b2a90524b737e241c8f7f7f69c4189372fe07",
+  "disposition": "advance",
+  "priority": "D1 actual original-source infrared falsification on wrong coupling paths and cubic kinetic complement error; Paper I Feshbach priority",
+  "summary": "Genuine compact periodic Wilson at each fixed sufficiently large L: toron spread κEg→∞ from variable-metric IMS and IBP; actual log-coupling derivative plus m3(g)≤C_L(κ^-1Eg+κ^-2) forces limsup original signed inverse-fifth=∞, even below every fixed positive native cutoff. Tailored fast alternate diagonals have arbitrarily soft nonzero scalar overlap, though weights may disappear in the continuum. Separately actual compact open-box fixed-graph weighted harmonic limit and common superlog path give the ORDERED visible normalized Maxwell density 3E^4/(64π²)dE. Neither is prescribed coupling or periodic continuum gap disproof. Exact kinetic Feshbach complement with degree-two mixed Bohr source correction pays cubic error and inverse-fifth weighted squared sum uniformly to zero resolution at fixed clearance g per regulator and all common energies. Retained eigenproblem/source amplitude still unpaid. Primary Feshbach theorem comparison and identical spectrum/opposite signed marks counterexample.",
+  "verification": "Independent internal analytic referee and root reconstruction (fixed-chart variable-metric IMS, exact derivative and commutator, complete source normalization); 11,680 quaternion/commutator, 747 mixed-energy near-tie, 302 independent cubical Hodge, 750 separate tensor-mode, 5,130 exact rational Feshbach mark checks. No numerical compact vacuum simulation, external review, or originality certification.",
+  "blockers": [
+    "Prescribed periodic logarithmic coupling E_rest and low-frequency normalized source weight remain unpaid; fixed-L IMS constants and alternative fast/open paths cannot be transplanted.",
+    "Exact dressed Feshbach reduction still requires the growing actual common-energy retained spectrum and source metric; cubic approximation error is not retained amplitude or threshold. D2/E and both manuscript originality assessments remain open."
+  ],
+  "next_step": "Use the new actual periodic soft-source obstruction to rule out coupling-blind bounds, and attack prescribed physical-scale neutral dynamics via an actual Wilson estimate with quantified running-coupling dependence; use mixed-energy dressed source only when it reduces a genuine remaining spectral estimate. Avoid further fixed-L fast-diagonal refinements absent a log-path bridge.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0100/ACTUAL-KINETIC-COMPLEMENT-CUBIC-SOURCE-ERROR.md",
+    "continuation/recovery/2026-12-30/0100/ACTUAL-NEUTRAL-TORON-INVERSE-FIFTH-FAST-DIAGONAL.md",
+    "continuation/recovery/2026-12-30/0100/ACTUAL-OPEN-WILSON-FAST-DIAGONAL-MAXWELL-SOURCE.md",
+    "continuation/recovery/2026-12-30/0100/PAPER-I-FESHBACH-EXACT-MARKED-SOURCE-COMPARISON.md",
+    "continuation/recovery/2026-12-30/0100/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.log",
+    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.py",
+    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.log",
+    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.py",
+    "continuation/recovery/2026-12-30/0100/verify-open-hodge.log",
+    "continuation/recovery/2026-12-30/0100/verify-open-hodge.py",
+    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.log",
+    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.py",
+    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.log",
+    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.py"
+  ]
+}

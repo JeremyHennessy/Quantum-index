@@ -1,32 +1,28 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T01:00:42.879Z",
-  "finished_utc": "2026-12-30T01:08:04.488Z",
-  "base_commit": "515b2a90524b737e241c8f7f7f69c4189372fe07",
+  "started_utc": "2026-12-30T01:15:25.294Z",
+  "finished_utc": "2026-12-30T01:22:37.520Z",
+  "base_commit": "25b07950959c08bd65d1fb012f09bc30a8b1dfa9",
   "disposition": "advance",
-  "priority": "D1 actual original-source infrared falsification on wrong coupling paths and cubic kinetic complement error; Paper I Feshbach priority",
-  "summary": "Genuine compact periodic Wilson at each fixed sufficiently large L: toron spread κEg→∞ from variable-metric IMS and IBP; actual log-coupling derivative plus m3(g)≤C_L(κ^-1Eg+κ^-2) forces limsup original signed inverse-fifth=∞, even below every fixed positive native cutoff. Tailored fast alternate diagonals have arbitrarily soft nonzero scalar overlap, though weights may disappear in the continuum. Separately actual compact open-box fixed-graph weighted harmonic limit and common superlog path give the ORDERED visible normalized Maxwell density 3E^4/(64π²)dE. Neither is prescribed coupling or periodic continuum gap disproof. Exact kinetic Feshbach complement with degree-two mixed Bohr source correction pays cubic error and inverse-fifth weighted squared sum uniformly to zero resolution at fixed clearance g per regulator and all common energies. Retained eigenproblem/source amplitude still unpaid. Primary Feshbach theorem comparison and identical spectrum/opposite signed marks counterexample.",
-  "verification": "Independent internal analytic referee and root reconstruction (fixed-chart variable-metric IMS, exact derivative and commutator, complete source normalization); 11,680 quaternion/commutator, 747 mixed-energy near-tie, 302 independent cubical Hodge, 750 separate tensor-mode, 5,130 exact rational Feshbach mark checks. No numerical compact vacuum simulation, external review, or originality certification.",
+  "priority": "B/C and D1 actual prescribed-logarithmic collective raw holonomy Haar/low-source suppression; source-weighted charged detour; Paper I finite-period GEVP comparison",
+  "summary": "Actual Wilson time-dependent killed link bridges have midpoint Fisher≤18κ at native unit halfwidth uniformly all exterior histories/endpoints. All-irrep Casimir contraction gives conditional Haar TV≤Cκ^.75e^-cP/κ for simple raw macroscopic loops, joint conditional law for 3L² disjoint coordinate windings, physical Gauss-projected thermal twist seam included. At κ~log L actual bare torons tend to product Haar (Eg→9/4, not fixed-L fast central concentration), polynomially normalized low spectral weight and original complete signed-source cross/two-endpoint marked error vanish superpolynomially; actual raw edge-disjoint coarse graph loses positive-time covariance, not stochastically continuous. Genuine local conditional scalar innovation persists. Actual vacuum source-weighted auxiliary independent adjoint detours likewise contract, shared neutral tensor survives; global coupling transport fidelity obstruction from joint pressure. Paper I vacuum GEVP/known finite-period cosh cannot imply complete original-period inverse fifth. Original scalar autocovariance, retained neutral and renormalized maps unpaid.",
+  "verification": "Two independent internal analytic reconstructions of Bochner barrier, path conditioning, all-irrep Casimir, product TV/KL tower, true Gauss-projected twisted seam, fixed-physical normalization, and positive spectral/cross distinction. Root 4,001 actual plaquette/loop geometry, Casimir, barrier and Plancherel checks; 4,803 independent detour matrix/Gram/singlet checks; 8,751 finite-period arithmetic/near-tie checks. Primary Simon–Yaffe publisher abstract, Hamilton, Blossier and Irges–Knechtli credited. No numerical Wilson vacuum simulation or external review.",
   "blockers": [
-    "Prescribed periodic logarithmic coupling E_rest and low-frequency normalized source weight remain unpaid; fixed-L IMS constants and alternative fast/open paths cannot be transplanted.",
-    "Exact dressed Feshbach reduction still requires the growing actual common-energy retained spectrum and source metric; cubic approximation error is not retained amplitude or threshold. D2/E and both manuscript originality assessments remain open."
+    "Raw loop/straight-holonomy product Haar does NOT control coherent renormalized neutral scalar networks, full original autocovariance or inverse fifth. Exponentially weak spectral lines can still dominate inverse-frequency moments; conditional means in shared histories survive.",
+    "Original physical normalization for nonlinear adaptive/smeared multi-scale observables and complete neutral propagation remain open. Exact fixed additive running shift comparison, E_rest, D2/E and worldwide manuscript originality not established."
   ],
-  "next_step": "Use the new actual periodic soft-source obstruction to rule out coupling-blind bounds, and attack prescribed physical-scale neutral dynamics via an actual Wilson estimate with quantified running-coupling dependence; use mixed-energy dressed source only when it reduces a genuine remaining spectral estimate. Avoid further fixed-L fast-diagonal refinements absent a log-path bridge.",
+  "next_step": "The actual log path now excludes unrenormalized raw long-loop coarse blocking and shared-history-blind color mixing. Pursue an actual renormalized/short-loop or nonlinear smearing construction with source-relative neutral coupling, or a noncircular dynamical estimate on the shared gauge-singlet sector; explicitly preserve both original scalar endpoints and conditioned exterior means. Do not optimize raw perimeter rates or independent detour contraction.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0100/ACTUAL-KINETIC-COMPLEMENT-CUBIC-SOURCE-ERROR.md",
-    "continuation/recovery/2026-12-30/0100/ACTUAL-NEUTRAL-TORON-INVERSE-FIFTH-FAST-DIAGONAL.md",
-    "continuation/recovery/2026-12-30/0100/ACTUAL-OPEN-WILSON-FAST-DIAGONAL-MAXWELL-SOURCE.md",
-    "continuation/recovery/2026-12-30/0100/PAPER-I-FESHBACH-EXACT-MARKED-SOURCE-COMPARISON.md",
-    "continuation/recovery/2026-12-30/0100/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.log",
-    "continuation/recovery/2026-12-30/0100/verify-feshbach-mark.py",
-    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.log",
-    "continuation/recovery/2026-12-30/0100/verify-kinetic-complement.py",
-    "continuation/recovery/2026-12-30/0100/verify-open-hodge.log",
-    "continuation/recovery/2026-12-30/0100/verify-open-hodge.py",
-    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.log",
-    "continuation/recovery/2026-12-30/0100/verify-open-wilson-fast-diagonal-maxwell.py",
-    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.log",
-    "continuation/recovery/2026-12-30/0100/verify-toron-geometry.py"
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-COUPLING-VACUUM-FIDELITY-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-PATH-RAW-COLLECTIVE-HOLONOMY-HAAR.md",
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-PATH-SOURCE-WEIGHTED-ADJOINT-DETOUR-CONTRACTION.md",
+    "continuation/recovery/2026-12-30/0115/PAPER-I-GEVP-AND-ORIGINAL-PERIOD-NEAR-TIE-COMPARISON.md",
+    "continuation/recovery/2026-12-30/0115/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0115/verify-detour-and-source.log",
+    "continuation/recovery/2026-12-30/0115/verify-detour-and-source.py",
+    "continuation/recovery/2026-12-30/0115/verify-gevp-period.log",
+    "continuation/recovery/2026-12-30/0115/verify-gevp-period.py",
+    "continuation/recovery/2026-12-30/0115/verify-winding-fisher.log",
+    "continuation/recovery/2026-12-30/0115/verify-winding-fisher.py"
   ]
 }
