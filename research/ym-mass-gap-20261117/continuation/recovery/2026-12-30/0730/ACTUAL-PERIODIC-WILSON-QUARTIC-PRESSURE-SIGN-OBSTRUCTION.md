@@ -1,0 +1,15 @@
+# Actual periodic Wilson strong-electric quartic pressure coefficient reverses a proposed complete-monotonicity sign
+2026-12-30 07:30 UTC. Independent Track A derivation, root exact linked coefficient audit. Genuine full periodic compact lattice, not previous isolated rotor/quartic comparator. Distinct from earlier pair energy decomposition; not a statement about prescribed logarithmic weak-coupling path.
+
+Let T0=−Δ_round/2, A=Σ_p a_p with a_p=Re tr U_p/2, P=#plaquettes=3N, H_g=T0+g(P−A), g=κ² after multiplying original H by κ. Nondegenerate periodic even L≥4 (take L≥6 to avoid any short-torus ambiguity). Unique constant unperturbed ground gauge invariant, gap at fixed regulator. Bounded perturbation analytic near g=0 by ordinary isolated eigenvalue perturbation. Assign center link signs ζ_x,1=1, ζ_x,2=(−1)^x1, ζ_x,3=(−1)^(x1+x2); periodic even L and every plaquette sign flipped. T0 invariant, W=P−A→P+A=2P−W. Thus E(−g)=E(g)−2gP, E(g)−gP even. Haar a_p mean0, norm²1/4, distinct plaquettes orthogonal parity, T0 a_p=6 a_p. R=T0^-1 off vacuum. E2=−P/24. Exact Rayleigh fourth coefficient for −A:
+ E4=−〈A R A R A R A〉+〈A R A〉〈A R² A〉=−〈(A²)_c,R(A²)_c〉/36+P²/3456.
+Root checked recursion and both off-vacuum projections. No ground positivity alone gives a higher sign.
+
+Decompose A² into same-face and pair terms. Distinct unordered pair parity supports differ: symmetric difference ≤4 faces could not be a closed mod2 2-cycle because each of the four edges of any selected face must be shared with a different other selected face (distinct nondegenerate unit faces share ≤one edge), requiring at least five faces. All even same-face adjoint terms orthogonal by a unique nontrivial-adjoint link. For a_p²−1/4=χ_1(U_p)/4, norm²1/16 and T0 energy16. Non-edge-sharing pair a_p a_q norm²1/16 energy12 (eight fundamental links). Edge sharing pair: integrate shared fundamental×fundamental irrep. Singlet component =χ_(1/2)(joined six-link loop)/8 =a_join/4, norm²1/64 energy9, triplet norm²3/64 energy13 (six fundamental links energy9 plus shared adjoint4). Each link incident four plaquettes, choose6; exactly6P unordered adjacent pairs, no multiplicity duplicates. Pair coefficient in A² is2, squared4. Hence
+ 〈(A²)_c,R(A²)_c〉 =
+ P/256 + 4 binom(P,2)/(16·12)
+   + 4(6P)(1/(64·9)+3/(64·13)−1/(16·12))
+ = P²/96 + P(−1/96+1/256+1/312).
+Disconnected P² cancels exactly in E4. Thus
+ **E(g)=gP−(P/24)g²+(11P/119808)g⁴+O(g⁶)** at fixed regulator (even lattice).
+In particular **E''''(0)=11P/4992>0** and χ(g)=−E''(g)/2 (actual inverse-first magnetic susceptibility) has χ''(0)=−11P/9984<0. Genuine positive compact Wilson transfer and ground concavity DO NOT imply complete monotonicity (of E' or χ) in linear g. This is an actual source-specific sign falsifier, not just abstract spectral pressure; positivity cannot upgrade coupling-averaged good susceptibility to pointwise prescribed coupling by this shortcut. Does not exclude special large-g or other parameter sign estimates. No claim about weak-coupling convergence, actual physical scalar gap or novelty. Exact rational arithmetic and independent Rayleigh coefficient recursion replayed by root.

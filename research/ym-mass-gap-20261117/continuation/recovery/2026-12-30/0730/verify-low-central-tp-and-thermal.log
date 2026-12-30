@@ -1,0 +1,13 @@
+PASS 2168 actual finite coupled lower-band and restricted anchor projections modulo 1009
+PASS 3125088 exact lower-band cap/support checks (both broad and literal)
+PASS exact dimension integrals 35/48, 101/54, 91/48 separate
+PASS exact actual Wilson quartic disconnected cancellation
+PASS 25 thermal resolved positive-kernel lower diagnostics
+near tie 0.01 plateau difference 1.248699239110973e-07 inverse5 49958.37495787997
+near tie 0.001 plateau difference 1.2499869792903517e-11 inverse5 4999958.333749996
+near tie 0.0001 plateau difference 1.2499998691684055e-15 inverse5 499999958.33333755
+near tie 1e-05 plateau difference 1.250000103425464e-19 inverse5 49999999958.33333
+PASS lattice 4 faces 192 adjacent pairs 1152 center flips and unique shared-edge geometry
+PASS lattice 6 faces 648 adjacent pairs 3888 center flips and unique shared-edge geometry
+PASS lattice 8 faces 1536 adjacent pairs 9216 center flips and unique shared-edge geometry
+PASS exact driven rotor forcing covariance
