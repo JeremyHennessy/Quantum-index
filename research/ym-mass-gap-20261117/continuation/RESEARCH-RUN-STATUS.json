@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T08:30:56.329Z",
-  "finished_utc": "2026-12-30T08:39:04.481Z",
-  "base_commit": "3f1c1e76746a23f54b74f736afb9bf31e28724d8",
+  "started_utc": "2026-12-30T08:45:51.367Z",
+  "finished_utc": "2026-12-30T08:55:35.604Z",
+  "base_commit": "65a0d883f1fa97ceff59a889629afdd4731fa2be",
   "disposition": "advance",
-  "priority": "Actual source-weighted spacetime exceptional deletion, integrated private-well balance, cold collective obstruction, signed higher jet",
-  "summary": "Actual original projected Wilson multiarc chessboard and positive event-kernel bounds control arbitrary moving thermal bad spacetime clusters; normalized all-link retained/source mask pays large-cluster influence at fixed physical volume/delay and resolved fixed period. Actual private-boundary instantaneous well near-tie probability ≤C ε/√κ; time-ordered integrated well log-balance ≤Cε on coherent tube, not multiple independent global balances. Persistent hot tunnel paths paid; cold coherent physical-time local retained compact contact modulation Oκ^-1 survives η=0 and thermally good exterior, so stochastic neutral covariance remains. Paper II actual centered even higher-jet negative signed four-cycle all A≥6 rules out nonnegative diagonal gauge, no rank loss.",
-  "verification": "Independent two Track A derivations/referee, root multiarc Schatten/chessboard and source Lp check; Fisher-sliced anti-concentration and endpoint-fixed score IBP; cold relative kernel and force audit. Root exact BigInt 125 ordinary +123 centered Fischer matrices, 8,167 multiarc exponent cases, 7 lattice animal counts, 4,096 rational bound checks and 7 cold coefficient checkpoints. Internal only.",
+  "priority": "Both-parts retained signed source, exact full incidence spectral factor and actual cold local fluctuation; raw fixed-shift PF",
+  "summary": "Actual both magnetic and kinetic local conditional source preserves original full thermal physical-delay response with finite-stencil exp error. Full-incidence 4V−T=5V−H has exact unequal-energy factor5/2 vs J; radial virial identities cancel oscillator only up to fixed-frame derivative, moving exterior work and Oκ^-1 local residual. Actual cold harmonic signed quadratic budgets strictly positive with private-edge local variance, limited growing native supports. Complete deterministic cold homogeneous source modulation survives both projections; true time-dependent unaligned product shifts have exact full signed mean cost (joint Gibbs entropy root deduction), no ambient probability conclusion. Paper II actual raw sign-separable fixed-shift parity PF rank fully injective s≤2r−3 and max, intermediate rank deficits≤1,2.",
+  "verification": "Two worker/referee checks incl full signed projection and exact conditional freeze, root radial form and global spectral factor; actual pressure+local L²/conditional Gaussian positivity. Exact root 8,614 nonempty parity matrices mod1009, 8,561 full ranks, 25,846 structural interval constraints, 128 quaternion checks. Internal only.",
   "blockers": [
-    "Cold actual ambient physically normalized neutral/exterior mean covariance; E_rest, uncut thermal ultra-soft, inverse fifth and common threshold/all-group continuum.",
-    "Full signed higher jet/leaf coupling, disjoint13 H1, originality/readiness B."
+    "Actual normalized stochastic cold neutral connected covariance and moving-frame exterior work, E_rest, limiting atom, thermal ultra-soft, inverse fifth/common threshold/all groups.",
+    "Mixed source jet orders/leaf quotient, disjoint13 H1/full rank, originality/readiness B."
   ],
-  "next_step": "Actual ordinary cold collective signed source covariance and stochastic cancellation; stop optimizing already paid hot rare clusters. Paper II sign-sensitive actual coupled jet rank.",
+  "next_step": "Actual signed retained staple dispersion + moving exterior work physical covariance beyond local harmonic limit; investigate mixed raw fixed-shift PF filtration on complete leaf quotient.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0830/ACTUAL-WILSON-SPACETIME-BAD-CLUSTERS-AND-NORMALIZED-SOURCE-DELETION.md",
-    "continuation/recovery/2026-12-30/0830/ACTUAL-PRIVATE-WELL-RESONANCE-AND-INTEGRATED-BALANCE-ANTI-CONCENTRATION.md",
-    "continuation/recovery/2026-12-30/0830/ACTUAL-COLD-PHYSICAL-TIME-COMPACT-CONTACT-MODULATION.md",
-    "continuation/recovery/2026-12-30/0830/PAPER-II-CENTERED-HIGHER-ROOT-JET-SIGNED-CYCLE-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0830/verify-spacetime-resonance-and-centered-jet.js",
-    "continuation/recovery/2026-12-30/0830/verify-spacetime-resonance-and-centered-jet.log",
-    "continuation/recovery/2026-12-30/0830/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0845/ACTUAL-BOTH-PARTS-RETAINED-SIGNED-SOURCE-AND-COLD-COHERENT-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0845/ACTUAL-FULL-INCIDENCE-SPECTRAL-FACTOR-RADIAL-VIRIAL-AND-TYPICAL-FLUCTUATION.md",
+    "continuation/recovery/2026-12-30/0845/ACTUAL-DETERMINISTIC-PATH-ISOMETRY-INTEGRATED-SIGNED-RESPONSE.md",
+    "continuation/recovery/2026-12-30/0845/PAPER-II-CENTERED-FIXED-SHIFT-RAW-PARITY-PF-RANK.md",
+    "continuation/recovery/2026-12-30/0845/verify-incidence-quaternion-and-pf.js",
+    "continuation/recovery/2026-12-30/0845/verify-incidence-quaternion-and-pf.log",
+    "continuation/recovery/2026-12-30/0845/ROOT-VERIFICATION.md"
   ]
 }
