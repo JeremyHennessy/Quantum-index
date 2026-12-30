@@ -1,0 +1,9 @@
+PASS 1053640 all-residue analytic capacity checks q16..512
+16 337 478
+32 1412 1666
+64 5676 6154
+128 22652 23578
+256 90396 92218
+512 361052 364666
+1024 1443036 1450234
+PASS 117862 direct extreme-transvectant entry/triangular minor checks

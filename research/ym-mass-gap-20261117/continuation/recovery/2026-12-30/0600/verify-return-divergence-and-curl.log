@@ -1,0 +1,2 @@
+PASS 188 exact return-series, physical gradient polar, scaling and compact curl coefficients
+spectral strong-electric difference f(9)-f(13)= 127/82134
