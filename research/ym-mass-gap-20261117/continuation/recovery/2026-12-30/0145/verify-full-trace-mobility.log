@@ -1,0 +1,9 @@
+L 3 kappa 8.0 same trace mobility per site [np.float64(43.88225099255868), np.float64(57.94112549377176)]
+L 3 kappa 32.0 same trace mobility per site [np.float64(27.94112550696982), np.float64(68.29922048505217)]
+L 3 kappa 128.0 same trace mobility per site [np.float64(15.470562744523917), np.float64(71.06546455287298)]
+L 3 kappa 1024.0 same trace mobility per site [np.float64(5.812499997344438), np.float64(71.88285838825864)]
+L 4 kappa 8.0 same trace mobility per site [np.float64(43.88225099255868), np.float64(57.94112549377176)]
+L 4 kappa 32.0 same trace mobility per site [np.float64(27.94112550696982), np.float64(68.29922048505217)]
+L 4 kappa 128.0 same trace mobility per site [np.float64(15.470562744523917), np.float64(71.06546455287298)]
+L 4 kappa 1024.0 same trace mobility per site [np.float64(5.812499997344438), np.float64(71.88285838825864)]
+PASS 2208 actual quaternion plaquette and single-link gradient checks; constructed fields not Wilson probability
