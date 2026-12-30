@@ -1,0 +1,29 @@
+exact binary apolar rank diagnostics 992
+independent triple highest-weight multiplicity checks 2027
+all residue exact maximum-anchor dimension checks 3944 minimum positive deficit by residue {0: 447, 1: 403, 2: 385, 3: 328, 4: 300, 5: 230, 6: 192, 7: 109}
+q=8 h=0: S=538, T=91, S_local=538, local excess=447, ratio=6.98437500
+q=16 h=0: S=2166, T=723, S_local=1912, local excess=1189, ratio=4.64453125
+q=64 h=0: S=34782, T=17283, S_local=27292, local excess=10009, ratio=2.44360352
+q=256 h=0: S=556926, T=302403, S_local=422572, local excess=120169, ratio=1.83363342
+q=500 h=0: S=2124748, T=1170067, S_local=1603105, local excess=433038, ratio=1.73215200
+top quarter q=16 h=0: S=9080 T=3945 excess=5135 excess/q³=1.25366211
+top quarter q=16 h=3: S=8790 T=5270 excess=3520 excess/q³=0.85937500
+top quarter q=16 h=7: S=8535 T=7290 excess=1245 excess/q³=0.30395508
+top quarter q=32 h=0: S=60420 T=36780 excess=23640 excess/q³=0.72143555
+top quarter q=32 h=3: S=59196 T=41970 excess=17226 excess/q³=0.52569580
+top quarter q=32 h=7: S=58233 T=49230 excess=9003 excess/q³=0.27474976
+top quarter q=64 h=0: S=436764 T=312492 excess=124272 excess/q³=0.47406006
+top quarter q=64 h=3: S=431800 T=332618 excess=99182 excess/q³=0.37834930
+top quarter q=64 h=7: S=428077 T=359958 excess=68119 excess/q³=0.25985336
+top quarter q=128 h=0: S=3312716 T=2564268 excess=748448 excess/q³=0.35688782
+top quarter q=128 h=3: S=3292784 T=2643066 excess=649718 excess/q³=0.30980968
+top quarter q=128 h=7: S=3278165 T=2748966 excess=529199 excess/q³=0.25234175
+top quarter q=256 h=0: S=25786540 T=20750508 excess=5036032 excess/q³=0.30017090
+top quarter q=256 h=3: S=25706720 T=21061850 excess=4644870 excess/q³=0.27685583
+top quarter q=256 h=7: S=25648805 T=21478470 excess=4170335 excess/q³=0.24857134
+top quarter q=512 h=0: S=203452780 T=166903980 excess=36548800 excess/q³=0.27230978
+top quarter q=512 h=3: S=203133376 T=168141210 excess=34992166 excess/q³=0.26071195
+top quarter q=512 h=7: S=202902853 T=169793670 excess=33109183 excess/q³=0.24668264
+top quarter q=1024 h=0: S=1616306924 T=1338736812 excess=277570112 excess/q³=0.25850731
+top quarter q=1024 h=3: S=1615029120 T=1343669018 excess=271360102 excess/q³=0.25272379
+top quarter q=1024 h=7: S=1614109317 T=1350250758 excess=263858559 excess/q³=0.24573743

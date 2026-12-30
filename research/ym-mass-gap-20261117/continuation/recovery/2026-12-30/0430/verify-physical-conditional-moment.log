@@ -1,0 +1,9 @@
+exact true marginal, averaged conditional covariance and Holder checks: 300
+exact physical time-moment scaling checks: 96
+L=256, physical R=32, massless moment=0.0010276329 (80), gapped=0.0005298334 (57)
+L=512, physical R=64, massless moment=0.0015102914 (514), gapped=0.0005203284 (437)
+L=1024, physical R=128, massless moment=0.0020755818 (4384), gapped=0.0005146883 (3407)
+L=2048, physical R=256, massless moment=0.0026275187 (35512), gapped=0.0005143160 (27201)
+L=4096, physical R=512, massless moment=0.0031753908 (283240), gapped=0.0005148994 (218239)
+L=8192, physical R=1024, massless moment=0.0037242099 (2267170), gapped=0.0005148367 (1745373)
+exact OU stationary spectral and projection angle identities: 99

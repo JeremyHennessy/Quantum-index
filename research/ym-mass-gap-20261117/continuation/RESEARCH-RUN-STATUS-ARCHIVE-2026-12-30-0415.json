@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T04:15:02.719Z",
+  "finished_utc": "2026-12-30T04:26:10.504Z",
+  "base_commit": "7729003e2104896608725ebac4234ec73be8ebd3",
+  "disposition": "advance",
+  "priority": "Actual first complete conditional mixed covariance paid at physical time; relative staple effective stiffness; eventual all-residue disjoint13 local weighted lift",
+  "summary": "Actual ground FK local additive tilt + stopped path martingale + conditioned no-intermediate-mask coupling yields Cκ²N e^-cT bound on mixed covariance of COMPLETE homogeneous magnetic scalar given all exterior histories and actual boundary configs on noncofacial matching. Signed vacuum physical factor gives Cκ² a^-5 e^-cτ/a, supermesh, without ambient gap; retained conditional means still unpaid. Exact conditional effective staple action common finite rotation cancellation leaves switching cost; relative mean dressed stiffness positive for native T=oκ, charged frequency bound identifies unpaid physical low Schur frequencies. Paper II disjoint13 weighted triple-ideal SHEAF membership now eventual for every residue h0..7, full limiting ranks h0..3 and earlier h4..7 via analytic convergence/Artinian annihilation. Global coupled H¹ compatibility remains, same high-anchor exclusion extends all residues.",
+  "verification": "Independent internal derivations, root 300 finite rotation/Loewner algebra checks, 2,351 bridge coupling/relative predictor diagnostics, independently exact p1013 six unsplit and 12 reflection-split limiting full ranks h0..3, p1009 separate worker; 1,480,560 exact root all-residue CG intervals plus 2,882,496 worker cases. No continuum simulation/external review.",
+  "blockers": [
+    "Actual ambient covariance of full retained exterior and boundary means on physical time, E_rest, inverse fifth, stationary atom, dense physical common threshold and all-group continuum remain open. Conditional mixing not ambient.",
+    "Actual coupled global central normalization all disjoint13 h residues, common eventual cutoff q0 not computed, adjacent omitted triangle detector-image constraints; originality/readiness unresolved."
+  ],
+  "next_step": "Attack actual interacting retained conditional full means at physical separation, not conditional first term again; seek low physical-frequency relative Schur suppression. Track B global coupled H1 compatibility, no more local residue rank census.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0415/ACTUAL-CONDITIONAL-STAPLE-ACTION-FINITE-ROTATION-AND-FISHER-HESSIAN.md",
+    "continuation/recovery/2026-12-30/0415/ACTUAL-EXTERIOR-CONDITIONAL-MIXED-COVARIANCE-PHYSICAL-TIME.md",
+    "continuation/recovery/2026-12-30/0415/PAPER-II-DISJOINT-ALL-RESIDUES-EVENTUAL-WEIGHTED-LOCAL-LIFT.md",
+    "continuation/recovery/2026-12-30/0415/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0415/verify-all-residue-global-band.log",
+    "continuation/recovery/2026-12-30/0415/verify-all-residue-global-band.py",
+    "continuation/recovery/2026-12-30/0415/verify-conditional-coupling.log",
+    "continuation/recovery/2026-12-30/0415/verify-conditional-coupling.py",
+    "continuation/recovery/2026-12-30/0415/verify-staple-action-finite-rotation.log",
+    "continuation/recovery/2026-12-30/0415/verify-staple-action-finite-rotation.py",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-high.log",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-high.py",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-reflection.log",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-reflection.py"
+  ]
+}
