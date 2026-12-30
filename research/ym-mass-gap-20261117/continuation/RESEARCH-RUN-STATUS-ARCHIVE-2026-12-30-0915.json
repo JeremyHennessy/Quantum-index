@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T09:15:36.797Z",
+  "finished_utc": "2026-12-30T09:24:10.286Z",
+  "base_commit": "a8b4e49539cd90dd2550b1524c01bafdb69c7a94",
+  "disposition": "advance",
+  "priority": "Actual compact residual native low-frequency pressure; weighted vacuum leakage; thermal conserved Ward; actual mixed jet slices",
+  "summary": "Actual compact Rtilde signed variable-metric tilt preserves harmonic density (open cube lower and Gaussian upper), genuine positive local block finite Trotter chessboard + noncommutative trace Cauchy yields vanishing resolved native inverse1/low mass for local and slowly growing supports. Actual vacuum weighted derivative leakage inverse1 κ^-1, norm low δ κ^-1√δ separated from true score multiplication; thermal common ties not covered. Local energy current gradient fsum/nonzero Matsubara and conditional thermodynamic susceptibility warning. Exact gauge-compatible finite-range dilation cannot see low transverse long modes. Paper II genuine mixed raw jet fixed-(i,A) PF slice rank, actual full raw 3×3 mixed ratio order obstruction; actual quotient still needed.",
+  "verification": "Independent referee metric tilt/form and boundary/trace checks, root pressure and spectral Duhamel, worker vacuum derivative and gauge principal symbol. Exact root 17,910 factor checks, 585 tilt inequalities,46 difference-kernel checks, 3×3 exact ordering and 9×9 mod1009 determinant787. Internal only.",
+  "blockers": [
+    "Physically normalized actual main mismatch/mixed-electric and residual low source; score multiplication, uncut inverse fifth, E_rest, limiting atom/common gap/all groups.",
+    "Target leaf quotient + coupled central-coordinate rank and originality B."
+  ],
+  "next_step": "Actual MAIN interacting neutral low-response, source-weighted physical scale beyond local R; use exact score/current identities without unproved cancellation. Paper II quotient-compatible mixed rank.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0915/ACTUAL-VARIABLE-METRIC-RESIDUAL-PRESSURE-RESOLVED-NATIVE-LOW-WEIGHT.md",
+    "continuation/recovery/2026-12-30/0915/ACTUAL-VACUUM-RESIDUAL-DERIVATIVE-THERMAL-ENERGY-WARD-AND-LOCAL-VIRIAL-NOGO.md",
+    "continuation/recovery/2026-12-30/0915/PAPER-II-FIXED-COORDINATE-MIXED-JET-PF-AND-TWO-DIMENSIONAL-TN-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0915/verify-variable-tilt-ward-and-mixed-pf.js",
+    "continuation/recovery/2026-12-30/0915/verify-variable-tilt-ward-and-mixed-pf.log",
+    "continuation/recovery/2026-12-30/0915/ROOT-VERIFICATION.md"
+  ]
+}
