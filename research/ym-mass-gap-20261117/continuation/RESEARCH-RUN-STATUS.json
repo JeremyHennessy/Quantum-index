@@ -1,25 +1,30 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T05:29:44.172Z",
-  "finished_utc": "2026-12-30T05:40:55.072Z",
-  "base_commit": "57d3321b8d7d5af812535c908499b03b1d3130e9",
+  "started_utc": "2026-12-30T05:45:00Z",
+  "finished_utc": "2026-12-30T05:53:41.188Z",
+  "base_commit": "3116509ceb6f7c89a53bd4ec2505edc3d4298000",
   "disposition": "advance",
-  "priority": "Actual covariant leakage complement, uncut inverse-fifth approximation error and actual full mixed near-root filtered injectivity",
-  "summary": "Gauge-stripped actual charged complement D_Q≥11/(14κ), shifted A≥9/(7κ), exact magnetic-force Sylvester, inverse-third charged Schur budget and rank-free intermediate native annulus. Five-term neutral force-resolvent source expansion has uncut low-physical inverse-fifth NORM remainder O(aκ⁴) on native (0,aΩ] at fixed physical volume, no lower endpoint cutoff; finite terms unpaid. Actual physical-low-state weighted Hess deterministic O(1+κδ), posterior Jacobian mean-square and local-time trace improvement ordinary δ=a from sqrtκ a^-1 to κ^1/6 a^-2/3, still inadequate. Paper II actual full mixed detector injective on all-three near-root depth floor(q/2)-3 via collision and irreducible Jacobi low-spin projection; stronger one/two-root depths; closed actual quotient 17q³/16+O(q²), complementary 55q³/16+O(q²), not kernel size or full13.",
-  "verification": "Independent internal derivations; root 216 exact Sylvester/unresolved inverse-weight checks, 1339 rational exponent calculations and C/J/curl/star incidence signs. Root 91,681,408 exact Jacobi capacities,63,261,076 unequal-root cap checks,724,296 two-root survivor/minor cases,15 exact recurrence Vandermondes; worker 75,374,720 and51,982,504 plus360 recurrence probes. Analytic full mixed sector proof and dimension integrals, not finite extrapolation. No external review or continuum simulation.",
+  "priority": "D1/C actual Hermitian midpoint neutral force-return f-sum and Paper II normalized complementary detector",
+  "summary": "Exact actual Hermitian midpoint charged-force operator in local auxiliary link extension; neutral LR Gaussian positive f-sum bounds m1 by CNκ^(2k+6), arbitrary deterministic profile norm. Fourth-power O6 actual amplitude contributes O(aκ^10) to uncut physical inverse-fifth norm, balanced series remainder O(a²κ^5); only O2+D²O4/4 remain. Actual uncentered O4 sandwich cN/κ to CN on entire low physical band; centered susceptibility unpaid. Exact two-channel comparator has zero O2 pole but divergent O4 inverse-fifth. Paper II fully normalized coupled binary detector with transfer-dependent t!/(s!)² correction and determinant signs: h6 q2..5 complete local automatic projected parity bands full column rank at two primes; not all-grade or full13.",
+  "verification": "Three internal mathematical derivations, independent root Gaussian f-sum and worker double-commutator f-sum, referee verified embedding/physical normalization; 380 exact/small Hermitian checks, 235 exact comparator checks, primary LR source credited. Root 411 direct central monomial and 360 direct symbol extraction identities, independently reconstructed and corrected mixed matrices, 12 full rank cases each at primes 1009 and 1013; explicit finite scope. No external review.",
   "blockers": [
-    "Original neutral source finite force-resolvent amplitudes, actual ambient E_rest/full inverse fifth and stationary atom, common thermal near-ties, dense common threshold and all-group existence open.",
-    "Adjacent13 complementary true quotient and disjoint13 coupled global H1 open; no novelty/readiness upgrade."
+    "Actual interacting low-frequency centered O2 and midpoint Schur energy-derivative O4 susceptibility/cross-cancellation; physical E_rest/full inverse fifth, stationary atom, thermal common-energy near ties, dense common threshold/all-group existence remain open.",
+    "Paper II structural complementary all-grade rank and disjoint13 coupled H1 unresolved; originality/readiness B."
   ],
-  "next_step": "Actual physical low spectral weight of finite charged-force return terms (uncut approximation remainder paid) or genuine weighted neutral mechanism. Track B complementary actual global origin torsion outside near-root closed sector.",
+  "next_step": "Bound actual two Hermitian retained source amplitudes/interference at physical low frequency, especially O4 inverse-first susceptibility; do not further approximate already-paid higher coefficients. Track B actual normalized coupled matrix structural rank or obstruction.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0530/ACTUAL-COVARIANT-LEAKAGE-COMPLEMENT-AND-UNCUT-INVERSE-FIFTH-EXPANSION.md",
-    "continuation/recovery/2026-12-30/0530/ACTUAL-LOW-STATE-HESSIAN-AND-ADAPTIVE-POSTERIOR-TRACE-BOUND.md",
-    "continuation/recovery/2026-12-30/0530/PAPER-II-FULL-MIXED-NEAR-ROOT-FILTER-INJECTIVITY.md",
-    "continuation/recovery/2026-12-30/0530/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0530/verify-covariant-complement-and-adaptive-trace.log",
-    "continuation/recovery/2026-12-30/0530/verify-covariant-complement-and-adaptive-trace.py",
-    "continuation/recovery/2026-12-30/0530/verify-near-root-mixed-injection.log",
-    "continuation/recovery/2026-12-30/0530/verify-near-root-mixed-injection.py"
+    "continuation/recovery/2026-12-30/0545/ACTUAL-HERMITIAN-MIDPOINT-FORCE-RETURN-NEUTRAL-FSUM.md",
+    "continuation/recovery/2026-12-30/0545/MIDPOINT-SECOND-RETURN-NECESSITY-CONTROL.md",
+    "continuation/recovery/2026-12-30/0545/PAPER-II-COMPLEMENTARY-MIXED-DETECTOR-EXACT-COEFFICIENT-RANK.md",
+    "continuation/recovery/2026-12-30/0545/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0545/replay-mixed-complement-1013.log",
+    "continuation/recovery/2026-12-30/0545/replay-mixed-complement.log",
+    "continuation/recovery/2026-12-30/0545/replay-mixed-complement.py",
+    "continuation/recovery/2026-12-30/0545/verify-midpoint-fsum.log",
+    "continuation/recovery/2026-12-30/0545/verify-midpoint-fsum.py",
+    "continuation/recovery/2026-12-30/0545/verify-mixed-central-direct.log",
+    "continuation/recovery/2026-12-30/0545/verify-mixed-central-direct.py",
+    "continuation/recovery/2026-12-30/0545/verify-second-return-control.log",
+    "continuation/recovery/2026-12-30/0545/verify-second-return-control.py"
   ]
 }

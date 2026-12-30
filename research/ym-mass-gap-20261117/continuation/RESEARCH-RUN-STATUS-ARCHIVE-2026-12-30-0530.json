@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T05:29:44.172Z",
+  "finished_utc": "2026-12-30T05:40:55.072Z",
+  "base_commit": "57d3321b8d7d5af812535c908499b03b1d3130e9",
+  "disposition": "advance",
+  "priority": "Actual covariant leakage complement, uncut inverse-fifth approximation error and actual full mixed near-root filtered injectivity",
+  "summary": "Gauge-stripped actual charged complement D_Q≥11/(14κ), shifted A≥9/(7κ), exact magnetic-force Sylvester, inverse-third charged Schur budget and rank-free intermediate native annulus. Five-term neutral force-resolvent source expansion has uncut low-physical inverse-fifth NORM remainder O(aκ⁴) on native (0,aΩ] at fixed physical volume, no lower endpoint cutoff; finite terms unpaid. Actual physical-low-state weighted Hess deterministic O(1+κδ), posterior Jacobian mean-square and local-time trace improvement ordinary δ=a from sqrtκ a^-1 to κ^1/6 a^-2/3, still inadequate. Paper II actual full mixed detector injective on all-three near-root depth floor(q/2)-3 via collision and irreducible Jacobi low-spin projection; stronger one/two-root depths; closed actual quotient 17q³/16+O(q²), complementary 55q³/16+O(q²), not kernel size or full13.",
+  "verification": "Independent internal derivations; root 216 exact Sylvester/unresolved inverse-weight checks, 1339 rational exponent calculations and C/J/curl/star incidence signs. Root 91,681,408 exact Jacobi capacities,63,261,076 unequal-root cap checks,724,296 two-root survivor/minor cases,15 exact recurrence Vandermondes; worker 75,374,720 and51,982,504 plus360 recurrence probes. Analytic full mixed sector proof and dimension integrals, not finite extrapolation. No external review or continuum simulation.",
+  "blockers": [
+    "Original neutral source finite force-resolvent amplitudes, actual ambient E_rest/full inverse fifth and stationary atom, common thermal near-ties, dense common threshold and all-group existence open.",
+    "Adjacent13 complementary true quotient and disjoint13 coupled global H1 open; no novelty/readiness upgrade."
+  ],
+  "next_step": "Actual physical low spectral weight of finite charged-force return terms (uncut approximation remainder paid) or genuine weighted neutral mechanism. Track B complementary actual global origin torsion outside near-root closed sector.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0530/ACTUAL-COVARIANT-LEAKAGE-COMPLEMENT-AND-UNCUT-INVERSE-FIFTH-EXPANSION.md",
+    "continuation/recovery/2026-12-30/0530/ACTUAL-LOW-STATE-HESSIAN-AND-ADAPTIVE-POSTERIOR-TRACE-BOUND.md",
+    "continuation/recovery/2026-12-30/0530/PAPER-II-FULL-MIXED-NEAR-ROOT-FILTER-INJECTIVITY.md",
+    "continuation/recovery/2026-12-30/0530/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0530/verify-covariant-complement-and-adaptive-trace.log",
+    "continuation/recovery/2026-12-30/0530/verify-covariant-complement-and-adaptive-trace.py",
+    "continuation/recovery/2026-12-30/0530/verify-near-root-mixed-injection.log",
+    "continuation/recovery/2026-12-30/0530/verify-near-root-mixed-injection.py"
+  ]
+}
