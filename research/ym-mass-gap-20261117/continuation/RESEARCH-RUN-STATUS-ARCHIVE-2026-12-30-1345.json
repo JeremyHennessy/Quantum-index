@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T13:45:55.509Z",
+  "finished_utc": "2026-12-30T13:57:21.486Z",
+  "base_commit": "7c6b351c8e2e16d0536e761a652c23ad14edbec1",
+  "disposition": "advance",
+  "priority": "Actual positive-probe signed heat-source form and adjacent local quotient root incidence",
+  "summary": "Exact original compact Wilson positive tilted ground-ratio probe D+s U_s≥0 with own mixed plateau, late score cost for centered form and nonlinear Duhamel/symmetric probe, finite-s comparison not paid. Gaussian free gapless comparator transfers form without mass gap. Actual bare/short-delay signed form false by neutral finite-physical-energy superposition; fixed positive physical-delay form gives conditional quantitative squared tail and special invariant polynomial semigroup-density criterion; rare local predictor debit paid. Adjacent exact local dual rank q³/24+O(q²), possible local-zero source107/24 q³+O(q²), exact rootwise valuation; previous broadened global certificate already covers local rank, no addition. Disjoint proof preserved.",
+  "verification": "Independent Track A worker/referee and root Barta/entropy/UV proof, 111,100 exact Gaussian checks. Track B worker/root analytic derivative and root-jet proof, 11,457,002 CG/cap assertions, 564 exact dual ranks and 11,042 independent jet assertions. Internal only.",
+  "blockers": [
+    "Actual fixed-s physical weighted-to-unweighted source comparison and O(a) late score, original typical positive-delay signed form, E_rest/atom/inverse fifth/common threshold, continuum/all groups and thermal common-energy.",
+    "Adjacent mixed-anchor origin-torsion rank beyond already covered roots, final rank theorem, scientific originality/readiness B."
+  ],
+  "next_step": "Attack finite-s actual positive-probe relaxation/source comparison or actual typical physical signed form. Track B adjacent full detector origin-torsion complement, avoid local double count.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/1345/ACTUAL-POSITIVE-COUPLING-PROBE-SIGNED-HEAT-FORM.md",
+    "continuation/recovery/2026-12-30/1345/ACTUAL-BARE-FORM-OBSTRUCTION-AND-PHYSICAL-TARGET-RESTRICTION.md",
+    "continuation/recovery/2026-12-30/1345/PAPER-II-ADJACENT-EXACT-LOCAL-DUAL-RANK-AND-ROOT-JETS.md",
+    "continuation/recovery/2026-12-30/1345/verify-positive-probe.js",
+    "continuation/recovery/2026-12-30/1345/verify-positive-probe.log",
+    "continuation/recovery/2026-12-30/1345/verify-adjacent-local-dual.js",
+    "continuation/recovery/2026-12-30/1345/verify-adjacent-local-dual.log",
+    "continuation/recovery/2026-12-30/1345/verify-adjacent-root-jet.js",
+    "continuation/recovery/2026-12-30/1345/verify-adjacent-root-jet.log",
+    "continuation/recovery/2026-12-30/1345/ROOT-VERIFICATION.md"
+  ]
+}

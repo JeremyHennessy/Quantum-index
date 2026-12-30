@@ -1,0 +1,17 @@
+# Yang–Mills | live proof-obligation register
+
+**Shared plan:** [Owner's unified operating guide](UNIFIED-RESEARCH-OPERATING-PLAN.md). **Authentic latest cycle:** [2026-12-30 13:45 UTC scheduled wake](RESEARCH-RUN-STATUS.json), actual start 2026-12-30T13:45:55.509Z at `7c6b351c8e2e16d0536e761a652c23ad14edbec1`. Existing single 15-minute schedule. [13:30 register](PROOF-OBLIGATION-REGISTER-ARCHIVE-2026-12-30-1330.md) and [receipt](RESEARCH-RUN-STATUS-ARCHIVE-2026-12-30-1330.json) archived exactly. Main, guide, production and frozen manuscripts preserved.
+
+| Obligation | Strongest internally supported result | Remaining obstacle / decisive next test |
+|---|---|---|
+| **D1/C: Actual physically normalized scalar response** | **[Exact positive coupling-probe form](recovery/2026-12-30/1345/ACTUAL-POSITIVE-COUPLING-PROBE-SIGNED-HEAT-FORM.md)**: D+s U_s≥0, own mixed plateau, centered cost late score and nonlinear comparison; symmetric probe form. No static extensive curvature offset. | Actual fixed-s weighted-to-unweighted late physical comparison, O(a) late score; E_rest/atom/inverse fifth; thermal common-energy. |
+| **A2/C: Surviving neutral dynamics** | **[Bare form actual obstruction; restricted UI target](recovery/2026-12-30/1345/ACTUAL-BARE-FORM-OBSTRUCTION-AND-PHYSICAL-TARGET-RESTRICTION.md)**: actual bare/short-delay signed form false, positive physical delay form implies log²/K² squared tail; require only invariant polynomial heat-density class at modest physical energy; true typical predictor test. | Actual signed form for this restricted typical path weight, not bare pressure or generic rare density. |
+| **B/C: Nonlinear multiscale retention** | Prior coupled actual Gram stability, deterministic predictor all-shell debit, native signed retained pressure and extensive variance. | Actual physical Gram discrepancy and typical neutral transport. |
+| **A: Compact benchmark** | Exact Gaussian positive probe comparison gives signed form even gapless; actual source bare obstruction and native ambient lower. | Physical Wilson-specific response, no mass threshold from UI. |
+| **B1: Paper I originality** | Earlier actual positive transfer/midpoint/same-period results preserved. | Originality/readiness B. |
+| **B2: Paper II global compatibility** | Prior all-residue disjoint reflected power closure conditional on earlier eventual local lift. **[Adjacent exact local dual rank and root jets](recovery/2026-12-30/1345/PAPER-II-ADJACENT-EXACT-LOCAL-DUAL-RANK-AND-ROOT-JETS.md)**: local quotient rank q³/24+O(q²), possible locally-zero source107/24 q³+O(q²); exact rootwise valuation, earlier broadened global rank already covers this local contribution (no addition). | Adjacent mixed-anchor full origin-torsion detector, full rank theorem, originality. |
+| **D2/E: Common threshold/existence** | Actual noncircular weighted source form, sharper UI target and negative control. | Original physical inverse fifth, common positive threshold, continuum/all compact simple groups. |
+
+**Negative controls:** Maxwell positive form yet inverse fifth divergent, actual UV bare/short-delay failure, rare uniformly convex conditional comparator, native retained correlation and shared Gram paths. Adjacent local rank not additive. Internal only.
+
+**Next:** compare actual positive coupling-probe finite-s relaxation at positive physical delay to original typical centered source; pay score/Duhamel or alternative. Track B actual adjacent origin-torsion mixing beyond covered root strips.
