@@ -1,0 +1,4 @@
+positive definite D, resolvent difference 16*(29*z + 230)**2/((z**2 + 103*z + 858)*(z**3 + 130*z**2 + 2831*z + 15698)) ; m2 correction 13456
+inverse-first full/restricted: 4372/7849 212/429
+inverse-fifth full/restricted: 1201405943710708/29790078348281314249 648034358/14530697473149 strict REVERSED ordering
+PASS exact rational counterexample, not actual Wilson or physical prediction

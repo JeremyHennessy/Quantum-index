@@ -1,0 +1,45 @@
+# Actual homogeneous scalar source leaks from the full trace-field state algebra at generic coupling
+2026-12-30 02:15 UTC · independent internal derivation reviewed at root. Extends the previous 02:00 stationary nonclosure theorem, which did not identify leakage of the homogeneous source itself.
+
+Fix L≥3. On the full compact SU(2) link configuration space use T0=−Δ_round/2, W=Σ_p(1−a_p)=P−Σ_p a_p, Hκ=κ^-1(T0+κ²W), Vκ=κW, φκ its unique real normalized positive ground. φκ is gauge invariant by uniqueness. In original vacuum μκ=φκ² Haar, centered v=Vκ−Eμκ Vκ, and Dκ=−(Δ+2∇logφκ·∇)/(2κ), the vacuum-relative operator (unitarily equivalent to Hκ−E0). Let F be the full vector of elementary plaquette deficits, C=L²(σ(F),μκ), P_C the orthogonal conditional projection, Q_C its complement.
+
+## 1. Actual source-specific nonclosure
+The 02:00 actual submersion theorem supplies U1,U2 in the SAME regular F fiber with G(U1)≠G(U2), G=|∇W|². They can be fixed independently of the present coupling variable κ: select the witness there for a single sufficiently large fixed κ0 and subsequently keep those fields fixed. Both are regular dF points and W is exactly equal.
+
+The elliptic family T0+κ²W is analytic near zero with simple isolated normalized constant ground 1 at zero. Elementary plaquette a_p is fundamental in each of four distinct edges; T0 a_p=6a_p, Haar mean zero. Analytic perturbation with bounded smooth W yields
+ φκ=1−(κ²/6)(W−P)+O_L(κ⁴),
+ logφκ=−(κ²/6)(W−P)+O_L(κ⁴)
+in C^k at each fixed regulator. Indeed analytic resolvent/eigenprojection in L², and repeated fixed elliptic inverse (T0+1)^−1 in the eigenfunction equation gives analyticity in all finite Sobolev norms, hence C^k. Positivity fixes the normalized sign and the simple eigenpair extends locally real analytically on κ>0.
+
+Since ΔW=12(P−W), the exact generator satisfies
+ Dκ Vκ=6(W−P)−∇logφκ·∇W
+       =6(W−P)+(κ²/6)G+O_L(κ⁴).
+Thus f(κ)=DκVκ(U1)−DκVκ(U2)=κ²(G(U1)−G(U2))/6+O_L(κ⁴), nonzero for all sufficiently small κ>0. A nonidentically-zero real analytic function on the connected positive axis has isolated zeros. Outside that discrete exceptional set, the two regular charts have overlapping open trace images and separated drift ranges at nearby fields. Smooth strictly positive μκ therefore gives genuinely different drift values conditionally on F on a positive trace-measure set. Consequently Q_C Dκ v≠0. This identifies the **actual homogeneous source** as leaking dynamically from its instantaneous observed algebra, not merely one of V or V². Exceptional set depends on L, finite on compact subintervals of (0,∞). The union over the countable regulators is countable; arbitrarily small coupling perturbations can avoid those values, not proof that the exact prescribed logarithmic path avoids them.
+
+At fixed L, μκ→Haar uniformly as κ↓0. For any fixed G, squared distance to functions of F is bounded above and below by density comparison, hence converges to the Haar conditional variance. By the preceding uniform expansion,
+ lim_(κ↓0) κ^-4 ||Q_C Dκ v||²=(1/36) E_Haar Var(G|F)>0.
+Pure product Haar also admits the prior disjoint local motif argument with no vacuum bridge density factor: separate motifs conditioned on exterior and their disjoint affected trace coordinates have independent product Haar conditional laws. Each local regular chart has positive conditional variance with fixed probability, so large-volume Haar coefficient is at least cN. This ordered strong-electric result is **not** a uniform estimate for κ small when L grows, or κ~log(1/a) large.
+
+## 2. Exact resolvent price of discarding trace-invisible source dynamics
+Restrict the closed Dirichlet form of Dκ to Dom form∩C. This restriction is dense in C because polynomials in the smooth trace variables are dense in L² of the compact observed law; it defines nonnegative selfadjoint A on C. Since v is smooth, v∈Dom Dκ∩C, and the form identity gives Av=P_C Dκv. For z>0 the variational resolvent formula yields
+ R_full(z)=⟨v,(Dκ+z)^−1v⟩≥R_trace(z)=⟨v,(A+z)^−1v⟩.
+Equality only if the unique full optimizer u_z=(Dκ+z)^−1v belongs to C. Actual smooth v∈Dom Dκ², so Q_C u_z=−z^-2 Q_C Dκv+O_L,κ(z^-3) in L². For generic κ this is nonzero for all large z. Moreover the scalar analytic function ⟨Q_C Dκv,Q_C u_z⟩ is not identically zero, so any equality values at positive z are confined to a discrete set. We do not assert strict at every z. Using the spectral expansion through the second moment (only Dom Dκ and Dom A needed),
+ R_full(z)−R_trace(z)=z^-3 ||Q_C Dκ v||²+o(z^-3).
+The zeroth and first moments coincide; the second is missing actual source memory. The prior exact homogeneous full signed stress at distinct energies is ±2b vφ, with its actual physical calibration b, and the frequency rescales by a^-1. Both inequalities rescale accordingly at fixed regulator; this is a high-native-resolution correction, **not a physical long-time bound**. Even abstract positive resolvent domination is not a cumulative low-spectral-weight bound or ordering of every inverse moment (see independent negative fixture).
+
+## 3. Negative control and scope
+An explicit Gaussian compatible control takes two independent harmonic Doob coordinates x,y with distinct positive rates ω1,ω2, observes F1=(x+y)²,F2=(x−y)², V=2(x²+y²). Swapping x,y leaves the entire observation invariant but D V=4(ω1x²+ω2y²)−constant differs. Gaussian positive density and regular charts yield source leakage even as rates approach zero. This is not the literal full Maxwell plaquette map but disproves source leakage as a generic mass mechanism. The actual compact transfer theorem does not prove infrared suppression, inverse fifth, continuum convergence, a gap, or an estimate uniform over the exact running-coupling path. It supplies a compelling reason to preserve memory when approximating spectral source response.
+
+## 4. Independent finite-matrix falsification and time covariance
+The exact rational three-state positive definite D fixture gives full resolvent ≥ restricted trace resolvent for all z, by the same variational proof, and nonzero m2 correction; at z=0 inverse-first orders the same way while inverse-fifth orders **strictly in reverse** (see verify-resolvent-negative.py). The matrix is only an algebraic counterexample to converting resolvent order into high inverse-moment order, not an actual Wilson probability or spectrum.
+
+At fixed regulator, distinct m2 gives distinct short positive-time covariance expansions. Both original and trace-restricted source autocovariances are analytic for t>0 (Laplace transforms of finite positive measures), and cannot coincide on any nonempty open positive-time interval. This does not give a lower bound uniform in physical time under refinement or sign of the difference at all times.
+
+A related prior-work check: Shen, Smith and Zhu, *A new derivation of the finite N master loop equation for lattice Yang–Mills* (https://arxiv.org/abs/2202.00880) derives loop mergers via stochastic calculus for lattice-action Langevin dynamics. The joining algebra itself is standard SU(2) trace geometry, not claimed novel; the companion 02:15 result uses actual vacuum ground-transform diffusion and time-history recoverability/finite sampling, not the strong-coupling stochastic-quantization spectral estimates.
+
+## 5. Actual finite-period physical conditional derivative
+There is also a true thermal-loop analogue, not an artificial thermal Markov closure. At fixed positive native period β and finite L use physical kernel Kβ=P_G exp(−βH) with Gauss projection, smooth symmetric positive diagonal ρβ(U)=Kβ(U,U) (positive by the Haar-twisted kernel). For gauge-invariant diagonal V, actual conditional future mean in the Euclidean loop law at given U(0)=U is
+ mβ(t,U)=[e^(−tH) V e^(−(β−t)H) P_G](U,U)/Kβ(U,U).
+Differentiate at zero from the right: commutator −[H,V] and symmetric diagonal kernel give
+ ∂_t mβ(0,U)=ΔV/(2κ)+(1/(2κ))∇V·∇logρβ.
+Indeed the first-coordinate derivative at coincidence equals half the derivative of the symmetric diagonal. This is a weighted midpoint conditional derivative, not a semigroup claim for the finite-circle process. At fixed β,L as κ↓0 the scaled elliptic operator T0+κ²W has a fixed positive first gap, and the thermal diagonal normalized by vacuum factor equals φκ²+O_L,β(exp(−cβ/κ) poly(κ^-1)) in each fixed C^k norm by spectral gap and elliptic heat smoothing; Gauss projection only restricts the excited sum, and ground is invariant. Therefore −∂_t mβ(0,U) has the same 6(W−P)+(κ²/6)G+O(κ⁴) expansion. At fixed β>0 the normalized heat-kernel derivative is real analytic locally in κ>0 by the analytic elliptic family and smoothing, with positive diagonal. The same two regular configurations hence give nonzero derivative difference outside a discrete set of couplings, now for actual thermal conditional future mean. This is a distinct fixed-period generic conditional-memory assertion; no thermal one-copy resolvent identity, no claim of fixed β(κ) path avoidance, no low-Bohr control at arbitrary common energies.
