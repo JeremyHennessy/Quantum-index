@@ -1,0 +1,5 @@
+PASS exact symmetric midpoint identity, orders 2,3,5,8
+PASS 75 thermal Matsubara and arc kernel cases
+PASS five-term positive-time absolute norm exponent
+PASS 3925 exact fused pair entries and 11443 all ordered 2x2 exact integer minors
+PASS 202233 constructive u-coordinate path tests

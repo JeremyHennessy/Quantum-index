@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T07:44:55.119Z",
-  "finished_utc": "2026-12-30T07:55:02.786Z",
-  "base_commit": "38f62eea651b91a117450ff794491965bb9f2c53",
+  "started_utc": "2026-12-30T07:59:32.187Z",
+  "finished_utc": "2026-12-30T08:11:10.027Z",
+  "base_commit": "5d455b8a640246a3c74ac593cda616c2778d7e76",
   "disposition": "advance",
-  "priority": "Actual thermal arc/ring contact, exact Gauss quotient path domination and true upward charged return; double-Jacobi mixed rank",
-  "summary": "Time-local physical deletion exp(CT) uniform period; free longer heat event trace-order proves sharp thermal plaquette/current/score/contact norms and exp native good-block counts all arcs. Actual gauge seam reconstructed from connected generic exterior graph; exact unordered two-copy signed ring-label contraction pays stationary conditional contact covariance κ^-2 N exp(−c min arc) after pads, no active seam endpoints, uniform B weighted debit. H_res=H−G/(48κ) positive heat, actual charged Gibbs weight ≤CN exp(−B/(16κ)); multiplicative rare quotient-path equivalence, one-sided positive Bohr upper. True angular stack removes ALL downward/near-common charged intermediates with resolved exponentially small weighted error; retained three midpoint terms uncut Taylor remainder polyκ δ^7 N→0. Ambient neutral covariance and ultrasoft external error unpaid. Paper II genuine double-Jacobi selected-image opposite-root29/72, combined79/36 preserves prior.",
-  "verification": "Root and two independent Track A proofs; exact physical RP/trace order/killed bridge/label ring/charge character/energy-swap and Laplace remainder audits; 110 exact signed ring correlations, SU2 heat tail and constants. Track B 170 exact unequal-spin actual top overlap ranks prime65521,381,626 exact cap checks, exact integrals; worker127 exact prime1009 and30,746,580 asymmetric pivot checks. Internal only.",
+  "priority": "Actual thermal spatial covariance and global force returns; fused pair middle-band TP",
+  "summary": "Actual physical finite-B harmonic free-energy envelope and centered spatial chessboard, time-arc Schatten Hölder give all-common native local resolved inverse-first and no ordered native local zero atom. Spatial RP for individual nonzero Matsubara modes + Fejer/f-sum give actual UNscaled plateau-subtracted magnetic covariance→0 at fixed physical spatial separation/period, all offsets; required a normalization still unpaid. True global O2+ω²O4/4 plus explicit near X return R0 uncut weighted approximation, R0 ordinary low charge rarity extends floor exp(−cB/10κ), full positive-delay thermal covariance exp suppressed; FIVE global Hermitian returns give absolute plateau-subtracted physical-delay covariance replacement o(1) without assuming bounded response. Actual F fused pair CG factorization TN, all feasible ordered middle-window minors positive, actual joint leaf cross-magnetic opposite-sign determinant terms falsify naive combined TP; rank79/36 preserved.",
+  "verification": "Two independent Track A proofs; root exact centered pressure/Schur thermal spectral kernel/spatial reflection line and all-return symmetric χ graph/covariance estimates checked. 75 kernel diagnostics, exact midpoint geometric identities orders2,3,5,8, actual absolute error exponent. Track B root exact 3,925 fused entries,11,443 all ordered 2×2 minors and202,233 constructive path checks, actual admissible joint-sign example audited. Internal only.",
   "blockers": [
-    "Actual ambient physically normalized exterior covariance/neutral far-upper signed returns and external ultrasoft; E_rest, stationary atom, complete inverse fifth/common threshold/all-group continuum. No uncut reverse thermal comparison.",
-    "Actual remaining third-root lower-output image coupling and disjoint13 H1; originality/readiness B."
+    "Physically normalized neutral return/exterior low-Matsubara spectral amplitude and E_rest; local unscaled convergence not sufficient. Finite-B ultra-exponential external R0 ties, continuum stationary atom, inverse fifth/common threshold/all-group existence open.",
+    "Actual lower-output mixed leaf/cross-root image rank, disjoint13 H1, originality/readiness B."
   ],
-  "next_step": "Use stationary original-period contact and genuine charged upward decomposition to obtain actual interacting neutral covariance/low-weight upper beyond Maxwell; no conditional approximation shortcut. Track B actual lower-output cross-root images.",
+  "next_step": "Genuine normalized low-frequency spatial collective bound from actual Wilson interaction; five positive-time midpoint returns and stationary ring conditional estimate available. Track B actual coupled leaf overlap beyond separate pair TN.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0745/verify-ring-charge-double-jacobi.py",
-    "continuation/recovery/2026-12-30/0745/ACTUAL-THERMAL-GAUSS-HEAT-DECONVOLUTION-AND-UPWARD-CHARGED-RETURNS.md",
-    "continuation/recovery/2026-12-30/0745/PAPER-II-DOUBLE-JACOBI-OPPOSITE-ROOT-IMAGE-RANK.md",
-    "continuation/recovery/2026-12-30/0745/verify-ring-charge-double-jacobi.log",
-    "continuation/recovery/2026-12-30/0745/ACTUAL-THERMAL-LOCAL-ARC-TRACE-ORDER-AND-STATIONARY-RING-CONTACT.md",
-    "continuation/recovery/2026-12-30/0745/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0800/verify-thermal-spatial-return-fused-TN.log",
+    "continuation/recovery/2026-12-30/0800/ACTUAL-THERMAL-PRESSURE-MATSUBARA-SPATIAL-BOUND.md",
+    "continuation/recovery/2026-12-30/0800/ACTUAL-GLOBAL-THERMAL-MIDPOINT-RETURNS-AND-PHYSICAL-DELAY-NEAR-CHARGE.md",
+    "continuation/recovery/2026-12-30/0800/verify-thermal-spatial-return-fused-TN.py",
+    "continuation/recovery/2026-12-30/0800/PAPER-II-FUSED-PAIR-DERIVATIVE-TOTAL-POSITIVITY-AND-JOINT-SIGN.md",
+    "continuation/recovery/2026-12-30/0800/ROOT-VERIFICATION.md"
   ]
 }
