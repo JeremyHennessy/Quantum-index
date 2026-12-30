@@ -1,0 +1,19 @@
+# Actual covariant Witten gradient and source-weighted charge return energy
+2026-12-30 06:15 UTC. Independent Track A derivation, root covariant/IMS audit. Original compact Wilson vacuum μ=φ² Haar, l=logφ, G=∇_g, g=κ round, actual ground D=G*G/2, charged A_g=½∇cov_g*∇cov_g+1/κ. The connection C_a v=v×e_a is exactly the Levi-Civita connection in selected-link right-generated orthonormal frame ([L_a,L_b]=−2 ε_abk L_k). Ric_g=2/κ.
+
+## Actual exact gradient equation
+The weighted Hodge identity on 1-forms (or direct covariant commutator in this frame) is A_g Gf=G Df+Hess_g(l)Gf. Derive by differentiating D=−Δ_g/2−∇_g l·∇_g: rough covariant Laplacian on gradient differs from scalar gradient by Ric, canceled by +1/κ; drift differentiation leaves Hess l. Exact integrated positive form
+ 〈Gf,A_g Gf〉=½ Eμ ||Hess_g f||²+κ^-1 Eμ||Gf||².
+For true physical eigen f with Df=λf, using actual charged floor γ≥7/(5κ) gives 〈Gf,Hess l Gf〉≥(γ−λ)||Gf||²; hence actual physical λ≪1/κ needs positive adapted log-vacuum Hessian along its gradient, ruling out uniform nonpositive Gaussian Hess extrapolation. No assertion that such low states exist. Projection P_grad onto exact physical gradients and Q=1−P: ONLY grad↔nongrad coupling of A_g on exact gradients is Q Hess_l P (the gradient D term stays inside). On z=Gl, exact A_g z=−G V (use D l=E0−V−|G l|²/2). The desired static low-band projection is gradient resolvent derivative with Schur memory, not a scalar primitive; positivity of a compressed resolvent gives lower, not upper. No low-charge bound follows merely from geometric compression.
+
+## Actual low-state-weighted covariant energy (uniform per link)
+For each e, z_e=G_e l and v_{j,e}=A_g,e^-j z_e (j≥1). Fix normalized coherent physical fφ∈P_[0,δ](D), δ=aΩ, κ³δ→0. Use actual Schur ||A_e^-1/2 X_e(fφ)||²≤δ+d0 (d0=3/(2κ)), and X_e(fφ)=−φ(G_e f+ f z_e)/√κ. Since ||Gf||²≤2δ, A≥c/κ, obtain ||A_g^-1/2(f z_e)||²≤C(1+κδ) per link, not volume loss. Covariant heat semigroup domination under original μ diffusion, unitary connection and constant mass1/κ gives ||v_j||∞≤κ^j ||z_e||∞≤Cκ^(j+1/2) (actual periodic semiconvex score pointwise prior). For all smooth f,v, exact IMS:
+ E_A(fv)=Re〈|f|² v,A v〉+½ Eμ|Gf|²|v|².
+For j1 first term=Re〈A^1/2 fv1,A^-1/2 fz〉, bound by half own energy plus C(1+κδ). Second ≤Cκ³δ. Hence ||A^1/2 fv1||²≤C. Induct j>1 using A v_j=v_(j−1), A≥c/κ, prior ||f v_(j−1)||²≤Cκ^(2j−3), so ||A^-1/2 f v_(j−1)||²≤Cκ^(2j−2) and IMS error ≤Cκ^(2j+1)δ. Therefore for every fixed j,
+ ||A^1/2(f v_j)||²≤C_jκ^(2j−2), E|f|²|v_j|²≤C_jκ^(2j−1), E|f|²||∇cov_g v_j||²≤C_jκ^(2j−2),
+uniform per edge, volume and coherent low f. Last by product rule and same error. This is actual low-state weighted vector return energy, not unweighted average or a conditional typical-field assertion; arbitrary deterministic weighted sum costs ||q||².
+
+Directional semiconvex IBP with vector section f v_j: G_i|fv_j|²=2Re〈fv_j,∇cov_i(fv_j)〉 (skew connection preserves norm). As in actual 04:15 score form, E|fv_j|² |(Gl)_i|²≤C||fv_j||²+||∇cov_i(fv_j)||². For three coordinates at e,
+ E|f|² |z_e|² |v_j|²≤C_jκ^(2j−1), uniform coherent Pδ. The O4 local static score-return density is κ^-1 z_e·v_2,e, weighted square ≤Cκ (rather than extra pointwise-score κ cost), and similarly weighted covariant divergence trace using ∇cov bound and score term. Global cross-edge sum and centered inverse-first still unpaid; no assertion that local moments factor or imply physical rest covariance.
+
+Companion gives exact charge-bottom divergence and orbit determinant control. These are real weighted estimates on actual surviving O4 ingredients, not mass gap, no full inverse fifth. Next control coherent cross correlations of centered return density, low charged exact-gradient projection, and actual O2 interference. No external review.

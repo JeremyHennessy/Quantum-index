@@ -1,0 +1,4 @@
+PASS 24 exact arbitrary-field gauged chain incidence minima; gamma*kappa tends 1.414213562373095
+PASS 6 actual SO(3) link orbit determinant directional derivative checks
+near-reducible t*d_logdet [np.float64(5.919619646894209), np.float64(5.9799442605742446), np.float64(5.9949885150795525), np.float64(5.998747281747594), np.float64(5.999686830010822)]
+PASS 1000 exact-form numerical quaternion Gram checks; near-reducible diagnostics not vacuum samples

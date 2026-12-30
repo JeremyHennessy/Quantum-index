@@ -1,0 +1,10 @@
+PASS 1053640 all-grade cap/coordinate count cases q16..512
+gain 16 55 526
+gain 32 812 2464
+gain 64 8241 14365
+gain 128 73040 96556
+gain 256 612665 704757
+gain 512 5014112 5378524
+gain 1024 40562521 42012245
+PASS 1308 root direct factorial CG and transvectant normalization equal rational strips
+PASS 85 independent prime raw rational strip rank checks

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T06:00:49.153Z",
+  "finished_utc": "2026-12-30T06:10:43.586Z",
+  "base_commit": "bd8868e27b7f6f2ccdce79ddc91f46fb05ef0fda",
+  "disposition": "advance",
+  "priority": "D1/C actual midpoint charge Ward, physical O4 divergence and true additive mixed complementary detector rank",
+  "summary": "Exact full Wilson charged midpoint first-moment operator Ward M1=(6/κ²)(κN_p−E0−D)+(3/κ)M0; signed Ward-centered variance kernel unpaid. Exact three-channel abstract control retains full Ward, charge positivity, native annulus and zero O2 pole but divergent inverse5. Actual O4 high-intermediate-charge derivative uniformly bounded in uncut physical inverse-first; all energy-dependent derivative corrections vanish O(κ^2.5δ), exact static physical gradient projection criterion, scalar j≥3 vanishes (m3=0). Pure compact fixed-regulator leakage one-form first nonzero curl order κ^6, generic nonintegrability via adjacent plaquette singlet/triplet geometry; no uniform physical estimate. Paper II actual all-grade additive rank gain ΣG_j ~11/8 q² beyond entire previously closed near-root sector, via top-anchor triangular minor and broadened TARGET quotient annihilating all prior R images.",
+  "verification": "Independent internal Ward signs/referee and root 342 exact positive-block comparator,216 centered reciprocal identities. Separate O4 divergence proof and root 188 exact series/projection/scaling/curl coefficients. Strong-electric actual compact perturbation audited with prior fixed-trace regular-fiber witness. Separate Track B and root all-grade analytic proof,1,053,640 exact q16..512 capacity checks,117,862 direct extreme-transvectant matrix entries, matching independent q16..1024 gain ranges. No external review.",
+  "blockers": [
+    "Physical centered O2 and O4 signed variance/score-return and low charged horizontal-gradient projection; actual E_rest/full inverse fifth, stationary atom, high-common-energy thermal near ties and dense common gap unresolved.",
+    "Entire complementary growing-grade rank and disjoint13 global H1 unresolved despite additive quadratic gain; originality/readiness B."
+  ],
+  "next_step": "Actual low-charge projected gradient susceptibility and centered score-return / Ward-centered charge variance with O2 interference. Track B multiple true top-anchor leaf recoupling strips modulo all broadened target powers, seeking cubic gain rather than enumeration.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0600/ACTUAL-CHARGED-MIDPOINT-MOMENT-WARD-AND-THREE-CHANNEL-CONTROL.md",
+    "continuation/recovery/2026-12-30/0600/ACTUAL-CUBIC-LEAKAGE-GRADIENT-PRIMITIVE-CURL-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0600/ACTUAL-SECOND-RETURN-DIVERGENCE-AND-SCORE-SUSCEPTIBILITY.md",
+    "continuation/recovery/2026-12-30/0600/PAPER-II-ADDITIVE-BROADENED-TARGET-MIXED-RANK-GAIN.md",
+    "continuation/recovery/2026-12-30/0600/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0600/verify-broadened-target-additive-rank.log",
+    "continuation/recovery/2026-12-30/0600/verify-broadened-target-additive-rank.py",
+    "continuation/recovery/2026-12-30/0600/verify-return-divergence-and-curl.log",
+    "continuation/recovery/2026-12-30/0600/verify-return-divergence-and-curl.py",
+    "continuation/recovery/2026-12-30/0600/verify-ward-comparator.log",
+    "continuation/recovery/2026-12-30/0600/verify-ward-comparator.py"
+  ]
+}

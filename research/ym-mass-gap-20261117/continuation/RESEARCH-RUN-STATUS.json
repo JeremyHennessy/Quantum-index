@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T06:00:49.153Z",
-  "finished_utc": "2026-12-30T06:10:43.586Z",
-  "base_commit": "bd8868e27b7f6f2ccdce79ddc91f46fb05ef0fda",
+  "started_utc": "2026-12-30T06:14:51.487Z",
+  "finished_utc": "2026-12-30T06:24:53.160Z",
+  "base_commit": "ce9c05dc7a163d638bfd8dda41715737fd379881",
   "disposition": "advance",
-  "priority": "D1/C actual midpoint charge Ward, physical O4 divergence and true additive mixed complementary detector rank",
-  "summary": "Exact full Wilson charged midpoint first-moment operator Ward M1=(6/κ²)(κN_p−E0−D)+(3/κ)M0; signed Ward-centered variance kernel unpaid. Exact three-channel abstract control retains full Ward, charge positivity, native annulus and zero O2 pole but divergent inverse5. Actual O4 high-intermediate-charge derivative uniformly bounded in uncut physical inverse-first; all energy-dependent derivative corrections vanish O(κ^2.5δ), exact static physical gradient projection criterion, scalar j≥3 vanishes (m3=0). Pure compact fixed-regulator leakage one-form first nonzero curl order κ^6, generic nonintegrability via adjacent plaquette singlet/triplet geometry; no uniform physical estimate. Paper II actual all-grade additive rank gain ΣG_j ~11/8 q² beyond entire previously closed near-root sector, via top-anchor triangular minor and broadened TARGET quotient annihilating all prior R images.",
-  "verification": "Independent internal Ward signs/referee and root 342 exact positive-block comparator,216 centered reciprocal identities. Separate O4 divergence proof and root 188 exact series/projection/scaling/curl coefficients. Strong-electric actual compact perturbation audited with prior fixed-trace regular-fiber witness. Separate Track B and root all-grade analytic proof,1,053,640 exact q16..512 capacity checks,117,862 direct extreme-transvectant matrix entries, matching independent q16..1024 gain ranges. No external review.",
+  "priority": "Actual shifted charged-bottom derivative, orbit determinant full-Lp drift, short-charge-midpoint conditional susceptibility and additive cubic mixed rank",
+  "summary": "Actual symmetric two-star/chain minimum Gauss flow cancels selected edge exactly; charged floor γκ→√2 and shifted source inverse-first, ultra-bottom width Oκ^-4 derivative uniformly paid. Actual vertical derivative trace equals half orbit logdet derivative; uniform inverse-gap moments via variable killed Fisher positive-density anchors and heat/loop bounds give full Lp drift Oκ^-1/8 (bad configurations included). Exact covariant Witten gradient identity and low-state weighted IMS energy/local score products. Actual complete bounded-native-T midpoint O4 conditional mixed inverse-first uniformly paid using unitary path marks and exact delayed physical column; exterior mean/long charged time unpaid. Paper II actual additive cubic gain 11/288 q³ beyond exact prior R, combined lower 317/288 q³+O(q²) and complementary upper 979/288 q³+O(q²), not kernel size or full13.",
+  "verification": "Root exact 24 chain inversions, six SO3 determinant identities, near-reducible diagnostic and 1,000 quaternion Gram checks, 579 exact scale/finite midpoint checks; independent referee exact charge/orbit/Fisher/heat proof and worker IMS/conditional proof; root checked full-source matching and positivity scope. Paper II independent top-anchor/rational pole proof,1,053,640 capacities,1,308 direct factorial coefficient identities,85 exact prime ranks; worker 8,717 exact blocks and matching q16..1024 gain. No external review.",
   "blockers": [
-    "Physical centered O2 and O4 signed variance/score-return and low charged horizontal-gradient projection; actual E_rest/full inverse fifth, stationary atom, high-common-energy thermal near ties and dense common gap unresolved.",
-    "Entire complementary growing-grade rank and disjoint13 global H1 unresolved despite additive quadratic gain; originality/readiness B."
+    "Middle low charged derivative projection, scalar centered score-return and Ward-centered variance, long-charge midpoint and retained exterior means; O2 and joint inverse fifth, E_rest, stationary atom, thermal near-ties, common threshold/all-group existence remain open.",
+    "Remaining complementary mixed rank and disjoint13 H1; no full thirteen-cut theorem or originality/readiness upgrade."
   ],
-  "next_step": "Actual low-charge projected gradient susceptibility and centered score-return / Ward-centered charge variance with O2 interference. Track B multiple true top-anchor leaf recoupling strips modulo all broadened target powers, seeking cubic gain rather than enumeration.",
+  "next_step": "Actual interacting bound for retained exterior means and centered scalar return, exploiting orbit drift and paid conditional mixed terms only where justified, or decisive new mechanism. Track B structural remaining complement; avoid tuning small rank constants without closure.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0600/ACTUAL-CHARGED-MIDPOINT-MOMENT-WARD-AND-THREE-CHANNEL-CONTROL.md",
-    "continuation/recovery/2026-12-30/0600/ACTUAL-CUBIC-LEAKAGE-GRADIENT-PRIMITIVE-CURL-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0600/ACTUAL-SECOND-RETURN-DIVERGENCE-AND-SCORE-SUSCEPTIBILITY.md",
-    "continuation/recovery/2026-12-30/0600/PAPER-II-ADDITIVE-BROADENED-TARGET-MIXED-RANK-GAIN.md",
-    "continuation/recovery/2026-12-30/0600/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0600/verify-broadened-target-additive-rank.log",
-    "continuation/recovery/2026-12-30/0600/verify-broadened-target-additive-rank.py",
-    "continuation/recovery/2026-12-30/0600/verify-return-divergence-and-curl.log",
-    "continuation/recovery/2026-12-30/0600/verify-return-divergence-and-curl.py",
-    "continuation/recovery/2026-12-30/0600/verify-ward-comparator.log",
-    "continuation/recovery/2026-12-30/0600/verify-ward-comparator.py"
+    "continuation/recovery/2026-12-30/0615/ACTUAL-COVARIANT-WITTEN-AND-LOW-STATE-WEIGHTED-RETURN.md",
+    "continuation/recovery/2026-12-30/0615/ACTUAL-FIXED-CHARGED-TIME-MIDPOINT-CONDITIONAL-SUSCEPTIBILITY.md",
+    "continuation/recovery/2026-12-30/0615/ACTUAL-SYMMETRIC-CHARGE-FLOW-SHIFTED-SOURCE-AND-ORBIT-DRIFT.md",
+    "continuation/recovery/2026-12-30/0615/PAPER-II-ADDITIVE-CUBIC-MULTILEAF-TOP-ANCHOR-RANK.md",
+    "continuation/recovery/2026-12-30/0615/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0615/verify-cubic-mixed-rank.log",
+    "continuation/recovery/2026-12-30/0615/verify-cubic-mixed-rank.py",
+    "continuation/recovery/2026-12-30/0615/verify-gauge-flow-and-orbit-drift.log",
+    "continuation/recovery/2026-12-30/0615/verify-gauge-flow-and-orbit-drift.py",
+    "continuation/recovery/2026-12-30/0615/verify-weighted-return-and-midpoint.log",
+    "continuation/recovery/2026-12-30/0615/verify-weighted-return-and-midpoint.py"
   ]
 }
