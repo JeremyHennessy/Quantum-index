@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T01:15:25.294Z",
+  "finished_utc": "2026-12-30T01:22:37.520Z",
+  "base_commit": "25b07950959c08bd65d1fb012f09bc30a8b1dfa9",
+  "disposition": "advance",
+  "priority": "B/C and D1 actual prescribed-logarithmic collective raw holonomy Haar/low-source suppression; source-weighted charged detour; Paper I finite-period GEVP comparison",
+  "summary": "Actual Wilson time-dependent killed link bridges have midpoint Fisher≤18κ at native unit halfwidth uniformly all exterior histories/endpoints. All-irrep Casimir contraction gives conditional Haar TV≤Cκ^.75e^-cP/κ for simple raw macroscopic loops, joint conditional law for 3L² disjoint coordinate windings, physical Gauss-projected thermal twist seam included. At κ~log L actual bare torons tend to product Haar (Eg→9/4, not fixed-L fast central concentration), polynomially normalized low spectral weight and original complete signed-source cross/two-endpoint marked error vanish superpolynomially; actual raw edge-disjoint coarse graph loses positive-time covariance, not stochastically continuous. Genuine local conditional scalar innovation persists. Actual vacuum source-weighted auxiliary independent adjoint detours likewise contract, shared neutral tensor survives; global coupling transport fidelity obstruction from joint pressure. Paper I vacuum GEVP/known finite-period cosh cannot imply complete original-period inverse fifth. Original scalar autocovariance, retained neutral and renormalized maps unpaid.",
+  "verification": "Two independent internal analytic reconstructions of Bochner barrier, path conditioning, all-irrep Casimir, product TV/KL tower, true Gauss-projected twisted seam, fixed-physical normalization, and positive spectral/cross distinction. Root 4,001 actual plaquette/loop geometry, Casimir, barrier and Plancherel checks; 4,803 independent detour matrix/Gram/singlet checks; 8,751 finite-period arithmetic/near-tie checks. Primary Simon–Yaffe publisher abstract, Hamilton, Blossier and Irges–Knechtli credited. No numerical Wilson vacuum simulation or external review.",
+  "blockers": [
+    "Raw loop/straight-holonomy product Haar does NOT control coherent renormalized neutral scalar networks, full original autocovariance or inverse fifth. Exponentially weak spectral lines can still dominate inverse-frequency moments; conditional means in shared histories survive.",
+    "Original physical normalization for nonlinear adaptive/smeared multi-scale observables and complete neutral propagation remain open. Exact fixed additive running shift comparison, E_rest, D2/E and worldwide manuscript originality not established."
+  ],
+  "next_step": "The actual log path now excludes unrenormalized raw long-loop coarse blocking and shared-history-blind color mixing. Pursue an actual renormalized/short-loop or nonlinear smearing construction with source-relative neutral coupling, or a noncircular dynamical estimate on the shared gauge-singlet sector; explicitly preserve both original scalar endpoints and conditioned exterior means. Do not optimize raw perimeter rates or independent detour contraction.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-COUPLING-VACUUM-FIDELITY-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-PATH-RAW-COLLECTIVE-HOLONOMY-HAAR.md",
+    "continuation/recovery/2026-12-30/0115/ACTUAL-LOG-PATH-SOURCE-WEIGHTED-ADJOINT-DETOUR-CONTRACTION.md",
+    "continuation/recovery/2026-12-30/0115/PAPER-I-GEVP-AND-ORIGINAL-PERIOD-NEAR-TIE-COMPARISON.md",
+    "continuation/recovery/2026-12-30/0115/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0115/verify-detour-and-source.log",
+    "continuation/recovery/2026-12-30/0115/verify-detour-and-source.py",
+    "continuation/recovery/2026-12-30/0115/verify-gevp-period.log",
+    "continuation/recovery/2026-12-30/0115/verify-gevp-period.py",
+    "continuation/recovery/2026-12-30/0115/verify-winding-fisher.log",
+    "continuation/recovery/2026-12-30/0115/verify-winding-fisher.py"
+  ]
+}
