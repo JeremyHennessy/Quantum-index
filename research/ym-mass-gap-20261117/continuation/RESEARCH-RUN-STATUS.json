@@ -1,27 +1,26 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T06:30:04.552Z",
-  "finished_utc": "2026-12-30T06:41:06.167Z",
-  "base_commit": "f9fb48843dd85ec869b95b5f7c072b29fbf30b67",
+  "started_utc": "2026-12-30T06:44:41.693Z",
+  "finished_utc": "2026-12-30T06:56:36.886Z",
+  "base_commit": "435638eca44eb452398bb2a9d3b36fc99798b2fa",
   "disposition": "advance",
-  "priority": "Actual full charged-time complete signed midpoint long-delay retained reduction; linear force Ward; lower recoupling block theorem",
-  "summary": "Actual entire all-charge-time O2/O4 path marks on ONE exterior factor, all mixed/overlap/fast-external errors physical long-delay integrated ≤CNκ^11 exp(-c r0/κ), including actual signed cross interference. Retained integral matches exact weighted positive native low-band two-return inverse5, controls desired physical subwindow at fixed or shrinking physical delay, not conversely absent UV tail. Actual retained linear force temporal Ward ordinary spectral ≤Cξ²/κ gives inverse-second primitive and plain charged inverse-third; stochastic transported neutral pair remains unbound. Actual weighted orbit Green scalar asymptotic and fixed-regulator projected scalar closure obstruction. Paper II actual literal top projection deficiency 75/256 q³, broad high deficiency 53/48 q³; full summed fixed source/target lower-recoupling triangular polynomial rank at all grades, geometric support capacity not actual cross-anchor rank.",
-  "verification": "Independent root+worker exact all-T nonoverlap/overlap, complete separated-stencil exterior, positive signed integrated spectral factors; 75 exact identities and 10 safe finite Hermitian diagnostics. Referee exact conditional RN current Ward and compact harmonic projection audit; actual matrix Green weighted interpolation. Track B root independently derived beta/Fourier endpoint signs, diagonal degree, capacities; 252 full summed blocks at prime1013, 4,743 exact shallow-boundary/entry identities; worker 126 at1009. No external review.",
+  "priority": "Actual conditional moving-endpoint covariant Ward, signed score contact and additive cross-anchor valuation PF rank",
+  "summary": "Exact conditional dynamical Sylvester B_force=(∂t²−¼∂s²)G. COMPLETE signed selected-link midpoint combination B2+¼∂s²B4=G(s,0)−∂s⁴H4/16, lower history cancels; original conditional past/future message scores uniform Lp Oκ^-1/2 via unit endpoint ramp RN and original reversible current, local smoothed complete signed amplitude Oκ^-1 at h=κ. Active-subset homogeneous projection preserves joint signed physical comparison, ambient long-delay contact covariance unpaid. Double deterministic pads + reversible matrix transport give κ^-3/4 relative individual retained amplitude; true vertical transport tensor singlet survives. Paper II actual all-anchor/leaf canonical valuation filtration and magnetic support + lowest-Jacobi exterior-power PF yield new ADDITIVE 95/192 q³, combined rank ≥299/192 q³; no full13.",
+  "verification": "Separate internal referee exact endpoint propagator proof, root independently verified message score conditioning/center derivative/positive physical symmetry comparison, worker reversible pad proof, tensor singlet audit. 9 exact contact integrals and SO3 Casimir structural test. Track B analytic proof and root 6,136,288 capacity cases,1,770 exact prime pivots,1,002 Jacobi minor diagnostics; worker 3,620,967,712 full capacity checks and matching exact gain ranges. No external review.",
   "blockers": [
-    "Actual signed retained ambient neutral two-return covariance, covariant transported linear Ward extension, physical low inverse fifth/E_rest and stationary atom, thermal common-energy near ties, dense common threshold.",
-    "Cross-anchor and leaf-spin cancellations in full mixed lower bands and disjoint13 H1; originality/readiness B."
+    "Actual centered conditional past/future score PRODUCT covariance and fourth-history derivative, coherent spatial accumulation and long-delay retained dynamics; full inverse fifth/E_rest, stationary atom, thermal near ties and common threshold open.",
+    "Remaining complementary mixed rank and disjoint13 H1; originality/readiness B."
   ],
-  "next_step": "Actual interacting estimate on retained signed covariance itself, exploiting exact force-mean Ward only with covariant transport rigor; seek a noncircular source-specific spatial/temporal suppression or decisive obstruction. Track B cross-anchor/leaf mixing of actual lower blocks, not high top-strip optimization.",
+  "next_step": "Actual interacting conditional score-contact covariance and fourth-history derivative, using message/transport bounds not assuming exterior independence. Track B true multiroot or complementary valuation coupling beyond established all-anchor sector.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0630/ACTUAL-ALL-CHARGED-TIME-TWO-RETURN-PHYSICAL-RETAINED-COVARIANCE.md",
-    "continuation/recovery/2026-12-30/0630/ACTUAL-ORBIT-GREEN-MATRIX-AND-RETURN-WEIGHTED-VERTICAL-FORM.md",
-    "continuation/recovery/2026-12-30/0630/ACTUAL-PROJECTED-LEAKAGE-SCALAR-CLOSURE-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0630/ACTUAL-RETAINED-LINEAR-FORCE-TEMPORAL-WARD.md",
-    "continuation/recovery/2026-12-30/0630/PAPER-II-ACTUAL-LOWER-RECOUPLING-BLOCK-AND-TOP-BAND-OBSTRUCTION.md",
-    "continuation/recovery/2026-12-30/0630/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0630/verify-lower-blocks-and-capacity.log",
-    "continuation/recovery/2026-12-30/0630/verify-lower-blocks-and-capacity.py",
-    "continuation/recovery/2026-12-30/0630/verify-two-return-and-force-ward.log",
-    "continuation/recovery/2026-12-30/0630/verify-two-return-and-force-ward.py"
+    "continuation/recovery/2026-12-30/0645/ACTUAL-COVARIANT-ENDPOINT-WARD-SIGNED-SCORE-CONTACT.md",
+    "continuation/recovery/2026-12-30/0645/ACTUAL-DOUBLE-ENDPOINT-PAD-NEUTRAL-RETURN-SUPPRESSION.md",
+    "continuation/recovery/2026-12-30/0645/ACTUAL-VERTICAL-COVARIANT-TRANSPORT-AND-SURVIVING-SINGLET.md",
+    "continuation/recovery/2026-12-30/0645/PAPER-II-ACTUAL-VALUATION-MAGNETIC-PF-CROSS-ANCHOR-RANK.md",
+    "continuation/recovery/2026-12-30/0645/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0645/verify-signed-contact-and-transport.log",
+    "continuation/recovery/2026-12-30/0645/verify-signed-contact-and-transport.py",
+    "continuation/recovery/2026-12-30/0645/verify-valuation-PF-capacity.log",
+    "continuation/recovery/2026-12-30/0645/verify-valuation-PF-capacity.py"
   ]
 }

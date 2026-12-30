@@ -1,0 +1,10 @@
+PASS 6136288 root exact magnetic support/capacity cases across all residues
+gain 16 2011 2093
+gain 32 16201 16699
+gain 64 129749 132231
+gain 128 1037997 1049055
+gain 256 8302941 8349583
+gain 512 66417341 66608879
+gain 1024 531309949 532086191
+PASS 1770 exact prime canonical quotient pivot checks
+PASS 1002 small irreducible Jacobi lowest-eigenspace minor diagnostics
