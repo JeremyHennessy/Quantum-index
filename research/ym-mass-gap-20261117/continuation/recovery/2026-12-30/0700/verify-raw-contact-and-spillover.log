@@ -1,0 +1,12 @@
+PASS 7 exact symbolic Gaussian/contact/normalization identities
+PASS 1673 exact spillover minors and full replacement determinants
+PASS explicit two-pivot counterexample
+blind 16 7173 7659
+blind 32 50841 52847
+blind 64 380737 388855
+blind 128 2942609 2975239
+blind 256 23129393 23260199
+blind 512 183392881 183916647
+blind 1024 1460581617 1462677735
+PASS 2046624 exact impossible same-valuation target positions
+PASS exact Riemann density integral 65/48
