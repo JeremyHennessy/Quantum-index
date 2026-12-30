@@ -1,0 +1,7 @@
+b0 3 N 13 prime 1013 rows 756 cols 564 rank 564
+b0 3 N 14 prime 1013 rows 1024 cols 711 rank 711
+b0 3 N 15 prime 1013 rows 1356 cols 885 rank 885
+b0 4 N 17 prime 1013 rows 1764 cols 1326 rank 1326
+b0 4 N 18 prime 1013 rows 2256 cols 1600 rank 1600
+b0 4 N 19 prime 1013 rows 2844 cols 1914 rank 1914
+PASS six independent exact small-prime limiting module full-column ranks

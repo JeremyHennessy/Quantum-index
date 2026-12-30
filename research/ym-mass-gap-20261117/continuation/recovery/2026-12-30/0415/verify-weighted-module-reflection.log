@@ -1,0 +1,13 @@
+b0 5 N 21 prime 1013 sign 1 rows 1770 cols 1446 rank 1446
+b0 5 N 21 prime 1013 sign -1 rows 1770 cols 1232 rank 1232
+b0 5 N 22 prime 1013 sign 1 rows 2178 cols 1690 rank 1690
+b0 5 N 22 prime 1013 sign -1 rows 2178 cols 1446 rank 1446
+b0 5 N 23 prime 1013 sign 1 rows 2652 cols 1960 rank 1960
+b0 5 N 23 prime 1013 sign -1 rows 2652 cols 1690 rank 1690
+b0 6 N 25 prime 1013 sign 1 rows 3200 cols 2600 rank 2600
+b0 6 N 25 prime 1013 sign -1 rows 3200 cols 2265 rank 2265
+b0 6 N 26 prime 1013 sign 1 rows 3828 cols 2975 rank 2975
+b0 6 N 26 prime 1013 sign -1 rows 3828 cols 2600 rank 2600
+b0 6 N 27 prime 1013 sign 1 rows 4544 cols 3385 rank 3385
+b0 6 N 27 prime 1013 sign -1 rows 4544 cols 2975 rank 2975
+PASS twelve independent exact small-prime reflection-split limiting ranks

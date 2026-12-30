@@ -1,30 +1,31 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T04:00:54.888Z",
-  "finished_utc": "2026-12-30T04:08:36.601Z",
-  "base_commit": "2d054e40de8a82331ca997e7d4979110d0070ab2",
+  "started_utc": "2026-12-30T04:15:02.719Z",
+  "finished_utc": "2026-12-30T04:26:10.504Z",
+  "base_commit": "7729003e2104896608725ebac4234ec73be8ebd3",
   "disposition": "advance",
-  "priority": "Actual coherent-band full scalar fluctuation anti-concentration, gauge-projected displacement loss, and eventual local weighted lifts h4/h5",
-  "summary": "True original noncofacial killed-bridge midpoint law plus Doob Jensen gives rank-free coherent-band order-N complete magnetic source MSE against arbitrary exterior midpoint predictors, excludes narrow thermal-size templates. Actual conditional Berry–Esseen innovations on O(a^-1) slabs have product rectangle error O(κ√a); long-positive-delay source covariance exactly retained means, not controlled. Actual deterministic coherent rotation exact gauge-projected coupling tilt, charged native annulus and neutral second tangent original complete magnetic source; convolution minorization plus actual dense electric occupancy yield supermesh original physical projection cost at bare angle, not normalized state control. Exact flat nonzero Fourier harmonic toron correction after subtracting collective zero mode has strictly negative quadratic, physically κ^-2/3/R smaller than bare κ^-1/3/R, not full interacting. Disjoint13 h4,h5 eventual true weighted local ideal membership via q-normalized finite jet presentation, all12 two-prime limiting full ranks and graded module Artinian pairing. Global classes unpaid.",
-  "verification": "Independent internal worker proofs, root 1,043 Boolean-chain tests, 858 compact twirl/Haar orientation checks plus exact tangent-span rank9, nine toron sign/grid diagnostics with independent review, 12 exact modular limiting presentation full ranks at two primes. Prior original bridge/pressure dependencies verified. No Wilson continuum simulation, external review or worldwide priority claim.",
+  "priority": "Actual first complete conditional mixed covariance paid at physical time; relative staple effective stiffness; eventual all-residue disjoint13 local weighted lift",
+  "summary": "Actual ground FK local additive tilt + stopped path martingale + conditioned no-intermediate-mask coupling yields Cκ²N e^-cT bound on mixed covariance of COMPLETE homogeneous magnetic scalar given all exterior histories and actual boundary configs on noncofacial matching. Signed vacuum physical factor gives Cκ² a^-5 e^-cτ/a, supermesh, without ambient gap; retained conditional means still unpaid. Exact conditional effective staple action common finite rotation cancellation leaves switching cost; relative mean dressed stiffness positive for native T=oκ, charged frequency bound identifies unpaid physical low Schur frequencies. Paper II disjoint13 weighted triple-ideal SHEAF membership now eventual for every residue h0..7, full limiting ranks h0..3 and earlier h4..7 via analytic convergence/Artinian annihilation. Global coupled H¹ compatibility remains, same high-anchor exclusion extends all residues.",
+  "verification": "Independent internal derivations, root 300 finite rotation/Loewner algebra checks, 2,351 bridge coupling/relative predictor diagnostics, independently exact p1013 six unsplit and 12 reflection-split limiting full ranks h0..3, p1009 separate worker; 1,480,560 exact root all-residue CG intervals plus 2,882,496 worker cases. No continuum simulation/external review.",
   "blockers": [
-    "Actual physical retained-mean/dressed neutral source propagation and complete normalized E_rest, inverse fifth, stationary atom, common positive threshold and all-group continuum remain open. Projected norm loss does not bound normalized adaptive state.",
-    "Actual global central normalization for all disjoint13 residues, explicit finite thresholds h4,5, h≤3 weighted local lifts, adjacent omission detector-image constraints; originality/readiness unresolved."
+    "Actual ambient covariance of full retained exterior and boundary means on physical time, E_rest, inverse fifth, stationary atom, dense physical common threshold and all-group continuum remain open. Conditional mixing not ambient.",
+    "Actual coupled global central normalization all disjoint13 h residues, common eventual cutoff q0 not computed, adjacent omitted triangle detector-image constraints; originality/readiness unresolved."
   ],
-  "next_step": "Actual interacting retained conditional-mean propagation or gauge-adaptive fluctuation-dressed source estimate beyond deterministic projection/flat harmonic. B: global coupled map or bounded h≤3 weighted module, no finite grade census.",
+  "next_step": "Attack actual interacting retained conditional full means at physical separation, not conditional first term again; seek low physical-frequency relative Schur suppression. Track B global coupled H1 compatibility, no more local residue rank census.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0400/ACTUAL-COHERENT-BAND-SCALAR-ANTI-CONCENTRATION-AND-TEMPLATE-EXCLUSION.md",
-    "continuation/recovery/2026-12-30/0400/ACTUAL-GAUGE-TWIRLED-COHERENT-DISPLACEMENT-AND-CHARGED-ANNULUS.md",
-    "continuation/recovery/2026-12-30/0400/HARMONIC-INHOMOGENEOUS-TORON-BRANCH-ZERO-MODE-SUBTRACTED.md",
-    "continuation/recovery/2026-12-30/0400/PAPER-II-DISJOINT-H4-H5-EVENTUAL-WEIGHTED-LOCAL-LIFT.md",
-    "continuation/recovery/2026-12-30/0400/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0400/verify-coherent-anticoncentration.log",
-    "continuation/recovery/2026-12-30/0400/verify-coherent-anticoncentration.py",
-    "continuation/recovery/2026-12-30/0400/verify-gauge-twirl.log",
-    "continuation/recovery/2026-12-30/0400/verify-gauge-twirl.py",
-    "continuation/recovery/2026-12-30/0400/verify-toron-nonzero-casimir.log",
-    "continuation/recovery/2026-12-30/0400/verify-toron-nonzero-casimir.py",
-    "continuation/recovery/2026-12-30/0400/verify-weighted-module-limit.log",
-    "continuation/recovery/2026-12-30/0400/verify-weighted-module-limit.py"
+    "continuation/recovery/2026-12-30/0415/ACTUAL-CONDITIONAL-STAPLE-ACTION-FINITE-ROTATION-AND-FISHER-HESSIAN.md",
+    "continuation/recovery/2026-12-30/0415/ACTUAL-EXTERIOR-CONDITIONAL-MIXED-COVARIANCE-PHYSICAL-TIME.md",
+    "continuation/recovery/2026-12-30/0415/PAPER-II-DISJOINT-ALL-RESIDUES-EVENTUAL-WEIGHTED-LOCAL-LIFT.md",
+    "continuation/recovery/2026-12-30/0415/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0415/verify-all-residue-global-band.log",
+    "continuation/recovery/2026-12-30/0415/verify-all-residue-global-band.py",
+    "continuation/recovery/2026-12-30/0415/verify-conditional-coupling.log",
+    "continuation/recovery/2026-12-30/0415/verify-conditional-coupling.py",
+    "continuation/recovery/2026-12-30/0415/verify-staple-action-finite-rotation.log",
+    "continuation/recovery/2026-12-30/0415/verify-staple-action-finite-rotation.py",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-high.log",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-high.py",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-reflection.log",
+    "continuation/recovery/2026-12-30/0415/verify-weighted-module-reflection.py"
   ]
 }
