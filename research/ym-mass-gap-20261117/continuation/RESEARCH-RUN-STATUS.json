@@ -1,24 +1,25 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T04:59:50.881Z",
-  "finished_utc": "2026-12-30T05:10:01.366Z",
-  "base_commit": "5881d1ce1fa737c682999a2e9b4a81413ed1f788",
+  "started_utc": "2026-12-30T05:15:33.450Z",
+  "finished_utc": "2026-12-30T05:25:00.579Z",
+  "base_commit": "5f60fe42104995065012e8ce648b49af0e1cfc2a",
   "disposition": "advance",
-  "priority": "Actual global gauge-forest temporal memory/entropy, physical scalar observability and adjacent13 isolated zero-anchor closure",
-  "summary": "Exact compact coordinate return second derivative recovers original whole signed source at distinct energies. Pure-gauge one-time forest is Haar independent, yet actual history sees each scalar-coupled finite-regulator eigenprojection; scaled tree interval returns preserve resolved physical delayed covariance, raw near-contact noise unpaid. Actual forest path relative entropy Θ(|S|T) versus independent free Brownian and nonzero observed posterior drift; exact correlated-noise observer gain energy=2λ posterior amplitude for physical eigenstates. Genuine weighted temporal concentration inherits connected pressure but √(ηN) systematic floor unchanged; no physical low-band or inverse fifth upper. Paper II isolated adjacent13 j0 actual full-detector origin torsion eliminated all residues both parities q≥24, deep nonzero transvectant ladder and coprime secondary ladder; mixed anchors can cancel, full13 open.",
-  "verification": "Independent internal derivations; root 1,200 exact compact degree return moment checks, 20 free compact increment second moments, seven soft-filter controls; old actual uniform Hessian and kinetic bounds reviewed. Root 960 exact boundary factorial identities, 50 equianharmonic spin6 sums, independently constructed normalized highest-symbol modular rank ladder at q13,15,24,26 h0,3,7 (12 full ranks); separate worker 439 signs,20 equianharmonic cases,1816 margins. Guo 2003 actual author paper reviewed and classical Dixon identity credited. No external review or continuum simulation.",
+  "priority": "Actual complete ultrasoft source residual projection, charged leakage Gram and true mixed-anchor shallow-transfer necessity",
+  "summary": "Actual fresh source filter gain trace lower and exact stationary second gain diffusion; finite-regulator weighted bound on complete homogeneous low-band source minus forest posterior component O((κNδ)^1/4+sqrt(κNδ)+δ+sqrtδ). At native δ=a^K,K>13 with fixed physical volume, absolute original physical normalization residual vanishes; true posterior amplitude and inverse weighting unpaid, δ~a not controlled. Actual positive charged return resolvent leakage Gram and low-state path score identity; abstract CP and literal compact gauge-invariant hidden-switch controls falsify generic charged moments/positivity⇒neutral mass. Paper II full actual mixed detector binary transvectant/cap reduction, analytic every even admissible central coefficient nonzero, all stretched leaf outputs across ALL central depths insufficient (≥3q²/8−O(q)); explicit genuine mixed near-root quotient sector ≥3q³/8−O(q²) killed by EVERY deepest transfer d≥floor(q/2), so shallow/intermediate lower-leaf tests necessary; no full mixed kernel claim.",
+  "verification": "Independent internal derivations and root reconstruction of stationary filter trace/energy, low full-band duality, exact returned Schur identity. Root 60 rational positive returned resolvent POVM checks, ten finite radial rotor benchmarks; 15560 exact central factorial identities, 3880 stretched mixed dimensions,15520 all-residue deep-sector endpoint checks,3471 root derivative budgets; worker independent same central and endpoint cases. No external review/continuum simulation.",
   "blockers": [
-    "Actual ambient retained low physical source weight and time-integrated inverse fifth, E_rest, stationary atom, all-common-energy thermal near ties, dense common threshold and all-group continuum open.",
-    "Adjacent13 mixed-anchor actual global origin torsion and disjoint13 coupled global H1 open; manuscript originality/readiness B unresolved."
+    "Actual retained posterior low physical source amplitude, weighted adaptive filter Jacobian and inverse-five singularity, E_rest, stationary atom, common thermal near ties, dense common threshold and all-group continuum unpaid.",
+    "Mixed adjacent13 shallower/intermediate lower-leaf constraints and disjoint13 global H1 unpaid. No novelty/readiness upgrade."
   ],
-  "next_step": "Actual source-specific observation gain-to-amplitude/weighted retained propagation beyond UV and broad entropy; coupled higher-anchor full detector, not isolated zero anchor or more local census.",
+  "next_step": "Actual source-weighted posterior amplitude or neutral leakage-Gram correlations beyond charged/observation identities; genuine shallow/intermediate lower-leaf recoupling mixed-anchor rank.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0500/ACTUAL-GLOBAL-GAUGE-FOREST-TEMPORAL-ENTROPY-AND-NEUTRAL-FILTER.md",
-    "continuation/recovery/2026-12-30/0500/PAPER-II-ADJACENT-ISOLATED-ZERO-ANCHOR-ORIGIN-TORSION-CLOSED.md",
-    "continuation/recovery/2026-12-30/0500/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0500/verify-j0-deep-transvectant-ladders.log",
-    "continuation/recovery/2026-12-30/0500/verify-j0-deep-transvectant-ladders.py",
-    "continuation/recovery/2026-12-30/0500/verify-tree-return-and-entropy.log",
-    "continuation/recovery/2026-12-30/0500/verify-tree-return-and-entropy.py"
+    "continuation/recovery/2026-12-30/0515/ACTUAL-RETURN-RESOLVENT-DEFECT-AND-NEUTRAL-COUNTERCONTROLS.md",
+    "continuation/recovery/2026-12-30/0515/ACTUAL-ULTRASOFT-POSTERIOR-SOURCE-PROJECTION-AND-FRESH-GAIN.md",
+    "continuation/recovery/2026-12-30/0515/PAPER-II-MIXED-ANCHOR-TRANSLATION-AND-DEEP-TRANSFER-ANNIHILATION.md",
+    "continuation/recovery/2026-12-30/0515/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0515/verify-mixed-anchor-transfer.log",
+    "continuation/recovery/2026-12-30/0515/verify-mixed-anchor-transfer.py",
+    "continuation/recovery/2026-12-30/0515/verify-neutral-return-controls.log",
+    "continuation/recovery/2026-12-30/0515/verify-neutral-return-controls.py"
   ]
 }

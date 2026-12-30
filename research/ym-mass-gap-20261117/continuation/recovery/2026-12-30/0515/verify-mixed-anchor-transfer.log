@@ -1,0 +1,6 @@
+exact central coupling factorial/coeff parity sign checks 15560
+all residue actual stretched mixed input/target checks 3880
+deep cube sector q=500,h= 0 dim= 47062500 ratio= 0.3765
+deep cube sector q=500,h= 7 dim= 46309500 ratio= 0.370476
+all residue deep sector analytic endpoint checks 15520
+binary transvectant root derivative budgets 3471
