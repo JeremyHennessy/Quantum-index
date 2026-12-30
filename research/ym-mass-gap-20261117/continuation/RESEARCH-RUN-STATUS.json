@@ -1,27 +1,28 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T03:15:09.236Z",
-  "finished_utc": "2026-12-30T03:23:14.497Z",
-  "base_commit": "82eaac7acbf9bf48075b95e73ac4bb2aeed723a9",
+  "started_utc": "2026-12-30T03:30:06.963Z",
+  "finished_utc": "2026-12-30T03:38:24.405Z",
+  "base_commit": "4b4a6c4b43e78538d8e1c372b61e039273e1ee9d",
   "disposition": "advance",
-  "priority": "Actual full far-plane fixed physical frequency response; conserved-energy coherent transport; disjoint 13-cut bounded triple-residue",
-  "summary": "Actual full vacuum rest exactly equals four times centered magnetic rest; spatial RP and true retarded cone give volume-free integrated high temporal Fourier frequency tail at fixed physical far axial separation for arbitrary delay, and a relative positive-smear plateau bound. Finite-circle even-data estimate costs only logarithmic factors, no extra inverse mesh powers; actual far smear and near-plane amplitude unpaid. Actual energy-density odd moments through fifth and coherent separated band transport gradient-paid, not a scalar gap. Disjoint 13-cut genuine joint triple-collision local kernel confined to ≤13 offsets at high grades with exact eventual local dimensions; all 21 limiting jet matrices full rank, h7 injective and h6 unique one-dimensional obstruction. Actual weighted lift/global H1 unproved.",
-  "verification": "Root independent 3,694 normalization, cone tail, smear and finite-circle inequalities; referee 19,635 periodic +36 shifted-moment checks; 3,993 exact conserved-energy commutator checks; root reproduced 42 two-prime limiting rational jet rank certificates and 392 exact finite cap cases. Internal derivation and arithmetic only. No physical Wilson simulation or external review.",
+  "priority": "Actual log-path Dirichlet dynamics preserving full physical scalar source; actual classical regression falsifier; h6/h7 weighted triple-ideal lift",
+  "summary": "Actual coherent low-band connected-set tail plus rare-gradient product form gives complete original vacuum positive-time and smooth resolved spectral comparison to true Dirichlet restriction excluding only growing hot clusters, at fixed physical side and prescribed logarithmic coupling, with arbitrary polynomial or simultaneous superpolynomial accuracy. Good domain neutral amplitude unpaid. Actual classical local magnetic regression fails uniformly relatively near flat fields and actual homogeneous centered covariance native slope differs by ≥2(9−3√6) in liminf under admitted joint energy envelope, not physical delay. Actual periodic strong-electric fixed-graph lowest plaquette spectral band has exact neutral hopping and bright branch 6/κ−71κ³/840+O_L(κ⁷), mass3κ²+O_L(κ⁶), high spectral remainder; not log path. Disjoint13 actual h6 quadratic+cubic coprime deformation lifts eliminate unique residue in weighted Artinian carrier, h7 unit detector; genuine local ideal membership, no global normalization or H1.",
+  "verification": "Internal separate worker derivations and root 927 cutoff/Dirichlet/scaling/Jensen diagnostics, 10,393 exact rational, periodic incidence and center-sign/Fourier checks, 15,547 exact divided difference/Artinian caps plus 10 original polynomial derivative matrix rank checks. Prior coherent tail and joint-pressure energy envelope explicitly reviewed. No Wilson continuum simulation or external review.",
   "blockers": [
-    "Actual complete normalized fixed-physical-time near-plane and far positive smeared scalar source amplitudes, E_rest, inverse fifth, stationary atom, dense common threshold and all-group continuum remain open.",
-    "Actual weighted triple collision lifts/global central normalization and adjacent omission detector-image constraints remain unpaid. Worldwide priority and both manuscript readiness remain unresolved."
+    "Actual physically calibrated good-domain coherent neutral propagation and full source amplitude, E_rest, uncut inverse fifth, stationary atom, dense common threshold and all-group continuum remain open. Classical slope and strong-electric regime not physical continuum evidence.",
+    "Global central normalization/cohomology h6,7, remaining h≤5 weighted lifts and adjacent omission detector-image constraints; worldwide originality/readiness unresolved."
   ],
-  "next_step": "Attack actual normalized far positive smear/near-plane collective response with genuine interacting bound or decisive falsifier, no more retained information/locality optimization. Track B actual weighted bounded triple-residue lift or adjacent triangle T-image; historical evidence unchanged.",
+  "next_step": "Seek actual interacting source bound on the good configuration Dirichlet dynamics with retained dense coherent sector, beyond compression and classical local regression. Track B actual global normalization of h6,h7 or bounded residual lifts, no finite grade census.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0315/ACTUAL-CONSERVED-ENERGY-FIFTH-MOMENT-AND-COHERENT-TRANSPORT.md",
-    "continuation/recovery/2026-12-30/0315/PAPER-II-DISJOINT-THIRTEEN-BOUNDED-TRIPLE-RESIDUE.md",
-    "continuation/recovery/2026-12-30/0315/ROOT-PHYSICAL-FAR-PLANE-POSITIVE-FREQUENCY-BUDGET.md",
-    "continuation/recovery/2026-12-30/0315/ROOT-VERIFICATION.md",
-    "continuation/recovery/2026-12-30/0315/verify-conserved-fifth-moment.log",
-    "continuation/recovery/2026-12-30/0315/verify-conserved-fifth-moment.py",
-    "continuation/recovery/2026-12-30/0315/verify-disjoint-cap-jet-limit.log",
-    "continuation/recovery/2026-12-30/0315/verify-disjoint-cap-jet-limit.py",
-    "continuation/recovery/2026-12-30/0315/verify-far-plane-budget.log",
-    "continuation/recovery/2026-12-30/0315/verify-far-plane-budget.py"
+    "continuation/recovery/2026-12-30/0330/ACTUAL-CLASSICAL-REGRESSION-RELATIVE-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0330/ACTUAL-LOG-PATH-GOOD-CONFIGURATION-DIRICHLET-COMPRESSION.md",
+    "continuation/recovery/2026-12-30/0330/ACTUAL-PERIODIC-SCALAR-MAGNETIC-HOPPING-AND-SOURCE-BAND.md",
+    "continuation/recovery/2026-12-30/0330/PAPER-II-DISJOINT-H6-H7-ACTUAL-WEIGHTED-TRIPLE-IDEAL-LIFT.md",
+    "continuation/recovery/2026-12-30/0330/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0330/verify-dirichlet-and-regression.log",
+    "continuation/recovery/2026-12-30/0330/verify-dirichlet-and-regression.py",
+    "continuation/recovery/2026-12-30/0330/verify-h6-weighted-lift.log",
+    "continuation/recovery/2026-12-30/0330/verify-h6-weighted-lift.py",
+    "continuation/recovery/2026-12-30/0330/verify-scalar-hopping.log",
+    "continuation/recovery/2026-12-30/0330/verify-scalar-hopping.py"
   ]
 }

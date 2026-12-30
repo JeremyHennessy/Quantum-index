@@ -1,0 +1,14 @@
+2 -2*q*(4*q + 3)/(3*(q + 1)*(3*q + 2)*(3*q + 4))
+3 2*q*(2*q + 1)*(4*q + 3)/((q + 1)*(3*q + 1)*(3*q + 2)*(3*q + 4))
+PASS 15547 exact symbolic divided differences, complete intersection, Artinian caps
+q 2 shift 2 source columns 12 target rank 18 extended 19
+q 2 shift 3 source columns 12 target rank 18 extended 19
+q 3 shift 2 source columns 20 target rank 30 extended 31
+q 3 shift 3 source columns 20 target rank 32 extended 33
+q 4 shift 2 source columns 30 target rank 44 extended 45
+q 4 shift 3 source columns 30 target rank 48 extended 49
+q 6 shift 2 source columns 56 target rank 78 extended 79
+q 6 shift 3 source columns 56 target rank 86 extended 87
+q 8 shift 2 source columns 90 target rank 120 extended 121
+q 8 shift 3 source columns 90 target rank 132 extended 133
+PASS 10 literal polynomial detector correction-class rank checks
