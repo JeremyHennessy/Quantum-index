@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T03:30:06.963Z",
+  "finished_utc": "2026-12-30T03:38:24.405Z",
+  "base_commit": "4b4a6c4b43e78538d8e1c372b61e039273e1ee9d",
+  "disposition": "advance",
+  "priority": "Actual log-path Dirichlet dynamics preserving full physical scalar source; actual classical regression falsifier; h6/h7 weighted triple-ideal lift",
+  "summary": "Actual coherent low-band connected-set tail plus rare-gradient product form gives complete original vacuum positive-time and smooth resolved spectral comparison to true Dirichlet restriction excluding only growing hot clusters, at fixed physical side and prescribed logarithmic coupling, with arbitrary polynomial or simultaneous superpolynomial accuracy. Good domain neutral amplitude unpaid. Actual classical local magnetic regression fails uniformly relatively near flat fields and actual homogeneous centered covariance native slope differs by ≥2(9−3√6) in liminf under admitted joint energy envelope, not physical delay. Actual periodic strong-electric fixed-graph lowest plaquette spectral band has exact neutral hopping and bright branch 6/κ−71κ³/840+O_L(κ⁷), mass3κ²+O_L(κ⁶), high spectral remainder; not log path. Disjoint13 actual h6 quadratic+cubic coprime deformation lifts eliminate unique residue in weighted Artinian carrier, h7 unit detector; genuine local ideal membership, no global normalization or H1.",
+  "verification": "Internal separate worker derivations and root 927 cutoff/Dirichlet/scaling/Jensen diagnostics, 10,393 exact rational, periodic incidence and center-sign/Fourier checks, 15,547 exact divided difference/Artinian caps plus 10 original polynomial derivative matrix rank checks. Prior coherent tail and joint-pressure energy envelope explicitly reviewed. No Wilson continuum simulation or external review.",
+  "blockers": [
+    "Actual physically calibrated good-domain coherent neutral propagation and full source amplitude, E_rest, uncut inverse fifth, stationary atom, dense common threshold and all-group continuum remain open. Classical slope and strong-electric regime not physical continuum evidence.",
+    "Global central normalization/cohomology h6,7, remaining h≤5 weighted lifts and adjacent omission detector-image constraints; worldwide originality/readiness unresolved."
+  ],
+  "next_step": "Seek actual interacting source bound on the good configuration Dirichlet dynamics with retained dense coherent sector, beyond compression and classical local regression. Track B actual global normalization of h6,h7 or bounded residual lifts, no finite grade census.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0330/ACTUAL-CLASSICAL-REGRESSION-RELATIVE-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0330/ACTUAL-LOG-PATH-GOOD-CONFIGURATION-DIRICHLET-COMPRESSION.md",
+    "continuation/recovery/2026-12-30/0330/ACTUAL-PERIODIC-SCALAR-MAGNETIC-HOPPING-AND-SOURCE-BAND.md",
+    "continuation/recovery/2026-12-30/0330/PAPER-II-DISJOINT-H6-H7-ACTUAL-WEIGHTED-TRIPLE-IDEAL-LIFT.md",
+    "continuation/recovery/2026-12-30/0330/ROOT-VERIFICATION.md",
+    "continuation/recovery/2026-12-30/0330/verify-dirichlet-and-regression.log",
+    "continuation/recovery/2026-12-30/0330/verify-dirichlet-and-regression.py",
+    "continuation/recovery/2026-12-30/0330/verify-h6-weighted-lift.log",
+    "continuation/recovery/2026-12-30/0330/verify-h6-weighted-lift.py",
+    "continuation/recovery/2026-12-30/0330/verify-scalar-hopping.log",
+    "continuation/recovery/2026-12-30/0330/verify-scalar-hopping.py"
+  ]
+}
