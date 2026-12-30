@@ -1,0 +1,5 @@
+linear 3 periodic trace rows 81 trace rank 81 bracket rows 486 rank 153 ambient 243
+linear 4 periodic trace rows 192 trace rank 192 bracket rows 1152 rank 375 ambient 576
+linear 8 core trace rows 30 trace rank 30 bracket rows 264 rank 36 ambient 36
+compact 3 trace rank 81 all rows 567 rank 162 ambient 243
+Exact modular first bracket rank PASS
