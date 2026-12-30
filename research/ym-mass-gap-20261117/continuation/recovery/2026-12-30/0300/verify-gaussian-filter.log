@@ -1,0 +1,5 @@
+a 0.001 native T 3149.3274776241683 physical window 3.149327477624168 normalized exponential paid
+a 0.0001 native T 5598.80440466519 physical window 0.5598804404665191 normalized exponential paid
+a 1e-06 native T 12597.309910496673 physical window 0.012597309910496672 normalized exponential paid
+a 1e-08 native T 22395.217618660758 physical window 0.0002239521761866076 normalized exponential paid
+PASS 1019 Fourier, rectangular operator norm, Gaussian tail and physical scaling diagnostics
