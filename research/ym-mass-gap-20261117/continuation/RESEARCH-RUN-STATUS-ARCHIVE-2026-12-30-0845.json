@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-30T08:45:51.367Z",
+  "finished_utc": "2026-12-30T08:55:35.604Z",
+  "base_commit": "65a0d883f1fa97ceff59a889629afdd4731fa2be",
+  "disposition": "advance",
+  "priority": "Both-parts retained signed source, exact full incidence spectral factor and actual cold local fluctuation; raw fixed-shift PF",
+  "summary": "Actual both magnetic and kinetic local conditional source preserves original full thermal physical-delay response with finite-stencil exp error. Full-incidence 4V−T=5V−H has exact unequal-energy factor5/2 vs J; radial virial identities cancel oscillator only up to fixed-frame derivative, moving exterior work and Oκ^-1 local residual. Actual cold harmonic signed quadratic budgets strictly positive with private-edge local variance, limited growing native supports. Complete deterministic cold homogeneous source modulation survives both projections; true time-dependent unaligned product shifts have exact full signed mean cost (joint Gibbs entropy root deduction), no ambient probability conclusion. Paper II actual raw sign-separable fixed-shift parity PF rank fully injective s≤2r−3 and max, intermediate rank deficits≤1,2.",
+  "verification": "Two worker/referee checks incl full signed projection and exact conditional freeze, root radial form and global spectral factor; actual pressure+local L²/conditional Gaussian positivity. Exact root 8,614 nonempty parity matrices mod1009, 8,561 full ranks, 25,846 structural interval constraints, 128 quaternion checks. Internal only.",
+  "blockers": [
+    "Actual normalized stochastic cold neutral connected covariance and moving-frame exterior work, E_rest, limiting atom, thermal ultra-soft, inverse fifth/common threshold/all groups.",
+    "Mixed source jet orders/leaf quotient, disjoint13 H1/full rank, originality/readiness B."
+  ],
+  "next_step": "Actual signed retained staple dispersion + moving exterior work physical covariance beyond local harmonic limit; investigate mixed raw fixed-shift PF filtration on complete leaf quotient.",
+  "evidence_paths": [
+    "continuation/recovery/2026-12-30/0845/ACTUAL-BOTH-PARTS-RETAINED-SIGNED-SOURCE-AND-COLD-COHERENT-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0845/ACTUAL-FULL-INCIDENCE-SPECTRAL-FACTOR-RADIAL-VIRIAL-AND-TYPICAL-FLUCTUATION.md",
+    "continuation/recovery/2026-12-30/0845/ACTUAL-DETERMINISTIC-PATH-ISOMETRY-INTEGRATED-SIGNED-RESPONSE.md",
+    "continuation/recovery/2026-12-30/0845/PAPER-II-CENTERED-FIXED-SHIFT-RAW-PARITY-PF-RANK.md",
+    "continuation/recovery/2026-12-30/0845/verify-incidence-quaternion-and-pf.js",
+    "continuation/recovery/2026-12-30/0845/verify-incidence-quaternion-and-pf.log",
+    "continuation/recovery/2026-12-30/0845/ROOT-VERIFICATION.md"
+  ]
+}
