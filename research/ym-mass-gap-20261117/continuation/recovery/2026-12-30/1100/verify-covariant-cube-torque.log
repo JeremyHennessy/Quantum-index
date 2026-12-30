@@ -1,0 +1,4 @@
+axis 0 I 633 R1 785 R2 705
+axis 1 I 71 R1 927 R2 306
+axis 2 I 213 R1 478 R2 479
+Exact cube identities + torque residual 393 PASS
