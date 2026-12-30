@@ -1,0 +1,47 @@
+{
+  "spinMoments": 4225,
+  "additiveCases": 1056,
+  "additiveChecks": 4589352,
+  "examples": [
+    {
+      "q": 128,
+      "Mf": 28,
+      "T": 8,
+      "Mm": 16,
+      "H": 8,
+      "fixed": 435,
+      "addition": 81,
+      "total": 516
+    },
+    {
+      "q": 256,
+      "Mf": 60,
+      "T": 19,
+      "Mm": 37,
+      "H": 18,
+      "fixed": 1891,
+      "addition": 380,
+      "total": 2271
+    },
+    {
+      "q": 1024,
+      "Mf": 252,
+      "T": 83,
+      "Mm": 165,
+      "H": 82,
+      "fixed": 32131,
+      "addition": 6972,
+      "total": 39103
+    },
+    {
+      "q": 4096,
+      "Mf": 1020,
+      "T": 339,
+      "Mm": 677,
+      "H": 338,
+      "fixed": 521731,
+      "addition": 115260,
+      "total": 636991
+    }
+  ]
+}
