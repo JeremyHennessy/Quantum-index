@@ -1,0 +1,5 @@
+PASS 2005 angular harmonic inversion, sphere distance/semiconvex and spectral calculus checks
+L 40 k0 2.387601588031991 I5 low finite discrete (zero omitted) 0.0009223293483849155 asymptotic log2 increment 0.0006078141558410295
+L 80 k0 2.3876022019564127 I5 low finite discrete (zero omitted) 0.0014532432386592242 asymptotic log2 increment 0.0006078135306919828
+L 160 k0 2.3876022403035084 I5 low finite discrete (zero omitted) 0.002022379225485842 asymptotic log2 increment 0.0006078134916437985
+PASS harmonic mode diagnostics; no Wilson simulation or physical proof

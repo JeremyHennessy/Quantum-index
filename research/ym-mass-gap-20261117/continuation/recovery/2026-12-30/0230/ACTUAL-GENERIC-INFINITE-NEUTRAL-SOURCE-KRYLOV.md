@@ -1,0 +1,33 @@
+# Actual interacting homogeneous scalar response has infinitely many populated spectral energies at generic finite-regulator coupling
+2026-12-30 02:30 UTC · independent Track A derivation, root algebraic review. A dynamical falsification of exact fixed finite-mode closure, not an estimate of infrared decay.
+
+Fix finite 3D periodic SU(2) lattice L≥3, Hκ=κ^-1 H̃_g, g=κ², H̃_g=T0+gW, T0=−Δround/2, W=P−Σ_p a_p, a_p=ReTr U_p/2. Ground φ_g positive, unique, gauge invariant. Let p be one fixed plaquette; its fundamental SU2 character multiplication a_p=χ_1(U_p)/2. χ_r(U_p) is gauge-invariant unit vector in Haar L² and each of four distinct links has irrep grade r. T0 eigenenergy E_r=2r(r+2) on this character, E_0=0. Character recurrence a_p χ_k=(χ_(k+1)+χ_(k−1))/2. Use Kato analytic normalized ground in g near zero from simple constant ground, and Riesz spectral cluster P_r(g) near E_r (not assumed simple; full original degenerate cluster). For each fixed finite list r, disjoint clusters stay distinct for sufficiently small g>0. P_r preserves Gauss physical space; source and χ states are singlets.
+
+## 1. Extremal path calculation at small positive g
+The coefficient of χ_k in φ_g at order g^k is
+ c_k=1/[2^k ∏_(j=1)^k E_j].
+To see this, each fundamental plaquette multiplication shifts each touched link grade by ±1. Reaching maximal grade k on **all four** links of p in k factors forces every multiplication to raise every one of these four labels. The only elementary face containing all four is p for L≥3. Thus repeated a_p and the raising character chain are the unique contributions at this order; no normalization/eigenenergy shift terms with fewer multiplications or additional constant W term reach the extremal sector. The actual unperturbed resolvent preserves link grades; along the chain each intermediate χ_j has E_j. Ground resolvent denominators and negative magnetic term cancel signs, giving c_k.
+
+Consider the scalar <χ_r,P_r(g) ∂_g φ_g>. Its first possible order is g^(r−1): the derivative of order-k ground term supplies k multiplications but g^(k−1); Riesz expansion supplies r−k remaining. Same unique maximal path rule forces all r multiplications to be p with all four labels raised. Up to this order the relevant Riesz coefficient from χ_k to χ_r is the residue of (−1/2)^(r−k) times ∏_(j=k)^r (z−E_j)^−1 around E_r, namely
+ (−1/2)^(r−k)/∏_(l=k)^(r−1)(E_r−E_l).
+All E_j distinct along this raising chain; other degeneracy at E_r is harmless because projection is onto the whole cluster, and paths that do not reach the extremal state cannot contribute. Hence
+ <χ_r,P_r(g) ∂_g φ_g> = C_r g^(r−1)+O_L,r(g^r),
+ C_r=2^-r Σ_(k=1)^r [(-1)^(r−k)k/(∏_(j≤k)E_j ∏_(l=k)^(r−1)(E_r−E_l))].
+Using E_j=2j(j+2), E_r−E_l=2(r−l)(r+l+2), rewrite denominator:
+ ∏_(j≤k) E_j=2^(k−1) k!(k+2)! ,
+ ∏_(l=k)^(r−1)(E_r−E_l)=2^(r−k)(r−k)!(2r+1)!/(r+k+1)!.
+Then
+ C_r=[2^(1−2r)/(2r+1)!] * (1/r!) Σ_(k=0)^r (-1)^(r−k) binom(r,k) k∏_(j=3)^(r+1)(k+j).
+The k=0 term zero, empty product for r=1. Last polynomial is monic degree r, so its r-th forward difference is r!. Thus C_r=1/[2^(2r−1)(2r+1)!]>0. No approximation of degenerate cluster by one eigenstate; derivative source is nonzero in the actual Riesz cluster.
+
+Differentiate eigenvalue equation:
+ (H̃_g−E_g) ∂_g φ_g=−(W−〈W〉)φ_g.
+On cluster P_r(g) for r≥1, vacuum-relative scaled Hamiltonian invertible for small g. Hence P_r(g)(W−〈W〉)φ_g≠0. For each K, all r=1..K simultaneously contribute nonzero amplitude to distinct actual energy clusters for sufficiently small g. The exact coefficient is tiny and factorially decaying, so this supports neither large source overlap nor low frequency.
+
+## 2. Generic infinite spectral support, not merely arbitrarily many at different couplings
+Let D_g=H̃_g−E_g and F_g=(W−〈W〉)φ_g. For each positive integer K consider Gram determinant of {F_g,D_gF_g,…,D_g^(K−1)F_g}. These actual smooth vectors are analytic locally in g>0: simple ground elliptic family, bounded smooth potential, analytic eigenprojection/exact eigenfunction equation and repeated elliptic smoothing imply analytic dependence in every fixed Sobolev norm, so every indicated finite polynomial power analytic. The real analytic Gram determinant nonzero for sufficiently small g by K distinct nonzero spectral clusters and Vandermonde (a nonzero polynomial of degree K−1 cannot vanish on at least K points). Thus its zeros are discrete on (0,∞). Exclude their countable union over K: for each remaining generic g, every Gram determinant is strictly positive and actual scalar source spectral support has infinitely many distinct energies. Conversely any finite support would annihilate source by its characteristic polynomial. This is at every fixed finite spatial regulator except a countable set of positive couplings that may include the prescribed path; it says nothing quantitative about approximation rank or infrared amplitudes at weak running coupling.
+
+Since the actual complete signed homogeneous source out of vacuum is ±2κ F_g (with original normalization factor), it has same infinite spectral support. Physical frequencies scale by 1/(κa) from D_g. At any fixed finite positive thermal period β, the physical Gauss-projected Gibbs dissipative positive-frequency measure contains all these vacuum-to-source transitions with strictly positive weights p_0−p_j. Thus it too has infinitely many distinct positive frequencies at generic coupling. Other thermal near-ties can add weights; no cancellations of the nonnegative dissipative measure. This rules out exact replacement by a fixed finite-pole or fixed finite-Krylov *full* neutral response even in finite volume. A compact finite-rank approximation on a specified resolved band can still be excellent; the factorial coefficient, unbounded high energies, and generic exceptions preclude a quantitative lower bound here on the number of relevant low modes.
+
+## 3. Falsification and scope
+At a fixed finite harmonic transverse Maxwell lattice graph, a quadratic magnetic source populates only finitely many two-quanta frequencies (plus removed vacuum mean); exact finite-pole closure is possible there. Compact Abelian cosine models could also generate infinitely many high energies. Therefore infinite-mode closure failure is evidence of genuine interaction complexity, not confinement or a gap. No inference about low-frequency spectral weight, the actual positive physical inverse-fifth, E_rest, dense states or continuum theory. This complements actual local innovation positive-time suppression and the previous nonclosure; pivot toward estimating the retained weights, not proving more static/dynamical nonclosure identities merely for their own sake.
