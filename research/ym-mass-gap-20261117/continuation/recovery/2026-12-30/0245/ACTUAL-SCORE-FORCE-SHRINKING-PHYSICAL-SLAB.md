@@ -1,0 +1,25 @@
+# Actual retained score-force component has a shrinking physical-time path representation with controlled physical source error
+2026-12-30 02:45 UTC · independent Track A derivation, root review. Complements the actual full cap innovation and explicit score-force residual. The retained neutral covariance of the resulting marks is still unpaid.
+
+Same actual compact Wilson H, μ=φ² Haar, g=κ round, D0=ground transform and stationary S_t. Let left invariant round vector fields L_{e,i} in fixed frame of a link anchored at its source (orthonormal on SU2). Define scaled s_{e,i}=κ^-1/2 L_{e,i} logφ and F_{e,i}=κ^-1/2 L_{e,i} V. Since invariant kinetic Δ commutes with L_{e,i}, differentiate original eigenvalue equation Hφ=E0φ to get
+ (H−E0)L_{e,i}φ=−(L_{e,i}V)φ,
+ hence D0 s_{e,i}=−F_{e,i}.
+This is the actual vacuum score derivative identity (prior Dec29 21:30 actual dense score/Hessian), not an auxiliary heatbath drift. Each score/force component together transforms adjoint at the same source anchor under gauge action. The actual Gauss charge form/Casimir estimate established 02:00 gives lower D0 on that covariant adjoint sector c/κ. This is kinematic charged, NOT a physical singlet gap. Original μ gauge invariant and ground semigroup equivariant.
+
+Integrating true evolution,
+ s_e=−∫_0^T S_t F_e dt+S_T s_e.
+Actual fixed-link score L^8 bounded by original score subGaussian, and S_t L^8 contraction. L² decay in charged sector e^(−cT/κ) and interpolation between L²,L^8 imply ||S_T s_e||_4≤C exp(−c'T/κ) (interpolation exponent on L² is 1/3). Let X_e be the actual angular harmonic divergence field from 02:30, gauge-equivariant tangent, bounded L^4 norm under original thermal moments, components in the same scaled frame. Then
+ ||〈X_e,S_T s_e〉||₂≤C exp(−c'T/κ).
+Entire retained score-force term G_e=〈X_e,s_e〉−P_e〈X_e,s_e〉 with P_e actual conditional radial-plus-exterior expectation. Exact truncated G_e^T uses s_e^T=−∫_0^T S_t F_e dt and P_e subtraction, with
+ ||G_e−G_e^T||₂≤2C exp(−c'T/κ).
+No approximation of the neutral dot product by product of independently mixed charged components; X_e at time zero remains correlated with its force history. Components' frame contraction across times is invariant under same time-independent gauge transformation of both configurations; no assertion of independence.
+
+For deterministic spatial profile p_e, sum norms conservatively: error ≤C||p||₁ exp(−c'T/κ). At fixed physical volume N=O(a^-3), ||p||₂=1, ||p||₁≤C a^-3/2, and original rest source amplitude multiplier a^-5/2, physical norm error ≤C a^-4 exp(−c'T/κ). On actual κ~log(1/a), choose T=A κ log(1/a) so physical window aT→0 and pick A to pay *any prescribed polynomial margin*. On a resolved positive physical spectral interval Ω≥a^M, weighted inverse-fifth error norm bounded by a^-5M/2 times this physical norm, still paid by choosing A sufficiently large. This is not the uncut ultrasoft interval, not a proof the original retained amplitude is bounded, and not a new source calibration. It does give an actual nonlocal score derivative component with physical-normalization-safe finite time truncation, avoiding ordinary absolute error vs relative-source confusion.
+
+## Exact original disjoint path mark covariance
+Define A_e^+(U_[0,T])=−∫_0^T X_e(U_0)·F_e(U_v)dv. Conditional expectation given U0 is 〈X_e,s_e^T〉 exactly by the actual original semigroup identity. By reversibility use backward version A_e^- on the previous T from initial time, anchored at U0, with equal conditional mean. For disjoint slabs aligned at times 0,t (t≥0), original stationary Markov process has past and future conditionally independent given U0,U_t, with the correct reverse/forward kernels. Consequently
+ Cov(〈X_e,s_e^T〉(U0),〈X_f,s_f^T〉(U_t)) = Cov(A_e^-, A_f^+)
+exactly, not a decoupling approximation. For radial-centered G_e^T, use linear subtraction of P_e conditional means; those can be represented by auxiliary μ-conditional copies at the retained radial/exterior data and actual evolution of each copy, not independent physical path updates. This exact tower representation keeps the full conditional means and mixed terms. It is a bridge to actual short-slab neutral propagation. Our positive-time charge decay only cuts temporal tail of the score; the neutral two-slab covariance, even at fixed physical separation, is still unpaid and could survive. The physical inverse-fifth, E_rest, complete source propagation, common threshold and all-group continuum existence remain open.
+
+## Falsification
+In gauge-free Gaussian models score is a linear gradient of a quadratic vacuum and commutator identity also holds; finite native score reconstruction may be easy while collective response is gapless. More directly actual charged gap can coexist with neutral singlet low energies and arbitrary slow covariance of products; no inference from the tail removal to suppression of the scalar. This exact original-law truncation is useful only with subsequent interacting estimates on the retained neutral slab marks.

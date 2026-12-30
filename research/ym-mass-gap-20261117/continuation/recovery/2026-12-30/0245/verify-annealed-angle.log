@@ -1,0 +1,10 @@
+r 1 Zr2 0.2102115571535554 log conditional test-cost -0.40081286045383563 log weighted test-cost -2.9604537008035354
+r 2 Zr2 0.17475522352441994 log conditional test-cost 9.968395660806516 log weighted test-cost 4.2240266539045495
+r 3 Zr2 0.1699429256580154 log conditional test-cost 25.13686306972416 log weighted test-cost 14.364570439998436
+r 4 Zr2 0.16846008487954495 log conditional test-cost 45.497455132365495 log weighted test-cost 27.716398690126226
+r 5 Zr2 0.16780077755247463 log conditional test-cost 71.04843352338976 log weighted test-cost 44.263455672234976
+r 6 Zr2 0.1674492448180659 log conditional test-cost 101.85276735114918 log weighted test-cost 64.06569236150199
+r 7 Zr2 0.1672394455560067 log conditional test-cost 137.982459913507 log weighted test-cost 87.19413122574828
+r 8 Zr2 0.16710413038912322 log conditional test-cost 179.48021903767398 log weighted test-cost 113.69108091205545
+r 10 Zr2 0.16694584579817007 log conditional test-cost 278.66786092922774 log weighted test-cost 176.87777513341567
+PASS 1000 semiconvex density diagnostics; Gaussian radial conditional inverse cost grows, not full-space inverse

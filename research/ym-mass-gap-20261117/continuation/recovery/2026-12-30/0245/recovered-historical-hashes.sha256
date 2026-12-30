@@ -1,0 +1,14 @@
+0c40c28843a32d8ca53eb3e0364d216f749bd7a673c5fae592b8e0e6d605b1fe  HISTORICAL-2026-12-24-1615-REPORT.md
+f43b388063f3a76fd576a642aa8022f77e22dc4c00f809eb042fc7d7233a43ed  HISTORICAL-2026-12-24-1945-REPORT.md
+022fd6b68b4035fbdffc04866a4803086c26545e2f8d6cc3d6a2bb7da407f4a0  HISTORICAL-2026-12-25-1900-ASSEMBLY.md
+ef2e110cc6b313171d5438cf6279ec0523e0f19b97e46f924695177300680cc8  historical-12cut-20261229/B-MATCHING-GLOBAL-CROSS-CENTRAL-AND-LEAF-CLOSURE.md
+977738fdb1fe141f6ce083d70eff8db48def4007994a5b0286ab281a8fc7321a  historical-12cut-20261229/B-lower-matching-32401-16,17,18,19,24,25,26,32,33,40.json
+977738fdb1fe141f6ce083d70eff8db48def4007994a5b0286ab281a8fc7321a  historical-12cut-20261229/B-lower-matching-65521-16,17,18,19,24,25,26,32,33,40.json
+00fe02c4049877101697d9c52ab2ddb1a56fe769adf9df9165d20a001f3349ee  historical-12cut-20261229/B-lower-matching-finite-closure.md
+61d46d84490ba0021f4ed79aa76b6596174376ae3cd038bc91dcf3ae5477c14c  historical-12cut-20261229/ROOT-ALL-455-TWELVE-CUT-CLOSURE.md
+7e81f2975a3f09fd047479864b9daa752284e82654a86c69df60f2cb667ea5e1  historical-12cut-20261229/ROOT-MATCHING-HIGH-MARGIN-EXACTNESS-REVIEW.md
+a95aa0220521ac6ddf8a2486f9fd3ba84e240939e40b7f0b2ab648ccfc42911a  historical-12cut-20261229/verify-complete-matching-coverage.log
+1a5d999d33bf9a7d191f0130a6dd6c73e81cdd5ac30602d8392faaaa497a3f0b  historical-12cut-20261229/verify-complete-matching-coverage.py
+bf4e91b1efe52a18e43d5be397c52fd75344871125cf223f5eacd970bb50b8ef  historical-12cut-20261229/verify-matching-actual-cohomology-rank.log
+6cf875da593c9f3d7dbb9c4d1871940fccb8a4a3b5ac1a0b4b7b904489e92e36  historical-12cut-20261229/verify-matching-reduced-corner-fast-independent.log
+665878cab23297fca051468eaf7253c97a93783c432786caceeeba5bde7d2982  historical-12cut-20261229/verify-matching-reduced-corner-fast.log

@@ -1,0 +1,1 @@
+PASS 42906 exact graph, margin, orbit, rational limit and 13-cut support checks {('disjoint', 34, 10): 45, ('adjacent', 33, 9): 60}

@@ -1,0 +1,58 @@
+# Alternative eleven-cut proof: portable assembly and exact dependencies
+
+2026-12-25 19:00 UTC research-only manuscript consolidation. Main chapter THEOREM-AND-PROOF-PENDANT-CHAPTER.md integrates all foundational and pendant-clique arguments, including the reconstructed finite matrices, exact actual valuation lemma, three polynomial-local caps (not generic saturation), the two low-grade cap quotient derivations and modular-to-rational lower witness rationale. It intentionally invokes Lemma S as established prior mathematics internal to this project. Full standalone editorial integration of S and the other eight classes remains incomplete. The original full theorem and alternate 1365/1365 H1 closure are retained, not replaced.
+
+## Exact theorem and graph classification (no fresh graph census)
+
+The complement F of an eleven-edge graph on six vertices has four edges. Its connected nontrivial four-edge component is a tree on five vertices (three shapes) or unicyclic on four vertices (cycle/paw). Disconnected partition 3+1 allows three-star, path4 or triangle plus an edge, and 2+2 allows two paths3. Other partitions need at least seven vertices. This lists nine unlabeled classes analytically. Counts 6!/|Aut F| given in original foundation. Inclusion–exclusion with complement matchings a_j gives M2=21+a2, M3=3+a2−a3. Table exactly matches prior 0330 class JSON.
+
+|class|complement|copies|M2|M3|limit|
+|--:|--|--:|--:|--:|--:|
+|1|four-star|30|21|3|93/128|
+|2|paw|180|22|4|1117/1536|
+|3|branched five-tree|360|23|5|559/768|
+|4|three-star+edge|60|24|6|373/512|
+|5|triangle+edge|60|24|6|373/512|
+|6|cycle4|45|23|5|559/768|
+|7|path5|360|24|6|373/512|
+|8|path4+edge|180|25|6|1123/1536|
+|9|two paths3|90|25|7|35/48|
+
+Limit is (1041+4M2−3M3)/1536 because leading coefficients in q³ are D0=256,D1=15/2,D2=2/3,D3=1/2 and n=8q+O(1). No fresh full11 ranks or graph recount performed.
+
+## Logically ordered lemma interfaces and proof dependencies
+
+All referenced paths below are inside the portable sources/ tree. The unchanged foundation document gives complete general representation/complex argument, higher exactness and true fixed-link-irrep cubic lattice embedding. This new chapter's §1 integrates its algebraic portion. Explicit source identities for Lemma S, **shared** earlier inputs, rather than pretending the entire alternative proof is independent of every earlier method:
+
+1. Foundation: ym-20261225-0645-b/FOUNDATION-APPENDIX.md (A.1–A.8). Defines exact U_M inclusion complex and independent H2,H3 exactness. The binary-power fact and exact residual chart are used throughout. No H1 assumption here.
+2. Prior B.2 hereditary/base: ym-20261225-0815-b/COMPANION/paw/INCUMBENT-PAW-PROOF.md, App A.1–A.4 (analytic two-star, noncentral adjacent leaf chords, original center detector) and B.1–B.4 (legitimate finite endpoint certificates). This earlier full paw proof is a shared dependency of inherited smaller graph exactness. It is independently established before the alternate 11 proof; not circular with later alternate class2. **The alternate 1365/1365 closure is a new route sharing this smaller/base mathematics, not a disjoint two-proof system with no common lemmas.** Its prior exact rank/finite appendix source files and mjs fixtures copied as historical appendices.
+3. Exact ≤9 theorem S: ym-20261225-0815-b/COMPANION/smaller/1715/REPORT.md gives the three-reference chart and jet comparison, /1745/REPORT.md pays K3,3 via actual repeated-leaf two-window quotient. ym-20261224-1945/REPORT.md pays triangular prism via exact local chart and filtered determinant, completes ≤9 with prior hereditary/base coverage. All prove actual literal n≥9. The latter two cover genuine last nine-edge shapes, not adding a new assumption. The 2015 report documents exact classification and finite witnesses, and is secondary citation for completed ≤9.
+4. Ten-edge strengthening S': smaller/2015/REPORT.md proves all-grade K3,3+one internal pair and most path/leaf deletion cases above n≥7q+6. smaller/2045/REPORT.md specifically closes K2,4+two disjoint leaf chords via commuting bounded moving-slot lifts (large margin); smaller/2145 and /2200 retain the finite class completion, generic exact bounds and source certificates. companion/k5/2115 and /2145 actual highest-weight obstruction reduction and local branch gluing; /2315 actual all-edge compatibility and literal cap recovery prove K5 ten-cut at high margin. Finite n9,10,11,12,16,17,18,19,24,25,26,32,33,40 witnesses retained. Exact finite certificate inventories and reports under companion/k5/finite and smaller/2145. Together actual all≤10 theorem n≥9. n8 K5 counterexample is separate, companion/k5/defect-n8 explicit relation and checker. None of S' relies on the later alternate eleven-cut classes (the earlier hereditary paw base is shared as explicitly disclosed).
+
+Named graph closure proofs, in order after S/S'. The class table is a lookup, not a new exhaustive rank calculation.
+
+|class|named proof and mechanism|inputs/finite exceptions|
+|--:|--|--|
+|6|ym-20261225-1630-b/DOUBLE-COLLISION-CENTER-DETECTOR-CLOSURE.md; K2,4+center+two disjoint chords, all-grade center detector n≥5q+4 at single detecting prime of complete-intersection leaf ideal; homogenize and average to remove actual central coefficient|smaller/2045 ten-edge disjoint-chord base and smaller/2200 finite closure, no new whole11 rank|
+|5|ym-20261225-1645-b/THREE-CENTER-TWO-PAIR-ROW-DESCENT-CLOSURE.md; K3,3+XY+XZ, distinct center images at leading collision, UFD row descent at all height-one primes|n≥7q+5 analytic; nine exceptions 9,10,11,16,17,18,24,25,32 local pair-image integer minors, latter six collision, first three distinct directions; actual K3,3 remaining graph S|
+|9|ym-20261225-1700-b/MIXED-OPPOSITE-PAIR-COUPLED-JET-CLOSURE.md +1645/MIXED-OPPOSITE-PAIR-THREE-JET-PARTIAL-DESCENT.md; K3,3+XY+ab, coupled opposite jets through separated pair-weight thresholds|n≥10 analytic after actual matching extraction, n9 four exact admissible reduced representatives modulo smaller K3,3+one cut base; both-prime lower witness|
+|3,4,7,8|ym-20261225-1715-b/ASYMMETRIC-MIDDLE-WINDOW-AND-COUPLED-LEAF-JET-CLOSURE.md; S8+central cut+two leaf cuts, missing spoke modes respectively spectator-a, spectator-c, center-a, center-c. Reflected binomial moments establish middle-window strictness and coupled real opposite leaf jets|Missing-c modes all grades via finite local endpoints and one n9 reduced scalar apiece. Missing-a modes analytical plus local endpoints except n9,10,16. Exact reduced joint survivors and actual leaf image upper constraints at those three grades in 1730/EXACT-SIX-ENDPOINT-REDUCED-QUOTIENT-CLOSURE.md: tiny 1/3,8,20 representative counts beyond smaller known ten-edge base; both-prime increments. S' for all shapes.|
+|2|ym-20261225-1745-b/ADJACENT-CHORD-TWO-ROUTE-CENTER-CLOSURE.md; two universal centers, adjacent leaf chords. Actual truncated shared-leaf zero detector with lower-window moment argument and separate generic rank-one prime membership n≥7q+6|Earlier B.2 A.1–A.2 noncentral base at high grades; all fourteen lower exceptions through actual triple-pair local minors and genuine UFD row descent, then ≤9 eight-cross S. Correct prior navigation typo on smaller/2015 SHA recorded 1845.|
+|1|THEOREM-AND-PROOF-PENDANT-CHAPTER.md §§3–7. K5+pendant; 1800 joint leading row support injectivity for high margin, 1815 actual weight repair at 12 exceptional grades, 1830 three rootwise polynomial-local caps.|Finite rational lifting and n9/10 quotient certificate integrated into the chapter §4/§7. S all≤9 after elimination of two actual attachment coefficients. The new chapter does not depend on the older eleven-class1 larger K4 tetrahedral delta certificates.|
+
+The previous original proof-package index ym-20261225-0815-b/STANDALONE-PROOF-INDEX.md, exact old draft ym-20261225-0545/ELEVEN-CUT-THEOREM-REVISION-DRAFT.md and 1845 full primary priority report retained. There is no implicit citation to the newer 11 theorem in proofs of S/S'; the prior full paw proof predates them and is shared input, not itself deduced from S. No new graph count was needed to verify this ordering.
+
+## Portable exact finite endpoint execution
+
+239 immutable source copies (1,631,740 bytes) with SOURCES.sha256 preserve the 26 exact proof-text dependencies from 1845 plus corresponding local scripts, logs, JSONs, earlier base proof and prior audit. Relative tree preserves historical names. Historical files have not been edited. Some legacy scripts in companion/ refer to historic directory layouts or use heavier numerical dependencies; no claim that all 58 Python scripts and all mjs scripts are ready to rerun under one simple command. In particular smaller/2200/verify_finite_receipts.py expects old sibling paths; retained for evidence, not falsely marked executed in new runner. This is an executable portable **focused chapter** and source inventory, not yet an all-six-class rerun harness. Some initial companion reports refer to previous branch snapshots or supporting historical artifacts not fully bundled beyond these files. Need standalone editing of S/S' and explicit selection/relocation of the surviving finite witnesses before a claim of complete portable proof package. Do not treat historical logs as new re-execution.
+
+Use Python 3.10+, sympy, numpy. No network. From any directory:
+  python /path/to/ym-20261225-1900-b/verify-portable.py
+  python /path/to/ym-20261225-1900-b/verify-portable.py --foundation --rootwise
+  python /path/to/ym-20261225-1900-b/verify-portable.py --pendant
+
+Wrapper SHA-verifies every copied file, rejects undeclared files, copies immutable tree into a TemporaryDirectory, executes historical exact focused programs in that disposable copy and checks all precise outcomes. Source files untouched. Foundation fixture weight-convolves n8..96 and checks 9 previously identified graph matching counts; no fresh graph census. Rootwise exact QQ cap slopes at q1..6, negative control, margin arithmetic n9..10000; two logs match historical output exactly. Pendant fixture regenerates all twelve actual invariant weighted lift lists and explicitly asserts each empty. It also rederives n9/10 exact actual projected quotient representatives, compares parsed entire integer JSON to frozen reps, checks exact row and projected-caps subspaces via underlying assertions, and recomputes all four reduced witness increments modulo primes. No full eleven-cut rank recount. Both portable runs completed return code zero, retained portable-rootwise.log and portable-pendant.log. Rigor rests on analytic proof plus exact finite witnesses, never on extrapolating finite checks.
+
+## Originality and readiness
+
+Prior primary theorem comparisons: 1845 toric (Speyer–Sturmfels, Manon), conformal (Looijenga, Moon–Yoo), apolar (Emsalem–Iarrobino, Iarrobino II, Migliore–Miró-Roig–Nagel). Genuine named powered ideal invariant ranks not implied by those reviewed statements; strict all-grade toric counterexample, raw collision conformal rank jump, explicit standard-monomial straightening failure preserved. Earlier audits 1230 binomial-edge ordinary/symbolic/Frobenius, 1245 fat-point and zonotopal, 1300 Cox/nontrivial global H² still relevant. These are scoped theorem comparisons and NOT evidence excluding every prior derivation. Classical geometry and algebra mandatory attribution. Independent specialist review and coherent final proof editing not completed. Readiness **B** remains, no external contact or publication, no remote writes. Physical mass gap and stress spectral constraints remain separate scientific tasks.

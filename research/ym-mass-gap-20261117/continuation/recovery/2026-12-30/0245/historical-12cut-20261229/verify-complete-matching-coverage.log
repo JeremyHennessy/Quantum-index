@@ -1,0 +1,6 @@
+10007 123 finite leading valuation sectors, both signs full rank
+1009 123 finite leading valuation sectors, both signs full rank
+full original cohomology maps [20, 21, 22, 23, 27, 28, 29, 30, 31] two primes
+65521 direct full graph exceptions [16, 17, 18, 19, 24, 25, 26, 32, 33, 40]
+32401 direct full graph exceptions [16, 17, 18, 19, 24, 25, 26, 32, 33, 40]
+PASS 818 coverage, rank log, original exception, graph and rational limit checks; all 455 twelve-cut labelled graphs, all n>=9 with q=floor(n/8)
