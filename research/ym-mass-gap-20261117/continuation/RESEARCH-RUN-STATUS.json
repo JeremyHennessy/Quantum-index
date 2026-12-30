@@ -1,28 +1,25 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T14:00:43.122Z",
-  "finished_utc": "2026-12-30T14:12:27.810Z",
-  "base_commit": "6f43bba5fa25ebe633bd715b5bc298e1d0aa6e98",
+  "started_utc": "2026-12-30T14:15:45.710Z",
+  "finished_utc": "2026-12-30T14:26:16.646Z",
+  "base_commit": "ae62113aeef79d3c7fe77c1d7b22548fe0cfbf19",
   "disposition": "advance",
-  "priority": "Original finite-bandpass rare-tail identity and adjacent exact leaf annihilator separation",
-  "summary": "Actual finite-slab positive probe removes ground overlap and infinitesimal inverse-first via exact endpoint antisymmetry and bandpass filter; first nonlinear correction connected. Exact ORIGINAL bandpass exponential supersolution and moving heat rare-tail identity: integrated-source L4 implies uniform bandpass UI without finite-s, ultra-soft atom separate. Exact graph counter fixed-s second-order well selection yields diverging probe offset/variance despite original physical covariance tending zero, even finite slab; mandates noncircular original-source pivot. Adjacent exact multi-step leaf multiplication torsion via Lefschetz (rank-one loss 3q³/2), individual leaf annihilator pairwise disjoint and triple sum min(3K,Q) by real projective moment wedges; actual detector not yet realizes joint maps.",
-  "verification": "Independent Track A worker/referee and root actual generator/martingale/entropy proof, graph analytic parameter/perturbation and 42 numeric illustration checks. Track B worker/root exact Lefschetz/interval proof, 724,698 checks plus 90 modular maps and 588 exact joint moment rank checks. Internal only.",
+  "priority": "Actual adaptive endpoint Fisher, critical Orlicz rare-tail transfer, adjacent full leading obstruction",
+  "summary": "Actual Wilson endpoint score Fisher for arbitrary adaptive direction, weighted double IBP cancels divergence, rank-free normalized magnetic-force and exterior conditional derivative controls with remaining relative Hess cost. Original indicator rare-tail Hardy exact transfer needs critical squared-log Orlicz UI (or Lp>2) of finite integrated source, not full L4; actual retained exceptionorial path debit transfers to this Orlicz moment; rare Orlicz divergence states survive extensive thermal cap resampling. Adjacent leading COMPLETE covariant map dimension obstruction top anchor >=15/4 q² kernel, all top-quarter/optimized mixed projection kernel >=83/128 and (23√46−153)/4 q³ respectively (up to lower order), hence deep coupling necessary, not full defect.",
+  "verification": "Track A independent worker/referee and root actual RN, weighted square and Orlicz/entropy proof, 42,025 exact square identities. Track B worker and root actual cap dimension/anchor proof, 19,312,352 exact count assertions across 1,416 grades plus worker904 separate top counts. Internal only.",
   "blockers": [
-    "Actual original integrated-source rare weighted square/L4, inverse fifth and ultra-soft atom/common threshold/continuum/all groups; fixed-s generic method fails absent additional Wilson-specific structure.",
-    "Adjacent full mixed detector beyond individual leaf map separation; final rank theorem, earlier local-lift thresholds and originality."
+    "Actual typical integrated original-source Orlicz moment, physical weighted Hess/collective source, ultra-soft residual and inverse fifth/common threshold, continuum/all groups and thermal common energy.",
+    "Adjacent full deep mixed detector, final rank theorem, common earlier local threshold/originality."
   ],
-  "next_step": "Attack actual original finite integrated source weighted square via Wilson neutral predictor, not unqualified fixed-s tilt. Track B realize joint annihilator-distinguishing leaf covariants within full detector.",
+  "next_step": "Seek original actual integrated source log-form/relative-Hessian or neutral collective dynamics; adjacent full mixed deep-anchor coefficient mechanism (leading-only quantitatively false).",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/1400/ACTUAL-FINITE-SLAB-BANDPASS-POSITIVE-PROBE.md",
-    "continuation/recovery/2026-12-30/1400/ACTUAL-ORIGINAL-BANDPASS-GRADIENT-AND-RARE-TAIL-IDENTITY.md",
-    "continuation/recovery/2026-12-30/1400/FIXED-S-PROBE-SECOND-ORDER-WELL-SELECTION-NEGATIVE-CONTROL.md",
-    "continuation/recovery/2026-12-30/1400/PAPER-II-ADJACENT-EXACT-LEAF-MULTIPLICATION-AND-JOINT-ANNIHILATORS.md",
-    "continuation/recovery/2026-12-30/1400/verify-fixed-s-graph.js",
-    "continuation/recovery/2026-12-30/1400/verify-fixed-s-graph.log",
-    "continuation/recovery/2026-12-30/1400/verify-leaf-multiplication.js",
-    "continuation/recovery/2026-12-30/1400/verify-leaf-multiplication.log",
-    "continuation/recovery/2026-12-30/1400/verify-joint-root-moments.js",
-    "continuation/recovery/2026-12-30/1400/verify-joint-root-moments.log",
-    "continuation/recovery/2026-12-30/1400/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/1415/ACTUAL-ADAPTIVE-ENDPOINT-FISHER-WEIGHTED-GRADIENT.md",
+    "continuation/recovery/2026-12-30/1415/ORIGINAL-BANDPASS-CRITICAL-ORLICZ-HARDY-TRANSFER.md",
+    "continuation/recovery/2026-12-30/1415/PAPER-II-ADJACENT-FULL-LEADING-COVARIANT-DIMENSION-OBSTRUCTION.md",
+    "continuation/recovery/2026-12-30/1415/verify-leading-band-count.js",
+    "continuation/recovery/2026-12-30/1415/verify-leading-band-count.log",
+    "continuation/recovery/2026-12-30/1415/verify-adaptive-fisher-square.js",
+    "continuation/recovery/2026-12-30/1415/verify-adaptive-fisher-square.log",
+    "continuation/recovery/2026-12-30/1415/ROOT-VERIFICATION.md"
   ]
 }
