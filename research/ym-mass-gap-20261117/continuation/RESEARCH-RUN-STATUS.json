@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T07:59:32.187Z",
-  "finished_utc": "2026-12-30T08:11:10.027Z",
-  "base_commit": "5d455b8a640246a3c74ac593cda616c2778d7e76",
+  "started_utc": "2026-12-30T08:14:53.116Z",
+  "finished_utc": "2026-12-30T08:25:46.450Z",
+  "base_commit": "7bc4d75d36a7f06ce667af614420e936923a18f0",
   "disposition": "advance",
-  "priority": "Actual thermal spatial covariance and global force returns; fused pair middle-band TP",
-  "summary": "Actual physical finite-B harmonic free-energy envelope and centered spatial chessboard, time-arc Schatten Hölder give all-common native local resolved inverse-first and no ordered native local zero atom. Spatial RP for individual nonzero Matsubara modes + Fejer/f-sum give actual UNscaled plateau-subtracted magnetic covariance→0 at fixed physical spatial separation/period, all offsets; required a normalization still unpaid. True global O2+ω²O4/4 plus explicit near X return R0 uncut weighted approximation, R0 ordinary low charge rarity extends floor exp(−cB/10κ), full positive-delay thermal covariance exp suppressed; FIVE global Hermitian returns give absolute plateau-subtracted physical-delay covariance replacement o(1) without assuming bounded response. Actual F fused pair CG factorization TN, all feasible ordered middle-window minors positive, actual joint leaf cross-magnetic opposite-sign determinant terms falsify naive combined TP; rank79/36 preserved.",
-  "verification": "Two independent Track A proofs; root exact centered pressure/Schur thermal spectral kernel/spatial reflection line and all-return symmetric χ graph/covariance estimates checked. 75 kernel diagnostics, exact midpoint geometric identities orders2,3,5,8, actual absolute error exponent. Track B root exact 3,925 fused entries,11,443 all ordered 2×2 minors and202,233 constructive path checks, actual admissible joint-sign example audited. Internal only.",
+  "priority": "Actual joint kinetic-magnetic pressure, all-link stationary retained scalar, actual static conditional doublet; progressive magnetic support",
+  "summary": "Joint nonlinear kinetic/magnetic harmonic envelope incl moving gauge null, finite-grid kinetic chessboard + actual NONCOMMUTATIVE complex trace Cauchy establishes all-common thermal local signed inverse1/zero native local atom and true kinetic fsum. Local staple seams recovered; exact separated all-time raw/retained kinetic cross; nearby cofacial all-link correction finite stencil exp time (two-sided common-window labels), short true kernel paid by arc pressure. Thus complete signed/retained unscaled spatial physical covariance bound and full homogeneous retained reduction without sparse density. Actual static conditional multi-link Wilson frustrated patch two wells unequal harmonic kinetic, tuned exponentially soft complete scalar; narrow bias averaging fails inverse5 alone, actual full exterior probability unpaid. Track B new middle-window actual pair TN with progressive high-anchor constrained magnetic support adds1211/8640 q³; coherent alternative total19591/8640, not added to old alternative.",
+  "verification": "Root/independent Track A joint Gaussian/open cube/curvature, finite spectral P_M complex trace Cauchy and exact thermal fsum, local seam and common-window label proofs. 40 harmonic diagnostics; actual static patch geometry+Schur/chain and form resonance proof, six chain stiffness checkpoints. Track B 404,424 middle-cap and73,216 progressive endpoint/tail checks; exact integrals, worker independent dimension/pivot checks. Internal only.",
   "blockers": [
-    "Physically normalized neutral return/exterior low-Matsubara spectral amplitude and E_rest; local unscaled convergence not sufficient. Finite-B ultra-exponential external R0 ties, continuum stationary atom, inverse fifth/common threshold/all-group existence open.",
-    "Actual lower-output mixed leaf/cross-root image rank, disjoint13 H1, originality/readiness B."
+    "Actual normalized neutral/collective retained covariance and rare resonance probability/source weight; E_rest, physical limiting atom, thermal ultrasoft, inverse fifth/common threshold/all-group continuum.",
+    "Actual coupled lower-output third-root image/leaf rank and disjoint13 H1, originality/readiness B."
   ],
-  "next_step": "Genuine normalized low-frequency spatial collective bound from actual Wilson interaction; five positive-time midpoint returns and stationary ring conditional estimate available. Track B actual coupled leaf overlap beyond separate pair TN.",
+  "next_step": "Actual original-law source-relative rare resonance/covariance control at fixed physical scales, leveraging exact full spatial local retained source; avoid uniform exterior assumptions. Track B actual cross-root image closure.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0800/verify-thermal-spatial-return-fused-TN.log",
-    "continuation/recovery/2026-12-30/0800/ACTUAL-THERMAL-PRESSURE-MATSUBARA-SPATIAL-BOUND.md",
-    "continuation/recovery/2026-12-30/0800/ACTUAL-GLOBAL-THERMAL-MIDPOINT-RETURNS-AND-PHYSICAL-DELAY-NEAR-CHARGE.md",
-    "continuation/recovery/2026-12-30/0800/verify-thermal-spatial-return-fused-TN.py",
-    "continuation/recovery/2026-12-30/0800/PAPER-II-FUSED-PAIR-DERIVATIVE-TOTAL-POSITIVITY-AND-JOINT-SIGN.md",
-    "continuation/recovery/2026-12-30/0800/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0815/PAPER-II-MIDDLE-BAND-PROGRESSIVE-MAGNETIC-SUPPORT-RANK.md",
+    "continuation/recovery/2026-12-30/0815/ACTUAL-STATIC-WILSON-CONDITIONAL-SCALAR-TUNNEL-AND-RESONANCE.md",
+    "continuation/recovery/2026-12-30/0815/verify-joint-pressure-and-progressive-support.py",
+    "continuation/recovery/2026-12-30/0815/verify-joint-pressure-and-progressive-support.log",
+    "continuation/recovery/2026-12-30/0815/ACTUAL-JOINT-KINETIC-MAGNETIC-PRESSURE-AND-COMPLETE-SPATIAL-RETAINED-SOURCE.md",
+    "continuation/recovery/2026-12-30/0815/ROOT-VERIFICATION.md"
   ]
 }

@@ -1,0 +1,11 @@
+PASS 40 joint weighted harmonic envelope diagnostics
+conditional rotor chain 2 tip 4.7474635492462625 core 3.0035976920978666 Hess floor 0.06718126153697357
+conditional rotor chain 4 tip 5.6153429693213095 core 3.0035976920978666 Hess floor 0.03650434494955903
+conditional rotor chain 8 tip 6.646744737920607 core 3.0035976920978666 Hess floor 0.016142805196724962
+conditional rotor chain 16 tip 7.797441419892952 core 3.0035976920978666 Hess floor 0.005900968674184394
+conditional rotor chain 32 tip 9.025103654296203 core 3.0035976920978666 Hess floor 0.0018536277540559052
+conditional rotor chain 64 tip 10.297833623535404 core 3.003597692097866 Hess floor 0.0005259034519473811
+PASS static conditional stiffness asymmetry diagnostics (analytic Schur/chain proof)
+PASS 404424 middle-band PF capacity cases and 73216 progressive source/tail endpoint cases
+PASS exact progressive integral and total 19591/8640
+PASS unit Casimir double action coefficient 9
