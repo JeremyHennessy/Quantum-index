@@ -1,23 +1,26 @@
 {
   "schema_version": 1,
-  "started_utc": "2026-12-30T09:30:51.746Z",
-  "finished_utc": "2026-12-30T09:40:38.838Z",
-  "base_commit": "29a695d9b0d7805befdf966a37074e5104c7d976",
+  "started_utc": "2026-12-30T09:45:52.089Z",
+  "finished_utc": "2026-12-30T09:55:56.286Z",
+  "base_commit": "c56dbefb501b31151ab6088493cd0699ad5ebdef",
   "disposition": "advance",
-  "priority": "Source-weighted gauge horizontal localization and direct geometry; actual horizontal obstruction; deep quotient-compatible higher jet",
-  "summary": "Actual original thermal three-private-loop inverse-tail for covariant SITE Laplacian (prior stronger vacuum preserved). New globally stable gauge-equivariant polynomial horizontal projection error superpoly in original law, physical range→0 and polynomial source calibration paid; direct orbit-volume logdet mixed Hessian and gauge connection-curvature distant terms superpoly incl rare inverse moments. Actual cold rank2 horizontal negative magnetic Hessian and rank3 exact horizontal low curl Oθ² amplitude despite site gap cθ² and noncommuting plaquettes falsify comparable site-to-transverse coercivity. Track B actual deep pure-u interior higher-jet target free quotient injectivity q²/32+O(q) standalone, not additive.",
-  "verification": "Root and independent referee actual cap/net/cluster inverse tail, Chebyshev operator and Green derivative, source-weighted Holder; two independent compact horizontal mode derivations. Root 9,009 Cheb diagnostics,7 quaternion fixtures,88 q,h capacity cases,2,272 source and15,168 target endpoint checks. Internal only.",
+  "priority": "Actual physically normalized thin mixed-electric low-band suppression; stochastic horizontal partial compression, invariant frame observability; quotient mixed-u",
+  "summary": "Actual Hermitian adjoint thin path mixed-electric derivative source suppressed e^-cM/κ for M unique edges by original killed bridge midpoint conditioning, vacuum and full common-energy thermal positive Bohr low mass/plateau; polynomial physical source norm and resolved inverse5 paid for long unique-rich paths. Actual open based box rank3909/4032 exact rational modular certificate; ≥105 boundary vertical null, central ≤18 adaptive exceptions, fixed-box joint Fisher polynomial sublevel + tiling gives typical geometric soft horizontal compression not physical energy comparison. Piecewise invariant local frame differential observable, Z2 face and winding signs separate generic finite regulator orbits. Track B genuine same-Y mixed multiple pure-jet quotient injection q²/160+O(q) standalone.",
+  "verification": "Independent worker/referee raw mark thermal insertion, boundary and frame topology, exact modular samples; root replicated 3909 rank and 432 sample central estimability, joint Sobolev sublevel/tiling proof, 1,056 q,h cases 46,464 inequalities and2 exact15x15 determinants. Internal only.",
   "blockers": [
-    "Actual physical neutral horizontal mismatch/mixed-electric covariance; E_rest, physically calibrated residual, near ties/limiting atom/inverse fifth, dense common threshold/all groups.",
-    "Prove actual image independence of deep quotient-compatible source with prior cubic domain, mixed multi-u and full disjoint13 rank; originality B."
+    "Actual adaptive/shared neutral propagation and main mismatch/Q physical low response, physical spectrum-geometric comparison, E_rest/ultrasoft/limiting atom/inverse fifth/common threshold/all groups.",
+    "Additivity of new actual mixed quotient rank family with prior domains; full rank/originality B."
   ],
-  "next_step": "Actual stochastic horizontal neutral dynamics at fixed physical scale after geometric projection localization; avoid comparable site curl inference and repeated site exponent work. B quotient rank additivity.",
+  "next_step": "Attack remaining shared/adaptive neutral propagation or actual physical source-geometric comparison using the new stochastic horizontal compression; no claim soft curl vectors equal low physical states. B quotient additivity.",
   "evidence_paths": [
-    "continuation/recovery/2026-12-30/0930/ACTUAL-SOURCE-WEIGHTED-HORIZONTAL-PROJECTION-AND-ORBIT-CURVATURE-LOCALITY.md",
-    "continuation/recovery/2026-12-30/0930/ACTUAL-COLD-HORIZONTAL-CURL-AND-HESSIAN-OBSTRUCTION-WITH-SITE-GAP.md",
-    "continuation/recovery/2026-12-30/0930/PAPER-II-ACTUAL-DEEP-PURE-HIGHER-JET-QUOTIENT-INJECTIVITY.md",
-    "continuation/recovery/2026-12-30/0930/verify-horizontal-curl-and-deep-jet-capacity.js",
-    "continuation/recovery/2026-12-30/0930/verify-horizontal-curl-and-deep-jet-capacity.log",
-    "continuation/recovery/2026-12-30/0930/ROOT-VERIFICATION.md"
+    "continuation/recovery/2026-12-30/0945/ACTUAL-LOW-BAND-MIXED-ELECTRIC-THIN-TRANSPORT-SUPPRESSION.md",
+    "continuation/recovery/2026-12-30/0945/ACTUAL-GAUGE-INVARIANT-FRAME-OBSERVABILITY-AND-ORBIT-RECONSTRUCTION.md",
+    "continuation/recovery/2026-12-30/0945/ACTUAL-STOCHASTIC-BOX-PARTIAL-HORIZONTAL-CURL-COMPRESSION.md",
+    "continuation/recovery/2026-12-30/0945/PAPER-II-ACTUAL-MULTIPLE-PURE-JET-MIXED-QUOTIENT-INJECTIVITY.md",
+    "continuation/recovery/2026-12-30/0945/verify-open-box-rank.js",
+    "continuation/recovery/2026-12-30/0945/verify-open-box-rank.log",
+    "continuation/recovery/2026-12-30/0945/verify-reduced-mixed-quotient.js",
+    "continuation/recovery/2026-12-30/0945/verify-reduced-mixed-quotient.log",
+    "continuation/recovery/2026-12-30/0945/ROOT-VERIFICATION.md"
   ]
 }

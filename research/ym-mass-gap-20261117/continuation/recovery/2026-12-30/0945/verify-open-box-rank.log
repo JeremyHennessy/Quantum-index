@@ -1,0 +1,11 @@
+{
+  "p": 1009,
+  "n": 8,
+  "seedInitial": 123456789,
+  "rows": 4176,
+  "cols": 4032,
+  "rank": 3909,
+  "nnz": 162511,
+  "central": 432,
+  "estimable": 432
+}
