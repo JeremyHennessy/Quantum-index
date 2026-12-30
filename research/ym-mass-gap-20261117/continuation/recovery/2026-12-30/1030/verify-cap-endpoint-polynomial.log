@@ -1,0 +1,7 @@
+cap true Lambda 417 full columns 30
+cap true Lambda 419 full columns 48
+cap true Lambda 433 full columns 30
+cap false Lambda 334 full columns 64
+cap false Lambda 345 full columns 266
+cap false Lambda 390 full columns 64
+PASS 4224 cap/parity cases 1910280 assertions; six evaluated polynomial maps 502 full columns; dimensions at q128 [{"broad":false,"M":43,"U":17,"L":13,"rankPerParity":18108,"both":36216},{"broad":true,"M":17,"U":6,"L":4,"rankPerParity":994,"both":1988}]

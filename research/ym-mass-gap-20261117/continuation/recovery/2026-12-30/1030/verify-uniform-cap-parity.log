@@ -1,0 +1,3 @@
+q 128 cap C 0 M,U,L 43 17 13 both parity exact dim 36216
+q 128 cap C 61 M,U,L 18 7 4 both parity exact dim 2416
+PASS 27088 uniform cap parity cases 1354400 assertions
