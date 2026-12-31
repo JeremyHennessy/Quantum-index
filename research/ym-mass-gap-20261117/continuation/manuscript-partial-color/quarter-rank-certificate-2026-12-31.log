@@ -1,0 +1,187 @@
+p=65521 d=8,8,8,8,8,8, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=8,8,8,8,8,8, K=2 family=11 ambient=369 columns=363 rel_cols=132 triple=20 rankA=251 rankC=112 euler=118 survivor=[118,118] EXACT
+p=65521 d=8,8,8,8,8,8, K=2 family=12 ambient=369 columns=396 rel_cols=180 triple=40 rankA=256 rankC=140 euler=113 survivor=[113,113] EXACT
+p=65521 d=8,8,8,8,8,8, K=2 family=13-adj ambient=369 columns=429 rel_cols=198 triple=45 rankA=275 rankC=153 euler=93 survivor=[93,94] INTERVAL
+p=65521 d=8,8,8,8,8,8, K=2 family=13-disj ambient=369 columns=429 rel_cols=204 triple=50 rankA=275 rankC=154 euler=94 survivor=[94,94] EXACT
+p=65521 d=8,8,8,8,8,8, K=2 family=14 ambient=369 columns=462 rel_cols=234 triple=60 rankA=286 rankC=174 euler=81 survivor=[81,83] INTERVAL
+p=65521 d=8,8,8,8,8,8, K=2 family=15 ambient=369 columns=495 rel_cols=270 triple=75 rankA=295 rankC=195 euler=69 survivor=[69,74] INTERVAL
+p=65521 d=9,9,9,9,9,9, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=9,9,9,9,9,9, K=2 family=11 ambient=505 columns=407 rel_cols=132 triple=20 rankA=295 rankC=112 euler=210 survivor=[210,210] EXACT
+p=65521 d=9,9,9,9,9,9, K=2 family=12 ambient=505 columns=444 rel_cols=180 triple=40 rankA=304 rankC=140 euler=201 survivor=[201,201] EXACT
+p=65521 d=9,9,9,9,9,9, K=2 family=13-adj ambient=505 columns=481 rel_cols=198 triple=45 rankA=328 rankC=153 euler=177 survivor=[177,177] EXACT
+p=65521 d=9,9,9,9,9,9, K=2 family=13-disj ambient=505 columns=481 rel_cols=204 triple=50 rankA=327 rankC=154 euler=178 survivor=[178,178] EXACT
+p=65521 d=9,9,9,9,9,9, K=2 family=14 ambient=505 columns=518 rel_cols=234 triple=60 rankA=344 rankC=174 euler=161 survivor=[161,161] EXACT
+p=65521 d=9,9,9,9,9,9, K=2 family=15 ambient=505 columns=555 rel_cols=270 triple=75 rankA=360 rankC=195 euler=145 survivor=[145,145] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,16,16,16,16, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,16,16,16,16, K=4 family=11 ambient=2465 columns=1551 rel_cols=418 triple=60 rankA=1193 rankC=358 euler=1272 survivor=[1272,1272] EXACT
+p=65521 d=16,16,16,16,16,16, K=4 family=12 ambient=2465 columns=1692 rel_cols=570 triple=120 rankA=1242 rankC=450 euler=1223 survivor=[1223,1223] EXACT
+p=65521 d=16,16,16,16,16,16, K=4 family=13-adj ambient=2465 columns=1833 rel_cols=627 triple=135 rankA=1341 rankC=492 euler=1124 survivor=[1124,1124] EXACT
+p=65521 d=16,16,16,16,16,16, K=4 family=13-disj ambient=2465 columns=1833 rel_cols=646 triple=150 rankA=1337 rankC=496 euler=1128 survivor=[1128,1128] EXACT
+p=65521 d=16,16,16,16,16,16, K=4 family=14 ambient=2465 columns=1974 rel_cols=741 triple=180 rankA=1413 rankC=561 euler=1052 survivor=[1052,1052] EXACT
+p=65521 d=16,16,16,16,16,16, K=4 family=15 ambient=2465 columns=2115 rel_cols=855 triple=225 rankA=1485 rankC=630 euler=980 survivor=[980,980] EXACT HEREDITARY-ALL-32768
+p=65519 d=16,16,20,16,16,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65519 d=16,16,20,16,16,20, K=4 family=11 ambient=2917 columns=1175 rel_cols=152 triple=12 rankA=1035 rankC=140 euler=1882 survivor=[1882,1882] EXACT
+p=65519 d=16,16,20,16,16,20, K=4 family=12 ambient=2917 columns=1316 rel_cols=264 triple=48 rankA=1100 rankC=216 euler=1817 survivor=[1817,1817] EXACT
+p=65519 d=16,16,20,16,16,20, K=4 family=13-adj ambient=2917 columns=1391 rel_cols=280 triple=51 rankA=1162 rankC=229 euler=1755 survivor=[1755,1755] EXACT
+p=65519 d=16,16,20,16,16,20, K=4 family=13-disj ambient=2917 columns=1391 rel_cols=286 triple=54 rankA=1159 rankC=232 euler=1758 survivor=[1758,1758] EXACT
+p=65519 d=16,16,20,16,16,20, K=4 family=14 ambient=2917 columns=1466 rel_cols=313 triple=60 rankA=1213 rankC=253 euler=1704 survivor=[1704,1704] EXACT
+p=65519 d=16,16,20,16,16,20, K=4 family=15 ambient=2917 columns=1611 rel_cols=375 triple=81 rankA=1317 rankC=294 euler=1600 survivor=[1600,1600] EXACT HEREDITARY-ALL-32768
+p=65519 d=17,17,19,17,17,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65519 d=17,17,19,17,17,21, K=4 family=11 ambient=3316 columns=1431 rel_cols=202 triple=20 rankA=1249 rankC=182 euler=2067 survivor=[2067,2067] EXACT
+p=65519 d=17,17,19,17,17,21, K=4 family=12 ambient=3316 columns=1517 rel_cols=304 triple=54 rankA=1267 rankC=250 euler=2049 survivor=[2049,2049] EXACT
+p=65519 d=17,17,19,17,17,21, K=4 family=13-adj ambient=3316 columns=1599 rel_cols=327 triple=59 rankA=1331 rankC=268 euler=1985 survivor=[1985,1985] EXACT
+p=65519 d=17,17,19,17,17,21, K=4 family=13-disj ambient=3316 columns=1599 rel_cols=336 triple=64 rankA=1327 rankC=272 euler=1989 survivor=[1989,1989] EXACT
+p=65519 d=17,17,19,17,17,21, K=4 family=14 ambient=3316 columns=1727 rel_cols=378 triple=74 rankA=1423 rankC=304 euler=1893 survivor=[1893,1893] EXACT
+p=65519 d=17,17,19,17,17,21, K=4 family=15 ambient=3316 columns=1878 rel_cols=444 triple=96 rankA=1530 rankC=348 euler=1786 survivor=[1786,1786] EXACT HEREDITARY-ALL-32768
+p=65521 d=24,24,24,24,24,24, K=6 FULL-LOCAL-LINKS=15/15
+p=65521 d=24,24,24,24,24,24, K=6 family=15 ambient=7825 columns=5550 rel_cols=1980 triple=510 rankA=4080 rankC=1470 euler=3745 survivor=[3745,3745] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,16,16,16,16, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,16,16,16,16, K=4 family=15 ambient=2465 columns=2115 rel_cols=855 triple=225 rankA=1485 rankC=630 euler=980 survivor=[980,980] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,16,16,16,18, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,16,16,16,18, K=4 family=15 ambient=2584 columns=2030 rel_cols=720 triple=180 rankA=1490 rankC=540 euler=1094 survivor=[1094,1094] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,16,16,16,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,16,16,16,20, K=4 family=15 ambient=2656 columns=1730 rel_cols=420 triple=90 rankA=1400 rankC=330 euler=1256 survivor=[1256,1256] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,18,16,16,16, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,18,16,16,16, K=4 family=15 ambient=2584 columns=2030 rel_cols=720 triple=180 rankA=1490 rankC=540 euler=1094 survivor=[1094,1094] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,18,16,16,18, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,18,16,16,18, K=4 family=15 ambient=2721 columns=2011 rel_cols=675 triple=165 rankA=1501 rankC=510 euler=1220 survivor=[1220,1220] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,18,16,16,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,18,16,16,20, K=4 family=15 ambient=2809 columns=1764 rel_cols=444 triple=96 rankA=1416 rankC=348 euler=1393 survivor=[1393,1393] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,20,16,16,16, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,20,16,16,16, K=4 family=15 ambient=2656 columns=1730 rel_cols=420 triple=90 rankA=1400 rankC=330 euler=1256 survivor=[1256,1256] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,20,16,16,18, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,20,16,16,18, K=4 family=15 ambient=2809 columns=1764 rel_cols=444 triple=96 rankA=1416 rankC=348 euler=1393 survivor=[1393,1393] EXACT HEREDITARY-ALL-32768
+p=65521 d=16,16,20,16,16,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=16,16,20,16,16,20, K=4 family=15 ambient=2917 columns=1611 rel_cols=375 triple=81 rankA=1317 rankC=294 euler=1600 survivor=[1600,1600] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,17,17,17,17, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,17,17,17,17, K=4 family=15 ambient=2925 columns=2250 rel_cols=855 triple=225 rankA=1620 rankC=630 euler=1305 survivor=[1305,1305] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,17,17,17,19, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,17,17,17,19, K=4 family=15 ambient=3060 columns=2160 rel_cols=720 triple=180 rankA=1620 rankC=540 euler=1440 survivor=[1440,1440] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,17,17,17,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,17,17,17,21, K=4 family=15 ambient=3145 columns=1845 rel_cols=420 triple=90 rankA=1515 rankC=330 euler=1630 survivor=[1630,1630] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,19,17,17,19, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,19,17,17,19, K=4 family=15 ambient=3214 columns=2138 rel_cols=675 triple=165 rankA=1628 rankC=510 euler=1586 survivor=[1586,1586] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,19,17,17,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,19,17,17,21, K=4 family=15 ambient=3316 columns=1878 rel_cols=444 triple=96 rankA=1530 rankC=348 euler=1786 survivor=[1786,1786] EXACT HEREDITARY-ALL-32768
+p=65521 d=17,17,21,17,17,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=17,17,21,17,17,21, K=4 family=15 ambient=3439 columns=1714 rel_cols=375 triple=81 rankA=1420 rankC=294 euler=2019 survivor=[2019,2019] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,18,18,18,18, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,18,18,18,18, K=4 family=15 ambient=3439 columns=2385 rel_cols=855 triple=225 rankA=1755 rankC=630 euler=1684 survivor=[1684,1684] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,18,18,18,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,18,18,18,20, K=4 family=15 ambient=3591 columns=2290 rel_cols=720 triple=180 rankA=1750 rankC=540 euler=1841 survivor=[1841,1841] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,18,18,18,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,18,18,18,22, K=4 family=15 ambient=3690 columns=1960 rel_cols=420 triple=90 rankA=1630 rankC=330 euler=2060 survivor=[2060,2060] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,20,18,18,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,20,18,18,20, K=4 family=15 ambient=3763 columns=2265 rel_cols=675 triple=165 rankA=1755 rankC=510 euler=2008 survivor=[2008,2008] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,20,18,18,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,20,18,18,22, K=4 family=15 ambient=3880 columns=1992 rel_cols=444 triple=96 rankA=1644 rankC=348 euler=2236 survivor=[2236,2236] EXACT HEREDITARY-ALL-32768
+p=65521 d=18,18,22,18,18,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=18,18,22,18,18,22, K=4 family=15 ambient=4019 columns=1817 rel_cols=375 triple=81 rankA=1523 rankC=294 euler=2496 survivor=[2496,2496] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,19,19,19,19, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,19,19,19,19, K=4 family=15 ambient=4010 columns=2520 rel_cols=855 triple=225 rankA=1890 rankC=630 euler=2120 survivor=[2120,2120] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,19,19,19,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,19,19,19,21, K=4 family=15 ambient=4180 columns=2420 rel_cols=720 triple=180 rankA=1880 rankC=540 euler=2300 survivor=[2300,2300] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,19,19,19,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,19,19,19,23, K=4 family=15 ambient=4294 columns=2075 rel_cols=420 triple=90 rankA=1745 rankC=330 euler=2549 survivor=[2549,2549] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,21,19,19,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,21,19,19,21, K=4 family=15 ambient=4371 columns=2392 rel_cols=675 triple=165 rankA=1882 rankC=510 euler=2489 survivor=[2489,2489] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,21,19,19,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,21,19,19,23, K=4 family=15 ambient=4504 columns=2106 rel_cols=444 triple=96 rankA=1758 rankC=348 euler=2746 survivor=[2746,2746] EXACT HEREDITARY-ALL-32768
+p=65521 d=19,19,23,19,19,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=19,19,23,19,19,23, K=4 family=15 ambient=4660 columns=1920 rel_cols=375 triple=81 rankA=1626 rankC=294 euler=3034 survivor=[3034,3034] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,20,20,20,20, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,20,20,20,20, K=4 family=15 ambient=4641 columns=2655 rel_cols=855 triple=225 rankA=2025 rankC=630 euler=2616 survivor=[2616,2616] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,20,20,20,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,20,20,20,22, K=4 family=15 ambient=4830 columns=2550 rel_cols=720 triple=180 rankA=2010 rankC=540 euler=2820 survivor=[2820,2820] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,20,20,20,24, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,20,20,20,24, K=4 family=15 ambient=4960 columns=2190 rel_cols=420 triple=90 rankA=1860 rankC=330 euler=3100 survivor=[3100,3100] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,22,20,20,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,22,20,20,22, K=4 family=15 ambient=5041 columns=2519 rel_cols=675 triple=165 rankA=2009 rankC=510 euler=3032 survivor=[3032,3032] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,22,20,20,24, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,22,20,20,24, K=4 family=15 ambient=5191 columns=2220 rel_cols=444 triple=96 rankA=1872 rankC=348 euler=3319 survivor=[3319,3319] EXACT HEREDITARY-ALL-32768
+p=65521 d=20,20,24,20,20,24, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=20,20,24,20,20,24, K=4 family=15 ambient=5365 columns=2023 rel_cols=375 triple=81 rankA=1729 rankC=294 euler=3636 survivor=[3636,3636] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,21,21,21,21, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,21,21,21,21, K=4 family=15 ambient=5335 columns=2790 rel_cols=855 triple=225 rankA=2160 rankC=630 euler=3175 survivor=[3175,3175] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,21,21,21,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,21,21,21,23, K=4 family=15 ambient=5544 columns=2680 rel_cols=720 triple=180 rankA=2140 rankC=540 euler=3404 survivor=[3404,3404] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,21,21,21,25, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,21,21,21,25, K=4 family=15 ambient=5691 columns=2305 rel_cols=420 triple=90 rankA=1975 rankC=330 euler=3716 survivor=[3716,3716] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,23,21,21,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,23,21,21,23, K=4 family=15 ambient=5776 columns=2646 rel_cols=675 triple=165 rankA=2136 rankC=510 euler=3640 survivor=[3640,3640] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,23,21,21,25, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,23,21,21,25, K=4 family=15 ambient=5944 columns=2334 rel_cols=444 triple=96 rankA=1986 rankC=348 euler=3958 survivor=[3958,3958] EXACT HEREDITARY-ALL-32768
+p=65521 d=21,21,25,21,21,25, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=21,21,25,21,21,25, K=4 family=15 ambient=6137 columns=2126 rel_cols=375 triple=81 rankA=1832 rankC=294 euler=4305 survivor=[4305,4305] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,22,22,22,22, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,22,22,22,22, K=4 family=15 ambient=6095 columns=2925 rel_cols=855 triple=225 rankA=2295 rankC=630 euler=3800 survivor=[3800,3800] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,22,22,22,24, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,22,22,22,24, K=4 family=15 ambient=6325 columns=2810 rel_cols=720 triple=180 rankA=2270 rankC=540 euler=4055 survivor=[4055,4055] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,22,22,22,26, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,22,22,22,26, K=4 family=15 ambient=6490 columns=2420 rel_cols=420 triple=90 rankA=2090 rankC=330 euler=4400 survivor=[4400,4400] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,24,22,22,24, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,24,22,22,24, K=4 family=15 ambient=6579 columns=2773 rel_cols=675 triple=165 rankA=2263 rankC=510 euler=4316 survivor=[4316,4316] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,24,22,22,26, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,24,22,22,26, K=4 family=15 ambient=6766 columns=2448 rel_cols=444 triple=96 rankA=2100 rankC=348 euler=4666 survivor=[4666,4666] EXACT HEREDITARY-ALL-32768
+p=65521 d=22,22,26,22,22,26, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=22,22,26,22,22,26, K=4 family=15 ambient=6979 columns=2229 rel_cols=375 triple=81 rankA=1935 rankC=294 euler=5044 survivor=[5044,5044] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,23,23,23,23, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,23,23,23,23, K=4 family=15 ambient=6924 columns=3060 rel_cols=855 triple=225 rankA=2430 rankC=630 euler=4494 survivor=[4494,4494] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,23,23,23,25, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,23,23,23,25, K=4 family=15 ambient=7176 columns=2940 rel_cols=720 triple=180 rankA=2400 rankC=540 euler=4776 survivor=[4776,4776] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,23,23,23,27, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,23,23,23,27, K=4 family=15 ambient=7360 columns=2535 rel_cols=420 triple=90 rankA=2205 rankC=330 euler=5155 survivor=[5155,5155] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,25,23,23,25, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,25,23,23,25, K=4 family=15 ambient=7453 columns=2900 rel_cols=675 triple=165 rankA=2390 rankC=510 euler=5063 survivor=[5063,5063] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,25,23,23,27, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,25,23,23,27, K=4 family=15 ambient=7660 columns=2562 rel_cols=444 triple=96 rankA=2214 rankC=348 euler=5446 survivor=[5446,5446] EXACT HEREDITARY-ALL-32768
+p=65521 d=23,23,27,23,23,27, K=4 FULL-LOCAL-LINKS=15/15
+p=65521 d=23,23,27,23,23,27, K=4 family=15 ambient=7894 columns=2332 rel_cols=375 triple=81 rankA=2038 rankC=294 euler=5856 survivor=[5856,5856] EXACT HEREDITARY-ALL-32768
+p=65521 d=8,8,8,8,8,8, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=8,8,8,8,8,8, K=2 family=15 ambient=369 columns=495 rel_cols=270 triple=75 rankA=295 rankC=195 euler=69 survivor=[69,74] INTERVAL
+p=65521 d=8,8,8,8,8,10, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=8,8,8,8,8,10, K=2 family=15 ambient=396 columns=440 rel_cols=180 triple=45 rankA=300 rankC=135 euler=91 survivor=[91,96] INTERVAL
+p=65521 d=8,8,10,8,8,10, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=8,8,10,8,8,10, K=2 family=15 ambient=433 columns=429 rel_cols=162 triple=39 rankA=305 rankC=123 euler=127 survivor=[127,128] INTERVAL
+p=65521 d=9,9,9,9,9,9, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=9,9,9,9,9,9, K=2 family=15 ambient=505 columns=555 rel_cols=270 triple=75 rankA=360 rankC=195 euler=145 survivor=[145,145] EXACT HEREDITARY-ALL-32768
+p=65521 d=9,9,9,9,9,11, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=9,9,9,9,9,11, K=2 family=15 ambient=540 columns=495 rel_cols=180 triple=45 rankA=360 rankC=135 euler=180 survivor=[180,180] EXACT HEREDITARY-ALL-32768
+p=65521 d=9,9,11,9,9,11, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=9,9,11,9,9,11, K=2 family=15 ambient=586 columns=481 rel_cols=162 triple=39 rankA=358 rankC=123 euler=228 survivor=[228,228] EXACT HEREDITARY-ALL-32768
+p=65521 d=10,10,10,10,10,10, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=10,10,10,10,10,10, K=2 family=15 ambient=671 columns=615 rel_cols=270 triple=75 rankA=420 rankC=195 euler=251 survivor=[251,251] EXACT HEREDITARY-ALL-32768
+p=65521 d=10,10,10,10,10,12, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=10,10,10,10,10,12, K=2 family=15 ambient=715 columns=550 rel_cols=180 triple=45 rankA=415 rankC=135 euler=300 survivor=[300,300] EXACT HEREDITARY-ALL-32768
+p=65521 d=10,10,12,10,10,12, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=10,10,12,10,10,12, K=2 family=15 ambient=771 columns=533 rel_cols=162 triple=39 rankA=410 rankC=123 euler=361 survivor=[361,361] EXACT HEREDITARY-ALL-32768
+p=65521 d=11,11,11,11,11,11, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=11,11,11,11,11,11, K=2 family=15 ambient=870 columns=675 rel_cols=270 triple=75 rankA=480 rankC=195 euler=390 survivor=[390,390] EXACT HEREDITARY-ALL-32768
+p=65521 d=11,11,11,11,11,13, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=11,11,11,11,11,13, K=2 family=15 ambient=924 columns=605 rel_cols=180 triple=45 rankA=470 rankC=135 euler=454 survivor=[454,454] EXACT HEREDITARY-ALL-32768
+p=65521 d=11,11,13,11,11,13, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=11,11,13,11,11,13, K=2 family=15 ambient=991 columns=585 rel_cols=162 triple=39 rankA=462 rankC=123 euler=529 survivor=[529,529] EXACT HEREDITARY-ALL-32768
+p=65521 d=12,12,12,12,12,12, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=12,12,12,12,12,12, K=2 family=15 ambient=1105 columns=735 rel_cols=270 triple=75 rankA=540 rankC=195 euler=565 survivor=[565,565] EXACT HEREDITARY-ALL-32768
+p=65521 d=12,12,12,12,12,14, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=12,12,12,12,12,14, K=2 family=15 ambient=1170 columns=660 rel_cols=180 triple=45 rankA=525 rankC=135 euler=645 survivor=[645,645] EXACT HEREDITARY-ALL-32768
+p=65521 d=12,12,14,12,12,14, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=12,12,14,12,12,14, K=2 family=15 ambient=1249 columns=637 rel_cols=162 triple=39 rankA=514 rankC=123 euler=735 survivor=[735,735] EXACT HEREDITARY-ALL-32768
+p=65521 d=13,13,13,13,13,13, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=13,13,13,13,13,13, K=2 family=15 ambient=1379 columns=795 rel_cols=270 triple=75 rankA=600 rankC=195 euler=779 survivor=[779,779] EXACT HEREDITARY-ALL-32768
+p=65521 d=13,13,13,13,13,15, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=13,13,13,13,13,15, K=2 family=15 ambient=1456 columns=715 rel_cols=180 triple=45 rankA=580 rankC=135 euler=876 survivor=[876,876] EXACT HEREDITARY-ALL-32768
+p=65521 d=13,13,15,13,13,15, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=13,13,15,13,13,15, K=2 family=15 ambient=1548 columns=689 rel_cols=162 triple=39 rankA=566 rankC=123 euler=982 survivor=[982,982] EXACT HEREDITARY-ALL-32768
+p=65521 d=14,14,14,14,14,14, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=14,14,14,14,14,14, K=2 family=15 ambient=1695 columns=855 rel_cols=270 triple=75 rankA=660 rankC=195 euler=1035 survivor=[1035,1035] EXACT HEREDITARY-ALL-32768
+p=65521 d=14,14,14,14,14,16, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=14,14,14,14,14,16, K=2 family=15 ambient=1785 columns=770 rel_cols=180 triple=45 rankA=635 rankC=135 euler=1150 survivor=[1150,1150] EXACT HEREDITARY-ALL-32768
+p=65521 d=14,14,16,14,14,16, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=14,14,16,14,14,16, K=2 family=15 ambient=1891 columns=741 rel_cols=162 triple=39 rankA=618 rankC=123 euler=1273 survivor=[1273,1273] EXACT HEREDITARY-ALL-32768
+p=65521 d=15,15,15,15,15,15, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=15,15,15,15,15,15, K=2 family=15 ambient=2056 columns=915 rel_cols=270 triple=75 rankA=720 rankC=195 euler=1336 survivor=[1336,1336] EXACT HEREDITARY-ALL-32768
+p=65521 d=15,15,15,15,15,17, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=15,15,15,15,15,17, K=2 family=15 ambient=2160 columns=825 rel_cols=180 triple=45 rankA=690 rankC=135 euler=1470 survivor=[1470,1470] EXACT HEREDITARY-ALL-32768
+p=65521 d=15,15,17,15,15,17, K=2 FULL-LOCAL-LINKS=15/15
+p=65521 d=15,15,17,15,15,17, K=2 family=15 ambient=2281 columns=793 rel_cols=162 triple=39 rankA=670 rankC=123 euler=1611 survivor=[1611,1611] EXACT HEREDITARY-ALL-32768
